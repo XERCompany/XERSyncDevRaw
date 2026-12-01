@@ -1,6 +1,6 @@
 (
 "target" -> "libyuv"
-"deps" -> { "libjpeg-turbo" }
+"deps" -> { "libjpeg-turbo"; "llvm-mingw" }
 "mode" -> "tarball"
 "url" -> "https://chromium.googlesource.com/libyuv/libyuv"
 )

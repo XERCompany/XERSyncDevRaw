@@ -1,6 +1,6 @@
 (
 "target" -> "brotli"
-"deps" -> {  }
+"deps" -> { "flatbuffers"; "kvazaar"; "llvm-mingw"; "openssl"; "p11-kit" }
 "mode" -> "github"
 "github_url" -> "https://github.com/google/brotli"
 )

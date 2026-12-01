@@ -1,6 +1,6 @@
 (
 "target" -> "libarchive"
-"deps" -> { "bzip2"; "liblzma"; "libxml2"; "lz4"; "mbedtls"; "openssl"; "zlib"; "zstd" }
+"deps" -> { "bzip2"; "cryptopp"; "expat"; "liblzma"; "libssh"; "libxml2"; "llvm-mingw"; "lz4"; "mbedtls"; "nettle"; "openssl"; "pcre2"; "zlib"; "zstd" }
 "mode" -> "github"
 "github_url" -> "https://github.com/libarchive/libarchive"
 )

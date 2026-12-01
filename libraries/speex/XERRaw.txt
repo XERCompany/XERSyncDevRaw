@@ -1,6 +1,6 @@
 (
 "target" -> "speex"
-"deps" -> {  }
+"deps" -> { "cryptopp"; "libssh"; "llvm-mingw"; "mimalloc"; "ogg"; "speexdsp" }
 "mode" -> "github"
 "github_url" -> "https://github.com/xiph/speex"
 )

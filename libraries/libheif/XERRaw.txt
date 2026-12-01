@@ -1,6 +1,6 @@
 (
 "target" -> "libheif"
-"deps" -> { "libde265"; "x265" }
+"deps" -> { "aom"; "brotli"; "cryptopp"; "dav1d"; "dlfcn-win32"; "ffmpeg"; "kvazaar"; "libde265"; "libjpeg-turbo"; "libpng"; "libwebp"; "llvm-mingw"; "mimalloc"; "openjpeg"; "openjph"; "openssl"; "rav1e"; "svt-av1"; "x264"; "x265" }
 "mode" -> "github"
 "github_url" -> "https://github.com/strukturag/libheif"
 )

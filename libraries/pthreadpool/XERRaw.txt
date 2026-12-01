@@ -1,6 +1,6 @@
 (
 "target" -> "pthreadpool"
-"deps" -> { "fxdiv" }
+"deps" -> { "fxdiv"; "llvm-mingw" }
 "mode" -> "github"
 "github_url" -> "https://github.com/Maratyszcza/pthreadpool"
 )

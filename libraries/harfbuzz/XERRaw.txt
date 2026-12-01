@@ -1,6 +1,6 @@
 (
 "target" -> "harfbuzz"
-"deps" -> { "freetype" }
+"deps" -> { "cairo"; "cryptopp"; "fontconfig"; "freetype"; "glib"; "graphite2"; "libpng"; "libssh"; "llvm-mingw" }
 "mode" -> "github"
 "github_url" -> "https://github.com/harfbuzz/harfbuzz"
 )

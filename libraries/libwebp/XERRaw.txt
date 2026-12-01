@@ -1,6 +1,6 @@
 (
 "target" -> "libwebp"
-"deps" -> {  }
+"deps" -> { "assimp"; "dav1d"; "libjpeg-turbo"; "libpng"; "llvm-mingw"; "sdl2" }
 "mode" -> "github"
 "github_url" -> "https://github.com/webmproject/libwebp"
 )

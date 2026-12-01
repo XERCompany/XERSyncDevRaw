@@ -1,6 +1,6 @@
 (
 "target" -> "libvpx"
-"deps" -> {  }
+"deps" -> { "dav1d"; "kvazaar"; "llvm-mingw"; "x264" }
 "mode" -> "github"
 "github_url" -> "https://github.com/webmproject/libvpx"
 )

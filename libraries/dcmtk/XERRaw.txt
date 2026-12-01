@@ -1,6 +1,6 @@
 (
 "target" -> "dcmtk"
-"deps" -> {  }
+"deps" -> { "cryptopp"; "libxml2"; "llvm-mingw"; "openssl" }
 "mode" -> "github"
 "github_url" -> "https://github.com/DCMTK/dcmtk"
 )

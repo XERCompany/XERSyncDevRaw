@@ -1,6 +1,6 @@
 (
 "target" -> "pcre2"
-"deps" -> {  }
+"deps" -> { "bzip2"; "cryptopp"; "llvm-mingw" }
 "mode" -> "tarball"
 "url" -> "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-${VERSION}/pcre2-${VERSION}.tar.gz"
 )

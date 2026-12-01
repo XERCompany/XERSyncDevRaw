@@ -1,6 +1,6 @@
 (
 "target" -> "shaderc"
-"deps" -> { "glslang"; "spirv-tools" }
+"deps" -> { "glslang"; "llvm-mingw"; "spirv-headers"; "spirv-tools" }
 "mode" -> "github"
 "github_url" -> "https://github.com/google/shaderc"
 )

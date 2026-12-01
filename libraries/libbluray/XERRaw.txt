@@ -1,6 +1,6 @@
 (
 "target" -> "libbluray"
-"deps" -> { "fontconfig"; "freetype"; "libudfread"; "libxml2" }
+"deps" -> { "cryptopp"; "dlfcn-win32"; "flatbuffers"; "fontconfig"; "freetype"; "liblc3"; "libssh"; "libudfread"; "libxml2"; "llvm-mingw" }
 "mode" -> "gitlab"
 "url" -> "https://code.videolan.org/videolan/libbluray"
 )

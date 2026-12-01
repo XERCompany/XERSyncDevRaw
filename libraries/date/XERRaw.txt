@@ -1,6 +1,6 @@
 (
 "target" -> "date"
-"deps" -> {  }
+"deps" -> { "curl"; "llvm-mingw" }
 "mode" -> "github"
 "github_url" -> "https://github.com/HowardHinnant/date"
 )

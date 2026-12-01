@@ -1,6 +1,6 @@
 (
 "target" -> "openssl"
-"deps" -> {  }
+"deps" -> { "assimp"; "brotli"; "cryptopp"; "gnutls"; "libssh"; "llvm-mingw"; "mimalloc"; "zstd" }
 "mode" -> "github"
 "github_url" -> "https://github.com/openssl/openssl"
 )

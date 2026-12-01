@@ -1,6 +1,6 @@
 (
 "target" -> "libavif"
-"deps" -> { "libyuv" }
+"deps" -> { "aom"; "dav1d"; "liblc3"; "libwebp"; "libyuv"; "llvm-mingw"; "rav1e"; "svt-av1" }
 "mode" -> "github"
 "github_url" -> "https://github.com/AOMediaCodec/libavif"
 )

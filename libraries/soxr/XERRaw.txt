@@ -1,5 +1,5 @@
 (
 "target" -> "soxr"
-"deps" -> {  }
+"deps" -> { "ffmpeg"; "llvm-mingw" }
 "mode" -> "unknown"
 )

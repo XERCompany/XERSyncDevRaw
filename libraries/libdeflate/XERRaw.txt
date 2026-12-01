@@ -1,6 +1,6 @@
 (
 "target" -> "libdeflate"
-"deps" -> {  }
+"deps" -> { "llvm-mingw" }
 "mode" -> "github"
 "github_url" -> "https://github.com/ebiggers/libdeflate"
 )

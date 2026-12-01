@@ -1,5 +1,5 @@
 (
 "target" -> "cudnn"
-"deps" -> { "cuda" }
+"deps" -> { "cuda"; "cuda-cudart" }
 "mode" -> "unknown"
 )

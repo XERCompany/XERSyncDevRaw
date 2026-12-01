@@ -1,6 +1,6 @@
 (
 "target" -> "dlfcn-win32"
-"deps" -> {  }
+"deps" -> { "llvm-mingw" }
 "mode" -> "github"
 "github_url" -> "https://github.com/dlfcn-win32/dlfcn-win32"
 )

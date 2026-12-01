@@ -1,6 +1,6 @@
 (
 "target" -> "whisper-cpp"
-"deps" -> { "ggml" }
+"deps" -> { "dav1d"; "dlfcn-win32"; "ggml"; "libssh"; "llvm-mingw"; "onednn"; "openblas"; "opencl-headers"; "openssl"; "yaml-cpp" }
 "mode" -> "github"
 "github_url" -> "https://github.com/ggml-org/whisper.cpp"
 )

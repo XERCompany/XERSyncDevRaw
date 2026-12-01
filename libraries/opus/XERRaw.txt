@@ -1,6 +1,6 @@
 (
 "target" -> "opus"
-"deps" -> {  }
+"deps" -> { "cryptopp"; "dav1d"; "liblc3"; "libyuv"; "llvm-mingw"; "mimalloc"; "nettle"; "openblas" }
 "mode" -> "github"
 "github_url" -> "https://github.com/xiph/opus"
 )

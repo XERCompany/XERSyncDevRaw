@@ -1,6 +1,6 @@
 (
 "target" -> "imath"
-"deps" -> {  }
+"deps" -> { "boost"; "cuda-cudart"; "llvm-mingw" }
 "mode" -> "github"
 "github_url" -> "https://github.com/AcademySoftwareFoundation/Imath"
 )

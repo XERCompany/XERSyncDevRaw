@@ -1,6 +1,6 @@
 (
 "target" -> "x265"
-"deps" -> {  }
+"deps" -> { "abseil-cpp"; "aom"; "cryptopp"; "dav1d"; "dlfcn-win32"; "flatbuffers"; "kvazaar"; "libssh"; "libwebp"; "llvm-mingw"; "openblas"; "opus"; "v8" }
 "mode" -> "github"
 "github_url" -> "https://github.com/Multicorewareinc/x265"
 )

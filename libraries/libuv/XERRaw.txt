@@ -1,6 +1,6 @@
 (
 "target" -> "libuv"
-"deps" -> {  }
+"deps" -> { "cryptopp"; "dav1d"; "dlfcn-win32"; "kvazaar"; "libssh"; "llvm-mingw"; "mimalloc" }
 "mode" -> "github"
 "github_url" -> "https://github.com/libuv/libuv"
 )

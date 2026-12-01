@@ -1,6 +1,6 @@
 (
 "target" -> "x264"
-"deps" -> {  }
+"deps" -> { "cryptopp"; "dav1d"; "dlfcn-win32"; "ffmpeg"; "flatbuffers"; "kvazaar"; "libssh"; "llvm-mingw"; "nettle" }
 "mode" -> "gitlab"
 "url" -> "https://code.videolan.org/videolan/x264"
 )

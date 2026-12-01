@@ -1,6 +1,6 @@
 (
 "target" -> "xnnpack"
-"deps" -> { "cpuinfo"; "fp16"; "fxdiv"; "kleidiai"; "pthreadpool" }
+"deps" -> { "abseil-cpp"; "cpuinfo"; "fp16"; "fxdiv"; "kleidiai"; "llvm-mingw"; "pthreadpool" }
 "mode" -> "github"
 "github_url" -> "https://github.com/google/XNNPACK"
 )

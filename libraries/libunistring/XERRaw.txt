@@ -1,6 +1,6 @@
 (
 "target" -> "libunistring"
-"deps" -> { "libiconv" }
+"deps" -> { "cryptopp"; "dlfcn-win32"; "kvazaar"; "libiconv"; "libidn2"; "llvm-mingw" }
 "mode" -> "tarball"
 "url" -> "https://www.mirrorservice.org/sites/ftp.gnu.org/gnu/libunistring/${LIBUNISTRING_FILENAME}"
 )

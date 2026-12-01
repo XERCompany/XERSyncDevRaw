@@ -1,6 +1,6 @@
 (
 "target" -> "assimp"
-"deps" -> { "jhasse-poly2tri"; "kubazip"; "minizip"; "polyclipping"; "pugixml"; "rapidjson"; "stb"; "utfcpp"; "zlib" }
+"deps" -> { "cryptopp"; "jhasse-poly2tri"; "kubazip"; "llvm-mingw"; "mimalloc"; "minizip"; "polyclipping"; "pugixml"; "rapidjson"; "stb"; "utfcpp"; "zlib" }
 "mode" -> "github"
 "github_url" -> "https://github.com/assimp/assimp"
 )

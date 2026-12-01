@@ -1,6 +1,6 @@
 (
 "target" -> "vulkan-memory-allocator"
-"deps" -> {  }
+"deps" -> { "llvm-mingw"; "vulkan-headers" }
 "mode" -> "github"
 "github_url" -> "https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator"
 )

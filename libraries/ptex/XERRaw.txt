@@ -1,6 +1,6 @@
 (
 "target" -> "ptex"
-"deps" -> { "libdeflate" }
+"deps" -> { "libdeflate"; "llvm-mingw" }
 "mode" -> "github"
 "github_url" -> "https://github.com/wdas/ptex"
 )

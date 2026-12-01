@@ -1,6 +1,6 @@
 (
 "target" -> "libiconv"
-"deps" -> {  }
+"deps" -> { "cryptopp"; "flatbuffers"; "gettext"; "kvazaar"; "llvm-mingw"; "soxr" }
 "mode" -> "tarball"
 "url" -> "https://ftpmirror.gnu.org/gnu/libiconv/libiconv-${VERSION}.tar.gz"
 )

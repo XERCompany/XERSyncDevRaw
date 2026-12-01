@@ -1,6 +1,6 @@
 (
 "target" -> "skia"
-"deps" -> { "abseil"; "dlfcn-win32"; "expat"; "fontconfig"; "freetype"; "harfbuzz"; "icu"; "libjpeg-turbo"; "libpng"; "libwebp"; "opengl"; "opengl-registry"; "zlib" }
+"deps" -> { "abseil"; "dlfcn-win32"; "expat"; "ffmpeg"; "fontconfig"; "freetype"; "harfbuzz"; "icu"; "libjpeg-turbo"; "libpng"; "libwebp"; "llvm-mingw"; "opengl"; "opengl-registry"; "vulkan-headers"; "zlib" }
 "mode" -> "github"
 "github_url" -> "https://github.com/google/skia"
 )

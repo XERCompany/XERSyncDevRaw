@@ -1,6 +1,6 @@
 (
 "target" -> "fp16"
-"deps" -> { "psimd" }
+"deps" -> { "llvm-mingw"; "psimd" }
 "mode" -> "github"
 "github_url" -> "https://github.com/Maratyszcza/fp16"
 )

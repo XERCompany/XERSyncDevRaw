@@ -1,6 +1,6 @@
 (
 "target" -> "cyrus-sasl"
-"deps" -> { "krb5"; "lmdb"; "openssl" }
+"deps" -> { "dlfcn-win32"; "krb5"; "libssh"; "llvm-mingw"; "lmdb"; "openldap"; "openssl"; "sqlite3"; "zvbi" }
 "mode" -> "tarball"
 "url" -> "https://github.com/cyrusimap/cyrus-sasl/releases/download/cyrus-sasl-${VERSION}/cyrus-sasl-${VERSION}.tar.gz"
 )

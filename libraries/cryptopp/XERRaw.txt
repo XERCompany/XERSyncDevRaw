@@ -1,6 +1,6 @@
 (
 "target" -> "cryptopp"
-"deps" -> {  }
+"deps" -> { "dav1d"; "llvm-mingw" }
 "mode" -> "github"
 "github_url" -> "https://github.com/abdes/cryptopp-cmake"
 )

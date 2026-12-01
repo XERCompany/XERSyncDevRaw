@@ -1,6 +1,6 @@
 (
 "target" -> "expat"
-"deps" -> {  }
+"deps" -> { "abseil-cpp"; "aom"; "flatbuffers"; "libssh"; "libwebp"; "llvm-mingw"; "v8" }
 "mode" -> "github"
 "github_url" -> "https://github.com/libexpat/libexpat"
 )

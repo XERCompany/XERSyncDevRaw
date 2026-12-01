@@ -1,6 +1,6 @@
 (
 "target" -> "folly"
-"deps" -> { "boost-chrono"; "boost-context"; "boost-conversion"; "boost-crc"; "boost-date-time"; "boost-filesystem"; "boost-multi-index"; "boost-program-options"; "boost-regex"; "boost-smart-ptr"; "boost-system"; "boost-thread"; "boost-variant"; "double-conversion"; "fast-float"; "fmt"; "gflags"; "glog"; "libevent"; "liblzma"; "libunwind"; "openssl"; "zlib" }
+"deps" -> { "boost"; "boost-chrono"; "boost-context"; "boost-conversion"; "boost-crc"; "boost-date-time"; "boost-filesystem"; "boost-multi-index"; "boost-program-options"; "boost-regex"; "boost-smart-ptr"; "boost-system"; "boost-thread"; "boost-variant"; "cryptopp"; "dlfcn-win32"; "double-conversion"; "fast-float"; "fast_float"; "fmt"; "gflags"; "glog"; "libevent"; "liblzma"; "libssh"; "libunwind"; "llvm-mingw"; "openssl"; "range-v3"; "zlib"; "zstd"; "zvbi" }
 "mode" -> "github"
 "github_url" -> "https://github.com/facebook/folly"
 )

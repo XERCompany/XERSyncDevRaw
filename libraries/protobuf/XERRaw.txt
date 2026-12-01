@@ -1,6 +1,6 @@
 (
 "target" -> "protobuf"
-"deps" -> { "abseil"; "utf8-range" }
+"deps" -> { "abseil"; "abseil-cpp"; "assimp"; "cryptopp"; "flatbuffers"; "jsoncpp"; "libssh"; "libyuv"; "llvm-mingw"; "utf8-range" }
 "mode" -> "github"
 "github_url" -> "https://github.com/protocolbuffers/protobuf"
 )

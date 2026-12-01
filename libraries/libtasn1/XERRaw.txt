@@ -1,6 +1,6 @@
 (
 "target" -> "libtasn1"
-"deps" -> { "getopt"; "gettimeofday" }
+"deps" -> { "cryptopp"; "getopt"; "gettext"; "gettimeofday"; "gnutls"; "libssh"; "llvm-mingw"; "nettle" }
 "mode" -> "tarball"
 "url" -> "https://www.mirrorservice.org/sites/ftp.gnu.org/gnu/libtasn1/libtasn1-${VERSION}.tar.gz"
 )

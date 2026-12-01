@@ -1,6 +1,6 @@
 (
 "target" -> "libjpeg-turbo"
-"deps" -> {  }
+"deps" -> { "cryptopp"; "llvm-mingw"; "zlib" }
 "mode" -> "github"
 "github_url" -> "https://github.com/libjpeg-turbo/libjpeg-turbo"
 )

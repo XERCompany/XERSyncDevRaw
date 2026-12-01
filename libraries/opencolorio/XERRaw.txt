@@ -1,6 +1,6 @@
 (
 "target" -> "opencolorio"
-"deps" -> { "expat"; "imath"; "minizip-ng"; "pystring"; "sse2neon"; "yaml-cpp" }
+"deps" -> { "expat"; "glslang"; "imath"; "leptonica"; "llvm-mingw"; "minizip-ng"; "openimageio"; "pystring"; "sse2neon"; "yaml-cpp" }
 "mode" -> "github"
 "github_url" -> "https://github.com/AcademySoftwareFoundation/OpenColorIO"
 )

@@ -1,6 +1,6 @@
 (
 "target" -> "eigen3"
-"deps" -> {  }
+"deps" -> { "llvm-mingw" }
 "mode" -> "gitlab"
 "url" -> "https://gitlab.com/libeigen/eigen"
 )

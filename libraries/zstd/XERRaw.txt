@@ -1,6 +1,6 @@
 (
 "target" -> "zstd"
-"deps" -> {  }
+"deps" -> { "cryptopp"; "dav1d"; "kvazaar"; "liblc3"; "llvm-mingw"; "zlib" }
 "mode" -> "github"
 "github_url" -> "https://github.com/facebook/zstd"
 )

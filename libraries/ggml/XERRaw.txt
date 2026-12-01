@@ -1,6 +1,6 @@
 (
 "target" -> "ggml"
-"deps" -> {  }
+"deps" -> { "dav1d"; "dlfcn-win32"; "libssh"; "llvm-mingw"; "onednn"; "openblas"; "opencl-headers"; "openssl"; "yaml-cpp" }
 "mode" -> "github"
 "github_url" -> "https://github.com/ggml-org/ggml"
 )

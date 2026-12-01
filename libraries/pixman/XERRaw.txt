@@ -1,6 +1,6 @@
 (
 "target" -> "pixman"
-"deps" -> { "libpng"; "pthreads" }
+"deps" -> { "libpng"; "llvm-mingw"; "openblas"; "pthreads" }
 "mode" -> "gitlab"
 "url" -> "https://gitlab.freedesktop.org/pixman/pixman"
 )

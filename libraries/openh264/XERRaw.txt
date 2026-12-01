@@ -1,6 +1,6 @@
 (
 "target" -> "openh264"
-"deps" -> {  }
+"deps" -> { "flatbuffers"; "llvm-mingw" }
 "mode" -> "github"
 "github_url" -> "https://github.com/cisco/openh264"
 )

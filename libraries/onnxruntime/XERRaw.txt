@@ -1,6 +1,6 @@
 (
 "target" -> "onnxruntime"
-"deps" -> { "abseil"; "boost-config"; "boost-mp11"; "cpuinfo"; "cxxopts"; "date"; "dlpack"; "eigen3"; "flatbuffers"; "ms-gsl"; "nlohmann-json"; "onnx"; "optional-lite"; "protobuf"; "re2"; "safeint"; "utf8-range"; "wil" }
+"deps" -> { "abseil"; "boost-config"; "boost-mp11"; "cpuinfo"; "cxxopts"; "date"; "dlpack"; "eigen3"; "flatbuffers"; "llvm-mingw"; "ms-gsl"; "nlohmann-json"; "onnx"; "optional-lite"; "protobuf"; "re2"; "safeint"; "utf8-range"; "wil" }
 "mode" -> "github"
 "github_url" -> "https://github.com/microsoft/onnxruntime"
 )

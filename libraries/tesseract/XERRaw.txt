@@ -1,6 +1,6 @@
 (
 "target" -> "tesseract"
-"deps" -> { "cpu-features"; "curl"; "leptonica"; "libarchive" }
+"deps" -> { "cpu-features"; "curl"; "kvazaar"; "leptonica"; "libarchive"; "libiconv"; "llvm-mingw"; "openblas"; "openssl"; "pango"; "zvbi" }
 "mode" -> "github"
 "github_url" -> "https://github.com/tesseract-ocr/tesseract"
 )

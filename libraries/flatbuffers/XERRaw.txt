@@ -1,6 +1,6 @@
 (
 "target" -> "flatbuffers"
-"deps" -> {  }
+"deps" -> { "abseil-cpp"; "llvm-mingw" }
 "mode" -> "github"
 "github_url" -> "https://github.com/google/flatbuffers"
 )

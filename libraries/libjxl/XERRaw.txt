@@ -1,6 +1,6 @@
 (
 "target" -> "libjxl"
-"deps" -> { "brotli"; "highway"; "lcms" }
+"deps" -> { "brotli"; "highway"; "lcms"; "lcms2"; "libpng"; "llvm-mingw"; "openblas" }
 "mode" -> "github"
 "github_url" -> "https://github.com/libjxl/libjxl"
 )

@@ -1,6 +1,6 @@
 (
 "target" -> "aom"
-"deps" -> {  }
+"deps" -> { "libvpx"; "llvm-mingw" }
 "mode" -> "tarball"
 "url" -> "https://aomedia.googlesource.com/aom"
 )

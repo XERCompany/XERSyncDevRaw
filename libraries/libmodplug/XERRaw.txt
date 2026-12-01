@@ -1,6 +1,6 @@
 (
 "target" -> "libmodplug"
-"deps" -> {  }
+"deps" -> { "cryptopp"; "llvm-mingw" }
 "mode" -> "github"
 "github_url" -> "https://github.com/Konstanty/libmodplug"
 )

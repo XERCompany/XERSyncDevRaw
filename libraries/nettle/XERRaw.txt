@@ -1,6 +1,6 @@
 (
 "target" -> "nettle"
-"deps" -> { "gmp" }
+"deps" -> { "assimp"; "cryptopp"; "gmp"; "llvm-mingw" }
 "mode" -> "tarball"
 "url" -> "https://ftpmirror.gnu.org/gnu/nettle/nettle-${VERSION}.tar.gz"
 )

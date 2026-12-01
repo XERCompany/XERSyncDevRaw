@@ -1,6 +1,6 @@
 (
 "target" -> "fmt"
-"deps" -> {  }
+"deps" -> { "llvm-mingw"; "openssl"; "range-v3"; "zvbi" }
 "mode" -> "github"
 "github_url" -> "https://github.com/fmtlib/fmt"
 )

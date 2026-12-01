@@ -1,6 +1,6 @@
 (
 "target" -> "tinyxml2"
-"deps" -> {  }
+"deps" -> { "llvm-mingw" }
 "mode" -> "github"
 "github_url" -> "https://github.com/leethomason/tinyxml2"
 )

@@ -1,6 +1,6 @@
 (
 "target" -> "openldap"
-"deps" -> { "openssl" }
+"deps" -> { "cyrus-sasl"; "dav1d"; "dlfcn-win32"; "flatbuffers"; "gnutls"; "libssh"; "libvpx"; "llvm-mingw"; "nettle"; "openssl"; "zvbi" }
 "mode" -> "tarball"
 "url" -> "https://www.openldap.org/software/download/OpenLDAP/openldap-release/openldap-${VERSION}.tgz"
 )

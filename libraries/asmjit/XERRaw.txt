@@ -1,6 +1,6 @@
 (
 "target" -> "asmjit"
-"deps" -> {  }
+"deps" -> { "dlfcn-win32"; "llvm-mingw" }
 "mode" -> "github"
 "github_url" -> "https://github.com/asmjit/asmjit"
 )

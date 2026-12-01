@@ -1,6 +1,6 @@
 (
 "target" -> "sdl2"
-"deps" -> { "dbus" }
+"deps" -> { "dav1d"; "dbus"; "dlfcn-win32"; "libssh"; "llvm-mingw"; "mimalloc" }
 "mode" -> "github"
 "github_url" -> "https://github.com/libsdl-org/SDL"
 )

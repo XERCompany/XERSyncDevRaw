@@ -1,6 +1,6 @@
 (
 "target" -> "vulkan-utility-libraries"
-"deps" -> { "vulkan-headers" }
+"deps" -> { "llvm-mingw"; "vulkan-headers" }
 "mode" -> "github"
 "github_url" -> "https://github.com/KhronosGroup/Vulkan-Utility-Libraries"
 )

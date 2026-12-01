@@ -1,6 +1,6 @@
 (
 "target" -> "kvazaar"
-"deps" -> {  }
+"deps" -> { "cryptopp"; "dav1d"; "gnutls"; "libssh"; "llvm-mingw"; "openblas"; "openssl"; "xvid" }
 "mode" -> "github"
 "github_url" -> "https://github.com/ultravideo/kvazaar"
 )

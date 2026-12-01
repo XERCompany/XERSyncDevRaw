@@ -1,6 +1,6 @@
 (
 "target" -> "openimageio"
-"deps" -> { "fmt"; "libjpeg-turbo"; "libpng"; "opencolorio"; "openexr"; "robin-map"; "tiff"; "zlib" }
+"deps" -> { "cryptopp"; "cuda-cudart"; "dcmtk"; "dlfcn-win32"; "ffmpeg"; "fmt"; "freetype"; "imath"; "libheif"; "libjpeg-turbo"; "libpng"; "libraw"; "libwebp"; "llvm-mingw"; "opencolorio"; "opencv"; "openexr"; "openjpeg"; "openjph"; "openvdb"; "pugixml"; "robin-map"; "tiff"; "zlib" }
 "mode" -> "github"
 "github_url" -> "https://github.com/AcademySoftwareFoundation/OpenImageIO"
 )

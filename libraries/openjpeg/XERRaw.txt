@@ -1,6 +1,6 @@
 (
 "target" -> "openjpeg"
-"deps" -> {  }
+"deps" -> { "curl"; "fmt"; "lcms2"; "libdeflate"; "libjpeg-turbo"; "libpng"; "libyuv"; "llvm-mingw"; "zlib" }
 "mode" -> "github"
 "github_url" -> "https://github.com/uclouvain/openjpeg"
 )

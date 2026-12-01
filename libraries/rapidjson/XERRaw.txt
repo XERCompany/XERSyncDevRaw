@@ -1,6 +1,6 @@
 (
 "target" -> "rapidjson"
-"deps" -> {  }
+"deps" -> { "leptonica"; "llvm-mingw"; "yaml-cpp" }
 "mode" -> "github"
 "github_url" -> "https://github.com/Tencent/rapidjson"
 )

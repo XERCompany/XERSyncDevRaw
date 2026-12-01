@@ -1,6 +1,6 @@
 (
 "target" -> "onnx"
-"deps" -> { "protobuf" }
+"deps" -> { "llvm-mingw"; "protobuf" }
 "mode" -> "github"
 "github_url" -> "https://github.com/onnx/onnx"
 )

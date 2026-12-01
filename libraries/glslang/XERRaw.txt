@@ -1,6 +1,6 @@
 (
 "target" -> "glslang"
-"deps" -> {  }
+"deps" -> { "flatbuffers"; "llvm-mingw"; "spirv-cross"; "spirv-tools" }
 "mode" -> "github"
 "github_url" -> "https://github.com/KhronosGroup/glslang"
 )

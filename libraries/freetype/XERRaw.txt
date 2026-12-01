@@ -1,6 +1,6 @@
 (
 "target" -> "freetype"
-"deps" -> { "brotli"; "bzip2"; "libpng"; "zlib" }
+"deps" -> { "brotli"; "bzip2"; "cryptopp"; "dlfcn-win32"; "libpng"; "llvm-mingw"; "nettle"; "zlib" }
 "mode" -> "gitlab"
 "url" -> "https://gitlab.freedesktop.org/freetype/freetype"
 )

@@ -1,6 +1,6 @@
 (
 "target" -> "jsoncpp"
-"deps" -> {  }
+"deps" -> { "assimp"; "cryptopp"; "flatbuffers"; "llvm-mingw"; "rapidjson" }
 "mode" -> "github"
 "github_url" -> "https://github.com/open-source-parsers/jsoncpp"
 )

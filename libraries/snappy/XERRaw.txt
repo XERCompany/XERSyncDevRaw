@@ -1,6 +1,6 @@
 (
 "target" -> "snappy"
-"deps" -> {  }
+"deps" -> { "cryptopp"; "llvm-mingw"; "lz4" }
 "mode" -> "github"
 "github_url" -> "https://github.com/google/snappy"
 )

@@ -1,6 +1,6 @@
 (
 "target" -> "libpng"
-"deps" -> { "zlib" }
+"deps" -> { "cryptopp"; "llvm-mingw"; "zlib" }
 "mode" -> "github"
 "github_url" -> "https://github.com/pnggroup/libpng"
 )

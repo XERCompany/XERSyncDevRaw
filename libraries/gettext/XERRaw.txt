@@ -1,6 +1,6 @@
 (
 "target" -> "gettext"
-"deps" -> { "gettext-libintl" }
+"deps" -> { "cryptopp"; "curl"; "dlfcn-win32"; "flatbuffers"; "fmt"; "gettext-libintl"; "glib"; "kvazaar"; "leptonica"; "libiconv"; "libssh"; "libuv"; "libxml2"; "llvm-mingw"; "mimalloc"; "nettle" }
 "mode" -> "tarball"
 "url" -> "https://ftpmirror.gnu.org/gnu/gettext/gettext-${VERSION}.tar.gz"
 )

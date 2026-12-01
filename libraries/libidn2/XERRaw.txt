@@ -1,6 +1,6 @@
 (
 "target" -> "libidn2"
-"deps" -> { "libiconv"; "libunistring" }
+"deps" -> { "cryptopp"; "dav1d"; "gettext"; "kvazaar"; "libiconv"; "libssh"; "libunistring"; "libuv"; "llvm-mingw"; "nettle" }
 "mode" -> "tarball"
 "url" -> "https://www.mirrorservice.org/sites/ftp.gnu.org/gnu/libidn/${IDN2_FILENAME}"
 )

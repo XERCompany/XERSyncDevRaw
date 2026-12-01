@@ -1,6 +1,6 @@
 (
 "target" -> "libssh"
-"deps" -> { "openssl" }
+"deps" -> { "cryptopp"; "llvm-mingw"; "nettle"; "openssl" }
 "mode" -> "tarball"
 "url" -> "https://www.libssh.org/files/0.12/libssh-${VERSION}.tar.xz"
 )

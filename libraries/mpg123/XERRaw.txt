@@ -1,5 +1,5 @@
 (
 "target" -> "mpg123"
-"deps" -> {  }
+"deps" -> { "assimp"; "cryptopp"; "dav1d"; "dlfcn-win32"; "flatbuffers"; "llvm-mingw"; "p11-kit" }
 "mode" -> "unknown"
 )

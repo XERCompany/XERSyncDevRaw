@@ -1,6 +1,6 @@
 (
 "target" -> "nlohmann-json"
-"deps" -> {  }
+"deps" -> { "llvm-mingw"; "openblas" }
 "mode" -> "github"
 "github_url" -> "https://github.com/nlohmann/json"
 )

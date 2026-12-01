@@ -1,5 +1,5 @@
 (
 "target" -> "opencv"
-"deps" -> { "opencv4" }
+"deps" -> { "abseil-cpp"; "boost"; "cryptopp"; "cuda-cudart"; "dav1d"; "dlfcn-win32"; "eigen3"; "flatbuffers"; "leptonica"; "libavif"; "libjpeg-turbo"; "liblc3"; "libssh"; "libva"; "libwebp"; "llvm-mingw"; "onnxruntime"; "opencl-headers"; "opencv4"; "openssl"; "protobuf"; "vulkan-headers" }
 "mode" -> "unknown"
 )

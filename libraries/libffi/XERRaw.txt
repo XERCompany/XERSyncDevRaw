@@ -1,6 +1,6 @@
 (
 "target" -> "libffi"
-"deps" -> {  }
+"deps" -> { "dav1d"; "dlfcn-win32"; "flatbuffers"; "llvm-mingw" }
 "mode" -> "tarball"
 "url" -> "https://github.com/libffi/libffi/releases/download/v${VERSION}/libffi-${VERSION}.tar.gz"
 )

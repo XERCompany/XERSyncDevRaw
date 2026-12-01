@@ -1,6 +1,6 @@
 (
 "target" -> "cairo"
-"deps" -> { "dirent"; "expat"; "fontconfig"; "freetype"; "libpng"; "pixman"; "pthread"; "zlib" }
+"deps" -> { "cryptopp"; "dirent"; "dlfcn-win32"; "expat"; "fontconfig"; "freetype"; "libpng"; "llvm-mingw"; "pixman"; "pthread"; "w64devkit"; "zlib" }
 "mode" -> "tarball"
 "url" -> "https://www.cairographics.org/releases/cairo-${VERSION}.tar.xz"
 )

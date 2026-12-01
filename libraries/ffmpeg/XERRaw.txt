@@ -1,6 +1,6 @@
 (
 "target" -> "ffmpeg"
-"deps" -> {  }
+"deps" -> { "assimp"; "bzip2"; "cryptopp"; "cuda-cudart"; "curl"; "dav1d"; "dlfcn-win32"; "game-music-emu"; "gnutls"; "kvazaar"; "libbluray"; "libmodplug"; "libssh"; "libva"; "libxml2"; "llvm-mingw"; "opencl-headers"; "openssl"; "rtmpdump"; "soxr"; "srt"; "vulkan-headers"; "zvbi" }
 "mode" -> "github"
 "github_url" -> "https://github.com/ffmpeg/ffmpeg"
 )

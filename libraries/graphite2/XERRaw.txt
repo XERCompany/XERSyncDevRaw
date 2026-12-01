@@ -1,6 +1,6 @@
 (
 "target" -> "graphite2"
-"deps" -> {  }
+"deps" -> { "llvm-mingw" }
 "mode" -> "github"
 "github_url" -> "https://github.com/silnrsi/graphite"
 )

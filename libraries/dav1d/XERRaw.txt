@@ -1,6 +1,6 @@
 (
 "target" -> "dav1d"
-"deps" -> {  }
+"deps" -> { "assimp"; "cryptopp"; "dlfcn-win32"; "gnutls"; "llvm-mingw" }
 "mode" -> "github"
 "github_url" -> "https://github.com/videolan/dav1d"
 )

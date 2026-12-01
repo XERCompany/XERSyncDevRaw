@@ -1,6 +1,6 @@
 (
 "target" -> "speexdsp"
-"deps" -> {  }
+"deps" -> { "cryptopp"; "llvm-mingw"; "mimalloc" }
 "mode" -> "gitlab"
 "url" -> "https://gitlab.xiph.org/xiph/speexdsp"
 )

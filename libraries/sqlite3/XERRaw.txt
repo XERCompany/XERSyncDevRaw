@@ -1,6 +1,6 @@
 (
 "target" -> "sqlite3"
-"deps" -> {  }
+"deps" -> { "cryptopp"; "llvm-mingw" }
 "mode" -> "tarball"
 "url" -> "https://sqlite.org/2026/sqlite-autoconf-${SQLITE_VERSION}.tar.gz"
 )
