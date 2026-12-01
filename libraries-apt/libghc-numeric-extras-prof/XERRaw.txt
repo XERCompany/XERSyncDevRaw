@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-numeric-extras-prof"
+"deps" -> { "libghc-numeric-extras-dev" }
+"mode" -> "apt"
+"version" -> "0.1-6build2"
+"url" -> "https://github.com/ekmett/numeric-extras"
+)

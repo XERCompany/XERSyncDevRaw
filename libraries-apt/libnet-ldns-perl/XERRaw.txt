@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-ldns-perl"
+"deps" -> { "libc6"; "libldns3" }
+"mode" -> "apt"
+"version" -> "0.75-6build4"
+"url" -> "https://metacpan.org/release/Net-LDNS"
+)

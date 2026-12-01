@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-tempdir-tiny-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.018-1"
+"url" -> "https://metacpan.org/release/Test-TempDir-Tiny"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdkim-dev"
+"deps" -> { "libdkim1d"; "libssl-dev"; "libc6" }
+"mode" -> "apt"
+"version" -> "1:1.0.21-4build3"
+"url" -> "http://libdkim.sourceforge.net"
+)

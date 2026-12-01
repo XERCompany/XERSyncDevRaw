@@ -1,0 +1,7 @@
+(
+"target" -> "libopenthreads21"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.6.5+dfsg1-7build3"
+"url" -> "http://www.openscenegraph.org/"
+)

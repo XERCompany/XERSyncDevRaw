@@ -1,0 +1,7 @@
+(
+"target" -> "libregex-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "1.1.0-3"
+"url" -> "https://github.com/cgrand/regex"
+)

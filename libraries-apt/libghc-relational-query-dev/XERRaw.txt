@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-relational-query-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.12.2.3-1build1"
+"url" -> "https://khibino.github.io/haskell-relational-record/"
+)

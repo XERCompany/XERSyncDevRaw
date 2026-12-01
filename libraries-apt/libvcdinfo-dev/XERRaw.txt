@@ -1,0 +1,7 @@
+(
+"target" -> "libvcdinfo-dev"
+"deps" -> { "libvcdinfo0"; "libcdio-dev"; "libiso9660-dev"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "2.0.1+dfsg-5"
+"url" -> "https://www.gnu.org/software/vcdimager/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-atoi-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.3-1"
+)

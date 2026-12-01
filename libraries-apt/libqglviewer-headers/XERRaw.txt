@@ -1,0 +1,7 @@
+(
+"target" -> "libqglviewer-headers"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.6.3+dfsg2-9"
+"url" -> "http://www.libqglviewer.com/"
+)

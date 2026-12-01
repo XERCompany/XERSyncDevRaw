@@ -1,0 +1,7 @@
+(
+"target" -> "libsource-highlight-dev"
+"deps" -> { "libboost-regex-dev"; "libsource-highlight4v5" }
+"mode" -> "apt"
+"version" -> "3.1.9-4.1build2"
+"url" -> "http://www.gnu.org/software/src-highlite/"
+)

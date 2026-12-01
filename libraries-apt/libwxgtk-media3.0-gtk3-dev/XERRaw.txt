@@ -1,0 +1,7 @@
+(
+"target" -> "libwxgtk-media3.0-gtk3-dev"
+"deps" -> { "libwxgtk-media3.0-gtk3-0v5"; "libwxgtk3.0-gtk3-dev" }
+"mode" -> "apt"
+"version" -> "3.0.5.1+dfsg-4"
+"url" -> "https://www.wxwidgets.org/"
+)

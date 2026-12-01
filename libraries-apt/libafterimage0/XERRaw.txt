@@ -1,0 +1,7 @@
+(
+"target" -> "libafterimage0"
+"deps" -> { "libc6"; "libfreetype6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libjpeg8"; "libpng16-16"; "librsvg2-2"; "libtiff5"; "libx11-6"; "libxext6" }
+"mode" -> "apt"
+"version" -> "2.2.12-15"
+"url" -> "http://www.afterstep.org/"
+)

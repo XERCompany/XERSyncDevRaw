@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5akonadimime-dev"
+"deps" -> { "libkf5akonadi-dev"; "libkf5akonadimime5" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librostlab3"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.20-11"
+"url" -> "https://rostlab.org/"
+)

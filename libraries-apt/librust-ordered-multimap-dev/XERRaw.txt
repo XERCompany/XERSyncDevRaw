@@ -1,0 +1,7 @@
+(
+"target" -> "librust-ordered-multimap-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.2-1"
+"url" -> "https://github.com/sgodwincs/ordered-multimap-rs"
+)

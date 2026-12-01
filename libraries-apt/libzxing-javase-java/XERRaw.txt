@@ -1,0 +1,7 @@
+(
+"target" -> "libzxing-javase-java"
+"deps" -> { "libzxing-java" }
+"mode" -> "apt"
+"version" -> "3.4.1+ds-1"
+"url" -> "https://github.com/zxing/zxing"
+)

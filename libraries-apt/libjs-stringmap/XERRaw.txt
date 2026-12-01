@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-stringmap"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.2+20130926-5"
+"url" -> "https://github.com/olov/stringmap"
+)

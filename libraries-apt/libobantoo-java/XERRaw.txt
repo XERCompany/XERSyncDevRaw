@@ -1,0 +1,7 @@
+(
+"target" -> "libobantoo-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.12+ds1-3"
+"url" -> "http://obantoo.sourceforge.net/"
+)

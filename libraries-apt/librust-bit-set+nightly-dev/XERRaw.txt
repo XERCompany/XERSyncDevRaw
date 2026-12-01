@@ -1,0 +1,7 @@
+(
+"target" -> "librust-bit-set+nightly-dev"
+"deps" -> { "librust-bit-set-dev" }
+"mode" -> "apt"
+"version" -> "0.5.0-1"
+"url" -> "https://github.com/contain-rs/bit-set"
+)

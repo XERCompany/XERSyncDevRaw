@@ -1,0 +1,7 @@
+(
+"target" -> "libllvmspirvlib-dev"
+"deps" -> { "libllvmspirvlib13" }
+"mode" -> "apt"
+"version" -> "13.0.0-3"
+"url" -> "https://github.com/KhronosGroup/SPIRV-LLVM-Translator"
+)

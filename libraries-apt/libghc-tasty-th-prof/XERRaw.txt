@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tasty-th-prof"
+"deps" -> { "libghc-tasty-th-dev" }
+"mode" -> "apt"
+"version" -> "0.1.7-4build6"
+"url" -> "https://github.com/bennofs/tasty-th"
+)

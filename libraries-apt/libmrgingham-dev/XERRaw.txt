@@ -1,0 +1,7 @@
+(
+"target" -> "libmrgingham-dev"
+"deps" -> { "libmrgingham2" }
+"mode" -> "apt"
+"version" -> "1.20-5"
+"url" -> "https://github.com/dkogan/mrgingham/"
+)

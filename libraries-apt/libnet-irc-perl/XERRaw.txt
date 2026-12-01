@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-irc-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.79-3"
+"url" -> "https://metacpan.org/release/Net-IRC"
+)

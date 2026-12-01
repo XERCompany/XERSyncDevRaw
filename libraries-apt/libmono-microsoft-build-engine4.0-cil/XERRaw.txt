@@ -1,0 +1,7 @@
+(
+"target" -> "libmono-microsoft-build-engine4.0-cil"
+"deps" -> { "libc6"; "libmono-corlib4.5-cil"; "libmono-microsoft-build-framework4.0-cil"; "libmono-microsoft-build-utilities-v4.0-4.0-cil"; "libmono-system-core4.0-cil"; "libmono-system-xml4.0-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "6.8.0.105+dfsg-3.2"
+"url" -> "http://www.mono-project.com/"
+)

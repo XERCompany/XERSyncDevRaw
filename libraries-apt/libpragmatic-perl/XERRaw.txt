@@ -1,0 +1,7 @@
+(
+"target" -> "libpragmatic-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.7-3"
+"url" -> "https://metacpan.org/release/Pragmatic"
+)

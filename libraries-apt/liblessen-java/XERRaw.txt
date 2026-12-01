@@ -1,0 +1,7 @@
+(
+"target" -> "liblessen-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0-2"
+"url" -> "https://code.google.com/archive/p/lessen/"
+)

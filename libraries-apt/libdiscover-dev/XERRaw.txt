@@ -1,0 +1,6 @@
+(
+"target" -> "libdiscover-dev"
+"deps" -> { "libdiscover2"; "libexpat1-dev" }
+"mode" -> "apt"
+"version" -> "2.1.2-10"
+)

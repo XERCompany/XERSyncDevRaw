@@ -1,0 +1,7 @@
+(
+"target" -> "libbigstringaf-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.0-3build1"
+"url" -> "https://github.com/inhabitedtype/bigstringaf"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libserf-dev"
+"deps" -> { "libapr1-dev"; "libaprutil1-dev"; "libserf-1-1"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "1.3.9-10ubuntu2"
+"url" -> "https://serf.apache.org/"
+)

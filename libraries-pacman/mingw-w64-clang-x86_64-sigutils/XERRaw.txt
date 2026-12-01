@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sigutils"
+"deps" -> { "mingw-w64-clang-x86_64-libsndfile"; "mingw-w64-clang-x86_64-fftw"; "mingw-w64-clang-x86_64-volk" }
+"mode" -> "pacman"
+"version" -> "0.3.0-4"
+"url" -> "https://github.com/BatchDrake/sigutils"
+)

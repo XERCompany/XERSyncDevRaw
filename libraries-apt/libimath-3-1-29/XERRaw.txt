@@ -1,0 +1,7 @@
+(
+"target" -> "libimath-3-1-29"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.1.4-3"
+"url" -> "https://www.openexr.com"
+)

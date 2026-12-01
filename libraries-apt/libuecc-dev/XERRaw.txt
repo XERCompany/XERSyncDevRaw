@@ -1,0 +1,7 @@
+(
+"target" -> "libuecc-dev"
+"deps" -> { "libuecc0" }
+"mode" -> "apt"
+"version" -> "7-3"
+"url" -> "https://github.com/NeoRaider/libuecc"
+)

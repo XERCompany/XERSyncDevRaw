@@ -1,0 +1,7 @@
+(
+"target" -> "libsasl2-modules-gssapi-mit"
+"deps" -> { "libsasl2-modules"; "libc6"; "libgssapi-krb5-2" }
+"mode" -> "apt"
+"version" -> "2.1.27+dfsg2-3ubuntu1.3"
+"url" -> "https://www.cyrusimap.org/sasl/"
+)

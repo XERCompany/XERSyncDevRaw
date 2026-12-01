@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tree-sitter-vimdoc"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.3.0-1"
+"url" -> "https://github.com/neovim/tree-sitter-vimdoc"
+)

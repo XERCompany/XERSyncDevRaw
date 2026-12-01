@@ -1,0 +1,7 @@
+(
+"target" -> "libcpptest1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.0.0-3build1"
+"url" -> "https://github.com/cpptest/cpptest"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libflightcrew-dev"
+"deps" -> { "libflightcrew0v5"; "libboost-exception-dev" }
+"mode" -> "apt"
+"version" -> "0.9.3+dfsg-1build7"
+"url" -> "https://github.com/Sigil-Ebook/flightcrew"
+)

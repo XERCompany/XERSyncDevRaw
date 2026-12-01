@@ -1,0 +1,6 @@
+(
+"target" -> "libapache-gallery-perl"
+"deps" -> { "libapache2-mod-perl2"; "libimage-size-perl"; "libimage-info-perl"; "libtemplate-perl"; "libimage-imlib2-perl"; "libtext-template-perl"; "libcgi-pm-perl" }
+"mode" -> "apt"
+"version" -> "1.0.2-5"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdolfin64-dev"
+"deps" -> { "libdolfin-dev-common"; "libboost-chrono-dev"; "libboost-dev"; "libboost-filesystem-dev"; "libboost-iostreams-dev"; "libboost-math-dev"; "libboost-mpi-dev"; "libboost-program-options-dev"; "libboost-serialization-dev"; "libboost-thread-dev"; "libboost-timer-dev"; "libdolfin64-2019.2"; "libeigen3-dev"; "libhdf5-mpi-dev"; "libsuitesparse-dev"; "libscotch-dev"; "libxml2-dev"; "libpetsc64-real3.15-dev"; "libslepc64-real3.15-dev" }
+"mode" -> "apt"
+"version" -> "2019.2.0~git20210928.3eacdb4-3build1"
+"url" -> "http://fenicsproject.org"
+)

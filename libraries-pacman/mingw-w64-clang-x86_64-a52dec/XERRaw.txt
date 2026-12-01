@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-a52dec"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.7.4-5"
+"url" -> "https://liba52.sourceforge.io/"
+)

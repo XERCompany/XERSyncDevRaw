@@ -1,0 +1,7 @@
+(
+"target" -> "libspatialaudio-dev"
+"deps" -> { "libspatialaudio0"; "libmysofa-dev" }
+"mode" -> "apt"
+"version" -> "0.3.0+git20180730+dfsg1-2build1"
+"url" -> "https://github.com/videolabs/libspatialaudio"
+)

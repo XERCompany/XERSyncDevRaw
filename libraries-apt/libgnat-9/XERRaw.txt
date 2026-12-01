@@ -1,0 +1,7 @@
+(
+"target" -> "libgnat-9"
+"deps" -> { "libc6"; "libgcc-s1" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

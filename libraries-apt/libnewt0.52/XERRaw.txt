@@ -1,0 +1,7 @@
+(
+"target" -> "libnewt0.52"
+"deps" -> { "libc6"; "libslang2" }
+"mode" -> "apt"
+"version" -> "0.52.21-5ubuntu2"
+"url" -> "https://pagure.io/newt"
+)

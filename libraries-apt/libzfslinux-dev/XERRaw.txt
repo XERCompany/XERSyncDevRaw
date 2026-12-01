@@ -1,0 +1,7 @@
+(
+"target" -> "libzfslinux-dev"
+"deps" -> { "libssl-dev"; "libnvpair3linux"; "libuutil3linux"; "libzfs4linux"; "libzfsbootenv1linux"; "libzpool5linux" }
+"mode" -> "apt"
+"version" -> "2.1.5-1ubuntu6~22.04.7"
+"url" -> "https://zfsonlinux.org/"
+)

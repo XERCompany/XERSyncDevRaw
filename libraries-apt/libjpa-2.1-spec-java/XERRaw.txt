@@ -1,0 +1,7 @@
+(
+"target" -> "libjpa-2.1-spec-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.0.v201304241213-1.1"
+"url" -> "http://www.eclipse.org/eclipselink"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-compare-perl"
+"deps" -> { "libclone-perl"; "libfile-find-rule-perl" }
+"mode" -> "apt"
+"version" -> "1.27-1"
+"url" -> "https://metacpan.org/release/Data-Compare"
+)

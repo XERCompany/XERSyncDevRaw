@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-decode-465"
+"deps" -> { "libnvidia-decode-470" }
+"mode" -> "apt"
+"version" -> "470.103.01-0ubuntu2"
+"url" -> "http://www.nvidia.com"
+)

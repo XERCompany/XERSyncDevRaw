@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-libconfig"
+"deps" -> { "mingw-w64-x86_64-cc-libs" }
+"mode" -> "pacman"
+"version" -> "1.8.3-1"
+"url" -> "https://github.com/hyperrealm/libconfig"
+)

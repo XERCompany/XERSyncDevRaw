@@ -1,0 +1,7 @@
+(
+"target" -> "libtelepathy-logger-qt-dev"
+"deps" -> { "libtelepathy-logger-qt5"; "libtelepathy-qt5-dev" }
+"mode" -> "apt"
+"version" -> "17.09.0-1"
+"url" -> "https://projects.kde.org/projects/extragear/network/telepathy/telepathy-logger-qt"
+)

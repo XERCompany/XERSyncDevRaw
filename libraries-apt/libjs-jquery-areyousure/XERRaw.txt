@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-areyousure"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.9.0-3"
+"url" -> "https://github.com/codedance/jquery.AreYouSure"
+)

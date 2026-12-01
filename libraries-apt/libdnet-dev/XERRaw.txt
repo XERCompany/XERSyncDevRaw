@@ -1,0 +1,6 @@
+(
+"target" -> "libdnet-dev"
+"deps" -> { "libdnet" }
+"mode" -> "apt"
+"version" -> "2.65build2"
+)

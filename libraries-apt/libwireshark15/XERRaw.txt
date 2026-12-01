@@ -1,0 +1,7 @@
+(
+"target" -> "libwireshark15"
+"deps" -> { "libbcg729-0"; "libbrotli1"; "libc-ares2"; "libc6"; "libgcrypt20"; "libglib2.0-0"; "libgnutls30"; "libk5crypto3"; "libkrb5-3"; "liblua5.2-0"; "liblz4-1"; "libnghttp2-14"; "libsbc1"; "libsmi2ldbl"; "libsnappy1v5"; "libspandsp2"; "libwiretap12"; "libwsutil13"; "libxml2"; "libzstd1"; "libwireshark-data" }
+"mode" -> "apt"
+"version" -> "3.6.2-2"
+"url" -> "https://www.wireshark.org/"
+)

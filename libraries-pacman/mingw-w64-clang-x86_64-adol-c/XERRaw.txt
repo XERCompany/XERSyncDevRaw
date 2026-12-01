@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-adol-c"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.7.2-8"
+"url" -> "https://github.com/coin-or/ADOL-C"
+)

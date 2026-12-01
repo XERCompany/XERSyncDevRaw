@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-cmake-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.10.0-2"
+"url" -> "https://ignitionrobotics.org/libs/cmake"
+)

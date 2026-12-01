@@ -1,0 +1,7 @@
+(
+"target" -> "libosmo-gsup-client0"
+"deps" -> { "libc6"; "libosmoabis9"; "libosmocore18"; "libtalloc2" }
+"mode" -> "apt"
+"version" -> "1.2.1+dfsg1-1build2"
+"url" -> "https://projects.osmocom.org/projects/osmo-hlr"
+)

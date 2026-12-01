@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-middleware-logerrors-perl"
+"deps" -> { "libplack-perl" }
+"mode" -> "apt"
+"version" -> "0.003-1"
+"url" -> "https://metacpan.org/pod/Plack::Middleware::LogErrors"
+)

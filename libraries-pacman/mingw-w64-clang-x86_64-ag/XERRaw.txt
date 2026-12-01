@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ag"
+"deps" -> { "mingw-w64-clang-x86_64-pcre"; "mingw-w64-clang-x86_64-xz"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "2.2.0-5"
+"url" -> "https://geoff.greer.fm/ag"
+)

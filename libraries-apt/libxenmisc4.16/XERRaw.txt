@@ -1,0 +1,7 @@
+(
+"target" -> "libxenmisc4.16"
+"deps" -> { "libc6"; "libext2fs2"; "liblzma5"; "libuuid1"; "libxencall1"; "libxendevicemodel1"; "libxenevtchn1"; "libxenforeignmemory1"; "libxengnttab1"; "libxenhypfs1"; "libxenstore4"; "libxentoollog1"; "libyajl2" }
+"mode" -> "apt"
+"version" -> "4.16.0-1~ubuntu2"
+"url" -> "https://xenproject.org/"
+)

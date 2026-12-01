@@ -1,0 +1,7 @@
+(
+"target" -> "libsfml-system2.5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.5.1+dfsg-2"
+"url" -> "https://www.sfml-dev.org/"
+)

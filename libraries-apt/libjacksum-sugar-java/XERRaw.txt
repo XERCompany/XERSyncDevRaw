@@ -1,0 +1,7 @@
+(
+"target" -> "libjacksum-sugar-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.7.0+ds-1"
+"url" -> "https://github.com/AriseUIC/JackSum"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libtowitoko2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.0.7-9build1"
+)

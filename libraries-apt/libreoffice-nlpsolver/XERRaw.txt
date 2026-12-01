@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-nlpsolver"
+"deps" -> { "liblibreoffice-java"; "libreoffice-calc"; "libreoffice-core"; "libreoffice-java-common" }
+"mode" -> "apt"
+"version" -> "0.9+LibO7.3.7-0ubuntu0.22.04.13"
+"url" -> "http://www.libreoffice.org"
+)

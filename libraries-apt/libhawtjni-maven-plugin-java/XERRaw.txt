@@ -1,0 +1,7 @@
+(
+"target" -> "libhawtjni-maven-plugin-java"
+"deps" -> { "libhawtjni-generator-java" }
+"mode" -> "apt"
+"version" -> "1.17-1"
+"url" -> "http://fusesource.com/forge/sites/hawtjni/"
+)

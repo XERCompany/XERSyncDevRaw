@@ -1,0 +1,7 @@
+(
+"target" -> "libquvi-0.9-0.9.4"
+"deps" -> { "libquvi-scripts-0.9"; "libc6"; "libcurl3-gnutls"; "libgcrypt20"; "libglib2.0-0"; "liblua5.2-0"; "libproxy1v5" }
+"mode" -> "apt"
+"version" -> "0.9.4-1"
+"url" -> "http://quvi.sourceforge.net"
+)

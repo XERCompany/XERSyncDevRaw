@@ -1,0 +1,7 @@
+(
+"target" -> "libimage-publisher-dev"
+"deps" -> { "libcamera-info-manager-dev"; "libcv-bridge-dev"; "libdynamic-reconfigure-config-init-mutex-dev"; "libimage-publisher0d"; "libimage-transport-dev"; "libnodelet-dev"; "libsensor-msgs-dev" }
+"mode" -> "apt"
+"version" -> "1.16.0-2"
+"url" -> "https://wiki.ros.org/image_pipeline"
+)

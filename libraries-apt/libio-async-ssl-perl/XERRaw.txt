@@ -1,0 +1,7 @@
+(
+"target" -> "libio-async-ssl-perl"
+"deps" -> { "libfuture-perl"; "libio-async-perl"; "libio-socket-ssl-perl" }
+"mode" -> "apt"
+"version" -> "0.22-3"
+"url" -> "https://metacpan.org/release/IO-Async-SSL"
+)

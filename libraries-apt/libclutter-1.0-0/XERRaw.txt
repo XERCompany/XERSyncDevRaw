@@ -1,0 +1,7 @@
+(
+"target" -> "libclutter-1.0-0"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo-gobject2"; "libcairo2"; "libcogl-pango20"; "libcogl-path20"; "libcogl20"; "libfontconfig1"; "libglib2.0-0"; "libgtk-3-0"; "libinput10"; "libjson-glib-1.0-0"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpangoft2-1.0-0"; "libudev1"; "libwayland-client0"; "libwayland-cursor0"; "libwayland-server0"; "libx11-6"; "libxcomposite1"; "libxdamage1"; "libxi6"; "libxkbcommon0" }
+"mode" -> "apt"
+"version" -> "1.26.4+dfsg-4build1"
+"url" -> "https://blogs.gnome.org/clutter/"
+)

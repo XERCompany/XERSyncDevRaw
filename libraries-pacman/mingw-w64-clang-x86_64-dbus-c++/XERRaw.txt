@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-dbus-c++"
+"deps" -> { "mingw-w64-clang-x86_64-dbus"; "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "0.9.0-5"
+"url" -> "https://dbus-cplusplus.sourceforge.io/"
+)

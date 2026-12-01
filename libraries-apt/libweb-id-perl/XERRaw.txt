@@ -1,0 +1,7 @@
+(
+"target" -> "libweb-id-perl"
+"deps" -> { "libcrypt-x509-perl"; "libdatetime-perl"; "libexporter-tiny-perl"; "libfile-sharedir-perl"; "liblist-moreutils-perl"; "libmatch-simple-perl"; "libmoose-perl"; "libnamespace-sweep-perl"; "libpath-tiny-perl"; "libplack-perl"; "librdf-query-perl"; "librdf-trine-perl"; "libtypes-datetime-perl"; "libtypes-uri-perl"; "libtype-tiny-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "1.927-3"
+"url" -> "https://metacpan.org/release/Web-ID"
+)

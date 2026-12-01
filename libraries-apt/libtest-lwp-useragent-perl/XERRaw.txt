@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-lwp-useragent-perl"
+"deps" -> { "libhttp-date-perl"; "libhttp-message-perl"; "libnamespace-clean-perl"; "libsafe-isa-perl"; "libtry-tiny-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.036-1"
+"url" -> "https://metacpan.org/release/Test-LWP-UserAgent"
+)

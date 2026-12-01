@@ -1,0 +1,7 @@
+(
+"target" -> "librose-datetime-perl"
+"deps" -> { "librose-object-perl"; "libdatetime-perl" }
+"mode" -> "apt"
+"version" -> "0.540-1.1"
+"url" -> "https://metacpan.org/release/Rose-DateTime/"
+)

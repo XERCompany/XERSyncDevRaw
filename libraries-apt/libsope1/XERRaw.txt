@@ -1,0 +1,7 @@
+(
+"target" -> "libsope1"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnustep-base1.28"; "libldap-2.5-0"; "libmysqlclient21"; "libobjc4"; "libpq5"; "libssl3"; "libxml2" }
+"mode" -> "apt"
+"version" -> "5.5.1-1"
+"url" -> "https://sogo.nu/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-ltk-core-refactoring-java"
+"deps" -> { "libeclipse-core-commands-java"; "libeclipse-core-expressions-java"; "libeclipse-core-filebuffers-java"; "libeclipse-core-filesystem-java"; "libeclipse-core-jobs-java"; "libeclipse-core-resources-java"; "libeclipse-core-runtime-java"; "libeclipse-text-java"; "libequinox-common-java"; "libequinox-preferences-java"; "libequinox-registry-java"; "libicu4j-java" }
+"mode" -> "apt"
+"version" -> "3.12.0+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/jdt/ui/"
+)

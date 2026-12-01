@@ -1,0 +1,7 @@
+(
+"target" -> "libcmdliner-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.4-2build3"
+"url" -> "http://erratique.ch/software/cmdliner"
+)

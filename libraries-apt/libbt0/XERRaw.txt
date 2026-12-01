@@ -1,0 +1,7 @@
+(
+"target" -> "libbt0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libx11-6"; "libxext6"; "libxft2" }
+"mode" -> "apt"
+"version" -> "0.70.1-38"
+"url" -> "https://sourceforge.net/projects/blackboxwm/"
+)

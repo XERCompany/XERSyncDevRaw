@@ -1,0 +1,7 @@
+(
+"target" -> "libmkl-core"
+"deps" -> { "libc6"; "libmkl-def"; "libmkl-vml-def"; "libmkl-locale" }
+"mode" -> "apt"
+"version" -> "2020.4.304-2ubuntu3"
+"url" -> "https://software.intel.com/en-us/mkl"
+)

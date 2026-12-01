@@ -1,0 +1,7 @@
+(
+"target" -> "librestinio-dev"
+"deps" -> { "libfmt-dev"; "libhttp-parser-dev" }
+"mode" -> "apt"
+"version" -> "0.6.13-1"
+"url" -> "https://github.com/Stiffstream/restinio"
+)

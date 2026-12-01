@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-wasi-libc"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1~0+659+2e6fb9d8-3"
+"url" -> "https://github.com/WebAssembly/wasi-libc"
+)

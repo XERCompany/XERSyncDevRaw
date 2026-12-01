@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-headers"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "14.0.0.r757.g7dceb7d77-1"
+"url" -> "https://www.mingw-w64.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgdsii0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.2+ds.1-1build1"
+"url" -> "https://github.com/HomerReid/libGDSII"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libarmadillo-dev"
+"deps" -> { "libarmadillo10"; "libarpack2-dev"; "libhdf5-dev"; "libsuperlu-dev" }
+"mode" -> "apt"
+"version" -> "1:10.8.2+dfsg-1"
+"url" -> "http://arma.sourceforge.net/"
+)

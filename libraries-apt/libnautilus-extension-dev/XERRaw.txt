@@ -1,0 +1,7 @@
+(
+"target" -> "libnautilus-extension-dev"
+"deps" -> { "libglib2.0-dev"; "libgtk-3-dev"; "libnautilus-extension1a" }
+"mode" -> "apt"
+"version" -> "1:42.6-0ubuntu2"
+"url" -> "https://wiki.gnome.org/action/show/Apps/Nautilus"
+)

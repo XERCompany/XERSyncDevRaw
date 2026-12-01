@@ -1,0 +1,7 @@
+(
+"target" -> "libmango-perl"
+"deps" -> { "libmojolicious-perl" }
+"mode" -> "apt"
+"version" -> "1.30-2"
+"url" -> "https://metacpan.org/release/Mango"
+)

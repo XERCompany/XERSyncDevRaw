@@ -1,0 +1,7 @@
+(
+"target" -> "libexpected-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0~dfsg-2"
+"url" -> "https://tl.tartanllama.xyz/"
+)

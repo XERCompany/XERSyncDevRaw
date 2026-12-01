@@ -1,0 +1,7 @@
+(
+"target" -> "libxaw3dxft6"
+"deps" -> { "libc6"; "libx11-6"; "libxext6"; "libxft2"; "libxmu6"; "libxt6" }
+"mode" -> "apt"
+"version" -> "2.9.1.4-4"
+"url" -> "https://sourceforge.net/projects/sf-xpaint/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libipc-run-perl"
+"deps" -> { "libio-pty-perl" }
+"mode" -> "apt"
+"version" -> "20200505.0-1"
+"url" -> "https://metacpan.org/release/IPC-Run"
+)

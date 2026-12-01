@@ -1,0 +1,6 @@
+(
+"target" -> "libunibreak-dev"
+"deps" -> { "libunibreak1" }
+"mode" -> "apt"
+"version" -> "1.1-2.1"
+)

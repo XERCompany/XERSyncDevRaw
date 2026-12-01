@@ -1,0 +1,7 @@
+(
+"target" -> "libcalendar-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.04-3build3"
+"url" -> "http://calendar.forge.ocamlcore.org/"
+)

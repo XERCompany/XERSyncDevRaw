@@ -1,0 +1,7 @@
+(
+"target" -> "libsendmail-milter-perl"
+"deps" -> { "libc6"; "libmilter1.0.1" }
+"mode" -> "apt"
+"version" -> "0.18-8build7"
+"url" -> "http://search.cpan.org/dist/Sendmail-Milter/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgrib2c-dev"
+"deps" -> { "libgrib2c0d" }
+"mode" -> "apt"
+"version" -> "1.6.3-1"
+"url" -> "https://www.nco.ncep.noaa.gov/pmb/codes/GRIB2/"
+)

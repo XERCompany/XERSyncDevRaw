@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-tcp-perl"
+"deps" -> { "libio-socket-ip-perl"; "libtest-sharedfork-perl" }
+"mode" -> "apt"
+"version" -> "2.22-2"
+"url" -> "https://metacpan.org/release/Test-TCP"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblapack-dev"
+"deps" -> { "liblapack3"; "libblas-dev" }
+"mode" -> "apt"
+"version" -> "3.10.0-2ubuntu1"
+"url" -> "https://www.netlib.org/lapack/"
+)

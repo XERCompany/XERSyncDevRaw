@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-hsini-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.5.1.2-6build2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cereal-vector-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.0.1-4build2"
+"url" -> "https://github.com/acfoltzer/cereal-vector"
+)

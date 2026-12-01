@@ -1,0 +1,6 @@
+(
+"target" -> "librust-clang-sys-dev"
+"deps" -> { "libclang-dev" }
+"mode" -> "apt"
+"version" -> "1.3.0-1"
+)

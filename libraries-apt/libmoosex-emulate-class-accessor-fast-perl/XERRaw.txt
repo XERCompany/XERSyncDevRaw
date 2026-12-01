@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-emulate-class-accessor-fast-perl"
+"deps" -> { "libmoose-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "0.009032-1.1"
+"url" -> "https://metacpan.org/release/MooseX-Emulate-Class-Accessor-Fast"
+)

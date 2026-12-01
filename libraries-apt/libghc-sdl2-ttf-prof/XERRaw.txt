@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-sdl2-ttf-prof"
+"deps" -> { "libghc-sdl2-ttf-dev" }
+"mode" -> "apt"
+"version" -> "2.1.1-1build3"
+"url" -> "https://hackage.haskell.org/package/sdl2-ttf"
+)

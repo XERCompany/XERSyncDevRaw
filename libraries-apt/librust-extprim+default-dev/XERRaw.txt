@@ -1,0 +1,6 @@
+(
+"target" -> "librust-extprim+default-dev"
+"deps" -> { "librust-extprim-dev"; "librust-extprim+rand-dev"; "librust-extprim+serde-dev" }
+"mode" -> "apt"
+"version" -> "1.7.1-1"
+)

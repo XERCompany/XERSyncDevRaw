@@ -1,0 +1,7 @@
+(
+"target" -> "libucimf0"
+"deps" -> { "libc6"; "libfontconfig1"; "libfreetype6"; "libgcc-s1"; "libltdl7"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.3.8-10build1"
+"url" -> "https://github.com/matlinuxer2/ucimf/tree/master/libucimf"
+)

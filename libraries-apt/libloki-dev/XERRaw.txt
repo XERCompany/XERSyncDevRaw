@@ -1,0 +1,7 @@
+(
+"target" -> "libloki-dev"
+"deps" -> { "libloki0.1.7" }
+"mode" -> "apt"
+"version" -> "0.1.7-5ubuntu1"
+"url" -> "https://loki-lib.sourceforge.net/"
+)

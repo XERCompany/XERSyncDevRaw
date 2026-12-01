@@ -1,0 +1,7 @@
+(
+"target" -> "libdislocker0-dev"
+"deps" -> { "libdislocker0.7" }
+"mode" -> "apt"
+"version" -> "0.7.3-2ubuntu2"
+"url" -> "https://github.com/Aorimn/dislocker"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-ctor-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.12-1"
+)

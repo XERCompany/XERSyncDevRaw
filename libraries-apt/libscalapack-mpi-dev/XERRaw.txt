@@ -1,0 +1,7 @@
+(
+"target" -> "libscalapack-mpi-dev"
+"deps" -> { "libscalapack-openmpi-dev" }
+"mode" -> "apt"
+"version" -> "2.1.0-4"
+"url" -> "http://www.netlib.org/scalapack/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-greeking-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.15-1"
+"url" -> "https://metacpan.org/release/Text-Greeking"
+)

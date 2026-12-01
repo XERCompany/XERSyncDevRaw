@@ -1,0 +1,7 @@
+(
+"target" -> "libwbxml2-dev"
+"deps" -> { "libexpat1-dev"; "libpopt-dev"; "libwbxml2-1" }
+"mode" -> "apt"
+"version" -> "0.11.7+dfsg-1"
+"url" -> "https://github.com/libwbxml/libwbxml"
+)

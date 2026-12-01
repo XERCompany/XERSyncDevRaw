@@ -1,0 +1,7 @@
+(
+"target" -> "libcliquer-dev"
+"deps" -> { "libcliquer1" }
+"mode" -> "apt"
+"version" -> "1.21-3"
+"url" -> "http://www.tkk.fi/~pat/cliquer.html"
+)

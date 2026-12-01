@@ -1,0 +1,7 @@
+(
+"target" -> "libmqtt-client-java"
+"deps" -> { "libhawtbuf-java"; "libhawtdispatch-java" }
+"mode" -> "apt"
+"version" -> "1.16-1"
+"url" -> "http://mqtt-client.fusesource.org"
+)

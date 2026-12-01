@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-differences-perl"
+"deps" -> { "libcapture-tiny-perl"; "libtest-simple-perl"; "libtext-diff-perl" }
+"mode" -> "apt"
+"version" -> "0.69-1"
+"url" -> "https://metacpan.org/release/Test-Differences"
+)

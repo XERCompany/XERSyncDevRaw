@@ -1,0 +1,6 @@
+(
+"target" -> "libdeps-renderer-dot-perl"
+"deps" -> { "libdeps-perl" }
+"mode" -> "apt"
+"version" -> "0.13-4.1"
+)

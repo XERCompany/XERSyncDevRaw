@@ -1,0 +1,7 @@
+(
+"target" -> "libgif7"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "5.1.9-2ubuntu0.3"
+"url" -> "http://giflib.sourceforge.net/"
+)

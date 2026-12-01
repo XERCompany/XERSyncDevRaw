@@ -1,0 +1,7 @@
+(
+"target" -> "libtiled1"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libstdc++6"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "1.8.0-1"
+"url" -> "http://www.mapeditor.org/"
+)

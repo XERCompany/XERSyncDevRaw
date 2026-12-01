@@ -1,0 +1,7 @@
+(
+"target" -> "libhdcpsdk-dev"
+"deps" -> { "libhdcpsdk0" }
+"mode" -> "apt"
+"version" -> "20.3.0-1build1"
+"url" -> "https://github.com/intel/hdcp"
+)

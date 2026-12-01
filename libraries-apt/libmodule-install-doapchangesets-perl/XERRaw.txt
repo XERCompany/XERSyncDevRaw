@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-install-doapchangesets-perl"
+"deps" -> { "libfile-slurp-perl"; "libwww-perl"; "libmodule-install-perl"; "libperl-version-perl"; "librdf-query-perl"; "librdf-trine-perl"; "liburi-perl"; "liblist-moreutils-perl" }
+"mode" -> "apt"
+"version" -> "0.206-1.1"
+"url" -> "https://metacpan.org/release/Module-Install-DOAPChangeSets"
+)

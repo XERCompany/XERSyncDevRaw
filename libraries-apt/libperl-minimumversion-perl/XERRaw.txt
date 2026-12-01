@@ -1,0 +1,7 @@
+(
+"target" -> "libperl-minimumversion-perl"
+"deps" -> { "libfile-find-rule-perl"; "libfile-find-rule-perl-perl"; "libparams-util-perl"; "libppi-perl"; "libppix-regexp-perl"; "libppix-utils-perl" }
+"mode" -> "apt"
+"version" -> "1.40-1"
+"url" -> "https://metacpan.org/release/Perl-MinimumVersion"
+)

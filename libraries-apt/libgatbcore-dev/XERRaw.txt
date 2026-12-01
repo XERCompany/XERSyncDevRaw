@@ -1,0 +1,7 @@
+(
+"target" -> "libgatbcore-dev"
+"deps" -> { "libgatbcore3" }
+"mode" -> "apt"
+"version" -> "1.4.2+dfsg-8"
+"url" -> "https://github.com/GATB/gatb-core"
+)

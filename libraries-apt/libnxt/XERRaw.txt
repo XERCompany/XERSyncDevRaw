@@ -1,0 +1,7 @@
+(
+"target" -> "libnxt"
+"deps" -> { "libc6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.4.2-1"
+"url" -> "https://git.ni.fr.eu.org/libnxt.git/about/"
+)

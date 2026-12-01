@@ -1,0 +1,7 @@
+(
+"target" -> "libpst4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.6.76-1"
+"url" -> "https://www.five-ten-sg.com/libpst/"
+)

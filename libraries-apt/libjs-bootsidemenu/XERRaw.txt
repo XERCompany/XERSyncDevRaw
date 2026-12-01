@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-bootsidemenu"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-2"
+"url" -> "https://andrealombardo.github.io/BootSideMenu/"
+)

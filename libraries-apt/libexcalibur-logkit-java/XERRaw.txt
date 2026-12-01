@@ -1,0 +1,7 @@
+(
+"target" -> "libexcalibur-logkit-java"
+"deps" -> { "libgeronimo-jms-1.1-spec-java"; "liblog4j1.2-java"; "libmail-java" }
+"mode" -> "apt"
+"version" -> "2.0-12"
+"url" -> "http://excalibur.apache.org"
+)

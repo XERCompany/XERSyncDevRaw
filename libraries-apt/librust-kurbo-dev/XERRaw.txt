@@ -1,0 +1,6 @@
+(
+"target" -> "librust-kurbo-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.1-4"
+)

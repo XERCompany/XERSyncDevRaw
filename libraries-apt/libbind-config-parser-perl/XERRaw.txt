@@ -1,0 +1,7 @@
+(
+"target" -> "libbind-config-parser-perl"
+"deps" -> { "libparse-recdescent-perl" }
+"mode" -> "apt"
+"version" -> "0.01-1.1"
+"url" -> "http://search.cpan.org/dist/BIND-Config-Parser/"
+)

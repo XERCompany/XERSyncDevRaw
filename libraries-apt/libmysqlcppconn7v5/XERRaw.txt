@@ -1,0 +1,7 @@
+(
+"target" -> "libmysqlcppconn7v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libmysqlclient21"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.1.12-4ubuntu2"
+"url" -> "https://dev.mysql.com/doc/relnotes/connector-cpp/en/news-1-1.html"
+)

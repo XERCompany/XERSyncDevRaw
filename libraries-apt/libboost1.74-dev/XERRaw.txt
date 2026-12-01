@@ -1,0 +1,7 @@
+(
+"target" -> "libboost1.74-dev"
+"deps" -> { "libstdc++-11-dev" }
+"mode" -> "apt"
+"version" -> "1.74.0-14ubuntu3"
+"url" -> "https://www.boost.org/"
+)

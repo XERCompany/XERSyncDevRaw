@@ -1,0 +1,6 @@
+(
+"target" -> "libmad0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.15.1b-10ubuntu1"
+)

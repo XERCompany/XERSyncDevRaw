@@ -1,0 +1,7 @@
+(
+"target" -> "librust-proptest+default-code-coverage-dev"
+"deps" -> { "librust-proptest-dev"; "librust-proptest+std-dev"; "librust-proptest+fork-dev"; "librust-proptest+timeout-dev"; "librust-proptest+bit-set-dev" }
+"mode" -> "apt"
+"version" -> "0.9.6-2"
+"url" -> "https://altsysrq.github.io/proptest-book/proptest/index.html"
+)

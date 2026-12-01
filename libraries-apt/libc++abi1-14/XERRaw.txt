@@ -1,0 +1,7 @@
+(
+"target" -> "libc++abi1-14"
+"deps" -> { "libc6"; "libgcc-s1"; "libunwind-14" }
+"mode" -> "apt"
+"version" -> "1:14.0.0-1ubuntu1"
+"url" -> "https://www.llvm.org/"
+)

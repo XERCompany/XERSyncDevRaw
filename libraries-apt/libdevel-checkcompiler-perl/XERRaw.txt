@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-checkcompiler-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.07-1"
+"url" -> "https://metacpan.org/release/Devel-CheckCompiler"
+)

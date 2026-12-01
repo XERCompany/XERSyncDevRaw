@@ -1,0 +1,7 @@
+(
+"target" -> "libgecode49"
+"deps" -> { "libc6"; "libgcc-s1"; "libmpfr6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.2.0-5"
+"url" -> "http://www.gecode.org/"
+)

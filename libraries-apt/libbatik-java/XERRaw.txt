@@ -1,0 +1,7 @@
+(
+"target" -> "libbatik-java"
+"deps" -> { "libjaxp1.3-java"; "libxalan2-java"; "libxml-commons-external-java"; "libxmlgraphics-commons-java" }
+"mode" -> "apt"
+"version" -> "1.14-1"
+"url" -> "https://xmlgraphics.apache.org/batik/"
+)

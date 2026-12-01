@@ -1,0 +1,7 @@
+(
+"target" -> "libncap-dev"
+"deps" -> { "libncap44" }
+"mode" -> "apt"
+"version" -> "1.9.2-7"
+"url" -> "https://www.dns-oarc.net/tools/ncap"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpstoedit0c2a"
+"deps" -> { "libc6"; "libemf1"; "libgcc-s1"; "libmagick++-6.q16-8"; "libplot2c2"; "libstdc++6"; "libzip4" }
+"mode" -> "apt"
+"version" -> "3.78-1"
+"url" -> "http://www.pstoedit.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-types-laxnum-perl"
+"deps" -> { "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.04-1.1"
+"url" -> "https://metacpan.org/release/MooseX-Types-LaxNum"
+)

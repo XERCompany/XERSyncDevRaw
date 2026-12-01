@@ -1,0 +1,7 @@
+(
+"target" -> "libstfl-ruby1.8"
+"deps" -> { "libstfl-ruby" }
+"mode" -> "apt"
+"version" -> "0.22-3build1"
+"url" -> "http://www.clifford.at/stfl/"
+)

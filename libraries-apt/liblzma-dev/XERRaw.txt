@@ -1,0 +1,7 @@
+(
+"target" -> "liblzma-dev"
+"deps" -> { "liblzma5" }
+"mode" -> "apt"
+"version" -> "5.2.5-2ubuntu1.2"
+"url" -> "https://tukaani.org/xz/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdrumstick-rt-backends"
+"deps" -> { "libc6"; "libdrumstick-alsa2"; "libdrumstick-rt2"; "libfluidsynth3"; "libgcc-s1"; "libpulse0"; "libqt5core5a"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.5.1-1"
+"url" -> "http://drumstick.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhash-storediterator-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.008-2build4"
+"url" -> "https://metacpan.org/release/Hash-StoredIterator"
+)

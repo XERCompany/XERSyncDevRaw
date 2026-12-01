@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-test-framework-quickcheck2-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.3.0.5-3build6"
+"url" -> "https://haskell.github.io/test-framework/"
+)

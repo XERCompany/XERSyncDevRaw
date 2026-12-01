@@ -1,0 +1,7 @@
+(
+"target" -> "libthread-tie-perl"
+"deps" -> { "libload-perl"; "libthread-serialize-perl" }
+"mode" -> "apt"
+"version" -> "0.15-1"
+"url" -> "https://metacpan.org/release/Thread-Tie"
+)

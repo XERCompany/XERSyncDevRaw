@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-handler-composer-perl"
+"deps" -> { "libxml-um-perl" }
+"mode" -> "apt"
+"version" -> "0.01-9"
+"url" -> "https://metacpan.org/release/XML-Handler-Composer"
+)

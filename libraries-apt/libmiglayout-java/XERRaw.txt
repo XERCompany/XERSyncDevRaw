@@ -1,0 +1,7 @@
+(
+"target" -> "libmiglayout-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.1-3"
+"url" -> "http://www.miglayout.com"
+)

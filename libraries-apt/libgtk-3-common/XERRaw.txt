@@ -1,0 +1,7 @@
+(
+"target" -> "libgtk-3-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.24.33-1ubuntu2.2"
+"url" -> "https://www.gtk.org/"
+)

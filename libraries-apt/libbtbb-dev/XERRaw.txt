@@ -1,0 +1,7 @@
+(
+"target" -> "libbtbb-dev"
+"deps" -> { "libbtbb1"; "libpcap-dev" }
+"mode" -> "apt"
+"version" -> "2018.12.R1-1"
+"url" -> "http://libbtbb.sourceforge.net/"
+)

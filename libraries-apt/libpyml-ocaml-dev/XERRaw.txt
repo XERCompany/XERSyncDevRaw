@@ -1,0 +1,7 @@
+(
+"target" -> "libpyml-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20211015-1ubuntu2"
+"url" -> "https://github.com/thierry-martinez/pyml"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmstoolkit-dev"
+"deps" -> { "libmstoolkit82"; "libsqlite3-dev"; "libexpat1-dev" }
+"mode" -> "apt"
+"version" -> "82-7"
+"url" -> "https://github.com/mhoopmann/mstoolkit"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsub-override-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.09-2"
+"url" -> "https://metacpan.org/release/Sub-Override"
+)

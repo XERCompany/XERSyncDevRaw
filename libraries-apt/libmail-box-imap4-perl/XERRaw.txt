@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-box-imap4-perl"
+"deps" -> { "libdigest-hmac-perl"; "libmail-box-perl"; "libmail-imapclient-perl"; "libtimedate-perl" }
+"mode" -> "apt"
+"version" -> "3.007-1"
+"url" -> "https://metacpan.org/release/Mail-Box-IMAP4"
+)

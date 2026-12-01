@@ -1,0 +1,7 @@
+(
+"target" -> "libmm-ocaml"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.7.3-1build1"
+"url" -> "https://github.com/savonet/ocaml-mm"
+)

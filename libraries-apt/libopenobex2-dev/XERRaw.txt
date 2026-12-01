@@ -1,0 +1,7 @@
+(
+"target" -> "libopenobex2-dev"
+"deps" -> { "libopenobex2"; "libbluetooth-dev"; "libusb-1.0-0-dev" }
+"mode" -> "apt"
+"version" -> "1.7.2-2.1"
+"url" -> "http://sourceforge.net/projects/openobex/"
+)

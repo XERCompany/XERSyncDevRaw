@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-directory-tree-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.12.1-6build2"
+"url" -> "http://brandon.si/code/directory-tree-module-released/"
+)

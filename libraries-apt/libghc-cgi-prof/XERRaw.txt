@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cgi-prof"
+"deps" -> { "libghc-cgi-dev" }
+"mode" -> "apt"
+"version" -> "3001.5.0.0-1build2"
+"url" -> "https://github.com/cheecheeo/haskell-cgi"
+)

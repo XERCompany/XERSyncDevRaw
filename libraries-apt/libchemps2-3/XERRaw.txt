@@ -1,0 +1,7 @@
+(
+"target" -> "libchemps2-3"
+"deps" -> { "libblas3"; "libc6"; "libgcc-s1"; "libgomp1"; "libhdf5-103-1"; "liblapack3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.8.11-1build1"
+"url" -> "http://sebwouters.github.io/CheMPS2/index.html"
+)

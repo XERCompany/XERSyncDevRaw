@@ -1,0 +1,7 @@
+(
+"target" -> "libskk-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.5-2"
+"url" -> "https://github.com/ueno/libskk"
+)

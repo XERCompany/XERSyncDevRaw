@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-afs-session"
+"deps" -> { "libpam-runtime"; "libpam0g"; "libc6"; "libkrb5-3" }
+"mode" -> "apt"
+"version" -> "2.6-3"
+"url" -> "https://www.eyrie.org/~eagle/software/pam-afs-session/"
+)

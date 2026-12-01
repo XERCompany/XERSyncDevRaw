@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-www-selenium-perl"
+"deps" -> { "libnamespace-clean-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.36-2"
+"url" -> "https://metacpan.org/release/Test-WWW-Selenium"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtenjin-perl"
+"deps" -> { "libhtml-parser-perl" }
+"mode" -> "apt"
+"version" -> "1.000001-1"
+"url" -> "https://metacpan.org/release/Tenjin"
+)

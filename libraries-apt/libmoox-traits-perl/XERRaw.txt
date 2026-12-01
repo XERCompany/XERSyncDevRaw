@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-traits-perl"
+"deps" -> { "libexporter-tiny-perl"; "libmodule-runtime-perl"; "librole-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.005-2"
+"url" -> "https://metacpan.org/release/MooX-Traits"
+)

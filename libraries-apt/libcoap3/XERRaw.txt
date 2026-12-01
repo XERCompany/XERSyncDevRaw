@@ -1,0 +1,7 @@
+(
+"target" -> "libcoap3"
+"deps" -> { "libc6"; "libgnutls30"; "libssl3" }
+"mode" -> "apt"
+"version" -> "4.3.0-2build1"
+"url" -> "https://libcoap.net/"
+)

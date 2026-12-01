@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-uuid-types-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.0.3-14build2"
+"url" -> "https://github.com/aslatter/uuid"
+)

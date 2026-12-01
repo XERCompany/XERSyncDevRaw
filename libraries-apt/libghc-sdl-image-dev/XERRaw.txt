@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-sdl-image-dev"
+"deps" -> { "libsdl-gfx1.2-dev"; "libsdl-image1.2-dev"; "libsdl1.2-dev"; "libc6"; "libgmp10"; "libsdl-image1.2"; "libsdl1.2debian" }
+"mode" -> "apt"
+"version" -> "0.6.2.0-2build2"
+"url" -> "https://hackage.haskell.org/package/SDL-image"
+)

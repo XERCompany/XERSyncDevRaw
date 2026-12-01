@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-decode-390"
+"deps" -> { "libnvidia-compute-390"; "libc6"; "libx11-6"; "libxext6" }
+"mode" -> "apt"
+"version" -> "390.147-0ubuntu1"
+"url" -> "http://www.nvidia.com"
+)

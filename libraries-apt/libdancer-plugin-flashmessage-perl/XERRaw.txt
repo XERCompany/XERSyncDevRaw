@@ -1,0 +1,7 @@
+(
+"target" -> "libdancer-plugin-flashmessage-perl"
+"deps" -> { "libdancer-perl" }
+"mode" -> "apt"
+"version" -> "0.314-2.1"
+"url" -> "https://metacpan.org/release/Dancer-Plugin-FlashMessage"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-setenv-perl"
+"deps" -> { "libcatalyst-perl" }
+"mode" -> "apt"
+"version" -> "0.03-3.1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Setenv"
+)

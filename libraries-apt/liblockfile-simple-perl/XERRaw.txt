@@ -1,0 +1,7 @@
+(
+"target" -> "liblockfile-simple-perl"
+"deps" -> { "liblog-agent-perl" }
+"mode" -> "apt"
+"version" -> "0.208-1.1"
+"url" -> "http://search.cpan.org/dist/LockFile-Simple/"
+)

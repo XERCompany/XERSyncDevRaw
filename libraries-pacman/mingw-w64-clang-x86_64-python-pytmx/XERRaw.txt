@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pytmx"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "3.32-4"
+"url" -> "https://github.com/bitcraft/pytmx"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcompress-snappy-perl"
+"deps" -> { "libc6"; "libsnappy1v5" }
+"mode" -> "apt"
+"version" -> "0.24+ds-2build3"
+"url" -> "https://metacpan.org/release/Compress-Snappy"
+)

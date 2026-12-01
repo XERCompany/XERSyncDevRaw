@@ -1,0 +1,7 @@
+(
+"target" -> "librust-enum-primitive-derive-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.2-2"
+"url" -> "https://gitlab.com/cardoe/enum-primitive-derive"
+)

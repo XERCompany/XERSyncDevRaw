@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-genvalidity-containers-prof"
+"deps" -> { "libghc-genvalidity-containers-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0.2-2build3"
+"url" -> "https://github.com/NorfairKing/validity#readme"
+)

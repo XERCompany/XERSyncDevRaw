@@ -1,0 +1,7 @@
+(
+"target" -> "libfinance-quote-perl"
+"deps" -> { "libcgi-pm-perl"; "libdatetime-format-strptime-perl"; "libdatetime-perl"; "libencode-perl"; "libhtml-parser-perl"; "libhtml-tableextract-perl"; "libhtml-tokeparser-simple-perl"; "libhtml-tree-perl"; "libhtml-treebuilder-xpath-perl"; "libhttp-cookies-perl"; "libhttp-message-perl"; "libio-compress-perl"; "libjson-parse-perl"; "libjson-perl"; "liblwp-protocol-https-perl"; "libscalar-list-utils-perl"; "libspreadsheet-xlsx-perl"; "libtext-template-perl"; "libtext-trim-perl"; "libtry-tiny-perl"; "liburi-perl"; "libweb-scraper-perl"; "libwww-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "1.51-1"
+"url" -> "http://finance-quote.sourceforge.net/"
+)

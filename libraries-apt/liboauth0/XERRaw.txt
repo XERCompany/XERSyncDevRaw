@@ -1,0 +1,7 @@
+(
+"target" -> "liboauth0"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libnss3" }
+"mode" -> "apt"
+"version" -> "1.0.3-5"
+"url" -> "http://liboauth.sourceforge.net/"
+)

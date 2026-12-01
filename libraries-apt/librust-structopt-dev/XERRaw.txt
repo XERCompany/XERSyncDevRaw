@@ -1,0 +1,6 @@
+(
+"target" -> "librust-structopt-dev"
+"deps" -> { "librust-clap-2-dev" }
+"mode" -> "apt"
+"version" -> "0.3.20-1"
+)

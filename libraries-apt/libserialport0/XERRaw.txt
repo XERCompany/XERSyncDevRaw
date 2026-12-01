@@ -1,0 +1,7 @@
+(
+"target" -> "libserialport0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.1.1-4"
+"url" -> "http://sigrok.org/wiki/Libserialport"
+)

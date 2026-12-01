@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-l10n-za"
+"deps" -> { "libreoffice-l10n-af"; "libreoffice-l10n-en-za"; "libreoffice-l10n-nr"; "libreoffice-l10n-nso"; "libreoffice-l10n-ss"; "libreoffice-l10n-st"; "libreoffice-l10n-tn"; "libreoffice-l10n-ts"; "libreoffice-l10n-ve"; "libreoffice-l10n-xh"; "libreoffice-l10n-zu" }
+"mode" -> "apt"
+"version" -> "1:7.3.7-0ubuntu0.22.04.13"
+"url" -> "http://www.libreoffice.org"
+)

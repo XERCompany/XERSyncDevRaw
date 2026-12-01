@@ -1,0 +1,7 @@
+(
+"target" -> "libmbim-glib-dev"
+"deps" -> { "libmbim-glib4"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "1.28.0-1~ubuntu20.04.2"
+"url" -> "https://www.freedesktop.org/wiki/Software/libmbim/"
+)

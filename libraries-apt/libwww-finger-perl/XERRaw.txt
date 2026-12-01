@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-finger-perl"
+"deps" -> { "libcommon-sense-perl"; "libhttp-link-parser-perl"; "libhttp-lrdd-perl"; "libjson-perl"; "libmodule-pluggable-perl"; "libnamespace-clean-perl"; "librdf-query-client-perl"; "librdf-query-perl"; "librdf-trine-perl"; "librole-commons-perl"; "liburi-perl"; "libwww-perl"; "libxrd-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.105-2"
+"url" -> "https://metacpan.org/release/WWW-Finger"
+)

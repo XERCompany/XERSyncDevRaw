@@ -1,0 +1,7 @@
+(
+"target" -> "libcoq-mathcomp-ssreflect"
+"deps" -> { "libcoq-core-ocaml" }
+"mode" -> "apt"
+"version" -> "1.14.0-7"
+"url" -> "https://math-comp.github.io/math-comp/"
+)

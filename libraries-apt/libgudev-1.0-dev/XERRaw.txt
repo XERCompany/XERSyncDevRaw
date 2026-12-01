@@ -1,0 +1,7 @@
+(
+"target" -> "libgudev-1.0-dev"
+"deps" -> { "libgudev-1.0-0"; "libglib2.0-dev"; "libudev-dev" }
+"mode" -> "apt"
+"version" -> "1:237-2build1"
+"url" -> "https://wiki.gnome.org/Projects/libgudev"
+)

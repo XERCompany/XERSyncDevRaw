@@ -1,0 +1,7 @@
+(
+"target" -> "libmoonshot1"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "1.1.0+libsecret~2build1"
+"url" -> "http://www.project-moonshot.org/"
+)

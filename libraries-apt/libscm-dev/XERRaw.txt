@@ -1,0 +1,7 @@
+(
+"target" -> "libscm-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5f3-1"
+"url" -> "https://people.csail.mit.edu/jaffer/SCM.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libaprutil1-ldap"
+"deps" -> { "libaprutil1"; "libc6"; "libldap-2.5-0" }
+"mode" -> "apt"
+"version" -> "1.6.1-5ubuntu4.22.04.3"
+"url" -> "http://apr.apache.org/"
+)

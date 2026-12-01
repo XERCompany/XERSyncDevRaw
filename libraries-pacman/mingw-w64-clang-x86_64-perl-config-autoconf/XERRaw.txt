@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-config-autoconf"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-capture-tiny"; "mingw-w64-clang-x86_64-perl-file-slurper" }
+"mode" -> "pacman"
+"version" -> "0.320-2"
+"url" -> "https://metacpan.org/dist/Config-AutoConf"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-multistate-prof"
+"deps" -> { "libghc-multistate-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0.3-1build1"
+"url" -> "https://github.com/lspitzner/multistate"
+)

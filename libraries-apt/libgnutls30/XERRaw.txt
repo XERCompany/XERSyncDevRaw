@@ -1,0 +1,7 @@
+(
+"target" -> "libgnutls30"
+"deps" -> { "libc6"; "libgmp10"; "libhogweed6"; "libidn2-0"; "libnettle8"; "libp11-kit0"; "libtasn1-6"; "libunistring2" }
+"mode" -> "apt"
+"version" -> "3.7.3-4ubuntu1.9"
+"url" -> "https://www.gnutls.org/"
+)

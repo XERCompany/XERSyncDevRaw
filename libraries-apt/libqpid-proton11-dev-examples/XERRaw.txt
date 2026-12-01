@@ -1,0 +1,7 @@
+(
+"target" -> "libqpid-proton11-dev-examples"
+"deps" -> { "libqpid-proton11-dev" }
+"mode" -> "apt"
+"version" -> "0.22.0-5.1ubuntu2"
+"url" -> "https://qpid.apache.org/proton/"
+)

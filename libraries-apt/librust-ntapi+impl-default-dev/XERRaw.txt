@@ -1,0 +1,6 @@
+(
+"target" -> "librust-ntapi+impl-default-dev"
+"deps" -> { "librust-ntapi-dev" }
+"mode" -> "apt"
+"version" -> "0.3.3-2"
+)

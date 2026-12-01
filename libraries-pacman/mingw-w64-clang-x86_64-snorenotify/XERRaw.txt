@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-snorenotify"
+"deps" -> { "mingw-w64-clang-x86_64-qt5-base"; "mingw-w64-clang-x86_64-snoregrowl" }
+"mode" -> "pacman"
+"version" -> "0.7.0-5"
+"url" -> "https://techbase.kde.org/Projects/Snorenotify"
+)

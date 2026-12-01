@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-gmp-perl"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.24-1build1"
+"url" -> "https://metacpan.org/release/Math-GMP"
+)

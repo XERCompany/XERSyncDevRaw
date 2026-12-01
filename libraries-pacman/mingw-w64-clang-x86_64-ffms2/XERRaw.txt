@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ffms2"
+"deps" -> { "mingw-w64-clang-x86_64-ffmpeg" }
+"mode" -> "pacman"
+"version" -> "5.0-5"
+"url" -> "https://github.com/FFMS/ffms2/"
+)

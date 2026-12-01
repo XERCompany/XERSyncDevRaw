@@ -1,0 +1,7 @@
+(
+"target" -> "libfuture-asyncawait-perl"
+"deps" -> { "libc6"; "libfuture-perl"; "libxs-parse-keyword-perl"; "libxs-parse-sublike-perl" }
+"mode" -> "apt"
+"version" -> "0.56-1build1"
+"url" -> "https://metacpan.org/release/Future-AsyncAwait"
+)

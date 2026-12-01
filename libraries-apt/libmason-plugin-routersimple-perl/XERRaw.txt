@@ -1,0 +1,7 @@
+(
+"target" -> "libmason-plugin-routersimple-perl"
+"deps" -> { "libmason-perl"; "librouter-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.07-1.1"
+"url" -> "http://search.cpan.org/dist/Mason-Plugin-RouterSimple/"
+)

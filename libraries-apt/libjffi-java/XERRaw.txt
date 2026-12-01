@@ -1,0 +1,7 @@
+(
+"target" -> "libjffi-java"
+"deps" -> { "libjffi-jni" }
+"mode" -> "apt"
+"version" -> "1.2.7-11build4.1"
+"url" -> "https://github.com/jnr/jffi"
+)

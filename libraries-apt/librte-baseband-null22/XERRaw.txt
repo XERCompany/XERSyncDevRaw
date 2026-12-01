@@ -1,0 +1,7 @@
+(
+"target" -> "librte-baseband-null22"
+"deps" -> { "libbsd0"; "libc6"; "libfdt1"; "libnuma1"; "librte-bbdev22"; "librte-bus-vdev22"; "librte-eal22"; "librte-kvargs22"; "librte-mbuf22"; "librte-mempool22"; "librte-ring22"; "librte-telemetry22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://dpdk.org/doc/guides/bbdevs/null.html"
+)

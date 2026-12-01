@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-date-format-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.005-1.1"
+"url" -> "https://metacpan.org/release/Email-Date-Format"
+)

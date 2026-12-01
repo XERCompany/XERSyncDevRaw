@@ -1,0 +1,6 @@
+(
+"target" -> "libvmmlib-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0-2.2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libstockpile-clojure"
+"deps" -> { "libclojure-java"; "libpuppetlabs-i18n-clojure" }
+"mode" -> "apt"
+"version" -> "0.0.4-1.1"
+"url" -> "https://github.com/puppetlabs/stockpile"
+)

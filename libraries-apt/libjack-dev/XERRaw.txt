@@ -1,0 +1,7 @@
+(
+"target" -> "libjack-dev"
+"deps" -> { "libjack0" }
+"mode" -> "apt"
+"version" -> "1:0.125.0-3build2"
+"url" -> "http://jackaudio.org/"
+)

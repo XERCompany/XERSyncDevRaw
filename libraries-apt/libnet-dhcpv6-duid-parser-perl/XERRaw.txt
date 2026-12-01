@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-dhcpv6-duid-parser-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.01-2.1"
+"url" -> "https://metacpan.org/release/Net-DHCPv6-DUID-Parser"
+)

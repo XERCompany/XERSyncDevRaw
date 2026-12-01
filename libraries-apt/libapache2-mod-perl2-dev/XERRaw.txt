@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-perl2-dev"
+"deps" -> { "libapache2-mod-perl2" }
+"mode" -> "apt"
+"version" -> "2.0.12-1build1"
+"url" -> "https://perl.apache.org/"
+)

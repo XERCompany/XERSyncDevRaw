@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5completion-dev"
+"deps" -> { "libkf5completion5"; "libkf5config-dev"; "libkf5widgetsaddons-dev" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kcompletion"
+)

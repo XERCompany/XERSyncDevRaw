@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-mklocaluser"
+"deps" -> { "libpam-python" }
+"mode" -> "apt"
+"version" -> "0.18"
+"url" -> "https://www.skolelinux.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libaudiofile-dev"
+"deps" -> { "libaudiofile1" }
+"mode" -> "apt"
+"version" -> "0.3.6-5build1"
+"url" -> "http://audiofile.68k.org/"
+)

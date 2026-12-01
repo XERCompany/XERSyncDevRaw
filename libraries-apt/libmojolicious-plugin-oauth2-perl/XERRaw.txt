@@ -1,0 +1,7 @@
+(
+"target" -> "libmojolicious-plugin-oauth2-perl"
+"deps" -> { "libio-socket-ssl-perl"; "libmojolicious-perl" }
+"mode" -> "apt"
+"version" -> "2.02-1"
+"url" -> "https://metacpan.org/release/Mojolicious-Plugin-OAuth2"
+)

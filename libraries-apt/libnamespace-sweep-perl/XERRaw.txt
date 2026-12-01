@@ -1,0 +1,7 @@
+(
+"target" -> "libnamespace-sweep-perl"
+"deps" -> { "libsub-identify-perl"; "libb-hooks-endofscope-perl"; "libpackage-stash-perl" }
+"mode" -> "apt"
+"version" -> "0.006-2.1"
+"url" -> "http://search.cpan.org/dist/namespace-sweep/"
+)

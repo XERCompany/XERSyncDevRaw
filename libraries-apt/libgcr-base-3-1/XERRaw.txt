@@ -1,0 +1,7 @@
+(
+"target" -> "libgcr-base-3-1"
+"deps" -> { "libgck-1-0"; "libc6"; "libgcrypt20"; "libglib2.0-0"; "libp11-kit0" }
+"mode" -> "apt"
+"version" -> "3.40.0-4"
+"url" -> "https://wiki.gnome.org/Projects/GnomeKeyring"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libexporter-cluster-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.31-0ubuntu3"
+)

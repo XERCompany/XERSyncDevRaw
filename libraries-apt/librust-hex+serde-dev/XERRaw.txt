@@ -1,0 +1,6 @@
+(
+"target" -> "librust-hex+serde-dev"
+"deps" -> { "librust-hex-dev" }
+"mode" -> "apt"
+"version" -> "0.4.3-1"
+)

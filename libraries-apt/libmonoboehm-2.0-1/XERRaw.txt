@@ -1,0 +1,7 @@
+(
+"target" -> "libmonoboehm-2.0-1"
+"deps" -> { "libc6"; "libgcc-s1" }
+"mode" -> "apt"
+"version" -> "6.8.0.105+dfsg-3.2"
+"url" -> "http://www.mono-project.com/"
+)

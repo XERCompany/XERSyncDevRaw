@@ -1,0 +1,7 @@
+(
+"target" -> "libxtrxdsp-dev"
+"deps" -> { "libxtrxdsp0" }
+"mode" -> "apt"
+"version" -> "0.0.1+git20190830.eec2864-3"
+"url" -> "https://github.com/xtrx-sdr/libxtrxdsp"
+)

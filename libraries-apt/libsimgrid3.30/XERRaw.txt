@@ -1,0 +1,7 @@
+(
+"target" -> "libsimgrid3.30"
+"deps" -> { "libboost-stacktrace1.74.0"; "libc6"; "libgcc-s1"; "libgfortran5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.30+dfsg-1"
+"url" -> "https://simgrid.org/"
+)

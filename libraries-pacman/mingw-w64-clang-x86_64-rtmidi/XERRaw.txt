@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-rtmidi"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "6.0.0-4"
+"url" -> "https://caml.music.mcgill.ca/~gary/rtmidi/"
+)

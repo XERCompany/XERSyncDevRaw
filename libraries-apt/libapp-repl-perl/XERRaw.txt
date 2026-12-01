@@ -1,0 +1,7 @@
+(
+"target" -> "libapp-repl-perl"
+"deps" -> { "libpadwalker-perl"; "libppi-perl" }
+"mode" -> "apt"
+"version" -> "0.012-2.1"
+"url" -> "https://metacpan.org/release/App-REPL"
+)

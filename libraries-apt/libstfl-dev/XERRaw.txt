@@ -1,0 +1,7 @@
+(
+"target" -> "libstfl-dev"
+"deps" -> { "libncursesw5-dev"; "libstfl0" }
+"mode" -> "apt"
+"version" -> "0.22-3build1"
+"url" -> "http://www.clifford.at/stfl/"
+)

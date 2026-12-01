@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cmark-gfm-dev"
+"deps" -> { "libc6"; "libcmark-gfm-extensions0.29.0.gfm.3"; "libcmark-gfm0.29.0.gfm.3"; "libgmp10"; "libcmark-gfm-dev"; "libcmark-gfm-extensions-dev" }
+"mode" -> "apt"
+"version" -> "0.2.1+ds1-2build2"
+"url" -> "https://github.com/kivikakk/cmark-gfm-hs"
+)

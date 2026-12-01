@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-yesod-auth-hashdb-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.7.1.2-1build7"
+"url" -> "https://github.com/paul-rouse/yesod-auth-hashdb"
+)

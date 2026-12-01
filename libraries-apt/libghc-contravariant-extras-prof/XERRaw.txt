@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-contravariant-extras-prof"
+"deps" -> { "libghc-contravariant-extras-dev" }
+"mode" -> "apt"
+"version" -> "0.3.5.1-2build1"
+"url" -> "https://github.com/nikita-volkov/contravariant-extras"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libimage-sane-perl"
+"deps" -> { "libc6"; "libsane1"; "libexception-class-perl"; "libreadonly-perl" }
+"mode" -> "apt"
+"version" -> "5-1build3"
+"url" -> "https://metacpan.org/release/Image-Sane"
+)

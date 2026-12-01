@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-network-byte-order-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.5-1build2"
+)

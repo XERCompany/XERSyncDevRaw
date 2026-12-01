@@ -1,0 +1,6 @@
+(
+"target" -> "libglbsp3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.24-6"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gi-cairo-render-prof"
+"deps" -> { "libghc-gi-cairo-render-dev" }
+"mode" -> "apt"
+"version" -> "0.0.1-4build1"
+"url" -> "https://github.com/cohomology/gi-cairo-render"
+)

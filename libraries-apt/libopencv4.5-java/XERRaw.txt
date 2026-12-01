@@ -1,0 +1,7 @@
+(
+"target" -> "libopencv4.5-java"
+"deps" -> { "libopencv4.5d-jni" }
+"mode" -> "apt"
+"version" -> "4.5.4+dfsg-9ubuntu4"
+"url" -> "https://opencv.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblfunction-dev"
+"deps" -> { "liblfunction1" }
+"mode" -> "apt"
+"version" -> "2.0.5-1"
+"url" -> "http://oto.math.uwaterloo.ca/~mrubinst/L_function_public/L.html"
+)

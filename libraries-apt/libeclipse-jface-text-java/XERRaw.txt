@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-jface-text-java"
+"deps" -> { "libeclipse-text-java"; "libeclipse-jface-java"; "libeclipse-core-commands-java"; "libeclipse-core-jobs-java"; "libeclipse-core-runtime-java"; "libequinox-common-java"; "libequinox-preferences-java"; "libicu4j-java"; "libswt-gtk-4-java" }
+"mode" -> "apt"
+"version" -> "3.18.100+eclipse4.21-1"
+"url" -> "http://www.eclipse.org/eclipse/platform-text/"
+)

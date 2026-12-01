@@ -1,0 +1,7 @@
+(
+"target" -> "liblwp-authen-negotiate-perl"
+"deps" -> { "libgssapi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.08-3"
+"url" -> "https://metacpan.org/release/LWP-Authen-Negotiate"
+)

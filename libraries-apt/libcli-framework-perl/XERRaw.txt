@@ -1,0 +1,7 @@
+(
+"target" -> "libcli-framework-perl"
+"deps" -> { "libgetopt-long-descriptive-perl"; "libexception-class-trycatch-perl"; "libclass-inspector-perl" }
+"mode" -> "apt"
+"version" -> "0.05-1.1"
+"url" -> "https://metacpan.org/release/CLI-Framework"
+)

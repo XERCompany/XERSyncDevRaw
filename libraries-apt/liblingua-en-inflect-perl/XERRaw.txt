@@ -1,0 +1,7 @@
+(
+"target" -> "liblingua-en-inflect-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.905-1"
+"url" -> "https://metacpan.org/release/Lingua-EN-Inflect"
+)

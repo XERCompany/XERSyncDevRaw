@@ -1,0 +1,7 @@
+(
+"target" -> "libfennec-perl"
+"deps" -> { "libchild-perl"; "libexporter-declare-perl"; "libmock-quick-perl"; "libparallel-runner-perl"; "libtest-exception-perl"; "libtest-warn-perl" }
+"mode" -> "apt"
+"version" -> "2.018-1"
+"url" -> "https://metacpan.org/release/Fennec"
+)

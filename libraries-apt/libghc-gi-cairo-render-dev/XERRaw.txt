@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gi-cairo-render-dev"
+"deps" -> { "libc6"; "libcairo-gobject2"; "libcairo2"; "libglib2.0-0"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.0.1-4build1"
+"url" -> "https://github.com/cohomology/gi-cairo-render"
+)

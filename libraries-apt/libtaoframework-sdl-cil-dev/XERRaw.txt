@@ -1,0 +1,7 @@
+(
+"target" -> "libtaoframework-sdl-cil-dev"
+"deps" -> { "libtaoframework-sdl1.2-cil" }
+"mode" -> "apt"
+"version" -> "2.1.svn20090801-15"
+"url" -> "http://sourceforge.net/projects/taoframework/"
+)

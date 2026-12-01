@@ -1,0 +1,7 @@
+(
+"target" -> "libttspico-utils"
+"deps" -> { "libc6"; "libpopt0"; "libttspico0"; "libttspico-data" }
+"mode" -> "apt"
+"version" -> "1.0+git20130326-12"
+"url" -> "http://www.android.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librcsb-core-wrapper0-dev"
+"deps" -> { "librcsb-core-wrapper0" }
+"mode" -> "apt"
+"version" -> "1.005-10build2"
+"url" -> "https://sw-tools.rcsb.org/apps/CORE-WRAPPER/index.html"
+)

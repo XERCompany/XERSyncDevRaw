@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-mechanize-gzip-perl"
+"deps" -> { "libwww-mechanize-perl" }
+"mode" -> "apt"
+"version" -> "0.14-1"
+"url" -> "https://metacpan.org/release/WWW-Mechanize-GZip"
+)

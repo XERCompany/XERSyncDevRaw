@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-mockrandom-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.01-1.1"
+"url" -> "https://metacpan.org/release/Test-MockRandom/"
+)

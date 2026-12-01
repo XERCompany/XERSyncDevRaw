@@ -1,0 +1,7 @@
+(
+"target" -> "libemile1"
+"deps" -> { "libc6"; "libeina1a"; "libgcrypt20"; "libgnutls30"; "libjpeg8"; "liblz4-1" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "https://www.enlightenment.org"
+)

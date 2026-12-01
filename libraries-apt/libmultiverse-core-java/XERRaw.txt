@@ -1,0 +1,7 @@
+(
+"target" -> "libmultiverse-core-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.0-5"
+"url" -> "http://multiverse.codehaus.org/"
+)

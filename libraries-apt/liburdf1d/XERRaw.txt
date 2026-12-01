@@ -1,0 +1,7 @@
+(
+"target" -> "liburdf1d"
+"deps" -> { "libboost-filesystem1.74.0"; "libc6"; "libclass-loader1d"; "libconsole-bridge1.0"; "libgcc-s1"; "librosconsole-bridge0d"; "librosconsole3d"; "libroscpp4d"; "libroslib0d"; "libstdc++6"; "libtinyxml2-9"; "libtinyxml2.6.2v5"; "liburdfdom-model3.0" }
+"mode" -> "apt"
+"version" -> "1.13.2-8"
+"url" -> "http://wiki.ros.org/urdf"
+)

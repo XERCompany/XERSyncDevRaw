@@ -1,0 +1,7 @@
+(
+"target" -> "libgrooveloudness4"
+"deps" -> { "libavutil56"; "libc6"; "libebur128-1"; "libgroove4" }
+"mode" -> "apt"
+"version" -> "4.3.0-5"
+"url" -> "https://github.com/andrewrk/libgroove"
+)

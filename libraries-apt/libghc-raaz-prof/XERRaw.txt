@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-raaz-prof"
+"deps" -> { "libghc-raaz-dev" }
+"mode" -> "apt"
+"version" -> "0.2.1-2build3.1"
+"url" -> "https://github.com/raaz-crypto/raaz"
+)

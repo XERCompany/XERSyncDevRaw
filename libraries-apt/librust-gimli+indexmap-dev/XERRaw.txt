@@ -1,0 +1,6 @@
+(
+"target" -> "librust-gimli+indexmap-dev"
+"deps" -> { "librust-gimli-dev" }
+"mode" -> "apt"
+"version" -> "0.19.0-3"
+)

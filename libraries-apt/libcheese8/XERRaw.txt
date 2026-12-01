@@ -1,0 +1,7 @@
+(
+"target" -> "libcheese8"
+"deps" -> { "libc6"; "libclutter-1.0-0"; "libclutter-gst-3.0-0"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgstreamer-plugins-base1.0-0"; "libgstreamer1.0-0" }
+"mode" -> "apt"
+"version" -> "41.1-1build1"
+"url" -> "https://wiki.gnome.org/Apps/Cheese"
+)

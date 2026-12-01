@@ -1,0 +1,7 @@
+(
+"target" -> "libstb-dev"
+"deps" -> { "libstb0" }
+"mode" -> "apt"
+"version" -> "0.0~git20210910.af1a5bc+ds-1"
+"url" -> "https://github.com/nothings/stb"
+)

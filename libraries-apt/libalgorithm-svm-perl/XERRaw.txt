@@ -1,0 +1,7 @@
+(
+"target" -> "libalgorithm-svm-perl"
+"deps" -> { "libc6"; "libgcc-s1"; "libsvm3" }
+"mode" -> "apt"
+"version" -> "0.13-2build7"
+"url" -> "https://metacpan.org/release/Algorithm-SVM"
+)

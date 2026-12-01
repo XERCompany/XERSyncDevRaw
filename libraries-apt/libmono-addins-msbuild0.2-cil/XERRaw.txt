@@ -1,0 +1,7 @@
+(
+"target" -> "libmono-addins-msbuild0.2-cil"
+"deps" -> { "libmono-addins0.2-cil"; "libmono-corlib4.5-cil"; "libmono-microsoft-build-framework4.0-cil"; "libmono-microsoft-build-utilities-v4.0-4.0-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "1.0+git20130406.adcd75b-4"
+"url" -> "http://www.mono-project.com/Mono.Addins"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-zeparser"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.7+dfsg-5"
+"url" -> "https://github.com/qfox/ZeParser"
+)

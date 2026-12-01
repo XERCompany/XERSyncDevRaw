@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-liblas"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-boost-libs"; "mingw-w64-x86_64-libgeotiff" }
+"mode" -> "pacman"
+"version" -> "1.8.1-8"
+"url" -> "https://liblas.org/"
+)

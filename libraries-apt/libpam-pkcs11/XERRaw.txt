@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-pkcs11"
+"deps" -> { "libc6"; "libcurl4"; "libldap-2.5-0"; "libpam0g"; "libpcsclite1"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.6.11-4build2"
+"url" -> "https://github.com/OpenSC/pam_pkcs11/wiki"
+)

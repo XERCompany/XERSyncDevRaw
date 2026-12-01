@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-xmlto"
+"deps" -> { "mingw-w64-x86_64-libxslt"; "mingw-w64-x86_64-libxml2" }
+"mode" -> "pacman"
+"version" -> "0.0.29-2"
+"url" -> "https://pagure.io/xmlto/"
+)

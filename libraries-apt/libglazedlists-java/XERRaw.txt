@@ -1,0 +1,7 @@
+(
+"target" -> "libglazedlists-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.9.1-3"
+"url" -> "https://sites.google.com/site/glazedlists/"
+)

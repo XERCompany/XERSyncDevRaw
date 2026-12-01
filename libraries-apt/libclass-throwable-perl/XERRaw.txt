@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-throwable-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.13-1"
+"url" -> "https://metacpan.org/release/Class-Throwable"
+)

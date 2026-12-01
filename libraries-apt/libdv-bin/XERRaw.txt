@@ -1,0 +1,7 @@
+(
+"target" -> "libdv-bin"
+"deps" -> { "libc6"; "libdv4"; "libglib2.0-0"; "libgtk2.0-0"; "libpopt0"; "libsdl1.2debian"; "libx11-6"; "libxext6"; "libxv1" }
+"mode" -> "apt"
+"version" -> "1.0.0-14build1"
+"url" -> "http://libdv.sourceforge.net/"
+)

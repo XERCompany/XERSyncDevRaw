@@ -1,0 +1,7 @@
+(
+"target" -> "libmspub-tools"
+"deps" -> { "libc6"; "libgcc-s1"; "libmspub-0.1-1"; "librevenge-0.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.1.4-3build3"
+"url" -> "http://www.freedesktop.org/wiki/Software/libmspub"
+)

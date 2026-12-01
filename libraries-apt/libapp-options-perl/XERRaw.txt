@@ -1,0 +1,7 @@
+(
+"target" -> "libapp-options-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.12-2"
+"url" -> "https://metacpan.org/release/App-Options"
+)

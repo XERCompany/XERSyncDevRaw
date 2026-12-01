@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-openxr-sdk"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.1.62-1"
+"url" -> "https://www.khronos.org/openxr/"
+)

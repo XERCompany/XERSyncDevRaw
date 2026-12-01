@@ -1,0 +1,7 @@
+(
+"target" -> "libaosd-text2"
+"deps" -> { "libaosd2"; "libc6"; "libcairo2"; "libglib2.0-0"; "libpango-1.0-0"; "libpangocairo-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.2.7-1.1ubuntu2"
+"url" -> "http://www.atheme.org/project/libaosd"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfelix-gogo-command-java"
+"deps" -> { "libfelix-bundlerepository-java"; "libfelix-gogo-runtime-java"; "libosgi-compendium-java"; "libosgi-core-java" }
+"mode" -> "apt"
+"version" -> "0.14.0-2.1"
+"url" -> "http://felix.apache.org/site/apache-felix-gogo.html"
+)

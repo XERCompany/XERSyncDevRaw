@@ -1,0 +1,7 @@
+(
+"target" -> "libsrf-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1+dfsg-7"
+"url" -> "http://srf.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librabbitmq4"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.10.0-1ubuntu2.2"
+"url" -> "https://github.com/alanxz/rabbitmq-c"
+)

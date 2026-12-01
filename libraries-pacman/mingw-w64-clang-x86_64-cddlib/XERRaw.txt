@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-cddlib"
+"deps" -> { "mingw-w64-clang-x86_64-gmp" }
+"mode" -> "pacman"
+"version" -> "0.94n-3"
+"url" -> "https://people.inf.ethz.ch/~fukudak/cdd_home/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-graphael"
+"deps" -> { "libjs-raphael" }
+"mode" -> "apt"
+"version" -> "0.5+dfsg-1.1"
+"url" -> "http://g.raphaeljs.com/"
+)

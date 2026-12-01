@@ -1,0 +1,7 @@
+(
+"target" -> "libpthreadpool0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.0~git20201005.fa75e65-2"
+"url" -> "https://github.com/Maratyszcza/pthreadpool"
+)

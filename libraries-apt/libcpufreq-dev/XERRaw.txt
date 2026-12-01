@@ -1,0 +1,7 @@
+(
+"target" -> "libcpufreq-dev"
+"deps" -> { "libcpufreq0" }
+"mode" -> "apt"
+"version" -> "008-2build1"
+"url" -> "http://kernel.org/pub/linux/utils/kernel/cpufreq/cpufrequtils.html"
+)

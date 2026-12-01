@@ -1,0 +1,7 @@
+(
+"target" -> "libneko2"
+"deps" -> { "libc6"; "libgc1" }
+"mode" -> "apt"
+"version" -> "2.3.0-1build3"
+"url" -> "https://nekovm.org"
+)

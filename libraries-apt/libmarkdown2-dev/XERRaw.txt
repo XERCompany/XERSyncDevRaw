@@ -1,0 +1,7 @@
+(
+"target" -> "libmarkdown2-dev"
+"deps" -> { "libmarkdown2" }
+"mode" -> "apt"
+"version" -> "2.2.7-2"
+"url" -> "http://www.pell.portland.or.us/~orc/Code/discount/"
+)

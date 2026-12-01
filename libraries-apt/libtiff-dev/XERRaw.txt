@@ -1,0 +1,7 @@
+(
+"target" -> "libtiff-dev"
+"deps" -> { "libc6-dev"; "libjbig-dev"; "libjpeg-dev"; "liblzma-dev"; "libtiff5"; "libtiffxx5"; "libdeflate-dev" }
+"mode" -> "apt"
+"version" -> "4.3.0-6ubuntu0.14"
+"url" -> "https://libtiff.gitlab.io/libtiff/"
+)

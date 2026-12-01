@@ -1,0 +1,7 @@
+(
+"target" -> "libvcflib-dev"
+"deps" -> { "libvcflib1"; "libdisorder-dev"; "libfastahack-dev"; "libtabixpp-dev"; "libsmithwaterman-dev"; "libssw-dev" }
+"mode" -> "apt"
+"version" -> "1.0.3+dfsg-1"
+"url" -> "https://github.com/vcflib/vcflib"
+)

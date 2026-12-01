@@ -1,0 +1,7 @@
+(
+"target" -> "libjdepend-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.9.1-2"
+"url" -> "http://www.clarkware.com/software/JDepend.html"
+)

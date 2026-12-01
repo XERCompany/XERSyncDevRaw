@@ -1,0 +1,7 @@
+(
+"target" -> "libgwyddion2-0"
+"deps" -> { "libc6"; "libcairo2"; "libfftw3-double3"; "libgdk-pixbuf-2.0-0"; "libgl1"; "libglib2.0-0"; "libgomp1"; "libgtk2.0-0"; "libgtkglext1"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpangoft2-1.0-0" }
+"mode" -> "apt"
+"version" -> "2.60-2"
+"url" -> "http://gwyddion.net/"
+)

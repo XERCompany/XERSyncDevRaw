@@ -1,0 +1,7 @@
+(
+"target" -> "libpugixml1v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.12.1-1"
+"url" -> "https://pugixml.org/"
+)

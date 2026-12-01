@@ -1,0 +1,7 @@
+(
+"target" -> "libgv-tcl"
+"deps" -> { "libc6"; "libcairo2"; "libcgraph6"; "libexpat1"; "libgcc-s1"; "libgd3"; "libglib2.0-0"; "libgts-0.7-5"; "libgvc6"; "libltdl7"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpangoft2-1.0-0"; "libpathplan4"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.42.2-6"
+"url" -> "https://www.graphviz.org/"
+)

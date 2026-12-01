@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-qhull"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2020.2-4"
+"url" -> "http://www.qhull.org/"
+)

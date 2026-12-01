@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-nfslock-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.29-1.1"
+"url" -> "https://metacpan.org/release/File-NFSLock"
+)

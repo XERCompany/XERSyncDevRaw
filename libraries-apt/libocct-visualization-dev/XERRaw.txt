@@ -1,0 +1,7 @@
+(
+"target" -> "libocct-visualization-dev"
+"deps" -> { "libfreeimage-dev"; "libfreetype6-dev"; "libgl1-mesa-dev"; "libglu1-mesa-dev"; "libocct-foundation-dev"; "libocct-modeling-algorithms-dev"; "libocct-modeling-data-dev"; "libocct-ocaf-dev"; "libocct-visualization-7.5"; "libx11-dev"; "libxext-dev"; "libxmu-dev" }
+"mode" -> "apt"
+"version" -> "7.5.1+dfsg1-2ubuntu1"
+"url" -> "https://www.opencascade.com/"
+)

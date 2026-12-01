@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-srs-perl"
+"deps" -> { "libdigest-hmac-perl"; "libmldbm-perl" }
+"mode" -> "apt"
+"version" -> "0.31-6"
+"url" -> "https://metacpan.org/release/Mail-SRS"
+)

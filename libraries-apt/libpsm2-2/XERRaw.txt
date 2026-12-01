@@ -1,0 +1,7 @@
+(
+"target" -> "libpsm2-2"
+"deps" -> { "libc6"; "libnuma1" }
+"mode" -> "apt"
+"version" -> "11.2.185-1"
+"url" -> "https://github.com/01org/opa-psm2"
+)

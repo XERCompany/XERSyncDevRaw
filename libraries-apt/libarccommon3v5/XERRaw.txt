@@ -1,0 +1,7 @@
+(
+"target" -> "libarccommon3v5"
+"deps" -> { "libc6"; "libdb5.3++"; "libgcc-s1"; "libglib2.0-0"; "libglibmm-2.4-1v5"; "libnspr4"; "libnss3"; "libsigc++-2.0-0v5"; "libsqlite3-0"; "libssl3"; "libstdc++6"; "libuuid1"; "libxml2"; "libxmlsec1"; "libxmlsec1-openssl" }
+"mode" -> "apt"
+"version" -> "6.14.0-2"
+"url" -> "http://www.nordugrid.org"
+)

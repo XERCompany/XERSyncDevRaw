@@ -1,0 +1,7 @@
+(
+"target" -> "libjasypt-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.9.3-1"
+"url" -> "http://www.jasypt.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libstemmer-dev"
+"deps" -> { "libstemmer0d" }
+"mode" -> "apt"
+"version" -> "2.2.0-1build1"
+"url" -> "https://snowballstem.org/"
+)

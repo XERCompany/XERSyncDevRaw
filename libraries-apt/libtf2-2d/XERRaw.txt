@@ -1,0 +1,7 @@
+(
+"target" -> "libtf2-2d"
+"deps" -> { "libc6"; "libconsole-bridge1.0"; "libgcc-s1"; "librostime1d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.7.5-9build1"
+"url" -> "https://wiki.ros.org/geometry2"
+)

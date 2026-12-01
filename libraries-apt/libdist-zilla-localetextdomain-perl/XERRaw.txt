@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-localetextdomain-perl"
+"deps" -> { "libdist-zilla-perl"; "libemail-address-xs-perl"; "libfile-find-rule-perl"; "libipc-run3-perl"; "liblocale-codes-perl"; "libmoose-perl"; "libmoosex-types-path-tiny-perl"; "libnamespace-autoclean-perl"; "libpath-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.91-3"
+"url" -> "https://metacpan.org/release/Dist-Zilla-LocaleTextDomain"
+)

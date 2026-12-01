@@ -1,0 +1,7 @@
+(
+"target" -> "libphp-phpmailer"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6.2.0-2"
+"url" -> "https://github.com/PHPMailer/PHPMailer"
+)

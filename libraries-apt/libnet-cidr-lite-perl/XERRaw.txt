@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-cidr-lite-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.22-1ubuntu0.2"
+"url" -> "https://metacpan.org/release/Net-CIDR-Lite"
+)

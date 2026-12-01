@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-repository-builder-java"
+"deps" -> { "libcommons-codec-java"; "libmaven-common-artifact-filters-java"; "libmaven-shared-utils-java"; "libmaven3-core-java" }
+"mode" -> "apt"
+"version" -> "1.0-3"
+"url" -> "http://maven.apache.org/shared/maven-repository-builder/"
+)

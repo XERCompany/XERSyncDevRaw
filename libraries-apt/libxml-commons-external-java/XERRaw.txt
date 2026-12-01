@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-commons-external-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.01-5"
+"url" -> "https://xerces.apache.org/xml-commons/"
+)

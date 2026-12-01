@@ -1,0 +1,7 @@
+(
+"target" -> "libtypes-uuid-perl"
+"deps" -> { "libtype-tiny-perl"; "libuuid-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.004-1.1"
+"url" -> "https://metacpan.org/release/Types-UUID"
+)

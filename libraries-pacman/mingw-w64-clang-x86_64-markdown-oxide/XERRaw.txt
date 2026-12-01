@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-markdown-oxide"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.25.12-2"
+"url" -> "https://github.com/Feel-ix-343/markdown-oxide"
+)

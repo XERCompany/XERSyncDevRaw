@@ -1,0 +1,7 @@
+(
+"target" -> "libnfsidmap-dev"
+"deps" -> { "libnfsidmap1" }
+"mode" -> "apt"
+"version" -> "1:2.6.1-1ubuntu1.2"
+"url" -> "https://linux-nfs.org/"
+)

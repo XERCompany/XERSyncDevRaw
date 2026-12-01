@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-pointer-perl"
+"deps" -> { "libclass-accessor-lite-perl"; "libclone-perl"; "libjson-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.07-1"
+"url" -> "https://metacpan.org/release/JSON-Pointer"
+)

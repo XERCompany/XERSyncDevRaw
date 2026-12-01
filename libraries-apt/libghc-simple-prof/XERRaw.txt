@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-simple-prof"
+"deps" -> { "libghc-simple-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0-1build7.1"
+"url" -> "http://simple.cx"
+)

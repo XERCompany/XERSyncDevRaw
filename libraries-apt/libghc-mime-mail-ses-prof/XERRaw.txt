@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-mime-mail-ses-prof"
+"deps" -> { "libghc-mime-mail-ses-dev" }
+"mode" -> "apt"
+"version" -> "0.4.1-4build5"
+"url" -> "https://github.com/snoyberg/mime-mail"
+)

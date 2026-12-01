@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gridmap-verify-myproxy-callout"
+"deps" -> { "libc6"; "libglobus-common0"; "libglobus-gridmap-callout-error0"; "libglobus-gsi-cert-utils0"; "libglobus-gsi-credential1"; "libglobus-gss-assist3"; "libglobus-gssapi-error2"; "libglobus-gssapi-gsi4"; "libssl3" }
+"mode" -> "apt"
+"version" -> "3.2-2build1"
+"url" -> "https://github.com/gridcf/gct/"
+)

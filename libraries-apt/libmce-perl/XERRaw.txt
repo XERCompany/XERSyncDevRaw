@@ -1,0 +1,7 @@
+(
+"target" -> "libmce-perl"
+"deps" -> { "libscalar-list-utils-perl"; "libsocket-perl" }
+"mode" -> "apt"
+"version" -> "1.876-1"
+"url" -> "https://metacpan.org/release/MCE"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libumlib0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.8.2-3"
+"url" -> "http://view-os.sourceforge.net"
+)

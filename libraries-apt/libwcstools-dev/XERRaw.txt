@@ -1,0 +1,7 @@
+(
+"target" -> "libwcstools-dev"
+"deps" -> { "libwcstools1" }
+"mode" -> "apt"
+"version" -> "3.9.6-1"
+"url" -> "http://tdc-www.harvard.edu/software/wcstools/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnpth0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.6-3build2"
+"url" -> "https://www.gnupg.org/"
+)

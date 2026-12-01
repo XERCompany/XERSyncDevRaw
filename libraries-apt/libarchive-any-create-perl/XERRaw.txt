@@ -1,0 +1,7 @@
+(
+"target" -> "libarchive-any-create-perl"
+"deps" -> { "libarchive-zip-perl"; "libexception-class-perl"; "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "0.3-2"
+"url" -> "https://metacpan.org/release/Archive-Any-Create"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-log-log4perl-perl"
+"deps" -> { "liblog-log4perl-perl"; "libtest-exception-perl" }
+"mode" -> "apt"
+"version" -> "0.32-1.1"
+"url" -> "https://metacpan.org/release/Test-Log-Log4perl"
+)

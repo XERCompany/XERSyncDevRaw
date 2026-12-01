@@ -1,0 +1,7 @@
+(
+"target" -> "libehcache-java"
+"deps" -> { "libcommons-collections3-java"; "libcommons-logging-java" }
+"mode" -> "apt"
+"version" -> "2.6.11-5"
+"url" -> "http://ehcache.sourceforge.net"
+)

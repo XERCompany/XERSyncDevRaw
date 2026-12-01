@@ -1,0 +1,7 @@
+(
+"target" -> "libcache-memcached-getparserxs-perl"
+"deps" -> { "libc6"; "libcache-memcached-perl" }
+"mode" -> "apt"
+"version" -> "0.01-2build3"
+"url" -> "https://metacpan.org/release/Cache-Memcached-GetParserXS"
+)

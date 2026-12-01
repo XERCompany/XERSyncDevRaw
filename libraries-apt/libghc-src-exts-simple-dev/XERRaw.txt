@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-src-exts-simple-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.23.0.0-1build1"
+"url" -> "https://github.com/int-e/haskell-src-exts-simple"
+)

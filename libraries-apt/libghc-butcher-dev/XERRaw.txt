@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-butcher-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.3.3.2-1build1"
+"url" -> "https://github.com/lspitzner/butcher/"
+)

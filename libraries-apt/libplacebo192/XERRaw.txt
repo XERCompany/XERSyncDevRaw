@@ -1,0 +1,7 @@
+(
+"target" -> "libplacebo192"
+"deps" -> { "libc6"; "libepoxy0"; "libgcc-s1"; "liblcms2-2"; "libstdc++6"; "libvulkan1" }
+"mode" -> "apt"
+"version" -> "4.192.1-1"
+"url" -> "https://code.videolan.org/videolan/libplacebo"
+)

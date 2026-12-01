@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-http-link-header-dev"
+"deps" -> { "libc6"; "libdouble-conversion3"; "libgmp10"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.3.1-4build1"
+"url" -> "https://github.com/myfreeweb/http-link-header"
+)

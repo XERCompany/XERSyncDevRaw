@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gmime"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gpgme"; "mingw-w64-clang-x86_64-libiconv"; "mingw-w64-clang-x86_64-libidn2"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "3.2.15-3"
+"url" -> "https://www.gnome.org"
+)

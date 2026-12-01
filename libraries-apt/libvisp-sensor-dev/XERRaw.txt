@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-sensor-dev"
+"deps" -> { "libvisp-core-dev"; "libvisp-sensor3.5"; "libdc1394-dev"; "libv4l-dev"; "libusb-dev" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

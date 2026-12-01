@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-shake-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.19.1-2build1"
+"url" -> "https://shakebuild.com"
+)

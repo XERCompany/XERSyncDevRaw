@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-case-insensitive-prof"
+"deps" -> { "libghc-case-insensitive-dev" }
+"mode" -> "apt"
+"version" -> "1.2.1.0-2build2"
+"url" -> "https://github.com/basvandijk/case-insensitive"
+)

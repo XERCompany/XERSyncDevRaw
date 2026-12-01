@@ -1,0 +1,7 @@
+(
+"target" -> "libaudio-mpd-common-perl"
+"deps" -> { "libmoose-perl"; "libmoosex-has-sugar-perl"; "libmoosex-types-perl"; "libreadonly-perl"; "libstring-formatter-perl" }
+"mode" -> "apt"
+"version" -> "2.003-2"
+"url" -> "https://metacpan.org/release/Audio-MPD-Common"
+)

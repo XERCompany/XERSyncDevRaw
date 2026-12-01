@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-contextlib2"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "21.6.0-7"
+"url" -> "https://github.com/jazzband/contextlib2"
+)

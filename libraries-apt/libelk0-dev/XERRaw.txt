@@ -1,0 +1,7 @@
+(
+"target" -> "libelk0-dev"
+"deps" -> { "libelf-dev"; "libx11-dev"; "libxext-dev"; "libxmu-dev"; "libxt-dev"; "libice-dev"; "libsm-dev"; "libelk0" }
+"mode" -> "apt"
+"version" -> "3.99.8-4.2build1"
+"url" -> "http://sam.zoy.org/elk/"
+)

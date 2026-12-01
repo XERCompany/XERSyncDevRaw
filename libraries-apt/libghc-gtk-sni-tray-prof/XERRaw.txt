@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gtk-sni-tray-prof"
+"deps" -> { "libghc-gtk-sni-tray-dev" }
+"mode" -> "apt"
+"version" -> "0.1.6.0-2build3.1"
+"url" -> "https://github.com/IvanMalison/gtk-sni-tray#readme"
+)

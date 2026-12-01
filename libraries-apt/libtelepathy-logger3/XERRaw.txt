@@ -1,0 +1,7 @@
+(
+"target" -> "libtelepathy-logger3"
+"deps" -> { "libc6"; "libdbus-glib-1-2"; "libglib2.0-0"; "libsqlite3-0"; "libtelepathy-glib0"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.8.2-4"
+"url" -> "https://telepathy.freedesktop.org/wiki/"
+)

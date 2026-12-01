@@ -1,0 +1,7 @@
+(
+"target" -> "libsstp-api-0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.0.17-1"
+"url" -> "https://gitlab.com/eivnaes/sstp-client"
+)

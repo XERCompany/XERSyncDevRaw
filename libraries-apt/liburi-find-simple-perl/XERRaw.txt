@@ -1,0 +1,7 @@
+(
+"target" -> "liburi-find-simple-perl"
+"deps" -> { "liburi-find-perl" }
+"mode" -> "apt"
+"version" -> "1.07-1"
+"url" -> "https://metacpan.org/release/URI-Find-Simple"
+)

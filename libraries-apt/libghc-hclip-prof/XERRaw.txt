@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hclip-prof"
+"deps" -> { "libghc-hclip-dev" }
+"mode" -> "apt"
+"version" -> "3.0.0.4-7build2"
+"url" -> "https://github.com/jetho/Hclip"
+)

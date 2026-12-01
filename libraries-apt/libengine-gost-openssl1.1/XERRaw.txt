@@ -1,0 +1,7 @@
+(
+"target" -> "libengine-gost-openssl1.1"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1.1.0.3-1ubuntu1"
+"url" -> "https://github.com/gost-engine/engine"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdepth-image-proc0d"
+"deps" -> { "libc6"; "libclass-loader1d"; "libconsole-bridge1.0"; "libcv-bridge2d"; "libgcc-s1"; "libimage-geometry1d"; "libimage-transport0d"; "libmessage-filters1d"; "libnodeletlib1d"; "libopencv-calib3d4.5d"; "libopencv-core4.5d"; "libopencv-imgproc4.5d"; "librosconsole3d"; "libroscpp-serialization0d"; "libroscpp4d"; "librostime1d"; "libstdc++6"; "libtf-conversions0d"; "libtf2-2d"; "libtf2-ros1d" }
+"mode" -> "apt"
+"version" -> "1.16.0-2"
+"url" -> "https://wiki.ros.org/image_pipeline"
+)

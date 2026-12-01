@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-qscintilla-qt5"
+"deps" -> { "mingw-w64-clang-x86_64-qscintilla-qt5"; "mingw-w64-clang-x86_64-python-pyqt5" }
+"mode" -> "pacman"
+"version" -> "2.14.1-7"
+"url" -> "https://riverbankcomputing.com/software/qscintilla/intro"
+)

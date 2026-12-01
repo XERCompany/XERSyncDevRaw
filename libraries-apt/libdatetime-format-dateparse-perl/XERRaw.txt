@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-format-dateparse-perl"
+"deps" -> { "libdatetime-timezone-perl"; "libdatetime-perl"; "libtimedate-perl" }
+"mode" -> "apt"
+"version" -> "0.05-2.1"
+"url" -> "https://metacpan.org/release/DateTime-Format-DateParse"
+)

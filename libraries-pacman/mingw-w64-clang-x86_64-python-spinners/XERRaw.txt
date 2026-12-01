@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-spinners"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.0.24-7"
+"url" -> "https://github.com/ManrajGrover/py-spinners"
+)

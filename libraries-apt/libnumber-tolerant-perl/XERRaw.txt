@@ -1,0 +1,7 @@
+(
+"target" -> "libnumber-tolerant-perl"
+"deps" -> { "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "1.708-2"
+"url" -> "https://metacpan.org/release/Number-Tolerant"
+)

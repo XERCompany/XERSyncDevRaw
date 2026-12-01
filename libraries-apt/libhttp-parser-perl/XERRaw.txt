@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-parser-perl"
+"deps" -> { "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.06-2"
+"url" -> "https://metacpan.org/release/HTTP-Parser"
+)

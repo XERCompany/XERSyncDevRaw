@@ -1,0 +1,7 @@
+(
+"target" -> "libxrl-dev"
+"deps" -> { "libxrl11" }
+"mode" -> "apt"
+"version" -> "4.0.0+dfsg1-1"
+"url" -> "https://github.com/tschoonj/xraylib"
+)

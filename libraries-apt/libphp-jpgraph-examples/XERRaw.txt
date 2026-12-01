@@ -1,0 +1,6 @@
+(
+"target" -> "libphp-jpgraph-examples"
+"deps" -> { "libphp-jpgraph" }
+"mode" -> "apt"
+"version" -> "1.5.2-13.1"
+)

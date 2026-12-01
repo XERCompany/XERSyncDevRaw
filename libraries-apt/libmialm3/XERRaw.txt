@@ -1,0 +1,7 @@
+(
+"target" -> "libmialm3"
+"deps" -> { "libc6"; "libglib2.0-0"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1.0.9-3"
+"url" -> "http://mia.sourceforge.net"
+)

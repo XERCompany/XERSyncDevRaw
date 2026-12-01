@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tabular-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.2.7-10build2"
+"url" -> "http://hub.darcs.net/kowey/tabular"
+)

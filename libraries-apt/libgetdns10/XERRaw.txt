@@ -1,0 +1,7 @@
+(
+"target" -> "libgetdns10"
+"deps" -> { "libbsd0"; "libc6"; "libev4"; "libevent-core-2.1-7"; "libidn2-0"; "libssl3"; "libunbound8"; "libuv1" }
+"mode" -> "apt"
+"version" -> "1.6.0-2build1"
+"url" -> "https://getdnsapi.net/"
+)

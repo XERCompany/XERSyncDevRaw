@@ -1,0 +1,7 @@
+(
+"target" -> "libhypre64-dev"
+"deps" -> { "libhypre64-2.22.1"; "libopenblas64-dev"; "libsuperlu-dev" }
+"mode" -> "apt"
+"version" -> "2.22.1-7"
+"url" -> "http://www.llnl.gov/casc/hypre/"
+)

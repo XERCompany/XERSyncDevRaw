@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-sharedobject-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.01-2"
+"url" -> "https://metacpan.org/release/Test-SharedObject"
+)

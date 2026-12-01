@@ -1,0 +1,7 @@
+(
+"target" -> "libcifti0"
+"deps" -> { "libboost-filesystem1.74.0"; "libc6"; "libgcc-s1"; "libglib2.0-0"; "libglibmm-2.4-1v5"; "libgomp1"; "libstdc++6"; "libxml++2.6-2v5"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1.6.0-2"
+"url" -> "https://github.com/Washington-University/CiftiLib"
+)

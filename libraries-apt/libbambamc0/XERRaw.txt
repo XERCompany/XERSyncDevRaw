@@ -1,0 +1,7 @@
+(
+"target" -> "libbambamc0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.0.50-6"
+"url" -> "https://github.com/gt1/bambamc"
+)

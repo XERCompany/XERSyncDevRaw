@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-tidy-perl"
+"deps" -> { "libmath-basecnv-perl"; "libxml-xpath-perl" }
+"mode" -> "apt"
+"version" -> "1.20-1"
+"url" -> "https://metacpan.org/release/XML-Tidy"
+)

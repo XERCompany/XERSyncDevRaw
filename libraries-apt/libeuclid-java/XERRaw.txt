@@ -1,0 +1,7 @@
+(
+"target" -> "libeuclid-java"
+"deps" -> { "libcommons-io-java"; "libcommons-lang3-java"; "libcommons-math-java"; "libjoda-time-java"; "liblog4j2-java"; "libxom-java" }
+"mode" -> "apt"
+"version" -> "2.0-1"
+"url" -> "https://github.com/BlueObelisk/euclid"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libosmo-sccp-dev"
+"deps" -> { "libosmocore-dev"; "libosmosccp0"; "libosmoxua0"; "libosmomtp0" }
+"mode" -> "apt"
+"version" -> "1.3.0+dfsg1-3build2"
+"url" -> "http://cgit.osmocom.org/libosmo-sccp/"
+)

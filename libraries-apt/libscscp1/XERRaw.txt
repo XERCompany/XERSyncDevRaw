@@ -1,0 +1,7 @@
+(
+"target" -> "libscscp1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1.0.3+ds-6build1"
+"url" -> "https://www.imcce.fr/trip/scscp"
+)

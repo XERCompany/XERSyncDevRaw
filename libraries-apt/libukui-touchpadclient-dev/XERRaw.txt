@@ -1,0 +1,7 @@
+(
+"target" -> "libukui-touchpadclient-dev"
+"deps" -> { "libukui-touchpadclient0" }
+"mode" -> "apt"
+"version" -> "1.0.1-2"
+"url" -> "https://github.com/ukui/ukui-interface"
+)

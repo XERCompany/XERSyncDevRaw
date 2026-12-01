@@ -1,0 +1,7 @@
+(
+"target" -> "libstruct-compare-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.1-4.1"
+"url" -> "https://metacpan.org/release/Struct-Compare"
+)

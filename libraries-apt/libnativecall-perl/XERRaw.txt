@@ -1,0 +1,7 @@
+(
+"target" -> "libnativecall-perl"
+"deps" -> { "libffi-checklib-perl"; "libffi-platypus-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.006-2"
+"url" -> "https://metacpan.org/release/NativeCall"
+)

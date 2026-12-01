@@ -1,0 +1,7 @@
+(
+"target" -> "libqtermwidget5-0-dev"
+"deps" -> { "libqtermwidget5-0" }
+"mode" -> "apt"
+"version" -> "0.17.0-0ubuntu1"
+"url" -> "https://github.com/lxqt/qtermwidget"
+)

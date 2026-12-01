@@ -1,0 +1,7 @@
+(
+"target" -> "libyuma2"
+"deps" -> { "libc6"; "libssh2-1"; "libssl3"; "libxml2"; "libyuma-base" }
+"mode" -> "apt"
+"version" -> "2.12-1build1"
+"url" -> "https://yuma123.org"
+)

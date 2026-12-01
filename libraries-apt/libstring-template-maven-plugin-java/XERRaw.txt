@@ -1,0 +1,7 @@
+(
+"target" -> "libstring-template-maven-plugin-java"
+"deps" -> { "libmaven-resolver-java"; "libmaven3-core-java"; "libmojo-executor-java"; "libstringtemplate4-java" }
+"mode" -> "apt"
+"version" -> "1.1-1.1"
+"url" -> "https://kevinbirch.github.io/string-template-maven-plugin"
+)

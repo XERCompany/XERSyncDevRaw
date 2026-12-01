@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-event-drop"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "12-3"
+"url" -> "http://threedubmedia.com/code/event/drop"
+)

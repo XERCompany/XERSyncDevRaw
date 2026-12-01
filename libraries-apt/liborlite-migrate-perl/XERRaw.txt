@@ -1,0 +1,7 @@
+(
+"target" -> "liborlite-migrate-perl"
+"deps" -> { "libdbd-sqlite3-perl"; "libdbi-perl"; "libfile-pushd-perl"; "libfile-which-perl"; "libipc-run3-perl"; "liborlite-perl"; "libparams-util-perl"; "libprobe-perl-perl" }
+"mode" -> "apt"
+"version" -> "1.10-2"
+"url" -> "https://metacpan.org/release/ORLite-Migrate"
+)

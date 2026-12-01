@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-bootstrap-tour"
+"deps" -> { "libjs-jquery"; "libjs-bootstrap" }
+"mode" -> "apt"
+"version" -> "0.12.0+dfsg-3"
+"url" -> "https://github.com/sorich87/bootstrap-tour"
+)

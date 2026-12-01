@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-geoip"
+"deps" -> { "libc6"; "libmaxminddb0"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "2.1.1-4"
+"url" -> "https://github.com/amishmm/pam_geoip"
+)

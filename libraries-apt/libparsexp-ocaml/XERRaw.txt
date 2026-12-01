@@ -1,0 +1,7 @@
+(
+"target" -> "libparsexp-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14.1-1build1"
+"url" -> "https://github.com/janestreet/ocaml-parsexp"
+)

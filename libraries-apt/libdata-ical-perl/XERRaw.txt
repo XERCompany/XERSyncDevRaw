@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-ical-perl"
+"deps" -> { "libclass-accessor-perl"; "libclass-returnvalue-perl"; "libtext-vfile-asdata-perl" }
+"mode" -> "apt"
+"version" -> "0.24+dfsg-1"
+"url" -> "https://metacpan.org/release/Data-ICal"
+)

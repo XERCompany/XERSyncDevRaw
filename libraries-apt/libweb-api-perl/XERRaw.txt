@@ -1,0 +1,7 @@
+(
+"target" -> "libweb-api-perl"
+"deps" -> { "libdata-printer-perl"; "libdata-random-perl"; "libhttp-cookies-perl"; "libjson-perl"; "libmouse-perl"; "libnet-oauth-perl"; "liburi-escape-xs-perl"; "liburi-perl"; "libwww-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "2.7-1"
+"url" -> "https://metacpan.org/release/Web-API"
+)

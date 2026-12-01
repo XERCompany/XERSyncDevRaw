@@ -1,0 +1,7 @@
+(
+"target" -> "libdc1394-utils"
+"deps" -> { "libc6"; "libdc1394-25" }
+"mode" -> "apt"
+"version" -> "2.2.6-4"
+"url" -> "https://sourceforge.net/projects/libdc1394/"
+)

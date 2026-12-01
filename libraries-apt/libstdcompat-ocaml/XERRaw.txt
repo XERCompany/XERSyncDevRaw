@@ -1,0 +1,7 @@
+(
+"target" -> "libstdcompat-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "18-1"
+"url" -> "https://github.com/thierry-martinez/stdcompat"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-spdylay"
+"deps" -> { "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.4.0-5"
+"url" -> "https://tatsuhiro-t.github.io/spdylay/"
+)

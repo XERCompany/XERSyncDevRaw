@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-filelock-prof"
+"deps" -> { "libghc-filelock-dev" }
+"mode" -> "apt"
+"version" -> "0.1.1.5-1build1"
+"url" -> "http://github.com/takano-akio/filelock"
+)

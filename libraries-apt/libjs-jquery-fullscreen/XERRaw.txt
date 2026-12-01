@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-fullscreen"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "12-3"
+"url" -> "http://tutorialzine.com/2012/02/enhance-your-website-fullscreen-api/"
+)

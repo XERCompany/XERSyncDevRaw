@@ -1,0 +1,7 @@
+(
+"target" -> "libmime-tools-perl"
+"deps" -> { "libconvert-binhex-perl"; "libmailtools-perl" }
+"mode" -> "apt"
+"version" -> "5.509-1"
+"url" -> "https://metacpan.org/release/MIME-tools"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libvpb1"
+"deps" -> { "libc6"; "libgcc-s1"; "libpci3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.2.61-1.2"
+)

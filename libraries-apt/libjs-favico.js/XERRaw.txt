@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-favico.js"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.10~dfsg1-6"
+"url" -> "http://lab.ejci.net/favico.js"
+)

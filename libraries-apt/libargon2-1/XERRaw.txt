@@ -1,0 +1,7 @@
+(
+"target" -> "libargon2-1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0~20171227-0.3"
+"url" -> "https://github.com/P-H-C/phc-winner-argon2"
+)

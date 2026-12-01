@@ -1,0 +1,7 @@
+(
+"target" -> "librunapp-perl"
+"deps" -> { "libapp-control-perl"; "libtemplate-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.13-2.1"
+"url" -> "https://metacpan.org/release/RunApp"
+)

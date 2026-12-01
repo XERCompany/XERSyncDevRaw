@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-markdown-it-html5-embed"
+"deps" -> { "libjs-markdown-it" }
+"mode" -> "apt"
+"version" -> "1.0.0+ds-10"
+"url" -> "https://github.com/cmrd-senya/markdown-it-html5-embed#readme"
+)

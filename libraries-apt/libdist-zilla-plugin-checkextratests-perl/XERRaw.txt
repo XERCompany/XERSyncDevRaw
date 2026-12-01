@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-checkextratests-perl"
+"deps" -> { "libdist-zilla-perl"; "libfile-pushd-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libpath-iterator-rule-perl"; "libpath-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.029-2"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-CheckExtraTests"
+)

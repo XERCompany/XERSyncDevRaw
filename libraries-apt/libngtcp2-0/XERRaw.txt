@@ -1,0 +1,7 @@
+(
+"target" -> "libngtcp2-0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.1.0+dfsg-1"
+"url" -> "https://github.com/ngtcp2/ngtcp2"
+)

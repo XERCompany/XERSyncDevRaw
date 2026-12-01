@@ -1,0 +1,7 @@
+(
+"target" -> "libwiringpi2"
+"deps" -> { "libc6"; "libcrypt1" }
+"mode" -> "apt"
+"version" -> "2.50-0ubuntu2"
+"url" -> "https://wiringpi.com/"
+)

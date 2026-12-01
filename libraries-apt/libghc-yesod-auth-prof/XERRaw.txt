@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-yesod-auth-prof"
+"deps" -> { "libghc-yesod-auth-dev" }
+"mode" -> "apt"
+"version" -> "1.6.10-1build7"
+"url" -> "http://www.yesodweb.com/"
+)

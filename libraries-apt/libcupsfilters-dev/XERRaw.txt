@@ -1,0 +1,7 @@
+(
+"target" -> "libcupsfilters-dev"
+"deps" -> { "libcupsfilters1" }
+"mode" -> "apt"
+"version" -> "1.28.15-0ubuntu1.5"
+"url" -> "http://www.openprinting.org/"
+)

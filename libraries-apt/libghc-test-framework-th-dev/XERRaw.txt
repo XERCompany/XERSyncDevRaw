@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-test-framework-th-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.4-12build6"
+"url" -> "https://github.com/finnsson/test-generator"
+)

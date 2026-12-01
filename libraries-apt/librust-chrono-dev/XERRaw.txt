@@ -1,0 +1,7 @@
+(
+"target" -> "librust-chrono-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.19-3"
+"url" -> "https://github.com/chronotope/chrono"
+)

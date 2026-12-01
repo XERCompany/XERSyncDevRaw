@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-yajl"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.1.0-3"
+"url" -> "https://lloyd.github.io/yajl/"
+)

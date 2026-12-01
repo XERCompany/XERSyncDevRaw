@@ -1,0 +1,6 @@
+(
+"target" -> "libcrypt-ciphersaber-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.01-2.1"
+)

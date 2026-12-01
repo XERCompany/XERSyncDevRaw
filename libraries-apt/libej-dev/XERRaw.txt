@@ -1,0 +1,7 @@
+(
+"target" -> "libej-dev"
+"deps" -> { "libej0" }
+"mode" -> "apt"
+"version" -> "4.8.8+repack-2"
+"url" -> "http://expeyes.in/"
+)

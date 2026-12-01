@@ -1,0 +1,7 @@
+(
+"target" -> "libmongoclient-dev"
+"deps" -> { "libmongoclient0" }
+"mode" -> "apt"
+"version" -> "1.1.3-3.1build1"
+"url" -> "https://mongodb.github.io/mongo-cxx-driver/"
+)

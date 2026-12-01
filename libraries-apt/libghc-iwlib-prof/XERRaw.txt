@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-iwlib-prof"
+"deps" -> { "libiw-dev"; "libghc-iwlib-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0-4build2"
+"url" -> "https://github.com/jaor/iwlib"
+)

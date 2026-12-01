@@ -1,0 +1,7 @@
+(
+"target" -> "libec-dev"
+"deps" -> { "libec8" }
+"mode" -> "apt"
+"version" -> "20210625-1build1"
+"url" -> "https://github.com/JohnCremona/eclib/"
+)

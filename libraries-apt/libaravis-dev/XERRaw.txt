@@ -1,0 +1,7 @@
+(
+"target" -> "libaravis-dev"
+"deps" -> { "libaravis-0.8-0"; "libglib2.0-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "0.8.20-1"
+"url" -> "https://wiki.gnome.org/Projects/Aravis"
+)

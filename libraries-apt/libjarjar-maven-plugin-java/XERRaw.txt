@@ -1,0 +1,7 @@
+(
+"target" -> "libjarjar-maven-plugin-java"
+"deps" -> { "libasm-java"; "libmaven-common-artifact-filters-java"; "libmaven3-core-java"; "libplexus-archiver-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "1.9-8"
+"url" -> "http://sonatype.github.com/jarjar-maven-plugin/"
+)

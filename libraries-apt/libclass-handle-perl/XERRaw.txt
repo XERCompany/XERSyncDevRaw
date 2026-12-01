@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-handle-perl"
+"deps" -> { "libclass-inspector-perl"; "libclass-isa-perl" }
+"mode" -> "apt"
+"version" -> "1.07-3"
+"url" -> "https://metacpan.org/release/Class-Handle"
+)

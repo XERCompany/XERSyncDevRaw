@@ -1,0 +1,7 @@
+(
+"target" -> "libecore-x1"
+"deps" -> { "libc6"; "libecore-input1"; "libecore1"; "libeina1a"; "libx11-6"; "libx11-xcb1"; "libxcomposite1"; "libxcursor1"; "libxdamage1"; "libxext6"; "libxfixes3"; "libxi6"; "libxinerama1"; "libxrandr2"; "libxrender1"; "libxss1"; "libxtst6" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "https://www.enlightenment.org"
+)

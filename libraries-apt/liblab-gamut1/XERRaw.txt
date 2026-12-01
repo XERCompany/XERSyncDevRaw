@@ -1,0 +1,7 @@
+(
+"target" -> "liblab-gamut1"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.42.2-6"
+"url" -> "https://www.graphviz.org/"
+)

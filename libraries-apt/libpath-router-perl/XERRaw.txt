@@ -1,0 +1,7 @@
+(
+"target" -> "libpath-router-perl"
+"deps" -> { "libsub-exporter-perl"; "libclone-pp-perl"; "libeval-closure-perl"; "libmoo-perl"; "libtest-deep-perl"; "libtry-tiny-perl"; "libtype-tiny-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "0.15-1.1"
+"url" -> "https://metacpan.org/pod/Path::Router"
+)

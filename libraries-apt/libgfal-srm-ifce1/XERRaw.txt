@@ -1,0 +1,7 @@
+(
+"target" -> "libgfal-srm-ifce1"
+"deps" -> { "libc6"; "libcgsi-gsoap1"; "libglib2.0-0"; "libgsoap-2.8.117" }
+"mode" -> "apt"
+"version" -> "1.24.5-1build1"
+"url" -> "https://dmc-docs.web.cern.ch/dmc-docs/srm-ifce.html"
+)

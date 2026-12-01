@@ -1,0 +1,7 @@
+(
+"target" -> "lib32gcc-10-dev-s390x-cross"
+"deps" -> { "lib32gcc-s1-s390x-cross"; "lib32gomp1-s390x-cross"; "lib32itm1-s390x-cross"; "lib32atomic1-s390x-cross"; "lib32asan6-s390x-cross"; "lib32ubsan1-s390x-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-8ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

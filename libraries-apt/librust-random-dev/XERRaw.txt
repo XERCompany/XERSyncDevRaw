@@ -1,0 +1,7 @@
+(
+"target" -> "librust-random-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.12.2-2"
+"url" -> "https://github.com/stainless-steel/random"
+)

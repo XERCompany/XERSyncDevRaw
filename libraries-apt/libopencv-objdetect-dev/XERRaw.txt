@@ -1,0 +1,7 @@
+(
+"target" -> "libopencv-objdetect-dev"
+"deps" -> { "libopencv-highgui-dev"; "libopencv-ml-dev"; "libopencv-objdetect4.5d" }
+"mode" -> "apt"
+"version" -> "4.5.4+dfsg-9ubuntu4"
+"url" -> "https://opencv.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libzeitgeist-2.0-dev"
+"deps" -> { "libglib2.0-dev"; "libzeitgeist-2.0-0" }
+"mode" -> "apt"
+"version" -> "1.0.3-4ubuntu1"
+"url" -> "https://zeitgeist.freedesktop.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgnome-todo-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.28.1-6ubuntu1"
+"url" -> "https://wiki.gnome.org/Apps/Todo"
+)

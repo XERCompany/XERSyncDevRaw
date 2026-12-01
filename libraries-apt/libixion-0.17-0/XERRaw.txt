@@ -1,0 +1,7 @@
+(
+"target" -> "libixion-0.17-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.17.0-3build1"
+"url" -> "https://gitlab.com/ixion/ixion"
+)

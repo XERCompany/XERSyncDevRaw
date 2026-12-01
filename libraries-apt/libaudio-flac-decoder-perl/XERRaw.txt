@@ -1,0 +1,7 @@
+(
+"target" -> "libaudio-flac-decoder-perl"
+"deps" -> { "libc6"; "libflac8" }
+"mode" -> "apt"
+"version" -> "0.3+dfsg-3build2"
+"url" -> "https://metacpan.org/release/Audio-FLAC-Decoder"
+)

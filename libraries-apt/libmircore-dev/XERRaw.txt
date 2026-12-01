@@ -1,0 +1,7 @@
+(
+"target" -> "libmircore-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.7.0-0ubuntu3"
+"url" -> "https://mir-server.io/"
+)

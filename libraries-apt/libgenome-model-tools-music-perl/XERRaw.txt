@@ -1,0 +1,7 @@
+(
+"target" -> "libgenome-model-tools-music-perl"
+"deps" -> { "libgenome-perl"; "libregexp-common-perl"; "libstatistics-distributions-perl"; "libtext-csv-xs-perl"; "libbit-vector-perl" }
+"mode" -> "apt"
+"version" -> "0.04-5"
+"url" -> "https://metacpan.org/release/Genome-Model-Tools-Music"
+)

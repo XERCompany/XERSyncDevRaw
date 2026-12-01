@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-ui-touch-punch"
+"deps" -> { "libjs-jquery-ui" }
+"mode" -> "apt"
+"version" -> "0.0~git20141218.2.4bc0091+dfsg1-4.1"
+"url" -> "https://github.com/furf/jquery-ui-touch-punch"
+)

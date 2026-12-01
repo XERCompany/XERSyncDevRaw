@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-socks-perl"
+"deps" -> { "libnet-dns-perl" }
+"mode" -> "apt"
+"version" -> "0.03-15"
+"url" -> "https://metacpan.org/release/SOCKS"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libaudiofile1"
+"deps" -> { "libc6"; "libflac8"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.3.6-5build1"
+"url" -> "http://audiofile.68k.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libregexp-common-email-address-perl"
+"deps" -> { "libemail-address-perl"; "libregexp-common-perl" }
+"mode" -> "apt"
+"version" -> "1.01-5"
+"url" -> "https://metacpan.org/release/Regexp-Common-Email-Address"
+)

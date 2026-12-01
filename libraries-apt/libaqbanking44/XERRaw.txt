@@ -1,0 +1,7 @@
+(
+"target" -> "libaqbanking44"
+"deps" -> { "libc6"; "libgmp10"; "libgwenhywfar79"; "libxml2"; "libxmlsec1"; "libaqbanking-data" }
+"mode" -> "apt"
+"version" -> "6.4.3beta-1"
+"url" -> "http://www.aquamaniac.de/aqbanking/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcharts4j-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.3-4"
+"url" -> "https://github.com/julienchastang/charts4j/"
+)

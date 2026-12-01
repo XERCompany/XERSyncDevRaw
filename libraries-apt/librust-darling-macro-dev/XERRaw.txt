@@ -1,0 +1,6 @@
+(
+"target" -> "librust-darling-macro-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.10.2-1"
+)

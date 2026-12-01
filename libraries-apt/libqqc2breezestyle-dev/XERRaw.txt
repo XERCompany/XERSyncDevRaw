@@ -1,0 +1,7 @@
+(
+"target" -> "libqqc2breezestyle-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.24.4-0ubuntu1"
+"url" -> "https://invent.kde.org/plasma/qqc2-breeze-style"
+)

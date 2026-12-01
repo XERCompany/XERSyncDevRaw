@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-protectcsrf-perl"
+"deps" -> { "libcgi-application-plugin-session-perl"; "libhtml-parser-perl" }
+"mode" -> "apt"
+"version" -> "1.01-2.1"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-ProtectCSRF"
+)

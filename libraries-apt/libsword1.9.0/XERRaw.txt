@@ -1,0 +1,7 @@
+(
+"target" -> "libsword1.9.0"
+"deps" -> { "libsword-common"; "libbz2-1.0"; "libc6"; "libclucene-core1v5"; "libcurl3-gnutls"; "libgcc-s1"; "libicu70"; "liblzma5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.9.0+dfsg-4build3"
+"url" -> "https://www.crosswire.org/sword/"
+)

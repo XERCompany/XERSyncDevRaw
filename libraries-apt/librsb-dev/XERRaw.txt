@@ -1,0 +1,7 @@
+(
+"target" -> "librsb-dev"
+"deps" -> { "librsb0" }
+"mode" -> "apt"
+"version" -> "1.3.0.0+dfsg-6"
+"url" -> "http://librsb.sourceforge.net"
+)

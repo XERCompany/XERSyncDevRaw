@@ -1,0 +1,7 @@
+(
+"target" -> "libcsexp-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5.1-1build1"
+"url" -> "https://github.com/ocaml-dune/csexp"
+)

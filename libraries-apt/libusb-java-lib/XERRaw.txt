@@ -1,0 +1,7 @@
+(
+"target" -> "libusb-java-lib"
+"deps" -> { "libc6"; "libusb-0.1-4" }
+"mode" -> "apt"
+"version" -> "0.8+ztex20090101-9build1"
+"url" -> "http://libusbjava.sf.net"
+)

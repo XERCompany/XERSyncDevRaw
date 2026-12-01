@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-cssom"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.4-3"
+"url" -> "https://github.com/NV/CSSOM"
+)

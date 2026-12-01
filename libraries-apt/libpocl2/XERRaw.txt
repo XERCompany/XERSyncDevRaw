@@ -1,0 +1,7 @@
+(
+"target" -> "libpocl2"
+"deps" -> { "libpocl2-common"; "libc6"; "libclang-cpp11"; "libgcc-s1"; "libhwloc15"; "libllvm11"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.8-3"
+"url" -> "http://portablecl.org"
+)

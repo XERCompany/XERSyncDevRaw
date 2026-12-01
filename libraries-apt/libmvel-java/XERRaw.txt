@@ -1,0 +1,7 @@
+(
+"target" -> "libmvel-java"
+"deps" -> { "libasm-java" }
+"mode" -> "apt"
+"version" -> "2.4.4-1"
+"url" -> "https://github.com/mvel/mvel/"
+)

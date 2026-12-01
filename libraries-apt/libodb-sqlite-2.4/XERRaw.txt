@@ -1,0 +1,7 @@
+(
+"target" -> "libodb-sqlite-2.4"
+"deps" -> { "libc6"; "libgcc-s1"; "libodb-2.4"; "libsqlite3-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.4.0-1build3"
+"url" -> "http://www.codesynthesis.com/products/odb"
+)

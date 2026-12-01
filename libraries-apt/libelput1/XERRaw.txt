@@ -1,0 +1,7 @@
+(
+"target" -> "libelput1"
+"deps" -> { "libc6"; "libecore-input1"; "libecore1"; "libeeze1"; "libeina1a"; "libinput10"; "libudev1"; "libxkbcommon0" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "https://www.enlightenment.org"
+)

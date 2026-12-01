@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-pandoc-perl"
+"deps" -> { "libpandoc-elements-perl"; "libpandoc-wrapper-perl"; "libpod-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.5.0-3"
+"url" -> "https://metacpan.org/release/Pod-Pandoc"
+)

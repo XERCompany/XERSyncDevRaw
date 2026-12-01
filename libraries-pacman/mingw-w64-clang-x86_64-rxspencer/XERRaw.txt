@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-rxspencer"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.9.0-2"
+"url" -> "https://garyhouston.github.io/regex/"
+)

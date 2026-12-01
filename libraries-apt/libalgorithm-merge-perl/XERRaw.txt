@@ -1,0 +1,7 @@
+(
+"target" -> "libalgorithm-merge-perl"
+"deps" -> { "libalgorithm-diff-perl" }
+"mode" -> "apt"
+"version" -> "0.08-3"
+"url" -> "https://metacpan.org/release/Algorithm-Merge"
+)

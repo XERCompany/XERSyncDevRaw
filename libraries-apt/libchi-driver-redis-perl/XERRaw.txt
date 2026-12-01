@@ -1,0 +1,7 @@
+(
+"target" -> "libchi-driver-redis-perl"
+"deps" -> { "libchi-perl"; "libmoo-perl"; "libredis-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.10-3"
+"url" -> "https://metacpan.org/release/CHI-Driver-Redis"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-cookies-perl"
+"deps" -> { "libhttp-date-perl"; "libhttp-message-perl" }
+"mode" -> "apt"
+"version" -> "6.10-1"
+"url" -> "https://metacpan.org/release/HTTP-Cookies"
+)

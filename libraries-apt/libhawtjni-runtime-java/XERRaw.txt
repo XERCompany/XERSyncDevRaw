@@ -1,0 +1,7 @@
+(
+"target" -> "libhawtjni-runtime-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.17-1"
+"url" -> "http://fusesource.com/forge/sites/hawtjni/"
+)

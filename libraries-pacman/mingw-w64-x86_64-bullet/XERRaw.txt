@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-bullet"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-freeglut"; "mingw-w64-x86_64-openvr" }
+"mode" -> "pacman"
+"version" -> "3.25-11"
+"url" -> "https://www.bulletphysics.com/Bullet/"
+)

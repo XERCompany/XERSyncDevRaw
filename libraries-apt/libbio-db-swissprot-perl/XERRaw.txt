@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-db-swissprot-perl"
+"deps" -> { "libbio-perl-perl"; "libhttp-message-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.7.4-1"
+"url" -> "https://metacpan.org/release/Bio-DB-SwissProt"
+)

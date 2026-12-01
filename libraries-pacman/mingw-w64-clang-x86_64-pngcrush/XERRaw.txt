@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-pngcrush"
+"deps" -> { "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.8.13-3"
+"url" -> "https://pmt.sourceforge.io/pngcrush"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-test-anyevent-perl"
+"deps" -> { "libanyevent-perl"; "libplack-perl" }
+"mode" -> "apt"
+"version" -> "0.08-1"
+"url" -> "https://github.com/hoelzro/plack-test-anyevent"
+)

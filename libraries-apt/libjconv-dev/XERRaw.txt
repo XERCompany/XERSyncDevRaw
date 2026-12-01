@@ -1,0 +1,6 @@
+(
+"target" -> "libjconv-dev"
+"deps" -> { "libjconv2" }
+"mode" -> "apt"
+"version" -> "2.8-7"
+)

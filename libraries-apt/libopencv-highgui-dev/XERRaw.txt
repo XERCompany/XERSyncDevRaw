@@ -1,0 +1,7 @@
+(
+"target" -> "libopencv-highgui-dev"
+"deps" -> { "libavcodec-dev"; "libavformat-dev"; "libswresample-dev"; "libdc1394-dev"; "libgphoto2-dev"; "libjpeg-dev"; "libopencv-highgui4.5d"; "libopencv-videoio-dev"; "libopenexr-dev"; "libpng-dev"; "libraw1394-dev"; "libswscale-dev"; "libtiff-dev" }
+"mode" -> "apt"
+"version" -> "4.5.4+dfsg-9ubuntu4"
+"url" -> "https://opencv.org"
+)

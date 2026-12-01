@@ -1,0 +1,7 @@
+(
+"target" -> "libtie-toobject-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.03-4"
+"url" -> "https://metacpan.org/release/Tie-ToObject"
+)

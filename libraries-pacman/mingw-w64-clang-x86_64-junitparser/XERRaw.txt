@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-junitparser"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "3.2.0-4"
+"url" -> "https://junitparser.readthedocs.io/"
+)

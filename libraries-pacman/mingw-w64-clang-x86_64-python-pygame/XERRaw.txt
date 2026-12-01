@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pygame"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-flac"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libmodplug"; "mingw-w64-clang-x86_64-libogg"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-libvorbis"; "mingw-w64-clang-x86_64-libwebp"; "mingw-w64-clang-x86_64-mpg123"; "mingw-w64-clang-x86_64-opus"; "mingw-w64-clang-x86_64-opusfile"; "mingw-w64-clang-x86_64-portmidi"; "mingw-w64-clang-x86_64-sdl2-image"; "mingw-w64-clang-x86_64-sdl2-mixer"; "mingw-w64-clang-x86_64-sdl2-ttf"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "2.6.1-10"
+"url" -> "https://www.pygame.org"
+)

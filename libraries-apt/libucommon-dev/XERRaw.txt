@@ -1,0 +1,7 @@
+(
+"target" -> "libucommon-dev"
+"deps" -> { "libgnutls28-dev"; "libucommon8" }
+"mode" -> "apt"
+"version" -> "7.0.0-20ubuntu2"
+"url" -> "http://www.gnu.org/software/commoncpp/"
+)

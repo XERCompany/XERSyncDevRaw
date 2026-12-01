@@ -1,0 +1,7 @@
+(
+"target" -> "libgimp2.0-dev"
+"deps" -> { "libc6"; "libgimp2.0"; "libglib2.0-0"; "libgegl-dev"; "libgtk2.0-dev" }
+"mode" -> "apt"
+"version" -> "2.10.30-1build1"
+"url" -> "https://www.gimp.org/"
+)

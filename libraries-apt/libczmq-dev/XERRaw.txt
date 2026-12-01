@@ -1,0 +1,7 @@
+(
+"target" -> "libczmq-dev"
+"deps" -> { "libnss3-dev"; "libzmq3-dev"; "libsystemd-dev"; "libczmq4" }
+"mode" -> "apt"
+"version" -> "4.2.1-1"
+"url" -> "http://czmq.zeromq.org/"
+)

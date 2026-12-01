@@ -1,0 +1,7 @@
+(
+"target" -> "libgcc-9-dev-mips64r6-cross"
+"deps" -> { "libgcc-s1-mips64r6-cross"; "libgomp1-mips64r6-cross"; "libatomic1-mips64r6-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

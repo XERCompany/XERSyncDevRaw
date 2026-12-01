@@ -1,0 +1,7 @@
+(
+"target" -> "libdynamic-reconfigure-config-init-mutex-dev"
+"deps" -> { "libdynamic-reconfigure-config-init-mutex0d"; "libroscpp-core-dev"; "libstd-msgs-dev"; "libboost-dev" }
+"mode" -> "apt"
+"version" -> "1.7.2-1"
+"url" -> "https://wiki.ros.org/dynamic_reconfigure"
+)

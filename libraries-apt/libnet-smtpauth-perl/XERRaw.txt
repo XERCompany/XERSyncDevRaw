@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-smtpauth-perl"
+"deps" -> { "libauthen-sasl-perl"; "libdigest-hmac-perl" }
+"mode" -> "apt"
+"version" -> "0.08-4.1"
+"url" -> "https://metacpan.org/release/Net-SMTP_auth"
+)

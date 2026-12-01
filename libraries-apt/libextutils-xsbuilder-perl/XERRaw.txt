@@ -1,0 +1,7 @@
+(
+"target" -> "libextutils-xsbuilder-perl"
+"deps" -> { "libparse-recdescent-perl"; "libtie-ixhash-perl" }
+"mode" -> "apt"
+"version" -> "0.28-3"
+"url" -> "https://metacpan.org/release/ExtUtils-XSBuilder"
+)

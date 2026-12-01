@@ -1,0 +1,7 @@
+(
+"target" -> "liblwjgl-java"
+"deps" -> { "libjinput-java"; "liblwjgl-java-jni" }
+"mode" -> "apt"
+"version" -> "2.9.3+dfsg-5"
+"url" -> "https://www.lwjgl.org"
+)

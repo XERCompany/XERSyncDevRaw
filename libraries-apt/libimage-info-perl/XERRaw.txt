@@ -1,0 +1,7 @@
+(
+"target" -> "libimage-info-perl"
+"deps" -> { "libimage-base-bundle-perl"; "libio-string-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "1.42-1"
+"url" -> "https://metacpan.org/release/Image-Info"
+)

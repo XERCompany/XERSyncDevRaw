@@ -1,0 +1,7 @@
+(
+"target" -> "libdbus-glib2.0-cil"
+"deps" -> { "libdbus2.0-cil"; "libglib2.0-0"; "libmono-corlib4.5-cil" }
+"mode" -> "apt"
+"version" -> "0.6.0-1.1"
+"url" -> "http://github.com/mono/dbus-sharp-glib"
+)

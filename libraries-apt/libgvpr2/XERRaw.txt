@@ -1,0 +1,7 @@
+(
+"target" -> "libgvpr2"
+"deps" -> { "libc6"; "libcdt5"; "libcgraph6" }
+"mode" -> "apt"
+"version" -> "2.42.2-6"
+"url" -> "https://www.graphviz.org/"
+)

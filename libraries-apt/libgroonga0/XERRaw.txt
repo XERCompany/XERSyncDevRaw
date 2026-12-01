@@ -1,0 +1,7 @@
+(
+"target" -> "libgroonga0"
+"deps" -> { "libc6"; "libgcc-s1"; "liblz4-1"; "libmsgpackc2"; "libstdc++6"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "12.0.0-1"
+"url" -> "https://groonga.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libubootenv0.1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.3.2-1build1"
+"url" -> "https://github.com/sbabic/libubootenv"
+)

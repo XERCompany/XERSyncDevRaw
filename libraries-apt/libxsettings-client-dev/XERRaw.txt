@@ -1,0 +1,7 @@
+(
+"target" -> "libxsettings-client-dev"
+"deps" -> { "libxsettings-client0"; "libx11-dev"; "libxsettings-dev" }
+"mode" -> "apt"
+"version" -> "0.17-10"
+"url" -> "http://standards.freedesktop.org/xsettings-spec/0.5/"
+)

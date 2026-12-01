@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-flask-wtf"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-flask"; "mingw-w64-clang-x86_64-python-flask-babel"; "mingw-w64-clang-x86_64-python-wtforms"; "mingw-w64-clang-x86_64-python-werkzeug" }
+"mode" -> "pacman"
+"version" -> "1.3.0-1"
+"url" -> "https://github.com/wtforms/flask-wtf"
+)

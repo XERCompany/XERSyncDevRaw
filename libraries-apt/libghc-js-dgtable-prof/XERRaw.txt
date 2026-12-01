@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-js-dgtable-prof"
+"deps" -> { "libghc-js-dgtable-dev" }
+"mode" -> "apt"
+"version" -> "0.5.2-2build1"
+"url" -> "https://github.com/ndmitchell/js-dgtable#readme"
+)

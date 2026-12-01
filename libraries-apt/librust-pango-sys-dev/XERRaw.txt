@@ -1,0 +1,7 @@
+(
+"target" -> "librust-pango-sys-dev"
+"deps" -> { "libpango1.0-dev" }
+"mode" -> "apt"
+"version" -> "0.14.0-1"
+"url" -> "http://gtk-rs.org/"
+)

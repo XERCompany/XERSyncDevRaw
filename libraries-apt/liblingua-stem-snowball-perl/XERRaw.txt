@@ -1,0 +1,7 @@
+(
+"target" -> "liblingua-stem-snowball-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.952-3build6"
+"url" -> "https://metacpan.org/release/Lingua-Stem-Snowball/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libopengl-xscreensaver-perl"
+"deps" -> { "libc6"; "libgl1"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "0.05-1build8"
+"url" -> "https://metacpan.org/release/OpenGL-XScreenSaver/"
+)

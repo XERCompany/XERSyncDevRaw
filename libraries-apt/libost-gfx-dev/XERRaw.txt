@@ -1,0 +1,7 @@
+(
+"target" -> "libost-gfx-dev"
+"deps" -> { "libost-gfx2.3" }
+"mode" -> "apt"
+"version" -> "2.3.1-2build1"
+"url" -> "https://www.openstructure.org"
+)

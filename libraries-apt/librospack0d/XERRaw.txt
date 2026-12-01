@@ -1,0 +1,7 @@
+(
+"target" -> "librospack0d"
+"deps" -> { "libboost-filesystem1.74.0"; "libboost-program-options1.74.0"; "libc6"; "libgcc-s1"; "libpython3.10"; "libstdc++6"; "libtinyxml2-9" }
+"mode" -> "apt"
+"version" -> "2.6.2-7build2"
+"url" -> "https://wiki.ros.org/rospack"
+)

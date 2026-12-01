@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-recode"
+"deps" -> { "mingw-w64-clang-x86_64-gettext-runtime" }
+"mode" -> "pacman"
+"version" -> "3.7.17-1"
+"url" -> "https://github.com/rrthomas/recode"
+)

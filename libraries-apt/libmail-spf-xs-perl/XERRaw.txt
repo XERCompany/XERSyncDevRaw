@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-spf-xs-perl"
+"deps" -> { "libc6"; "libspf2-2"; "libstring-escape-perl" }
+"mode" -> "apt"
+"version" -> "1.2.10-7.1ubuntu1"
+"url" -> "http://www.libspf2.org/"
+)

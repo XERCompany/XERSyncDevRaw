@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-auth-openidc"
+"deps" -> { "libapr1"; "libaprutil1"; "libc6"; "libcjose0"; "libcurl4"; "libhiredis0.14"; "libjansson4"; "libpcre3"; "libssl3" }
+"mode" -> "apt"
+"version" -> "2.4.11-1"
+"url" -> "https://github.com/zmartzone/mod_auth_openidc"
+)

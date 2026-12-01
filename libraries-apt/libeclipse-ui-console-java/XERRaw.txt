@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-ui-console-java"
+"deps" -> { "libeclipse-core-variables-java"; "libeclipse-debug-core-java"; "libeclipse-core-commands-java"; "libeclipse-core-expressions-java"; "libeclipse-core-jobs-java"; "libeclipse-core-runtime-java"; "libeclipse-jface-java"; "libeclipse-jface-text-java"; "libeclipse-text-java"; "libeclipse-ui-workbench-java"; "libeclipse-ui-workbench-texteditor-java"; "libequinox-common-java"; "libequinox-preferences-java"; "libequinox-registry-java"; "libicu4j-java"; "libswt-gtk-4-java" }
+"mode" -> "apt"
+"version" -> "3.11.100+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/eclipse/debug/"
+)

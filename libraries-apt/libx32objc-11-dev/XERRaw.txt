@@ -1,0 +1,7 @@
+(
+"target" -> "libx32objc-11-dev"
+"deps" -> { "libx32gcc-11-dev"; "libx32objc4" }
+"mode" -> "apt"
+"version" -> "11.2.0-19ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

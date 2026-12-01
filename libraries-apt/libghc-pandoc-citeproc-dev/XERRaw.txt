@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pandoc-citeproc-dev"
+"deps" -> { "libghc-pandoc-citeproc-data"; "libbibutils8"; "libc6"; "libcmark-gfm-extensions0.29.0.gfm.3"; "libcmark-gfm0.29.0.gfm.3"; "libgmp10"; "libicu70"; "libpcre3"; "libyaml-0-2" }
+"mode" -> "apt"
+"version" -> "0.17.0.1-1build5"
+"url" -> "https://github.com/jgm/pandoc-citeproc"
+)

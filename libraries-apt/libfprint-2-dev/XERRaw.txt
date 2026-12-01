@@ -1,0 +1,7 @@
+(
+"target" -> "libfprint-2-dev"
+"deps" -> { "libfprint-2-2" }
+"mode" -> "apt"
+"version" -> "1:1.94.3+tod1-0ubuntu2~22.04.08"
+"url" -> "https://www.freedesktop.org/wiki/Software/fprint/libfprint"
+)

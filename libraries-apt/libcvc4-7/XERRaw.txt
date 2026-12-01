@@ -1,0 +1,7 @@
+(
+"target" -> "libcvc4-7"
+"deps" -> { "libc6"; "libcln6"; "libcryptominisat5-5.8"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.8-2"
+"url" -> "https://cvc4.github.io/"
+)

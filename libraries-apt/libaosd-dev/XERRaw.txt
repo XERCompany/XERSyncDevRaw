@@ -1,0 +1,7 @@
+(
+"target" -> "libaosd-dev"
+"deps" -> { "libaosd2"; "libaosd-text2" }
+"mode" -> "apt"
+"version" -> "0.2.7-1.1ubuntu2"
+"url" -> "http://www.atheme.org/project/libaosd"
+)

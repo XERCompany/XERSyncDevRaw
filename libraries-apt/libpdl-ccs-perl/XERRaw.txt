@@ -1,0 +1,7 @@
+(
+"target" -> "libpdl-ccs-perl"
+"deps" -> { "libc6"; "libpdl-vectorvalued-perl" }
+"mode" -> "apt"
+"version" -> "1.23.18-1"
+"url" -> "https://metacpan.org/release/PDL-CCS"
+)

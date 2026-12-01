@@ -1,0 +1,7 @@
+(
+"target" -> "libjswingreader-java"
+"deps" -> { "libmail-java" }
+"mode" -> "apt"
+"version" -> "0.3-3"
+"url" -> "http://jswingreader.sourceforge.net"
+)

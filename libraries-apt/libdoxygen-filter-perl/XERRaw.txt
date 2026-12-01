@@ -1,0 +1,7 @@
+(
+"target" -> "libdoxygen-filter-perl"
+"deps" -> { "libpod-pom-perl"; "liblog-log4perl-perl" }
+"mode" -> "apt"
+"version" -> "1.72-2.1"
+"url" -> "http://github.com/jordan2175/doxygen-filter-perl"
+)

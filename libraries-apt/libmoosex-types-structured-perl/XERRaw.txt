@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-types-structured-perl"
+"deps" -> { "libdevel-partialdump-perl"; "libmoosex-types-perl"; "libmoose-perl"; "libnamespace-clean-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.36-1.1"
+"url" -> "https://metacpan.org/release/MooseX-Types-Structured"
+)

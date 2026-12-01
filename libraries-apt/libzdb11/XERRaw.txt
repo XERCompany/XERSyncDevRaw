@@ -1,0 +1,7 @@
+(
+"target" -> "libzdb11"
+"deps" -> { "libc6"; "libmysqlclient21"; "libpq5"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "3.1-0.2ubuntu1"
+"url" -> "http://tildeslash.com/libzdb"
+)

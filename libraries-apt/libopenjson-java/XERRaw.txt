@@ -1,0 +1,7 @@
+(
+"target" -> "libopenjson-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.12-2"
+"url" -> "https://github.com/openjson/openjson"
+)

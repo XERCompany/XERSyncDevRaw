@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-reporting-exec-java"
+"deps" -> { "libmaven-reporting-api-java"; "libmaven-resolver-java"; "libmaven-shared-utils-java"; "libmaven3-core-java" }
+"mode" -> "apt"
+"version" -> "1.4-3build1"
+"url" -> "http://maven.apache.org/shared/maven-reporting-exec/"
+)

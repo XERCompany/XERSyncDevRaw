@@ -1,0 +1,7 @@
+(
+"target" -> "lib2geom1.1.0"
+"deps" -> { "libc6"; "libcairo2"; "libdouble-conversion3"; "libgcc-s1"; "libglib2.0-0"; "libgsl27"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.1-2build1"
+"url" -> "https://gitlab.com/inkscape/lib2geom"
+)

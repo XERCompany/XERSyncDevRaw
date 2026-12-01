@@ -1,0 +1,7 @@
+(
+"target" -> "libjcabi-aspects-java"
+"deps" -> { "libaspectj-java"; "libgeronimo-validation-1.1-spec-java"; "libjcabi-log-java" }
+"mode" -> "apt"
+"version" -> "0.22.6-1"
+"url" -> "https://aspects.jcabi.com/"
+)

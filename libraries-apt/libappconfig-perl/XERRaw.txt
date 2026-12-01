@@ -1,0 +1,6 @@
+(
+"target" -> "libappconfig-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.71-2.1"
+)

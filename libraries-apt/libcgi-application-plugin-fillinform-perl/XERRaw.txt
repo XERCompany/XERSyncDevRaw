@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-fillinform-perl"
+"deps" -> { "libcgi-application-perl"; "libhtml-fillinform-perl" }
+"mode" -> "apt"
+"version" -> "1.15-2.1"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-FillInForm"
+)

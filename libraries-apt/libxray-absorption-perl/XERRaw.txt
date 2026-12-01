@@ -1,0 +1,7 @@
+(
+"target" -> "libxray-absorption-perl"
+"deps" -> { "libchemistry-elements-perl"; "libmath-spline-perl"; "libreadonly-perl"; "libstatistics-descriptive-perl" }
+"mode" -> "apt"
+"version" -> "3.0.1-3"
+"url" -> "http://cars9.uchicago.edu/~ravel/software/"
+)

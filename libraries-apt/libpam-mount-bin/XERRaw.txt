@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-mount-bin"
+"deps" -> { "libc6"; "libcryptsetup12"; "libhx32"; "libpam-mount" }
+"mode" -> "apt"
+"version" -> "2.18-2build2"
+"url" -> "http://pam-mount.sourceforge.net/"
+)

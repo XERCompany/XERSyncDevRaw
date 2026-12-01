@@ -1,0 +1,6 @@
+(
+"target" -> "libpython3.11"
+"deps" -> { "libpython3.11-stdlib"; "libc6"; "libexpat1" }
+"mode" -> "apt"
+"version" -> "3.11.0~rc1-1~22.04.1"
+)

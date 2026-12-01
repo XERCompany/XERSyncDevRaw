@@ -1,0 +1,7 @@
+(
+"target" -> "libomp-12-dev"
+"deps" -> { "libomp5-12"; "libc6"; "libelf1"; "libffi8"; "libgcc-s1"; "libstdc++6"; "libunwind-12" }
+"mode" -> "apt"
+"version" -> "1:12.0.1-19ubuntu3"
+"url" -> "https://www.llvm.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjreen-qt5-1"
+"deps" -> { "libc6"; "libgcc-s1"; "libgsasl7"; "libqt5core5a"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.2.0-2.1fakesync1build1"
+"url" -> "https://qutim.org/jreen"
+)

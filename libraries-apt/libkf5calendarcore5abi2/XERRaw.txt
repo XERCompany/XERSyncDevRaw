@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5calendarcore5abi2"
+"deps" -> { "libc6"; "libical3"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5:5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kcalendarcore"
+)

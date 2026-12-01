@@ -1,0 +1,7 @@
+(
+"target" -> "libdart-gui-osg6.12"
+"deps" -> { "libassimp5"; "libboost-filesystem1.74.0"; "libc6"; "libdart-external-imgui6.12"; "libdart6.12"; "libgcc-s1"; "libglx0"; "libopenscenegraph161"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

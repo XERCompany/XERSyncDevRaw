@@ -1,0 +1,6 @@
+(
+"target" -> "libdt-utils-dev"
+"deps" -> { "libdt-utils5" }
+"mode" -> "apt"
+"version" -> "2021.03.0+ds-2"
+)

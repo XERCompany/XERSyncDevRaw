@@ -1,0 +1,7 @@
+(
+"target" -> "libsecrecy-dev"
+"deps" -> { "libgpgme-dev" }
+"mode" -> "apt"
+"version" -> "0.0.5+ds-2"
+"url" -> "https://gitlab.com/german.tischler/libsecrecy"
+)

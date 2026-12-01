@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-blockui"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "2.70-5"
+"url" -> "https://malsup.com/jquery/block/"
+)

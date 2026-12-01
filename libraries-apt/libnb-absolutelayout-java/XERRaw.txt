@@ -1,0 +1,7 @@
+(
+"target" -> "libnb-absolutelayout-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "12.1-3"
+"url" -> "https://netbeans.org/"
+)

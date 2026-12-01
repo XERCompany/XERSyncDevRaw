@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-data-default-prof"
+"deps" -> { "libghc-data-default-dev" }
+"mode" -> "apt"
+"version" -> "0.7.1.1-5build2"
+"url" -> "http://hackage.haskell.org/package/data-default"
+)

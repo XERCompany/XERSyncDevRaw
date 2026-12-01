@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-barada"
+"deps" -> { "libboost-filesystem1.74.0"; "libc6"; "libgcc-s1"; "libpam0g"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.5-3.1build13"
+"url" -> "http://barada.sourceforge.net/"
+)

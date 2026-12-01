@@ -1,0 +1,7 @@
+(
+"target" -> "libxio0-dbg"
+"deps" -> { "libxio0" }
+"mode" -> "apt"
+"version" -> "1.7-2ubuntu1"
+"url" -> "http://www.accelio.org/"
+)

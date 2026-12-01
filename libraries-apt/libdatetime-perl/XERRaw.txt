@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-perl"
+"deps" -> { "libc6"; "libdatetime-locale-perl"; "libdatetime-timezone-perl"; "libnamespace-autoclean-perl"; "libparams-validationcompiler-perl"; "libspecio-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "2:1.55-1build1"
+"url" -> "https://github.com/houseabsolute/DateTime.pm/wiki"
+)

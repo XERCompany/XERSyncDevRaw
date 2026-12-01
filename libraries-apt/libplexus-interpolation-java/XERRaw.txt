@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-interpolation-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.26-1"
+"url" -> "https://github.com/codehaus-plexus/plexus-interpolation"
+)

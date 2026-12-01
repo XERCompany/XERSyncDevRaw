@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-lang-java"
+"deps" -> { "libcommons-parent-java" }
+"mode" -> "apt"
+"version" -> "2.6-9"
+"url" -> "http://commons.apache.org/lang/"
+)

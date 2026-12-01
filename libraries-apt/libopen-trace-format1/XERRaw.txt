@@ -1,0 +1,7 @@
+(
+"target" -> "libopen-trace-format1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.12.5+dfsg-8"
+"url" -> "http://www.tu-dresden.de/zih/otf"
+)

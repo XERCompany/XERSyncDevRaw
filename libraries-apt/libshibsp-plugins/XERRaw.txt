@@ -1,0 +1,7 @@
+(
+"target" -> "libshibsp-plugins"
+"deps" -> { "libc6"; "libgcc-s1"; "libgssapi-krb5-2"; "liblog4shib2"; "libmemcached11"; "libodbc2"; "libsaml12"; "libshibsp10"; "libstdc++6"; "libxerces-c3.2"; "libxmltooling10" }
+"mode" -> "apt"
+"version" -> "3.3.0+dfsg1-1"
+"url" -> "https://shibboleth.net/"
+)

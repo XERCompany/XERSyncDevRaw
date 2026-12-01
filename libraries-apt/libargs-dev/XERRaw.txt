@@ -1,0 +1,7 @@
+(
+"target" -> "libargs-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6.2.6-1ubuntu1"
+"url" -> "https://github.com/Taywee/args"
+)

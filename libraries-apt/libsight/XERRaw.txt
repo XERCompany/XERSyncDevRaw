@@ -1,0 +1,7 @@
+(
+"target" -> "libsight"
+"deps" -> { "libarchive13"; "libboost-filesystem1.74.0"; "libboost-iostreams1.74.0"; "libboost-locale1.74.0"; "libboost-log1.74.0"; "libboost-program-options1.74.0"; "libboost-thread1.74.0"; "libc6"; "libcamp0.8"; "libceres2"; "libdcmtk16"; "libgcc-s1"; "libgdcm3.0"; "libgl1"; "libgomp1"; "libinsighttoolkit5.2"; "libogre1.12.10"; "libopencv-calib3d4.5d"; "libopencv-contrib4.5d"; "libopencv-core4.5d"; "libopencv-flann4.5d"; "libopencv-highgui4.5d"; "libopencv-imgcodecs4.5d"; "libopencv-imgproc4.5d"; "libopencv-ml4.5d"; "libopencv-video4.5d"; "libopencv-videoio4.5d"; "libopenigtlink1.11"; "libqt53dcore5"; "libqt53dextras5"; "libqt53dinput5"; "libqt53drender5"; "libqt5core5a"; "libqt5gui5"; "libqt5help5"; "libqt5multimedia5"; "libqt5network5"; "libqt5qml5"; "libqt5quick5"; "libqt5quickcontrols2-5"; "libqt5quickwidgets5"; "libqt5widgets5"; "libssl3"; "libstdc++6"; "libunwind8"; "libvtk9.1"; "libxml2"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "21.0.0-4"
+"url" -> "https://git.ircad.fr/Sight/sight"
+)

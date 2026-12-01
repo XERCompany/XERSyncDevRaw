@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-globjects"
+"deps" -> { "mingw-w64-clang-x86_64-glbinding"; "mingw-w64-clang-x86_64-glm" }
+"mode" -> "pacman"
+"version" -> "1.1.0.r183.ged3f8eeb-2"
+"url" -> "https://github.com/cginternals/globjects"
+)

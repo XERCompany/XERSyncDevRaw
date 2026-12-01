@@ -1,0 +1,7 @@
+(
+"target" -> "liborcus-dev"
+"deps" -> { "liborcus-0.17-0"; "liborcus-mso-0.17-0"; "liborcus-parser-0.17-0"; "liborcus-spreadsheet-model-0.17-0" }
+"mode" -> "apt"
+"version" -> "0.17.2-2"
+"url" -> "https://gitlab.com/orcus/orcus"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtickit-console-perl"
+"deps" -> { "libobject-pad-perl"; "libstring-tagged-perl"; "libtickit-perl"; "libtickit-widget-scroller-perl"; "libtickit-widget-tabbed-perl"; "libtickit-widgets-perl" }
+"mode" -> "apt"
+"version" -> "0.10-2"
+"url" -> "https://metacpan.org/release/Tickit-Console"
+)

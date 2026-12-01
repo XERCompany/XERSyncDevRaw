@@ -1,0 +1,7 @@
+(
+"target" -> "libk3b-dev"
+"deps" -> { "libk3b7" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://userbase.kde.org/K3b"
+)

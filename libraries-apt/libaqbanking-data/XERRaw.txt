@@ -1,0 +1,7 @@
+(
+"target" -> "libaqbanking-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6.4.3beta-1"
+"url" -> "http://www.aquamaniac.de/aqbanking/"
+)

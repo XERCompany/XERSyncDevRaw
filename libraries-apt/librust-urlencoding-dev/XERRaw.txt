@@ -1,0 +1,6 @@
+(
+"target" -> "librust-urlencoding-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-1"
+)

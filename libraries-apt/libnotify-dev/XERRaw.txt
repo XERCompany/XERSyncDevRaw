@@ -1,0 +1,6 @@
+(
+"target" -> "libnotify-dev"
+"deps" -> { "libnotify4"; "libglib2.0-dev"; "libgdk-pixbuf-2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.7.9-3ubuntu5.22.04.1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjavascript-beautifier-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.25-2"
+"url" -> "https://metacpan.org/release/JavaScript-Beautifier"
+)

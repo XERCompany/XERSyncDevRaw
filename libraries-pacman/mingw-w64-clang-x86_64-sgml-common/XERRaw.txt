@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sgml-common"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.6.3-4"
+"url" -> "https://www.docbook.org/xml/"
+)

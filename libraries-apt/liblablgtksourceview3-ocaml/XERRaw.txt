@@ -1,0 +1,7 @@
+(
+"target" -> "liblablgtksourceview3-ocaml"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libgtksourceview-3.0-1" }
+"mode" -> "apt"
+"version" -> "3.1.2-1"
+"url" -> "https://github.com/garrigue/lablgtk"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-processor-perl"
+"deps" -> { "libanyevent-perl"; "libglib-perl"; "libmodern-perl-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.006-1"
+"url" -> "https://metacpan.org/release/AnyEvent-Processor"
+)

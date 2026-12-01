@@ -1,0 +1,7 @@
+(
+"target" -> "libatteanx-compatibility-trine-perl"
+"deps" -> { "libattean-perl" }
+"mode" -> "apt"
+"version" -> "0.002-3"
+"url" -> "https://metacpan.org/release/AtteanX-Compatibility-Trine"
+)

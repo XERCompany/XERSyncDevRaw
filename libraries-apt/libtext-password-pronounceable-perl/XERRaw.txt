@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-password-pronounceable-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.30-2.1"
+"url" -> "https://metacpan.org/release/Text-Password-Pronounceable"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libextutils-cppguess-perl"
+"deps" -> { "libcapture-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.23-1"
+"url" -> "https://metacpan.org/release/ExtUtils-CppGuess"
+)

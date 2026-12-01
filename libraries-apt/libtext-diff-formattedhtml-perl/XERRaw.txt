@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-diff-formattedhtml-perl"
+"deps" -> { "libalgorithm-diff-perl"; "libfile-slurp-perl"; "libstring-diff-perl"; "libtest-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.08-2"
+"url" -> "https://metacpan.org/release/Text-Diff-FormattedHTML"
+)

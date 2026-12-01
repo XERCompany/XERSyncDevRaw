@@ -1,0 +1,6 @@
+(
+"target" -> "libbogl0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.1.18-17ubuntu4"
+)

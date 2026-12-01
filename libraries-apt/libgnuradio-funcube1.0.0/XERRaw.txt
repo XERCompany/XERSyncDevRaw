@@ -1,0 +1,7 @@
+(
+"target" -> "libgnuradio-funcube1.0.0"
+"deps" -> { "libc6"; "libfmt8"; "libgcc-s1"; "libgnuradio-audio3.10.1"; "libgnuradio-blocks3.10.1"; "libgnuradio-pmt3.10.1"; "libgnuradio-runtime3.10.1"; "libhidapi-libusb0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.0-3build1"
+"url" -> "https://github.com/dl1ksv/gr-funcube"
+)

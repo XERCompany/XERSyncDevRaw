@@ -1,0 +1,7 @@
+(
+"target" -> "libminc2-5.2.0"
+"deps" -> { "libc6"; "libgcc-s1"; "libhdf5-103-1"; "libnetcdf19"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.4.03-5"
+"url" -> "https://github.com/BIC-MNI/libminc"
+)

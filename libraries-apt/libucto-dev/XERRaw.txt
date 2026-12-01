@@ -1,0 +1,7 @@
+(
+"target" -> "libucto-dev"
+"deps" -> { "libucto5" }
+"mode" -> "apt"
+"version" -> "0.21.1-2build2"
+"url" -> "http://languagemachines.github.io/ucto/"
+)

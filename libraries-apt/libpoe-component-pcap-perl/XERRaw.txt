@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-pcap-perl"
+"deps" -> { "libnet-pcap-perl"; "libnetpacket-perl"; "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "0.04-3.1"
+"url" -> "https://metacpan.org/release/POE-Component-Pcap"
+)

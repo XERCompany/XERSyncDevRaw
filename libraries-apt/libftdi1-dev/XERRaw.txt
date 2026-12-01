@@ -1,0 +1,7 @@
+(
+"target" -> "libftdi1-dev"
+"deps" -> { "libftdi1-2"; "libusb-1.0-0-dev" }
+"mode" -> "apt"
+"version" -> "1.5-5build3"
+"url" -> "https://www.intra2net.com/en/developer/libftdi/"
+)

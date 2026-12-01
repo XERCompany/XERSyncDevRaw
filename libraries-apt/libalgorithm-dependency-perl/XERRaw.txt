@@ -1,0 +1,7 @@
+(
+"target" -> "libalgorithm-dependency-perl"
+"deps" -> { "libparams-util-perl"; "libtest-classapi-perl"; "libpath-class-perl" }
+"mode" -> "apt"
+"version" -> "1.110-1.2"
+"url" -> "http://search.cpan.org/dist/Algorithm-Dependency/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-middleware-reverseproxy-perl"
+"deps" -> { "libplack-perl" }
+"mode" -> "apt"
+"version" -> "0.16-1"
+"url" -> "https://metacpan.org/release/Plack-Middleware-ReverseProxy"
+)

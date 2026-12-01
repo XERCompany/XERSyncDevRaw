@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-zfs"
+"deps" -> { "libpam-runtime"; "libc6"; "libnvpair3linux"; "libpam0g"; "libssl3"; "libzfs4linux" }
+"mode" -> "apt"
+"version" -> "2.1.2-1ubuntu3"
+"url" -> "https://zfsonlinux.org/"
+)

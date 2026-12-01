@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-events"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.3.0+~3.0.0-2"
+"url" -> "https://github.com/Gozala/events"
+)

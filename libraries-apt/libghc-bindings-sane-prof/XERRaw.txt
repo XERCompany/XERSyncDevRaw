@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bindings-sane-prof"
+"deps" -> { "libghc-bindings-sane-dev" }
+"mode" -> "apt"
+"version" -> "0.0.1-13build3"
+"url" -> "http://floss.scru.org/bindings-sane"
+)

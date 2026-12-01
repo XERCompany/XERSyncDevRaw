@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5contacteditor-dev"
+"deps" -> { "libkf5contacteditor5"; "libc6"; "libgcc-s1"; "libkf5akonadicore-bin"; "libkf5akonadicore5abi2"; "libkf5akonadiwidgets5abi1"; "libkf5contacts5"; "libkf5coreaddons5"; "libqt5core5a"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

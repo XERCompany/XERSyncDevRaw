@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jsrender"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.0~pre21-2"
+"url" -> "https://github.com/BorisMoore/jsrender"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-pin-project-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.8-1"
+"url" -> "https://github.com/taiki-e/pin-project"
+)

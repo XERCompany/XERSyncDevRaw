@@ -1,0 +1,7 @@
+(
+"target" -> "libgoogle-auth-java"
+"deps" -> { "libgoogle-auto-value-java"; "libgoogle-http-client-java"; "libguava-java"; "libjsr305-java" }
+"mode" -> "apt"
+"version" -> "0.18.0-1"
+"url" -> "https://github.com/googleapis/google-auth-library-java"
+)

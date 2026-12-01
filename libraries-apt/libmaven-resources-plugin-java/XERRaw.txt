@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-resources-plugin-java"
+"deps" -> { "libcommons-io-java"; "libmaven-filtering-java"; "libmaven3-core-java"; "libplexus-interpolation-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "3.1.0-1"
+"url" -> "http://maven.apache.org/plugins/maven-resources-plugin/"
+)

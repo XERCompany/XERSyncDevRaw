@@ -1,0 +1,7 @@
+(
+"target" -> "librarian-puppet"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0.0-2"
+"url" -> "https://github.com/voxpupuli/librarian-puppet"
+)

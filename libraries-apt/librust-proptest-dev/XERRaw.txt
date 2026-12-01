@@ -1,0 +1,7 @@
+(
+"target" -> "librust-proptest-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.6-2"
+"url" -> "https://altsysrq.github.io/proptest-book/proptest/index.html"
+)

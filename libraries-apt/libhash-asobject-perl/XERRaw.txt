@@ -1,0 +1,7 @@
+(
+"target" -> "libhash-asobject-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.13-3"
+"url" -> "https://metacpan.org/release/Hash-AsObject"
+)

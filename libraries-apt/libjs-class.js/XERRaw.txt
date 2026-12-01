@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-class.js"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0+dfsg-2.1"
+"url" -> "https://github.com/divio/classjs"
+)

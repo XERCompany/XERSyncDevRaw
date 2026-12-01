@@ -1,0 +1,7 @@
+(
+"target" -> "libsigsegv2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.13-1ubuntu3"
+"url" -> "https://www.gnu.org/software/libsigsegv/"
+)

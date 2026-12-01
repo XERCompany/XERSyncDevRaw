@@ -1,0 +1,7 @@
+(
+"target" -> "libfolks-eds26"
+"deps" -> { "libfolks26"; "libc6"; "libebook-1.2-20"; "libebook-contacts-1.2-3"; "libedataserver-1.2-26"; "libgee-0.8-2"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "0.15.5-2"
+"url" -> "https://wiki.gnome.org/Projects/Folks"
+)

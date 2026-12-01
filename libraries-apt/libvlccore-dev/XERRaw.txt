@@ -1,0 +1,7 @@
+(
+"target" -> "libvlccore-dev"
+"deps" -> { "libvlccore9" }
+"mode" -> "apt"
+"version" -> "3.0.16-1build7"
+"url" -> "https://www.videolan.org/vlc/"
+)

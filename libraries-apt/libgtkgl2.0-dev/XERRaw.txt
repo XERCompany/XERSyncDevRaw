@@ -1,0 +1,7 @@
+(
+"target" -> "libgtkgl2.0-dev"
+"deps" -> { "libgl-dev"; "libgtk2.0-dev"; "libgtkgl2.0-1" }
+"mode" -> "apt"
+"version" -> "2.1.0-0.3"
+"url" -> "http://www.mono-project.com/GtkGLArea"
+)

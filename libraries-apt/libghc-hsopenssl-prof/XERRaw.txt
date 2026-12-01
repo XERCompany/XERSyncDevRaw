@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hsopenssl-prof"
+"deps" -> { "libghc-hsopenssl-dev" }
+"mode" -> "apt"
+"version" -> "0.11.4.18-1ubuntu1"
+"url" -> "https://github.com/vshabanov/HsOpenSSL"
+)

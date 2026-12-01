@@ -1,0 +1,7 @@
+(
+"target" -> "libshine-ocaml"
+"deps" -> { "libc6"; "libshine3" }
+"mode" -> "apt"
+"version" -> "0.2.2-1build1"
+"url" -> "https://www.liquidsoap.info/"
+)

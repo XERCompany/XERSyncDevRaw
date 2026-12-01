@@ -1,0 +1,7 @@
+(
+"target" -> "libzbd-dev"
+"deps" -> { "libzbd2" }
+"mode" -> "apt"
+"version" -> "2.0.2-2"
+"url" -> "https://zonedstorage.io/projects/libzbd/"
+)

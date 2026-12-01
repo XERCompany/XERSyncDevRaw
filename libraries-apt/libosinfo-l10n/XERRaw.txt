@@ -1,0 +1,7 @@
+(
+"target" -> "libosinfo-l10n"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.8.0-1"
+"url" -> "https://libosinfo.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libossp-uuid16"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.6.2-1.5build9"
+"url" -> "http://www.ossp.org/pkg/lib/uuid/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpath-finddev-perl"
+"deps" -> { "libclass-tiny-perl"; "libpath-isdev-perl"; "libpath-tiny-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.5.3-1"
+"url" -> "https://metacpan.org/release/Path-FindDev"
+)

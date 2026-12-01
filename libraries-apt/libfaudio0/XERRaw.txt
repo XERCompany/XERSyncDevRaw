@@ -1,0 +1,7 @@
+(
+"target" -> "libfaudio0"
+"deps" -> { "libc6"; "libsdl2-2.0-0"; "libstb0" }
+"mode" -> "apt"
+"version" -> "22.02-1"
+"url" -> "https://github.com/FNA-XNA/FAudio"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmetkit-utils"
+"deps" -> { "libmetkit0d"; "libc6"; "libeckit0d"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.8.10-1"
+"url" -> "https://github.com/ecmwf/metkit"
+)

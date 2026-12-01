@@ -1,0 +1,7 @@
+(
+"target" -> "libnetfilter-queue-dev"
+"deps" -> { "libnetfilter-queue1"; "libnfnetlink-dev" }
+"mode" -> "apt"
+"version" -> "1.0.5-2"
+"url" -> "https://www.netfilter.org/projects/libnetfilter_queue/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcos4-2"
+"deps" -> { "libc6"; "libgcc-s1"; "libomniorb4-2"; "libomnithread4"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.2.5-1"
+"url" -> "http://omniorb.sourceforge.net"
+)

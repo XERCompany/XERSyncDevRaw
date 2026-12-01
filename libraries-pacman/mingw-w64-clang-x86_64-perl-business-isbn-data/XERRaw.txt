@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-business-isbn-data"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "20261128.001-1"
+"url" -> "https://metacpan.org/dist/Business-ISBN-Data"
+)

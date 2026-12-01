@@ -1,0 +1,7 @@
+(
+"target" -> "libbridge-method-injector-java"
+"deps" -> { "libannotation-indexer-java"; "libasm-java"; "libmaven3-core-java" }
+"mode" -> "apt"
+"version" -> "1.18-3"
+"url" -> "https://github.com/infradna/bridge-method-injector"
+)

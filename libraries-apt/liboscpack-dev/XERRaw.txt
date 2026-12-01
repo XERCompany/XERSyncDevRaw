@@ -1,0 +1,7 @@
+(
+"target" -> "liboscpack-dev"
+"deps" -> { "liboscpack1"; "libasound2-dev" }
+"mode" -> "apt"
+"version" -> "1.1.0-2build1"
+"url" -> "http://www.rossbencina.com/code/oscpack"
+)

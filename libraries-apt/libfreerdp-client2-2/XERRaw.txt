@@ -1,0 +1,7 @@
+(
+"target" -> "libfreerdp-client2-2"
+"deps" -> { "libasound2"; "libc6"; "libcups2"; "libfreerdp2-2"; "libpulse0"; "libusb-1.0-0"; "libwinpr2-2" }
+"mode" -> "apt"
+"version" -> "2.6.1+dfsg1-3ubuntu2.11"
+"url" -> "https://www.freerdp.com/"
+)

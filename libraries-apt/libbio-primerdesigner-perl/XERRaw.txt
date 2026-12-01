@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-primerdesigner-perl"
+"deps" -> { "libwww-perl"; "libclass-base-perl"; "libreadonly-perl" }
+"mode" -> "apt"
+"version" -> "0.07-8"
+"url" -> "https://metacpan.org/release/Bio-PrimerDesigner"
+)

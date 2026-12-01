@@ -1,0 +1,7 @@
+(
+"target" -> "lib++dfb-1.7-7"
+"deps" -> { "libc6"; "libdirectfb-1.7-7"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.7.7-9build1"
+"url" -> "http://www.directfb.net"
+)

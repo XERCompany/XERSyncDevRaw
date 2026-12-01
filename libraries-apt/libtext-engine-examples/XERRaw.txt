@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-engine-examples"
+"deps" -> { "libadwaita-1-0"; "libc6"; "libglib2.0-0"; "libgtk-4-1"; "libtext-engine-0.1-0" }
+"mode" -> "apt"
+"version" -> "0.1.1-0ubuntu3"
+"url" -> "https://github.com/mjakeman/text-engine"
+)

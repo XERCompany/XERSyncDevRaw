@@ -1,0 +1,7 @@
+(
+"target" -> "libhandy-1-0"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo2"; "libfribidi0"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.6.1-1"
+"url" -> "https://gitlab.gnome.org/GNOME/libhandy"
+)

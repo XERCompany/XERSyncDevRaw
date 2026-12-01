@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-filter-ircd-perl"
+"deps" -> { "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "2.44-2"
+"url" -> "https://metacpan.org/release/POE-Filter-IRCD"
+)

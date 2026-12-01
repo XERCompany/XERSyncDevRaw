@@ -1,0 +1,7 @@
+(
+"target" -> "libextractor3"
+"deps" -> { "libapparmor1"; "libbz2-1.0"; "libc6"; "libltdl7" }
+"mode" -> "apt"
+"version" -> "1:1.11-5"
+"url" -> "https://www.gnu.org/software/libextractor/"
+)

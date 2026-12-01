@@ -1,0 +1,7 @@
+(
+"target" -> "lib32objc-10-dev"
+"deps" -> { "lib32gcc-10-dev"; "lib32objc4" }
+"mode" -> "apt"
+"version" -> "10.3.0-15ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

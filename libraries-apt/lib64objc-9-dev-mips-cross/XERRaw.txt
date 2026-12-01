@@ -1,0 +1,7 @@
+(
+"target" -> "lib64objc-9-dev-mips-cross"
+"deps" -> { "lib64gcc-9-dev-mips-cross"; "lib64objc4-mips-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

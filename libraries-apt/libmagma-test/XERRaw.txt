@@ -1,0 +1,7 @@
+(
+"target" -> "libmagma-test"
+"deps" -> { "libblas3"; "libc6"; "libcublas11"; "libcudart11.0"; "libgcc-s1"; "libgomp1"; "liblapack3"; "libmagma2"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.5.4+ds-3"
+"url" -> "https://icl.cs.utk.edu/magma/"
+)

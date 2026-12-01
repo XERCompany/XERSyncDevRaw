@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-memory-allocator"
+"deps" -> { "mingw-w64-clang-x86_64-cython"; "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.1.4-3"
+"url" -> "https://github.com/sagemath/memory_allocator"
+)

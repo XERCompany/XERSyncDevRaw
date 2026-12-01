@@ -1,0 +1,7 @@
+(
+"target" -> "libics0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.6.5-2"
+"url" -> "https://svi-opensource.github.io/libics/"
+)

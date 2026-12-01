@@ -1,0 +1,7 @@
+(
+"target" -> "libcodcif-dev"
+"deps" -> { "libcodcif3" }
+"mode" -> "apt"
+"version" -> "3.4.0+dfsg-1build2"
+"url" -> "http://wiki.crystallography.net/cod-tools"
+)

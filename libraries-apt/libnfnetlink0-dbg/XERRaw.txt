@@ -1,0 +1,6 @@
+(
+"target" -> "libnfnetlink0-dbg"
+"deps" -> { "libnfnetlink0" }
+"mode" -> "apt"
+"version" -> "1.0.1-3build3"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcasa-coordinates6"
+"deps" -> { "libc6"; "libcasa-casa6"; "libcasa-fits6"; "libcasa-measures6"; "libgcc-s1"; "liblapack3"; "libstdc++6"; "libwcs7" }
+"mode" -> "apt"
+"version" -> "3.4.0-2build1"
+"url" -> "https://casacore.github.io/casacore"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmgba-dev"
+"deps" -> { "libmgba0.9" }
+"mode" -> "apt"
+"version" -> "0.9.3+dfsg-1"
+"url" -> "https://mgba.io/"
+)

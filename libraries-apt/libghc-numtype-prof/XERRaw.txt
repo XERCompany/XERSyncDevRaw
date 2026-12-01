@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-numtype-prof"
+"deps" -> { "libghc-numtype-dev" }
+"mode" -> "apt"
+"version" -> "1.2-6build2"
+"url" -> "http://dimensional.googlecode.com/"
+)

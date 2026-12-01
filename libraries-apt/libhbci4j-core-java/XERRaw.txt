@@ -1,0 +1,7 @@
+(
+"target" -> "libhbci4j-core-java"
+"deps" -> { "libjaxb-api-java"; "libjaxb-java" }
+"mode" -> "apt"
+"version" -> "3.1.58+dfsg-1"
+"url" -> "https://github.com/hbci4j/hbci4java"
+)

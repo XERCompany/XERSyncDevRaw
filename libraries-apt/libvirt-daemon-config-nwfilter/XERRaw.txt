@@ -1,0 +1,7 @@
+(
+"target" -> "libvirt-daemon-config-nwfilter"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "8.0.0-1ubuntu7.21"
+"url" -> "https://libvirt.org/"
+)

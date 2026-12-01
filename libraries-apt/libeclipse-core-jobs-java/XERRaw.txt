@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-core-jobs-java"
+"deps" -> { "libequinox-common-java" }
+"mode" -> "apt"
+"version" -> "3.10.1100+eclipse4.19-1"
+"url" -> "http://www.eclipse.org/eclipse/platform-core/"
+)

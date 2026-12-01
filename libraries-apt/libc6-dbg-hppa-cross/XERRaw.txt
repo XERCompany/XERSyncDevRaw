@@ -1,0 +1,6 @@
+(
+"target" -> "libc6-dbg-hppa-cross"
+"deps" -> { "libc6-hppa-cross" }
+"mode" -> "apt"
+"version" -> "2.35-0ubuntu3cross4"
+)

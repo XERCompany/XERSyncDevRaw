@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-dns-resolver-programmable-perl"
+"deps" -> { "libnet-dns-perl" }
+"mode" -> "apt"
+"version" -> "0.009-1"
+"url" -> "https://metacpan.org/release/Net-DNS-Resolver-Programmable"
+)

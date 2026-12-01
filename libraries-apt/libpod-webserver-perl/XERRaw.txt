@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-webserver-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.11-1.1"
+"url" -> "https://metacpan.org/release/Pod-Webserver"
+)

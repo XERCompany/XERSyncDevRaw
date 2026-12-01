@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-antiword"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.37-3"
+"url" -> "http://www.winfield.demon.nl/"
+)

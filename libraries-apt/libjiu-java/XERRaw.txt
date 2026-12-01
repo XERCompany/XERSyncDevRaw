@@ -1,0 +1,7 @@
+(
+"target" -> "libjiu-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14.3-5"
+"url" -> "https://sourceforge.net/projects/jiu/"
+)

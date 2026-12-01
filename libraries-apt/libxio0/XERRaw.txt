@@ -1,0 +1,7 @@
+(
+"target" -> "libxio0"
+"deps" -> { "libc6"; "libibverbs1"; "libnuma1"; "librdmacm1"; "libaio1" }
+"mode" -> "apt"
+"version" -> "1.7-2ubuntu1"
+"url" -> "http://www.accelio.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-kvazaar"
+"deps" -> { "mingw-w64-x86_64-crypto++"; "mingw-w64-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "2.3.2-1"
+"url" -> "https://ultravideo.fi/kvazaar.html"
+)

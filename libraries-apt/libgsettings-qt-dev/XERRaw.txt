@@ -1,0 +1,7 @@
+(
+"target" -> "libgsettings-qt-dev"
+"deps" -> { "libgsettings-qt1" }
+"mode" -> "apt"
+"version" -> "0.2-4"
+"url" -> "https://gitlab.com/ubports/core/gsettings-qt"
+)

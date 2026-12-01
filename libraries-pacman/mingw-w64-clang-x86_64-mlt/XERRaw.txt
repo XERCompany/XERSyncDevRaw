@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mlt"
+"deps" -> { "mingw-w64-clang-x86_64-dlfcn"; "mingw-w64-clang-x86_64-libiconv"; "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "7.42.0-3"
+"url" -> "https://www.mltframework.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-server-perl"
+"deps" -> { "libcgi-pm-perl"; "libio-multiplex-perl"; "libio-socket-inet6-perl"; "libio-socket-ssl-perl"; "libnet-cidr-perl"; "libnet-ssleay-perl"; "libsocket6-perl" }
+"mode" -> "apt"
+"version" -> "2.009-2"
+"url" -> "https://metacpan.org/release/Net-Server"
+)

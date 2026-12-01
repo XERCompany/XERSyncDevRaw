@@ -1,0 +1,7 @@
+(
+"target" -> "libg810-led0"
+"deps" -> { "libc6"; "libgcc-s1"; "libhidapi-hidraw0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.4.2-1"
+"url" -> "https://github.com/MatMoul/g810-led"
+)

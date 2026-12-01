@@ -1,0 +1,7 @@
+(
+"target" -> "libdca-utils"
+"deps" -> { "libc6"; "libdca0" }
+"mode" -> "apt"
+"version" -> "0.0.7-2"
+"url" -> "https://www.videolan.org/developers/libdca.html"
+)

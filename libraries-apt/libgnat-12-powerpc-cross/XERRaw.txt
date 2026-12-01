@@ -1,0 +1,7 @@
+(
+"target" -> "libgnat-12-powerpc-cross"
+"deps" -> { "libc6-powerpc-cross"; "libgcc-s1-powerpc-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

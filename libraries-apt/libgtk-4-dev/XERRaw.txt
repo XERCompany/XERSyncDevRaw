@@ -1,0 +1,7 @@
+(
+"target" -> "libgtk-4-dev"
+"deps" -> { "libcairo2-dev"; "libegl1-mesa-dev"; "libepoxy-dev"; "libfontconfig1-dev"; "libgdk-pixbuf-2.0-dev"; "libglib2.0-dev"; "libgraphene-1.0-dev"; "libpango1.0-dev"; "libwayland-dev"; "libx11-dev"; "libxcomposite-dev"; "libxcursor-dev"; "libxdamage-dev"; "libxext-dev"; "libxfixes-dev"; "libxi-dev"; "libxinerama-dev"; "libxkbcommon-dev"; "libxrandr-dev"; "libvulkan-dev"; "libgtk-4-common"; "libgtk-4-1" }
+"mode" -> "apt"
+"version" -> "4.6.9+ds-0ubuntu0.22.04.2"
+"url" -> "https://www.gtk.org/"
+)

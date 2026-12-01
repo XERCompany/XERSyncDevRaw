@@ -1,0 +1,7 @@
+(
+"target" -> "libffms2-dev"
+"deps" -> { "libffms2-5"; "libavcodec-dev"; "libavformat-dev"; "libavutil-dev"; "libswresample-dev"; "libswscale-dev" }
+"mode" -> "apt"
+"version" -> "2.40+git20211209-2"
+"url" -> "https://github.com/FFMS/ffms2"
+)

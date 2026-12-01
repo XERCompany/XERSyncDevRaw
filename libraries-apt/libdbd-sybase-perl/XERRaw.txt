@@ -1,0 +1,6 @@
+(
+"target" -> "libdbd-sybase-perl"
+"deps" -> { "libc6"; "libct4" }
+"mode" -> "apt"
+"version" -> "1.14-1build9"
+)

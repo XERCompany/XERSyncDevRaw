@@ -1,0 +1,7 @@
+(
+"target" -> "libflac++6v5"
+"deps" -> { "libc6"; "libflac8"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.3.3-2ubuntu0.2"
+"url" -> "https://xiph.org/flac/"
+)

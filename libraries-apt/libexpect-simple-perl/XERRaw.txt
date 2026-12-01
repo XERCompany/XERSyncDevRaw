@@ -1,0 +1,7 @@
+(
+"target" -> "libexpect-simple-perl"
+"deps" -> { "libexpect-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2.1"
+"url" -> "http://search.cpan.org/dist/Expect-Simple/"
+)

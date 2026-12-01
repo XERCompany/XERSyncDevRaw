@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-z3950-zoom-perl"
+"deps" -> { "libc6"; "libyaz5"; "libmarc-record-perl" }
+"mode" -> "apt"
+"version" -> "1.30-3build2"
+"url" -> "https://metacpan.org/release/Net-Z3950-ZOOM"
+)

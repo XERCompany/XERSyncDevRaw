@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-section-perl"
+"deps" -> { "libmro-compat-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.200007-1"
+"url" -> "https://github.com/rjbs/Data-Section"
+)

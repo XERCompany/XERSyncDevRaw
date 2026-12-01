@@ -1,0 +1,7 @@
+(
+"target" -> "libspectre-dev"
+"deps" -> { "libspectre1" }
+"mode" -> "apt"
+"version" -> "0.2.10-1"
+"url" -> "https://libspectre.freedesktop.org"
+)

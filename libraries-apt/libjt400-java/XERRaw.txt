@@ -1,0 +1,7 @@
+(
+"target" -> "libjt400-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "9.4-1.1"
+"url" -> "http://jt400.sourceforge.net/"
+)

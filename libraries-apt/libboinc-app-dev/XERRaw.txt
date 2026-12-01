@@ -1,0 +1,7 @@
+(
+"target" -> "libboinc-app-dev"
+"deps" -> { "libboinc-app7"; "libboinc7"; "libc6-dev"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "7.18.1+dfsg-4"
+"url" -> "https://boinc.berkeley.edu/"
+)

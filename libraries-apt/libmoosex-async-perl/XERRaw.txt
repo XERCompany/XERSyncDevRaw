@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-async-perl"
+"deps" -> { "libmoosex-attributehelpers-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.07-2"
+"url" -> "https://metacpan.org/release/MooseX-Async"
+)

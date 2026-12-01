@@ -1,0 +1,7 @@
+(
+"target" -> "libburner-media3-dev"
+"deps" -> { "libburner-media3-1"; "libglib2.0-dev"; "libgtk-3-dev" }
+"mode" -> "apt"
+"version" -> "3.0.10-1.1"
+"url" -> "https://www.ukui.org"
+)

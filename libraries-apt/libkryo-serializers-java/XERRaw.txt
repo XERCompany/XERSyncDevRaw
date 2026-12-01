@@ -1,0 +1,7 @@
+(
+"target" -> "libkryo-serializers-java"
+"deps" -> { "libkryo-java" }
+"mode" -> "apt"
+"version" -> "0.22-3"
+"url" -> "https://github.com/magro/kryo-serializers"
+)

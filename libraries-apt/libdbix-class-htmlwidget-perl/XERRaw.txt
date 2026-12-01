@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-class-htmlwidget-perl"
+"deps" -> { "libhtml-widget-perl"; "libdbix-class-perl" }
+"mode" -> "apt"
+"version" -> "0.16-6"
+"url" -> "http://search.cpan.org/~andremar/DBIx-Class-HTMLWidget/"
+)

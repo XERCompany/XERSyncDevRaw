@@ -1,0 +1,7 @@
+(
+"target" -> "libcgns-dev"
+"deps" -> { "libcgns3.4" }
+"mode" -> "apt"
+"version" -> "3.4.0-3"
+"url" -> "https://cgns.github.io"
+)

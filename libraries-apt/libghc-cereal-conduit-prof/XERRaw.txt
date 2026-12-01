@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cereal-conduit-prof"
+"deps" -> { "libghc-cereal-conduit-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0-4build3"
+"url" -> "https://github.com/snoyberg/conduit"
+)

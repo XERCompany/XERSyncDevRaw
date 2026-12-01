@@ -1,0 +1,7 @@
+(
+"target" -> "libopendbx1-pgsql"
+"deps" -> { "libopendbx1"; "libc6"; "libpq5" }
+"mode" -> "apt"
+"version" -> "1.4.6-16"
+"url" -> "http://www.linuxnetworks.de/doc/index.php/OpenDBX"
+)

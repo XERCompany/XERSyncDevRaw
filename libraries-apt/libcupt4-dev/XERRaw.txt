@@ -1,0 +1,7 @@
+(
+"target" -> "libcupt4-dev"
+"deps" -> { "libcupt4-2" }
+"mode" -> "apt"
+"version" -> "2.10.4+nmu1build1"
+"url" -> "https://wiki.debian.org/Cupt"
+)

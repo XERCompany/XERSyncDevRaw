@@ -1,0 +1,7 @@
+(
+"target" -> "libastyle-dev"
+"deps" -> { "libastyle3" }
+"mode" -> "apt"
+"version" -> "3.1-2build1"
+"url" -> "http://astyle.sourceforge.net/"
+)

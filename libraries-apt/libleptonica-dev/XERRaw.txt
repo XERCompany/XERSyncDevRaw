@@ -1,0 +1,7 @@
+(
+"target" -> "libleptonica-dev"
+"deps" -> { "liblept5" }
+"mode" -> "apt"
+"version" -> "1.82.0-3build1"
+"url" -> "http://www.leptonica.org"
+)

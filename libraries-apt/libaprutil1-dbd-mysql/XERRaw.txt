@@ -1,0 +1,7 @@
+(
+"target" -> "libaprutil1-dbd-mysql"
+"deps" -> { "libaprutil1"; "libc6"; "libmysqlclient21" }
+"mode" -> "apt"
+"version" -> "1.6.1-5ubuntu4"
+"url" -> "http://apr.apache.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-repa-prof"
+"deps" -> { "libghc-repa-dev" }
+"mode" -> "apt"
+"version" -> "3.4.1.4-3build4"
+"url" -> "http://repa.ouroborus.net"
+)

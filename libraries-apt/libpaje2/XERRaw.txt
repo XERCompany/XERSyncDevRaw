@@ -1,0 +1,7 @@
+(
+"target" -> "libpaje2"
+"deps" -> { "libc6"; "libfl2"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.3.6-3"
+"url" -> "https://github.com/schnorr/pajeng"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjsofa-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0~20210512-1"
+"url" -> "https://javastro.github.io/jsofa/"
+)

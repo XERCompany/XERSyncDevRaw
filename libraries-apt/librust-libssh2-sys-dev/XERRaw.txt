@@ -1,0 +1,6 @@
+(
+"target" -> "librust-libssh2-sys-dev"
+"deps" -> { "libssh2-1-dev" }
+"mode" -> "apt"
+"version" -> "0.2.23-1"
+)

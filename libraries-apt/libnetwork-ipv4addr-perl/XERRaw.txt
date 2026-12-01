@@ -1,0 +1,7 @@
+(
+"target" -> "libnetwork-ipv4addr-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.10.ds-3.1"
+"url" -> "https://metacpan.org/release/Net-IPv4Addr"
+)

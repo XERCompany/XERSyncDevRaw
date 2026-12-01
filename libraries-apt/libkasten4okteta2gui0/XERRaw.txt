@@ -1,0 +1,7 @@
+(
+"target" -> "libkasten4okteta2gui0"
+"deps" -> { "libc6"; "libkasten4core0"; "libkasten4gui0"; "libkasten4okteta2core0"; "libkf5completion5"; "libkf5configcore5"; "libkf5coreaddons5"; "libkf5i18n5"; "libokteta3core0"; "libokteta3gui0"; "libqt5core5a"; "libqt5gui5"; "libqt5qml5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5:0.26.7-1"
+"url" -> "https://apps.kde.org/en/okteta"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gtk3-prof"
+"deps" -> { "libghc-gtk3-dev" }
+"mode" -> "apt"
+"version" -> "0.15.5-1build2"
+"url" -> "http://projects.haskell.org/gtk2hs/"
+)

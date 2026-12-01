@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-fitesque-perl"
+"deps" -> { "libclass-data-inheritable-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2"
+"url" -> "https://metacpan.org/release/Test-FITesque"
+)

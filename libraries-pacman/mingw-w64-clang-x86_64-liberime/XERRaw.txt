@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-liberime"
+"deps" -> { "mingw-w64-clang-x86_64-librime" }
+"mode" -> "pacman"
+"version" -> "0.0.6-2"
+"url" -> "https://github.com/merrickluo/liberime"
+)

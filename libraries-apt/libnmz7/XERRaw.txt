@@ -1,0 +1,7 @@
+(
+"target" -> "libnmz7"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.0.21-23"
+"url" -> "http://www.namazu.org/"
+)

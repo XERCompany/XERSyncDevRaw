@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-install-perl"
+"deps" -> { "libfile-remove-perl"; "libmodule-scandeps-perl"; "libyaml-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.19-1"
+"url" -> "https://metacpan.org/release/Module-Install"
+)

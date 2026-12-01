@@ -1,0 +1,6 @@
+(
+"target" -> "librust-version-check-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.2-1"
+)

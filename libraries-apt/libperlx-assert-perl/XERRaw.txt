@@ -1,0 +1,7 @@
+(
+"target" -> "libperlx-assert-perl"
+"deps" -> { "libdevel-strictmode-perl"; "libexporter-tiny-perl"; "libkeyword-simple-perl"; "libdevel-declare-perl" }
+"mode" -> "apt"
+"version" -> "0.905-1"
+"url" -> "https://metacpan.org/release/PerlX-Assert"
+)

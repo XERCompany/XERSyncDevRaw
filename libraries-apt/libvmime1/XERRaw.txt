@@ -1,0 +1,7 @@
+(
+"target" -> "libvmime1"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnutls30"; "libgsasl7"; "libicu70"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.9.2-8build1"
+"url" -> "http://www.vmime.org/"
+)

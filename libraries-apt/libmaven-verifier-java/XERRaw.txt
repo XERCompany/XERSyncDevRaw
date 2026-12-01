@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-verifier-java"
+"deps" -> { "libmaven-shared-utils-java" }
+"mode" -> "apt"
+"version" -> "1.6-1"
+"url" -> "http://maven.apache.org/shared/maven-verifier/"
+)

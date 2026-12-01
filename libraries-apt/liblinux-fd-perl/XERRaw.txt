@@ -1,0 +1,7 @@
+(
+"target" -> "liblinux-fd-perl"
+"deps" -> { "libc6"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.011-2build3"
+"url" -> "https://metacpan.org/release/Linux-FD"
+)

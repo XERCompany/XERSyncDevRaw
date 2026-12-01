@@ -1,0 +1,7 @@
+(
+"target" -> "libgmlib1-dbg"
+"deps" -> { "libgmlib1" }
+"mode" -> "apt"
+"version" -> "1.0.9-2ubuntu1"
+"url" -> "http://code.google.com/p/gmtk/"
+)

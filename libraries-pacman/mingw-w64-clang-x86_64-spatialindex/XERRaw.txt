@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-spatialindex"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.1.0-3"
+"url" -> "https://libspatialindex.github.io"
+)

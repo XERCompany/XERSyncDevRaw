@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-websocket"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.34+~cs10.0.25-1"
+"url" -> "https://github.com/theturtle32/WebSocket-Node"
+)

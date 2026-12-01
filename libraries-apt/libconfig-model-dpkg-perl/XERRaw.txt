@@ -1,0 +1,6 @@
+(
+"target" -> "libconfig-model-dpkg-perl"
+"deps" -> { "libapt-pkg-perl"; "libarray-intspan-perl"; "libconfig-model-backend-yaml-perl"; "libconfig-model-perl"; "libexporter-lite-perl"; "liblog-log4perl-perl"; "libmodule-corelist-perl"; "libmouse-perl"; "libparse-debcontrol-perl"; "libparse-recdescent-perl"; "libsoftware-licensemoreutils-perl"; "libsort-versions-perl"; "libtext-autoformat-perl"; "libtext-levenshtein-damerau-perl"; "libtoml-tiny-perl"; "liburi-perl"; "libwww-perl"; "libyaml-libyaml-perl" }
+"mode" -> "apt"
+"version" -> "2.157"
+)

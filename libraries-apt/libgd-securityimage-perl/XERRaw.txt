@@ -1,0 +1,7 @@
+(
+"target" -> "libgd-securityimage-perl"
+"deps" -> { "libgd-perl" }
+"mode" -> "apt"
+"version" -> "1.75-1"
+"url" -> "https://metacpan.org/release/GD-SecurityImage"
+)

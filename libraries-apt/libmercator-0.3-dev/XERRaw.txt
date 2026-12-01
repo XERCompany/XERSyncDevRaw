@@ -1,0 +1,7 @@
+(
+"target" -> "libmercator-0.3-dev"
+"deps" -> { "libmercator-0.3-4"; "libwfmath-1.0-dev" }
+"mode" -> "apt"
+"version" -> "0.3.3-6"
+"url" -> "https://www.worldforge.org/"
+)

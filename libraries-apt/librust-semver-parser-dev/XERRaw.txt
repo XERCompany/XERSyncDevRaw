@@ -1,0 +1,7 @@
+(
+"target" -> "librust-semver-parser-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.10.0-1"
+"url" -> "https://github.com/steveklabnik/semver-parser"
+)

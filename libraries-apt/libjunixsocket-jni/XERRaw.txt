@@ -1,0 +1,7 @@
+(
+"target" -> "libjunixsocket-jni"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.0.4-1.1"
+"url" -> "https://github.com/kohlschutter/junixsocket"
+)

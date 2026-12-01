@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-dbus-glib-perl"
+"deps" -> { "libc6"; "libdbus-glib-1-2"; "libglib-perl"; "libnet-dbus-perl" }
+"mode" -> "apt"
+"version" -> "0.33.0-3build3"
+"url" -> "https://metacpan.org/release/Net-DBus-GLib"
+)

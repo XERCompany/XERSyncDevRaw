@@ -1,0 +1,7 @@
+(
+"target" -> "libmpack-dev"
+"deps" -> { "libmpack0" }
+"mode" -> "apt"
+"version" -> "1.0.5-3"
+"url" -> "https://github.com/libmpack/libmpack/"
+)

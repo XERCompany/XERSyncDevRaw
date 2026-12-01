@@ -1,0 +1,7 @@
+(
+"target" -> "libcombblas-docs"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6.2-8"
+"url" -> "https://people.eecs.berkeley.edu/~aydin/CombBLAS/html/index.html"
+)

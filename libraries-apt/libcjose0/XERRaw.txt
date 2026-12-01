@@ -1,0 +1,7 @@
+(
+"target" -> "libcjose0"
+"deps" -> { "libc6"; "libjansson4"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.6.1+dfsg1-3ubuntu1"
+"url" -> "https://github.com/cisco/cjose"
+)

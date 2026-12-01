@@ -1,0 +1,7 @@
+(
+"target" -> "libgstreamermm-1.0-dev"
+"deps" -> { "libglibmm-2.4-dev"; "libgstreamer-plugins-base1.0-dev"; "libgstreamer1.0-dev"; "libgstreamermm-1.0-1"; "libxml++2.6-dev"; "libc6"; "libgcc-s1"; "libglib2.0-0"; "libglibmm-2.4-1v5"; "libgstreamer1.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.10.0+dfsg-4"
+"url" -> "https://gstreamer.freedesktop.org/bindings/cplusplus.html"
+)

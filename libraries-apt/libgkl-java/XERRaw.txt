@@ -1,0 +1,7 @@
+(
+"target" -> "libgkl-java"
+"deps" -> { "libcommons-io-java"; "libgatk-native-bindings-java"; "libhtsjdk-java"; "liblog4j2-java" }
+"mode" -> "apt"
+"version" -> "0.8.9+dfsg-4"
+"url" -> "https://github.com/Intel-HLS/GKL"
+)

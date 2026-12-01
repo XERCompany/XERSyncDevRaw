@@ -1,0 +1,7 @@
+(
+"target" -> "libdbusmenu-jsonloader-dev"
+"deps" -> { "libdbusmenu-jsonloader4"; "libdbus-glib-1-dev"; "libdbusmenu-glib-dev"; "libjson-glib-dev" }
+"mode" -> "apt"
+"version" -> "16.04.1+18.10.20180917-0ubuntu8"
+"url" -> "https://launchpad.net/dbusmenu"
+)

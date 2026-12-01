@@ -1,0 +1,7 @@
+(
+"target" -> "libodbccr2"
+"deps" -> { "libodbc2"; "libc6" }
+"mode" -> "apt"
+"version" -> "2.3.9-5ubuntu0.1"
+"url" -> "http://www.unixodbc.org/"
+)

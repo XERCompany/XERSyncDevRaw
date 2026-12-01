@@ -1,0 +1,7 @@
+(
+"target" -> "librust-sequoia-sop-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.26.1-2"
+"url" -> "https://sequoia-pgp.org/"
+)

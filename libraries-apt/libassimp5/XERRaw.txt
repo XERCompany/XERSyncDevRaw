@@ -1,0 +1,7 @@
+(
+"target" -> "libassimp5"
+"deps" -> { "libc6"; "libdraco4"; "libgcc-s1"; "libminizip1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.2.2~ds0-1"
+"url" -> "https://assimp.org"
+)

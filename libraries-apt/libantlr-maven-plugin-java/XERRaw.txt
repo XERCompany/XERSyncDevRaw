@@ -1,0 +1,7 @@
+(
+"target" -> "libantlr-maven-plugin-java"
+"deps" -> { "libcommons-exec-java"; "libmaven-reporting-impl-java"; "libmaven3-core-java"; "libplexus-i18n-java"; "libwagon-provider-api-java" }
+"mode" -> "apt"
+"version" -> "2.2-4"
+"url" -> "http://mojo.codehaus.org/antlr-maven-plugin/"
+)

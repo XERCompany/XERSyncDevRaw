@@ -1,0 +1,7 @@
+(
+"target" -> "libpsurface-dev"
+"deps" -> { "libpsurface0v5" }
+"mode" -> "apt"
+"version" -> "2.0.0-2build1"
+"url" -> "http://numerik.mi.fu-berlin.de/dune/psurface"
+)

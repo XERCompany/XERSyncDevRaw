@@ -1,0 +1,7 @@
+(
+"target" -> "libxpathselect1.4v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.4+15.10.20150824.1-0ubuntu2"
+"url" -> "https://launchpad.net/xpathselect"
+)

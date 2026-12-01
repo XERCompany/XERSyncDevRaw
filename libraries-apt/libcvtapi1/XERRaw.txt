@@ -1,0 +1,7 @@
+(
+"target" -> "libcvtapi1"
+"deps" -> { "libc6"; "libcurl4"; "libjansson4" }
+"mode" -> "apt"
+"version" -> "0.0~git20210831.b30f7ad-2"
+"url" -> "https://github.com/VirusTotal/c-vtapi"
+)

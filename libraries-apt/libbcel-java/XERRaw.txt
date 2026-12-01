@@ -1,0 +1,7 @@
+(
+"target" -> "libbcel-java"
+"deps" -> { "libcommons-parent-java" }
+"mode" -> "apt"
+"version" -> "6.5.0-1"
+"url" -> "http://commons.apache.org/bcel/"
+)

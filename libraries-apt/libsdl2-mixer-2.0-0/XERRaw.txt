@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl2-mixer-2.0-0"
+"deps" -> { "libc6"; "libflac8"; "libfluidsynth3"; "libmodplug1"; "libmpg123-0"; "libopusfile0"; "libsdl2-2.0-0"; "libvorbisfile3" }
+"mode" -> "apt"
+"version" -> "2.0.4+dfsg1-4build1"
+"url" -> "https://www.libsdl.org/projects/SDL_mixer/"
+)

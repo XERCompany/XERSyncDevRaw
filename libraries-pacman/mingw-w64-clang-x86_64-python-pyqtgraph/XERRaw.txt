@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pyqtgraph"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-numpy" }
+"mode" -> "pacman"
+"version" -> "0.13.7-5"
+"url" -> "https://www.pyqtgraph.org/"
+)

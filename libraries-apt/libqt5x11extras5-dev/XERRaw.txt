@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5x11extras5-dev"
+"deps" -> { "libqt5x11extras5" }
+"mode" -> "apt"
+"version" -> "5.15.3-1"
+"url" -> "https://doc.qt.io/qt-5/qtx11extras-index.html"
+)

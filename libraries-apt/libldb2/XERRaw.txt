@@ -1,0 +1,7 @@
+(
+"target" -> "libldb2"
+"deps" -> { "libc6"; "libldap-2.5-0"; "liblmdb0"; "libtalloc2"; "libtdb1"; "libtevent0" }
+"mode" -> "apt"
+"version" -> "2:2.4.4-0ubuntu0.22.04.2"
+"url" -> "https://ldb.samba.org/"
+)

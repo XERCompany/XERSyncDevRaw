@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl1.2debian"
+"deps" -> { "libasound2"; "libc6"; "libcaca0"; "libpulse0"; "libx11-6"; "libxext6" }
+"mode" -> "apt"
+"version" -> "1.2.15+dfsg2-6"
+"url" -> "https://www.libsdl.org/"
+)

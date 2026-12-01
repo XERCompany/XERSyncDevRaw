@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-ccreds"
+"deps" -> { "libc6"; "libdb5.3"; "libgcrypt20"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "10-8ubuntu1"
+"url" -> "http://www.padl.com/OSS/pam_ccreds.html"
+)

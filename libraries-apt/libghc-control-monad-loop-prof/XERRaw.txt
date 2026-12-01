@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-control-monad-loop-prof"
+"deps" -> { "libghc-control-monad-loop-dev" }
+"mode" -> "apt"
+"version" -> "0.1-11build2"
+"url" -> "https://github.com/joeyadams/haskell-control-monad-loop"
+)

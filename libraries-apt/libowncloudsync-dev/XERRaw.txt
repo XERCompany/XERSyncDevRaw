@@ -1,0 +1,7 @@
+(
+"target" -> "libowncloudsync-dev"
+"deps" -> { "libowncloudsync0" }
+"mode" -> "apt"
+"version" -> "2.6.3.14058+dfsg-1"
+"url" -> "https://owncloud.org/sync-clients/"
+)

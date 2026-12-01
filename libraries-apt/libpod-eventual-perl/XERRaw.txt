@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-eventual-perl"
+"deps" -> { "libmixin-linewise-perl" }
+"mode" -> "apt"
+"version" -> "0.094002-1"
+"url" -> "https://metacpan.org/release/Pod-Eventual"
+)

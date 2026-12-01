@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-solid3"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.5.8-3"
+"url" -> "https://github.com/dtecta/solid3"
+)

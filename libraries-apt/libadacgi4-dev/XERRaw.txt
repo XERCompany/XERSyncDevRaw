@@ -1,0 +1,7 @@
+(
+"target" -> "libadacgi4-dev"
+"deps" -> { "libadacgi4" }
+"mode" -> "apt"
+"version" -> "1.6-26"
+"url" -> "http://www.dwheeler.com/adacgi"
+)

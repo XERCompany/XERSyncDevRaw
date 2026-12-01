@@ -1,0 +1,7 @@
+(
+"target" -> "liboakleaf-dev"
+"deps" -> { "liboakleaf0" }
+"mode" -> "apt"
+"version" -> "0.0.1-3build1"
+"url" -> "http://integral.physics.muni.cz/oakleaf/"
+)

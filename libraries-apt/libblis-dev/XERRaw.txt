@@ -1,0 +1,7 @@
+(
+"target" -> "libblis-dev"
+"deps" -> { "libblis3"; "libblis-openmp-dev" }
+"mode" -> "apt"
+"version" -> "0.8.1-2"
+"url" -> "https://github.com/flame/blis"
+)

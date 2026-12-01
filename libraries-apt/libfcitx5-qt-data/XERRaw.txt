@@ -1,0 +1,7 @@
+(
+"target" -> "libfcitx5-qt-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.0.10-1build1"
+"url" -> "https://github.com/fcitx/fcitx5-qt"
+)

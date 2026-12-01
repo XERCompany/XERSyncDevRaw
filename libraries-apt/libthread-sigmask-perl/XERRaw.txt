@@ -1,0 +1,7 @@
+(
+"target" -> "libthread-sigmask-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.004-2build7"
+"url" -> "https://metacpan.org/release/Thread-SigMask"
+)

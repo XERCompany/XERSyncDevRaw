@@ -1,0 +1,7 @@
+(
+"target" -> "libspa-0.2-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.48-1ubuntu3.2"
+"url" -> "https://pipewire.org/"
+)

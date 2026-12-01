@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-db-seqfeature-perl"
+"deps" -> { "libbio-perl-perl"; "libbio-db-gff-perl"; "libdbd-pg-perl"; "libdbd-sqlite3-perl"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "1.7.4-1"
+"url" -> "https://metacpan.org/release/Bio-DB-SeqFeature"
+)

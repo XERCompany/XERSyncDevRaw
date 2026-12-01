@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-filename-perl"
+"deps" -> { "libpath-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.03-1.1"
+"url" -> "https://metacpan.org/release/Test-Filename"
+)

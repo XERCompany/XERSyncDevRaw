@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-mime-attachment-stripper-perl"
+"deps" -> { "libemail-abstract-perl"; "libemail-mime-contenttype-perl"; "libemail-mime-perl" }
+"mode" -> "apt"
+"version" -> "1.317-1.1"
+"url" -> "https://metacpan.org/release/Email-MIME-Attachment-Stripper"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmedialibrary-dev"
+"deps" -> { "libmedialibrary0" }
+"mode" -> "apt"
+"version" -> "0.6.0-1ubuntu1"
+"url" -> "https://code.videolan.org/videolan/medialibrary"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbudgie-plugin0"
+"deps" -> { "libc6"; "libcairo2"; "libglib2.0-0"; "libgtk-3-0"; "libpeas-1.0-0" }
+"mode" -> "apt"
+"version" -> "10.6.1-1"
+"url" -> "https://github.com/buddiesofbudgie/budgie-desktop"
+)

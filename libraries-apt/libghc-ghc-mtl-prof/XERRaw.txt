@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ghc-mtl-prof"
+"deps" -> { "libghc-ghc-mtl-dev" }
+"mode" -> "apt"
+"version" -> "1.2.1.0-10build4"
+"url" -> "http://hub.darcs.net/jcpetruzza/ghc-mtl"
+)

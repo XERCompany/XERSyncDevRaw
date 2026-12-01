@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gnome-text-editor"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-editorconfig-core-c"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gtk4"; "mingw-w64-clang-x86_64-gtksourceview5"; "mingw-w64-clang-x86_64-libadwaita"; "mingw-w64-clang-x86_64-libspelling"; "mingw-w64-clang-x86_64-pango" }
+"mode" -> "pacman"
+"version" -> "51.0-1"
+"url" -> "https://apps.gnome.org/TextEditor/"
+)

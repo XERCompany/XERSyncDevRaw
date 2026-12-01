@@ -1,0 +1,7 @@
+(
+"target" -> "libppix-utils-perl"
+"deps" -> { "libb-keywords-perl"; "libppi-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.003-2"
+"url" -> "https://metacpan.org/release/PPIx-Utils"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-glut-prof"
+"deps" -> { "libghc-glut-dev" }
+"mode" -> "apt"
+"version" -> "2.7.0.15-2build3"
+"url" -> "https://www.haskell.org/haskellwiki/Opengl"
+)

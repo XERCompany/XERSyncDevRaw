@@ -1,0 +1,7 @@
+(
+"target" -> "libimage-exiftool-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "12.40+dfsg-1"
+"url" -> "https://exiftool.org/"
+)

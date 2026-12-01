@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-parent-java"
+"deps" -> { "libapache-pom-java" }
+"mode" -> "apt"
+"version" -> "31-2"
+"url" -> "http://maven.apache.org/"
+)

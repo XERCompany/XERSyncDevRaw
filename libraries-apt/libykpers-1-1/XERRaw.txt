@@ -1,0 +1,7 @@
+(
+"target" -> "libykpers-1-1"
+"deps" -> { "libc6"; "libjson-c5"; "libusb-1.0-0"; "libyubikey0" }
+"mode" -> "apt"
+"version" -> "1.20.0-3"
+"url" -> "https://developers.yubico.com/yubikey-personalization/"
+)

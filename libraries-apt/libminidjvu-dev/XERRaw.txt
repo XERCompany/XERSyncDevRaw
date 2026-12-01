@@ -1,0 +1,7 @@
+(
+"target" -> "libminidjvu-dev"
+"deps" -> { "libminidjvu0" }
+"mode" -> "apt"
+"version" -> "0.8.svn.2010.05.06+dfsg-6build1"
+"url" -> "http://minidjvu.sourceforge.net/"
+)

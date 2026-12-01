@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tar-prof"
+"deps" -> { "libghc-tar-dev" }
+"mode" -> "apt"
+"version" -> "0.5.1.1-2build2"
+"url" -> "https://hackage.haskell.org/package/tar"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblocales-perl"
+"deps" -> { "libmodule-want-perl" }
+"mode" -> "apt"
+"version" -> "0.34+ds-1"
+"url" -> "https://metacpan.org/release/Locales"
+)

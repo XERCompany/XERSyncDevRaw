@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-formatting-prof"
+"deps" -> { "libghc-formatting-dev" }
+"mode" -> "apt"
+"version" -> "6.3.7-2build2"
+)

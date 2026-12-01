@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-flask-babel-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.0.0-4"
+"url" -> "https://python-babel.github.io/flask-babel/"
+)

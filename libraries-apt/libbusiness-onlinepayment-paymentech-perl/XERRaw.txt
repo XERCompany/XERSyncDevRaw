@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-onlinepayment-paymentech-perl"
+"deps" -> { "libbusiness-onlinepayment-perl"; "libnet-https-any-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "2.07-1.1"
+"url" -> "https://metacpan.org/release/Business-OnlinePayment-PaymenTech"
+)

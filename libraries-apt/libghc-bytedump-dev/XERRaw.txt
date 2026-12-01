@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bytedump-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.0-10build2"
+"url" -> "http://github.com/vincenthz/hs-bytedump"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhibernate-validator4-java"
+"deps" -> { "libgeronimo-validation-1.0-spec-java"; "libjaxb-api-java"; "libjboss-logging-java"; "libjboss-logging-tools-java" }
+"mode" -> "apt"
+"version" -> "4.3.4-4"
+"url" -> "http://validator.hibernate.org"
+)

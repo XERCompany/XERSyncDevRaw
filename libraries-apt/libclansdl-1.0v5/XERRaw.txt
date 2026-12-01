@@ -1,0 +1,7 @@
+(
+"target" -> "libclansdl-1.0v5"
+"deps" -> { "libclanapp-1.0v5"; "libc6"; "libgcc-s1"; "libsdl-gfx1.2-5"; "libsdl1.2debian"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0~svn3827-8"
+"url" -> "https://github.com/sphair/ClanLib"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-coordgen"
+"deps" -> { "mingw-w64-clang-x86_64-maeparser" }
+"mode" -> "pacman"
+"version" -> "3.0.2-2"
+"url" -> "https://github.com/schrodinger/coordgenlibs"
+)

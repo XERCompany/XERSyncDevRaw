@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-pool-thread-perl"
+"deps" -> { "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "0.015-2"
+"url" -> "http://search.cpan.org/dist/POE-Component-Pool-Thread/"
+)

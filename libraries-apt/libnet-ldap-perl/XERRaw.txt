@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-ldap-perl"
+"deps" -> { "libconvert-asn1-perl" }
+"mode" -> "apt"
+"version" -> "1:0.6800+dfsg-1"
+"url" -> "https://ldap.perl.org/"
+)

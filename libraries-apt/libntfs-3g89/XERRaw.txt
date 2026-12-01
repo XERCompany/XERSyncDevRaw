@@ -1,0 +1,7 @@
+(
+"target" -> "libntfs-3g89"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:2021.8.22-3ubuntu1.4"
+"url" -> "https://github.com/tuxera/ntfs-3g/wiki"
+)

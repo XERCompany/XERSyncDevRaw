@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hsemail-prof"
+"deps" -> { "libghc-hsemail-dev" }
+"mode" -> "apt"
+"version" -> "2.2.0-1build2"
+"url" -> "https://github.com/peti/hsemail#readme"
+)

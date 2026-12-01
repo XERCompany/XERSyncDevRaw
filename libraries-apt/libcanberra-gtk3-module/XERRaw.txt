@@ -1,0 +1,7 @@
+(
+"target" -> "libcanberra-gtk3-module"
+"deps" -> { "libc6"; "libcanberra-gtk3-0"; "libglib2.0-0"; "libgtk-3-0"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "0.30-10ubuntu1.22.04.1"
+"url" -> "http://0pointer.de/lennart/projects/libcanberra/"
+)

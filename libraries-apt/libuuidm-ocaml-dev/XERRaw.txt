@@ -1,0 +1,7 @@
+(
+"target" -> "libuuidm-ocaml-dev"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.9.7-1build3"
+"url" -> "http://erratique.ch/software/uuidm"
+)

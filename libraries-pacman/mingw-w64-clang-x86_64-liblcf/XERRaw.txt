@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-liblcf"
+"deps" -> { "mingw-w64-clang-x86_64-expat"; "mingw-w64-clang-x86_64-icu"; "mingw-w64-clang-x86_64-libinih" }
+"mode" -> "pacman"
+"version" -> "0.8.1-3"
+"url" -> "https://easyrpg.org/"
+)

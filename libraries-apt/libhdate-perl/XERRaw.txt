@@ -1,0 +1,7 @@
+(
+"target" -> "libhdate-perl"
+"deps" -> { "libhdate1"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.6.02-2.1build1"
+"url" -> "http://libhdate.sourceforge.net/"
+)

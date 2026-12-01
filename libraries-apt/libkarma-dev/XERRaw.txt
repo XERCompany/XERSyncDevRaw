@@ -1,0 +1,7 @@
+(
+"target" -> "libkarma-dev"
+"deps" -> { "libkarma0"; "libtagc0-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2-6"
+"url" -> "https://www.freakysoft.de/libkarma/"
+)

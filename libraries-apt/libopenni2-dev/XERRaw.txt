@@ -1,0 +1,7 @@
+(
+"target" -> "libopenni2-dev"
+"deps" -> { "libopenni2-0" }
+"mode" -> "apt"
+"version" -> "2.2.0.33+dfsg-15"
+"url" -> "https://structure.io/openni"
+)

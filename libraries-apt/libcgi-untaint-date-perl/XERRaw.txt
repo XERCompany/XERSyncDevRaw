@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-untaint-date-perl"
+"deps" -> { "libcgi-untaint-perl"; "libdate-manip-perl"; "libdate-simple-perl" }
+"mode" -> "apt"
+"version" -> "1.00-3.1"
+"url" -> "https://metacpan.org/release/CGI-Untaint-date"
+)

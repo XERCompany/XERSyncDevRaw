@@ -1,0 +1,7 @@
+(
+"target" -> "libxfce4util7"
+"deps" -> { "libxfce4util-common"; "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "4.16.0-1"
+"url" -> "https://docs.xfce.org/xfce/libxfce4util/start"
+)

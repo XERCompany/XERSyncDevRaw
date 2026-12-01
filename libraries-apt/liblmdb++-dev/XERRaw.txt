@@ -1,0 +1,7 @@
+(
+"target" -> "liblmdb++-dev"
+"deps" -> { "liblmdb-dev" }
+"mode" -> "apt"
+"version" -> "0.9.14.1+git20160228.0b43ca8-1"
+"url" -> "https://github.com/bendiken/lmdbxx"
+)

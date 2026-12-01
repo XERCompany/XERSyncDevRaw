@@ -1,0 +1,7 @@
+(
+"target" -> "libsuma1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.0.36-3"
+"url" -> "https://git.metabarcoding.org/obitools/sumalibs"
+)

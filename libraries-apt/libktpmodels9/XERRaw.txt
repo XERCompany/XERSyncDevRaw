@@ -1,0 +1,7 @@
+(
+"target" -> "libktpmodels9"
+"deps" -> { "libc6"; "libkf5configcore5"; "libkf5i18n5"; "libkf5iconthemes5"; "libkf5people5"; "libkf5widgetsaddons5"; "libktpcommoninternals9"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libstdc++6"; "libtelepathy-qt5-0" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/extragear/network/telepathy/ktp-common-internals"
+)

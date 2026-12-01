@@ -1,0 +1,7 @@
+(
+"target" -> "libatdgen-ocaml-dev"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.2.1-1build2"
+"url" -> "https://github.com/ahrefs/atd"
+)

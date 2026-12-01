@@ -1,0 +1,7 @@
+(
+"target" -> "libjsp-api-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.4-3"
+"url" -> "https://github.com/javaee/javaee-jsp-api"
+)

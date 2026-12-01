@@ -1,0 +1,7 @@
+(
+"target" -> "libobexftp0-dev"
+"deps" -> { "libmulticobex1-dev"; "libobexftp0"; "libopenobex2-dev" }
+"mode" -> "apt"
+"version" -> "0.24-6build5"
+"url" -> "http://triq.net/obex"
+)

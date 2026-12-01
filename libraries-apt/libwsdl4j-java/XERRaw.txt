@@ -1,0 +1,7 @@
+(
+"target" -> "libwsdl4j-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6.3-4.1"
+"url" -> "http://wsdl4j.sourceforge.net"
+)

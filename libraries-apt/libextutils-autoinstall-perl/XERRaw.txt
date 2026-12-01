@@ -1,0 +1,7 @@
+(
+"target" -> "libextutils-autoinstall-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.64-2"
+"url" -> "https://metacpan.org/release/ExtUtils-AutoInstall"
+)

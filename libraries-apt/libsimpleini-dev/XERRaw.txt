@@ -1,0 +1,7 @@
+(
+"target" -> "libsimpleini-dev"
+"deps" -> { "libicu-dev"; "libsimpleini1" }
+"mode" -> "apt"
+"version" -> "4.17+dfsg-6build2"
+"url" -> "https://github.com/brofield/simpleini"
+)

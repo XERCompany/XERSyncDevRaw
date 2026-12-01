@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-simple-perl"
+"deps" -> { "libxml-libxml-perl"; "libxml-namespacesupport-perl"; "libxml-sax-perl" }
+"mode" -> "apt"
+"version" -> "2.25-1"
+"url" -> "https://metacpan.org/release/XML-Simple"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblpsolve55-dev"
+"deps" -> { "libsuitesparse-dev" }
+"mode" -> "apt"
+"version" -> "5.5.2.5-2build2"
+"url" -> "http://lpsolve.sourceforge.net"
+)

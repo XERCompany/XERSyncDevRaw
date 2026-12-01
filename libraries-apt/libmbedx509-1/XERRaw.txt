@@ -1,0 +1,7 @@
+(
+"target" -> "libmbedx509-1"
+"deps" -> { "libc6"; "libmbedcrypto7" }
+"mode" -> "apt"
+"version" -> "2.28.0-1build1"
+"url" -> "https://github.com/ARMmbed/mbedtls"
+)

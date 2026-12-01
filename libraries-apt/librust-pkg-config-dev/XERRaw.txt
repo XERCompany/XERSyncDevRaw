@@ -1,0 +1,6 @@
+(
+"target" -> "librust-pkg-config-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.21-1"
+)

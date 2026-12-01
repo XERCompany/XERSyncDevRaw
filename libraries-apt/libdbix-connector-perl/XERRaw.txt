@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-connector-perl"
+"deps" -> { "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "0.57-1"
+"url" -> "https://metacpan.org/release/DBIx-Connector"
+)

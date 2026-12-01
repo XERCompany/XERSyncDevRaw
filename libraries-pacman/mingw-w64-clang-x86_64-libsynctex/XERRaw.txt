@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libsynctex"
+"deps" -> { "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "2026.20260301-2"
+"url" -> "https://tug.org/texlive/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmarc-schema-perl"
+"deps" -> { "libcpanel-json-xs-perl"; "libfile-share-perl"; "libfile-slurper-perl"; "libmarc-parser-raw-perl"; "libmarc-parser-xml-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.10-1"
+"url" -> "https://metacpan.org/release/MARC-Schema"
+)

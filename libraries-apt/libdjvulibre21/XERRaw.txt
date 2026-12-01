@@ -1,0 +1,7 @@
+(
+"target" -> "libdjvulibre21"
+"deps" -> { "libc6"; "libgcc-s1"; "libjpeg8"; "libstdc++6"; "libdjvulibre-text" }
+"mode" -> "apt"
+"version" -> "3.5.28-2ubuntu0.22.04.2"
+"url" -> "http://djvu.sourceforge.net/"
+)

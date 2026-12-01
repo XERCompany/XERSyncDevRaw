@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-optparse-applicative-prof"
+"deps" -> { "libghc-optparse-applicative-dev" }
+"mode" -> "apt"
+"version" -> "0.15.1.0-1build4"
+"url" -> "https://github.com/pcapriotti/optparse-applicative"
+)

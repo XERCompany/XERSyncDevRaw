@@ -1,0 +1,7 @@
+(
+"target" -> "libclamav-client-perl"
+"deps" -> { "liberror-perl" }
+"mode" -> "apt"
+"version" -> "0.11-3"
+"url" -> "https://metacpan.org/dist/ClamAV-Client"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libunarr1"
+"deps" -> { "libbz2-1.0"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.0.1-1"
+"url" -> "https://github.com/selmf/unarr"
+)

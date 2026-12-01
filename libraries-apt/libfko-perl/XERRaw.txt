@@ -1,0 +1,7 @@
+(
+"target" -> "libfko-perl"
+"deps" -> { "libfko3"; "libc6" }
+"mode" -> "apt"
+"version" -> "2.6.10-13build1"
+"url" -> "https://www.cipherdyne.com/fwknop/"
+)

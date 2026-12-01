@@ -1,0 +1,6 @@
+(
+"target" -> "libdebian-dpkgcross-perl"
+"deps" -> { "libconfig-auto-perl"; "libfile-homedir-perl"; "liblocale-gettext-perl" }
+"mode" -> "apt"
+"version" -> "2.6.18+nmu2"
+)

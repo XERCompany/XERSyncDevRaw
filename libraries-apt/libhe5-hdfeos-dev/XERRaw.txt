@@ -1,0 +1,7 @@
+(
+"target" -> "libhe5-hdfeos-dev"
+"deps" -> { "libhe5-hdfeos0"; "libgctp-dev" }
+"mode" -> "apt"
+"version" -> "5.1.16.dfsg.1-4"
+"url" -> "https://www.hdfeos.org"
+)

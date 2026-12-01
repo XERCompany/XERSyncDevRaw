@@ -1,0 +1,7 @@
+(
+"target" -> "libopencryptoki-dev"
+"deps" -> { "libopencryptoki0" }
+"mode" -> "apt"
+"version" -> "3.17.0+dfsg+20220202.b40982e-0ubuntu1"
+"url" -> "https://github.com/opencryptoki/opencryptoki"
+)

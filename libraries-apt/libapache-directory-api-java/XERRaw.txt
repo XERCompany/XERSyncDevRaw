@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-directory-api-java"
+"deps" -> { "libcommons-codec-java"; "libcommons-collections3-java"; "libcommons-lang-java"; "libcommons-pool-java"; "libdom4j-java"; "libmina2-java"; "libslf4j-java"; "libxpp3-java" }
+"mode" -> "apt"
+"version" -> "1.0.0-2"
+"url" -> "http://directory.apache.org/api/"
+)

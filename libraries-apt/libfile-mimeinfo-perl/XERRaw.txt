@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-mimeinfo-perl"
+"deps" -> { "libencode-locale-perl"; "libfile-basedir-perl"; "libfile-desktopentry-perl" }
+"mode" -> "apt"
+"version" -> "0.31-1"
+"url" -> "https://metacpan.org/release/File-MimeInfo"
+)

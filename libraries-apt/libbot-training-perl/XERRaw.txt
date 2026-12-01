@@ -1,0 +1,7 @@
+(
+"target" -> "libbot-training-perl"
+"deps" -> { "libclass-load-perl"; "libdir-self-perl"; "libencode-perl"; "libfile-sharedir-perl"; "libmodule-pluggable-perl"; "libmoose-perl"; "libmoosex-getopt-perl"; "libnamespace-clean-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.07-2"
+"url" -> "https://metacpan.org/release/Bot-Training"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpmempool1"
+"deps" -> { "libpmem1"; "libc6"; "libdaxctl1"; "libndctl6" }
+"mode" -> "apt"
+"version" -> "1.11.1-3build1"
+"url" -> "https://pmem.io/pmdk/"
+)

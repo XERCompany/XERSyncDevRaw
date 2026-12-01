@@ -1,0 +1,6 @@
+(
+"target" -> "libcollada2gltfconvert-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20140924-8"
+)

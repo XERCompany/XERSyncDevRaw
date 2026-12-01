@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-encoding-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.03-1"
+"url" -> "https://metacpan.org/release/Term-Encoding"
+)

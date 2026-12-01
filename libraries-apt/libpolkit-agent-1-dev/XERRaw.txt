@@ -1,0 +1,7 @@
+(
+"target" -> "libpolkit-agent-1-dev"
+"deps" -> { "libpolkit-agent-1-0"; "libpolkit-gobject-1-dev" }
+"mode" -> "apt"
+"version" -> "0.105-33ubuntu0.2"
+"url" -> "https://www.freedesktop.org/wiki/Software/polkit/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdancer-plugin-dbic-perl"
+"deps" -> { "libdbicx-sugar-perl"; "libdancer-perl" }
+"mode" -> "apt"
+"version" -> "0.2104-2"
+"url" -> "https://metacpan.org/release/Dancer-Plugin-DBIC"
+)

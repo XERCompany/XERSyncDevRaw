@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-libxml-lazybuilder-perl"
+"deps" -> { "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.08-2.1"
+"url" -> "http://search.cpan.org/dist/XML-LibXML-LazyBuilder/"
+)

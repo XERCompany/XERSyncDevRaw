@@ -1,0 +1,7 @@
+(
+"target" -> "libpbbam-dev"
+"deps" -> { "libpbbam2.0.0"; "libhts-dev"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "2.0.0+dfsg-2"
+"url" -> "https://pbbam.readthedocs.org/en/latest/index.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsyntax-highlight-perl-improved-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.01-5.1"
+"url" -> "https://metacpan.org/release/Syntax-Highlight-Perl-Improved"
+)

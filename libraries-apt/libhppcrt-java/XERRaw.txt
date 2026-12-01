@@ -1,0 +1,7 @@
+(
+"target" -> "libhppcrt-java"
+"deps" -> { "libguava-java" }
+"mode" -> "apt"
+"version" -> "0.7.5-2"
+"url" -> "https://github.com/vsonnier/hppcrt"
+)

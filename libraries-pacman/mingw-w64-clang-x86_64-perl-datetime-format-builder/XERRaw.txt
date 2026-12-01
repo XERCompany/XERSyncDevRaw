@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-datetime-format-builder"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-datetime"; "mingw-w64-clang-x86_64-perl-datetime-format-strptime"; "mingw-w64-clang-x86_64-perl-params-validate" }
+"mode" -> "pacman"
+"version" -> "0.83-3"
+"url" -> "https://metacpan.org/dist/DateTime-Format-Builder"
+)

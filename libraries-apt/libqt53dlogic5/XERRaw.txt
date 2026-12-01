@@ -1,0 +1,7 @@
+(
+"target" -> "libqt53dlogic5"
+"deps" -> { "libqt53dcore5"; "libc6"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.15.3+dfsg-1"
+"url" -> "https://doc.qt.io/qt-5/qt3d-index.html"
+)

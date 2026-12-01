@@ -1,0 +1,7 @@
+(
+"target" -> "libgiac0"
+"deps" -> { "libc6"; "libgcc-s1"; "libgmp10"; "libgsl27"; "libmpfi0"; "libmpfr6"; "libntl44"; "libpari-gmp-tls7"; "libpng16-16"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.7.0.39+dfsg2-1build2"
+"url" -> "https://www-fourier.ujf-grenoble.fr/~parisse/giac.html"
+)

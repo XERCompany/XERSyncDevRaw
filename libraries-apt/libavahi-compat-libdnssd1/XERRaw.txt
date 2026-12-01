@@ -1,0 +1,7 @@
+(
+"target" -> "libavahi-compat-libdnssd1"
+"deps" -> { "libavahi-client3"; "libavahi-common3"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.8-5ubuntu5.5"
+"url" -> "http://avahi.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libqxp"
+"deps" -> { "mingw-w64-clang-x86_64-librevenge"; "mingw-w64-clang-x86_64-icu" }
+"mode" -> "pacman"
+"version" -> "0.0.3-1"
+"url" -> "https://wiki.documentfoundation.org/DLP/Libraries/libqxp"
+)

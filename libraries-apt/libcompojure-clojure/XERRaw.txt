@@ -1,0 +1,7 @@
+(
+"target" -> "libcompojure-clojure"
+"deps" -> { "libclojure-java"; "libclout-clojure"; "libmedley-clojure"; "libring-codec-clojure"; "libring-core-clojure"; "libtools-macro-clojure" }
+"mode" -> "apt"
+"version" -> "1.6.0-1.1"
+"url" -> "https://github.com/weavejester/compojure"
+)

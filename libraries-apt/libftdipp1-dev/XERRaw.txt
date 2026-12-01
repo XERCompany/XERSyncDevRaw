@@ -1,0 +1,7 @@
+(
+"target" -> "libftdipp1-dev"
+"deps" -> { "libftdipp1-3"; "libftdi1-dev"; "libboost-dev" }
+"mode" -> "apt"
+"version" -> "1.5-5build3"
+"url" -> "https://www.intra2net.com/en/developer/libftdi/"
+)

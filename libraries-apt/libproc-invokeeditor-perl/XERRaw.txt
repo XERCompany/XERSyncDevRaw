@@ -1,0 +1,7 @@
+(
+"target" -> "libproc-invokeeditor-perl"
+"deps" -> { "libcarp-assert-perl" }
+"mode" -> "apt"
+"version" -> "1.13-1.1"
+"url" -> "https://metacpan.org/release/Proc-InvokeEditor"
+)

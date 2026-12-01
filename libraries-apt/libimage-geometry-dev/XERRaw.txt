@@ -1,0 +1,7 @@
+(
+"target" -> "libimage-geometry-dev"
+"deps" -> { "libimage-geometry1d"; "libopencv-dev"; "libsensor-msgs-dev" }
+"mode" -> "apt"
+"version" -> "1.16.0+ds-1build3"
+"url" -> "https://wiki.ros.org/vision_opencv"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-html5-microdata-parser-perl"
+"deps" -> { "libhtml-html5-parser-perl"; "libhtml-html5-sanity-perl"; "librdf-trine-perl"; "liburi-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.100-3"
+"url" -> "https://metacpan.org/release/HTML-HTML5-Microdata-Parser"
+)

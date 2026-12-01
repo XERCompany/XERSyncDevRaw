@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-configfromfile-perl"
+"deps" -> { "libmoose-perl"; "libmoosex-types-path-class-perl"; "libmoosex-types-path-tiny-perl"; "libmoosex-types-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.14-1"
+"url" -> "https://github.com/moose/MooseX-ConfigFromFile"
+)

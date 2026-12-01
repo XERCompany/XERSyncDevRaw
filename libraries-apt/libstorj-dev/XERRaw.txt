@@ -1,0 +1,7 @@
+(
+"target" -> "libstorj-dev"
+"deps" -> { "libstorj0"; "libmicrohttpd-dev"; "libcurl4-gnutls-dev"; "libjson-c-dev"; "libuv1-dev" }
+"mode" -> "apt"
+"version" -> "1.0.3-1.2"
+"url" -> "https://github.com/Storj/libstorj"
+)

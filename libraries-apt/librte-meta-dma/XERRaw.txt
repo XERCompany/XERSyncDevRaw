@@ -1,0 +1,7 @@
+(
+"target" -> "librte-meta-dma"
+"deps" -> { "librte-dma-cnxk22"; "librte-dma-dpaa22"; "librte-dma-hisilicon22"; "librte-dma-idxd22"; "librte-dma-ioat22"; "librte-dma-skeleton22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://www.dpdk.org"
+)

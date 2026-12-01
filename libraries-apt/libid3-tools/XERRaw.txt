@@ -1,0 +1,7 @@
+(
+"target" -> "libid3-tools"
+"deps" -> { "libc6"; "libgcc-s1"; "libid3-3.8.3v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.8.3-16.3"
+"url" -> "http://id3lib.sourceforge.net/"
+)

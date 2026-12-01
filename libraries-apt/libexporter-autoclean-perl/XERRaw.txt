@@ -1,0 +1,7 @@
+(
+"target" -> "libexporter-autoclean-perl"
+"deps" -> { "libb-hooks-endofscope-perl" }
+"mode" -> "apt"
+"version" -> "0.01-1.1"
+"url" -> "https://metacpan.org/release/Exporter-AutoClean"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjaba-client-java"
+"deps" -> { "libjaxb-java"; "libjaxws-api-java"; "libjws-api-java"; "liblog4j1.2-java"; "libservlet-api-java" }
+"mode" -> "apt"
+"version" -> "2.2.0-2"
+"url" -> "https://www.compbio.dundee.ac.uk/jabaws/"
+)

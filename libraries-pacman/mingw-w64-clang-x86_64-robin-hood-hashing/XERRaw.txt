@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-robin-hood-hashing"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.11.5-1"
+"url" -> "https://github.com/martinus/robin-hood-hashing/"
+)

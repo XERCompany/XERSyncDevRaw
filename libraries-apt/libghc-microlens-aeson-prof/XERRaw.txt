@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-microlens-aeson-prof"
+"deps" -> { "libghc-microlens-aeson-dev" }
+"mode" -> "apt"
+"version" -> "2.3.1-1build1"
+"url" -> "https://github.com/fosskers/microlens-aeson/"
+)

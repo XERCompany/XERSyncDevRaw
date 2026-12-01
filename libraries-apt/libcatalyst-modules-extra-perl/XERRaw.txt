@@ -1,0 +1,6 @@
+(
+"target" -> "libcatalyst-modules-extra-perl"
+"deps" -> { "libcatalyst-model-adaptor-perl"; "libcatalyst-model-cdbi-crud-perl"; "libcatalyst-plugin-authentication-credential-openid-perl"; "libcatalyst-plugin-captcha-perl"; "libcatalyst-plugin-setenv-perl" }
+"mode" -> "apt"
+"version" -> "9+nmu1"
+)

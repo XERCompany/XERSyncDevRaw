@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-string-hexconvert-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.01-2.1"
+"url" -> "http://search.cpan.org/~ahernit/String-HexConvert/"
+)

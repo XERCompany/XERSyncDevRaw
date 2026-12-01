@@ -1,0 +1,7 @@
+(
+"target" -> "libcvd-tools"
+"deps" -> { "libc6"; "libcvd2"; "libgcc-s1"; "libgl1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.0~git20220106103934.34d8e26+ds1-2"
+"url" -> "http://www.edwardrosten.com/cvd/"
+)

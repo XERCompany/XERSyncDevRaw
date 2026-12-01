@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-select2.js"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "4.0.13+dfsg1-5"
+"url" -> "https://select2.github.io/"
+)

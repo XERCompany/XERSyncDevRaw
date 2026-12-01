@@ -1,0 +1,7 @@
+(
+"target" -> "libdrmaa1.0-ruby"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "8.1.9+dfsg-10build1"
+"url" -> "https://arc.liv.ac.uk/trac/SGE/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libstellarsolver-dev"
+"deps" -> { "libstellarsolver1"; "libcfitsio-dev" }
+"mode" -> "apt"
+"version" -> "1.9-1"
+"url" -> "https://github.com/rlancaste/stellarsolver"
+)

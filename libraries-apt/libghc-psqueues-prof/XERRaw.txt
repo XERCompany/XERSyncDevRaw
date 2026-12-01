@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-psqueues-prof"
+"deps" -> { "libghc-psqueues-dev" }
+"mode" -> "apt"
+"version" -> "0.2.7.2-2build2"
+"url" -> "https://hackage.haskell.org/package/psqueues"
+)

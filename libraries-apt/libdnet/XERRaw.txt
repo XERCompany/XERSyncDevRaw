@@ -1,0 +1,6 @@
+(
+"target" -> "libdnet"
+"deps" -> { "libc6"; "libcrypt1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.65build2"
+)

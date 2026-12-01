@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-yesod-form-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.6.7-1build7"
+"url" -> "http://www.yesodweb.com/"
+)

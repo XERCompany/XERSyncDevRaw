@@ -1,0 +1,7 @@
+(
+"target" -> "libosmo-sabp0"
+"deps" -> { "libc6"; "libosmocore18"; "libtalloc2" }
+"mode" -> "apt"
+"version" -> "0.6.1+dfsg1-2build2"
+"url" -> "https://projects.osmocom.org/projects/osmohnbgw"
+)

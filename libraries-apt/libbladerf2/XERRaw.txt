@@ -1,0 +1,7 @@
+(
+"target" -> "libbladerf2"
+"deps" -> { "libc6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.2021.10-2"
+"url" -> "https://www.Nuand.com/bladeRF"
+)

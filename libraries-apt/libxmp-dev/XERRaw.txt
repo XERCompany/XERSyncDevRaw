@@ -1,0 +1,7 @@
+(
+"target" -> "libxmp-dev"
+"deps" -> { "libxmp4" }
+"mode" -> "apt"
+"version" -> "4.5.0-1"
+"url" -> "http://xmp.sourceforge.net/"
+)

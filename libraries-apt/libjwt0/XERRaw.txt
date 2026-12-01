@@ -1,0 +1,7 @@
+(
+"target" -> "libjwt0"
+"deps" -> { "libb64-0d"; "libc6"; "libjansson4"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1.10.2-1build1"
+"url" -> "https://github.com/benmcollins/libjwt"
+)

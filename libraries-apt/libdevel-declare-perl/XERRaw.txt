@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-declare-perl"
+"deps" -> { "libc6"; "libb-hooks-endofscope-perl"; "libb-hooks-op-check-perl"; "libsub-name-perl" }
+"mode" -> "apt"
+"version" -> "0.006022-1build2"
+"url" -> "https://metacpan.org/release/Devel-Declare"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libansi-terminal-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.3-2build1"
+"url" -> "https://github.com/Chris00/ANSITerminal"
+)

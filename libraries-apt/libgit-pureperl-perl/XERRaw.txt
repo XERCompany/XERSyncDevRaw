@@ -1,0 +1,7 @@
+(
+"target" -> "libgit-pureperl-perl"
+"deps" -> { "libarchive-extract-perl"; "libconfig-gitlike-perl"; "libdata-stream-bulk-perl"; "libdatetime-perl"; "libfile-find-rule-perl"; "libio-digest-perl"; "libmoose-perl"; "libmoosex-strictconstructor-perl"; "libmoosex-types-path-class-perl" }
+"mode" -> "apt"
+"version" -> "0.53-1"
+"url" -> "https://metacpan.org/release/Git-PurePerl"
+)

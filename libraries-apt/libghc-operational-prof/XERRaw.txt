@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-operational-prof"
+"deps" -> { "libghc-operational-dev" }
+"mode" -> "apt"
+"version" -> "0.2.3.5-5build2"
+"url" -> "http://wiki.haskell.org/Operational"
+)

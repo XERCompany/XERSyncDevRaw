@@ -1,0 +1,7 @@
+(
+"target" -> "libbz2-ocaml-dev"
+"deps" -> { "libbz2-dev"; "libbz2-ocaml" }
+"mode" -> "apt"
+"version" -> "0.7.0-1build1"
+"url" -> "https://gitlab.com/irill/camlbz2/-/tree/master"
+)

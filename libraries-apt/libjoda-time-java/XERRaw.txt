@@ -1,0 +1,7 @@
+(
+"target" -> "libjoda-time-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.10.10-1"
+"url" -> "http://www.joda.org/joda-time"
+)

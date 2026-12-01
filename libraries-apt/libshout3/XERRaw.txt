@@ -1,0 +1,7 @@
+(
+"target" -> "libshout3"
+"deps" -> { "libc6"; "libogg0"; "libspeex1"; "libssl3"; "libtheora0"; "libvorbis0a" }
+"mode" -> "apt"
+"version" -> "2.4.5-1build3"
+"url" -> "https://www.icecast.org/"
+)

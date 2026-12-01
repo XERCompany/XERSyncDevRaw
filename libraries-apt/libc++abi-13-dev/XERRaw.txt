@@ -1,0 +1,7 @@
+(
+"target" -> "libc++abi-13-dev"
+"deps" -> { "libc++abi1-13" }
+"mode" -> "apt"
+"version" -> "1:13.0.1-2ubuntu2"
+"url" -> "https://www.llvm.org/"
+)

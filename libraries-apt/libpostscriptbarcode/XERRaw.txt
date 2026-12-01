@@ -1,0 +1,7 @@
+(
+"target" -> "libpostscriptbarcode"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20200401-1.1"
+"url" -> "https://bwipp.terryburton.co.uk"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkdsoap-dev"
+"deps" -> { "libkdsoap1"; "libkdsoap-bin"; "libkdsoap-server1" }
+"mode" -> "apt"
+"version" -> "1.9.1+dfsg-5ubuntu1"
+"url" -> "https://www.kdab.com/development-resources/qt-tools/kd-soap/"
+)

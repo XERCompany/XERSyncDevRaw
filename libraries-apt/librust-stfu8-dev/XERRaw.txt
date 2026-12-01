@@ -1,0 +1,6 @@
+(
+"target" -> "librust-stfu8-dev"
+"deps" -> { "librust-regex+default-dev" }
+"mode" -> "apt"
+"version" -> "0.2.4-2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfarstream-0.2-5"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgstreamer-plugins-base1.0-0"; "libgstreamer1.0-0"; "libgupnp-igd-1.0-4"; "libnice10" }
+"mode" -> "apt"
+"version" -> "0.2.9-1"
+"url" -> "https://www.freedesktop.org/wiki/Software/Farstream/"
+)

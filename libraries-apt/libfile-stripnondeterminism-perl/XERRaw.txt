@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-stripnondeterminism-perl"
+"deps" -> { "libarchive-zip-perl"; "libsub-override-perl" }
+"mode" -> "apt"
+"version" -> "1.13.0-1"
+"url" -> "https://reproducible-builds.org/"
+)

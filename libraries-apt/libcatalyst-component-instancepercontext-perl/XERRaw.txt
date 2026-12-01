@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-component-instancepercontext-perl"
+"deps" -> { "libcatalyst-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.001001-2.1"
+"url" -> "https://metacpan.org/release/Catalyst-Component-InstancePerContext"
+)

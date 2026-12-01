@@ -1,0 +1,7 @@
+(
+"target" -> "libmodsecurity3"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libfuzzy2"; "libgcc-s1"; "libgeoip1"; "liblua5.3-0"; "libmaxminddb0"; "libpcre3"; "libstdc++6"; "libxml2"; "libyajl2" }
+"mode" -> "apt"
+"version" -> "3.0.6-1"
+"url" -> "https://www.modsecurity.org/"
+)

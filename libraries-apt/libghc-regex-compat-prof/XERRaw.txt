@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-regex-compat-prof"
+"deps" -> { "libghc-regex-compat-dev" }
+"mode" -> "apt"
+"version" -> "0.95.2.0-1build2"
+"url" -> "https://hackage.haskell.org/package/regex-compat"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libsidplay1-dev"
+"deps" -> { "libsidplay1v5" }
+"mode" -> "apt"
+"version" -> "1.36.60-1"
+)

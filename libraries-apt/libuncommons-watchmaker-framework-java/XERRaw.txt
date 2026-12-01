@@ -1,0 +1,7 @@
+(
+"target" -> "libuncommons-watchmaker-framework-java"
+"deps" -> { "libguava-java"; "libuncommons-maths-java" }
+"mode" -> "apt"
+"version" -> "0.7.1-1.1"
+"url" -> "http://watchmaker.uncommons.org"
+)

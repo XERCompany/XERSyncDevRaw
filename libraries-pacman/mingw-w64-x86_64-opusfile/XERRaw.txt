@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-opusfile"
+"deps" -> { "mingw-w64-x86_64-libogg"; "mingw-w64-x86_64-openssl"; "mingw-w64-x86_64-opus" }
+"mode" -> "pacman"
+"version" -> "0.12-5"
+"url" -> "https://www.opus-codec.org/"
+)

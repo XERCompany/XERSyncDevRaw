@@ -1,0 +1,7 @@
+(
+"target" -> "libaws6"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnat-10"; "libgnutls30"; "libldap-2.5-0"; "libtemplates-parser20"; "libxmlada-dom7"; "libxmlada-input7"; "libxmlada-sax7"; "libxmlada-unicode7" }
+"mode" -> "apt"
+"version" -> "20.2-2build1"
+"url" -> "https://github.com/AdaCore/aws"
+)

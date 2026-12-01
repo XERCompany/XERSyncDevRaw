@@ -1,0 +1,7 @@
+(
+"target" -> "libt-digest-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:3.0-3"
+"url" -> "https://github.com/tdunning/t-digest"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsight-dev"
+"deps" -> { "libsight"; "libboost-all-dev"; "libexpat1-dev"; "libpng-dev"; "libtiff5-dev"; "libcppunit-dev"; "libhdf5-dev"; "libqt5opengl5-dev"; "libqt5x11extras5-dev"; "libvtk9-dev"; "libgdcm-dev"; "libinsighttoolkit5-dev"; "libann-dev"; "libvtkgdcm-dev"; "libvtk9-qt-dev"; "libcamp-dev"; "libglm-dev"; "libogre-1.12-dev" }
+"mode" -> "apt"
+"version" -> "21.0.0-4"
+"url" -> "https://git.ircad.fr/Sight/sight"
+)

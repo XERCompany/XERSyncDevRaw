@@ -1,0 +1,7 @@
+(
+"target" -> "libzxcvbn-dev"
+"deps" -> { "libzxcvbn0" }
+"mode" -> "apt"
+"version" -> "2.4+dfsg-2"
+"url" -> "https://github.com/tsyrogit/zxcvbn-c"
+)

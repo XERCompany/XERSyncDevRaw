@@ -1,0 +1,7 @@
+(
+"target" -> "libimager-qrcode-perl"
+"deps" -> { "libimager-perl"; "libc6"; "libqrencode4" }
+"mode" -> "apt"
+"version" -> "0.033-1.2build9"
+"url" -> "http://search.cpan.org/dist/Imager-QRCode/"
+)

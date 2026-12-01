@@ -1,0 +1,7 @@
+(
+"target" -> "libpskc0"
+"deps" -> { "libc6"; "libxml2"; "libxmlsec1"; "libxmlsec1-openssl" }
+"mode" -> "apt"
+"version" -> "2.6.7-3ubuntu0.1"
+"url" -> "https://www.nongnu.org/oath-toolkit/"
+)

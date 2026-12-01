@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-debugger"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5-5"
+"url" -> "http://blog.jwchat.org/javascript-debug-logger/"
+)

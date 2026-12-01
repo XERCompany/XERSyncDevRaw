@@ -1,0 +1,7 @@
+(
+"target" -> "libminiupnpc-dev"
+"deps" -> { "libminiupnpc17" }
+"mode" -> "apt"
+"version" -> "2.2.3-1build1"
+"url" -> "http://miniupnp.free.fr/"
+)

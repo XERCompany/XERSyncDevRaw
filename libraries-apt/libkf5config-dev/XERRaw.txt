@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5config-dev"
+"deps" -> { "libkf5config-bin"; "libkf5config-dev-bin"; "libkf5configcore5"; "libkf5configgui5" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kconfig"
+)

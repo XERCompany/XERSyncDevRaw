@@ -1,0 +1,7 @@
+(
+"target" -> "libsbml5"
+"deps" -> { "libbz2-1.0"; "libc6"; "libgcc-s1"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "5.19.0+dfsg-1ubuntu2"
+"url" -> "http://www.sbml.org/"
+)

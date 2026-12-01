@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-sop-core-prof"
+"deps" -> { "libghc-sop-core-dev" }
+"mode" -> "apt"
+"version" -> "0.5.0.1-2build2"
+)

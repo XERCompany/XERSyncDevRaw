@@ -1,0 +1,7 @@
+(
+"target" -> "libtulip-dev"
+"deps" -> { "libc6-dev" }
+"mode" -> "apt"
+"version" -> "5.4.0+dfsg-3build2"
+"url" -> "http://tulip.labri.fr/"
+)

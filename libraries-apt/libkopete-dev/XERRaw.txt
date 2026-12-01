@@ -1,0 +1,7 @@
+(
+"target" -> "libkopete-dev"
+"deps" -> { "libkopete1" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://www.kde.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmems1"
+"deps" -> { "libboost-filesystem1.74.0"; "libboost-iostreams1.74.0"; "libc6"; "libgcc-s1"; "libgenome0"; "libmuscle1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.6.0+4725-9build1"
+"url" -> "http://sourceforge.net/p/mauve/code/HEAD/tree/libMems/trunk/"
+)

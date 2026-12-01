@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-qcelemental"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-pint"; "mingw-w64-clang-x86_64-python-pydantic" }
+"mode" -> "pacman"
+"version" -> "0.51.4-1"
+"url" -> "https://molssi.github.io/QCElemental/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkreport-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.2.0-3"
+"url" -> "https://community.kde.org/KReport"
+)

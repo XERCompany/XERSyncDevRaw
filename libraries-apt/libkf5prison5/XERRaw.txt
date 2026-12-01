@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5prison5"
+"deps" -> { "libc6"; "libdmtx0b"; "libgcc-s1"; "libqrencode4"; "libqt5core5a"; "libqt5gui5"; "libstdc++6"; "libzxingcore1" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/prison"
+)

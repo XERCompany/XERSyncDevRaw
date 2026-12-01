@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pandoc-sidenote-prof"
+"deps" -> { "libghc-pandoc-sidenote-dev" }
+"mode" -> "apt"
+"version" -> "0.22.1.0-1"
+"url" -> "https://github.com/jez/pandoc-sidenote"
+)

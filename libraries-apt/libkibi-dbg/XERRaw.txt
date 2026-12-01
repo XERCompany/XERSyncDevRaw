@@ -1,0 +1,7 @@
+(
+"target" -> "libkibi-dbg"
+"deps" -> { "libkibi0" }
+"mode" -> "apt"
+"version" -> "0.1.1-2.1"
+"url" -> "https://launchpad.net/libkibi"
+)

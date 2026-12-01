@@ -1,0 +1,7 @@
+(
+"target" -> "libmason-perl"
+"deps" -> { "libcapture-tiny-perl"; "libclass-load-perl"; "libclass-unload-perl"; "libdevel-globaldestruction-perl"; "libexception-class-perl"; "libguard-perl"; "libipc-system-simple-perl"; "libjson-perl"; "liblog-any-perl"; "libmethod-signatures-simple-perl"; "libmoose-perl"; "libmoosex-hasdefaults-perl"; "libmoosex-strictconstructor-perl"; "libtry-tiny-perl"; "libtest-class-most-perl"; "libtest-longstring-perl" }
+"mode" -> "apt"
+"version" -> "2.24-1.1"
+"url" -> "https://metacpan.org/release/Mason"
+)

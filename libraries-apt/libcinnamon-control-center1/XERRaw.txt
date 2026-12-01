@@ -1,0 +1,7 @@
+(
+"target" -> "libcinnamon-control-center1"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0" }
+"mode" -> "apt"
+"version" -> "5.2.1-2"
+"url" -> "http://cinnamon.linuxmint.com/"
+)

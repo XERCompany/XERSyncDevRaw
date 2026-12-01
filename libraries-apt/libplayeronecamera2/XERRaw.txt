@@ -1,0 +1,7 @@
+(
+"target" -> "libplayeronecamera2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "2.0.5-2"
+"url" -> "https://github.com/indilib/indi-3rdparty"
+)

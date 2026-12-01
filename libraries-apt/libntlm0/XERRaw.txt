@@ -1,0 +1,7 @@
+(
+"target" -> "libntlm0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.6-4"
+"url" -> "https://www.nongnu.org/libntlm/"
+)

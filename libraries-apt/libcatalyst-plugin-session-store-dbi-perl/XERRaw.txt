@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-session-store-dbi-perl"
+"deps" -> { "libcatalyst-perl"; "libcatalyst-plugin-session-perl"; "libclass-data-inheritable-perl"; "libdbi-perl"; "libmro-compat-perl" }
+"mode" -> "apt"
+"version" -> "0.16-3"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Session-Store-DBI"
+)

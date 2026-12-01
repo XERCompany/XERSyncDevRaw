@@ -1,0 +1,7 @@
+(
+"target" -> "libpmem2-dev"
+"deps" -> { "libpmem2" }
+"mode" -> "apt"
+"version" -> "1.11.1-3build1"
+"url" -> "https://pmem.io/pmdk/"
+)

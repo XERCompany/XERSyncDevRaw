@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-musicbrainz-prof"
+"deps" -> { "libghc-musicbrainz-dev" }
+"mode" -> "apt"
+"version" -> "0.4.1-2build5"
+"url" -> "http://floss.scru.org/hMusicBrainz"
+)

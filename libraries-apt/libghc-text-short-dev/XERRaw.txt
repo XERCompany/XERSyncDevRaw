@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-text-short-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.3-2build2"
+"url" -> "https://github.com/hvr/text-short"
+)

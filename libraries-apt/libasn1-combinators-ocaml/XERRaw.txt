@@ -1,0 +1,7 @@
+(
+"target" -> "libasn1-combinators-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.6-2build2"
+"url" -> "https://github.com/mirleft/ocaml-asn1-combinators"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-format-duration-perl"
+"deps" -> { "libdatetime-perl"; "libparams-validate-perl" }
+"mode" -> "apt"
+"version" -> "1.03a-1.2"
+"url" -> "http://search.cpan.org/dist/DateTime-Format-Duration/"
+)

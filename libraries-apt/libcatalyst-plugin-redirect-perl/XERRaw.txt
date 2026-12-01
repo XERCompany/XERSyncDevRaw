@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-redirect-perl"
+"deps" -> { "libcatalyst-perl" }
+"mode" -> "apt"
+"version" -> "0.2-1.1"
+"url" -> "http://search.cpan.org/dist/Catalyst-Plugin-Redirect/"
+)

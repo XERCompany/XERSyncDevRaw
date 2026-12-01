@@ -1,0 +1,7 @@
+(
+"target" -> "libfinance-bank-ie-permanenttsb-perl"
+"deps" -> { "libdate-calc-perl"; "libswitch-perl"; "libwww-mechanize-perl" }
+"mode" -> "apt"
+"version" -> "0.4-3.1"
+"url" -> "https://metacpan.org/release/Finance-Bank-IE-PermanentTSB"
+)

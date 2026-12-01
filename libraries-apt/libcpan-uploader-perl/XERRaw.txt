@@ -1,0 +1,7 @@
+(
+"target" -> "libcpan-uploader-perl"
+"deps" -> { "libencode-perl"; "libgetopt-long-descriptive-perl"; "liblwp-protocol-https-perl"; "libterm-readkey-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.103016-1"
+"url" -> "https://metacpan.org/release/CPAN-Uploader"
+)

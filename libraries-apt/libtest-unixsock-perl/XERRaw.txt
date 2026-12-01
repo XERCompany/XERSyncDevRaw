@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-unixsock-perl"
+"deps" -> { "libtest-sharedfork-perl"; "libtest-tcp-perl" }
+"mode" -> "apt"
+"version" -> "0.4-1"
+"url" -> "https://metacpan.org/release/Test-UNIXSock"
+)

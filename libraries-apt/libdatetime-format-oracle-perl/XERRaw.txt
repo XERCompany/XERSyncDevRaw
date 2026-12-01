@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-format-oracle-perl"
+"deps" -> { "libconvert-nls-date-format-perl"; "libdatetime-format-builder-perl"; "libdatetime-perl" }
+"mode" -> "apt"
+"version" -> "0.06-1.1"
+"url" -> "http://search.cpan.org/dist/DateTime-Format-Oracle/"
+)

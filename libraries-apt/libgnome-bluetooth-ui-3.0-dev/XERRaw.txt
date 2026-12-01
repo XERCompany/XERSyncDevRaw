@@ -1,0 +1,7 @@
+(
+"target" -> "libgnome-bluetooth-ui-3.0-dev"
+"deps" -> { "libgnome-bluetooth-ui-3.0-13"; "libadwaita-1-dev"; "libglib2.0-dev"; "libgtk-4-dev" }
+"mode" -> "apt"
+"version" -> "42.0-5"
+"url" -> "https://wiki.gnome.org/Projects/GnomeBluetooth"
+)

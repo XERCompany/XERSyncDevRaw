@@ -1,0 +1,7 @@
+(
+"target" -> "libmwaw-dev"
+"deps" -> { "libmwaw-0.3-3"; "librevenge-dev" }
+"mode" -> "apt"
+"version" -> "0.3.21-1build1"
+"url" -> "http://sourceforge.net/projects/libmwaw"
+)

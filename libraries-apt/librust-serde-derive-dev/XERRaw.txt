@@ -1,0 +1,7 @@
+(
+"target" -> "librust-serde-derive-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.130-1"
+"url" -> "https://serde.rs"
+)

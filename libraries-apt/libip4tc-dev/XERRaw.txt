@@ -1,0 +1,7 @@
+(
+"target" -> "libip4tc-dev"
+"deps" -> { "libip4tc2" }
+"mode" -> "apt"
+"version" -> "1.8.7-1ubuntu5.2"
+"url" -> "https://www.netfilter.org/"
+)

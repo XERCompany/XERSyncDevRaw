@@ -1,0 +1,6 @@
+(
+"target" -> "libpopplerkit-dev"
+"deps" -> { "libpopplerkit0"; "libgnustep-gui-dev" }
+"mode" -> "apt"
+"version" -> "0.0.20051227svn-8.2"
+)

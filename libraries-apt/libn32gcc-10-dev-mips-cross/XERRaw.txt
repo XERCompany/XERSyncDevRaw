@@ -1,0 +1,7 @@
+(
+"target" -> "libn32gcc-10-dev-mips-cross"
+"deps" -> { "libn32gcc-s1-mips-cross"; "libn32gomp1-mips-cross"; "libn32atomic1-mips-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-1ubuntu1cross2"
+"url" -> "http://gcc.gnu.org/"
+)

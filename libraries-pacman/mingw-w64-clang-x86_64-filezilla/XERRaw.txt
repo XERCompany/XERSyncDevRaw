@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-filezilla"
+"deps" -> { "mingw-w64-clang-x86_64-fzssh"; "mingw-w64-clang-x86_64-gnutls"; "mingw-w64-clang-x86_64-libfilezilla"; "mingw-w64-clang-x86_64-sqlite"; "mingw-w64-clang-x86_64-wxwidgets3.2-msw-libs" }
+"mode" -> "pacman"
+"version" -> "3.72.1-1"
+"url" -> "https://filezilla-project.org/"
+)

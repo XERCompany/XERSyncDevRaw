@@ -1,0 +1,7 @@
+(
+"target" -> "libcholmod3"
+"deps" -> { "libamd2"; "libblas3"; "libc6"; "libcamd2"; "libccolamd2"; "libcolamd2"; "libgomp1"; "liblapack3"; "libmetis5"; "libsuitesparseconfig5" }
+"mode" -> "apt"
+"version" -> "1:5.10.1+dfsg-4build1"
+"url" -> "http://suitesparse.com"
+)

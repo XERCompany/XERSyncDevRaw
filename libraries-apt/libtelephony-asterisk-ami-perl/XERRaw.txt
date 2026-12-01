@@ -1,0 +1,7 @@
+(
+"target" -> "libtelephony-asterisk-ami-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.006-2"
+"url" -> "https://metacpan.org/release/Telephony-Asterisk-AMI"
+)

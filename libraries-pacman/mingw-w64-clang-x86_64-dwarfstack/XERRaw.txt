@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-dwarfstack"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.3-1"
+"url" -> "https://github.com/ssbssa/dwarfstack"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdap-bin"
+"deps" -> { "libdapclient6v5"; "libc6"; "libdap27"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.20.9-1"
+"url" -> "https://www.opendap.org/"
+)

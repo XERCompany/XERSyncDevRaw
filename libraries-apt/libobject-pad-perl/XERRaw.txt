@@ -1,0 +1,7 @@
+(
+"target" -> "libobject-pad-perl"
+"deps" -> { "libc6"; "libindirect-perl"; "libxs-parse-keyword-perl"; "libxs-parse-sublike-perl" }
+"mode" -> "apt"
+"version" -> "0.61-1"
+"url" -> "https://metacpan.org/release/Object-Pad"
+)

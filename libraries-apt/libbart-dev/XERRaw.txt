@@ -1,0 +1,7 @@
+(
+"target" -> "libbart-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.00-2"
+"url" -> "https://mrirecon.github.io/bart/"
+)

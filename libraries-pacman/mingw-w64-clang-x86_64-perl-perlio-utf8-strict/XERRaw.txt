@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-perlio-utf8-strict"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "0.010-2"
+"url" -> "https://metacpan.org/dist/PerlIO-utf8_strict"
+)

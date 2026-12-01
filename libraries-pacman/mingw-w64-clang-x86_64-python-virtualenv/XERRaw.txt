@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-virtualenv"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-distlib"; "mingw-w64-clang-x86_64-python-filelock"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-platformdirs"; "mingw-w64-clang-x86_64-python-python-discovery" }
+"mode" -> "pacman"
+"version" -> "21.15.14-1"
+"url" -> "https://virtualenv.pypa.io/"
+)

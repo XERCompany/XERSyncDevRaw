@@ -1,0 +1,7 @@
+(
+"target" -> "libdebug-trace-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.05-2"
+"url" -> "http://metacpan.org/release/Debug-Trace"
+)

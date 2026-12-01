@@ -1,0 +1,7 @@
+(
+"target" -> "libobject-tiny-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.09-1"
+"url" -> "https://metacpan.org/release/Object-Tiny"
+)

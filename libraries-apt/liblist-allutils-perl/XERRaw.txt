@@ -1,0 +1,7 @@
+(
+"target" -> "liblist-allutils-perl"
+"deps" -> { "liblist-someutils-perl"; "liblist-utilsby-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.19-1"
+"url" -> "https://metacpan.org/release/List-AllUtils"
+)

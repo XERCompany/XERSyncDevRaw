@@ -1,0 +1,7 @@
+(
+"target" -> "libnats-dev"
+"deps" -> { "libnats3.2" }
+"mode" -> "apt"
+"version" -> "3.2.0-1"
+"url" -> "https://github.com/nats-io/nats.c/"
+)

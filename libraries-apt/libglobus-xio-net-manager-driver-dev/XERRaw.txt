@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-xio-net-manager-driver-dev"
+"deps" -> { "libglobus-xio-net-manager-driver"; "libglobus-net-manager-dev" }
+"mode" -> "apt"
+"version" -> "1.6-1build1"
+"url" -> "https://github.com/gridcf/gct/"
+)

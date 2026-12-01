@@ -1,0 +1,7 @@
+(
+"target" -> "libpgocaml-ocaml"
+"deps" -> { "libcalendar-ocaml" }
+"mode" -> "apt"
+"version" -> "4.3.0-1build1"
+"url" -> "https://github.com/darioteixeira/pgocaml"
+)

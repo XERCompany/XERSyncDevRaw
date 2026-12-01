@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-oauth-perl"
+"deps" -> { "libcrypt-openssl-rsa-perl"; "libclass-data-inheritable-perl"; "libdigest-hmac-perl"; "libclass-accessor-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.28-3"
+"url" -> "https://metacpan.org/release/Net-OAuth"
+)

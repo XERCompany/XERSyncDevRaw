@@ -1,0 +1,7 @@
+(
+"target" -> "libdynalang-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4-3.1"
+"url" -> "http://dynalang.sourceforge.net"
+)

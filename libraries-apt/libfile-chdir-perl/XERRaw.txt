@@ -1,0 +1,6 @@
+(
+"target" -> "libfile-chdir-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1008-1.1"
+)

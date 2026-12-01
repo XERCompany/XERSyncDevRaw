@@ -1,0 +1,7 @@
+(
+"target" -> "librust-ctrlc-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.2.1-1"
+"url" -> "https://github.com/Detegr/rust-ctrlc"
+)

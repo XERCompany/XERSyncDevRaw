@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-build-api-java"
+"deps" -> { "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "0.0.7-4"
+"url" -> "https://github.com/sonatype/sisu-build-api"
+)

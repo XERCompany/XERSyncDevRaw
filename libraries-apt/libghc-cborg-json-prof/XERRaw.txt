@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cborg-json-prof"
+"deps" -> { "libghc-cborg-json-dev" }
+"mode" -> "apt"
+"version" -> "0.2.2.0-1build7"
+"url" -> "https://github.com/well-typed/cborg"
+)

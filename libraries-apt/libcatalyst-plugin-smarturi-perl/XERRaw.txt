@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-smarturi-perl"
+"deps" -> { "libcatalyst-perl"; "libclass-c3-componentised-perl"; "libclass-load-perl"; "libmoose-perl"; "libnamespace-clean-perl"; "libtask-weaken-perl"; "liburi-smarturi-perl" }
+"mode" -> "apt"
+"version" -> "0.041-1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-SmartURI"
+)

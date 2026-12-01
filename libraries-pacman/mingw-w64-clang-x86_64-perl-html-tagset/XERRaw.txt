@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-html-tagset"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "3.24-7"
+"url" -> "https://metacpan.org/dist/HTML-Tagset"
+)

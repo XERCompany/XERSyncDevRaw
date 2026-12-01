@@ -1,0 +1,6 @@
+(
+"target" -> "librust-syn+proc-macro-dev"
+"deps" -> { "librust-syn-dev" }
+"mode" -> "apt"
+"version" -> "1.0.76-1"
+)

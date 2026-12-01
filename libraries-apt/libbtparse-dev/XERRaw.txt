@@ -1,0 +1,7 @@
+(
+"target" -> "libbtparse-dev"
+"deps" -> { "libbtparse2" }
+"mode" -> "apt"
+"version" -> "0.88-3build3"
+"url" -> "https://metacpan.org/release/Text-BibTeX"
+)

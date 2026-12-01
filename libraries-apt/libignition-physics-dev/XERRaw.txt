@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-physics-dev"
+"deps" -> { "libignition-physics-core-dev"; "libignition-physics-mesh-dev"; "libignition-physics-sdf-dev"; "libignition-physics-tpe-dev"; "libignition-physics5-dartsim-plugin5"; "libbullet-dev"; "libignition-common-dev"; "libignition-math-dev"; "libignition-plugin-dev"; "libdart-dev"; "libdart-external-convhull-3d-dev"; "libdart-collision-ode-dev"; "libdart-utils-urdf-dev"; "libdart-utils-dev"; "libdart-external-odelcpsolver-dev"; "libdart-external-ikfast-dev"; "libdart-collision-bullet-dev"; "libsdformat-dev" }
+"mode" -> "apt"
+"version" -> "5.1.0+ds1-4ubuntu1"
+"url" -> "http://ignitionrobotics.org/libs/physics"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmatio11"
+"deps" -> { "libc6"; "libhdf5-103-1" }
+"mode" -> "apt"
+"version" -> "1.5.21-1"
+"url" -> "https://sourceforge.net/projects/matio"
+)

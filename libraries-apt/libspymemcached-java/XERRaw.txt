@@ -1,0 +1,7 @@
+(
+"target" -> "libspymemcached-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.12.3+dfsg-2"
+"url" -> "http://www.couchbase.org/code/couchbase/java"
+)

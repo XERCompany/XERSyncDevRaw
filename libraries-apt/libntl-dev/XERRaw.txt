@@ -1,0 +1,7 @@
+(
+"target" -> "libntl-dev"
+"deps" -> { "libntl44" }
+"mode" -> "apt"
+"version" -> "11.5.1-1"
+"url" -> "http://www.shoup.net/ntl/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librouter-simple-perl"
+"deps" -> { "libclass-accessor-lite-perl" }
+"mode" -> "apt"
+"version" -> "0.17-1.1"
+"url" -> "https://metacpan.org/release/Router-Simple"
+)

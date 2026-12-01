@@ -1,0 +1,6 @@
+(
+"target" -> "libstroke0-dev"
+"deps" -> { "libstroke0" }
+"mode" -> "apt"
+"version" -> "0.5.1-9"
+)

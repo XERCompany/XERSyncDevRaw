@@ -1,0 +1,7 @@
+(
+"target" -> "libvideo-capture-v4l-perl"
+"deps" -> { "libc6"; "libv4l-0" }
+"mode" -> "apt"
+"version" -> "0.902-5build1"
+"url" -> "https://metacpan.org/release/Video-Capture-V4l"
+)

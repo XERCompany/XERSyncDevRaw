@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-remote-ui-java"
+"deps" -> { "libeclipse-remote-core-java" }
+"mode" -> "apt"
+"version" -> "2.0.0+eclipse2.1.0-2"
+"url" -> "https://git.eclipse.org/c/ptp/org.eclipse.remote.git/"
+)

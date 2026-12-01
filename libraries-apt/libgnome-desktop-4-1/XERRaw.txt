@@ -1,0 +1,6 @@
+(
+"target" -> "libgnome-desktop-4-1"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libseccomp2"; "libsystemd0"; "libudev1"; "libxkbregistry0" }
+"mode" -> "apt"
+"version" -> "42.9-0ubuntu1"
+)

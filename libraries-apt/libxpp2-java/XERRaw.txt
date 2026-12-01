@@ -1,0 +1,7 @@
+(
+"target" -> "libxpp2-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.10-8"
+"url" -> "http://www.extreme.indiana.edu/xgws/xsoap/xpp/xpp2/"
+)

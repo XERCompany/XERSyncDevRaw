@@ -1,0 +1,7 @@
+(
+"target" -> "libsc7v5"
+"deps" -> { "libsc-data"; "libblas3"; "libc6"; "libgcc-s1"; "libgfortran5"; "libint1"; "liblapack3"; "libopenmpi3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.3.1-21"
+"url" -> "http://www.mpqc.org"
+)

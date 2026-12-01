@@ -1,0 +1,7 @@
+(
+"target" -> "libzookeeper-st-dev"
+"deps" -> { "libzookeeper-st2" }
+"mode" -> "apt"
+"version" -> "3.4.13-6ubuntu4"
+"url" -> "https://zookeeper.apache.org"
+)

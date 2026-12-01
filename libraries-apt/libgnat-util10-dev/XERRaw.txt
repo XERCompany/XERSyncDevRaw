@@ -1,0 +1,7 @@
+(
+"target" -> "libgnat-util10-dev"
+"deps" -> { "libgnat-util10" }
+"mode" -> "apt"
+"version" -> "10.3.0-15ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

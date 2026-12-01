@@ -1,0 +1,7 @@
+(
+"target" -> "libsndio7.0"
+"deps" -> { "libasound2"; "libbsd0"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.8.1-1.1"
+"url" -> "http://www.sndio.org/"
+)

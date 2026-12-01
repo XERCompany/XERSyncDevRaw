@@ -1,0 +1,7 @@
+(
+"target" -> "libmmblib3.5"
+"deps" -> { "libc6"; "libgcc-s1"; "libopenmm7.7"; "libsimbody3.6"; "libsimtkmolmodel3.0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.5+dfsg-4ubuntu1"
+"url" -> "https://simtk.org/projects/rnatoolbox"
+)

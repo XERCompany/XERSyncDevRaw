@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-snpp-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.17-5"
+"url" -> "https://metacpan.org/release/Net-SNPP"
+)

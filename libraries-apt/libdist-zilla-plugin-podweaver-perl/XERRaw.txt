@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-podweaver-perl"
+"deps" -> { "libdist-zilla-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libpod-elemental-perlmunger-perl"; "libpod-weaver-perl"; "libppi-perl" }
+"mode" -> "apt"
+"version" -> "4.009-1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-PodWeaver"
+)

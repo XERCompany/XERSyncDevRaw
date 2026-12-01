@@ -1,0 +1,7 @@
+(
+"target" -> "libreadosm-dev"
+"deps" -> { "libexpat1-dev"; "libreadosm1" }
+"mode" -> "apt"
+"version" -> "1:1.1.0a+dfsg-1"
+"url" -> "https://www.gaia-gis.it/fossil/readosm/index"
+)

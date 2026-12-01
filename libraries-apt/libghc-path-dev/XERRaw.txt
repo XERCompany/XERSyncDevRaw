@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-path-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.7.0-3build2"
+"url" -> "https://hackage.haskell.org/package/path"
+)

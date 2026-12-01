@@ -1,0 +1,7 @@
+(
+"target" -> "libcolor-palette-perl"
+"deps" -> { "libmoosex-types-perl"; "libgraphics-color-perl"; "liblist-moreutils-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.100003-1.1"
+"url" -> "https://metacpan.org/release/Color-Palette/"
+)

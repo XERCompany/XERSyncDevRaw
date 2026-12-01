@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libgovirt"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-librest"; "mingw-w64-clang-x86_64-libsoup3" }
+"mode" -> "pacman"
+"version" -> "0.3.9-2"
+"url" -> "https://gitlab.gnome.org/GNOME/libgovirt"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsz2"
+"deps" -> { "libaec0"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.0.6-1"
+"url" -> "https://gitlab.dkrz.de/k202009/libaec"
+)

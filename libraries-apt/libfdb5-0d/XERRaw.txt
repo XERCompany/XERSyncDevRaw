@@ -1,0 +1,7 @@
+(
+"target" -> "libfdb5-0d"
+"deps" -> { "libc6"; "libeccodes0"; "libeckit0d"; "libgcc-s1"; "libmetkit0d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.10.2-1"
+"url" -> "https://github.com/ecmwf/fdb"
+)

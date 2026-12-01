@@ -1,0 +1,7 @@
+(
+"target" -> "liblingot0"
+"deps" -> { "libasound2"; "libc6"; "libfftw3-double3"; "libjack-jackd2-0"; "libpulse0" }
+"mode" -> "apt"
+"version" -> "1.1.1-2"
+"url" -> "https://www.nongnu.org/lingot"
+)

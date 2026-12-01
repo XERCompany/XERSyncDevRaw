@@ -1,0 +1,7 @@
+(
+"target" -> "libptl-dev"
+"deps" -> { "libptl2"; "libtbb-dev" }
+"mode" -> "apt"
+"version" -> "2.3.1-1build1"
+"url" -> "https://github.com/jrmadsen/PTL"
+)

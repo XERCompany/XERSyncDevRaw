@@ -1,0 +1,7 @@
+(
+"target" -> "libfinal0"
+"deps" -> { "libc6"; "libgcc-s1"; "libgpm2"; "libstdc++6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "0.8.0-6"
+"url" -> "https://github.com/gansm/finalcut/"
+)

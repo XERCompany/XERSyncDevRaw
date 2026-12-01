@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-test-loops-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.360-1.1"
+"url" -> "https://metacpan.org/release/POE-Test-Loops"
+)

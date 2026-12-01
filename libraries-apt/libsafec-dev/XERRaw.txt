@@ -1,0 +1,7 @@
+(
+"target" -> "libsafec-dev"
+"deps" -> { "libsafec3" }
+"mode" -> "apt"
+"version" -> "3.7.1-1"
+"url" -> "https://rurban.github.io/safeclib/"
+)

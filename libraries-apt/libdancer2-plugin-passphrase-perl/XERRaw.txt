@@ -1,0 +1,7 @@
+(
+"target" -> "libdancer2-plugin-passphrase-perl"
+"deps" -> { "libdancer2-perl"; "libdata-entropy-perl"; "libdigest-bcrypt-perl" }
+"mode" -> "apt"
+"version" -> "3.3.4-1"
+"url" -> "https://metacpan.org/release/Dancer2-Plugin-Passphrase"
+)

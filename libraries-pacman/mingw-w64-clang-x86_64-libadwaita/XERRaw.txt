@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libadwaita"
+"deps" -> { "mingw-w64-clang-x86_64-fribidi"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-graphene"; "mingw-w64-clang-x86_64-gtk4"; "mingw-w64-clang-x86_64-pango" }
+"mode" -> "pacman"
+"version" -> "1.10.0-2"
+"url" -> "https://gnome.pages.gitlab.gnome.org/libadwaita/"
+)

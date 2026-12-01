@@ -1,0 +1,7 @@
+(
+"target" -> "libtiff-opengl"
+"deps" -> { "libc6"; "libgl1"; "libtiff5" }
+"mode" -> "apt"
+"version" -> "4.3.0-6"
+"url" -> "https://libtiff.gitlab.io/libtiff/"
+)

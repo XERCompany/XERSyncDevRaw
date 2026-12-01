@@ -1,0 +1,7 @@
+(
+"target" -> "libmgl-wnd8"
+"deps" -> { "libc6"; "libfltk1.3"; "libgcc-s1"; "libgomp1"; "libmgl8"; "libqt5core5a"; "libqt5gui5"; "libqt5printsupport5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "8.0.1-1"
+"url" -> "http://mathgl.sourceforge.net/doc_en/Main.html"
+)

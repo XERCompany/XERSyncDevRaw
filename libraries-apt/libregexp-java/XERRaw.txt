@@ -1,0 +1,7 @@
+(
+"target" -> "libregexp-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5-4"
+"url" -> "http://jakarta.apache.org/regexp/"
+)

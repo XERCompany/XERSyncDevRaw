@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libxs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.0.0-2"
+"url" -> "https://github.com/hfp/libxs"
+)

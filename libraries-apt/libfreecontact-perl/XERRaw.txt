@@ -1,0 +1,7 @@
+(
+"target" -> "libfreecontact-perl"
+"deps" -> { "libc6"; "libfreecontact0v5"; "libgcc-s1" }
+"mode" -> "apt"
+"version" -> "0.08-9build1"
+"url" -> "https://rostlab.org/owiki/index.php/FreeContact"
+)

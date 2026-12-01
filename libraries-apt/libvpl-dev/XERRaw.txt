@@ -1,0 +1,7 @@
+(
+"target" -> "libvpl-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2022.1.0-2"
+"url" -> "https://github.com/oneapi-src/oneVPL"
+)

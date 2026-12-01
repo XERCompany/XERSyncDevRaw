@@ -1,0 +1,7 @@
+(
+"target" -> "libpbkdf2-tiny-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.005-2.1"
+"url" -> "https://metacpan.org/release/PBKDF2-Tiny"
+)

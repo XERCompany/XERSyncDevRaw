@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-cycler"
+"deps" -> { "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.12.1-4"
+"url" -> "https://matplotlib.org/cycler/"
+)

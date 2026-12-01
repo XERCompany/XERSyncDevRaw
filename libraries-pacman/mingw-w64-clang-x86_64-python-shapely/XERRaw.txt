@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-shapely"
+"deps" -> { "mingw-w64-clang-x86_64-geos"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-numpy" }
+"mode" -> "pacman"
+"version" -> "2.2.0-1"
+"url" -> "https://shapely.readthedocs.io"
+)

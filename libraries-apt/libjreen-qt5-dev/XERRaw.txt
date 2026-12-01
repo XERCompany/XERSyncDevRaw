@@ -1,0 +1,7 @@
+(
+"target" -> "libjreen-qt5-dev"
+"deps" -> { "libjreen-qt5-1" }
+"mode" -> "apt"
+"version" -> "1.2.0-2.1fakesync1build1"
+"url" -> "https://qutim.org/jreen"
+)

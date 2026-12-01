@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-extutils-libbuilder"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "0.09-2"
+"url" -> "https://metacpan.org/dist/ExtUtils-LibBuilder"
+)

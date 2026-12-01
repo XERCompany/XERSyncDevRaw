@@ -1,0 +1,7 @@
+(
+"target" -> "libpils2"
+"deps" -> { "libc6"; "libglib2.0-0"; "libltdl7" }
+"mode" -> "apt"
+"version" -> "1.0.12-20ubuntu3"
+"url" -> "https://github.com/ClusterLabs/cluster-glue"
+)

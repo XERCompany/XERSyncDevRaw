@@ -1,0 +1,7 @@
+(
+"target" -> "libdvbcsa1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.1.0-2build1"
+"url" -> "http://www.videolan.org/developers/libdvbcsa.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnb-org-openide-modules-java"
+"deps" -> { "libnb-org-openide-util-java"; "libnb-org-openide-util-lookup-java" }
+"mode" -> "apt"
+"version" -> "12.1-2"
+"url" -> "https://netbeans.org/"
+)

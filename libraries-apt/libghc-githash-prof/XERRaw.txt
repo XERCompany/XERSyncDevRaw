@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-githash-prof"
+"deps" -> { "libghc-githash-dev" }
+"mode" -> "apt"
+"version" -> "0.1.4.0-1build2"
+"url" -> "https://github.com/snoyberg/githash#readme"
+)

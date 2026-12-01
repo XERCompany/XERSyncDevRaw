@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5contacts5"
+"deps" -> { "libkf5contacts-data"; "libc6"; "libkf5codecs5"; "libkf5configcore5"; "libkf5coreaddons5"; "libkf5i18n5"; "libkf5i18nlocaledata5"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5:5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kcontacts"
+)

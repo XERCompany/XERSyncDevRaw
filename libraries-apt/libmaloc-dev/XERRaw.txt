@@ -1,0 +1,7 @@
+(
+"target" -> "libmaloc-dev"
+"deps" -> { "libmaloc1"; "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.5-1"
+"url" -> "http://fetk.org/codes/maloc/"
+)

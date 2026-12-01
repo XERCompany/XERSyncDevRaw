@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-lerc"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.1.1-1"
+"url" -> "https://github.com/Esri/lerc"
+)

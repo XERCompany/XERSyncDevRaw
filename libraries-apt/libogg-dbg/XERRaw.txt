@@ -1,0 +1,7 @@
+(
+"target" -> "libogg-dbg"
+"deps" -> { "libogg0" }
+"mode" -> "apt"
+"version" -> "1.3.5-0ubuntu3"
+"url" -> "http://xiph.org/ogg/"
+)

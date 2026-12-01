@@ -1,0 +1,7 @@
+(
+"target" -> "libtermkey-dev"
+"deps" -> { "libtermkey1" }
+"mode" -> "apt"
+"version" -> "0.22-1"
+"url" -> "http://www.leonerd.org.uk/code/libtermkey/"
+)

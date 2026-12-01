@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-dbi-perl"
+"deps" -> { "libtemplate-perl"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "2.65-2.1"
+"url" -> "http://search.cpan.org/dist/Template-DBI/"
+)

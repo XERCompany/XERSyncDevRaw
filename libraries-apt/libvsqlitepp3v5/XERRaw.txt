@@ -1,0 +1,7 @@
+(
+"target" -> "libvsqlitepp3v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libsqlite3-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.3.13-4.1"
+"url" -> "https://github.com/vinzenz/vsqlite--"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++-11-pic-ppc64-cross"
+"deps" -> { "libstdc++6-ppc64-cross"; "libstdc++-11-dev-ppc64-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-16ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

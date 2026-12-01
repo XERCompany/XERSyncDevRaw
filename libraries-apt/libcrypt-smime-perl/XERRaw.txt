@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-smime-perl"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.28-1build2"
+"url" -> "https://metacpan.org/release/Crypt-SMIME"
+)

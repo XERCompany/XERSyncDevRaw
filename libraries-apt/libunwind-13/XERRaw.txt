@@ -1,0 +1,7 @@
+(
+"target" -> "libunwind-13"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:13.0.1-2ubuntu2.2"
+"url" -> "https://www.llvm.org/"
+)

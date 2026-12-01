@@ -1,0 +1,7 @@
+(
+"target" -> "libvte-2.91-0"
+"deps" -> { "libvte-2.91-common"; "libatk1.0-0"; "libc6"; "libcairo2"; "libfribidi0"; "libgcc-s1"; "libglib2.0-0"; "libgnutls30"; "libgtk-3-0"; "libicu70"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpcre2-8-0"; "libstdc++6"; "libsystemd0" }
+"mode" -> "apt"
+"version" -> "0.68.0-1ubuntu0.1"
+"url" -> "https://wiki.gnome.org/Apps/Terminal/VTE"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-open-browser-prof"
+"deps" -> { "libghc-open-browser-dev" }
+"mode" -> "apt"
+"version" -> "0.2.1.0-7build2"
+"url" -> "https://github.com/rightfold/open-browser"
+)

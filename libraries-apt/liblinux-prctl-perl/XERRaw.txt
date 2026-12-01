@@ -1,0 +1,7 @@
+(
+"target" -> "liblinux-prctl-perl"
+"deps" -> { "libc6"; "libcap2" }
+"mode" -> "apt"
+"version" -> "1.6.0-3build6"
+"url" -> "https://metacpan.org/release/Linux-Prctl"
+)

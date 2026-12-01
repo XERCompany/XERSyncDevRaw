@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-web-routes-boomerang-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.28.4.2-8build2"
+"url" -> "http://hackage.haskell.org/package/web-routes-boomerang"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqcow-utils"
+"deps" -> { "libc6"; "libfuse2"; "libqcow1" }
+"mode" -> "apt"
+"version" -> "20201213-1build1"
+"url" -> "https://github.com/libyal/libqcow"
+)

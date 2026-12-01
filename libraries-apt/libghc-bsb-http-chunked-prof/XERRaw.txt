@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bsb-http-chunked-prof"
+"deps" -> { "libghc-bsb-http-chunked-dev" }
+"mode" -> "apt"
+"version" -> "0.0.0.4-3build2"
+"url" -> "https://github.com/sjakobi/bsb-http-chunked"
+)

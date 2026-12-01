@@ -1,0 +1,7 @@
+(
+"target" -> "libgsf-1-dev"
+"deps" -> { "libgsf-1-114"; "libbz2-dev"; "libglib2.0-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "1.14.47-1ubuntu0.1"
+"url" -> "http://projects.gnome.org/libgsf/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsoil1"
+"deps" -> { "libc6"; "libgl1-mesa-glx" }
+"mode" -> "apt"
+"version" -> "1.07~20080707.dfsg-4"
+"url" -> "http://www.lonesock.net/soil.html"
+)

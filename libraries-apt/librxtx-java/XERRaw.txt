@@ -1,0 +1,7 @@
+(
+"target" -> "librxtx-java"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.2pre2+dfsg1-2"
+"url" -> "https://github.com/rxtx/rxtx"
+)

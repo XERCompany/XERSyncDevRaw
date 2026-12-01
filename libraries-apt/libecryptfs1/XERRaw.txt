@@ -1,0 +1,7 @@
+(
+"target" -> "libecryptfs1"
+"deps" -> { "libc6"; "libkeyutils1"; "libnss3" }
+"mode" -> "apt"
+"version" -> "111-5ubuntu1"
+"url" -> "https://launchpad.net/ecryptfs"
+)

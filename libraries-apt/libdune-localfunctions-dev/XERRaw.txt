@@ -1,0 +1,7 @@
+(
+"target" -> "libdune-localfunctions-dev"
+"deps" -> { "libdune-common-dev"; "libdune-geometry-dev" }
+"mode" -> "apt"
+"version" -> "2.8.0-5ubuntu2"
+"url" -> "https://www.dune-project.org/"
+)

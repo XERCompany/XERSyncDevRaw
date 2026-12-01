@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ordered-containers-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.2-2build1"
+"url" -> "https://hackage.haskell.org/package/ordered-containers"
+)

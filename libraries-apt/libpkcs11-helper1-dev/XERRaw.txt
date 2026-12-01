@@ -1,0 +1,7 @@
+(
+"target" -> "libpkcs11-helper1-dev"
+"deps" -> { "libjs-jquery"; "libpkcs11-helper1"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "1.28-1ubuntu0.22.04.1"
+"url" -> "https://github.com/OpenSC/pkcs11-helper"
+)

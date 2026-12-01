@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-wai-handler-launch-prof"
+"deps" -> { "libghc-wai-handler-launch-dev" }
+"mode" -> "apt"
+"version" -> "3.0.3.1-1build4"
+"url" -> "https://hackage.haskell.org/package/wai-handler-launch"
+)

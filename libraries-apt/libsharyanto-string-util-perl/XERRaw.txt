@@ -1,0 +1,7 @@
+(
+"target" -> "libsharyanto-string-util-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.26-2"
+"url" -> "https://metacpan.org/release/SHARYANTO-String-Util"
+)

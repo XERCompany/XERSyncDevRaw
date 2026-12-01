@@ -1,0 +1,7 @@
+(
+"target" -> "libmawk1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.0.2-3"
+"url" -> "http://repo.hu/projects/libmawk"
+)

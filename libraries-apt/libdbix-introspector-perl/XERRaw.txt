@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-introspector-perl"
+"deps" -> { "libdbi-perl"; "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.001005-1"
+"url" -> "https://metacpan.org/release/DBIx-Introspector"
+)

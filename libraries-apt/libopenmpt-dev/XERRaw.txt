@@ -1,0 +1,7 @@
+(
+"target" -> "libopenmpt-dev"
+"deps" -> { "libmpg123-dev"; "libogg-dev"; "libopenmpt0"; "libvorbis-dev" }
+"mode" -> "apt"
+"version" -> "0.6.1-1"
+"url" -> "https://lib.openmpt.org/libopenmpt/"
+)

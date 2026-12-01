@@ -1,0 +1,7 @@
+(
+"target" -> "libxgks2"
+"deps" -> { "libc6"; "libgfortran5"; "libx11-6"; "libxgks2-data" }
+"mode" -> "apt"
+"version" -> "2.6.1+dfsg.2-12"
+"url" -> "http://xgks.sourceforge.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblua5.1-bitop0"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.2-5"
+"url" -> "http://bitop.luajit.org"
+)

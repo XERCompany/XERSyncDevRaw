@@ -1,0 +1,7 @@
+(
+"target" -> "libiceoryx-introspection-dev"
+"deps" -> { "libiceoryx-posh-dev"; "libiceoryx-utils-dev"; "libiceoryx-introspection1" }
+"mode" -> "apt"
+"version" -> "1.0.1+dfsg-6"
+"url" -> "https://projects.eclipse.org/proposals/eclipse-iceoryx"
+)

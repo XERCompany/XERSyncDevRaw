@@ -1,0 +1,7 @@
+(
+"target" -> "libscalar-listify-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.03-2.1"
+"url" -> "https://metacpan.org/release/Scalar-Listify"
+)

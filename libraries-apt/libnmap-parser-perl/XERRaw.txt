@@ -1,0 +1,7 @@
+(
+"target" -> "libnmap-parser-perl"
+"deps" -> { "libxml-twig-perl" }
+"mode" -> "apt"
+"version" -> "1.37-1"
+"url" -> "https://metacpan.org/release/Nmap-Parser"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-shared-child-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.3-1"
+)

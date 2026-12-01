@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-timeago"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6.7-2.1"
+"url" -> "https://timeago.yarp.com/"
+)

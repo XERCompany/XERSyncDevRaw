@@ -1,0 +1,7 @@
+(
+"target" -> "libseafile-dev"
+"deps" -> { "libseafile0" }
+"mode" -> "apt"
+"version" -> "8.0.5-1"
+"url" -> "https://github.com/haiwen/seafile"
+)

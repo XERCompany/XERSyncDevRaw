@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-keras_applications"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-h5py" }
+"mode" -> "pacman"
+"version" -> "1.0.8-8"
+"url" -> "https://github.com/keras-team/keras-applications"
+)

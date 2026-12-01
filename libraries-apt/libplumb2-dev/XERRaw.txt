@@ -1,0 +1,7 @@
+(
+"target" -> "libplumb2-dev"
+"deps" -> { "libplumb2" }
+"mode" -> "apt"
+"version" -> "1.0.12-20ubuntu3"
+"url" -> "https://github.com/ClusterLabs/cluster-glue"
+)

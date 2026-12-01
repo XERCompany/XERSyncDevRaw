@@ -1,0 +1,7 @@
+(
+"target" -> "libatteanx-store-lmdb-perl"
+"deps" -> { "libattean-perl"; "libdatetime-format-w3cdtf-perl"; "liblmdb-file-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libtry-tiny-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.001-2"
+"url" -> "https://metacpan.org/release/AtteanX-Store-LMDB"
+)

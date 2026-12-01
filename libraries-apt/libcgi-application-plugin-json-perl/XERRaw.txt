@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-json-perl"
+"deps" -> { "libcgi-application-perl"; "libjson-any-perl" }
+"mode" -> "apt"
+"version" -> "1.02-3.1"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-JSON"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libflatpak0"
+"deps" -> { "libarchive13"; "libc6"; "libdconf1"; "libglib2.0-0"; "libjson-glib-1.0-0"; "libmalcontent-0-0"; "libostree-1-1"; "libpolkit-gobject-1-0"; "libseccomp2"; "libsoup2.4-1"; "libsystemd0"; "libxau6"; "libxml2"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "1.12.7-1"
+"url" -> "https://flatpak.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libijs-dev"
+"deps" -> { "libc6-dev"; "libijs-0.35" }
+"mode" -> "apt"
+"version" -> "0.35-15build2"
+"url" -> "http://www.linuxprinting.org/ijs/"
+)

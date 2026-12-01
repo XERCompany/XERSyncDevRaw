@@ -1,0 +1,7 @@
+(
+"target" -> "libalien-sdl-dev-perl"
+"deps" -> { "libalien-sdl-perl"; "libgl1-mesa-dev"; "libjpeg-dev"; "libpng-dev"; "libsdl-gfx1.2-dev"; "libsdl-image1.2-dev"; "libsdl-mixer1.2-dev"; "libsdl-net1.2-dev"; "libsdl-pango-dev"; "libsdl-ttf2.0-dev"; "libsdl1.2-dev"; "libsmpeg-dev"; "libtiff-dev" }
+"mode" -> "apt"
+"version" -> "1.446-3.1"
+"url" -> "https://metacpan.org/release/Alien-SDL"
+)

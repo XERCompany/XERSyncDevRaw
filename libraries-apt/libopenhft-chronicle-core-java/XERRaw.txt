@@ -1,0 +1,7 @@
+(
+"target" -> "libopenhft-chronicle-core-java"
+"deps" -> { "libintellij-annotations-java"; "libopenhft-affinity-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.17.5-v1.1.8-2"
+"url" -> "https://github.com/OpenHFT/Chronicle-Core"
+)

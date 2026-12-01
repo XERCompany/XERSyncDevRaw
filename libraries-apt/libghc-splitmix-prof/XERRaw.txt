@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-splitmix-prof"
+"deps" -> { "libghc-splitmix-dev" }
+"mode" -> "apt"
+"version" -> "0.0.5-1build1"
+)

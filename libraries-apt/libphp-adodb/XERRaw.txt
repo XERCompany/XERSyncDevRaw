@@ -1,0 +1,7 @@
+(
+"target" -> "libphp-adodb"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.20.19-1"
+"url" -> "http://adodb.org/"
+)

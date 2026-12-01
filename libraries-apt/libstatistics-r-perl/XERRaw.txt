@@ -1,0 +1,7 @@
+(
+"target" -> "libstatistics-r-perl"
+"deps" -> { "libipc-run-perl"; "libregexp-common-perl" }
+"mode" -> "apt"
+"version" -> "0.24-1.1"
+"url" -> "http://search.cpan.org/dist/Statistics-R/"
+)

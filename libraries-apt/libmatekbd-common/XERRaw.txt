@@ -1,0 +1,7 @@
+(
+"target" -> "libmatekbd-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.26.0-1"
+"url" -> "http://www.mate-desktop.org/"
+)

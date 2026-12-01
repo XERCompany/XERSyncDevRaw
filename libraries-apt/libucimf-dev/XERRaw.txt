@@ -1,0 +1,7 @@
+(
+"target" -> "libucimf-dev"
+"deps" -> { "libucimf0" }
+"mode" -> "apt"
+"version" -> "2.3.8-10build1"
+"url" -> "https://github.com/matlinuxer2/ucimf/tree/master/libucimf"
+)

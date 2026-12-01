@@ -1,0 +1,7 @@
+(
+"target" -> "libxray-scattering-perl"
+"deps" -> { "libchemistry-elements-perl"; "libmath-spline-perl"; "libxray-absorption-perl" }
+"mode" -> "apt"
+"version" -> "3.0.1-2.1"
+"url" -> "http://cars9.uchicago.edu/~ravel/software/"
+)

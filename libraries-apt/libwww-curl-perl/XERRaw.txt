@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-curl-perl"
+"deps" -> { "libc6"; "libcurl3-gnutls" }
+"mode" -> "apt"
+"version" -> "4.17-7build2"
+"url" -> "https://metacpan.org/release/WWW-Curl"
+)

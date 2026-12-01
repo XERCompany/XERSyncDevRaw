@@ -1,0 +1,7 @@
+(
+"target" -> "libslepc-real3.15-dev"
+"deps" -> { "libslepc-real3.15"; "libpetsc-real3.15-dev"; "libarpack2-dev"; "libparpack2-dev"; "libhdf5-mpi-dev" }
+"mode" -> "apt"
+"version" -> "3.15.2+dfsg1-2"
+"url" -> "http://slepc.upv.es/"
+)

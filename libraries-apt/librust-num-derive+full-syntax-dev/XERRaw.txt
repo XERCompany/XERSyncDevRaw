@@ -1,0 +1,7 @@
+(
+"target" -> "librust-num-derive+full-syntax-dev"
+"deps" -> { "librust-num-derive-dev" }
+"mode" -> "apt"
+"version" -> "0.3.0-1"
+"url" -> "https://github.com/rust-num/num-derive"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pptx"
+"deps" -> { "mingw-w64-clang-x86_64-python-lxml"; "mingw-w64-clang-x86_64-python-pillow"; "mingw-w64-clang-x86_64-python-typing_extensions"; "mingw-w64-clang-x86_64-python-xlsxwriter" }
+"mode" -> "pacman"
+"version" -> "1.0.2-4"
+"url" -> "https://github.com/scanny/python-pptx"
+)

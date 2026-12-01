@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-whois-parser-perl"
+"deps" -> { "libnet-whois-raw-perl" }
+"mode" -> "apt"
+"version" -> "0.08-1.1ubuntu1"
+"url" -> "https://metacpan.org/release/Net-Whois-Parser"
+)

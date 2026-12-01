@@ -1,0 +1,7 @@
+(
+"target" -> "libdmrconf0.10"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5network5"; "libqt5positioning5"; "libqt5serialport5"; "libstdc++6"; "libusb-1.0-0"; "libyaml-cpp0.7" }
+"mode" -> "apt"
+"version" -> "0.10.1-2"
+"url" -> "https://dm3mat.darc.de/qdmr"
+)

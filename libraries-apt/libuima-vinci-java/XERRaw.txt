@@ -1,0 +1,7 @@
+(
+"target" -> "libuima-vinci-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.10.2-4"
+"url" -> "https://uima.apache.org"
+)

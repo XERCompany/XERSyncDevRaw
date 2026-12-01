@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-underscore.string"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.3.5+dfsg-1"
+"url" -> "https://github.com/epeli/underscore.string"
+)

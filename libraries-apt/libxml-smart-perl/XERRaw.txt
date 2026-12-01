@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-smart-perl"
+"deps" -> { "libobject-multitype-perl" }
+"mode" -> "apt"
+"version" -> "1.78-2.1"
+"url" -> "https://metacpan.org/release/XML-Smart"
+)

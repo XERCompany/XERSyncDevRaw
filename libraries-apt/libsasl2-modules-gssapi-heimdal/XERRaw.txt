@@ -1,0 +1,7 @@
+(
+"target" -> "libsasl2-modules-gssapi-heimdal"
+"deps" -> { "libsasl2-modules"; "libc6"; "libgssapi3-heimdal" }
+"mode" -> "apt"
+"version" -> "2.1.27+dfsg2-3ubuntu1"
+"url" -> "https://www.cyrusimap.org/sasl/"
+)

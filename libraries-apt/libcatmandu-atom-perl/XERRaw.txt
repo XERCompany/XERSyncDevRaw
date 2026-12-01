@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-atom-perl"
+"deps" -> { "libcatmandu-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libxml-atom-perl" }
+"mode" -> "apt"
+"version" -> "0.05-1"
+"url" -> "https://metacpan.org/release/Catmandu-Atom"
+)

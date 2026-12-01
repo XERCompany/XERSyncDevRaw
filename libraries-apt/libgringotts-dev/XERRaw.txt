@@ -1,0 +1,7 @@
+(
+"target" -> "libgringotts-dev"
+"deps" -> { "libgringotts2" }
+"mode" -> "apt"
+"version" -> "1:1.2.1-16"
+"url" -> "http://gringotts.shlomifish.org"
+)

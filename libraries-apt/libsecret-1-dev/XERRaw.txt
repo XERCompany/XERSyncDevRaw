@@ -1,0 +1,7 @@
+(
+"target" -> "libsecret-1-dev"
+"deps" -> { "libsecret-1-0"; "libgcrypt20-dev"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.20.5-2"
+"url" -> "https://wiki.gnome.org/Projects/Libsecret"
+)

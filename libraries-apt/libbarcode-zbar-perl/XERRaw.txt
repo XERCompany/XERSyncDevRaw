@@ -1,0 +1,7 @@
+(
+"target" -> "libbarcode-zbar-perl"
+"deps" -> { "libc6"; "libzbar0" }
+"mode" -> "apt"
+"version" -> "0.23.92-4build2"
+"url" -> "https://github.com/mchehab/zbar"
+)

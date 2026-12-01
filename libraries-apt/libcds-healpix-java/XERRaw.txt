@@ -1,0 +1,7 @@
+(
+"target" -> "libcds-healpix-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.30.2+ds-1"
+"url" -> "https://github.com/cds-astro/cds-healpix-java"
+)

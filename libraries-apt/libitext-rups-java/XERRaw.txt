@@ -1,0 +1,7 @@
+(
+"target" -> "libitext-rups-java"
+"deps" -> { "libitext-java" }
+"mode" -> "apt"
+"version" -> "2.1.7-12"
+"url" -> "http://www.lowagie.com/iText/"
+)

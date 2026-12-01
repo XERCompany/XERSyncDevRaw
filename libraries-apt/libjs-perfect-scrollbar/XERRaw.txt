@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-perfect-scrollbar"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5.2+ds-1"
+"url" -> "https://github.com/mdbootstrap/perfect-scrollbar"
+)

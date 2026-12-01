@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-multiset-comb-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.4.1-5build2"
+)

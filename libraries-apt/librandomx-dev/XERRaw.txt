@@ -1,0 +1,7 @@
+(
+"target" -> "librandomx-dev"
+"deps" -> { "librandomx0" }
+"mode" -> "apt"
+"version" -> "1.1.9-1ubuntu1"
+"url" -> "https://github.com/tevador/RandomX"
+)

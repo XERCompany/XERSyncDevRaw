@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-upnp-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.6-1"
+"url" -> "https://metacpan.org/release/Net-UPnP"
+)

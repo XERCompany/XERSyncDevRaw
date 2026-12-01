@@ -1,0 +1,7 @@
+(
+"target" -> "libbamtools2.5.1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.5.1+dfsg-10build1"
+"url" -> "https://github.com/pezmaster31/bamtools/wiki"
+)

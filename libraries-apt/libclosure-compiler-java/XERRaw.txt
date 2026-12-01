@@ -1,0 +1,7 @@
+(
+"target" -> "libclosure-compiler-java"
+"deps" -> { "libargs4j-java"; "libguava-java"; "libandroid-json-org-java" }
+"mode" -> "apt"
+"version" -> "20130227+dfsg1-10.1"
+"url" -> "https://developers.google.com/closure/compiler/"
+)

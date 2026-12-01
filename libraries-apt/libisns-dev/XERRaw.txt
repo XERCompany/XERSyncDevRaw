@@ -1,0 +1,7 @@
+(
+"target" -> "libisns-dev"
+"deps" -> { "libisns0" }
+"mode" -> "apt"
+"version" -> "0.101-0ubuntu2.1"
+"url" -> "https://github.com/open-iscsi/open-isns"
+)

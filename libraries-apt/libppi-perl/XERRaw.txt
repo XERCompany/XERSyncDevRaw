@@ -1,0 +1,7 @@
+(
+"target" -> "libppi-perl"
+"deps" -> { "libclone-perl"; "liblist-moreutils-perl"; "libparams-util-perl"; "libscalar-list-utils-perl"; "libtask-weaken-perl" }
+"mode" -> "apt"
+"version" -> "1.272-1"
+"url" -> "https://metacpan.org/release/PPI"
+)

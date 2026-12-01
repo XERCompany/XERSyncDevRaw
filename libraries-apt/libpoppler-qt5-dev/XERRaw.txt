@@ -1,0 +1,7 @@
+(
+"target" -> "libpoppler-qt5-dev"
+"deps" -> { "libpoppler-qt5-1"; "libpoppler-dev" }
+"mode" -> "apt"
+"version" -> "22.02.0-2"
+"url" -> "https://poppler.freedesktop.org/"
+)

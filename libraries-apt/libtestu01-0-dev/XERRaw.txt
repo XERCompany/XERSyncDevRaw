@@ -1,0 +1,7 @@
+(
+"target" -> "libtestu01-0-dev"
+"deps" -> { "libtestu01-0"; "libtestu01-0-dev-common" }
+"mode" -> "apt"
+"version" -> "1.2.3+ds1-1"
+"url" -> "http://simul.iro.umontreal.ca/testu01/tu01.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-mock-redis-perl"
+"deps" -> { "libclass-method-modifiers-perl"; "libnamespace-clean-perl"; "libpackage-stash-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.22-1"
+"url" -> "https://metacpan.org/release/Test-Mock-Redis"
+)

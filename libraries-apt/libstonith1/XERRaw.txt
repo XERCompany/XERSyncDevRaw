@@ -1,0 +1,7 @@
+(
+"target" -> "libstonith1"
+"deps" -> { "libc6"; "libglib2.0-0"; "libpils2" }
+"mode" -> "apt"
+"version" -> "1.0.12-20ubuntu3"
+"url" -> "https://github.com/ClusterLabs/cluster-glue"
+)

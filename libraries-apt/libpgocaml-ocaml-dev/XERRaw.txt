@@ -1,0 +1,7 @@
+(
+"target" -> "libpgocaml-ocaml-dev"
+"deps" -> { "libpgocaml-ocaml"; "libbatteries-ocaml-dev"; "libre-ocaml-dev"; "libcsv-ocaml-dev"; "libcalendar-ocaml-dev" }
+"mode" -> "apt"
+"version" -> "4.3.0-1build1"
+"url" -> "https://github.com/darioteixeira/pgocaml"
+)

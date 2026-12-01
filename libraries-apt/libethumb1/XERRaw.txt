@@ -1,0 +1,7 @@
+(
+"target" -> "libethumb1"
+"deps" -> { "libc6"; "libecore-evas1"; "libecore-file1"; "libecore1"; "libedje1"; "libeina1a"; "libevas1" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "https://www.enlightenment.org"
+)

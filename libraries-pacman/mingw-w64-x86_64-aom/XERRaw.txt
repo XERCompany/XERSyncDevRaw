@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-aom"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "3.15.3-1"
+"url" -> "https://aomedia.org/"
+)

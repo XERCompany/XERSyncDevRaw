@@ -1,0 +1,7 @@
+(
+"target" -> "libextractor-plugin-ole2"
+"deps" -> { "libextractor3"; "libc6"; "libglib2.0-0"; "libgsf-1-114" }
+"mode" -> "apt"
+"version" -> "1:1.11-5"
+"url" -> "https://www.gnu.org/software/libextractor/"
+)

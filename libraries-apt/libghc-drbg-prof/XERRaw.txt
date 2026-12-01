@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-drbg-prof"
+"deps" -> { "libghc-drbg-dev" }
+"mode" -> "apt"
+"version" -> "0.5.5-7build3"
+"url" -> "https://hackage.haskell.org/package/DRBG"
+)

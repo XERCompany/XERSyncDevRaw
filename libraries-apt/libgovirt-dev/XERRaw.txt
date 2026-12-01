@@ -1,0 +1,6 @@
+(
+"target" -> "libgovirt-dev"
+"deps" -> { "libglib2.0-dev"; "libgovirt2"; "librest-dev" }
+"mode" -> "apt"
+"version" -> "0.3.8-1"
+)

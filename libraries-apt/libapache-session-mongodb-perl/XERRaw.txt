@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-session-mongodb-perl"
+"deps" -> { "libapache-session-perl"; "libmongodb-perl" }
+"mode" -> "apt"
+"version" -> "0.23-1"
+"url" -> "https://metacpan.org/release/Apache-Session-MongoDB"
+)

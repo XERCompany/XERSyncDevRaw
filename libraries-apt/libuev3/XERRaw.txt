@@ -1,0 +1,7 @@
+(
+"target" -> "libuev3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.4.0-1.1"
+"url" -> "https://github.com/troglobit/libuev"
+)

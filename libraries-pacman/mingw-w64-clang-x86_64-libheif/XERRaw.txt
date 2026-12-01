@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libheif"
+"deps" -> { "mingw-w64-clang-x86_64-aom"; "mingw-w64-clang-x86_64-brotli"; "mingw-w64-clang-x86_64-dav1d"; "mingw-w64-clang-x86_64-kvazaar"; "mingw-w64-clang-x86_64-libde265"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-libx264"; "mingw-w64-clang-x86_64-openh264"; "mingw-w64-clang-x86_64-openjpeg2"; "mingw-w64-clang-x86_64-openjph"; "mingw-w64-clang-x86_64-rav1e"; "mingw-w64-clang-x86_64-svt-av1"; "mingw-w64-clang-x86_64-x265"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.23.7-2"
+"url" -> "https://github.com/strukturag/libheif"
+)

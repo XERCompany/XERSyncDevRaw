@@ -1,0 +1,7 @@
+(
+"target" -> "libgvars3-headless0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.0~git20220105194034.62f5a78-3"
+"url" -> "http://www.edwardrosten.com/cvd/gvars3.html"
+)

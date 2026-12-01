@@ -1,0 +1,6 @@
+(
+"target" -> "librust-utf-8-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.6-2"
+)

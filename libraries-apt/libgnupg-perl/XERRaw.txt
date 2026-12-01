@@ -1,0 +1,7 @@
+(
+"target" -> "libgnupg-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.19-3"
+"url" -> "https://metacpan.org/release/GnuPG"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtritonus-jni"
+"deps" -> { "libasound2"; "libc6"; "libcdparanoia0"; "libfluidsynth3"; "libogg0"; "libvorbis0a"; "libvorbisenc2" }
+"mode" -> "apt"
+"version" -> "20070428-14.1build1"
+"url" -> "http://tritonus.org"
+)

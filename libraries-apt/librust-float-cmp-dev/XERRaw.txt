@@ -1,0 +1,6 @@
+(
+"target" -> "librust-float-cmp-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.0-3"
+)

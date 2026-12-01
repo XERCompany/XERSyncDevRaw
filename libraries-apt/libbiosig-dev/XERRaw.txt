@@ -1,0 +1,7 @@
+(
+"target" -> "libbiosig-dev"
+"deps" -> { "libbiosig3"; "libdcmtk-dev"; "libtinyxml-dev" }
+"mode" -> "apt"
+"version" -> "2.3.3-1build2"
+"url" -> "https://biosig.sourceforge.io/"
+)

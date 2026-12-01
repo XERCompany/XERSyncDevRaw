@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-any-adapter-callback-perl"
+"deps" -> { "liblog-any-perl" }
+"mode" -> "apt"
+"version" -> "0.101-1"
+"url" -> "https://metacpan.org/release/Log-Any-Adapter-Callback"
+)

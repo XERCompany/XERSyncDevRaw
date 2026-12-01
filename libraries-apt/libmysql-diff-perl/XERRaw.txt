@@ -1,0 +1,7 @@
+(
+"target" -> "libmysql-diff-perl"
+"deps" -> { "libfile-slurp-perl"; "libstring-shellquote-perl" }
+"mode" -> "apt"
+"version" -> "0.60-1"
+"url" -> "https://metacpan.org/release/MySQL-Diff"
+)

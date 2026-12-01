@@ -1,0 +1,7 @@
+(
+"target" -> "libmkl-full-dev"
+"deps" -> { "libmkl-dev"; "libmkl-rt"; "libmkl-interface-dev"; "libmkl-threading-dev"; "libmkl-computational-dev" }
+"mode" -> "apt"
+"version" -> "2020.4.304-2ubuntu3"
+"url" -> "https://software.intel.com/en-us/mkl"
+)

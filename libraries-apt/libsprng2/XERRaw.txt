@@ -1,0 +1,7 @@
+(
+"target" -> "libsprng2"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.0a-13"
+"url" -> "http://www.sprng.org/"
+)

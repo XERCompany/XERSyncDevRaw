@@ -1,0 +1,7 @@
+(
+"target" -> "libproc-pid-file-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.27-4.1"
+"url" -> "http://search.cpan.org/~ecalder/Proc-PID-File/"
+)

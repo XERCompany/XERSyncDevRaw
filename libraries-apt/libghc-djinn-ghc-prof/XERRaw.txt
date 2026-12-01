@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-djinn-ghc-prof"
+"deps" -> { "libghc-djinn-ghc-dev" }
+"mode" -> "apt"
+"version" -> "0.0.2.3-10build4"
+"url" -> "http://hackage.haskell.org/package/djinn-ghc"
+)

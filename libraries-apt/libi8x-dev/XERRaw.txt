@@ -1,0 +1,7 @@
+(
+"target" -> "libi8x-dev"
+"deps" -> { "libi8x0" }
+"mode" -> "apt"
+"version" -> "0.0.5-1build4"
+"url" -> "https://infinitynotes.org/wiki/Infinity"
+)

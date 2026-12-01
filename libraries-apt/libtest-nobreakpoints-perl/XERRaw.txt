@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-nobreakpoints-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.17-1"
+"url" -> "https://metacpan.org/release/Test-NoBreakpoints"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmonkey-patch-perl"
+"deps" -> { "libsub-delete-perl"; "libsuper-perl" }
+"mode" -> "apt"
+"version" -> "0.03-2.1"
+"url" -> "https://metacpan.org/release/Monkey-Patch"
+)

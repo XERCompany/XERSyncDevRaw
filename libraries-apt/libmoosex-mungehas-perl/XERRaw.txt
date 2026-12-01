@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-mungehas-perl"
+"deps" -> { "libscalar-list-utils-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.011-1"
+"url" -> "https://metacpan.org/release/MooseX-MungeHas"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libordered-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "1.5.9-3"
+"url" -> "https://github.com/clj-commons/ordered"
+)

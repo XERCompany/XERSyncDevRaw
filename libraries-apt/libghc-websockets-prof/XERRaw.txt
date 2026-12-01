@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-websockets-prof"
+"deps" -> { "libghc-websockets-dev" }
+"mode" -> "apt"
+"version" -> "0.12.7.1-1build4"
+"url" -> "https://jaspervdj.be/websockets"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libzemberek-tr-java"
+"deps" -> { "libzemberek-java" }
+"mode" -> "apt"
+"version" -> "2.1.1-8.3"
+"url" -> "https://github.com/ahmetaa/zemberek-nlp"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfreenect-bin"
+"deps" -> { "libc6"; "libfreenect0.5"; "libgcc-s1"; "libgl1"; "libglu1-mesa"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:0.5.3-2"
+"url" -> "http://openkinect.org/"
+)

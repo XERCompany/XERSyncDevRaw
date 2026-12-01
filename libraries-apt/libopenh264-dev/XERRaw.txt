@@ -1,0 +1,7 @@
+(
+"target" -> "libopenh264-dev"
+"deps" -> { "libopenh264-6" }
+"mode" -> "apt"
+"version" -> "2.2.0+dfsg-2"
+"url" -> "http://www.openh264.org"
+)

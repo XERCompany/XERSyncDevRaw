@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-test-externalserver-perl"
+"deps" -> { "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.02-1.1"
+"url" -> "https://metacpan.org/release/Plack-Test-ExternalServer"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsqlite3-mod-ceph-dev"
+"deps" -> { "libsqlite3-dev"; "libsqlite3-mod-ceph" }
+"mode" -> "apt"
+"version" -> "17.2.9-0ubuntu0.22.04.4"
+"url" -> "http://ceph.com/"
+)

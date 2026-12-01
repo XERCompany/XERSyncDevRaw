@@ -1,0 +1,7 @@
+(
+"target" -> "libpod2-base-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.043-2.1"
+"url" -> "https://metacpan.org/release/POD2-Base"
+)

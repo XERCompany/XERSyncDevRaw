@@ -1,0 +1,7 @@
+(
+"target" -> "libclaw-application-dev"
+"deps" -> { "libclaw-application1v5"; "libclaw-dev"; "libclaw-logger-dev" }
+"mode" -> "apt"
+"version" -> "1.7.4-2build1"
+"url" -> "http://libclaw.sourceforge.net"
+)

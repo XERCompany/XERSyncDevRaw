@@ -1,0 +1,7 @@
+(
+"target" -> "libkpimitinerary5"
+"deps" -> { "libkpimitinerary-data"; "libc6"; "libgcc-s1"; "libkf5archive5"; "libkf5calendarcore5abi2"; "libkf5contacts5"; "libkf5i18n5"; "libkf5i18nlocaledata5"; "libkf5mime5abi2"; "libkpimpkpass5"; "libphonenumber8"; "libpoppler118"; "libqt5core5a"; "libqt5gui5"; "libqt5qml5"; "libssl3"; "libstdc++6"; "libxml2"; "libzxingcore1" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu2"
+"url" -> "https://projects.kde.org/projects/kde/pim/kitinerary/"
+)

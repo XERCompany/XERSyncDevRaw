@@ -1,0 +1,7 @@
+(
+"target" -> "libsys-hostname-long-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5-2"
+"url" -> "https://metacpan.org/release/Sys-Hostname-Long"
+)

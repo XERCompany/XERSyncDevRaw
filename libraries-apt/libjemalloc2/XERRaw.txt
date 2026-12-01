@@ -1,0 +1,7 @@
+(
+"target" -> "libjemalloc2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.2.1-4ubuntu1"
+"url" -> "http://jemalloc.net/"
+)

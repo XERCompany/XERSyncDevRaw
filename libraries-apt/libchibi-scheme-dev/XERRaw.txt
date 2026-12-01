@@ -1,0 +1,7 @@
+(
+"target" -> "libchibi-scheme-dev"
+"deps" -> { "libchibi-scheme0" }
+"mode" -> "apt"
+"version" -> "0.9.1-3"
+"url" -> "https://github.com/ashinn/chibi-scheme"
+)

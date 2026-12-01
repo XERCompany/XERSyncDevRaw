@@ -1,0 +1,7 @@
+(
+"target" -> "libio-socket-inet6-perl"
+"deps" -> { "libsocket6-perl" }
+"mode" -> "apt"
+"version" -> "2.73-1"
+"url" -> "https://metacpan.org/release/IO-Socket-INET6"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-schroedinger"
+"deps" -> { "mingw-w64-clang-x86_64-orc" }
+"mode" -> "pacman"
+"version" -> "1.0.11-6"
+"url" -> "http://www.diracvideo.org/"
+)

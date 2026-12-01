@@ -1,0 +1,7 @@
+(
+"target" -> "libpsl5"
+"deps" -> { "libidn2-0"; "libc6"; "libunistring2" }
+"mode" -> "apt"
+"version" -> "0.21.0-1.2build2"
+"url" -> "https://github.com/rockdaboot/libpsl"
+)

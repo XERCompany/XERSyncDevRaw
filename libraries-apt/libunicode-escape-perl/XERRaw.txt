@@ -1,0 +1,7 @@
+(
+"target" -> "libunicode-escape-perl"
+"deps" -> { "libunicode-string-perl" }
+"mode" -> "apt"
+"version" -> "0.0.2-4.1"
+"url" -> "http://search.cpan.org/dist/Unicode-Escape/"
+)

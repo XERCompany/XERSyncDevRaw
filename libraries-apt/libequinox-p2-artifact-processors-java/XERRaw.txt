@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-p2-artifact-processors-java"
+"deps" -> { "libequinox-p2-artifact-optimizers-java"; "libequinox-p2-artifact-repository-java"; "libequinox-p2-core-java"; "libequinox-p2-metadata-java"; "libequinox-p2-repository-java"; "libequinox-p2-sar-java"; "libequinox-common-java" }
+"mode" -> "apt"
+"version" -> "1.2.0+eclipse4.21-1"
+"url" -> "http://www.eclipse.org/equinox/p2/"
+)

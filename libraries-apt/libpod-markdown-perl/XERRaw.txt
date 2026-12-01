@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-markdown-perl"
+"deps" -> { "libany-uri-escape-perl" }
+"mode" -> "apt"
+"version" -> "3.300000-1"
+"url" -> "https://metacpan.org/release/Pod-Markdown"
+)

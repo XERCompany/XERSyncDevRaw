@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-inverse-perl"
+"deps" -> { "libgeo-constants-perl"; "libgeo-ellipsoids-perl"; "libgeo-functions-perl" }
+"mode" -> "apt"
+"version" -> "0.05-1.1"
+"url" -> "https://metacpan.org/release/Geo-Inverse"
+)

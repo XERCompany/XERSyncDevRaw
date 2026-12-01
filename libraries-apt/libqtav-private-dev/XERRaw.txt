@@ -1,0 +1,7 @@
+(
+"target" -> "libqtav-private-dev"
+"deps" -> { "libqtav-dev" }
+"mode" -> "apt"
+"version" -> "1.13.0+ds-4build1"
+"url" -> "http://qtav.org"
+)

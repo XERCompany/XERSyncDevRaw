@@ -1,0 +1,7 @@
+(
+"target" -> "libarpack++2-dev"
+"deps" -> { "libarpack++2c2a"; "libarpack2-dev" }
+"mode" -> "apt"
+"version" -> "2.3-10build1"
+"url" -> "https://www.caam.rice.edu/software/ARPACK/arpack++.html"
+)

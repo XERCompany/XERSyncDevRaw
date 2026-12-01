@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-handbrake"
+"deps" -> { "mingw-w64-clang-x86_64-ffmpeg"; "mingw-w64-clang-x86_64-libdovi"; "mingw-w64-clang-x86_64-jansson"; "mingw-w64-clang-x86_64-libass"; "mingw-w64-clang-x86_64-libbluray"; "mingw-w64-clang-x86_64-libdvdnav"; "mingw-w64-clang-x86_64-libdvdread"; "mingw-w64-clang-x86_64-libiconv"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libsystre"; "mingw-w64-clang-x86_64-libtheora"; "mingw-w64-clang-x86_64-libvorbis"; "mingw-w64-clang-x86_64-libx264"; "mingw-w64-clang-x86_64-svt-av1"; "mingw-w64-clang-x86_64-x265" }
+"mode" -> "pacman"
+"version" -> "1.10.2-8"
+"url" -> "https://handbrake.fr/"
+)

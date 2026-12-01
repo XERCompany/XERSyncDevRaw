@@ -1,0 +1,7 @@
+(
+"target" -> "libui-dialog-perl"
+"deps" -> { "libfile-slurp-perl"; "libstring-shellquote-perl" }
+"mode" -> "apt"
+"version" -> "1.21-0.1"
+"url" -> "http://search.cpan.org/dist/UI-Dialog"
+)

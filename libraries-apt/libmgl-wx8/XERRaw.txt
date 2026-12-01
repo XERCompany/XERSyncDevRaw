@@ -1,0 +1,7 @@
+(
+"target" -> "libmgl-wx8"
+"deps" -> { "libc6"; "libgcc-s1"; "libmgl8"; "libstdc++6"; "libwxbase3.0-0v5"; "libwxgtk3.0-gtk3-0v5" }
+"mode" -> "apt"
+"version" -> "8.0.1-1"
+"url" -> "http://mathgl.sourceforge.net/doc_en/Main.html"
+)

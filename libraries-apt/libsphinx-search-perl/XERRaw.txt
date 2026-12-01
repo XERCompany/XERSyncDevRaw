@@ -1,0 +1,7 @@
+(
+"target" -> "libsphinx-search-perl"
+"deps" -> { "libfile-searchpath-perl"; "liblist-moreutils-perl"; "libpath-class-perl" }
+"mode" -> "apt"
+"version" -> "1:0.31-1"
+"url" -> "https://metacpan.org/release/Sphinx-Search"
+)

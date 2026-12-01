@@ -1,0 +1,7 @@
+(
+"target" -> "libfdcore6"
+"deps" -> { "libc6"; "libfdproto6"; "libgnutls30"; "libsctp1" }
+"mode" -> "apt"
+"version" -> "1.2.1-8build1"
+"url" -> "http://www.freediameter.net/trac/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmodbus-dev"
+"deps" -> { "libmodbus5" }
+"mode" -> "apt"
+"version" -> "3.1.6-2"
+"url" -> "http://libmodbus.org/"
+)

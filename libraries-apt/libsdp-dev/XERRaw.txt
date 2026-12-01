@@ -1,0 +1,7 @@
+(
+"target" -> "libsdp-dev"
+"deps" -> { "libsdp0" }
+"mode" -> "apt"
+"version" -> "6.2.0-4"
+"url" -> "https://github.com/coin-or/Csdp"
+)

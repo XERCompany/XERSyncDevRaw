@@ -1,0 +1,7 @@
+(
+"target" -> "libsimage20"
+"deps" -> { "libc6"; "libgif7"; "libjpeg8"; "libpng16-16"; "libsndfile1"; "libtiff5"; "libvorbisfile3" }
+"mode" -> "apt"
+"version" -> "1.8.0-2"
+"url" -> "https://bitbucket.org/Coin3D/simage"
+)

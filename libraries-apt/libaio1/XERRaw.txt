@@ -1,0 +1,7 @@
+(
+"target" -> "libaio1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.3.112-13build1"
+"url" -> "https://pagure.io/libaio"
+)

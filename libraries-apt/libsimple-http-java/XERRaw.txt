@@ -1,0 +1,7 @@
+(
+"target" -> "libsimple-http-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.1.21-1.1fakesync1"
+"url" -> "http://www.simpleframework.org/"
+)

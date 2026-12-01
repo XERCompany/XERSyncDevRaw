@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-cliff"
+"deps" -> { "mingw-w64-x86_64-python-autopage"; "mingw-w64-x86_64-python-cmd2"; "mingw-w64-x86_64-python-prettytable"; "mingw-w64-x86_64-python-stevedore"; "mingw-w64-x86_64-python-yaml" }
+"mode" -> "pacman"
+"version" -> "4.17.0-1"
+"url" -> "https://docs.openstack.org/cliff/latest/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libextutils-hascompiler-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.023-1"
+"url" -> "https://metacpan.org/release/ExtUtils-HasCompiler"
+)

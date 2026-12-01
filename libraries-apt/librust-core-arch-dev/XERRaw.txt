@@ -1,0 +1,7 @@
+(
+"target" -> "librust-core-arch-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.5-4"
+"url" -> "https://github.com/rust-lang-nursery/stdsimd"
+)

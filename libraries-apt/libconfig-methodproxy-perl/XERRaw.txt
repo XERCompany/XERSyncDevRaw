@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-methodproxy-perl"
+"deps" -> { "libmodule-runtime-perl"; "libnamespace-clean-perl"; "libstrictures-perl" }
+"mode" -> "apt"
+"version" -> "0.02-3"
+"url" -> "https://metacpan.org/release/Config-MethodProxy"
+)

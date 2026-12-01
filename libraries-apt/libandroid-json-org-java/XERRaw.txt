@@ -1,0 +1,7 @@
+(
+"target" -> "libandroid-json-org-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20121204-20090211-5"
+"url" -> "https://android.googlesource.com/platform/libcore/+/master/json"
+)

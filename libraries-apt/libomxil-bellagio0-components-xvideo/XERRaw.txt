@@ -1,0 +1,7 @@
+(
+"target" -> "libomxil-bellagio0-components-xvideo"
+"deps" -> { "libc6"; "libomxil-bellagio0"; "libx11-6"; "libxext6"; "libxv1" }
+"mode" -> "apt"
+"version" -> "0.1-4"
+"url" -> "http://omxil.sourceforge.net/"
+)

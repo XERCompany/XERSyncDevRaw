@@ -1,0 +1,7 @@
+(
+"target" -> "libntru-0.5"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.5-2"
+"url" -> "https://github.com/tbuktu/libntru"
+)

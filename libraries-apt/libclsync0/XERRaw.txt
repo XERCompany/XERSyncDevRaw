@@ -1,0 +1,7 @@
+(
+"target" -> "libclsync0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.4.5-2"
+"url" -> "http://ut.mephi.ru/oss"
+)

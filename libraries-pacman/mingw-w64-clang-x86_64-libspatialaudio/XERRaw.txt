@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libspatialaudio"
+"deps" -> { "mingw-w64-clang-x86_64-libmysofa" }
+"mode" -> "pacman"
+"version" -> "0.4.1-1"
+"url" -> "https://github.com/videolabs/libspatialaudio"
+)

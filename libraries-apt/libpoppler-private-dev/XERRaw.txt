@@ -1,0 +1,7 @@
+(
+"target" -> "libpoppler-private-dev"
+"deps" -> { "libpoppler-dev" }
+"mode" -> "apt"
+"version" -> "22.02.0-2ubuntu0.15"
+"url" -> "https://poppler.freedesktop.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgd-svg-perl"
+"deps" -> { "libgd-perl"; "libsvg-perl" }
+"mode" -> "apt"
+"version" -> "0.33-3"
+"url" -> "https://metacpan.org/release/GD-SVG"
+)

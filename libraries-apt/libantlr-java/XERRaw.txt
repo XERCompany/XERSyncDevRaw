@@ -1,0 +1,7 @@
+(
+"target" -> "libantlr-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.7.7+dfsg-12"
+"url" -> "https://www.antlr2.org"
+)

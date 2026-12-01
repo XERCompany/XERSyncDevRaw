@@ -1,0 +1,6 @@
+(
+"target" -> "libsieve2-1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.2.6-3"
+)

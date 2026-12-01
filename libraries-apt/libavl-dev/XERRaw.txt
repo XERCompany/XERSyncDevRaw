@@ -1,0 +1,6 @@
+(
+"target" -> "libavl-dev"
+"deps" -> { "libavl1"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "0.3.5-4"
+)

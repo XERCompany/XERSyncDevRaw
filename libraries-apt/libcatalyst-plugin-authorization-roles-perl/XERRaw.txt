@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-authorization-roles-perl"
+"deps" -> { "libcatalyst-plugin-authentication-perl"; "libcatalyst-perl"; "libset-object-perl"; "libuniversal-isa-perl" }
+"mode" -> "apt"
+"version" -> "0.09-3"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Authorization-Roles"
+)

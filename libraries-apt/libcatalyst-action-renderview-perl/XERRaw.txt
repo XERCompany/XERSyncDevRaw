@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-action-renderview-perl"
+"deps" -> { "libcatalyst-perl"; "libdata-visitor-perl"; "libmro-compat-perl" }
+"mode" -> "apt"
+"version" -> "0.16-2.1"
+"url" -> "https://metacpan.org/release/Catalyst-Action-RenderView"
+)

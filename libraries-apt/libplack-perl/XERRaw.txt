@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-perl"
+"deps" -> { "libapache-logformat-compiler-perl"; "libcookie-baker-perl"; "libdevel-stacktrace-ashtml-perl"; "libdevel-stacktrace-perl"; "libfile-sharedir-perl"; "libfilesys-notify-simple-perl"; "libhash-multivalue-perl"; "libhttp-entity-parser-perl"; "libhttp-headers-fast-perl"; "libhttp-message-perl"; "libhttp-tiny-perl"; "libstream-buffered-perl"; "libtest-tcp-perl"; "libtry-tiny-perl"; "liburi-perl"; "libwww-form-urlencoded-perl" }
+"mode" -> "apt"
+"version" -> "1.0048-1"
+"url" -> "https://metacpan.org/release/Plack"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-emf-common-java"
+"deps" -> { "libequinox-common-java"; "libeclipse-core-contenttype-java" }
+"mode" -> "apt"
+"version" -> "2.23.0+eclipse2.28.0+dfsg-1"
+"url" -> "http://www.eclipse.org/emf"
+)

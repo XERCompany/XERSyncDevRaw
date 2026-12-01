@@ -1,0 +1,7 @@
+(
+"target" -> "libopenslide-dev"
+"deps" -> { "libopenslide0" }
+"mode" -> "apt"
+"version" -> "3.4.1+dfsg-5build1"
+"url" -> "https://openslide.org"
+)

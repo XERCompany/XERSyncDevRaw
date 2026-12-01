@@ -1,0 +1,7 @@
+(
+"target" -> "libgo-perl"
+"deps" -> { "libdata-stag-perl"; "libgraphviz-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.15-9"
+"url" -> "http://geneontology.sourceforge.net/"
+)

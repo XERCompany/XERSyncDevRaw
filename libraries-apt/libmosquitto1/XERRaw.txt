@@ -1,0 +1,7 @@
+(
+"target" -> "libmosquitto1"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "2.0.11-1ubuntu1"
+"url" -> "https://mosquitto.org/"
+)

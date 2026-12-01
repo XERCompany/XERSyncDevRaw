@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pointed-prof"
+"deps" -> { "libghc-pointed-dev" }
+"mode" -> "apt"
+"version" -> "5.0.1-6build2"
+"url" -> "https://github.com/ekmett/pointed/"
+)

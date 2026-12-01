@@ -1,0 +1,7 @@
+(
+"target" -> "libsys-info-base-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7807-3"
+"url" -> "https://metacpan.org/release/Sys-Info-Base"
+)

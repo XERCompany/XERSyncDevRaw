@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-io-streams-prof"
+"deps" -> { "libghc-io-streams-dev" }
+"mode" -> "apt"
+"version" -> "1.5.1.0-4build3"
+"url" -> "https://hackage.haskell.org/package/io-streams"
+)

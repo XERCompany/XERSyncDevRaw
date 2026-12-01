@@ -1,0 +1,7 @@
+(
+"target" -> "libkpropertywidgets3-4"
+"deps" -> { "libkproperty-data"; "libc6"; "libkf5configcore5"; "libkf5guiaddons5"; "libkf5widgetsaddons5"; "libkpropertycore3-4"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.2.0-2"
+"url" -> "https://community.kde.org/KProperty"
+)

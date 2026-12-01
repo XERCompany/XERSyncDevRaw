@@ -1,0 +1,7 @@
+(
+"target" -> "libmathicgb0"
+"deps" -> { "libc6"; "libgcc-s1"; "libmathic0v5"; "libmemtailor0"; "libstdc++6"; "libtbb12" }
+"mode" -> "apt"
+"version" -> "1.0~git20211216-3build1"
+"url" -> "https://github.com/Macaulay2/mathicgb"
+)

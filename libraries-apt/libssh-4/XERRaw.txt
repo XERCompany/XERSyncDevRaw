@@ -1,0 +1,7 @@
+(
+"target" -> "libssh-4"
+"deps" -> { "libc6"; "libgssapi-krb5-2"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.9.6-2ubuntu0.22.04.9"
+"url" -> "https://www.libssh.org/"
+)

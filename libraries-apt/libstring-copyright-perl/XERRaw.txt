@@ -1,0 +1,7 @@
+(
+"target" -> "libstring-copyright-perl"
+"deps" -> { "libexporter-tiny-perl"; "libset-intspan-perl" }
+"mode" -> "apt"
+"version" -> "0.003012-1"
+"url" -> "https://metacpan.org/pod/String::Copyright"
+)

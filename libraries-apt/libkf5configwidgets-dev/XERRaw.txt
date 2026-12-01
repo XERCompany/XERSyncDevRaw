@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5configwidgets-dev"
+"deps" -> { "libkf5auth-dev"; "libkf5codecs-dev"; "libkf5config-dev"; "libkf5configwidgets5"; "libkf5guiaddons-dev"; "libkf5i18n-dev"; "libkf5widgetsaddons-dev"; "libc6"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kconfigwidgets"
+)

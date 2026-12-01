@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-stomp-perl"
+"deps" -> { "libclass-accessor-perl"; "liblog-any-perl" }
+"mode" -> "apt"
+"version" -> "0.61-1"
+"url" -> "https://metacpan.org/release/Net-Stomp"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-xio-gsi-driver"
+"deps" -> { "libc6"; "libglobus-common0"; "libglobus-gss-assist3"; "libglobus-gssapi-error2"; "libglobus-gssapi-gsi4"; "libglobus-xio0" }
+"mode" -> "apt"
+"version" -> "5.4-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

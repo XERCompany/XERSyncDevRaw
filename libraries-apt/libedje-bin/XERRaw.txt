@@ -1,0 +1,7 @@
+(
+"target" -> "libedje-bin"
+"deps" -> { "libembryo-bin"; "libc6"; "libecore-evas1"; "libecore-file1"; "libecore1"; "libedje1"; "libeet1"; "libefreet-bin"; "libefreet1a"; "libeina1a"; "libeio1"; "libemile1"; "libevas1"; "libluajit-5.1-2" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "https://www.enlightenment.org"
+)

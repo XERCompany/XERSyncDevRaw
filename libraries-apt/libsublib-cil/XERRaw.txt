@@ -1,0 +1,7 @@
+(
+"target" -> "libsublib-cil"
+"deps" -> { "libmono-corlib4.5-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "0.9-5.1"
+"url" -> "http://sublib.sourceforge.net/"
+)

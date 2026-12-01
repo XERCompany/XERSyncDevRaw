@@ -1,0 +1,7 @@
+(
+"target" -> "libtsk-dev"
+"deps" -> { "libtsk19" }
+"mode" -> "apt"
+"version" -> "4.11.1+dfsg-1"
+"url" -> "http://www.sleuthkit.org/sleuthkit"
+)

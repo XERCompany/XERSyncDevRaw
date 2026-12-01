@@ -1,0 +1,7 @@
+(
+"target" -> "libextutils-pkgconfig-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.16-1.1"
+"url" -> "http://gtk2-perl.sourceforge.net/"
+)

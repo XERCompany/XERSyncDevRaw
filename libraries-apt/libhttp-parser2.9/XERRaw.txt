@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-parser2.9"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.9.4-4"
+"url" -> "https://github.com/joyent/http-parser"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmate-desktop-2-17"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo2"; "libdconf1"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0"; "libstartup-notification0"; "libx11-6"; "libxrandr2" }
+"mode" -> "apt"
+"version" -> "1.26.0-1"
+"url" -> "http://www.mate-desktop.org/"
+)

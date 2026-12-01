@@ -1,0 +1,7 @@
+(
+"target" -> "libsbt-test-interface-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0+repack-1"
+"url" -> "http://www.scala-sbt.org"
+)

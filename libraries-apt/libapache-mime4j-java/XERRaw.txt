@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-mime4j-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.2-1"
+"url" -> "http://james.apache.org/mime4j/"
+)

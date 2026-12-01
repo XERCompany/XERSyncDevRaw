@@ -1,0 +1,7 @@
+(
+"target" -> "libalkimia5-dev"
+"deps" -> { "libalkimia5-7"; "libgmp-dev" }
+"mode" -> "apt"
+"version" -> "7.0.2-2build1"
+"url" -> "http://kde-apps.org/content/show.php?content=137323"
+)

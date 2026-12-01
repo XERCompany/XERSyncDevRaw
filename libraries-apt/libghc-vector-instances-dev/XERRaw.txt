@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-vector-instances-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "3.4-4build2"
+"url" -> "https://github.com/ekmett/vector-instances"
+)

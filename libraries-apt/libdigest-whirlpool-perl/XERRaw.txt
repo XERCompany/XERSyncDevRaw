@@ -1,0 +1,7 @@
+(
+"target" -> "libdigest-whirlpool-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.09-1.3build1"
+"url" -> "http://search.cpan.org/dist/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjas-java"
+"deps" -> { "liblog4j1.2-java" }
+"mode" -> "apt"
+"version" -> "2.5.4408-1.1"
+"url" -> "http://krum.rz.uni-mannheim.de/jas/"
+)

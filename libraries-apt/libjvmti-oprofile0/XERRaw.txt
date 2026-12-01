@@ -1,0 +1,7 @@
+(
+"target" -> "libjvmti-oprofile0"
+"deps" -> { "libc6"; "libopagent1" }
+"mode" -> "apt"
+"version" -> "1.4.0-0ubuntu7"
+"url" -> "http://oprofile.sourceforge.net"
+)

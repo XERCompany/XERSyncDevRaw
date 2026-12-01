@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-jupyter_notebook_shim"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-jupyter_server" }
+"mode" -> "pacman"
+"version" -> "0.2.4-4"
+"url" -> "https://jupyter.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmojolicious-perl"
+"deps" -> { "libio-socket-ip-perl"; "libjs-bootstrap4"; "libjs-highlight.js"; "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "9.22+dfsg-1"
+"url" -> "https://mojolicious.org"
+)

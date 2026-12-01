@@ -1,0 +1,7 @@
+(
+"target" -> "libukui-log4qt-dev"
+"deps" -> { "libukui-log4qt1"; "libglib2.0-bin" }
+"mode" -> "apt"
+"version" -> "1.0.1-2"
+"url" -> "https://github.com/ukui/ukui-interface"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblingua-stem-snowball-da-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.01-5"
+"url" -> "http://metacpan.org/release/Lingua-Stem-Snowball-Da/"
+)

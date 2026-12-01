@@ -1,0 +1,6 @@
+(
+"target" -> "librust-enum-map-derive-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.3-2"
+)

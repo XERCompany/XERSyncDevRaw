@@ -1,0 +1,7 @@
+(
+"target" -> "liblammps-dev"
+"deps" -> { "liblammps0" }
+"mode" -> "apt"
+"version" -> "20220106.git7586adbb6a+ds1-2"
+"url" -> "https://lammps.sandia.gov/"
+)

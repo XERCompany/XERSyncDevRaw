@@ -1,0 +1,7 @@
+(
+"target" -> "libchardet-dev"
+"deps" -> { "libchardet1" }
+"mode" -> "apt"
+"version" -> "1.0.4-1"
+"url" -> "https://ftp.oops.org/pub/oops/libchardet/"
+)

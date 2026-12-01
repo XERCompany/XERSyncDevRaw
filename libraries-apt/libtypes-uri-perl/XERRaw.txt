@@ -1,0 +1,7 @@
+(
+"target" -> "libtypes-uri-perl"
+"deps" -> { "libtype-tiny-perl"; "libtypes-path-tiny-perl"; "libtypes-uuid-perl"; "liburi-perl"; "liburi-fromhash-perl" }
+"mode" -> "apt"
+"version" -> "0.007-1"
+"url" -> "https://metacpan.org/release/Types-URI"
+)

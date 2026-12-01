@@ -1,0 +1,7 @@
+(
+"target" -> "libfastjson4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.99.9-1build2"
+"url" -> "https://github.com/rsyslog/libfastjson"
+)

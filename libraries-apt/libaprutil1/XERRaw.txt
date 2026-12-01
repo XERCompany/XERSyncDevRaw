@@ -1,0 +1,7 @@
+(
+"target" -> "libaprutil1"
+"deps" -> { "libapr1"; "libc6"; "libcrypt1"; "libdb5.3"; "libexpat1"; "libgdbm6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1.6.1-5ubuntu4.22.04.3"
+"url" -> "http://apr.apache.org/"
+)

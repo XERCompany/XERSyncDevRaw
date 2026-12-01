@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-procedural-perl"
+"deps" -> { "libbio-perl-perl" }
+"mode" -> "apt"
+"version" -> "1.7.4-2"
+"url" -> "https://metacpan.org/release/Bio-Procedural"
+)

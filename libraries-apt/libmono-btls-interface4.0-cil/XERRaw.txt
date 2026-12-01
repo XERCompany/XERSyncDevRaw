@@ -1,0 +1,7 @@
+(
+"target" -> "libmono-btls-interface4.0-cil"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6.8.0.105+dfsg-3.2"
+"url" -> "http://www.mono-project.com/"
+)

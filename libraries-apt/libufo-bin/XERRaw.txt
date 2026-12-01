@@ -1,0 +1,7 @@
+(
+"target" -> "libufo-bin"
+"deps" -> { "libc6"; "libglib2.0-0"; "libufo1" }
+"mode" -> "apt"
+"version" -> "0.16.0.52.gbd831ab-1build2"
+"url" -> "http://ufo.kit.edu/"
+)

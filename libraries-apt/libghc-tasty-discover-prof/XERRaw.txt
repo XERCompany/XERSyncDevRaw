@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tasty-discover-prof"
+"deps" -> { "libghc-tasty-discover-dev" }
+"mode" -> "apt"
+"version" -> "4.2.1-2build4.1"
+"url" -> "http://git.coop/lwm/tasty-discover"
+)

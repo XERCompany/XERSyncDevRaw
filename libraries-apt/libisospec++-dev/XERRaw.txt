@@ -1,0 +1,7 @@
+(
+"target" -> "libisospec++-dev"
+"deps" -> { "libisospec++2" }
+"mode" -> "apt"
+"version" -> "2.1.3-1build1"
+"url" -> "https://github.com/MatteoLacki/IsoSpec"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-capstone-sys-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.11.0-2"
+)

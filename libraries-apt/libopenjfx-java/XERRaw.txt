@@ -1,0 +1,7 @@
+(
+"target" -> "libopenjfx-java"
+"deps" -> { "libopenjfx-jni" }
+"mode" -> "apt"
+"version" -> "11.0.11+0-1"
+"url" -> "https://openjfx.io"
+)

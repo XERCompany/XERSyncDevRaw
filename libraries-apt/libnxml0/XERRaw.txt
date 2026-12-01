@@ -1,0 +1,7 @@
+(
+"target" -> "libnxml0"
+"deps" -> { "libc6"; "libcurl3-gnutls" }
+"mode" -> "apt"
+"version" -> "0.18.4-1"
+"url" -> "https://github.com/bakulf/libnxml"
+)

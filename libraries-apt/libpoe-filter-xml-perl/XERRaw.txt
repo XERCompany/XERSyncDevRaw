@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-filter-xml-perl"
+"deps" -> { "libmoose-perl"; "libmoosex-insideout-perl"; "libmoosex-nonmoose-perl"; "libpoe-perl"; "libxml-libxml-perl"; "libxml-sax-perl" }
+"mode" -> "apt"
+"version" -> "1.140700-1.1"
+"url" -> "https://metacpan.org/release/POE-Filter-XML"
+)

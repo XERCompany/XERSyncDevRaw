@@ -1,0 +1,7 @@
+(
+"target" -> "lib32go-9-dev"
+"deps" -> { "lib32gcc-9-dev"; "lib32go14" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

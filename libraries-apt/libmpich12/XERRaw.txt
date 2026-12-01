@@ -1,0 +1,7 @@
+(
+"target" -> "libmpich12"
+"deps" -> { "libc6"; "libfabric1"; "libgfortran5"; "libhwloc15"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.0-3"
+"url" -> "https://www.mpich.org/"
+)

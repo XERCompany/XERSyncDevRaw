@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-metaprovides-perl"
+"deps" -> { "libdist-zilla-perl"; "libdist-zilla-util-configdumper-perl"; "libhash-merge-simple-perl"; "libmoose-perl"; "libmoosex-types-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "2.002004-1.1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-MetaProvides"
+)

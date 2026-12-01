@@ -1,0 +1,7 @@
+(
+"target" -> "libgisi-dev"
+"deps" -> { "libgisi0" }
+"mode" -> "apt"
+"version" -> "0.1.0-2"
+"url" -> "http://freesmartphone.org/"
+)

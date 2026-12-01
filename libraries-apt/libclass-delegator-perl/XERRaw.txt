@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-delegator-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.09-4.1"
+"url" -> "https://metacpan.org/release/Class-Delegator"
+)

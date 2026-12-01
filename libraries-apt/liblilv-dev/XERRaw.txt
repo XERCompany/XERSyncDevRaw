@@ -1,0 +1,7 @@
+(
+"target" -> "liblilv-dev"
+"deps" -> { "liblilv-0-0"; "libserd-dev"; "libsord-dev"; "libsratom-dev" }
+"mode" -> "apt"
+"version" -> "0.24.12-2"
+"url" -> "https://drobilla.net/software/lilv/"
+)

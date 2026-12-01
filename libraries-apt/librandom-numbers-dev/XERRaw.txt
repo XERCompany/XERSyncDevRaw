@@ -1,0 +1,7 @@
+(
+"target" -> "librandom-numbers-dev"
+"deps" -> { "librandom-numbers0d"; "libboost-system-dev"; "libboost-thread-dev" }
+"mode" -> "apt"
+"version" -> "0.3.2-5"
+"url" -> "https://wiki.ros.org/random_numbers"
+)

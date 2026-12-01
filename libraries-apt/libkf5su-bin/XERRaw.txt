@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5su-bin"
+"deps" -> { "libc6"; "libkf5coreaddons5"; "libkf5i18n5"; "libkf5su5"; "libqt5core5a"; "libstdc++6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kdesu"
+)

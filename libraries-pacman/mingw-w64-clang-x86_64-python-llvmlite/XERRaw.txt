@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-llvmlite"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "0.50.0-2"
+"url" -> "https://github.com/numba/llvmlite"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libclutter-gtk-1.0-dev"
+"deps" -> { "libclutter-gtk-1.0-0"; "libgtk-3-dev"; "libclutter-1.0-dev" }
+"mode" -> "apt"
+"version" -> "1.8.4-4build2"
+"url" -> "http://www.clutter-project.org/"
+)

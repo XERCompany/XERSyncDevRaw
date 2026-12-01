@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-monad-unlift-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.0-6build3"
+"url" -> "https://github.com/fpco/monad-unlift"
+)

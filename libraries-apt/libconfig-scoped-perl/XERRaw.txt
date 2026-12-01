@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-scoped-perl"
+"deps" -> { "liberror-perl"; "libparse-recdescent-perl" }
+"mode" -> "apt"
+"version" -> "0.22-2.1"
+"url" -> "https://metacpan.org/release/Config-Scoped"
+)

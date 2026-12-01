@@ -1,0 +1,7 @@
+(
+"target" -> "libgnat-9-mipsr6-cross"
+"deps" -> { "libc6-mipsr6-cross"; "libgcc-s1-mipsr6-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

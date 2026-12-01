@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-xss-sanitize-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.3.6-3build2"
+"url" -> "https://github.com/yesodweb/haskell-xss-sanitize"
+)

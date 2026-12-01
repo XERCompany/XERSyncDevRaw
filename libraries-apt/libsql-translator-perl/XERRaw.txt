@@ -1,0 +1,7 @@
+(
+"target" -> "libsql-translator-perl"
+"deps" -> { "libcarp-clan-perl"; "libclass-makemethods-perl"; "libdbi-perl"; "libfile-sharedir-perl"; "libmoo-perl"; "libpackage-variant-perl"; "libparse-recdescent-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.62-1"
+"url" -> "http://sqlfairy.sourceforge.net/"
+)

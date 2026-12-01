@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-distributive-prof"
+"deps" -> { "libghc-distributive-dev" }
+"mode" -> "apt"
+"version" -> "0.6.2-1build2"
+"url" -> "http://github.com/ekmett/distributive/"
+)

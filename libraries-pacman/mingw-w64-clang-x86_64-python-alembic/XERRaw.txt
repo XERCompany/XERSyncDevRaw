@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-alembic"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-mako"; "mingw-w64-clang-x86_64-python-sqlalchemy"; "mingw-w64-clang-x86_64-python-typing_extensions" }
+"mode" -> "pacman"
+"version" -> "1.20.1-1"
+"url" -> "https://github.com/sqlalchemy/alembic/"
+)

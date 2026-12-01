@@ -1,0 +1,7 @@
+(
+"target" -> "liblombok-patcher-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.36-1"
+"url" -> "https://projectlombok.org"
+)

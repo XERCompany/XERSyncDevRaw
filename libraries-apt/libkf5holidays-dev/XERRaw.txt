@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5holidays-dev"
+"deps" -> { "libkf5holidays5" }
+"mode" -> "apt"
+"version" -> "1:5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kholidays"
+)

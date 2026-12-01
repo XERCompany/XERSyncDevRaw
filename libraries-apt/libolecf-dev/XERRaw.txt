@@ -1,0 +1,7 @@
+(
+"target" -> "libolecf-dev"
+"deps" -> { "libolecf1" }
+"mode" -> "apt"
+"version" -> "20181231-2build1"
+"url" -> "https://github.com/libyal/libolecf"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libayatana-appindicator0.1-cil-dev"
+"deps" -> { "libayatana-appindicator0.1-cil" }
+"mode" -> "apt"
+"version" -> "0.5.90-7ubuntu2"
+"url" -> "https://github.com/AyatanaIndicators/libayatana-appindicator"
+)

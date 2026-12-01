@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pyu2f"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-six" }
+"mode" -> "pacman"
+"version" -> "0.1.5-7"
+"url" -> "https://github.com/google/pyu2f/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqscintilla2-qt5-l10n"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.11.6+dfsg-4"
+"url" -> "http://www.riverbankcomputing.co.uk/software/qscintilla"
+)

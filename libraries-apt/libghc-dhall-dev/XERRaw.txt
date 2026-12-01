@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-dhall-dev"
+"deps" -> { "libc6"; "libgmp10"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "1.32.0-1build1.1"
+)

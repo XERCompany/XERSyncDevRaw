@@ -1,0 +1,7 @@
+(
+"target" -> "libkpimsmtp-dev"
+"deps" -> { "libkf5coreaddons-dev"; "libkf5mime-dev"; "libkpimsmtp5abi1" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/ksmtp"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdsdp-dev"
+"deps" -> { "libdsdp-5.8gf" }
+"mode" -> "apt"
+"version" -> "5.8-9.4build1"
+"url" -> "http://www-unix.mcs.anl.gov/DSDP/"
+)

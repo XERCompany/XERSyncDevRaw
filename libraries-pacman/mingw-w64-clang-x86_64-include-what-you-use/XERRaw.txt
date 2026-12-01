@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-include-what-you-use"
+"deps" -> { "mingw-w64-clang-x86_64-clang-libs"; "mingw-w64-clang-x86_64-llvm-libs"; "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.27-1"
+"url" -> "https://include-what-you-use.org"
+)

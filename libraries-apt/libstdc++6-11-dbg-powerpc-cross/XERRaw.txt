@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++6-11-dbg-powerpc-cross"
+"deps" -> { "libstdc++6-powerpc-cross"; "libc6-powerpc-cross"; "libgcc-s1-powerpc-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-17ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

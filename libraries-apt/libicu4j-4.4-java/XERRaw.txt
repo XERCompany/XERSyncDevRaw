@@ -1,0 +1,7 @@
+(
+"target" -> "libicu4j-4.4-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.4.2.2-4"
+"url" -> "http://www.icu-project.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-lifted-base-prof"
+"deps" -> { "libghc-lifted-base-dev" }
+"mode" -> "apt"
+"version" -> "0.2.3.12-3build2"
+"url" -> "https://github.com/basvandijk/lifted-base"
+)

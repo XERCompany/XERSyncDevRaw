@@ -1,0 +1,7 @@
+(
+"target" -> "libgfal-transfer2"
+"deps" -> { "libgfal2-2"; "libc6"; "libgcc-s1"; "libglib2.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.20.3-1"
+"url" -> "https://dmc-docs.web.cern.ch/dmc-docs/gfal2/gfal2.html"
+)

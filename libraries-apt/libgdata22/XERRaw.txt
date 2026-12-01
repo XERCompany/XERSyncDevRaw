@@ -1,0 +1,7 @@
+(
+"target" -> "libgdata22"
+"deps" -> { "libc6"; "libgcr-base-3-1"; "libglib2.0-0"; "libgoa-1.0-0b"; "libjson-glib-1.0-0"; "libsoup2.4-1"; "libxml2"; "libgdata-common" }
+"mode" -> "apt"
+"version" -> "0.18.1-2build1"
+"url" -> "https://wiki.gnome.org/Projects/libgdata"
+)

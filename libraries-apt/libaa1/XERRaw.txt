@@ -1,0 +1,7 @@
+(
+"target" -> "libaa1"
+"deps" -> { "libc6"; "libgpm2"; "libncurses6"; "libslang2"; "libtinfo6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "1.4p5-50build1"
+"url" -> "http://aa-project.sourceforge.net/aalib/"
+)

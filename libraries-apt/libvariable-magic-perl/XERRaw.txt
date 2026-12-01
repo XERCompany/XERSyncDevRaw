@@ -1,0 +1,7 @@
+(
+"target" -> "libvariable-magic-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.62-1build5"
+"url" -> "https://metacpan.org/release/Variable-Magic"
+)

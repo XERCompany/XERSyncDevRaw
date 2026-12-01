@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-send2trash"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-pywin32" }
+"mode" -> "pacman"
+"version" -> "2.2.0-1"
+"url" -> "https://github.com/hsoft/send2trash"
+)

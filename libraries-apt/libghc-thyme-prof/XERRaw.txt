@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-thyme-prof"
+"deps" -> { "libghc-thyme-dev" }
+"mode" -> "apt"
+"version" -> "0.3.5.5-5build4"
+"url" -> "https://github.com/liyang/thyme"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-kiss_fft"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "131.2.0-1"
+"url" -> "https://github.com/mborgerding/kissfft"
+)

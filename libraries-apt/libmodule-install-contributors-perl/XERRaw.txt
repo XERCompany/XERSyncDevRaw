@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-install-contributors-perl"
+"deps" -> { "libmodule-install-perl" }
+"mode" -> "apt"
+"version" -> "0.001-1.1"
+"url" -> "https://metacpan.org/release/Module-Install-Contributors"
+)

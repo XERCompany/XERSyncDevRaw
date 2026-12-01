@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-gordon"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0~git20101011-3"
+"url" -> "http://wiki.github.com/tobeytailor/gordon"
+)

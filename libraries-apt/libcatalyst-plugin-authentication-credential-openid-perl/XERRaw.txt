@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-authentication-credential-openid-perl"
+"deps" -> { "liblwpx-paranoidagent-perl"; "libnet-openid-consumer-perl"; "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "0.03+rp-3.1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Authentication-Credential-OpenID"
+)

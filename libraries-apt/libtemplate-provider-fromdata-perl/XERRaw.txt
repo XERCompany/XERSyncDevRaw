@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-provider-fromdata-perl"
+"deps" -> { "libclass-accessor-perl"; "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "0.13-2"
+"url" -> "https://metacpan.org/release/Template-Provider-FromDATA"
+)

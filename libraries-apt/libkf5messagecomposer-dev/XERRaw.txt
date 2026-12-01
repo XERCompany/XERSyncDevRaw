@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5messagecomposer-dev"
+"deps" -> { "libkf5akonadi-dev"; "libkf5akonadimime-dev"; "libkf5identitymanagement-dev"; "libkf5libkdepim-dev"; "libkf5libkleo-dev"; "libkf5messagecomposer5abi2"; "libkf5mime-dev"; "libkf5pimcommon-dev" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

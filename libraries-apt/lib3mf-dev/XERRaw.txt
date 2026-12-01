@@ -1,0 +1,7 @@
+(
+"target" -> "lib3mf-dev"
+"deps" -> { "lib3mf1" }
+"mode" -> "apt"
+"version" -> "1.8.1+ds-4"
+"url" -> "https://github.com/3MFConsortium/lib3mf"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgkeyfile1.0-cil"
+"deps" -> { "libglib2.0-0"; "libglib2.0-cil"; "libmono-corlib4.5-cil" }
+"mode" -> "apt"
+"version" -> "0.1-5.1"
+"url" -> "https://www.launchpad.net/gkeyfile-sharp"
+)

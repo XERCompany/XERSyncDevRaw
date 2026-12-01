@@ -1,0 +1,7 @@
+(
+"target" -> "libprocyon-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.36-1"
+"url" -> "https://bitbucket.org/mstrobel/procyon"
+)

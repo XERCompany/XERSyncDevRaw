@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-parser-combinators-prof"
+"deps" -> { "libghc-parser-combinators-dev" }
+"mode" -> "apt"
+"version" -> "1.2.1-1build2"
+"url" -> "https://github.com/mrkkrp/parser-combinators"
+)

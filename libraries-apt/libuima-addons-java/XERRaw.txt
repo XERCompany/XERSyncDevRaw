@@ -1,0 +1,7 @@
+(
+"target" -> "libuima-addons-java"
+"deps" -> { "libbsh-java"; "libcommons-digester-java"; "libcommons-lang-java"; "libcommons-logging-java"; "libguava-java"; "liblog4j1.2-java"; "librhino-java"; "libservlet3.1-java"; "libslf4j-java"; "libuima-core-java"; "libxmlbeans-java" }
+"mode" -> "apt"
+"version" -> "2.3.1-8"
+"url" -> "http://uima.apache.org/sandbox.html"
+)

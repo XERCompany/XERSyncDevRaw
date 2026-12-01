@@ -1,0 +1,7 @@
+(
+"target" -> "libassa-3.5-5-dev"
+"deps" -> { "libtirpc-dev"; "libassa-3.5-5v5"; "libc6"; "libgcc-s1"; "libstdc++6"; "libtirpc3" }
+"mode" -> "apt"
+"version" -> "3.5.1-8"
+"url" -> "http://libassa.sourceforge.net/"
+)

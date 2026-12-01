@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5akonadicore-bin"
+"deps" -> { "libkf5akonadi-data" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu3"
+"url" -> "http://pim.kde.org/akonadi"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqalculate22"
+"deps" -> { "libqalculate-data"; "libc6"; "libcurl3-gnutls"; "libgcc-s1"; "libgmp10"; "libicu70"; "libmpfr6"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "3.22.0-3build1"
+"url" -> "https://qalculate.github.io/"
+)

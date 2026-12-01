@@ -1,0 +1,7 @@
+(
+"target" -> "liblasso3"
+"deps" -> { "libc6"; "libglib2.0-0"; "libssl3"; "libxml2"; "libxmlsec1"; "libxmlsec1-openssl"; "libxslt1.1" }
+"mode" -> "apt"
+"version" -> "2.7.0-2ubuntu0.1"
+"url" -> "http://lasso.entrouvert.org"
+)

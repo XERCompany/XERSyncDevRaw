@@ -1,0 +1,7 @@
+(
+"target" -> "libotcl1"
+"deps" -> { "libc6"; "libtcl8.6" }
+"mode" -> "apt"
+"version" -> "1.14+dfsg-4.1"
+"url" -> "http://otcl-tclcl.sourceforge.net/otcl/"
+)

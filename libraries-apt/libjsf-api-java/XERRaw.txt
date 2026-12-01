@@ -1,0 +1,7 @@
+(
+"target" -> "libjsf-api-java"
+"deps" -> { "libservlet3.1-java" }
+"mode" -> "apt"
+"version" -> "2.2.8-6"
+"url" -> "https://javaee.github.io/javaserverfaces-spec/"
+)

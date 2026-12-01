@@ -1,0 +1,7 @@
+(
+"target" -> "libtoml11-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.7.0-2"
+"url" -> "https://github.com/ToruNiina/toml11"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libproc-fork-perl"
+"deps" -> { "libexporter-tidy-perl" }
+"mode" -> "apt"
+"version" -> "0.806-1.1"
+"url" -> "https://metacpan.org/release/Proc-Fork"
+)

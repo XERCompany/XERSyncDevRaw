@@ -1,0 +1,7 @@
+(
+"target" -> "libflann-dev"
+"deps" -> { "libflann1.9"; "libboost-dev"; "libhdf5-mpi-dev"; "liblz4-dev" }
+"mode" -> "apt"
+"version" -> "1.9.1+dfsg-11"
+"url" -> "http://www.cs.ubc.ca/research/flann/"
+)

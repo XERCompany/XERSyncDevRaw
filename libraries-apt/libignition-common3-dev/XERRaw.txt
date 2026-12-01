@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-common3-dev"
+"deps" -> { "libignition-common3-core-dev"; "libignition-common3-av-dev"; "libignition-common3-graphics-dev"; "libignition-common3-profiler3"; "libignition-common3-events3" }
+"mode" -> "apt"
+"version" -> "3.14.0+dfsg-5"
+"url" -> "https://ignitionrobotics.org/libs/common"
+)

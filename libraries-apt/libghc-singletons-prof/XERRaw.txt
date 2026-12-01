@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-singletons-prof"
+"deps" -> { "libghc-singletons-dev" }
+"mode" -> "apt"
+"version" -> "2.6-1build3"
+"url" -> "https://www.github.com/goldfirere/singletons"
+)

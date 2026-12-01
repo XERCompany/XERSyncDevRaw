@@ -1,0 +1,7 @@
+(
+"target" -> "libneon27-gnutls-dev"
+"deps" -> { "libneon27-gnutls"; "libgnutls28-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "0.32.2-1"
+"url" -> "https://notroj.github.io/neon/"
+)

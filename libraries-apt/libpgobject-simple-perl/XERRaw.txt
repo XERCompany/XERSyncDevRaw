@@ -1,0 +1,7 @@
+(
+"target" -> "libpgobject-simple-perl"
+"deps" -> { "libpgobject-perl" }
+"mode" -> "apt"
+"version" -> "3.000002-1.1"
+"url" -> "https://metacpan.org/release/PGObject-Simple"
+)

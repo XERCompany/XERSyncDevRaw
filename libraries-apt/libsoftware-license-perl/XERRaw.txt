@@ -1,0 +1,7 @@
+(
+"target" -> "libsoftware-license-perl"
+"deps" -> { "libdata-section-perl"; "libtext-template-perl" }
+"mode" -> "apt"
+"version" -> "0.104001-1"
+"url" -> "https://metacpan.org/release/Software-License"
+)

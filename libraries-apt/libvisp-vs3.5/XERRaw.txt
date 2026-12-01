@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-vs3.5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libvisp-core3.5"; "libvisp-visual-features3.5"; "libvisp-robot3.5" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

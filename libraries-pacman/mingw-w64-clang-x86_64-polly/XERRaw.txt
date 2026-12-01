@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-polly"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "23.1.6-1"
+"url" -> "https://polly.llvm.org/"
+)

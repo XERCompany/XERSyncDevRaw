@@ -1,0 +1,7 @@
+(
+"target" -> "libuwac0-0"
+"deps" -> { "libc6"; "libfreerdp2-2"; "libwayland-client0"; "libwayland-cursor0"; "libxkbcommon0" }
+"mode" -> "apt"
+"version" -> "2.6.1+dfsg1-3ubuntu2.11"
+"url" -> "https://www.freerdp.com/"
+)

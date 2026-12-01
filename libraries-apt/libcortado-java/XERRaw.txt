@@ -1,0 +1,7 @@
+(
+"target" -> "libcortado-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.0-5"
+"url" -> "http://theora.org/cortado/"
+)

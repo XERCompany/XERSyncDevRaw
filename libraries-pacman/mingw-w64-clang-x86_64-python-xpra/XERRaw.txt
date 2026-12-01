@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-xpra"
+"deps" -> { "mingw-w64-clang-x86_64-brotli"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libvpx"; "mingw-w64-clang-x86_64-libwebp"; "mingw-w64-clang-x86_64-libx264"; "mingw-w64-clang-x86_64-libyuv"; "mingw-w64-clang-x86_64-lz4"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-comtypes"; "mingw-w64-clang-x86_64-python-gobject"; "mingw-w64-clang-x86_64-python-pillow"; "mingw-w64-clang-x86_64-python-pyopengl"; "mingw-w64-clang-x86_64-python-pyvda"; "mingw-w64-clang-x86_64-python-setproctitle"; "mingw-w64-clang-x86_64-xxhash"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "7.0-1"
+"url" -> "https://github.com/Xpra-org/xpra"
+)

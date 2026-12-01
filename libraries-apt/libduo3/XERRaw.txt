@@ -1,0 +1,7 @@
+(
+"target" -> "libduo3"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1.11.3-1build1"
+"url" -> "https://github.com/duosecurity/duo_unix"
+)

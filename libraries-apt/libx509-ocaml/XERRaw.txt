@@ -1,0 +1,7 @@
+(
+"target" -> "libx509-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.16.0-1build1"
+"url" -> "https://github.com/mirleft/ocaml-x509"
+)

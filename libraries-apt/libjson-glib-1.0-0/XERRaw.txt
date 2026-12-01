@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-glib-1.0-0"
+"deps" -> { "libjson-glib-1.0-common"; "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "1.6.6-1build1"
+"url" -> "https://wiki.gnome.org/Projects/JsonGlib"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libparanoid-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.09-1"
+"url" -> "https://metacpan.org/release/Paranoid"
+)

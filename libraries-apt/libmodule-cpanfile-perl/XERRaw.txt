@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-cpanfile-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1004-1"
+"url" -> "https://metacpan.org/release/Module-CPANfile"
+)

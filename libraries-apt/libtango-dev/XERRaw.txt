@@ -1,0 +1,7 @@
+(
+"target" -> "libtango-dev"
+"deps" -> { "libcos4-dev"; "liblog4tango-dev"; "libtango9" }
+"mode" -> "apt"
+"version" -> "9.2.5a+dfsg1-2ubuntu1"
+"url" -> "http://www.tango-controls.org"
+)

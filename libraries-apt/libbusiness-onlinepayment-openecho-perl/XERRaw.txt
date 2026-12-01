@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-onlinepayment-openecho-perl"
+"deps" -> { "libbusiness-onlinepayment-perl"; "libcrypt-ssleay-perl" }
+"mode" -> "apt"
+"version" -> "0.03-4"
+"url" -> "https://metacpan.org/release/Business-OnlinePayment-OpenECHO"
+)

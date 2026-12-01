@@ -1,0 +1,7 @@
+(
+"target" -> "libpoppler-cil"
+"deps" -> { "libglib2.0-cil"; "libmono-cairo4.0-cil"; "libmono-corlib4.5-cil"; "libpoppler-glib8" }
+"mode" -> "apt"
+"version" -> "0.0.3-4.1"
+"url" -> "http://www.github.com/jacintos/poppler-sharp"
+)

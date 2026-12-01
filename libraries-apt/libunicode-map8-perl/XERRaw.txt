@@ -1,0 +1,7 @@
+(
+"target" -> "libunicode-map8-perl"
+"deps" -> { "libc6"; "libunicode-string-perl" }
+"mode" -> "apt"
+"version" -> "0.13+dfsg-4build8"
+"url" -> "https://metacpan.org/release/Unicode-Map8"
+)

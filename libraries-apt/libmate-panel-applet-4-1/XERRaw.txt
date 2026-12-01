@@ -1,0 +1,7 @@
+(
+"target" -> "libmate-panel-applet-4-1"
+"deps" -> { "libc6"; "libcairo-gobject2"; "libcairo2"; "libglib2.0-0"; "libgtk-3-0"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "http://www.mate-desktop.org/"
+)

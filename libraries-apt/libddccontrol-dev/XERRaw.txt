@@ -1,0 +1,7 @@
+(
+"target" -> "libddccontrol-dev"
+"deps" -> { "libddccontrol0" }
+"mode" -> "apt"
+"version" -> "0.6.0-8"
+"url" -> "https://github.com/ddccontrol/ddccontrol"
+)

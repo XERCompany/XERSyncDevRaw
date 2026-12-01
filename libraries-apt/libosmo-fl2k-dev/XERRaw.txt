@@ -1,0 +1,7 @@
+(
+"target" -> "libosmo-fl2k-dev"
+"deps" -> { "libosmo-fl2k0" }
+"mode" -> "apt"
+"version" -> "0.1.1-1"
+"url" -> "https://projects.osmocom.org/projects/osmo-fl2k"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libspeechd-dev"
+"deps" -> { "libspeechd2"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.11.1-1ubuntu3"
+"url" -> "http://devel.freebsoft.org/speechd"
+)

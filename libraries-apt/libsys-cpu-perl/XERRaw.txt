@@ -1,0 +1,7 @@
+(
+"target" -> "libsys-cpu-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.61-2build6"
+"url" -> "https://metacpan.org/release/Sys-CPU"
+)

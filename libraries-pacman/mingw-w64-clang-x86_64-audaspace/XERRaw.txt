@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-audaspace"
+"deps" -> { "mingw-w64-clang-x86_64-ffmpeg"; "mingw-w64-clang-x86_64-fftw"; "mingw-w64-clang-x86_64-libsndfile"; "mingw-w64-clang-x86_64-openal"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-sdl3" }
+"mode" -> "pacman"
+"version" -> "1.10.0-2"
+"url" -> "https://audaspace.github.io/"
+)

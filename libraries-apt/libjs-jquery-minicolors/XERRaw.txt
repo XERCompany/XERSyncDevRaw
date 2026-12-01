@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-minicolors"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "2.3.5+dfsg-2"
+"url" -> "https://github.com/jquery-minicolors"
+)

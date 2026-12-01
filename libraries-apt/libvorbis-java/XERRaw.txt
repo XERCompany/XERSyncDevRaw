@@ -1,0 +1,7 @@
+(
+"target" -> "libvorbis-java"
+"deps" -> { "libtika-java" }
+"mode" -> "apt"
+"version" -> "0.8-3"
+"url" -> "https://github.com/Gagravarr/VorbisJava"
+)

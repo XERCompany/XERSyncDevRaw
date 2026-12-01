@@ -1,0 +1,7 @@
+(
+"target" -> "libjericho-html-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.2-2"
+"url" -> "http://jerichohtml.sourceforge.net"
+)

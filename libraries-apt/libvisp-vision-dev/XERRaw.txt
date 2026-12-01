@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-vision-dev"
+"deps" -> { "libvisp-io-dev"; "libvisp-visual-features-dev"; "libvisp-vision3.5"; "libopencv-dev" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

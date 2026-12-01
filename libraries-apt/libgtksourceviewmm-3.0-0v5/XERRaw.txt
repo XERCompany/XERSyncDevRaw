@@ -1,0 +1,7 @@
+(
+"target" -> "libgtksourceviewmm-3.0-0v5"
+"deps" -> { "libatkmm-1.6-1v5"; "libc6"; "libcairomm-1.0-1v5"; "libgcc-s1"; "libglib2.0-0"; "libglibmm-2.4-1v5"; "libgtk-3-0"; "libgtkmm-3.0-1v5"; "libgtksourceview-3.0-1"; "libpangomm-1.4-1v5"; "libsigc++-2.0-0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.18.0-4build1"
+"url" -> "http://www.gtkmm.org/"
+)

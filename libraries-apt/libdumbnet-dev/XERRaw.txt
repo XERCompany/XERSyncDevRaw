@@ -1,0 +1,7 @@
+(
+"target" -> "libdumbnet-dev"
+"deps" -> { "libdumbnet1"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.12-10"
+"url" -> "http://code.google.com/p/libdnet/"
+)

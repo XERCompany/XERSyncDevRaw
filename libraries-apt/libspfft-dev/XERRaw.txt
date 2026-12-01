@@ -1,0 +1,7 @@
+(
+"target" -> "libspfft-dev"
+"deps" -> { "libspfft1" }
+"mode" -> "apt"
+"version" -> "1.0.6-1"
+"url" -> "https://github.com/eth-cscs/SpFFT"
+)

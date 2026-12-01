@@ -1,0 +1,7 @@
+(
+"target" -> "libsub-name-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.26-1build3"
+"url" -> "https://metacpan.org/release/Sub-Name"
+)

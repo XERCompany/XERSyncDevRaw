@@ -1,0 +1,7 @@
+(
+"target" -> "libqcsxcad0"
+"deps" -> { "libc6"; "libcsxcad0"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libqt5xml5"; "libstdc++6"; "libtinyxml2.6.2v5"; "libvtk7.1p"; "libvtk7.1p-qt" }
+"mode" -> "apt"
+"version" -> "0.0.35+git20190103.6a75e98+dfsg.1-3.1build1"
+"url" -> "http://openems.de"
+)

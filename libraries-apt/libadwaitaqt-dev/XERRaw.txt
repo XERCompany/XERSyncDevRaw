@@ -1,0 +1,7 @@
+(
+"target" -> "libadwaitaqt-dev"
+"deps" -> { "libadwaitaqt1" }
+"mode" -> "apt"
+"version" -> "1.4.1-1"
+"url" -> "https://github.com/FedoraQt/adwaita-qt"
+)

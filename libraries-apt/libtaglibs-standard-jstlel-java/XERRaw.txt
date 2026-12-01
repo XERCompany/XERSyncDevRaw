@@ -1,0 +1,7 @@
+(
+"target" -> "libtaglibs-standard-jstlel-java"
+"deps" -> { "libtaglibs-standard-impl-java"; "libtaglibs-standard-spec-java" }
+"mode" -> "apt"
+"version" -> "1.2.5-2.1"
+"url" -> "http://tomcat.apache.org/taglibs/standard/"
+)

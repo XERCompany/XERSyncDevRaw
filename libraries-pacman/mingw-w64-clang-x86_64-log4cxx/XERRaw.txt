@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-log4cxx"
+"deps" -> { "mingw-w64-clang-x86_64-apr"; "mingw-w64-clang-x86_64-apr-util"; "mingw-w64-clang-x86_64-fmt" }
+"mode" -> "pacman"
+"version" -> "1.8.0-1"
+"url" -> "https://logging.apache.org/log4cxx"
+)

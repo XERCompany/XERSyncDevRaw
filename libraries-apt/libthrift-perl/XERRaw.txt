@@ -1,0 +1,7 @@
+(
+"target" -> "libthrift-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.16.0-2"
+"url" -> "https://thrift.apache.org/"
+)

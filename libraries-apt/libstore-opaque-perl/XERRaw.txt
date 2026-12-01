@@ -1,0 +1,7 @@
+(
+"target" -> "libstore-opaque-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.03-1build9"
+"url" -> "https://metacpan.org/release/Store-Opaque/"
+)

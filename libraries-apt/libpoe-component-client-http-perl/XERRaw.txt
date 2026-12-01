@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-client-http-perl"
+"deps" -> { "libnet-ssleay-perl"; "libpoe-component-client-keepalive-perl"; "libpoe-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.949-2"
+"url" -> "https://metacpan.org/release/POE-Component-Client-HTTP"
+)

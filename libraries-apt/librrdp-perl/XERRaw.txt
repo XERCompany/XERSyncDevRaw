@@ -1,0 +1,7 @@
+(
+"target" -> "librrdp-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.7.2-3ubuntu6"
+"url" -> "https://oss.oetiker.ch/rrdtool/"
+)

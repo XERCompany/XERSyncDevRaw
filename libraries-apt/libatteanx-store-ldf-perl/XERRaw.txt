@@ -1,0 +1,7 @@
+(
+"target" -> "libatteanx-store-ldf-perl"
+"deps" -> { "libmoox-log-any-perl"; "librdf-ldf-perl"; "libtypes-uri-perl"; "libattean-perl"; "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.04-1.1"
+"url" -> "https://metacpan.org/release/AtteanX-Store-LDF"
+)

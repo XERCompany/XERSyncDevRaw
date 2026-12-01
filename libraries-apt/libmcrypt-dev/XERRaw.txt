@@ -1,0 +1,7 @@
+(
+"target" -> "libmcrypt-dev"
+"deps" -> { "libmcrypt4" }
+"mode" -> "apt"
+"version" -> "2.5.8-7"
+"url" -> "http://mcrypt.sourceforge.net/"
+)

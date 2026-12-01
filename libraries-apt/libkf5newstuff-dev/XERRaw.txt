@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5newstuff-dev"
+"deps" -> { "libkf5archive-dev"; "libkf5attica-dev"; "libkf5kio-dev"; "libkf5newstuff5"; "libkf5newstuffcore5"; "libkf5newstuffwidgets5"; "libkf5xmlgui-dev" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/knewstuff"
+)

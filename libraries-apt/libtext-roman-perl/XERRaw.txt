@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-roman-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.5-2.1"
+"url" -> "https://metacpan.org/release/Text-Roman"
+)

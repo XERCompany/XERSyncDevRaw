@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-time-manager-prof"
+"deps" -> { "libghc-time-manager-dev" }
+"mode" -> "apt"
+"version" -> "0.0.0-3build2"
+"url" -> "https://github.com/yesodweb/wai"
+)

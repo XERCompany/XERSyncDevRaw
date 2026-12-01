@@ -1,0 +1,7 @@
+(
+"target" -> "libthread-conveyor-monitored-perl"
+"deps" -> { "libload-perl"; "libthread-conveyor-perl" }
+"mode" -> "apt"
+"version" -> "0.15-1"
+"url" -> "https://metacpan.org/release/Thread-Conveyor-Monitored"
+)

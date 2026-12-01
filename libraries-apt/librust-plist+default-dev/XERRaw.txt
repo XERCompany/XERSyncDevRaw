@@ -1,0 +1,6 @@
+(
+"target" -> "librust-plist+default-dev"
+"deps" -> { "librust-plist-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0-2"
+)

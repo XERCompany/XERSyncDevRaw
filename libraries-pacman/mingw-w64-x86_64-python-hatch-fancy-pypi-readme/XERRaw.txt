@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-hatch-fancy-pypi-readme"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-hatchling" }
+"mode" -> "pacman"
+"version" -> "25.1.0-5"
+"url" -> "https://github.com/hynek/hatch-fancy-pypi-readme"
+)

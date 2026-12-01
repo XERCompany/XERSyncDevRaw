@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-categories-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.0.7-9build2"
+"url" -> "http://github.com/ekmett/categories"
+)

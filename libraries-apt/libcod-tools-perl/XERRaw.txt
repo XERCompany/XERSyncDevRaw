@@ -1,0 +1,7 @@
+(
+"target" -> "libcod-tools-perl"
+"deps" -> { "libclone-perl"; "libdata-compare-perl"; "libdate-calc-perl"; "libdatetime-format-rfc3339-perl"; "libdbi-perl"; "libdigest-sha-perl"; "libhtml-parser-perl"; "libjson-perl"; "liblist-moreutils-perl"; "libparse-yapp-perl"; "libtext-unidecode-perl"; "libc6"; "libsymspg1" }
+"mode" -> "apt"
+"version" -> "3.4.0+dfsg-1build2"
+"url" -> "http://wiki.crystallography.net/cod-tools"
+)

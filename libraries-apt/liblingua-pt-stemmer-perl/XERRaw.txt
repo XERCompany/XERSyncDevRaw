@@ -1,0 +1,7 @@
+(
+"target" -> "liblingua-pt-stemmer-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.02-1"
+"url" -> "http://metacpan.org/release/Lingua-PT-Stemmer/"
+)

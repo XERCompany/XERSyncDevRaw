@@ -1,0 +1,6 @@
+(
+"target" -> "libnvidia-nscq-460"
+"deps" -> { "libnvidia-nscq-510" }
+"mode" -> "apt"
+"version" -> "510.85.02-0ubuntu0.22.04.1"
+)

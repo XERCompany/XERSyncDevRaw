@@ -1,0 +1,7 @@
+(
+"target" -> "libdirgra-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3-1.1"
+"url" -> "https://github.com/jruby/dirgra"
+)

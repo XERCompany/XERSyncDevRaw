@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-openssl-streams-prof"
+"deps" -> { "libghc-openssl-streams-dev" }
+"mode" -> "apt"
+"version" -> "1.2.2.0-3build4"
+"url" -> "https://hackage.haskell.org/package/openssl-streams"
+)

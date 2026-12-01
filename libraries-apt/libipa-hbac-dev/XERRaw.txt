@@ -1,0 +1,7 @@
+(
+"target" -> "libipa-hbac-dev"
+"deps" -> { "libipa-hbac0" }
+"mode" -> "apt"
+"version" -> "2.6.3-1ubuntu3.9"
+"url" -> "https://github.com/SSSD/sssd"
+)

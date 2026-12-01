@@ -1,0 +1,7 @@
+(
+"target" -> "libmaxminddb0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.5.2-1build2"
+"url" -> "https://maxmind.github.io/libmaxminddb/"
+)

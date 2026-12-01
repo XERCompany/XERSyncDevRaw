@@ -1,0 +1,7 @@
+(
+"target" -> "libopendbx1-dev"
+"deps" -> { "libopendbx1" }
+"mode" -> "apt"
+"version" -> "1.4.6-16"
+"url" -> "http://www.linuxnetworks.de/doc/index.php/OpenDBX"
+)

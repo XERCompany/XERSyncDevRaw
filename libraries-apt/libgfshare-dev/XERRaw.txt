@@ -1,0 +1,7 @@
+(
+"target" -> "libgfshare-dev"
+"deps" -> { "libgfshare2" }
+"mode" -> "apt"
+"version" -> "2.0.0-5"
+"url" -> "https://git.gitano.org.uk/libgfshare.git/"
+)

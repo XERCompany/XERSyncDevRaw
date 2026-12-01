@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-web-routes-happstack-prof"
+"deps" -> { "libghc-web-routes-happstack-dev" }
+"mode" -> "apt"
+"version" -> "0.23.12-1build3"
+"url" -> "http://hackage.haskell.org/package/web-routes-happstack"
+)

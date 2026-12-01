@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-blinker"
+"deps" -> { "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "1.9.0-3"
+"url" -> "https://blinker.readthedocs.io/"
+)

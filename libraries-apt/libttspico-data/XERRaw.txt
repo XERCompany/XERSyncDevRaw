@@ -1,0 +1,7 @@
+(
+"target" -> "libttspico-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0+git20130326-12"
+"url" -> "http://www.android.com/"
+)

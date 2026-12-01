@@ -1,0 +1,7 @@
+(
+"target" -> "libvma9"
+"deps" -> { "libc6"; "libgcc-s1"; "libibverbs1"; "libnl-3-200"; "libnl-route-3-200"; "librdmacm1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "9.2.2-1"
+"url" -> "https://github.com/Mellanox/libvma"
+)

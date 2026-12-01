@@ -1,0 +1,7 @@
+(
+"target" -> "libudev0"
+"deps" -> { "libc6"; "libudev1" }
+"mode" -> "apt"
+"version" -> "200-1"
+"url" -> "https://github.com/archlinux/libudev0-shim"
+)

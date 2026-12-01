@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5pas-dev"
+"deps" -> { "libqt5pas1" }
+"mode" -> "apt"
+"version" -> "2.6+2.0.8+dfsg-2"
+"url" -> "http://users.telenet.be/Jan.Van.hijfte/qtforfpc/fpcqt4.html"
+)

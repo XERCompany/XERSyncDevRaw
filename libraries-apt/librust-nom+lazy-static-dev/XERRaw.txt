@@ -1,0 +1,6 @@
+(
+"target" -> "librust-nom+lazy-static-dev"
+"deps" -> { "librust-nom-dev" }
+"mode" -> "apt"
+"version" -> "5.0.1-4"
+)

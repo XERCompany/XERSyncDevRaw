@@ -1,0 +1,7 @@
+(
+"target" -> "libopenms2.6.0"
+"deps" -> { "libboost-math1.74.0"; "libbz2-1.0"; "libc6"; "libgcc-s1"; "libgomp1"; "libhdf5-103-1"; "libhdf5-cpp-103-1"; "libqt5core5a"; "libqt5gui5"; "libqt5network5"; "libqt5svg5"; "libqt5widgets5"; "libsqlite3-0"; "libstdc++6"; "libsvm3"; "libwildmagic5"; "libxerces-c3.2" }
+"mode" -> "apt"
+"version" -> "2.6.0+cleaned1-3build1"
+"url" -> "http://www.openms.de"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-html-content-perl"
+"deps" -> { "libhtml-parser-perl"; "libtest-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.09-2"
+"url" -> "https://metacpan.org/release/Test-HTML-Content/"
+)

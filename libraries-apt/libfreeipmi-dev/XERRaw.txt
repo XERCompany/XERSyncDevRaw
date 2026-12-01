@@ -1,0 +1,7 @@
+(
+"target" -> "libfreeipmi-dev"
+"deps" -> { "libfreeipmi17" }
+"mode" -> "apt"
+"version" -> "1.6.9-2ubuntu0.22.04.4"
+"url" -> "https://www.gnu.org/software/freeipmi/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsundials-dev"
+"deps" -> { "libsundials-arkode3"; "libsundials-cvode4"; "libsundials-cvodes4"; "libsundials-ida4"; "libsundials-idas3"; "libsundials-kinsol4"; "libsundials-nvecserial4"; "libsundials-nvecparallel-mpi4"; "libsundials-nvecparallel-pthread4"; "libsundials-nvecparallel-openmp4"; "libsundials-nvecparallel-hypre4"; "libsundials-nvecparallel-petsc4"; "libsundials-sunlinsol2"; "libsundials-sunmatrix2"; "libhypre-dev" }
+"mode" -> "apt"
+"version" -> "5.8.0+dfsg-1build1"
+"url" -> "https://www.llnl.gov/CASC/sundials/"
+)

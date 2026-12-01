@@ -1,0 +1,7 @@
+(
+"target" -> "libpcscada0.7.6"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnat-10"; "libpcsclite1" }
+"mode" -> "apt"
+"version" -> "0.7.6-2"
+"url" -> "https://www.codelabs.ch/pcscada/"
+)

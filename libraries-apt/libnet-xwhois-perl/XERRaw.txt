@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-xwhois-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.90-4.1"
+"url" -> "https://metacpan.org/release/Net-XWhois"
+)

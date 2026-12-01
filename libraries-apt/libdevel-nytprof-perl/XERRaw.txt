@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-nytprof-perl"
+"deps" -> { "libc6"; "libfile-which-perl"; "libjs-jquery"; "libjs-jquery-tablesorter"; "libjson-maybexs-perl" }
+"mode" -> "apt"
+"version" -> "6.11+dfsg-3"
+"url" -> "https://metacpan.org/release/Devel-NYTProf"
+)

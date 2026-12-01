@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-metaprovides-package-perl"
+"deps" -> { "libdata-dump-perl"; "libdist-zilla-perl"; "libdist-zilla-plugin-metaprovides-perl"; "libdist-zilla-role-modulemetadata-perl"; "libmoose-perl"; "libmoosex-lazyrequire-perl"; "libmoosex-types-perl"; "libnamespace-autoclean-perl"; "libppi-perl"; "libsafe-isa-perl" }
+"mode" -> "apt"
+"version" -> "2.004003-2"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-MetaProvides-Package"
+)

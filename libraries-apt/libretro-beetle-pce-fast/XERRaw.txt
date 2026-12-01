@@ -1,0 +1,7 @@
+(
+"target" -> "libretro-beetle-pce-fast"
+"deps" -> { "libc6"; "libgcc-s1"; "libsndfile1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.9.38.7+git20160609-2build1"
+"url" -> "https://github.com/libretro/beetle-pce-fast-libretro"
+)

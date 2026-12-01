@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-maybexs-perl"
+"deps" -> { "libcpanel-json-xs-perl"; "libjson-pp-perl" }
+"mode" -> "apt"
+"version" -> "1.004003-1"
+"url" -> "https://metacpan.org/release/JSON-MaybeXS"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5auth-dev"
+"deps" -> { "libkf5auth-dev-bin"; "libkf5auth5"; "libkf5coreaddons-dev" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kauth"
+)

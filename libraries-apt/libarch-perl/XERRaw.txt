@@ -1,0 +1,7 @@
+(
+"target" -> "libarch-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.2-2"
+"url" -> "https://metacpan.org/release/Arch"
+)

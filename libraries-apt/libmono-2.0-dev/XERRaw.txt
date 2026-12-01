@@ -1,0 +1,7 @@
+(
+"target" -> "libmono-2.0-dev"
+"deps" -> { "libmonosgen-2.0-dev" }
+"mode" -> "apt"
+"version" -> "6.8.0.105+dfsg-3.2"
+"url" -> "http://www.mono-project.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqb-tools"
+"deps" -> { "libc6"; "libqb100" }
+"mode" -> "apt"
+"version" -> "2.0.4-1build1"
+"url" -> "https://github.com/clusterlabs/libqb/wiki"
+)

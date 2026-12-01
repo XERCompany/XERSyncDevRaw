@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-supertux"
+"deps" -> { "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-fmt"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-glew"; "mingw-w64-clang-x86_64-libiconv"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libraqm"; "mingw-w64-clang-x86_64-libvorbis"; "mingw-w64-clang-x86_64-openal"; "mingw-w64-clang-x86_64-physfs"; "mingw-w64-clang-x86_64-sdl2-image"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "0.7.0.1-1"
+"url" -> "https://github.com/supertux/supertux"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdoxia-java"
+"deps" -> { "libcommons-collections3-java"; "libcommons-configuration-java"; "libcommons-lang-java"; "libfop-java"; "libhttpclient-java"; "libhttpcore-java"; "libitext1-java"; "liblog4j1.2-java"; "libmaven-parent-java"; "libpegdown-java"; "libplexus-component-annotations-java"; "libplexus-container-default-java"; "libplexus-utils2-java"; "libdoxia-core-java" }
+"mode" -> "apt"
+"version" -> "1.7-2"
+"url" -> "http://maven.apache.org/doxia/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libulfius2.7"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libgnutls30"; "libjansson4"; "libmicrohttpd12"; "liborcania2.2"; "libyder2.0" }
+"mode" -> "apt"
+"version" -> "2.7.7-1"
+"url" -> "https://github.com/babelouest/ulfius"
+)

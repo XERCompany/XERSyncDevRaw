@@ -1,0 +1,7 @@
+(
+"target" -> "librust-git-absorb-dev"
+"deps" -> { "librust-git2-dev" }
+"mode" -> "apt"
+"version" -> "0.6.6-2build2"
+"url" -> "https://github.com/tummychow/git-absorb"
+)

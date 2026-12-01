@@ -1,0 +1,7 @@
+(
+"target" -> "libstax-ex-java"
+"deps" -> { "libactivation-java"; "libjaxb-api-java" }
+"mode" -> "apt"
+"version" -> "1.7.8-3"
+"url" -> "https://javaee.github.io/metro-stax-ex/"
+)

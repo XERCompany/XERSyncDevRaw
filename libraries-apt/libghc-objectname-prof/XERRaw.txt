@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-objectname-prof"
+"deps" -> { "libghc-objectname-dev" }
+"mode" -> "apt"
+"version" -> "1.1.0.1-6build2"
+"url" -> "https://github.com/svenpanne/ObjectName"
+)

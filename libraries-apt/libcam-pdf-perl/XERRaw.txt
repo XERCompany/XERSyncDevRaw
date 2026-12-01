@@ -1,0 +1,7 @@
+(
+"target" -> "libcam-pdf-perl"
+"deps" -> { "libcrypt-rc4-perl"; "libtext-pdf-perl" }
+"mode" -> "apt"
+"version" -> "1.60-3"
+"url" -> "https://metacpan.org/release/CAM-PDF"
+)

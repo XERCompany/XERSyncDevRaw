@@ -1,0 +1,7 @@
+(
+"target" -> "libcohttp-lwt-unix-ocaml-dev"
+"deps" -> { "libc6"; "libev4"; "libssl3" }
+"mode" -> "apt"
+"version" -> "4.0.0-1build2"
+"url" -> "https://github.com/mirage/ocaml-cohttp"
+)

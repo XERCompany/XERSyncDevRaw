@@ -1,0 +1,7 @@
+(
+"target" -> "libyaramod0"
+"deps" -> { "libc6"; "libgcc-s1"; "libre2-9"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.6.0-1build3"
+"url" -> "https://github.com/avast/yaramod"
+)

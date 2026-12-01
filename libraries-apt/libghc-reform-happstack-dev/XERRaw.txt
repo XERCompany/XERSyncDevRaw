@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-reform-happstack-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.5.3-1build3"
+"url" -> "http://www.happstack.com/"
+)

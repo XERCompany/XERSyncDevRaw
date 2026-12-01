@@ -1,0 +1,7 @@
+(
+"target" -> "liblgooddatepicker-java"
+"deps" -> { "libbeansbinding-java" }
+"mode" -> "apt"
+"version" -> "8.3.0+ds-1.1"
+"url" -> "https://github.com/LGoodDatePicker/LGoodDatePicker"
+)

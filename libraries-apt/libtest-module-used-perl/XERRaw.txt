@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-module-used-perl"
+"deps" -> { "liblist-moreutils-perl"; "libmodule-used-perl"; "libppi-perl" }
+"mode" -> "apt"
+"version" -> "0.2.6-1.1"
+"url" -> "https://metacpan.org/release/Test-Module-Used"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdleyna-core-1.0-5"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgupnp-1.2-1" }
+"mode" -> "apt"
+"version" -> "0.6.0-5build1"
+"url" -> "https://01.org/dleyna/"
+)

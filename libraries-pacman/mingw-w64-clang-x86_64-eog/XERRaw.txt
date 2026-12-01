@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-eog"
+"deps" -> { "mingw-w64-clang-x86_64-adwaita-icon-theme"; "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gsettings-desktop-schemas"; "mingw-w64-clang-x86_64-gtk-update-icon-cache"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-libexif"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libpeas"; "mingw-w64-clang-x86_64-librsvg"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-libhandy"; "mingw-w64-clang-x86_64-shared-mime-info"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "50.3-1"
+"url" -> "https://wiki.gnome.org/Apps/EyeOfGnome"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-loglite-perl"
+"deps" -> { "libio-lockedfile-perl" }
+"mode" -> "apt"
+"version" -> "0.82-8.1"
+"url" -> "https://metacpan.org/release/Log-LogLite"
+)

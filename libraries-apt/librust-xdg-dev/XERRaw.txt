@@ -1,0 +1,7 @@
+(
+"target" -> "librust-xdg-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.2.0-3"
+"url" -> "https://github.com/whitequark/rust-xdg"
+)

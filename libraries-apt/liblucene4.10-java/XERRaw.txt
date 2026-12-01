@@ -1,0 +1,7 @@
+(
+"target" -> "liblucene4.10-java"
+"deps" -> { "libregexp-java" }
+"mode" -> "apt"
+"version" -> "4.10.4+dfsg-6"
+"url" -> "http://lucene.apache.org"
+)

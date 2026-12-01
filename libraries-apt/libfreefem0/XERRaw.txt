@@ -1,0 +1,7 @@
+(
+"target" -> "libfreefem0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "3.5.8-7build1"
+"url" -> "http://kfem.sourceforge.net"
+)

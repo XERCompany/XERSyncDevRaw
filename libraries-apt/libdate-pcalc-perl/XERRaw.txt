@@ -1,0 +1,7 @@
+(
+"target" -> "libdate-pcalc-perl"
+"deps" -> { "libc6"; "libbit-vector-perl"; "libcarp-clan-perl" }
+"mode" -> "apt"
+"version" -> "6.1-6build5"
+"url" -> "https://metacpan.org/release/Date-Pcalc"
+)

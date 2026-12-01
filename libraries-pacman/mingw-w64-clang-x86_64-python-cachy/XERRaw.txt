@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-cachy"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.3.0-5"
+"url" -> "https://github.com/sdispater/cachy"
+)

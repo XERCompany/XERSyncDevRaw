@@ -1,0 +1,7 @@
+(
+"target" -> "libboolean-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.46-1"
+"url" -> "https://metacpan.org/release/boolean"
+)

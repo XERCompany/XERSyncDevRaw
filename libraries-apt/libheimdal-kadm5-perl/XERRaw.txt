@@ -1,0 +1,7 @@
+(
+"target" -> "libheimdal-kadm5-perl"
+"deps" -> { "libc6"; "libkadm5clnt7-heimdal" }
+"mode" -> "apt"
+"version" -> "0.08-5build4"
+"url" -> "https://metacpan.org/release/Heimdal-Kadm5"
+)

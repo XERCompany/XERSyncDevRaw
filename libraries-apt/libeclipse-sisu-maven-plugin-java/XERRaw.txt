@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-sisu-maven-plugin-java"
+"deps" -> { "libmaven-common-artifact-filters-java"; "libmaven3-core-java"; "libplexus-utils2-java"; "libsisu-inject-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "0.3.4-2"
+"url" -> "https://www.eclipse.org/sisu/"
+)

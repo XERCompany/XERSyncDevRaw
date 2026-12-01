@@ -1,0 +1,7 @@
+(
+"target" -> "libtime-progress-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.12-1.1"
+"url" -> "https://metacpan.org/release/Time-Progress"
+)

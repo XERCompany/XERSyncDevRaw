@@ -1,0 +1,7 @@
+(
+"target" -> "libmlv3"
+"deps" -> { "libc6"; "libglib2.0-0"; "libsdl-gfx1.2-5"; "libsdl-image1.2"; "libsdl-mixer1.2"; "libsdl-ttf2.0-0"; "libsdl1.2debian"; "libxml2" }
+"mode" -> "apt"
+"version" -> "3.1.0-7"
+"url" -> "http://www-igm.univ-mlv.fr/~boussica/mlv/index.html"
+)

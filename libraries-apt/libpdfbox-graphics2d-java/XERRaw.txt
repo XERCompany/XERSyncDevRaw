@@ -1,0 +1,7 @@
+(
+"target" -> "libpdfbox-graphics2d-java"
+"deps" -> { "libpdfbox2-java" }
+"mode" -> "apt"
+"version" -> "0.34-2"
+"url" -> "https://github.com/rototor/pdfbox-graphics2d"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libarray-diff-perl"
+"deps" -> { "libalgorithm-diff-perl"; "libclass-accessor-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1"
+"url" -> "https://metacpan.org/release/Array-Diff"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-form-urlencoded-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.1-1"
+)

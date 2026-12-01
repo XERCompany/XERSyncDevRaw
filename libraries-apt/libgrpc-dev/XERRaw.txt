@@ -1,0 +1,7 @@
+(
+"target" -> "libgrpc-dev"
+"deps" -> { "libgrpc10" }
+"mode" -> "apt"
+"version" -> "1.30.2-3build6"
+"url" -> "https://www.grpc.io/"
+)

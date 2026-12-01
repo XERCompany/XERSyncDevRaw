@@ -1,0 +1,7 @@
+(
+"target" -> "libdune-grid-glue-dev"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libdune-common-dev"; "libdune-grid-dev" }
+"mode" -> "apt"
+"version" -> "2.8.0-2"
+"url" -> "https://www.dune-project.org/modules/dune-grid-glue/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxrootd-client-dev"
+"deps" -> { "libxrdcl3"; "libxrdffs3"; "libxrdposix3"; "libxrootd-dev" }
+"mode" -> "apt"
+"version" -> "5.4.1-1"
+"url" -> "http://xrootd.org/"
+)

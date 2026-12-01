@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libosmpbf"
+"deps" -> { "mingw-w64-clang-x86_64-protobuf"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.5.1-6"
+"url" -> "https://github.com/openstreetmap/OSM-binary"
+)

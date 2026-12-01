@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-slick"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.8.0-1.1"
+"url" -> "http://kenwheeler.github.io/slick/"
+)

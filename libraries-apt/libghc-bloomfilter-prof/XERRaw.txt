@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bloomfilter-prof"
+"deps" -> { "libghc-bloomfilter-dev" }
+"mode" -> "apt"
+"version" -> "2.0.1.0-7build2"
+"url" -> "https://github.com/bos/bloomfilter"
+)

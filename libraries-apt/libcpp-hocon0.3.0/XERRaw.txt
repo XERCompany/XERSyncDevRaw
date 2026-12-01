@@ -1,0 +1,7 @@
+(
+"target" -> "libcpp-hocon0.3.0"
+"deps" -> { "libboost-filesystem1.74.0"; "libboost-locale1.74.0"; "libboost-thread1.74.0"; "libc6"; "libgcc-s1"; "libleatherman1.12.1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.3.0-1build3"
+"url" -> "https://github.com/puppetlabs/cpp-hocon"
+)

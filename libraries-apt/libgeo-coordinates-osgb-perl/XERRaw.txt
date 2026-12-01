@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-coordinates-osgb-perl"
+"deps" -> { "libfile-share-perl" }
+"mode" -> "apt"
+"version" -> "2.20-1.1"
+"url" -> "https://metacpan.org/release/Geo-Coordinates-OSGB"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libheif1"
+"deps" -> { "libaom3"; "libc6"; "libdav1d5"; "libde265-0"; "libgcc-s1"; "libstdc++6"; "libx265-199" }
+"mode" -> "apt"
+"version" -> "1.12.0-2build1"
+"url" -> "http://www.libheif.org"
+)

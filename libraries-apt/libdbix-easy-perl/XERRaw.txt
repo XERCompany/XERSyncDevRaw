@@ -1,0 +1,6 @@
+(
+"target" -> "libdbix-easy-perl"
+"deps" -> { "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "0.21-1.1"
+)

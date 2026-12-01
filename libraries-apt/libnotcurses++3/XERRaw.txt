@@ -1,0 +1,7 @@
+(
+"target" -> "libnotcurses++3"
+"deps" -> { "libc6"; "libgcc-s1"; "libnotcurses-core3"; "libnotcurses3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.0.6+dfsg.1-1"
+"url" -> "https://nick-black.com/dankwiki/index.php/Notcurses"
+)

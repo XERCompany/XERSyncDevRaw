@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-ejb-plugin-java"
+"deps" -> { "libcommons-io-java"; "libmaven-archiver-java"; "libmaven-filtering-java"; "libmaven3-core-java"; "libplexus-archiver-java"; "libplexus-interpolation-java" }
+"mode" -> "apt"
+"version" -> "2.5.1-1"
+"url" -> "http://maven.apache.org/plugins/maven-ejb-plugin/"
+)

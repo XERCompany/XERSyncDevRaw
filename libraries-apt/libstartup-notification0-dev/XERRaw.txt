@@ -1,0 +1,7 @@
+(
+"target" -> "libstartup-notification0-dev"
+"deps" -> { "libstartup-notification0"; "libx11-dev" }
+"mode" -> "apt"
+"version" -> "0.12-6build2"
+"url" -> "https://www.freedesktop.org/wiki/Software/startup-notification/"
+)

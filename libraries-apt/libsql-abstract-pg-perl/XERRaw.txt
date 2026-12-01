@@ -1,0 +1,7 @@
+(
+"target" -> "libsql-abstract-pg-perl"
+"deps" -> { "libsql-abstract-perl" }
+"mode" -> "apt"
+"version" -> "1.0-2"
+"url" -> "https://metacpan.org/release/SQL-Abstract-Pg"
+)

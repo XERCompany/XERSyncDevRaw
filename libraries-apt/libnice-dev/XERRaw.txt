@@ -1,0 +1,7 @@
+(
+"target" -> "libnice-dev"
+"deps" -> { "libglib2.0-dev"; "libgnutls28-dev"; "libgupnp-igd-1.0-dev"; "libnice10" }
+"mode" -> "apt"
+"version" -> "0.1.18-2"
+"url" -> "https://nice.freedesktop.org/"
+)

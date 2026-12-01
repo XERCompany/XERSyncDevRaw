@@ -1,0 +1,7 @@
+(
+"target" -> "libopm-grid-dev"
+"deps" -> { "libdune-grid-dev"; "libdune-istl-dev"; "libopm-common-dev"; "libscotchmetis-dev"; "libscotchparmetis-dev"; "libtrilinos-zoltan-dev" }
+"mode" -> "apt"
+"version" -> "2021.10-2build1"
+"url" -> "http://opm-project.org"
+)

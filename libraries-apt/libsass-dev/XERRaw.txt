@@ -1,0 +1,7 @@
+(
+"target" -> "libsass-dev"
+"deps" -> { "libsass1" }
+"mode" -> "apt"
+"version" -> "3.6.5-1ubuntu1"
+"url" -> "https://sass-lang.com/libsass"
+)

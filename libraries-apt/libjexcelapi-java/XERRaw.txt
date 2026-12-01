@@ -1,0 +1,7 @@
+(
+"target" -> "libjexcelapi-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.6.12-3"
+"url" -> "http://jexcelapi.sourceforge.net"
+)

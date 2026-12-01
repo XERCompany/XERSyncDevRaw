@@ -1,0 +1,7 @@
+(
+"target" -> "libwebsocketpp-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.2-4"
+"url" -> "https://github.com/zaphoyd/websocketpp"
+)

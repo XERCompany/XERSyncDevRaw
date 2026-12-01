@@ -1,0 +1,7 @@
+(
+"target" -> "libtie-cache-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.21-1"
+"url" -> "http://www.cpan.org/modules/by-module/Tie/"
+)

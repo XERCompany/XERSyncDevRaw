@@ -1,0 +1,7 @@
+(
+"target" -> "libdds-dev"
+"deps" -> { "libdds0" }
+"mode" -> "apt"
+"version" -> "2.9.0-9"
+"url" -> "https://privat.bahnhof.se/wb758135/bridge/index.html"
+)

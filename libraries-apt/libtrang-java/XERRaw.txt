@@ -1,0 +1,7 @@
+(
+"target" -> "libtrang-java"
+"deps" -> { "libxml-commons-resolver1.1-java"; "libxerces2-java"; "libjaxp1.3-java"; "libsaxon-java"; "libavalon-framework-java"; "libbatik-java" }
+"mode" -> "apt"
+"version" -> "20181222+dfsg2-6"
+"url" -> "https://github.com/relaxng/jing-trang"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libocct-draw-dev"
+"deps" -> { "libocct-draw-7.5" }
+"mode" -> "apt"
+"version" -> "7.5.1+dfsg1-2ubuntu1"
+"url" -> "https://www.opencascade.com/"
+)

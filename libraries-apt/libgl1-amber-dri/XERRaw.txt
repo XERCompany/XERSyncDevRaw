@@ -1,0 +1,7 @@
+(
+"target" -> "libgl1-amber-dri"
+"deps" -> { "libc6"; "libdrm-nouveau2"; "libdrm-radeon1"; "libdrm2"; "libexpat1"; "libgcc-s1"; "libglapi-mesa"; "libstdc++6"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "21.3.9-0ubuntu1~22.04.2"
+"url" -> "https://mesa3d.org/"
+)

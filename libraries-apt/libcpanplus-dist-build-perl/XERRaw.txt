@@ -1,0 +1,7 @@
+(
+"target" -> "libcpanplus-dist-build-perl"
+"deps" -> { "libcpanplus-perl"; "libmodule-build-perl"; "libmodule-load-conditional-perl" }
+"mode" -> "apt"
+"version" -> "0.90-2"
+"url" -> "https://metacpan.org/release/CPANPLUS-Dist-Build"
+)

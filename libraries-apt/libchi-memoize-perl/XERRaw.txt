@@ -1,0 +1,7 @@
+(
+"target" -> "libchi-memoize-perl"
+"deps" -> { "libchi-perl"; "libhash-moreutils-perl"; "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.07-2"
+"url" -> "https://metacpan.org/release/CHI-Memoize"
+)

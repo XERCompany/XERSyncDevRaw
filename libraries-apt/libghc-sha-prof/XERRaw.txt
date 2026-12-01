@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-sha-prof"
+"deps" -> { "libghc-sha-dev" }
+"mode" -> "apt"
+"version" -> "1.6.4.4-3build2"
+"url" -> "https://hackage.haskell.org/package/SHA"
+)

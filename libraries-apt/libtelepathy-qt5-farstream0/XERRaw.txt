@@ -1,0 +1,7 @@
+(
+"target" -> "libtelepathy-qt5-farstream0"
+"deps" -> { "libtelepathy-qt5-0"; "libc6"; "libgcc-s1"; "libglib2.0-0"; "libqt5core5a"; "libstdc++6"; "libtelepathy-farstream3"; "libtelepathy-glib0" }
+"mode" -> "apt"
+"version" -> "0.9.8+ds-4"
+"url" -> "https://telepathy.freedesktop.org/wiki/"
+)

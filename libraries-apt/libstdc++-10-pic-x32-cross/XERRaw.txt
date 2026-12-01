@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++-10-pic-x32-cross"
+"deps" -> { "libstdc++6-x32-cross"; "libstdc++-10-dev-x32-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-8ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

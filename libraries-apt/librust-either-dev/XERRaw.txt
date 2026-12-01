@@ -1,0 +1,6 @@
+(
+"target" -> "librust-either-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6.1-1"
+)

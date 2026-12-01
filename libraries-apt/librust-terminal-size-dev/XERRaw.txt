@@ -1,0 +1,6 @@
+(
+"target" -> "librust-terminal-size-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.17-2"
+)

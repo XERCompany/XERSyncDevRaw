@@ -1,0 +1,7 @@
+(
+"target" -> "libproxy1-plugin-networkmanager"
+"deps" -> { "libc6"; "libdbus-1-3"; "libstdc++6"; "libproxy1v5" }
+"mode" -> "apt"
+"version" -> "0.4.17-2"
+"url" -> "https://libproxy.github.io/libproxy/"
+)

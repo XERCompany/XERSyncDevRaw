@@ -1,0 +1,7 @@
+(
+"target" -> "libtty-dev"
+"deps" -> { "libtty1" }
+"mode" -> "apt"
+"version" -> "0.19-1"
+"url" -> "http://angband.pl/termrec.html"
+)

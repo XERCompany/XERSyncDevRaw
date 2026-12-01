@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-propellor-prof"
+"deps" -> { "libghc-propellor-dev" }
+"mode" -> "apt"
+"version" -> "5.13-1"
+"url" -> "https://propellor.branchable.com/"
+)

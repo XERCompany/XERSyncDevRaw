@@ -1,0 +1,7 @@
+(
+"target" -> "libautobox-junctions-perl"
+"deps" -> { "libautobox-perl"; "libsyntax-keyword-junction-perl" }
+"mode" -> "apt"
+"version" -> "0.002-1"
+"url" -> "https://metacpan.org/release/autobox-Junctions"
+)

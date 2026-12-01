@@ -1,0 +1,7 @@
+(
+"target" -> "liblablgtk3-ocaml"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0"; "libpangocairo-1.0-0" }
+"mode" -> "apt"
+"version" -> "3.1.2-1"
+"url" -> "https://github.com/garrigue/lablgtk"
+)

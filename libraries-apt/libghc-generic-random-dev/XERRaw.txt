@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-generic-random-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.3.0.1-1build4"
+"url" -> "https://github.com/lysxia/generic-random"
+)

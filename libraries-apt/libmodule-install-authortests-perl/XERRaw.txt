@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-install-authortests-perl"
+"deps" -> { "libmodule-install-perl" }
+"mode" -> "apt"
+"version" -> "0.002-2.1"
+"url" -> "http://search.cpan.org/dist/Module-Install-AuthorTests/"
+)

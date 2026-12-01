@@ -1,0 +1,7 @@
+(
+"target" -> "libkiokux-model-perl"
+"deps" -> { "libkiokudb-perl"; "libmoosex-strictconstructor-perl" }
+"mode" -> "apt"
+"version" -> "0.02-1"
+"url" -> "http://kiokudb.github.io/"
+)

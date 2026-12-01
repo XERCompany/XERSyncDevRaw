@@ -1,0 +1,7 @@
+(
+"target" -> "liballegro4-dev"
+"deps" -> { "liballegro4.4"; "libc6"; "libjpgalleg4.4"; "libxext-dev"; "libx11-dev"; "libxpm-dev"; "libxxf86vm-dev"; "libxcursor-dev" }
+"mode" -> "apt"
+"version" -> "2:4.4.3.1-2"
+"url" -> "http://www.liballeg.org"
+)

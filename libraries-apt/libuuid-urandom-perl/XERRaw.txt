@@ -1,0 +1,7 @@
+(
+"target" -> "libuuid-urandom-perl"
+"deps" -> { "libcrypt-urandom-perl" }
+"mode" -> "apt"
+"version" -> "0.001-1.1"
+"url" -> "https://metacpan.org/release/UUID-URandom"
+)

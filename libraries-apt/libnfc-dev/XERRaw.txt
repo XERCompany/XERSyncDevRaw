@@ -1,0 +1,7 @@
+(
+"target" -> "libnfc-dev"
+"deps" -> { "libnfc6"; "libusb-dev" }
+"mode" -> "apt"
+"version" -> "1.8.0-2"
+"url" -> "http://www.nfc-tools.org/"
+)

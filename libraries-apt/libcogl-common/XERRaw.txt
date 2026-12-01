@@ -1,0 +1,6 @@
+(
+"target" -> "libcogl-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.22.8-3build1"
+)

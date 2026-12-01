@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pylint"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-astroid"; "mingw-w64-clang-x86_64-python-colorama"; "mingw-w64-clang-x86_64-python-dill"; "mingw-w64-clang-x86_64-python-isort"; "mingw-w64-clang-x86_64-python-mccabe"; "mingw-w64-clang-x86_64-python-platformdirs"; "mingw-w64-clang-x86_64-python-tomlkit" }
+"mode" -> "pacman"
+"version" -> "4.1.5-1"
+"url" -> "https://pylint.pycqa.org/"
+)

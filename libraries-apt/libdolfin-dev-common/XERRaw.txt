@@ -1,0 +1,7 @@
+(
+"target" -> "libdolfin-dev-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2019.2.0~git20210928.3eacdb4-3build1"
+"url" -> "http://fenicsproject.org"
+)

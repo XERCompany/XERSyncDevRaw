@@ -1,0 +1,7 @@
+(
+"target" -> "libqcoro5network0"
+"deps" -> { "libc6"; "libgcc-s1"; "libqcoro5core0"; "libqt5core5a"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.4.0-4ubuntu1"
+"url" -> "https://qcoro.dvratil.cz/"
+)

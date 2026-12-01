@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-epstool"
+"deps" -> { "mingw-w64-clang-x86_64-ghostscript" }
+"mode" -> "pacman"
+"version" -> "3.09-2"
+"url" -> "http://www.ghostgum.com.au/software/epstool.htm"
+)

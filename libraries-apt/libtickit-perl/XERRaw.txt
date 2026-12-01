@@ -1,0 +1,7 @@
+(
+"target" -> "libtickit-perl"
+"deps" -> { "libc6"; "libtickit3"; "libstruct-dumb-perl" }
+"mode" -> "apt"
+"version" -> "0.71-3build2"
+"url" -> "https://metacpan.org/release/Tickit"
+)

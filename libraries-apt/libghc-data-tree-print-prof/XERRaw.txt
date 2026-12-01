@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-data-tree-print-prof"
+"deps" -> { "libghc-data-tree-print-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.2-2build2"
+"url" -> "https://github.com/lspitzner/data-tree-print"
+)

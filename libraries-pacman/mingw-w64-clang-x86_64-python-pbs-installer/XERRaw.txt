@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pbs-installer"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "2026.11.24-1"
+"url" -> "https://github.com/frostming/pbs-installer"
+)

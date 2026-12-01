@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-http-client-tls-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.3.5.3-4build4"
+"url" -> "https://github.com/snoyberg/http-client"
+)

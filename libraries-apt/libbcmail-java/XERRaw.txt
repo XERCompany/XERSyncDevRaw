@@ -1,0 +1,7 @@
+(
+"target" -> "libbcmail-java"
+"deps" -> { "libbcpkix-java"; "libbcprov-java"; "libmail-java" }
+"mode" -> "apt"
+"version" -> "1.68-5"
+"url" -> "https://www.bouncycastle.org"
+)

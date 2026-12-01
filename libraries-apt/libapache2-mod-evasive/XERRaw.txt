@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-evasive"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.10.1-4"
+"url" -> "https://github.com/jzdziarski/mod_evasive"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libemos-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2:4.5.9-7"
+"url" -> "https://software.ecmwf.int/wiki/display/EMOS/Emoslib"
+)

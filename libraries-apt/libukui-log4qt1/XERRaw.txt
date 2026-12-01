@@ -1,0 +1,7 @@
+(
+"target" -> "libukui-log4qt1"
+"deps" -> { "libc6"; "libgcc-s1"; "libgsettings-qt1"; "libqt5core5a"; "libstdc++6"; "libglib2.0-bin" }
+"mode" -> "apt"
+"version" -> "1.0.1-2"
+"url" -> "https://github.com/ukui/ukui-interface"
+)

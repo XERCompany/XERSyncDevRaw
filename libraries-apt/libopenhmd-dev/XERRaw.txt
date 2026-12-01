@@ -1,0 +1,7 @@
+(
+"target" -> "libopenhmd-dev"
+"deps" -> { "libhidapi-dev"; "libopenhmd0" }
+"mode" -> "apt"
+"version" -> "0.3.0-1"
+"url" -> "http://openhmd.net/"
+)

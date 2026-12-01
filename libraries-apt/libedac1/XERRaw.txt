@@ -1,0 +1,7 @@
+(
+"target" -> "libedac1"
+"deps" -> { "libc6"; "libsysfs2" }
+"mode" -> "apt"
+"version" -> "0.18+git12-gd98769e-1"
+"url" -> "http://sourceforge.net/projects/edac-utils"
+)

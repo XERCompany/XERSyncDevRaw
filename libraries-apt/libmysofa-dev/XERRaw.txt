@@ -1,0 +1,7 @@
+(
+"target" -> "libmysofa-dev"
+"deps" -> { "libmysofa1" }
+"mode" -> "apt"
+"version" -> "1.2.1~dfsg0-1"
+"url" -> "https://github.com/hoene/libmysofa"
+)

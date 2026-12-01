@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-valid-loose-perl"
+"deps" -> { "libemail-valid-perl" }
+"mode" -> "apt"
+"version" -> "0.05-4.1"
+"url" -> "https://metacpan.org/release/Email-Valid-Loose"
+)

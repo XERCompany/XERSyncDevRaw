@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libiio"
+"deps" -> { "mingw-w64-clang-x86_64-libusb"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "0.26-4"
+"url" -> "https://analogdevicesinc.github.io/libiio/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-imap-client-perl"
+"deps" -> { "libio-socket-ssl-perl"; "liblist-moreutils-perl" }
+"mode" -> "apt"
+"version" -> "0.9505-1.1"
+"url" -> "https://metacpan.org/release/Net-IMAP-Client"
+)

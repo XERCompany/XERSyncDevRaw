@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-searchpath-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.06-2.2"
+"url" -> "http://search.cpan.org/dist/File-SearchPath/"
+)

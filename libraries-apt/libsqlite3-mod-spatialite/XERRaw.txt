@@ -1,0 +1,7 @@
+(
+"target" -> "libsqlite3-mod-spatialite"
+"deps" -> { "libc6"; "libfreexl1"; "libgeos-c1v5"; "libminizip1"; "libproj22"; "librttopo1"; "libsqlite3-0"; "libxml2" }
+"mode" -> "apt"
+"version" -> "5.0.1-2build2"
+"url" -> "https://www.gaia-gis.it/fossil/libspatialite"
+)

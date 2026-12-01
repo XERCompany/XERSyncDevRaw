@@ -1,0 +1,7 @@
+(
+"target" -> "libfop-java"
+"deps" -> { "libbatik-java"; "libcommons-io-java"; "libcommons-logging-java"; "libfontbox2-java"; "libqdox-java"; "libxmlgraphics-commons-java" }
+"mode" -> "apt"
+"version" -> "1:2.6-2"
+"url" -> "http://xmlgraphics.apache.org/fop/"
+)

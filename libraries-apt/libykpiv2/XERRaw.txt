@@ -1,0 +1,7 @@
+(
+"target" -> "libykpiv2"
+"deps" -> { "libc6"; "libpcsclite1"; "libssl3" }
+"mode" -> "apt"
+"version" -> "2.2.0-1ubuntu1"
+"url" -> "https://developers.yubico.com/yubico-piv-tool/"
+)

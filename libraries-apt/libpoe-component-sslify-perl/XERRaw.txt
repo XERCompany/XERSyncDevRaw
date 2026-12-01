@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-sslify-perl"
+"deps" -> { "libnet-ssleay-perl"; "libpoe-perl"; "libtask-weaken-perl" }
+"mode" -> "apt"
+"version" -> "1.012-1.1"
+"url" -> "https://metacpan.org/release/POE-Component-SSLify"
+)

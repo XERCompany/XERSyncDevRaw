@@ -1,0 +1,7 @@
+(
+"target" -> "libwx-scintilla-perl"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libwxbase3.0-0v5"; "libwxgtk3.0-gtk3-0v5"; "libwx-perl" }
+"mode" -> "apt"
+"version" -> "0.39-4build6"
+"url" -> "https://metacpan.org/release/Wx-Scintilla"
+)

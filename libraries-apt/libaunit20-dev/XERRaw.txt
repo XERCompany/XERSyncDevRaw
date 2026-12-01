@@ -1,0 +1,7 @@
+(
+"target" -> "libaunit20-dev"
+"deps" -> { "libaunit20" }
+"mode" -> "apt"
+"version" -> "21.0.0.fa386849-2"
+"url" -> "https://github.com/AdaCore/aunit"
+)

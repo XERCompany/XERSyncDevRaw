@@ -1,0 +1,7 @@
+(
+"target" -> "libqxmpp-dev"
+"deps" -> { "libgstreamer1.0-dev"; "libqxmpp3" }
+"mode" -> "apt"
+"version" -> "1.4.0-2"
+"url" -> "https://github.com/qxmpp-project/qxmpp"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnanoxml2-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.2.3.dfsg-9"
+"url" -> "http://devkix.com/nanoxml.php"
+)

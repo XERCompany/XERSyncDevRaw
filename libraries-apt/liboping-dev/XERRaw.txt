@@ -1,0 +1,7 @@
+(
+"target" -> "liboping-dev"
+"deps" -> { "liboping0" }
+"mode" -> "apt"
+"version" -> "1.10.0-5"
+"url" -> "https://noping.cc"
+)

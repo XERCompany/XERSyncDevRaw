@@ -1,0 +1,7 @@
+(
+"target" -> "libmkl-computational-dev"
+"deps" -> { "libmkl-meta-computational" }
+"mode" -> "apt"
+"version" -> "2020.4.304-2ubuntu3"
+"url" -> "https://software.intel.com/en-us/mkl"
+)

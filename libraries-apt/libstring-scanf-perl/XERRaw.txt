@@ -1,0 +1,7 @@
+(
+"target" -> "libstring-scanf-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1-1.1"
+"url" -> "http://search.cpan.org/dist/String-Scanf/"
+)

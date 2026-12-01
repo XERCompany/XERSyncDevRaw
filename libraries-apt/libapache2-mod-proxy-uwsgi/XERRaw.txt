@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-proxy-uwsgi"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.4.52-1ubuntu4"
+"url" -> "https://httpd.apache.org/"
+)

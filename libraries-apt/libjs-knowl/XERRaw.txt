@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-knowl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0~20190101-2"
+"url" -> "https://aimath.org/knowlepedia/"
+)

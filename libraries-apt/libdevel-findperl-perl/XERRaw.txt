@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-findperl-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.015-2"
+"url" -> "https://metacpan.org/release/Devel-FindPerl"
+)

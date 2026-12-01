@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-http-conduit-prof"
+"deps" -> { "libghc-http-conduit-dev" }
+"mode" -> "apt"
+"version" -> "2.3.7.3-2build4"
+"url" -> "http://www.yesodweb.com/book/http-conduit"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libranlip1c2"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0-4.3"
+"url" -> "http://www.deakin.edu.au/~gleb/ranlip.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hjsmin-prof"
+"deps" -> { "libghc-hjsmin-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0.4-1build3.1"
+"url" -> "https://github.com/erikd/hjsmin"
+)

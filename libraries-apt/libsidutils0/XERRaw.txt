@@ -1,0 +1,6 @@
+(
+"target" -> "libsidutils0"
+"deps" -> { "libc6"; "libsidplay2"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.1.1-15ubuntu2"
+)

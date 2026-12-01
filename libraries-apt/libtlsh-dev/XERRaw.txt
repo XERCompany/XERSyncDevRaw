@@ -1,0 +1,7 @@
+(
+"target" -> "libtlsh-dev"
+"deps" -> { "libtlsh0" }
+"mode" -> "apt"
+"version" -> "3.4.4+20151206-1.4build1"
+"url" -> "https://github.com/trendmicro/tlsh"
+)

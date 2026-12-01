@@ -1,0 +1,7 @@
+(
+"target" -> "libtcplay"
+"deps" -> { "libc6"; "libdevmapper1.02.1"; "libgcrypt20"; "libuuid1" }
+"mode" -> "apt"
+"version" -> "1.1-6"
+"url" -> "https://github.com/bwalex/tc-play"
+)

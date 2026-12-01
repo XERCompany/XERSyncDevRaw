@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-setenv-prof"
+"deps" -> { "libghc-setenv-dev" }
+"mode" -> "apt"
+"version" -> "0.1.1.3-9build2"
+"url" -> "https://hackage.haskell.org/package/setenv"
+)

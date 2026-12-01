@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-yi-frontend-pango-prof"
+"deps" -> { "libghc-yi-frontend-pango-dev" }
+"mode" -> "apt"
+"version" -> "0.19.1-1"
+"url" -> "https://github.com/yi-editor/yi#readme"
+)

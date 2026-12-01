@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pystemmer"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "3.1.0-1"
+"url" -> "https://github.com/snowballstem/pystemmer/"
+)

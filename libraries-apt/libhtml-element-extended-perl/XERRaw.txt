@@ -1,0 +1,6 @@
+(
+"target" -> "libhtml-element-extended-perl"
+"deps" -> { "libhtml-tree-perl"; "libhtml-tableextract-perl" }
+"mode" -> "apt"
+"version" -> "1.18-1.2"
+)

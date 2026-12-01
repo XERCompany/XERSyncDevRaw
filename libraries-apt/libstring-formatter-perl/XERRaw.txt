@@ -1,0 +1,7 @@
+(
+"target" -> "libstring-formatter-perl"
+"deps" -> { "libparams-util-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "1.234-1"
+"url" -> "https://metacpan.org/release/String-Formatter"
+)

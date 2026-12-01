@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-leaflet-image"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.0~dfsg-3"
+"url" -> "https://github.com/mapbox/leaflet-image"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbytecode-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.92.svn.20090106-2.1"
+"url" -> "http://www.biojava.org"
+)

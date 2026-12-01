@@ -1,0 +1,7 @@
+(
+"target" -> "libre2j-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6+dfsg-1"
+"url" -> "https://github.com/google/re2j"
+)

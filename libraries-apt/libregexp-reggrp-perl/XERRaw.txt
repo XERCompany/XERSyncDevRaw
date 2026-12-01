@@ -1,0 +1,7 @@
+(
+"target" -> "libregexp-reggrp-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.002001-1.1"
+"url" -> "http://search.cpan.org/dist/Regexp-RegGrp/"
+)

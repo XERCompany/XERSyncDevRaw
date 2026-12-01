@@ -1,0 +1,7 @@
+(
+"target" -> "libtrilinos-ml-dev"
+"deps" -> { "libtrilinos-ml-13.2"; "libtrilinos-aztecoo-dev"; "libtrilinos-trilinosss-dev" }
+"mode" -> "apt"
+"version" -> "13.2.0-1ubuntu1"
+"url" -> "https://trilinos.github.io/"
+)

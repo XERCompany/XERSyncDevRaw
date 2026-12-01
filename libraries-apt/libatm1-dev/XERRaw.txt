@@ -1,0 +1,7 @@
+(
+"target" -> "libatm1-dev"
+"deps" -> { "libatm1" }
+"mode" -> "apt"
+"version" -> "1:2.5.1-4build2"
+"url" -> "http://linux-atm.sourceforge.net/"
+)

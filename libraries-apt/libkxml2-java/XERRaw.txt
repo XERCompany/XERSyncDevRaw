@@ -1,0 +1,7 @@
+(
+"target" -> "libkxml2-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.0+ds1-2.1"
+"url" -> "http://kxml.sourceforge.net/"
+)

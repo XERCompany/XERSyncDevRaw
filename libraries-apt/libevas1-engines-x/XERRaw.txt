@@ -1,0 +1,7 @@
+(
+"target" -> "libevas1-engines-x"
+"deps" -> { "libc6"; "libecore-x1"; "libector1"; "libeet1"; "libegl1"; "libeina1a"; "libevas1"; "libgles2"; "libx11-6"; "libxext6"; "libxrender1" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "https://www.enlightenment.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-formhandler-perl"
+"deps" -> { "libaliased-perl"; "libclass-load-perl"; "libcrypt-blowfish-perl"; "libcrypt-cbc-perl"; "libdata-clone-perl"; "libdatetime-format-strptime-perl"; "libdatetime-perl"; "libemail-valid-perl"; "libfile-sharedir-perl"; "libhtml-parser-perl"; "libhtml-tree-perl"; "libjson-perl"; "libmoose-perl"; "libmoosex-getopt-perl"; "libmoosex-types-common-perl"; "libmoosex-types-loadableclass-perl"; "libmoosex-types-perl"; "libnamespace-autoclean-perl"; "libsub-exporter-perl"; "libsub-name-perl"; "libtry-tiny-perl"; "libjson-maybexs-perl" }
+"mode" -> "apt"
+"version" -> "0.40068-1"
+"url" -> "https://metacpan.org/release/HTML-FormHandler"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libusrsctp2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.9.5.0-2"
+"url" -> "https://github.com/sctplab/usrsctp"
+)

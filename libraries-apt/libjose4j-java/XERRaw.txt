@@ -1,0 +1,7 @@
+(
+"target" -> "libjose4j-java"
+"deps" -> { "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "0.7.7-2"
+"url" -> "https://bitbucket.org/b_c/jose4j/"
+)

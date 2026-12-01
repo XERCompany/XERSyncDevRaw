@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-librelogo"
+"deps" -> { "libreoffice-common"; "libreoffice-core"; "libreoffice-script-provider-python"; "libreoffice-writer" }
+"mode" -> "apt"
+"version" -> "1:7.3.2-0ubuntu2"
+"url" -> "http://librelogo.org"
+)

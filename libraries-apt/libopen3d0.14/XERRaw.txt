@@ -1,0 +1,7 @@
+(
+"target" -> "libopen3d0.14"
+"deps" -> { "libassimp5"; "libblas3"; "libc6"; "libdraco4"; "libfilament1.9"; "libgcc-s1"; "libglew2.2"; "libglfw3"; "libgomp1"; "libjpeg8"; "libjsoncpp25"; "liblapack3"; "liblapacke"; "liblzf1"; "libopengl0"; "libpng16-16"; "libqhull-r8.0"; "libqhullcpp8.0"; "libstb0"; "libstdc++6"; "libtbb12"; "libtinyobjloader1"; "libx11-6"; "libzmq5" }
+"mode" -> "apt"
+"version" -> "0.14.1+dfsg-7build3"
+"url" -> "http://www.open3d.org"
+)

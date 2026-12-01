@@ -1,0 +1,7 @@
+(
+"target" -> "libnexus1"
+"deps" -> { "libc6"; "libgcc-s1"; "libhdf4-0"; "libhdf5-103-1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.4.3-5"
+"url" -> "http://www.nexusformat.org/"
+)

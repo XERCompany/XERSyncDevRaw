@@ -1,0 +1,7 @@
+(
+"target" -> "librobottestingframework-dev"
+"deps" -> { "librobottestingframework2"; "librobottestingframework-dll2"; "librobottestingframework-lua2"; "librobottestingframework-ruby2" }
+"mode" -> "apt"
+"version" -> "2.0.1+ds1-2build1"
+"url" -> "https://robotology.github.io/robot-testing-framework/"
+)

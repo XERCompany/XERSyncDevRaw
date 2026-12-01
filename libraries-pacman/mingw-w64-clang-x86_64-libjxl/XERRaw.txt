@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libjxl"
+"deps" -> { "mingw-w64-clang-x86_64-brotli"; "mingw-w64-clang-x86_64-giflib"; "mingw-w64-clang-x86_64-highway"; "mingw-w64-clang-x86_64-lcms2"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-openexr" }
+"mode" -> "pacman"
+"version" -> "0.13.0-1"
+"url" -> "https://jpeg.org/jpegxl/"
+)

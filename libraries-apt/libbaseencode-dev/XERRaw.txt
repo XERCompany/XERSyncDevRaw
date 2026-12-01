@@ -1,0 +1,7 @@
+(
+"target" -> "libbaseencode-dev"
+"deps" -> { "libbaseencode1" }
+"mode" -> "apt"
+"version" -> "1.0.12-2"
+"url" -> "https://github.com/paolostivanin/libbaseencode"
+)

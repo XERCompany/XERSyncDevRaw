@@ -1,0 +1,7 @@
+(
+"target" -> "liblqr-1-0-dev"
+"deps" -> { "liblqr-1-0" }
+"mode" -> "apt"
+"version" -> "0.4.2-2.1"
+"url" -> "http://liblqr.wikidot.com/"
+)

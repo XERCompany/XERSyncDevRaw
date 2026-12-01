@@ -1,0 +1,7 @@
+(
+"target" -> "libmmdb2-dev"
+"deps" -> { "libmmdb2-0" }
+"mode" -> "apt"
+"version" -> "2.0.20-1"
+"url" -> "http://www.ccp4.ac.uk/"
+)

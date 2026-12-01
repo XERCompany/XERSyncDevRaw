@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-perl"
+"deps" -> { "libcgi-pm-perl"; "libclass-isa-perl"; "libmodule-build-perl"; "libparams-validate-perl"; "libscalar-list-utils-perl"; "libtest-requires-perl"; "libtest-simple-perl" }
+"mode" -> "apt"
+"version" -> "4.61+~1.21+~1.00+~1.01-1"
+"url" -> "https://metacpan.org/release/CGI-Application"
+)

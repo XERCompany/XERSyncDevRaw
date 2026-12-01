@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-runtime"
+"deps" -> { "libpam-modules" }
+"mode" -> "apt"
+"version" -> "1.4.0-11ubuntu2.8"
+"url" -> "http://www.linux-pam.org/"
+)

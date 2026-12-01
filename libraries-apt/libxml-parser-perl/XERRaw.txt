@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-parser-perl"
+"deps" -> { "libc6"; "libexpat1"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "2.46-3ubuntu0.1"
+"url" -> "https://metacpan.org/release/XML-Parser"
+)

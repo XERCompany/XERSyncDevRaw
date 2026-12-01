@@ -1,0 +1,7 @@
+(
+"target" -> "libzim-dev"
+"deps" -> { "libzim7"; "liblzma-dev"; "libxapian-dev"; "libicu-dev"; "libzstd-dev" }
+"mode" -> "apt"
+"version" -> "7.2.0-2build1"
+"url" -> "https://www.openzim.org/wiki/Libzim"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-opml-simplegen-perl"
+"deps" -> { "libclass-accessor-perl"; "libdatetime-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.07-1.1"
+"url" -> "https://metacpan.org/release/XML-OPML-SimpleGen/"
+)

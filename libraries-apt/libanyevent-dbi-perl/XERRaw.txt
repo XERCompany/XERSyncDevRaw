@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-dbi-perl"
+"deps" -> { "libanyevent-perl"; "libanyevent-fork-perl"; "libcbor-xs-perl"; "libcommon-sense-perl"; "libconvert-scalar-perl"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "3.04-1.1"
+"url" -> "https://metacpan.org/release/AnyEvent-DBI"
+)

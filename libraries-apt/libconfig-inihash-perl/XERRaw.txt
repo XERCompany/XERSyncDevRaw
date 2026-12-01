@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-inihash-perl"
+"deps" -> { "libhash-case-perl"; "libhash-withdefaults-perl" }
+"mode" -> "apt"
+"version" -> "3.01.01-4"
+"url" -> "http://search.cpan.org/dist/Config-IniHash/"
+)

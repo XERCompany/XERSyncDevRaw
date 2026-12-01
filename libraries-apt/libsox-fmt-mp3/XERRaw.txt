@@ -1,0 +1,7 @@
+(
+"target" -> "libsox-fmt-mp3"
+"deps" -> { "libc6"; "libid3tag0"; "libmad0"; "libmp3lame0"; "libsox3"; "libtwolame0" }
+"mode" -> "apt"
+"version" -> "14.4.2+git20190427-2"
+"url" -> "https://sox.sourceforge.io/"
+)

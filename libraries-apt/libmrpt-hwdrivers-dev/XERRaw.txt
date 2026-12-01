@@ -1,0 +1,7 @@
+(
+"target" -> "libmrpt-hwdrivers-dev"
+"deps" -> { "libmrpt-hwdrivers2.4"; "libmrpt-common-dev"; "libmrpt-comms-dev"; "libmrpt-gui-dev"; "libmrpt-maps-dev"; "libmrpt-vision-dev" }
+"mode" -> "apt"
+"version" -> "1:2.4.2+ds-2"
+"url" -> "https://www.mrpt.org/"
+)

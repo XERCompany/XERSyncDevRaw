@@ -1,0 +1,7 @@
+(
+"target" -> "libgnunet0.15"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libgcrypt20"; "libidn2-0"; "libjansson4"; "libltdl7"; "libmicrohttpd12"; "libsodium23"; "libsqlite3-0"; "libunistring2" }
+"mode" -> "apt"
+"version" -> "0.15.3-4"
+"url" -> "https://gnunet.org"
+)

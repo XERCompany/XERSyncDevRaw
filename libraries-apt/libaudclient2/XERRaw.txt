@@ -1,0 +1,7 @@
+(
+"target" -> "libaudclient2"
+"deps" -> { "libc6"; "libdbus-glib-1-2"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "3.5~rc2-1build2"
+"url" -> "http://www.audacious-media-player.org/"
+)

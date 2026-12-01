@@ -1,0 +1,7 @@
+(
+"target" -> "libgeronimo-interceptor-3.0-spec-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.1-4fakesync"
+"url" -> "http://geronimo.apache.org"
+)

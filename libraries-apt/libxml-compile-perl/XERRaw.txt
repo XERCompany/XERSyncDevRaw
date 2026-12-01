@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-compile-perl"
+"deps" -> { "libgetopt-long-descriptive-perl"; "libjson-xs-perl"; "liblog-report-perl"; "libtypes-serialiser-perl"; "libxml-libxml-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "1.63-2"
+"url" -> "https://metacpan.org/release/XML-Compile"
+)

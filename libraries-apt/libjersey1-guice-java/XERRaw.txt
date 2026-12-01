@@ -1,0 +1,7 @@
+(
+"target" -> "libjersey1-guice-java"
+"deps" -> { "libjersey1-servlet-java"; "libguice-java" }
+"mode" -> "apt"
+"version" -> "1.19.3-7"
+"url" -> "https://jersey.java.net"
+)

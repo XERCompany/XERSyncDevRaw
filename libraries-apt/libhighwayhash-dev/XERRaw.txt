@@ -1,0 +1,7 @@
+(
+"target" -> "libhighwayhash-dev"
+"deps" -> { "libhighwayhash0" }
+"mode" -> "apt"
+"version" -> "0~git20200803.9490b14-3"
+"url" -> "https://github.com/google/highwayhash"
+)

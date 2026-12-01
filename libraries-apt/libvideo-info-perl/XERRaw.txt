@@ -1,0 +1,7 @@
+(
+"target" -> "libvideo-info-perl"
+"deps" -> { "libclass-makemethods-perl"; "libmp3-info-perl" }
+"mode" -> "apt"
+"version" -> "0.993-4"
+"url" -> "https://metacpan.org/release/Video-Info"
+)

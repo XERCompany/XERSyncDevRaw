@@ -1,0 +1,7 @@
+(
+"target" -> "libbcprov-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.68-5"
+"url" -> "https://www.bouncycastle.org"
+)

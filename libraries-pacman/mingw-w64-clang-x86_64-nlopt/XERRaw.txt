@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-nlopt"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.11.0-1"
+"url" -> "https://nlopt.readthedocs.io/en/latest/"
+)

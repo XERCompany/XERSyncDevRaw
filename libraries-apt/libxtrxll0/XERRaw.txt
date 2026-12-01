@@ -1,0 +1,7 @@
+(
+"target" -> "libxtrxll0"
+"deps" -> { "libc6"; "libusb-1.0-0"; "libusb3380-0" }
+"mode" -> "apt"
+"version" -> "0.0.1+git20191021.3229d65-1"
+"url" -> "https://github.com/xtrx-sdr/libxtrxll"
+)

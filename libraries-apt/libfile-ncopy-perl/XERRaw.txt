@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-ncopy-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.36-2.1"
+"url" -> "https://metacpan.org/release/File-NCopy"
+)

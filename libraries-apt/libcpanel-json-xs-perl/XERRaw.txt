@@ -1,0 +1,7 @@
+(
+"target" -> "libcpanel-json-xs-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "4.27-1ubuntu0.3"
+"url" -> "https://metacpan.org/release/Cpanel-JSON-XS"
+)

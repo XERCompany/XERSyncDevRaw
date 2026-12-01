@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-goxel"
+"deps" -> { "mingw-w64-clang-x86_64-glfw"; "mingw-w64-clang-x86_64-glew"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-libtre" }
+"mode" -> "pacman"
+"version" -> "0.15.1-4"
+"url" -> "https://goxel.xyz/"
+)

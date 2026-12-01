@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-splitmix-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.0.5-1build1"
+)

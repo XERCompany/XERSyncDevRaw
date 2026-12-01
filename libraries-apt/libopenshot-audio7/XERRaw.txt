@@ -1,0 +1,7 @@
+(
+"target" -> "libopenshot-audio7"
+"deps" -> { "libasound2"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.2.0+dfsg1-4"
+"url" -> "https://www.openshot.org/"
+)

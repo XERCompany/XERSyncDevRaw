@@ -1,0 +1,7 @@
+(
+"target" -> "libkdl-parser1d"
+"deps" -> { "libc6"; "libgcc-s1"; "liborocos-kdl1.5"; "librosconsole3d"; "libstdc++6"; "libtinyxml2-9"; "libtinyxml2.6.2v5"; "liburdf1d"; "liburdfdom-model3.0" }
+"mode" -> "apt"
+"version" -> "1.14.1-7"
+"url" -> "https://wiki.ros.org/kdl_parser"
+)

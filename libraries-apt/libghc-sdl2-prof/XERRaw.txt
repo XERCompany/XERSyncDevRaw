@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-sdl2-prof"
+"deps" -> { "libghc-sdl2-dev" }
+"mode" -> "apt"
+"version" -> "2.5.2.0-1build3"
+)

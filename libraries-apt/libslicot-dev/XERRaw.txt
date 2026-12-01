@@ -1,0 +1,7 @@
+(
+"target" -> "libslicot-dev"
+"deps" -> { "libslicot0"; "libblas-dev"; "liblapack-dev" }
+"mode" -> "apt"
+"version" -> "5.0+20101122-4build1"
+"url" -> "http://www.slicot.org"
+)

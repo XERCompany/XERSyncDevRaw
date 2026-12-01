@@ -1,0 +1,7 @@
+(
+"target" -> "libsfcgal-dev"
+"deps" -> { "libsfcgal1"; "libcgal-dev"; "libgmp-dev" }
+"mode" -> "apt"
+"version" -> "1.4.1-1"
+"url" -> "http://www.sfcgal.org/"
+)

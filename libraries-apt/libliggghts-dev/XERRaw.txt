@@ -1,0 +1,7 @@
+(
+"target" -> "libliggghts-dev"
+"deps" -> { "libliggghts3" }
+"mode" -> "apt"
+"version" -> "3.8.0+repack1-9build1"
+"url" -> "http://www.liggghts.com/"
+)

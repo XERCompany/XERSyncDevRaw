@@ -1,0 +1,7 @@
+(
+"target" -> "librte-net-iavf22"
+"deps" -> { "libbsd0"; "libc6"; "libfdt1"; "libnuma1"; "librte-bus-pci22"; "librte-bus-vdev22"; "librte-common-iavf22"; "librte-cryptodev22"; "librte-eal22"; "librte-ethdev22"; "librte-kvargs22"; "librte-mbuf22"; "librte-mempool22"; "librte-meter22"; "librte-net22"; "librte-pci22"; "librte-rcu22"; "librte-ring22"; "librte-security22"; "librte-telemetry22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://www.dpdk.org"
+)

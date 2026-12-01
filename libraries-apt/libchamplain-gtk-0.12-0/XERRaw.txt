@@ -1,0 +1,7 @@
+(
+"target" -> "libchamplain-gtk-0.12-0"
+"deps" -> { "libc6"; "libchamplain-0.12-0"; "libclutter-1.0-0"; "libclutter-gtk-1.0-0"; "libglib2.0-0"; "libgtk-3-0" }
+"mode" -> "apt"
+"version" -> "0.12.20-1build1"
+"url" -> "https://wiki.gnome.org/Projects/libchamplain"
+)

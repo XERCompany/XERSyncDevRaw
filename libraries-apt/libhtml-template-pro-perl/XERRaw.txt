@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-template-pro-perl"
+"deps" -> { "libc6"; "libpcre2-8-0"; "libjson-perl" }
+"mode" -> "apt"
+"version" -> "0.9524-1build1"
+"url" -> "https://metacpan.org/release/HTML-Template-Pro"
+)

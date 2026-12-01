@@ -1,0 +1,6 @@
+(
+"target" -> "libtcl-chiark-1"
+"deps" -> { "libc6"; "libcdb1" }
+"mode" -> "apt"
+"version" -> "1.3.5"
+)

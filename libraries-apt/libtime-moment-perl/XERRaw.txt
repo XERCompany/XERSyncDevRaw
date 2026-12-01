@@ -1,0 +1,7 @@
+(
+"target" -> "libtime-moment-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.44-1build6"
+"url" -> "https://metacpan.org/release/Time-Moment"
+)

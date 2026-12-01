@@ -1,0 +1,7 @@
+(
+"target" -> "libfolks-telepathy26"
+"deps" -> { "libfolks26"; "libc6"; "libgee-0.8-2"; "libglib2.0-0"; "libtelepathy-glib0" }
+"mode" -> "apt"
+"version" -> "0.15.5-2"
+"url" -> "https://wiki.gnome.org/Projects/Folks"
+)

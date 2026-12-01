@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-attribute-chained-perl"
+"deps" -> { "libmoose-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.0.3-1"
+"url" -> "https://metacpan.org/release/MooseX-Attribute-Chained"
+)

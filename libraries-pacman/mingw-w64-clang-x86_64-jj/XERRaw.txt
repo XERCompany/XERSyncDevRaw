@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-jj"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.47.1-1"
+"url" -> "https://github.com/jj-vcs/jj"
+)

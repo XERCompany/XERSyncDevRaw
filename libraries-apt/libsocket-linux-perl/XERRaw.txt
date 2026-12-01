@@ -1,0 +1,7 @@
+(
+"target" -> "libsocket-linux-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.01-2build8"
+"url" -> "https://metacpan.org/release/Socket-Linux"
+)

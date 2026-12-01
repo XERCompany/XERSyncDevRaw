@@ -1,0 +1,7 @@
+(
+"target" -> "libring-codec-clojure"
+"deps" -> { "libclojure-java"; "libcommons-codec-java" }
+"mode" -> "apt"
+"version" -> "1.1.2-1"
+"url" -> "https://github.com/ring-clojure/ring-codec"
+)

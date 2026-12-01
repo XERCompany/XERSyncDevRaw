@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++6-11-dbg-riscv64-cross"
+"deps" -> { "libstdc++6-riscv64-cross"; "libc6-riscv64-cross"; "libgcc-s1-riscv64-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-16ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

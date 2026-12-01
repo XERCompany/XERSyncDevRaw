@@ -1,0 +1,7 @@
+(
+"target" -> "libfpm-helper0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "4.2-2.3"
+"url" -> "http://www.mono-project.com/ASP.NET"
+)

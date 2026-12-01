@@ -1,0 +1,7 @@
+(
+"target" -> "libmiaviewit-dev"
+"deps" -> { "libmia-2.4-dev"; "libgle3-dev"; "libgtkglextmm-x11-1.2-dev"; "libboost-thread-dev"; "libgtkmm-2.4-dev"; "libvistaio-dev"; "libmiaviewit0" }
+"mode" -> "apt"
+"version" -> "1.0.5-3"
+"url" -> "http://mia.sourceforge.net"
+)

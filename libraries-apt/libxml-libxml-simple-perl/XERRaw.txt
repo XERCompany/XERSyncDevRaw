@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-libxml-simple-perl"
+"deps" -> { "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "1.01-1"
+"url" -> "https://metacpan.org/release/XML-LibXML-Simple"
+)

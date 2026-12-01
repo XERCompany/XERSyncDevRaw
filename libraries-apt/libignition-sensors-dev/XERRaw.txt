@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-sensors-dev"
+"deps" -> { "libignition-sensors-core-dev"; "libignition-sensors-air-pressure-dev"; "libignition-sensors-altimeter-dev"; "libignition-sensors-camera-dev"; "libignition-sensors-depth-camera-dev"; "libignition-sensors-force-torque-dev"; "libignition-sensors-imu-dev"; "libignition-sensors-lidar-dev"; "libignition-sensors-gpu-lidar-dev"; "libignition-sensors-logical-camera-dev"; "libignition-sensors-magnetometer-dev"; "libignition-sensors-navsat-dev"; "libignition-sensors-rendering-dev"; "libignition-sensors-rgbd-camera-dev"; "libignition-sensors-segmentation-camera-dev"; "libignition-sensors-thermal-camera-dev" }
+"mode" -> "apt"
+"version" -> "6.1.0+ds-0ubuntu1"
+"url" -> "https://ignitionrobotics.org/libs/sensors"
+)

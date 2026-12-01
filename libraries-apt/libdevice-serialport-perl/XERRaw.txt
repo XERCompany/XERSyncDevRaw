@@ -1,0 +1,7 @@
+(
+"target" -> "libdevice-serialport-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.04-3build8"
+"url" -> "https://metacpan.org/release/Device-SerialPort/"
+)

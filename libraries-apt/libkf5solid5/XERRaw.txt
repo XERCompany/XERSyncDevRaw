@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5solid5"
+"deps" -> { "libkf5solid5-data"; "libc6"; "libimobiledevice6"; "libmount1"; "libplist3"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libqt5xml5"; "libstdc++6"; "libudev1" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/solid"
+)

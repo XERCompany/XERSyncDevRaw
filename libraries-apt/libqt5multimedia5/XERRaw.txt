@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5multimedia5"
+"deps" -> { "libc6"; "libpulse0"; "libqt5core5a"; "libqt5gui5"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.15.3-1"
+"url" -> "https://doc.qt.io/qt-5/qtmultimedia-index.html"
+)

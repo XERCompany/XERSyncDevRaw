@@ -1,0 +1,7 @@
+(
+"target" -> "libsjacket-clojure"
+"deps" -> { "libclojure-java"; "libregex-clojure"; "libparsley-clojure" }
+"mode" -> "apt"
+"version" -> "0.1.1-2"
+"url" -> "https://github.com/cgrand/sjacket"
+)

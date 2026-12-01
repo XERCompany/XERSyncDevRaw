@@ -1,0 +1,7 @@
+(
+"target" -> "libprocessing-core-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.1-2"
+"url" -> "http://www.processing.org"
+)

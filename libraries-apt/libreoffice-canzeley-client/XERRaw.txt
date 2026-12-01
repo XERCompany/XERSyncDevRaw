@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-canzeley-client"
+"deps" -> { "libmariadb-java"; "libreoffice-base"; "libreoffice-common"; "libreoffice-writer" }
+"mode" -> "apt"
+"version" -> "0.5.1-5"
+"url" -> "http://canzeley.de"
+)

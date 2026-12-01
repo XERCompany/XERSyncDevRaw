@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-static-simple-perl"
+"deps" -> { "libcatalyst-perl"; "libmime-types-perl"; "libmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.37-1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Static-Simple"
+)

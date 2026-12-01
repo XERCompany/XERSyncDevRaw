@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-nonmoose-perl"
+"deps" -> { "liblist-moreutils-perl"; "libmoose-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.26-1.1"
+"url" -> "https://metacpan.org/release/MooseX-NonMoose"
+)

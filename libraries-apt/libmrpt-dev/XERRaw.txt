@@ -1,0 +1,7 @@
+(
+"target" -> "libmrpt-dev"
+"deps" -> { "libmrpt-bayes-dev"; "libmrpt-comms-dev"; "libmrpt-config-dev"; "libmrpt-containers-dev"; "libmrpt-core-dev"; "libmrpt-detectors-dev"; "libmrpt-expr-dev"; "libmrpt-graphs-dev"; "libmrpt-graphslam-dev"; "libmrpt-gui-dev"; "libmrpt-nanogui-dev"; "libmrpt-hmtslam-dev"; "libmrpt-hwdrivers-dev"; "libmrpt-img-dev"; "libmrpt-io-dev"; "libmrpt-kinematics-dev"; "libmrpt-maps-dev"; "libmrpt-math-dev"; "libmrpt-nav-dev"; "libmrpt-obs-dev"; "libmrpt-opengl-dev"; "libmrpt-poses-dev"; "libmrpt-random-dev"; "libmrpt-rtti-dev"; "libmrpt-ros1bridge-dev"; "libmrpt-serialization-dev"; "libmrpt-slam-dev"; "libmrpt-system-dev"; "libmrpt-tclap-dev"; "libmrpt-tfest-dev"; "libmrpt-topography-dev"; "libmrpt-typemeta-dev"; "libmrpt-vision-dev"; "libmrpt-vision-lgpl-dev"; "libmrpt-apps-dev" }
+"mode" -> "apt"
+"version" -> "1:2.4.2+ds-2"
+"url" -> "https://www.mrpt.org/"
+)

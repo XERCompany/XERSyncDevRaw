@@ -1,0 +1,6 @@
+(
+"target" -> "librust-parking-lot-core+thread-id-dev"
+"deps" -> { "librust-parking-lot-core-dev" }
+"mode" -> "apt"
+"version" -> "0.8.5-3"
+)

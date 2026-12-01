@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-form"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0~svn146-1.1"
+"url" -> "http://apache.webthing.com/mod_form/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxkbcommon-x11-0"
+"deps" -> { "libxkbcommon0"; "libc6"; "libxcb-xkb1"; "libxcb1" }
+"mode" -> "apt"
+"version" -> "1.4.0-1"
+"url" -> "http://www.xkbcommon.org/"
+)

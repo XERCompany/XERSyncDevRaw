@@ -1,0 +1,7 @@
+(
+"target" -> "libopm-models-dev"
+"deps" -> { "libdune-grid-dev"; "libdune-istl-dev"; "libdune-localfunctions-dev"; "libopm-material-dev" }
+"mode" -> "apt"
+"version" -> "2021.10-2"
+"url" -> "http://opm-project.org"
+)

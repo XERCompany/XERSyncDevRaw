@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-quoted-perl"
+"deps" -> { "libtext-autoformat-perl" }
+"mode" -> "apt"
+"version" -> "2.10-1"
+"url" -> "https://metacpan.org/release/Text-Quoted"
+)

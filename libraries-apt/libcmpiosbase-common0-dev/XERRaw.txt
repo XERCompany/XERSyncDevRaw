@@ -1,0 +1,7 @@
+(
+"target" -> "libcmpiosbase-common0-dev"
+"deps" -> { "libcmpiosbase-common0" }
+"mode" -> "apt"
+"version" -> "1.6.4-0ubuntu2"
+"url" -> "http://sblim.wiki.sourceforge.net/ProviderCmpiBase"
+)

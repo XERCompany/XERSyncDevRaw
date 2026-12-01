@@ -1,0 +1,7 @@
+(
+"target" -> "libfsplib0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.14-5"
+"url" -> "http://fsp.sourceforge.net/"
+)

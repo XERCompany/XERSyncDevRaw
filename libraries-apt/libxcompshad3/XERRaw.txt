@@ -1,0 +1,7 @@
+(
+"target" -> "libxcompshad3"
+"deps" -> { "libnx-x11-6"; "libc6"; "libgcc-s1"; "libstdc++6"; "libx11-6"; "libxdamage1"; "libxext6"; "libxrandr2"; "libxtst6" }
+"mode" -> "apt"
+"version" -> "2:3.5.99.26-5"
+"url" -> "https://github.com/ArcticaProject/nx-libs/"
+)

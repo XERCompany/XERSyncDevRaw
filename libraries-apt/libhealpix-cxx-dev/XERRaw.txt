@@ -1,0 +1,7 @@
+(
+"target" -> "libhealpix-cxx-dev"
+"deps" -> { "libhealpix-cxx3" }
+"mode" -> "apt"
+"version" -> "3.80.0-5"
+"url" -> "http://healpix.sourceforge.net"
+)

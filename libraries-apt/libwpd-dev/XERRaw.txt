@@ -1,0 +1,6 @@
+(
+"target" -> "libwpd-dev"
+"deps" -> { "libwpd-0.10-10" }
+"mode" -> "apt"
+"version" -> "0.10.3-2build1"
+)

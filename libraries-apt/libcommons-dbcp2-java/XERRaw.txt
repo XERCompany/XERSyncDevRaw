@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-dbcp2-java"
+"deps" -> { "libcommons-logging-java"; "libcommons-parent-java"; "libcommons-pool2-java" }
+"mode" -> "apt"
+"version" -> "2.9.0-1"
+"url" -> "https://commons.apache.org/proper/commons-dbcp/"
+)

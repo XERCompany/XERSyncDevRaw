@@ -1,0 +1,7 @@
+(
+"target" -> "libproperties-maven-plugin-java"
+"deps" -> { "libmaven3-core-java" }
+"mode" -> "apt"
+"version" -> "1.0.0-2"
+"url" -> "http://www.mojohaus.org/properties-maven-plugin/"
+)

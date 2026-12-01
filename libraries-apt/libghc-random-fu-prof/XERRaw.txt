@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-random-fu-prof"
+"deps" -> { "libghc-random-fu-dev" }
+"mode" -> "apt"
+"version" -> "0.2.7.4-1build3"
+"url" -> "https://hackage.haskell.org/package/random-fu"
+)

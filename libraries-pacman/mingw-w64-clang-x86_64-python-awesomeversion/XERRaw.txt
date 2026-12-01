@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-awesomeversion"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "25.8.0-3"
+"url" -> "https://ludeeus.github.io/awesomeversion/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-singleton-perl"
+"deps" -> { "libmoo-perl"; "librole-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.20-2.1"
+"url" -> "https://metacpan.org/release/MooX-Singleton"
+)

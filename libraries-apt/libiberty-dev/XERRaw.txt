@@ -1,0 +1,7 @@
+(
+"target" -> "libiberty-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20211102-1build1"
+"url" -> "http://gcc.gnu.org/"
+)

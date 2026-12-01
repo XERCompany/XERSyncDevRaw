@@ -1,0 +1,7 @@
+(
+"target" -> "libsegyio1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.8.3-1.1ubuntu2"
+"url" -> "https://github.com/statoil/segyio"
+)

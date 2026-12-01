@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-class-inflatecolumn-fs-perl"
+"deps" -> { "libdbd-sqlite3-perl"; "libdbicx-testdatabase-perl"; "libdbix-class-perl"; "libdbix-class-uuidcolumns-perl"; "libpath-class-perl" }
+"mode" -> "apt"
+"version" -> "0.01007-1.1"
+"url" -> "http://search.cpan.org/dist/DBIx-Class-InflateColumn-FS/"
+)

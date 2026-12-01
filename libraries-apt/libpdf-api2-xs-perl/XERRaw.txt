@@ -1,0 +1,7 @@
+(
+"target" -> "libpdf-api2-xs-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.002-1build1"
+"url" -> "https://metacpan.org/release/PDF-API2-XS"
+)

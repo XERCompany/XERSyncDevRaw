@@ -1,0 +1,7 @@
+(
+"target" -> "libenv-ps1-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.06-2.1"
+"url" -> "https://metacpan.org/release/Env-PS1"
+)

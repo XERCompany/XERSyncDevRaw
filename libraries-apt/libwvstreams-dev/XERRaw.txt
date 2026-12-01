@@ -1,0 +1,7 @@
+(
+"target" -> "libwvstreams-dev"
+"deps" -> { "libwvstreams4.6-base"; "libwvstreams4.6-extras"; "libuniconf4.6"; "libxplc0.3.13-dev" }
+"mode" -> "apt"
+"version" -> "4.6.1-15build1"
+"url" -> "https://github.com/apenwarr/wvstreams/"
+)

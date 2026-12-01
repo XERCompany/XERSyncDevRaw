@@ -1,0 +1,7 @@
+(
+"target" -> "libpfs2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.2.0-2"
+"url" -> "http://pfstools.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvpx-dev"
+"deps" -> { "libvpx7" }
+"mode" -> "apt"
+"version" -> "1.11.0-2ubuntu2.5"
+"url" -> "https://www.webmproject.org"
+)

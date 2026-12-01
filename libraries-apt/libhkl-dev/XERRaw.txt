@@ -1,0 +1,7 @@
+(
+"target" -> "libhkl-dev"
+"deps" -> { "libglib2.0-dev"; "libgsl-dev"; "libhkl5" }
+"mode" -> "apt"
+"version" -> "5.0.0.2875-1"
+"url" -> "https://repo.or.cz/hkl.git"
+)

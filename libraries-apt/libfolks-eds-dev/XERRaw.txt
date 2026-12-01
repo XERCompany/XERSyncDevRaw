@@ -1,0 +1,7 @@
+(
+"target" -> "libfolks-eds-dev"
+"deps" -> { "libebook1.2-dev"; "libedataserver1.2-dev"; "libfolks-dev"; "libfolks-eds26"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.15.5-2"
+"url" -> "https://wiki.gnome.org/Projects/Folks"
+)

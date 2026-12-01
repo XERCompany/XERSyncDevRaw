@@ -1,0 +1,7 @@
+(
+"target" -> "libgail-3-dev"
+"deps" -> { "libatk1.0-dev"; "libgail-3-0"; "libgtk-3-dev" }
+"mode" -> "apt"
+"version" -> "3.24.33-1ubuntu2.2"
+"url" -> "https://www.gtk.org/"
+)

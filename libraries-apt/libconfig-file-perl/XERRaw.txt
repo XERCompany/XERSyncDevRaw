@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-file-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.54-1"
+"url" -> "https://metacpan.org/release/Config-File"
+)

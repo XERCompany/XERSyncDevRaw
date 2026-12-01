@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-crypto-cipher-tests-prof"
+"deps" -> { "libghc-crypto-cipher-tests-dev" }
+"mode" -> "apt"
+"version" -> "0.0.11-11build6"
+"url" -> "https://github.com/vincenthz/hs-crypto-cipher"
+)

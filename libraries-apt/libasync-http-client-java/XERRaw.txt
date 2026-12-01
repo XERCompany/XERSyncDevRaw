@@ -1,0 +1,7 @@
+(
+"target" -> "libasync-http-client-java"
+"deps" -> { "libactivation-java"; "libnetty-java"; "libnetty-reactive-streams-java"; "libreactive-streams-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.12.3-1"
+"url" -> "https://github.com/AsyncHttpClient/async-http-client"
+)

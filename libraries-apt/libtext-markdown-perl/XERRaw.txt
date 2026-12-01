@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-markdown-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.000031-3"
+"url" -> "https://metacpan.org/release/Text-Markdown"
+)

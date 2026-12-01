@@ -1,0 +1,7 @@
+(
+"target" -> "libpagemaker-dev"
+"deps" -> { "libpagemaker-0.0-0"; "librevenge-dev" }
+"mode" -> "apt"
+"version" -> "0.0.4-1build3"
+"url" -> "http://wiki.documentfoundation.org/DLP/Libraries/libpagemaker"
+)

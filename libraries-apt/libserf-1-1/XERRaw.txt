@@ -1,0 +1,7 @@
+(
+"target" -> "libserf-1-1"
+"deps" -> { "libapr1"; "libaprutil1"; "libc6"; "libgssapi-krb5-2"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1.3.9-10ubuntu2"
+"url" -> "https://serf.apache.org/"
+)

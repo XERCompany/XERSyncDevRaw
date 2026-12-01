@@ -1,0 +1,7 @@
+(
+"target" -> "libgnat-9-hppa-cross"
+"deps" -> { "libc6-hppa-cross"; "libgcc-s4-hppa-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

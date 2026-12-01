@@ -1,0 +1,7 @@
+(
+"target" -> "libuseful-clojure"
+"deps" -> { "libclojure-java"; "libtools-macro-clojure"; "libtools-reader-clojure" }
+"mode" -> "apt"
+"version" -> "0.11.6-4"
+"url" -> "https://github.com/clj-commons/useful"
+)

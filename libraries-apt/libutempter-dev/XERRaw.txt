@@ -1,0 +1,7 @@
+(
+"target" -> "libutempter-dev"
+"deps" -> { "libutempter0" }
+"mode" -> "apt"
+"version" -> "1.2.1-2build2"
+"url" -> "http://git.altlinux.org/people/ldv/packages/?p=libutempter.git"
+)

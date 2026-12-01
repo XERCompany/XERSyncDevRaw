@@ -1,0 +1,7 @@
+(
+"target" -> "libbigarray-compat-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-1build1"
+"url" -> "https://github.com/mirage/bigarray-compat"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-sax-expat-perl"
+"deps" -> { "libxml-namespacesupport-perl"; "libxml-parser-perl"; "libxml-sax-perl" }
+"mode" -> "apt"
+"version" -> "0.51-1"
+"url" -> "https://metacpan.org/release/XML-SAX-Expat"
+)

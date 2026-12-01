@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-asm-lsp"
+"deps" -> { "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "0.10.1-2"
+"url" -> "https://crates.io/crates/asm-lsp"
+)

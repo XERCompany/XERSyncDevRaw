@@ -1,0 +1,7 @@
+(
+"target" -> "libplist++3v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libplist3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.2.0-6build2"
+"url" -> "https://www.libimobiledevice.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-regression-perl"
+"deps" -> { "libalgorithm-diff-perl"; "libtest-differences-perl"; "libtext-diff-perl" }
+"mode" -> "apt"
+"version" -> "0.08-1"
+"url" -> "https://metacpan.org/release/Test-Regression"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdx4-dev"
+"deps" -> { "libdx4" }
+"mode" -> "apt"
+"version" -> "1:4.4.4-15"
+"url" -> "https://web.archive.org/web/20080812051658/http://www.opendx.org/"
+)

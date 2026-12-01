@@ -1,0 +1,7 @@
+(
+"target" -> "libcryptominisat5-5.8"
+"deps" -> { "libc6"; "libgcc-s1"; "libm4ri-0.0.20200125"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.8.0+dfsg1-2"
+"url" -> "https://www.msoos.org/"
+)

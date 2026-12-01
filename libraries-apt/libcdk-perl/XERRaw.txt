@@ -1,0 +1,7 @@
+(
+"target" -> "libcdk-perl"
+"deps" -> { "libc6"; "libcdk5nc6"; "libperl4-corelibs-perl" }
+"mode" -> "apt"
+"version" -> "20150928-1build9"
+"url" -> "http://invisible-island.net/cdk/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgm2-9-dev"
+"deps" -> { "libgm2-0" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

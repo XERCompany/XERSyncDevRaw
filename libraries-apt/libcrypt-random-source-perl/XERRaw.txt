@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-random-source-perl"
+"deps" -> { "libcapture-tiny-perl"; "libmodule-find-perl"; "libmodule-runtime-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libsub-exporter-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.14-1"
+"url" -> "https://github.com/karenetheridge/Crypt-Random-Source"
+)

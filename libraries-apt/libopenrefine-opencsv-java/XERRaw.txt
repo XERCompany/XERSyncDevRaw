@@ -1,0 +1,7 @@
+(
+"target" -> "libopenrefine-opencsv-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.4-2"
+"url" -> "https://github.com/OpenRefine/opencsv/"
+)

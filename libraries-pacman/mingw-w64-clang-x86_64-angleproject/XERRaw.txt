@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-angleproject"
+"deps" -> { "mingw-w64-clang-x86_64-egl-headers"; "mingw-w64-clang-x86_64-gles-headers"; "mingw-w64-clang-x86_64-jsoncpp"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-rapidjson"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "2.1.r25748.890b5d8f-6"
+"url" -> "http://angleproject.org/"
+)

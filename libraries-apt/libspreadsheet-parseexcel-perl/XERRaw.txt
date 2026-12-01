@@ -1,0 +1,7 @@
+(
+"target" -> "libspreadsheet-parseexcel-perl"
+"deps" -> { "libcrypt-rc4-perl"; "libdigest-perl-md5-perl"; "libjcode-pm-perl"; "libole-storage-lite-perl"; "libspreadsheet-writeexcel-perl"; "libunicode-map-perl" }
+"mode" -> "apt"
+"version" -> "0.6500-1.1"
+"url" -> "https://metacpan.org/release/Spreadsheet-ParseExcel"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbinio-dev"
+"deps" -> { "libbinio1v5" }
+"mode" -> "apt"
+"version" -> "1.5+dfsg-0.1"
+"url" -> "http://adplug.github.io/libbinio"
+)

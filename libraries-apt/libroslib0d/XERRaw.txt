@@ -1,0 +1,7 @@
+(
+"target" -> "libroslib0d"
+"deps" -> { "libc6"; "libgcc-s1"; "librospack0d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.15.8-3"
+"url" -> "https://wiki.ros.org/ROS"
+)

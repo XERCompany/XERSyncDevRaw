@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-skeleton"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.4-2"
+"url" -> "https://github.com/dhg/Skeleton"
+)

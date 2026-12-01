@@ -1,0 +1,7 @@
+(
+"target" -> "libunicode-maputf8-perl"
+"deps" -> { "libjcode-pm-perl"; "libunicode-map-perl"; "libunicode-map8-perl"; "libunicode-string-perl" }
+"mode" -> "apt"
+"version" -> "1.14-1"
+"url" -> "https://metacpan.org/release/Unicode-MapUTF8"
+)

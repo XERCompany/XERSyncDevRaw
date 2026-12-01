@@ -1,0 +1,6 @@
+(
+"target" -> "libnvidia-nscq-580"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "580.178.04-0ubuntu0.22.04.1"
+)

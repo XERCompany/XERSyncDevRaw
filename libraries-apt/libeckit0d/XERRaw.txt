@@ -1,0 +1,7 @@
+(
+"target" -> "libeckit0d"
+"deps" -> { "libaec0"; "libbz2-1.0"; "libc6"; "libcurl3-gnutls"; "libgcc-s1"; "liblz4-1"; "libopenblas0"; "libopenmpi3"; "librsync2"; "libsnappy1v5"; "libssl3"; "libstdc++6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "1.18.7-1"
+"url" -> "https://github.com/ecmwf/eckit"
+)

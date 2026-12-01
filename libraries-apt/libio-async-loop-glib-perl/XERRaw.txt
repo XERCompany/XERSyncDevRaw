@@ -1,0 +1,7 @@
+(
+"target" -> "libio-async-loop-glib-perl"
+"deps" -> { "libglib-perl"; "libio-async-perl" }
+"mode" -> "apt"
+"version" -> "0.22-1"
+"url" -> "https://metacpan.org/release/IO-Async-Loop-Glib"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libradsec0"
+"deps" -> { "libc6"; "libconfuse2"; "libevent-core-2.1-7"; "libevent-openssl-2.1-7"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.0.5-5build2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libadplug-2.3.3-0"
+"deps" -> { "libbinio1v5"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.3.3+dfsg-2"
+"url" -> "https://adplug.github.io/"
+)

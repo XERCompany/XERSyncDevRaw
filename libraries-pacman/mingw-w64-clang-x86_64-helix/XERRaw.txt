@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-helix"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "25.07.1-1"
+"url" -> "https://github.com/helix-editor/helix"
+)

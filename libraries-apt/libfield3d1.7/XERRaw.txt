@@ -1,0 +1,7 @@
+(
+"target" -> "libfield3d1.7"
+"deps" -> { "libboost-thread1.74.0"; "libc6"; "libgcc-s1"; "libhdf5-103-1"; "libilmbase25"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.7.2-1build17"
+"url" -> "https://sites.google.com/site/field3d/"
+)

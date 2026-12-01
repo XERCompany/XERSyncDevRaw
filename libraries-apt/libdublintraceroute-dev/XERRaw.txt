@@ -1,0 +1,7 @@
+(
+"target" -> "libdublintraceroute-dev"
+"deps" -> { "libdublintraceroute0"; "libjsoncpp-dev"; "libtins-dev" }
+"mode" -> "apt"
+"version" -> "0.4.2-2build3"
+"url" -> "https://dublin-traceroute.net"
+)

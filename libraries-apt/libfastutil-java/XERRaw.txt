@@ -1,0 +1,7 @@
+(
+"target" -> "libfastutil-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "8.5.6+dfsg-1"
+"url" -> "https://fastutil.di.unimi.it/"
+)

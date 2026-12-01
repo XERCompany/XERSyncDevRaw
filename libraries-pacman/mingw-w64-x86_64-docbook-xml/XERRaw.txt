@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-docbook-xml"
+"deps" -> { "mingw-w64-x86_64-libxml2" }
+"mode" -> "pacman"
+"version" -> "1~4.5-4"
+"url" -> "https://www.oasis-open.org/docbook/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libipc-signal-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.00-7"
+"url" -> "https://metacpan.org/release/IPC-Signal"
+)

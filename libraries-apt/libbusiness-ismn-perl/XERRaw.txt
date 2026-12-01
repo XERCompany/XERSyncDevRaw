@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-ismn-perl"
+"deps" -> { "libtie-cycle-perl" }
+"mode" -> "apt"
+"version" -> "1.202-1"
+"url" -> "https://metacpan.org/release/Business-ISMN"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpcaudio0"
+"deps" -> { "libasound2"; "libc6"; "libpulse0" }
+"mode" -> "apt"
+"version" -> "1.1-6build2"
+"url" -> "https://github.com/espeak-ng/pcaudiolib"
+)

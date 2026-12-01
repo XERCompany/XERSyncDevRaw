@@ -1,0 +1,7 @@
+(
+"target" -> "libroslib-dev"
+"deps" -> { "libroslib0d"; "librospack-dev"; "libboost-thread-dev" }
+"mode" -> "apt"
+"version" -> "1.15.8-3"
+"url" -> "https://wiki.ros.org/ROS"
+)

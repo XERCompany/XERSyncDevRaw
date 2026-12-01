@@ -1,0 +1,7 @@
+(
+"target" -> "libexception-class-perl"
+"deps" -> { "libclass-data-inheritable-perl"; "libdevel-stacktrace-perl" }
+"mode" -> "apt"
+"version" -> "1.45-1"
+"url" -> "https://metacpan.org/release/Exception-Class"
+)

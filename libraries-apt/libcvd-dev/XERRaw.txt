@@ -1,0 +1,7 @@
+(
+"target" -> "libcvd-dev"
+"deps" -> { "libcvd2" }
+"mode" -> "apt"
+"version" -> "0.0~git20220106103934.34d8e26+ds1-2"
+"url" -> "http://www.edwardrosten.com/cvd/"
+)

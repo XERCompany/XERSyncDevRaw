@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-accessor-perl"
+"deps" -> { "libsub-name-perl" }
+"mode" -> "apt"
+"version" -> "0.51-1"
+"url" -> "https://metacpan.org/release/Class-Accessor"
+)

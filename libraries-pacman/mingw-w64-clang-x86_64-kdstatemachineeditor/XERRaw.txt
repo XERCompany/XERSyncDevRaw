@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-kdstatemachineeditor"
+"deps" -> { "mingw-w64-clang-x86_64-graphviz"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-qt6-declarative"; "mingw-w64-clang-x86_64-qt6-remoteobjects"; "mingw-w64-clang-x86_64-qt6-scxml" }
+"mode" -> "pacman"
+"version" -> "2.3.1-2"
+"url" -> "https://kdab.github.io/KDStateMachineEditor/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-lpsolve"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "5.5.2.11-2"
+"url" -> "https://lp-solve.github.io"
+)

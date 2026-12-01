@@ -1,0 +1,7 @@
+(
+"target" -> "libsquashfuse0"
+"deps" -> { "libc6"; "libfuse2"; "liblz4-1"; "liblzma5"; "liblzo2-2"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "0.1.103-3"
+"url" -> "https://github.com/vasi/squashfuse"
+)

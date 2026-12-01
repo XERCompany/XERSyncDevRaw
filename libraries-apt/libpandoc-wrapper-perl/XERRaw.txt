@@ -1,0 +1,7 @@
+(
+"target" -> "libpandoc-wrapper-perl"
+"deps" -> { "libfile-which-perl"; "libipc-run3-perl" }
+"mode" -> "apt"
+"version" -> "0.9.1-1"
+"url" -> "https://github.com/nichtich/Pandoc-Wrapper"
+)

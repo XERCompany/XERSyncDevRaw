@@ -1,0 +1,7 @@
+(
+"target" -> "libcg"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.1.0013-5"
+"url" -> "https://developer.nvidia.com/cg-toolkit"
+)

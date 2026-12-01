@@ -1,0 +1,7 @@
+(
+"target" -> "libanfo0"
+"deps" -> { "libbz2-1.0"; "libc6"; "libelk0"; "libgcc-s1"; "libprotobuf23"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.98-9"
+"url" -> "https://bioinf.eva.mpg.de/anfo/"
+)

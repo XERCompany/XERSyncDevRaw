@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-log-domain-prof"
+"deps" -> { "libghc-log-domain-dev" }
+"mode" -> "apt"
+"version" -> "0.13-1build2"
+"url" -> "http://hackage.haskell.org/package/log-domain"
+)

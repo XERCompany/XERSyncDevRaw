@@ -1,0 +1,6 @@
+(
+"target" -> "libmail-milter-perl"
+"deps" -> { "libsendmail-milter-perl" }
+"mode" -> "apt"
+"version" -> "0.07-1"
+)

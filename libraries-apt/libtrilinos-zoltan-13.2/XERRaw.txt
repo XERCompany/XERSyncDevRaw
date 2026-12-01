@@ -1,0 +1,7 @@
+(
+"target" -> "libtrilinos-zoltan-13.2"
+"deps" -> { "libc6"; "libopenmpi3"; "libptscotch-6.1"; "libscotch-6.1" }
+"mode" -> "apt"
+"version" -> "13.2.0-1ubuntu1"
+"url" -> "https://trilinos.github.io/"
+)

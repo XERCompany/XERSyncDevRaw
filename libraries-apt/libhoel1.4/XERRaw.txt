@@ -1,0 +1,7 @@
+(
+"target" -> "libhoel1.4"
+"deps" -> { "libc6"; "libjansson4"; "libmysqlclient21"; "liborcania2.2"; "libpq5"; "libsqlite3-0"; "libyder2.0" }
+"mode" -> "apt"
+"version" -> "1.4.18-1"
+"url" -> "https://github.com/babelouest/hoel"
+)

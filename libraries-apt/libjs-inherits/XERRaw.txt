@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-inherits"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.4-4"
+"url" -> "https://github.com/isaacs/inherits"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libopentracing-dev"
+"deps" -> { "libopentracing1" }
+"mode" -> "apt"
+"version" -> "1.6.0-2ubuntu1"
+"url" -> "https://github.com/opentracing/opentracing-cpp/"
+)

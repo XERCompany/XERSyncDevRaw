@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-dice-prof"
+"deps" -> { "libghc-dice-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.1-1build3"
+"url" -> "http://hackage.haskell.org/package/dice"
+)

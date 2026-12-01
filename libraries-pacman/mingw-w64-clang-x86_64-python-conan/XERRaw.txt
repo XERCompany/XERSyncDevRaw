@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-conan"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-bottle"; "mingw-w64-clang-x86_64-python-colorama"; "mingw-w64-clang-x86_64-python-dateutil"; "mingw-w64-clang-x86_64-python-fasteners"; "mingw-w64-clang-x86_64-python-jinja"; "mingw-w64-clang-x86_64-python-patch-ng"; "mingw-w64-clang-x86_64-python-pluginbase"; "mingw-w64-clang-x86_64-python-pyjwt"; "mingw-w64-clang-x86_64-python-requests"; "mingw-w64-clang-x86_64-python-truststore"; "mingw-w64-clang-x86_64-python-urllib3"; "mingw-w64-clang-x86_64-python-yaml" }
+"mode" -> "pacman"
+"version" -> "2.35.0-1"
+"url" -> "https://conan.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librelaxng-datatype-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0+ds1-3.1"
+"url" -> "http://sourceforge.net/projects/relaxng/"
+)

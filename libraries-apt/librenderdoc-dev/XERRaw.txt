@@ -1,0 +1,7 @@
+(
+"target" -> "librenderdoc-dev"
+"deps" -> { "librenderdoc" }
+"mode" -> "apt"
+"version" -> "1.18+dfsg-1"
+"url" -> "https://renderdoc.org/"
+)

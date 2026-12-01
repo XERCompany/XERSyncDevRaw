@@ -1,0 +1,7 @@
+(
+"target" -> "libdnssec8"
+"deps" -> { "libc6"; "libgnutls30" }
+"mode" -> "apt"
+"version" -> "3.1.6-1ubuntu1"
+"url" -> "https://www.knot-dns.cz/"
+)

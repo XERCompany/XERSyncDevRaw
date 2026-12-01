@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-toml"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.10.2-8"
+"url" -> "https://github.com/uiri/toml"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libdebian-source-perl"
+"deps" -> { "libapt-pkg-perl"; "libarray-unique-perl"; "libclass-accessor-perl"; "liblist-moreutils-perl"; "libparse-debcontrol-perl"; "libsub-install-perl"; "libtie-ixhash-perl"; "libwww-mechanize-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.116"
+)

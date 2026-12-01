@@ -1,0 +1,7 @@
+(
+"target" -> "libretro-beetle-vb"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.9.36.1+git20160623-2build1"
+"url" -> "https://github.com/libretro/beetle-vb-libretro"
+)

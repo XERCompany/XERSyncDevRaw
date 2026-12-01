@@ -1,0 +1,7 @@
+(
+"target" -> "libcoq-mathcomp-analysis"
+"deps" -> { "libcoq-mathcomp-ssreflect" }
+"mode" -> "apt"
+"version" -> "0.3.13-1"
+"url" -> "https://github.com/math-comp/analysis"
+)

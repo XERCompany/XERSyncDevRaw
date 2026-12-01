@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-multimethods-perl"
+"deps" -> { "libaliased-perl"; "libdevel-declare-perl"; "libdevel-partialdump-perl"; "libmoose-perl"; "libmoosex-method-signatures-perl"; "libmoosex-types-perl"; "libmoosex-types-varianttable-perl"; "libnamespace-autoclean-perl"; "libsub-install-perl" }
+"mode" -> "apt"
+"version" -> "0.10-2"
+"url" -> "https://metacpan.org/release/MooseX-MultiMethods"
+)

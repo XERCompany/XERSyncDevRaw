@@ -1,0 +1,7 @@
+(
+"target" -> "libspatialaudio0"
+"deps" -> { "libc6"; "libgcc-s1"; "libmysofa1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.3.0+git20180730+dfsg1-2build1"
+"url" -> "https://github.com/videolabs/libspatialaudio"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfishsound1-dev"
+"deps" -> { "libfishsound1"; "libspeex-dev"; "libvorbis-dev"; "libflac-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0-8"
+"url" -> "https://xiph.org/fishsound/"
+)

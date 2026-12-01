@@ -1,0 +1,7 @@
+(
+"target" -> "libgoa-1.0-0b"
+"deps" -> { "libgoa-1.0-common"; "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "3.44.0-1ubuntu1"
+"url" -> "https://wiki.gnome.org/Projects/GnomeOnlineAccounts"
+)

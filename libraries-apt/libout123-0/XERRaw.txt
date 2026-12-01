@@ -1,0 +1,7 @@
+(
+"target" -> "libout123-0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.29.3-1ubuntu0.1"
+"url" -> "http://mpg123.org/"
+)

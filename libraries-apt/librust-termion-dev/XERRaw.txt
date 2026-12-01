@@ -1,0 +1,6 @@
+(
+"target" -> "librust-termion-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5.6-1"
+)

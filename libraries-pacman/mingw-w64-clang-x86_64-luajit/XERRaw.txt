@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-luajit"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.1.1793275035-1"
+"url" -> "https://luajit.org/"
+)

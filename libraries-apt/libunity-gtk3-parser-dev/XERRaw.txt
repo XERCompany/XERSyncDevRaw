@@ -1,0 +1,7 @@
+(
+"target" -> "libunity-gtk3-parser-dev"
+"deps" -> { "libgtk-3-dev"; "libunity-gtk-parser-dev-common"; "libunity-gtk3-parser0" }
+"mode" -> "apt"
+"version" -> "0.0.0+18.04.20171202-0ubuntu3"
+"url" -> "https://code.launchpad.net/unity-gtk-module"
+)

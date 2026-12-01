@@ -1,0 +1,7 @@
+(
+"target" -> "libcob5"
+"deps" -> { "libc6"; "libgmp10"; "libncursesw6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "4.0~early~20200606-6"
+"url" -> "https://www.gnu.org/software/gnucobol/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libprotocol-websocket-perl"
+"deps" -> { "libdigest-sha-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.26-2"
+"url" -> "https://metacpan.org/release/Protocol-WebSocket"
+)

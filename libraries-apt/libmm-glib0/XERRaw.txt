@@ -1,0 +1,7 @@
+(
+"target" -> "libmm-glib0"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "1.20.0-1~ubuntu22.04.4"
+"url" -> "https://www.freedesktop.org/wiki/Software/ModemManager/"
+)

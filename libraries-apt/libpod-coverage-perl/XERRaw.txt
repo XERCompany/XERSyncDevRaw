@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-coverage-perl"
+"deps" -> { "libdevel-symdump-perl"; "libpod-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.23-2"
+"url" -> "https://metacpan.org/release/Pod-Coverage"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblambdaisland-uri-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "1.13.95-2"
+"url" -> "https://github.com/lambdaisland/uri"
+)

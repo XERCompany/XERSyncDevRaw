@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tfel"
+"deps" -> { "mingw-w64-clang-x86_64-gnuplot" }
+"mode" -> "pacman"
+"version" -> "5.1.0-3"
+"url" -> "https://thelfer.github.io/tfel/web/index.html"
+)

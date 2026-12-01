@@ -1,0 +1,7 @@
+(
+"target" -> "libpaq0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.5-4build2"
+"url" -> "http://ll-plugins.nongnu.org/hacking.html"
+)

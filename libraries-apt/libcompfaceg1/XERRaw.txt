@@ -1,0 +1,6 @@
+(
+"target" -> "libcompfaceg1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:1.5.2-5.1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libspfft1"
+"deps" -> { "libc6"; "libfftw3-double3"; "libgcc-s1"; "libgomp1"; "libopenmpi3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.6-1"
+"url" -> "https://github.com/eth-cscs/SpFFT"
+)

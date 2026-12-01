@@ -1,0 +1,7 @@
+(
+"target" -> "libmarc-crosswalk-dublincore-perl"
+"deps" -> { "libmarc-record-perl"; "libdublincore-record-perl" }
+"mode" -> "apt"
+"version" -> "0.02-3.1"
+"url" -> "https://metacpan.org/release/MARC-Crosswalk-DublinCore"
+)

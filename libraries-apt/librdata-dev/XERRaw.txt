@@ -1,0 +1,7 @@
+(
+"target" -> "librdata-dev"
+"deps" -> { "librdata0" }
+"mode" -> "apt"
+"version" -> "0~20210223+git-85757dc6-2"
+"url" -> "https://github.com/WizardMac/librdata"
+)

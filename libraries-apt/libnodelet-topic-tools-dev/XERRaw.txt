@@ -1,0 +1,7 @@
+(
+"target" -> "libnodelet-topic-tools-dev"
+"deps" -> { "libboost-thread-dev"; "libboost-dev"; "libdynamic-reconfigure-config-init-mutex-dev" }
+"mode" -> "apt"
+"version" -> "1.10.2-1build3"
+"url" -> "https://wiki.ros.org/nodelet_core"
+)

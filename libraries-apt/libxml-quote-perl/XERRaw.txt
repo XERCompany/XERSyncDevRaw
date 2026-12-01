@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-quote-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.02-4build4"
+"url" -> "https://metacpan.org/release/XML-Quote"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwxgtk-webview3.0-gtk3-0v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libgtk-3-0"; "libstdc++6"; "libwebkit2gtk-4.0-37"; "libwxbase3.0-0v5"; "libwxgtk3.0-gtk3-0v5" }
+"mode" -> "apt"
+"version" -> "3.0.5.1+dfsg-4"
+"url" -> "https://www.wxwidgets.org/"
+)

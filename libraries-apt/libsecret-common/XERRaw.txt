@@ -1,0 +1,7 @@
+(
+"target" -> "libsecret-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.20.5-2"
+"url" -> "https://wiki.gnome.org/Projects/Libsecret"
+)

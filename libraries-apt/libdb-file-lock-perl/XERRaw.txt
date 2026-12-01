@@ -1,0 +1,7 @@
+(
+"target" -> "libdb-file-lock-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.05-4.1"
+"url" -> "https://metacpan.org/release/DB_File-Lock"
+)

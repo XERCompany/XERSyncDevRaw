@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-authnz-pam"
+"deps" -> { "libc6"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "1.2.1-1"
+"url" -> "http://www.adelton.com/apache/mod_authnz_pam/"
+)

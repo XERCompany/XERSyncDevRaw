@@ -1,0 +1,7 @@
+(
+"target" -> "libsdpa-dev"
+"deps" -> { "libopenblas-pthread-dev"; "libmumps-seq-dev"; "libscotch-dev" }
+"mode" -> "apt"
+"version" -> "7.3.15+dfsg-1build1"
+"url" -> "http://sdpa.sourceforge.net/"
+)

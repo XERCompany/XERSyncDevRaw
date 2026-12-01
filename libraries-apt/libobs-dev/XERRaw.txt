@@ -1,0 +1,7 @@
+(
+"target" -> "libobs-dev"
+"deps" -> { "libobs0"; "libsimde-dev"; "libx11-dev" }
+"mode" -> "apt"
+"version" -> "27.2.3+dfsg1-1"
+"url" -> "https://obsproject.com"
+)

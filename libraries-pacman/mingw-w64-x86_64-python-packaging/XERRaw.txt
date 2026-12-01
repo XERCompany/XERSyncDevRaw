@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-packaging"
+"deps" -> { "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "26.4-1"
+"url" -> "https://github.com/pypa/packaging"
+)

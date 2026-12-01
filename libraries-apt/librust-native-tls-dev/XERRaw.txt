@@ -1,0 +1,6 @@
+(
+"target" -> "librust-native-tls-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.8-1"
+)

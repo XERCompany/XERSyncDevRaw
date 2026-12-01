@@ -1,0 +1,7 @@
+(
+"target" -> "libzip-ocaml"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.11-1build1"
+"url" -> "https://github.com/xavierleroy/camlzip/"
+)

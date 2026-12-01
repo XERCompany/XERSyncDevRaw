@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-json-editor"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.3.2+ds-2"
+"url" -> "https://github.com/json-editor/json-editor#readme"
+)

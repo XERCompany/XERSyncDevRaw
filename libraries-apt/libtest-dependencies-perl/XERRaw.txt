@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-dependencies-perl"
+"deps" -> { "libb-perlreq-perl"; "libfile-find-rule-perl-perl"; "libmodule-corelist-perl"; "libpod-strip-perl" }
+"mode" -> "apt"
+"version" -> "0.30-1"
+"url" -> "https://metacpan.org/release/Test-Dependencies"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-sasl-cyrus-perl"
+"deps" -> { "libc6"; "libsasl2-2"; "libauthen-sasl-perl" }
+"mode" -> "apt"
+"version" -> "0.13-server-12build1"
+"url" -> "https://cpan.metacpan.org/authors/id/P/PB/PBOETTCH/"
+)

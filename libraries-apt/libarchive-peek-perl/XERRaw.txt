@@ -1,0 +1,7 @@
+(
+"target" -> "libarchive-peek-perl"
+"deps" -> { "libarchive-zip-perl"; "libmoo-perl"; "libtypes-path-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.37-1"
+"url" -> "https://metacpan.org/release/Archive-Peek"
+)

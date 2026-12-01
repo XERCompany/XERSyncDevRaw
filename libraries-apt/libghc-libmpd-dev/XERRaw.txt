@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-libmpd-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.9.1.0-1build2"
+"url" -> "https://github.com/vimus/libmpd-haskell#readme"
+)

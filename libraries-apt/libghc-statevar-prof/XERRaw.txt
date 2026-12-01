@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-statevar-prof"
+"deps" -> { "libghc-statevar-dev" }
+"mode" -> "apt"
+"version" -> "1.2-1build2"
+"url" -> "https://github.com/haskell-opengl/StateVar"
+)

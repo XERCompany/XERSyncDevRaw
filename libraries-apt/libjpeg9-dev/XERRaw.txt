@@ -1,0 +1,6 @@
+(
+"target" -> "libjpeg9-dev"
+"deps" -> { "libjpeg9" }
+"mode" -> "apt"
+"version" -> "1:9d-1"
+)

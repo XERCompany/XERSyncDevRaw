@@ -1,0 +1,7 @@
+(
+"target" -> "libaccounts-qt5-dev"
+"deps" -> { "libaccounts-qt5-1" }
+"mode" -> "apt"
+"version" -> "1.16-2"
+"url" -> "https://gitlab.com/accounts-sso/libaccounts-qt"
+)

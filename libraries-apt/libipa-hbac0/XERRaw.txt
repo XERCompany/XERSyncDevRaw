@@ -1,0 +1,7 @@
+(
+"target" -> "libipa-hbac0"
+"deps" -> { "libc6"; "libunistring2" }
+"mode" -> "apt"
+"version" -> "2.6.3-1ubuntu3.9"
+"url" -> "https://github.com/SSSD/sssd"
+)

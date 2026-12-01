@@ -1,0 +1,7 @@
+(
+"target" -> "libclalsadrv2"
+"deps" -> { "libasound2"; "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.0.0-3.1"
+"url" -> "http://www.kokkinizita.net/linuxaudio/"
+)

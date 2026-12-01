@@ -1,0 +1,7 @@
+(
+"target" -> "libnotify3.0-cil"
+"deps" -> { "libdbus-glib2.0-cil"; "libdbus2.0-cil"; "libgdk3.0-cil"; "libglib3.0-cil"; "libgtk3.0-cil"; "libmono-corlib4.5-cil" }
+"mode" -> "apt"
+"version" -> "3.0.3-3"
+"url" -> "https://www.meebey.net/projects/notify-sharp/"
+)

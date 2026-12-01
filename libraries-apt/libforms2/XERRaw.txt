@@ -1,0 +1,7 @@
+(
+"target" -> "libforms2"
+"deps" -> { "libc6"; "libjpeg8"; "libx11-6"; "libxpm4" }
+"mode" -> "apt"
+"version" -> "1.2.3-1.6"
+"url" -> "http://savannah.nongnu.org/projects/xforms/"
+)

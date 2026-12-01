@@ -1,0 +1,7 @@
+(
+"target" -> "librust-grep-cli-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.6-2"
+"url" -> "https://github.com/BurntSushi/ripgrep/tree/master/crates/cli"
+)

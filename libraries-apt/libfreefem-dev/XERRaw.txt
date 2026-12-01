@@ -1,0 +1,7 @@
+(
+"target" -> "libfreefem-dev"
+"deps" -> { "libfreefem0" }
+"mode" -> "apt"
+"version" -> "3.5.8-7build1"
+"url" -> "http://kfem.sourceforge.net"
+)

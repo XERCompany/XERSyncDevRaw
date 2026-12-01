@@ -1,0 +1,7 @@
+(
+"target" -> "libjlibeps-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.ds3-4"
+"url" -> "http://jlibeps.sourceforge.net/"
+)

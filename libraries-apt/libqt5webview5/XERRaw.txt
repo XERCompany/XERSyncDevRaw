@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5webview5"
+"deps" -> { "libc6"; "libqt5core5a"; "libqt5gui5"; "libqt5qml5"; "libqt5quick5"; "libqt5webengine5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.15.3-1build1"
+"url" -> "https://doc.qt.io/qt-5/qtwebview-index.html"
+)

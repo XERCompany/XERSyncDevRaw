@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-elemental-perlmunger-perl"
+"deps" -> { "libmoose-perl"; "libnamespace-autoclean-perl"; "libparams-util-perl"; "libpod-elemental-perl"; "libppi-perl" }
+"mode" -> "apt"
+"version" -> "0.200006-1.1"
+"url" -> "https://metacpan.org/release/Pod-Elemental-PerlMunger"
+)

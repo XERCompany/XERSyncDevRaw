@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-numba"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-llvmlite"; "mingw-w64-clang-x86_64-python-numpy" }
+"mode" -> "pacman"
+"version" -> "0.68.1-1"
+"url" -> "https://numba.pydata.org/"
+)

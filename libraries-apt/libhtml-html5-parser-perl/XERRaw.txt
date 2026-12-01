@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-html5-parser-perl"
+"deps" -> { "libhtml-html5-entities-perl"; "libio-html-perl"; "libtry-tiny-perl"; "liburi-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.992-1"
+"url" -> "https://metacpan.org/release/HTML-HTML5-Parser"
+)

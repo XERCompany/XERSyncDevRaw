@@ -1,0 +1,7 @@
+(
+"target" -> "libva2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.14.0-1"
+"url" -> "https://01.org/linuxmedia/vaapi"
+)

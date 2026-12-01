@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tklib"
+"deps" -> { "mingw-w64-clang-x86_64-tk"; "mingw-w64-clang-x86_64-tcllib" }
+"mode" -> "pacman"
+"version" -> "0.9.0+2.8e1164d322-1"
+"url" -> "https://core.tcl.tk/tklib/home"
+)

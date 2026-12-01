@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-simpletable-autowidth-perl"
+"deps" -> { "libmoo-perl"; "libtext-simpletable-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1.1"
+"url" -> "https://metacpan.org/release/Text-SimpleTable-AutoWidth"
+)

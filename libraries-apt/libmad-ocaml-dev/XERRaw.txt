@@ -1,0 +1,7 @@
+(
+"target" -> "libmad-ocaml-dev"
+"deps" -> { "libmad0-dev"; "libmad-ocaml" }
+"mode" -> "apt"
+"version" -> "0.5.0-1build1"
+"url" -> "https://github.com/savonet/ocaml-mad"
+)

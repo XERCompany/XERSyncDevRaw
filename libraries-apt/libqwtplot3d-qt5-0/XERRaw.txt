@@ -1,0 +1,7 @@
+(
+"target" -> "libqwtplot3d-qt5-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libgl1"; "libglu1-mesa"; "libqt5core5a"; "libqt5gui5"; "libqt5opengl5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.2.7+svn191+gcc7-3build1"
+"url" -> "http://qwtplot3d.sourceforge.net"
+)

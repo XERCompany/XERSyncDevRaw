@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-weaver-section-support-perl"
+"deps" -> { "libmoose-perl"; "libpod-weaver-perl"; "libppix-documentname-perl" }
+"mode" -> "apt"
+"version" -> "1.013-1"
+"url" -> "https://metacpan.org/release/Pod-Weaver-Section-Support"
+)

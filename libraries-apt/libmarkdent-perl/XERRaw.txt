@@ -1,0 +1,7 @@
+(
+"target" -> "libmarkdent-perl"
+"deps" -> { "libfile-slurper-perl"; "libgetopt-long-descriptive-perl"; "libhtml-parser-perl"; "liblist-allutils-perl"; "libmodule-runtime-perl"; "libmoose-perl"; "libmoosex-getopt-perl"; "libmoosex-role-parameterized-perl"; "libmoosex-semiaffordanceaccessor-perl"; "libmoosex-strictconstructor-perl"; "libnamespace-autoclean-perl"; "libparams-validationcompiler-perl"; "libspecio-perl"; "libtree-simple-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.40-1"
+"url" -> "https://metacpan.org/release/Markdent"
+)

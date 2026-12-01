@@ -1,0 +1,7 @@
+(
+"target" -> "libcurator-recipes-java"
+"deps" -> { "libcurator-framework-java" }
+"mode" -> "apt"
+"version" -> "2.7.1-3"
+"url" -> "http://curator.apache.org"
+)

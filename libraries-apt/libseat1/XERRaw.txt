@@ -1,0 +1,7 @@
+(
+"target" -> "libseat1"
+"deps" -> { "libc6"; "libsystemd0" }
+"mode" -> "apt"
+"version" -> "0.6.4-1"
+"url" -> "https://git.sr.ht/~kennylevinsen/seatd"
+)

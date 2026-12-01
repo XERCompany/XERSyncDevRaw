@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlunit-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6-2"
+"url" -> "http://www.xmlunit.org"
+)

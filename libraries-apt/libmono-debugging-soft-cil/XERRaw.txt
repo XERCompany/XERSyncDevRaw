@@ -1,0 +1,7 @@
+(
+"target" -> "libmono-debugging-soft-cil"
+"deps" -> { "libc6"; "libmono-corlib4.5-cil"; "libmono-debugger-soft-cil"; "libmono-debugging-cil"; "libmono-system-core4.0-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "0+20131201.3459502-1.1"
+"url" -> "https://github.com/mono/debugger-libs"
+)

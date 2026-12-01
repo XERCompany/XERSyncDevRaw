@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-openssl-bignum-perl"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.09-1build7"
+"url" -> "http://perl-openssl.sourceforge.net/"
+)

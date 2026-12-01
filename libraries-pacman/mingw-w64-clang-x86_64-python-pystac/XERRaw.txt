@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pystac"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-dateutil" }
+"mode" -> "pacman"
+"version" -> "1.14.3-2"
+"url" -> "https://pystac.readthedocs.io/"
+)

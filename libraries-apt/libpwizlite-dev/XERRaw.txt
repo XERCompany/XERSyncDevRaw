@@ -1,0 +1,7 @@
+(
+"target" -> "libpwizlite-dev"
+"deps" -> { "libpwizlite3" }
+"mode" -> "apt"
+"version" -> "3.0.3-1build1"
+"url" -> "https://salsa.debian.org/debichem-team/libpwizlite"
+)

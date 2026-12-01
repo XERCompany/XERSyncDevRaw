@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-generics-sop-prof"
+"deps" -> { "libghc-generics-sop-dev" }
+"mode" -> "apt"
+"version" -> "0.5.1.0-2build2"
+"url" -> "https://hackage.haskell.org/package/generics-sop"
+)

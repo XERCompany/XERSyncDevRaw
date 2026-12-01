@@ -1,0 +1,7 @@
+(
+"target" -> "libipc-run-safehandles-perl"
+"deps" -> { "liblist-moreutils-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2"
+"url" -> "https://metacpan.org/release/IPC-Run-SafeHandles/"
+)

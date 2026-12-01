@@ -1,0 +1,7 @@
+(
+"target" -> "libfli-dev"
+"deps" -> { "libfli2" }
+"mode" -> "apt"
+"version" -> "2.0-2"
+"url" -> "https://github.com/indilib/indi-3rdparty"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjq1"
+"deps" -> { "libc6"; "libonig5" }
+"mode" -> "apt"
+"version" -> "1.6-2.1ubuntu3.3"
+"url" -> "https://github.com/stedolan/jq"
+)

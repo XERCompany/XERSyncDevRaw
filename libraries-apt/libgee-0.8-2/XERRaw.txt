@@ -1,0 +1,7 @@
+(
+"target" -> "libgee-0.8-2"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "0.20.5-2"
+"url" -> "https://wiki.gnome.org/Projects/Libgee"
+)

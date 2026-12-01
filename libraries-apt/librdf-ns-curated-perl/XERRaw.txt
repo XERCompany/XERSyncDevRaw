@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-ns-curated-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.004-2"
+"url" -> "https://metacpan.org/release/RDF-NS-Curated"
+)

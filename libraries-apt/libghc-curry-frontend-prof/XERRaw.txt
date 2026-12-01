@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-curry-frontend-prof"
+"deps" -> { "libghc-curry-frontend-dev" }
+"mode" -> "apt"
+"version" -> "2.0.0-2build1"
+"url" -> "http://curry-language.org"
+)

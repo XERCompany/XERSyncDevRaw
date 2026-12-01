@@ -1,0 +1,7 @@
+(
+"target" -> "libtickit-async-perl"
+"deps" -> { "libio-async-perl"; "libtickit-perl" }
+"mode" -> "apt"
+"version" -> "0.24-2build2"
+"url" -> "https://metacpan.org/release/Tickit-Async"
+)

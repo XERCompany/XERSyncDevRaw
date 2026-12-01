@@ -1,0 +1,7 @@
+(
+"target" -> "libresteasy3.0-java"
+"deps" -> { "libcommons-io-java"; "libhttpclient-java"; "libjackson-json-java"; "libjackson2-annotations-java"; "libjackson2-core-java"; "libjackson2-databind-java"; "libjackson2-jaxrs-providers-java"; "libjaxb-api-java"; "libjaxb-java"; "libjaxrs-api-java"; "libjboss-logging-java"; "libjboss-logging-tools-java"; "libjettison-java"; "libtomcat9-java"; "libyaml-snake-java" }
+"mode" -> "apt"
+"version" -> "3.0.26-3"
+"url" -> "http://rest-easy.org"
+)

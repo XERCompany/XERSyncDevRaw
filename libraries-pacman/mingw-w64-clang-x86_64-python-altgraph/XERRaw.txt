@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-altgraph"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-setuptools" }
+"mode" -> "pacman"
+"version" -> "0.17.5-3"
+"url" -> "https://altgraph.readthedocs.io/"
+)

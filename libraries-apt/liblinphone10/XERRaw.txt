@@ -1,0 +1,7 @@
+(
+"target" -> "liblinphone10"
+"deps" -> { "libbctoolbox1"; "libbelcard1"; "libbellesip1"; "libbelr1"; "libc6"; "libgcc-s1"; "libmediastreamer11"; "libortp15"; "libsoci-sqlite3-4.0"; "libsqlite3-0"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "4.4.21-2"
+"url" -> "http://www.linphone.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-dimensional-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.3-2build2"
+"url" -> "https://github.com/bjornbm/dimensional/"
+)

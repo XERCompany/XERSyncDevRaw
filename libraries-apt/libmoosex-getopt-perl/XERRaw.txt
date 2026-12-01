@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-getopt-perl"
+"deps" -> { "libgetopt-long-descriptive-perl"; "libmoose-perl"; "libmoosex-role-parameterized-perl"; "libnamespace-autoclean-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.75-1build3"
+"url" -> "https://metacpan.org/release/MooseX-Getopt"
+)

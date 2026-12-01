@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-persistent-sqlite-prof"
+"deps" -> { "libghc-persistent-sqlite-dev" }
+"mode" -> "apt"
+"version" -> "2.10.6.2-1build6"
+"url" -> "http://www.yesodweb.com/book/persistent"
+)

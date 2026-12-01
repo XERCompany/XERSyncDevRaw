@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-vsgxchange-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.1.11-5"
+"url" -> "http://www.vulkanscenegraph.org/"
+)

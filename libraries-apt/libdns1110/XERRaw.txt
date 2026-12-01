@@ -1,0 +1,7 @@
+(
+"target" -> "libdns1110"
+"deps" -> { "libisc1105"; "libc6"; "libgssapi-krb5-2"; "libkrb5-3"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1:9.11.19+dfsg-2.1ubuntu3"
+"url" -> "https://www.isc.org/downloads/bind/"
+)

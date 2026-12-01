@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-sphinxdoc"
+"deps" -> { "libjs-jquery"; "libjs-underscore" }
+"mode" -> "apt"
+"version" -> "4.3.2-1"
+"url" -> "https://www.sphinx-doc.org/"
+)

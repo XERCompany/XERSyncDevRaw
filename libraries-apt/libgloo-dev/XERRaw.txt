@@ -1,0 +1,7 @@
+(
+"target" -> "libgloo-dev"
+"deps" -> { "libgloo0"; "libhiredis-dev"; "libibverbs-dev" }
+"mode" -> "apt"
+"version" -> "0.0~git20200918.3dc0328-4"
+"url" -> "https://github.com/facebookincubator/gloo"
+)

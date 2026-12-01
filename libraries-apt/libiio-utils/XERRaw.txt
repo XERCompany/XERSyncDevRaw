@@ -1,0 +1,7 @@
+(
+"target" -> "libiio-utils"
+"deps" -> { "libiio0"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.23-2"
+"url" -> "https://github.com/analogdevicesinc/libiio"
+)

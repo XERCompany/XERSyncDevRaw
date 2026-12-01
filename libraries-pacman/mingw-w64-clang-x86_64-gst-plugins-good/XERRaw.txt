@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gst-plugins-good"
+"deps" -> { "mingw-w64-clang-x86_64-bzip2"; "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-flac"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gst-plugins-base"; "mingw-w64-clang-x86_64-gstreamer"; "mingw-w64-clang-x86_64-lame"; "mingw-w64-clang-x86_64-libcaca"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libshout"; "mingw-w64-clang-x86_64-libsoup3"; "mingw-w64-clang-x86_64-libvpx"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-mpg123"; "mingw-w64-clang-x86_64-opencore-amr"; "mingw-w64-clang-x86_64-speex"; "mingw-w64-clang-x86_64-taglib"; "mingw-w64-clang-x86_64-twolame"; "mingw-w64-clang-x86_64-wavpack"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.28.9-1"
+"url" -> "https://gstreamer.freedesktop.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblexical-var-perl"
+"deps" -> { "libc6"; "liblexical-sealrequirehints-perl" }
+"mode" -> "apt"
+"version" -> "0.009-3build7"
+"url" -> "https://metacpan.org/release/Lexical-Var"
+)

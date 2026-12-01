@@ -1,0 +1,7 @@
+(
+"target" -> "libanfo0-dev"
+"deps" -> { "libanfo0"; "libbz2-dev"; "libelk0-dev"; "libprotobuf-dev" }
+"mode" -> "apt"
+"version" -> "0.98-9"
+"url" -> "https://bioinf.eva.mpg.de/anfo/"
+)

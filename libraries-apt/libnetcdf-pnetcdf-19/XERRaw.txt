@@ -1,0 +1,7 @@
+(
+"target" -> "libnetcdf-pnetcdf-19"
+"deps" -> { "libc6"; "libcurl4"; "libhdf5-openmpi-103-1"; "libhdf5-openmpi-hl-100"; "libopenmpi3"; "libpnetcdf0d" }
+"mode" -> "apt"
+"version" -> "1:4.8.1-2"
+"url" -> "http://www.unidata.ucar.edu/software/netcdf/"
+)

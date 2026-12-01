@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-authorization-acl-perl"
+"deps" -> { "libcatalyst-perl"; "libcatalyst-plugin-authentication-perl"; "libcatalyst-plugin-authorization-roles-perl"; "libclass-data-inheritable-perl"; "libclass-throwable-perl"; "libmoose-perl"; "libmro-compat-perl"; "libnamespace-autoclean-perl"; "libtree-simple-perl"; "libtree-simple-visitorfactory-perl" }
+"mode" -> "apt"
+"version" -> "0.16-1.1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Authorization-ACL"
+)

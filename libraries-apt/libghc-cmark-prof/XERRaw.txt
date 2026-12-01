@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cmark-prof"
+"deps" -> { "libghc-cmark-dev" }
+"mode" -> "apt"
+"version" -> "0.6+ds1-3build4"
+"url" -> "https://github.com/jgm/cmark-hs"
+)

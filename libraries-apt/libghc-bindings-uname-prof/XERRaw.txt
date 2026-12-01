@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bindings-uname-prof"
+"deps" -> { "libghc-bindings-uname-dev" }
+"mode" -> "apt"
+"version" -> "0.1-4build2"
+"url" -> "https://hackage.haskell.org/package/bindings-uname"
+)

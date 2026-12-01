@@ -1,0 +1,7 @@
+(
+"target" -> "libembryo1"
+"deps" -> { "libc6"; "libeina1a" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "https://www.enlightenment.org"
+)

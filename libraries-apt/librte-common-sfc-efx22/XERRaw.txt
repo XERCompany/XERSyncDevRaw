@@ -1,0 +1,7 @@
+(
+"target" -> "librte-common-sfc-efx22"
+"deps" -> { "libbsd0"; "libc6"; "libfdt1"; "libnuma1"; "librte-bus-pci22"; "librte-eal22"; "librte-kvargs22"; "librte-pci22"; "librte-telemetry22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://doc.dpdk.org/guides/nics/sfc_efx.html"
+)

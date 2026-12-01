@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-libclc"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "23.1.6-1"
+"url" -> "https://libclc.llvm.org/"
+)

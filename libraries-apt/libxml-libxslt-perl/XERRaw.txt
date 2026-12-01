@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-libxslt-perl"
+"deps" -> { "libc6"; "libxml2"; "libxslt1.1"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "1.99-1build2"
+"url" -> "https://metacpan.org/release/XML-LibXSLT"
+)

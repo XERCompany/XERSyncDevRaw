@@ -1,0 +1,7 @@
+(
+"target" -> "libadasockets10-dev"
+"deps" -> { "libadasockets10" }
+"mode" -> "apt"
+"version" -> "1.12-2"
+"url" -> "https://www.rfc1149.net/devel/adasockets.html"
+)

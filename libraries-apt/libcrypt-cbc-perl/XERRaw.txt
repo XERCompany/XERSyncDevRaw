@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-cbc-perl"
+"deps" -> { "libcrypt-pbkdf2-perl"; "libcrypt-rijndael-perl"; "libcryptx-perl" }
+"mode" -> "apt"
+"version" -> "3.04-3"
+"url" -> "https://metacpan.org/release/Crypt-CBC"
+)

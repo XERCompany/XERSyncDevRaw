@@ -1,0 +1,7 @@
+(
+"target" -> "libdbm-deep-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0016-1"
+"url" -> "https://metacpan.org/release/DBM-Deep"
+)

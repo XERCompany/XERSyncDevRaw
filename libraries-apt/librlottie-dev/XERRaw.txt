@@ -1,0 +1,7 @@
+(
+"target" -> "librlottie-dev"
+"deps" -> { "librlottie0-1" }
+"mode" -> "apt"
+"version" -> "0.1+dfsg-2"
+"url" -> "https://github.com/Samsung/rlottie"
+)

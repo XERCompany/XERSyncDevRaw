@@ -1,0 +1,7 @@
+(
+"target" -> "libconsole-bridge-dev"
+"deps" -> { "libconsole-bridge1.0" }
+"mode" -> "apt"
+"version" -> "1.0.1+dfsg2-3"
+"url" -> "https://github.com/ros/console_bridge"
+)

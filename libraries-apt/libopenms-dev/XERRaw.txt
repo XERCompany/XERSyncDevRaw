@@ -1,0 +1,7 @@
+(
+"target" -> "libopenms-dev"
+"deps" -> { "libopenms2.6.0" }
+"mode" -> "apt"
+"version" -> "2.6.0+cleaned1-3build1"
+"url" -> "http://www.openms.de"
+)

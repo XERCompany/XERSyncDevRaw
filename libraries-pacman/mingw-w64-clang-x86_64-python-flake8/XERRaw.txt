@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-flake8"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-mccabe"; "mingw-w64-clang-x86_64-python-pycodestyle"; "mingw-w64-clang-x86_64-python-pyflakes" }
+"mode" -> "pacman"
+"version" -> "7.5.0-1"
+"url" -> "https://flake8.pycqa.org/"
+)

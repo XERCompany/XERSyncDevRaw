@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-authentication-store-htpasswd-perl"
+"deps" -> { "libauthen-htpasswd-perl"; "libcatalyst-plugin-authentication-perl"; "libclass-accessor-perl"; "libcrypt-passwdmd5-perl" }
+"mode" -> "apt"
+"version" -> "1.006-2"
+"url" -> "https://metacpan.org/release/Catalyst-Authentication-Store-Htpasswd"
+)

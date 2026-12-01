@@ -1,0 +1,7 @@
+(
+"target" -> "libodb-boost-dev"
+"deps" -> { "libodb-boost-2.4"; "libodb-dev" }
+"mode" -> "apt"
+"version" -> "2.4.0-1build3"
+"url" -> "http://www.codesynthesis.com/products/odb"
+)

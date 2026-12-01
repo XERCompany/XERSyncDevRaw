@@ -1,0 +1,7 @@
+(
+"target" -> "libvw-dev"
+"deps" -> { "libvw0" }
+"mode" -> "apt"
+"version" -> "8.6.1.dfsg1-1build3"
+"url" -> "http://hunch.net/~vw/"
+)

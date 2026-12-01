@@ -1,0 +1,7 @@
+(
+"target" -> "libwayland-dev"
+"deps" -> { "libwayland-client0"; "libwayland-server0"; "libwayland-cursor0"; "libwayland-egl1"; "libwayland-bin"; "libffi-dev" }
+"mode" -> "apt"
+"version" -> "1.20.0-1ubuntu0.1"
+"url" -> "https://wayland.freedesktop.org/"
+)

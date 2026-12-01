@@ -1,0 +1,7 @@
+(
+"target" -> "libmount-dev"
+"deps" -> { "libblkid-dev"; "libc6-dev"; "libmount1"; "libselinux1-dev" }
+"mode" -> "apt"
+"version" -> "2.37.2-4ubuntu3.6"
+"url" -> "https://www.kernel.org/pub/linux/utils/util-linux/"
+)

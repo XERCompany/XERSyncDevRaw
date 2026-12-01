@@ -1,0 +1,7 @@
+(
+"target" -> "libperinci-object-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.311-1"
+"url" -> "https://metacpan.org/release/Perinci-Object"
+)

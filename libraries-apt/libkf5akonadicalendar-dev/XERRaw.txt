@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5akonadicalendar-dev"
+"deps" -> { "libkf5akonadi-dev"; "libkf5akonadicalendar5abi2"; "libkf5akonadicontact-dev"; "libkf5calendarcore-dev" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/akonadi-calendar"
+)

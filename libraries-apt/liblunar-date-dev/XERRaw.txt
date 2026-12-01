@@ -1,0 +1,7 @@
+(
+"target" -> "liblunar-date-dev"
+"deps" -> { "liblunar-date-3.0-1" }
+"mode" -> "apt"
+"version" -> "3.0.1-2"
+"url" -> "https://github.com/yetist/lunar-date"
+)

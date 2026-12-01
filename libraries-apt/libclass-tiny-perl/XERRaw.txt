@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-tiny-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.008-1"
+"url" -> "https://metacpan.org/release/Class-Tiny"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libyanfs-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0+cvs20070825-4.1"
+"url" -> "https://yanfs.dev.java.net/"
+)

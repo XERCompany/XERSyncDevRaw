@@ -1,0 +1,7 @@
+(
+"target" -> "libshout-idjc-dev"
+"deps" -> { "libogg-dev"; "libshout-idjc3"; "libspeex-dev"; "libtheora-dev"; "libvorbis-dev" }
+"mode" -> "apt"
+"version" -> "2.4.3-1"
+"url" -> "http://idjc.sourceforge.net"
+)

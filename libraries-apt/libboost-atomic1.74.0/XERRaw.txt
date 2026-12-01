@@ -1,0 +1,7 @@
+(
+"target" -> "libboost-atomic1.74.0"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.74.0-14ubuntu3"
+"url" -> "http://www.boost.org/libs/atomic/"
+)

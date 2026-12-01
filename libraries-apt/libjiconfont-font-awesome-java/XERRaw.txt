@@ -1,0 +1,7 @@
+(
+"target" -> "libjiconfont-font-awesome-java"
+"deps" -> { "libjiconfont-java" }
+"mode" -> "apt"
+"version" -> "4.7.0.0-2"
+"url" -> "https://github.com/jIconFont/jiconfont-font_awesome"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pip-tools"
+"deps" -> { "mingw-w64-clang-x86_64-python-build"; "mingw-w64-clang-x86_64-python-click"; "mingw-w64-clang-x86_64-python-pip"; "mingw-w64-clang-x86_64-python-pyproject-hooks"; "mingw-w64-clang-x86_64-python-setuptools"; "mingw-w64-clang-x86_64-python-wheel" }
+"mode" -> "pacman"
+"version" -> "7.7.0-1"
+"url" -> "https://pip-tools.readthedocs.io/"
+)

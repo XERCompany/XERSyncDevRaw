@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-esqueleto-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "3.3.3.2-2build1"
+"url" -> "https://github.com/bitemyapp/esqueleto"
+)

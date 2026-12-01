@@ -1,0 +1,7 @@
+(
+"target" -> "libportal-gtk3-dev"
+"deps" -> { "libglib2.0-dev"; "libgtk-3-dev"; "libportal-dev"; "libportal-gtk3-1" }
+"mode" -> "apt"
+"version" -> "0.6-2"
+"url" -> "https://github.com/flatpak/libportal"
+)

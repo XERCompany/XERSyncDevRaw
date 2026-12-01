@@ -1,0 +1,7 @@
+(
+"target" -> "libproc-guard-perl"
+"deps" -> { "libclass-accessor-lite-perl" }
+"mode" -> "apt"
+"version" -> "0.07-1.1"
+"url" -> "https://metacpan.org/release/Proc-Guard"
+)

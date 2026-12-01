@@ -1,0 +1,7 @@
+(
+"target" -> "librole-tiny-perl"
+"deps" -> { "libclass-method-modifiers-perl" }
+"mode" -> "apt"
+"version" -> "2.002004-1"
+"url" -> "https://metacpan.org/release/Role-Tiny"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxc9"
+"deps" -> { "libc6"; "libgfortran5" }
+"mode" -> "apt"
+"version" -> "5.1.7-1ubuntu1"
+"url" -> "http://www.tddft.org/programs/octopus/wiki/index.php/Libxc"
+)

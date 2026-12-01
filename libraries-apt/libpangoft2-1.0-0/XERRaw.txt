@@ -1,0 +1,7 @@
+(
+"target" -> "libpangoft2-1.0-0"
+"deps" -> { "libc6"; "libfontconfig1"; "libfreetype6"; "libglib2.0-0"; "libharfbuzz0b"; "libpango-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.50.6+ds-2ubuntu1"
+"url" -> "https://www.pango.org/"
+)

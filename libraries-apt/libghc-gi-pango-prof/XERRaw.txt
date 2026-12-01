@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gi-pango-prof"
+"deps" -> { "libghc-gi-pango-dev" }
+"mode" -> "apt"
+"version" -> "1.0.23-1build1"
+"url" -> "https://github.com/haskell-gi/haskell-gi"
+)

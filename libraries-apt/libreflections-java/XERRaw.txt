@@ -1,0 +1,7 @@
+(
+"target" -> "libreflections-java"
+"deps" -> { "libdom4j-java"; "libgoogle-gson-java"; "libjavassist-java"; "libservlet-api-java"; "libslf4j-java"; "libhamcrest-java"; "libjboss-vfs-java" }
+"mode" -> "apt"
+"version" -> "0.10.2+dfsg-1"
+"url" -> "https://github.com/ronmamo/reflections"
+)

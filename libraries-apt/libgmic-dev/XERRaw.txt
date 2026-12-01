@@ -1,0 +1,7 @@
+(
+"target" -> "libgmic-dev"
+"deps" -> { "libgmic1" }
+"mode" -> "apt"
+"version" -> "2.9.4-4build1"
+"url" -> "http://gmic.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hierarchical-clustering-prof"
+"deps" -> { "libghc-hierarchical-clustering-dev" }
+"mode" -> "apt"
+"version" -> "0.4.7-1build2"
+"url" -> "https://hackage.haskell.org/package/hierarchical-clustering"
+)

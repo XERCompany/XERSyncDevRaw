@@ -1,0 +1,7 @@
+(
+"target" -> "libbzrtp0"
+"deps" -> { "libbctoolbox1"; "libc6"; "libsqlite3-0"; "libxml2" }
+"mode" -> "apt"
+"version" -> "4.4.13-2"
+"url" -> "https://www.linphone.org/"
+)

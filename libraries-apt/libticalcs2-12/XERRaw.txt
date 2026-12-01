@@ -1,0 +1,7 @@
+(
+"target" -> "libticalcs2-12"
+"deps" -> { "libc6"; "libglib2.0-0"; "libticables2-7"; "libticonv8"; "libtifiles2-10" }
+"mode" -> "apt"
+"version" -> "1.1.9+dfsg-2"
+"url" -> "http://lpg.ticalc.org/prj_tilp/"
+)

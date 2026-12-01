@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gi-dbusmenu-prof"
+"deps" -> { "libghc-gi-dbusmenu-dev" }
+"mode" -> "apt"
+"version" -> "0.4.8-1build1"
+"url" -> "https://github.com/haskell-gi/haskell-gi"
+)

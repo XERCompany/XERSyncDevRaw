@@ -1,0 +1,7 @@
+(
+"target" -> "libreturn-type-perl"
+"deps" -> { "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.007-1"
+"url" -> "https://metacpan.org/release/Return-Type"
+)

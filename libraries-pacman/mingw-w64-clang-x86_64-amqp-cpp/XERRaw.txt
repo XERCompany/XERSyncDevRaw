@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-amqp-cpp"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.3.27-2"
+"url" -> "https://github.com/CopernicaMarketingSoftware/AMQP-CPP"
+)

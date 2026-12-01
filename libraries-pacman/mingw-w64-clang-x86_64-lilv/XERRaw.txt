@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-lilv"
+"deps" -> { "mingw-w64-clang-x86_64-libsndfile"; "mingw-w64-clang-x86_64-serd"; "mingw-w64-clang-x86_64-sord"; "mingw-w64-clang-x86_64-sratom"; "mingw-w64-clang-x86_64-zix" }
+"mode" -> "pacman"
+"version" -> "0.28.0-1"
+"url" -> "https://drobilla.net/software/lilv.html"
+)

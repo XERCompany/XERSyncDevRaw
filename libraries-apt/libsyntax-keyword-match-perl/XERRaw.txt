@@ -1,0 +1,7 @@
+(
+"target" -> "libsyntax-keyword-match-perl"
+"deps" -> { "libxs-parse-keyword-perl" }
+"mode" -> "apt"
+"version" -> "0.08-2build1"
+"url" -> "https://metacpan.org/release/Syntax-Keyword-Match"
+)

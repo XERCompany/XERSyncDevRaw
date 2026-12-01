@@ -1,0 +1,7 @@
+(
+"target" -> "libretro-mupen64plus"
+"deps" -> { "libc6"; "libgcc-s1"; "libgl1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.0+git20160207+dfsg2-1build1"
+"url" -> "http://www.mupen64plus.org/"
+)

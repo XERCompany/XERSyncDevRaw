@@ -1,0 +1,7 @@
+(
+"target" -> "libdebug0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.5.3-6"
+"url" -> "https://devel.ringlet.net/devel/libdebug/"
+)

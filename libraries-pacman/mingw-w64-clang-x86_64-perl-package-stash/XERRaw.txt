@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-package-stash"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-dist-checkconflicts"; "mingw-w64-clang-x86_64-perl-module-implementation"; "mingw-w64-clang-x86_64-perl-package-stash-xs" }
+"mode" -> "pacman"
+"version" -> "0.40-2"
+"url" -> "https://metacpan.org/dist/Package-Stash"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlsec1"
+"deps" -> { "libc6"; "libxml2"; "libxslt1.1" }
+"mode" -> "apt"
+"version" -> "1.2.33-1build2"
+"url" -> "https://www.aleksey.com/xmlsec/"
+)

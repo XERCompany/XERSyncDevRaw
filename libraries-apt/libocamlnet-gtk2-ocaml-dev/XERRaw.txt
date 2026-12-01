@@ -1,0 +1,7 @@
+(
+"target" -> "libocamlnet-gtk2-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.1.9-1build1"
+"url" -> "http://projects.camlcity.org/projects/ocamlnet.html"
+)

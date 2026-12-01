@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5alarmcalendar-dev"
+"deps" -> { "libkf5akonadi-dev"; "libkf5alarmcalendar5abi2"; "libkf5calendarcore-dev"; "libkf5holidays-dev"; "libkf5identitymanagement-dev"; "libkf5kdelibs4support-dev" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/kalarmcal"
+)

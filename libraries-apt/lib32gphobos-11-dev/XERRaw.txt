@@ -1,0 +1,7 @@
+(
+"target" -> "lib32gphobos-11-dev"
+"deps" -> { "lib32gphobos2"; "lib32gcc-11-dev"; "lib32z1-dev" }
+"mode" -> "apt"
+"version" -> "11.2.0-19ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

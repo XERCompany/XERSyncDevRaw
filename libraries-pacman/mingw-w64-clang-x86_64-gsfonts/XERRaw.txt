@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gsfonts"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "20200910-3"
+"url" -> "https://github.com/ArtifexSoftware/urw-base35-fonts"
+)

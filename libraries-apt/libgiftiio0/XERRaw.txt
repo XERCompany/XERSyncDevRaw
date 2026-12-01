@@ -1,0 +1,7 @@
+(
+"target" -> "libgiftiio0"
+"deps" -> { "libc6"; "libexpat1"; "libniftiio2" }
+"mode" -> "apt"
+"version" -> "1.0.9-4"
+"url" -> "http://www.nitrc.org/projects/gifti"
+)

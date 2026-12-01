@@ -1,0 +1,7 @@
+(
+"target" -> "libgspell-1-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.9.1-4"
+"url" -> "https://wiki.gnome.org/Projects/gspell"
+)

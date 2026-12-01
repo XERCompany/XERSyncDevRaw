@@ -1,0 +1,7 @@
+(
+"target" -> "libebook-tools-perl"
+"deps" -> { "libarchive-zip-perl"; "libbit-vector-perl"; "libconfig-inifiles-perl"; "libdate-manip-perl"; "libdbd-sqlite3-perl"; "libdbi-perl"; "libencode-detect-perl"; "libfile-mimeinfo-perl"; "libfile-slurp-perl"; "libfile-which-perl"; "libhtml-parser-perl"; "libimage-size-perl"; "liblingua-en-nameparse-perl"; "liblist-moreutils-perl"; "libmojolicious-perl"; "libossp-uuid-perl"; "libpalm-perl"; "libstring-crc32-perl"; "libtie-ixhash-perl"; "libwww-perl"; "libxml-twig-perl" }
+"mode" -> "apt"
+"version" -> "0.5.4-1.3"
+"url" -> "http://search.cpan.org/dist/EBook-Tools/"
+)

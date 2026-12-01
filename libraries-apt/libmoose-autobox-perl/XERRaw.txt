@@ -1,0 +1,7 @@
+(
+"target" -> "libmoose-autobox-perl"
+"deps" -> { "libautobox-perl"; "liblist-moreutils-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libsyntax-keyword-junction-perl" }
+"mode" -> "apt"
+"version" -> "0.16-1"
+"url" -> "https://metacpan.org/release/Moose-Autobox"
+)

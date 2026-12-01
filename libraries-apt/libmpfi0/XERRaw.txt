@@ -1,0 +1,7 @@
+(
+"target" -> "libmpfi0"
+"deps" -> { "libc6"; "libgmp10"; "libmpfr6" }
+"mode" -> "apt"
+"version" -> "1.5.3+ds-6"
+"url" -> "https://gitlab.inria.fr/mpfi/mpfi"
+)

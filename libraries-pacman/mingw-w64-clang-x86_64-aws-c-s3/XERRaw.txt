@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-aws-c-s3"
+"deps" -> { "mingw-w64-clang-x86_64-aws-c-common"; "mingw-w64-clang-x86_64-aws-c-auth"; "mingw-w64-clang-x86_64-aws-checksums" }
+"mode" -> "pacman"
+"version" -> "1.5.2-1"
+"url" -> "https://github.com/awslabs/aws-c-s3"
+)

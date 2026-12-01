@@ -1,0 +1,7 @@
+(
+"target" -> "libddcutil4"
+"deps" -> { "libc6"; "libglib2.0-0"; "libudev1"; "libusb-1.0-0"; "libx11-6"; "libxrandr2" }
+"mode" -> "apt"
+"version" -> "1.2.2-1"
+"url" -> "https://www.ddcutil.com"
+)

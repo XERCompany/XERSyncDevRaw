@@ -1,0 +1,7 @@
+(
+"target" -> "libjersey1-core-java"
+"deps" -> { "libjsr311-api-java" }
+"mode" -> "apt"
+"version" -> "1.19.3-7"
+"url" -> "https://jersey.java.net"
+)

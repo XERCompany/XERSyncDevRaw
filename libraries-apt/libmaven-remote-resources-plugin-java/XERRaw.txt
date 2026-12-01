@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-remote-resources-plugin-java"
+"deps" -> { "libcommons-io-java"; "libmaven-common-artifact-filters-java"; "libmaven-filtering-java"; "libmaven-resolver-java"; "libmaven3-core-java"; "libplexus-interpolation-java"; "libplexus-resources-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "1.6.0-2"
+"url" -> "http://maven.apache.org/plugins/maven-remote-resources-plugin/"
+)

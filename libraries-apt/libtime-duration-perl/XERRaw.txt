@@ -1,0 +1,7 @@
+(
+"target" -> "libtime-duration-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.21-1"
+"url" -> "https://metacpan.org/release/Time-Duration"
+)

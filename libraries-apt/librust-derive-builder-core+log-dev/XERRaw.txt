@@ -1,0 +1,6 @@
+(
+"target" -> "librust-derive-builder-core+log-dev"
+"deps" -> { "librust-derive-builder-core-dev" }
+"mode" -> "apt"
+"version" -> "0.9.0-4"
+)

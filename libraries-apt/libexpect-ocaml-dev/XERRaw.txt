@@ -1,0 +1,7 @@
+(
+"target" -> "libexpect-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.6-2build1"
+"url" -> "https://github.com/gildor478/ocaml-expect"
+)

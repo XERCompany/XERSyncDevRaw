@@ -1,0 +1,7 @@
+(
+"target" -> "libunity-api-dev"
+"deps" -> { "libunity-api0" }
+"mode" -> "apt"
+"version" -> "8.7+17.04.20170404-0ubuntu5"
+"url" -> "https://launchpad.net/unity-api"
+)

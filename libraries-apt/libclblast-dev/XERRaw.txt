@@ -1,0 +1,7 @@
+(
+"target" -> "libclblast-dev"
+"deps" -> { "libclblast1" }
+"mode" -> "apt"
+"version" -> "1.5.2-2"
+"url" -> "https://cnugteren.github.io/clblast/clblast.html"
+)

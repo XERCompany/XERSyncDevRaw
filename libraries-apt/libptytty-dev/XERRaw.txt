@@ -1,0 +1,7 @@
+(
+"target" -> "libptytty-dev"
+"deps" -> { "libptytty0" }
+"mode" -> "apt"
+"version" -> "2.0-1"
+"url" -> "http://software.schmorp.de/pkg/libptytty.html"
+)

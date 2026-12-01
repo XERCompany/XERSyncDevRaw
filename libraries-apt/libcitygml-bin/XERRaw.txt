@@ -1,0 +1,7 @@
+(
+"target" -> "libcitygml-bin"
+"deps" -> { "libcitygml2"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.0.9-3build3"
+"url" -> "https://github.com/jklimke/libcitygml"
+)

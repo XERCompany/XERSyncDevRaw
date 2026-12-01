@@ -1,0 +1,7 @@
+(
+"target" -> "libspeex-ocaml"
+"deps" -> { "libc6"; "libogg0"; "libspeex1" }
+"mode" -> "apt"
+"version" -> "0.4.1-1build1"
+"url" -> "http://savonet.sourceforge.net/"
+)

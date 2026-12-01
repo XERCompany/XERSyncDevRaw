@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-missingh-prof"
+"deps" -> { "libghc-missingh-dev" }
+"mode" -> "apt"
+"version" -> "1.4.3.0-2build2"
+"url" -> "https://hackage.haskell.org/package/MissingH"
+)

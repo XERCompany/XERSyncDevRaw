@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-walk-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.01-1"
+"url" -> "https://metacpan.org/release/Data-Walk"
+)

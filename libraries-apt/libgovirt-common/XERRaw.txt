@@ -1,0 +1,6 @@
+(
+"target" -> "libgovirt-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.8-1"
+)

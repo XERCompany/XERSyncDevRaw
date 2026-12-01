@@ -1,0 +1,6 @@
+(
+"target" -> "librust-typed-arena-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.0-2"
+)

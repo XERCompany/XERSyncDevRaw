@@ -1,0 +1,7 @@
+(
+"target" -> "libgempc430"
+"deps" -> { "libc6"; "libusb-0.1-4" }
+"mode" -> "apt"
+"version" -> "1.0.8-6"
+"url" -> "http://ludovic.rousseau.free.fr/softwares/ifd-GemPC/"
+)

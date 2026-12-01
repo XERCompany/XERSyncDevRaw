@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-smtp-ssl-perl"
+"deps" -> { "libio-socket-ssl-perl" }
+"mode" -> "apt"
+"version" -> "1.04-1"
+"url" -> "https://metacpan.org/release/Net-SMTP-SSL"
+)

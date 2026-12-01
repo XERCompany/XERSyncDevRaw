@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-system-filepath-prof"
+"deps" -> { "libghc-system-filepath-dev" }
+"mode" -> "apt"
+"version" -> "0.4.14-4build2"
+"url" -> "https://github.com/fpco/haskell-filesystem"
+)

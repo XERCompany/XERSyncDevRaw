@@ -1,0 +1,7 @@
+(
+"target" -> "librust-memchr-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.4.1-1"
+"url" -> "https://github.com/BurntSushi/memchr"
+)

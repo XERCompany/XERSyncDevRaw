@@ -1,0 +1,7 @@
+(
+"target" -> "libpwquality1"
+"deps" -> { "libc6"; "libcrack2"; "libpwquality-common" }
+"mode" -> "apt"
+"version" -> "1.4.4-1build2"
+"url" -> "https://github.com/libpwquality/libpwquality"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-vector-real-xs-perl"
+"deps" -> { "libc6"; "libmath-vector-real-perl" }
+"mode" -> "apt"
+"version" -> "0.10-1build7"
+"url" -> "https://metacpan.org/release/Math-Vector-Real-XS"
+)

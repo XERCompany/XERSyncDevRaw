@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-dns-resolver-mock-perl"
+"deps" -> { "libnet-dns-perl" }
+"mode" -> "apt"
+"version" -> "1.20200215-1"
+"url" -> "https://metacpan.org/release/Net-DNS-Resolver-Mock"
+)

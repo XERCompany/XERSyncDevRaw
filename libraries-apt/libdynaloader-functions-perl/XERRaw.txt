@@ -1,0 +1,7 @@
+(
+"target" -> "libdynaloader-functions-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.003-1.1"
+"url" -> "https://metacpan.org/release/DynaLoader-Functions"
+)

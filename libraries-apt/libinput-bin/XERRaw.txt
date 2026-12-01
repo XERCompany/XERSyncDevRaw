@@ -1,0 +1,7 @@
+(
+"target" -> "libinput-bin"
+"deps" -> { "libc6"; "libevdev2"; "libudev1"; "libwacom9" }
+"mode" -> "apt"
+"version" -> "1.20.0-1ubuntu0.4"
+"url" -> "http://www.freedesktop.org/wiki/Software/libinput/"
+)

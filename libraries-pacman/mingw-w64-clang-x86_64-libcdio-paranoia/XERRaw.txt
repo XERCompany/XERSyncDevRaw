@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libcdio-paranoia"
+"deps" -> { "mingw-w64-clang-x86_64-libcdio" }
+"mode" -> "pacman"
+"version" -> "10.2+2.0.2-2"
+"url" -> "https://www.gnu.org/software/libcdio/"
+)

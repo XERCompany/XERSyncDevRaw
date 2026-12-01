@@ -1,0 +1,7 @@
+(
+"target" -> "libsphere0d"
+"deps" -> { "libc6"; "libgcc-s1" }
+"mode" -> "apt"
+"version" -> "3.3~a1-4build3"
+"url" -> "https://www2.cisl.ucar.edu/resources/legacy/spherepack"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqcustomplot-dev"
+"deps" -> { "libqcustomplot2.0" }
+"mode" -> "apt"
+"version" -> "2.0.1+dfsg1-5"
+"url" -> "https://www.qcustomplot.com"
+)

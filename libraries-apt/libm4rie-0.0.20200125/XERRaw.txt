@@ -1,0 +1,7 @@
+(
+"target" -> "libm4rie-0.0.20200125"
+"deps" -> { "libc6"; "libm4ri-0.0.20200125" }
+"mode" -> "apt"
+"version" -> "20200125-1build1"
+"url" -> "https://bitbucket.org/malb/m4rie/"
+)

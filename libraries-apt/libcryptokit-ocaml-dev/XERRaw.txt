@@ -1,0 +1,7 @@
+(
+"target" -> "libcryptokit-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.16.1-1build3"
+"url" -> "https://github.com/xavierleroy/cryptokit"
+)

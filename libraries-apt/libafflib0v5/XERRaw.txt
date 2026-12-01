@@ -1,0 +1,7 @@
+(
+"target" -> "libafflib0v5"
+"deps" -> { "libc6"; "libcurl4"; "libexpat1"; "libgcc-s1"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.7.19-2build1"
+"url" -> "https://github.com/sshock/AFFLIBv3"
+)

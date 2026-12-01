@@ -1,0 +1,6 @@
+(
+"target" -> "libromana-perligata-perl"
+"deps" -> { "libfilter-perl" }
+"mode" -> "apt"
+"version" -> "0.55-1.3"
+)

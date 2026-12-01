@@ -1,0 +1,7 @@
+(
+"target" -> "libspice-client-glib-2.0-8"
+"deps" -> { "libc6"; "libcacard0"; "libglib2.0-0"; "libgstreamer-plugins-base1.0-0"; "libgstreamer1.0-0"; "libjpeg8"; "libjson-glib-1.0-0"; "liblz4-1"; "libopus0"; "libphodav-2.0-0"; "libpixman-1-0"; "libsasl2-2"; "libsoup2.4-1"; "libssl3"; "libusb-1.0-0"; "libusbredirhost1"; "libusbredirparser1" }
+"mode" -> "apt"
+"version" -> "0.39-3ubuntu1"
+"url" -> "https://www.spice-space.org/"
+)

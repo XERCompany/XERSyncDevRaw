@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-nghttp3"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.19.0-1"
+"url" -> "https://nghttp2.org/nghttp3/"
+)

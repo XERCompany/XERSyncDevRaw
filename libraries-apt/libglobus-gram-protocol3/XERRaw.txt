@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gram-protocol3"
+"deps" -> { "libc6"; "libglobus-common0"; "libglobus-gss-assist3"; "libglobus-gssapi-gsi4"; "libglobus-io3" }
+"mode" -> "apt"
+"version" -> "13.5-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

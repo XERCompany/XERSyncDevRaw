@@ -1,0 +1,7 @@
+(
+"target" -> "libpff-dev"
+"deps" -> { "libpff1" }
+"mode" -> "apt"
+"version" -> "20180714-3build1"
+"url" -> "https://github.com/libyal/libpff"
+)

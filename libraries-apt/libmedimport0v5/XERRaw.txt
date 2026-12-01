@@ -1,0 +1,7 @@
+(
+"target" -> "libmedimport0v5"
+"deps" -> { "libmedc11"; "libc6"; "libgcc-s1"; "libmed11"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.1.0+repack-3build1"
+"url" -> "http://www.salome-platform.org/user-section/about/med"
+)

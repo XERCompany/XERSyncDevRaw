@@ -1,0 +1,7 @@
+(
+"target" -> "libkpimgapimaps5"
+"deps" -> { "libkpimgapi-data"; "libc6"; "libkf5contacts5"; "libkpimgapicore5abi1"; "libqt5core5a"; "libqt5gui5"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/libkgapi"
+)

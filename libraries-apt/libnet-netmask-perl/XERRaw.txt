@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-netmask-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0001-1"
+"url" -> "https://metacpan.org/release/Net-Netmask"
+)

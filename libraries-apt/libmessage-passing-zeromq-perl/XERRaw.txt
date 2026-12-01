@@ -1,0 +1,7 @@
+(
+"target" -> "libmessage-passing-zeromq-perl"
+"deps" -> { "libanyevent-perl"; "libfile-pushd-perl"; "libmessage-passing-perl"; "libmoo-perl"; "libmoox-types-mooselike-perl"; "libnamespace-clean-perl"; "libposix-atfork-perl"; "libsub-name-perl"; "libtask-weaken-perl"; "libtry-tiny-perl"; "libzmq-ffi-perl" }
+"mode" -> "apt"
+"version" -> "0.010-3"
+"url" -> "https://metacpan.org/release/Message-Passing-ZeroMQ"
+)

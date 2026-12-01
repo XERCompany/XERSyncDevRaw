@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5tnef5"
+"deps" -> { "libkf5tnef-data"; "libc6"; "libkf5calendarcore5abi2"; "libkf5calendarutils-bin"; "libkf5calendarutils5abi1"; "libkf5contacts5"; "libkf5i18n5"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/ktnef"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pcap-prof"
+"deps" -> { "libghc-pcap-dev" }
+"mode" -> "apt"
+"version" -> "0.4.5.2-14build2"
+"url" -> "https://github.com/bos/pcap"
+)

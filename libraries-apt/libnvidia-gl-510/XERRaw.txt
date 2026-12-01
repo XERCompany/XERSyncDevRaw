@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-gl-510"
+"deps" -> { "libnvidia-common-510"; "libc6"; "libdrm2"; "libegl1"; "libgbm1"; "libgcc-s1"; "libnvidia-egl-wayland1"; "libx11-6"; "libxext6" }
+"mode" -> "apt"
+"version" -> "510.60.02-0ubuntu1"
+"url" -> "http://www.nvidia.com"
+)

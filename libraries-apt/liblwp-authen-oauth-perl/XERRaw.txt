@@ -1,0 +1,7 @@
+(
+"target" -> "liblwp-authen-oauth-perl"
+"deps" -> { "libwww-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "1.01-1.1"
+"url" -> "http://search.cpan.org/dist/LWP-Authen-OAuth/"
+)

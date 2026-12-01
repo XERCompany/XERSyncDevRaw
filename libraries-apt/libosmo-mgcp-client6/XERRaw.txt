@@ -1,0 +1,7 @@
+(
+"target" -> "libosmo-mgcp-client6"
+"deps" -> { "libc6"; "libosmocore18"; "libosmovty9"; "libtalloc2" }
+"mode" -> "apt"
+"version" -> "1.7.0+dfsg1-2build2"
+"url" -> "https://osmocom.org/projects/osmo-mgw"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libthread-queue-any-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.16-1"
+"url" -> "https://metacpan.org/release/Thread-Queue-Any"
+)

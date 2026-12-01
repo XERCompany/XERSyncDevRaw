@@ -1,0 +1,7 @@
+(
+"target" -> "libomemo0"
+"deps" -> { "libc6"; "libgcrypt20"; "libglib2.0-0"; "libmxml1"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "0.7.0-2"
+"url" -> "https://github.com/gkdr/libomemo"
+)

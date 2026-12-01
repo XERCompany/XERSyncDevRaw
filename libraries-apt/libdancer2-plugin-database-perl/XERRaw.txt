@@ -1,0 +1,7 @@
+(
+"target" -> "libdancer2-plugin-database-perl"
+"deps" -> { "libdancer-plugin-database-core-perl"; "libdancer2-perl" }
+"mode" -> "apt"
+"version" -> "2.17-1"
+"url" -> "https://metacpan.org/release/Dancer2-Plugin-Database"
+)

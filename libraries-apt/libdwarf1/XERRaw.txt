@@ -1,0 +1,7 @@
+(
+"target" -> "libdwarf1"
+"deps" -> { "libc6"; "libelf1" }
+"mode" -> "apt"
+"version" -> "20210528-1"
+"url" -> "https://www.prevanders.net/dwarf.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsyntax-keyword-dynamically-perl"
+"deps" -> { "libc6"; "libxs-parse-keyword-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1build1"
+"url" -> "https://metacpan.org/release/Syntax-Keyword-Dynamically"
+)

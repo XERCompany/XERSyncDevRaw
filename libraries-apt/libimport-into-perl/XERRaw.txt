@@ -1,0 +1,7 @@
+(
+"target" -> "libimport-into-perl"
+"deps" -> { "libmodule-runtime-perl" }
+"mode" -> "apt"
+"version" -> "1.002005-1"
+"url" -> "https://metacpan.org/release/Import-Into"
+)

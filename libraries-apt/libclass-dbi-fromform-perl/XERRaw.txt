@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-dbi-fromform-perl"
+"deps" -> { "libclass-dbi-fromcgi-perl"; "libdata-formvalidator-perl" }
+"mode" -> "apt"
+"version" -> "0.04-3.1"
+"url" -> "http://search.cpan.org/dist/Class-DBI-FromForm/"
+)

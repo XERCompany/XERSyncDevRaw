@@ -1,0 +1,6 @@
+(
+"target" -> "librust-cssparser-macros-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.0-1"
+)

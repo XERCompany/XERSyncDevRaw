@@ -1,0 +1,7 @@
+(
+"target" -> "libportlet-api-2.0-spec-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0-2.2"
+"url" -> "http://portals.apache.org/pluto/portlet-2.0-apidocs/"
+)

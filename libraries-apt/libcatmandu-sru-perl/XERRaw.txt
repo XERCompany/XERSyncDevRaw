@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-sru-perl"
+"deps" -> { "libcatmandu-mods-perl"; "libcatmandu-perl"; "libcpanel-json-xs-perl"; "libhttp-tiny-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "liburi-perl"; "libxml-libxml-simple-perl"; "libxml-struct-perl"; "libyaml-libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.42.8-1ubuntu1"
+"url" -> "https://github.com/LibreCat/Catmandu-SRU"
+)

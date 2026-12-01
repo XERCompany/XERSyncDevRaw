@@ -1,0 +1,7 @@
+(
+"target" -> "libopenshot19"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libgcc-s1"; "libgomp1"; "libjsoncpp25"; "libmagick++-6.q16-8"; "libmagickcore-6.q16-6"; "libopenshot-audio7"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6"; "libswresample3"; "libswscale5"; "libzmq5" }
+"mode" -> "apt"
+"version" -> "0.2.5+dfsg1-6build2"
+"url" -> "https://www.openshot.org/"
+)

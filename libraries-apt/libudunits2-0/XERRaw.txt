@@ -1,0 +1,7 @@
+(
+"target" -> "libudunits2-0"
+"deps" -> { "libudunits2-data"; "libc6"; "libexpat1" }
+"mode" -> "apt"
+"version" -> "2.2.28-3"
+"url" -> "https://www.unidata.ucar.edu/software/udunits/"
+)

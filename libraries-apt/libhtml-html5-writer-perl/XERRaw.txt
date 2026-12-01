@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-html5-writer-perl"
+"deps" -> { "libhtml-html5-entities-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.201-2.1"
+"url" -> "http://search.cpan.org/dist/HTML-HTML5-Writer/"
+)

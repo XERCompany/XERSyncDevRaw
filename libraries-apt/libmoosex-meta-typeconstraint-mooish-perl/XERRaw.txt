@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-meta-typeconstraint-mooish-perl"
+"deps" -> { "libmoose-perl"; "libnamespace-autoclean-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.001-1.1"
+"url" -> "https://metacpan.org/release/MooseX-Meta-TypeConstraint-Mooish"
+)

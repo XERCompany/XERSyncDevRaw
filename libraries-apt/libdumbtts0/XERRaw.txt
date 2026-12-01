@@ -1,0 +1,7 @@
+(
+"target" -> "libdumbtts0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.3.2-2"
+"url" -> "http://www.polip.com/files/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkdc2-heimdal"
+"deps" -> { "libasn1-8-heimdal"; "libc6"; "libhcrypto4-heimdal"; "libhdb9-heimdal"; "libheimntlm0-heimdal"; "libhx509-5-heimdal"; "libkrb5-26-heimdal"; "libroken18-heimdal" }
+"mode" -> "apt"
+"version" -> "7.7.0+dfsg-3ubuntu1"
+"url" -> "http://www.h5l.org/"
+)

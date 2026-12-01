@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-corpus-audio-mpd-perl"
+"deps" -> { "libfile-sharedir-perl"; "libreadonly-perl"; "libpath-class-perl" }
+"mode" -> "apt"
+"version" -> "1.120990-2.1"
+"url" -> "https://metacpan.org/release/Test-Corpus-Audio-MPD"
+)

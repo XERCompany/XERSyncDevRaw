@@ -1,0 +1,7 @@
+(
+"target" -> "libprismatic-schema-clojure"
+"deps" -> { "libclojure-java"; "libtools-nrepl-clojure"; "libtest-check-clojure"; "libpotemkin-clojure" }
+"mode" -> "apt"
+"version" -> "1.2.0-1"
+"url" -> "https://github.com/plumatic/schema"
+)

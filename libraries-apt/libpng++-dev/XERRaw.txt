@@ -1,0 +1,7 @@
+(
+"target" -> "libpng++-dev"
+"deps" -> { "libpng-dev" }
+"mode" -> "apt"
+"version" -> "0.2.10-1"
+"url" -> "http://savannah.nongnu.org/projects/pngpp/"
+)

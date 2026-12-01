@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jshash"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.2-4.1"
+"url" -> "http://pajhome.org.uk/crypt/md5/"
+)

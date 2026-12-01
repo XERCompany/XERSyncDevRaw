@@ -1,0 +1,7 @@
+(
+"target" -> "libmirage-crypto-ocaml"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.10.5-4build2"
+"url" -> "https://github.com/mirage/mirage-crypto"
+)

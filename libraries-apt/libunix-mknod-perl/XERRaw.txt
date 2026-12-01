@@ -1,0 +1,7 @@
+(
+"target" -> "libunix-mknod-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.04-5build1"
+"url" -> "https://metacpan.org/release/Unix-Mknod"
+)

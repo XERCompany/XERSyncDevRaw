@@ -1,0 +1,7 @@
+(
+"target" -> "libminion-backend-sqlite-perl"
+"deps" -> { "libminion-perl"; "libmojo-sqlite-perl"; "libmojolicious-perl" }
+"mode" -> "apt"
+"version" -> "5.0.6-1"
+"url" -> "https://metacpan.org/release/Minion-Backend-SQLite"
+)

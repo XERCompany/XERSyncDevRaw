@@ -1,0 +1,7 @@
+(
+"target" -> "libnih1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.0.3-12build1"
+"url" -> "https://launchpad.net/libnih"
+)

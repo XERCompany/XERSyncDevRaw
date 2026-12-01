@@ -1,0 +1,7 @@
+(
+"target" -> "libmenhir-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20210929-1build1"
+"url" -> "http://gallium.inria.fr/~fpottier/menhir/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnunit-cil-dev"
+"deps" -> { "libnunit-console-runner2.6.3-cil"; "libnunit-core2.6.3-cil"; "libnunit-core-interfaces2.6.3-cil"; "libnunit-framework2.6.3-cil"; "libnunit-mocks2.6.3-cil"; "libnunit-util2.6.3-cil" }
+"mode" -> "apt"
+"version" -> "2.6.4+dfsg-1.1"
+"url" -> "http://www.nunit.org/"
+)

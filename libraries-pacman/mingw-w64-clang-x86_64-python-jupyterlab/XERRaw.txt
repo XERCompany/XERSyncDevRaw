@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-jupyterlab"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-async-lru"; "mingw-w64-clang-x86_64-python-httpx"; "mingw-w64-clang-x86_64-python-httpx2"; "mingw-w64-clang-x86_64-python-ipykernel"; "mingw-w64-clang-x86_64-python-jinja"; "mingw-w64-clang-x86_64-python-jupyter-builder"; "mingw-w64-clang-x86_64-python-jupyter-lsp"; "mingw-w64-clang-x86_64-python-jupyter_core"; "mingw-w64-clang-x86_64-python-jupyter_notebook_shim"; "mingw-w64-clang-x86_64-python-jupyter_server"; "mingw-w64-clang-x86_64-python-jupyterlab-server"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-tornado"; "mingw-w64-clang-x86_64-python-traitlets" }
+"mode" -> "pacman"
+"version" -> "4.6.6-2"
+"url" -> "https://jupyterlab.readthedocs.io/"
+)

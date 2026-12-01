@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-find-object-rule-perl"
+"deps" -> { "libclass-xsaccessor-perl"; "libfile-find-object-perl"; "libnumber-compare-perl"; "libtext-glob-perl" }
+"mode" -> "apt"
+"version" -> "0.0313-1"
+"url" -> "https://metacpan.org/release/File-Find-Object-Rule"
+)

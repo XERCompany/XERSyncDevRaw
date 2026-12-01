@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mpfi"
+"deps" -> { "mingw-w64-clang-x86_64-gmp"; "mingw-w64-clang-x86_64-mpfr" }
+"mode" -> "pacman"
+"version" -> "1.5.4-2"
+"url" -> "http://perso.ens-lyon.fr/nathalie.revol/software.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfastjetplugins0"
+"deps" -> { "libfastjet0v5"; "libc6"; "libgcc-s1"; "libgfortran5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.4.0-1"
+"url" -> "http://fastjet.fr/"
+)

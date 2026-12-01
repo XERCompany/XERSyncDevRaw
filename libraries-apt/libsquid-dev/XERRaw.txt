@@ -1,0 +1,7 @@
+(
+"target" -> "libsquid-dev"
+"deps" -> { "libsquid1" }
+"mode" -> "apt"
+"version" -> "1.9g+cvs20050121-12"
+"url" -> "http://eddylab.org/software.html"
+)

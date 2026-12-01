@@ -1,0 +1,7 @@
+(
+"target" -> "libbitmask-dev"
+"deps" -> { "libbitmask1" }
+"mode" -> "apt"
+"version" -> "2.0-4"
+"url" -> "http://oss.sgi.com/projects/cpusets/"
+)

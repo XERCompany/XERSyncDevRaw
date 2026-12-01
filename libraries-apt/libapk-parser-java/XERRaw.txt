@@ -1,0 +1,7 @@
+(
+"target" -> "libapk-parser-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.6.10+ds-4"
+"url" -> "https://github.com/hsiafan/apk-parser"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libchatbot-eliza-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.08-1.1"
+"url" -> "https://metacpan.org/release/Chatbot-Eliza"
+)

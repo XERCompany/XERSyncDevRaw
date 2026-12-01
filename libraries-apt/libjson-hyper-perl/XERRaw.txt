@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-hyper-perl"
+"deps" -> { "libjson-path-perl"; "libjson-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.011-2"
+"url" -> "https://metacpan.org/release/JSON-Hyper"
+)

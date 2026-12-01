@@ -1,0 +1,7 @@
+(
+"target" -> "libevdev-tools"
+"deps" -> { "libc6"; "libevdev2" }
+"mode" -> "apt"
+"version" -> "1.12.1+dfsg-1"
+"url" -> "https://www.freedesktop.org/wiki/Software/libevdev/"
+)

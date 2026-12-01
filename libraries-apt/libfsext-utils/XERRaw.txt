@@ -1,0 +1,7 @@
+(
+"target" -> "libfsext-utils"
+"deps" -> { "libbfio1"; "libc6"; "libfsext1" }
+"mode" -> "apt"
+"version" -> "20201107-1build1"
+"url" -> "https://github.com/libyal/libfsext"
+)

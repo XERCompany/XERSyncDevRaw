@@ -1,0 +1,7 @@
+(
+"target" -> "libcolumbus1v5"
+"deps" -> { "libcolumbus1-common"; "libc6"; "libgcc-s1"; "libicu70"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.1.0+15.10.20150806-0ubuntu26"
+"url" -> "https://launchpad.net/libcolombus"
+)

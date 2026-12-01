@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-pgsql"
+"deps" -> { "libc6"; "libgcrypt20"; "libpam0g"; "libpq5" }
+"mode" -> "apt"
+"version" -> "0.7.3.2-1"
+"url" -> "http://sourceforge.net/projects/pam-pgsql/"
+)

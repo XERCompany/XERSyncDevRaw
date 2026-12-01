@@ -1,0 +1,7 @@
+(
+"target" -> "libepr-api2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.3~dev20150708-11"
+"url" -> "https://github.com/bcdev/epr-api"
+)

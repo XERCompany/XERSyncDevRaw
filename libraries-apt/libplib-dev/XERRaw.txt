@@ -1,0 +1,7 @@
+(
+"target" -> "libplib-dev"
+"deps" -> { "libgl1-mesa-dev"; "libplib1" }
+"mode" -> "apt"
+"version" -> "1.8.5-13"
+"url" -> "http://plib.sourceforge.net/"
+)

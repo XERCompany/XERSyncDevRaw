@@ -1,0 +1,7 @@
+(
+"target" -> "libflickr-api-perl"
+"deps" -> { "libhttp-message-perl"; "libnet-oauth-perl"; "liburi-perl"; "libwww-perl"; "libxml-libxml-simple-perl"; "libxml-parser-lite-tree-perl" }
+"mode" -> "apt"
+"version" -> "1.28-2"
+"url" -> "https://metacpan.org/release/Flickr-API"
+)

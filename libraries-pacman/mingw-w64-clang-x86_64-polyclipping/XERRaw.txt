@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-polyclipping"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "6.4.2-1"
+"url" -> "https://sourceforge.net/projects/polyclipping"
+)

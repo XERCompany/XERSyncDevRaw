@@ -1,0 +1,7 @@
+(
+"target" -> "libfml0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.1+git20190320.b499514-1"
+"url" -> "https://github.com/lh3/fermi-lite"
+)

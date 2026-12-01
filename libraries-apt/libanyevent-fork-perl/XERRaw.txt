@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-fork-perl"
+"deps" -> { "libanyevent-perl"; "libcommon-sense-perl"; "libio-fdpass-perl"; "libproc-fastspawn-perl" }
+"mode" -> "apt"
+"version" -> "1.32-1"
+"url" -> "https://metacpan.org/release/AnyEvent-Fork"
+)

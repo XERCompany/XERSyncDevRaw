@@ -1,0 +1,6 @@
+(
+"target" -> "libapt-pkg6.0"
+"deps" -> { "libbz2-1.0"; "libc6"; "libgcc-s1"; "libgcrypt20"; "liblz4-1"; "liblzma5"; "libstdc++6"; "libsystemd0"; "libudev1"; "libxxhash0"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "2.4.15ubuntu0.1"
+)

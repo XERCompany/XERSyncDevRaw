@@ -1,0 +1,7 @@
+(
+"target" -> "libopencv-shape-dev"
+"deps" -> { "libopencv-shape4.5d"; "libopencv-video-dev" }
+"mode" -> "apt"
+"version" -> "4.5.4+dfsg-9ubuntu4"
+"url" -> "https://opencv.org"
+)

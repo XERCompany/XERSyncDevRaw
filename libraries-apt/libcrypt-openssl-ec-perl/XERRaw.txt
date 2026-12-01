@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-openssl-ec-perl"
+"deps" -> { "libc6"; "libssl3"; "libcrypt-openssl-bignum-perl" }
+"mode" -> "apt"
+"version" -> "1.32-1build3"
+"url" -> "https://metacpan.org/release/Crypt-OpenSSL-EC"
+)

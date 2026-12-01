@@ -1,0 +1,7 @@
+(
+"target" -> "libexttextcat-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.4.5-1build2"
+"url" -> "https://wiki.documentfoundation.org/Libexttextcat"
+)

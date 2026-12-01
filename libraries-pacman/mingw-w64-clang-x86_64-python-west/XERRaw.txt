@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-west"
+"deps" -> { "mingw-w64-clang-x86_64-git"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-colorama"; "mingw-w64-clang-x86_64-python-jsonschema"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-pykwalify"; "mingw-w64-clang-x86_64-python-yaml" }
+"mode" -> "pacman"
+"version" -> "1.5.0-1"
+"url" -> "https://docs.zephyrproject.org/latest/develop/west/index.html"
+)

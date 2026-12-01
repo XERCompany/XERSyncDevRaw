@@ -1,0 +1,7 @@
+(
+"target" -> "libbarcode-datamatrix-perl"
+"deps" -> { "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.10-1"
+"url" -> "https://metacpan.org/release/Barcode-DataMatrix"
+)

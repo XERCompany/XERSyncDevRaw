@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gtkwave"
+"deps" -> { "mingw-w64-clang-x86_64-adwaita-icon-theme"; "mingw-w64-clang-x86_64-bzip2"; "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-gtk-update-icon-cache"; "mingw-w64-clang-x86_64-pango"; "mingw-w64-clang-x86_64-tcl"; "mingw-w64-clang-x86_64-tcllib"; "mingw-w64-clang-x86_64-tk"; "mingw-w64-clang-x86_64-tklib"; "mingw-w64-clang-x86_64-xz"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "3.3.128-1"
+"url" -> "https://gtkwave.sourceforge.net/"
+)

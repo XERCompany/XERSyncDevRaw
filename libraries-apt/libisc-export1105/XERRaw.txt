@@ -1,0 +1,7 @@
+(
+"target" -> "libisc-export1105"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1:9.11.19+dfsg-2.1ubuntu3"
+"url" -> "https://www.isc.org/downloads/bind/"
+)

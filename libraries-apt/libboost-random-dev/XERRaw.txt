@@ -1,0 +1,7 @@
+(
+"target" -> "libboost-random-dev"
+"deps" -> { "libboost-random1.74-dev" }
+"mode" -> "apt"
+"version" -> "1.74.0.3ubuntu7"
+"url" -> "http://www.boost.org/libs/random/"
+)

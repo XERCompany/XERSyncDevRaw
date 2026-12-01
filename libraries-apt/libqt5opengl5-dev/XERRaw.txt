@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5opengl5-dev"
+"deps" -> { "libqt5opengl5" }
+"mode" -> "apt"
+"version" -> "5.15.3+dfsg-2"
+"url" -> "https://www.qt.io/developers/"
+)

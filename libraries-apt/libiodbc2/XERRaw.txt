@@ -1,0 +1,7 @@
+(
+"target" -> "libiodbc2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.52.9-2.1"
+"url" -> "http://www.iodbc.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-dev"
+"deps" -> { "libvisp-ar-dev"; "libvisp-blob-dev"; "libvisp-core-dev"; "libvisp-detection-dev"; "libvisp-gui-dev"; "libvisp-io-dev"; "libvisp-imgproc-dev"; "libvisp-klt-dev"; "libvisp-mbt-dev"; "libvisp-me-dev"; "libvisp-robot-dev"; "libvisp-sensor-dev"; "libvisp-tt-dev"; "libvisp-tt-mi-dev"; "libvisp-visual-features-dev"; "libvisp-vision-dev"; "libvisp-vs-dev" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

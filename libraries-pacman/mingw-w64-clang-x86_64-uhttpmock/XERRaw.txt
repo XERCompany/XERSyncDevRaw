@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-uhttpmock"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-libsoup3" }
+"mode" -> "pacman"
+"version" -> "0.11.0-2"
+"url" -> "https://gitlab.freedesktop.org/pwithnall/uhttpmock"
+)

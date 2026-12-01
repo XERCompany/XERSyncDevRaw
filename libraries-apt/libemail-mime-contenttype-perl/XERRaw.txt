@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-mime-contenttype-perl"
+"deps" -> { "libtext-unidecode-perl" }
+"mode" -> "apt"
+"version" -> "1.026-1"
+"url" -> "https://metacpan.org/module/Email::MIME::ContentType"
+)

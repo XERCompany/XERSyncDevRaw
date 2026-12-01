@@ -1,0 +1,7 @@
+(
+"target" -> "libwireplumber-0.4-0"
+"deps" -> { "libc6"; "libglib2.0-0"; "liblua5.3-0"; "libpipewire-0.3-0"; "libsystemd0" }
+"mode" -> "apt"
+"version" -> "0.4.8-4"
+"url" -> "https://gitlab.freedesktop.org/pipewire/wireplumber"
+)

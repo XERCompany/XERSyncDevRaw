@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-intervaltree"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-sortedcontainers" }
+"mode" -> "pacman"
+"version" -> "3.2.1-3"
+"url" -> "https://github.com/chaimleib/intervaltree"
+)

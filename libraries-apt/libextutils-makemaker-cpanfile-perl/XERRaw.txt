@@ -1,0 +1,7 @@
+(
+"target" -> "libextutils-makemaker-cpanfile-perl"
+"deps" -> { "libmodule-cpanfile-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1"
+"url" -> "https://metacpan.org/release/ExtUtils-MakeMaker-CPANfile"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdmrconf-dev"
+"deps" -> { "libdmrconf0.10" }
+"mode" -> "apt"
+"version" -> "0.10.1-2"
+"url" -> "https://dm3mat.darc.de/qdmr"
+)

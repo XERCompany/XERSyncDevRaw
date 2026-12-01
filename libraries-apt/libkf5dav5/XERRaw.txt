@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5dav5"
+"deps" -> { "libkf5dav-data"; "libc6"; "libkf5coreaddons5"; "libkf5i18n5"; "libkf5kiocore5"; "libqt5core5a"; "libqt5gui5"; "libqt5xml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kdav"
+)

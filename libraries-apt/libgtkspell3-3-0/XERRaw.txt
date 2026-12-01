@@ -1,0 +1,7 @@
+(
+"target" -> "libgtkspell3-3-0"
+"deps" -> { "libc6"; "libenchant-2-2"; "libglib2.0-0"; "libgtk-3-0" }
+"mode" -> "apt"
+"version" -> "3.0.10-1"
+"url" -> "http://gtkspell.sourceforge.net/"
+)

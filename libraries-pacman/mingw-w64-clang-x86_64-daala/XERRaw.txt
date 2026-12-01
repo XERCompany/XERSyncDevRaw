@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-daala"
+"deps" -> { "mingw-w64-clang-x86_64-libogg"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libjpeg-turbo" }
+"mode" -> "pacman"
+"version" -> "r2053.24f889a-2"
+"url" -> "https://www.xiph.org/daala/"
+)

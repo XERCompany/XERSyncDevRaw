@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-version-perl"
+"deps" -> { "libfile-find-rule-perl-perl" }
+"mode" -> "apt"
+"version" -> "2.09-1"
+"url" -> "https://metacpan.org/release/Test-Version"
+)

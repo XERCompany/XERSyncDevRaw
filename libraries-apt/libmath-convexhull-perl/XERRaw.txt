@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-convexhull-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4-1.1"
+"url" -> "http://search.cpan.org/dist/Math-ConvexHull/"
+)

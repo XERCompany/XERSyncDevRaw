@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-lldb-mi"
+"deps" -> { "mingw-w64-clang-x86_64-lldb"; "mingw-w64-clang-x86_64-llvm-libs" }
+"mode" -> "pacman"
+"version" -> "r102.1aa9e8f-2"
+"url" -> "https://lldb.llvm.org/"
+)

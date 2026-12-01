@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-angular-gettext"
+"deps" -> { "libjs-angularjs" }
+"mode" -> "apt"
+"version" -> "2.3.8-2.1"
+"url" -> "https://github.com/rubenv/angular-gettext"
+)

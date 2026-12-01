@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-vector-instances-prof"
+"deps" -> { "libghc-vector-instances-dev" }
+"mode" -> "apt"
+"version" -> "3.4-4build2"
+"url" -> "https://github.com/ekmett/vector-instances"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtse3-dev"
+"deps" -> { "libtse3-0.3.1c2a" }
+"mode" -> "apt"
+"version" -> "0.3.1-6build1"
+"url" -> "http://tse3.sourceforge.net/"
+)

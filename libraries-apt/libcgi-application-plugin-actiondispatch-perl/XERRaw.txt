@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-actiondispatch-perl"
+"deps" -> { "libcgi-application-perl"; "libclass-inspector-perl" }
+"mode" -> "apt"
+"version" -> "0.99-2.1"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-ActionDispatch"
+)

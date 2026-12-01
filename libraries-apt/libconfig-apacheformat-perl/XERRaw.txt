@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-apacheformat-perl"
+"deps" -> { "libclass-methodmaker-perl" }
+"mode" -> "apt"
+"version" -> "1.2-5.1"
+"url" -> "https://metacpan.org/release/Config-ApacheFormat"
+)

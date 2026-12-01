@@ -1,0 +1,7 @@
+(
+"target" -> "libshout3-dev"
+"deps" -> { "libshout-dev" }
+"mode" -> "apt"
+"version" -> "2.4.5-1build3"
+"url" -> "https://www.icecast.org/"
+)

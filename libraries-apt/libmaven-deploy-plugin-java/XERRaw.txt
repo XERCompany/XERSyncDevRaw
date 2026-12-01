@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-deploy-plugin-java"
+"deps" -> { "libmaven3-core-java" }
+"mode" -> "apt"
+"version" -> "2.8.2-3"
+"url" -> "http://maven.apache.org/plugins/maven-deploy-plugin/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-wb32-dfu-updater"
+"deps" -> { "mingw-w64-clang-x86_64-libusb" }
+"mode" -> "pacman"
+"version" -> "1.0.0-2"
+"url" -> "https://github.com/WestberryTech/wb32-dfu-updater/"
+)

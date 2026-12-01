@@ -1,0 +1,7 @@
+(
+"target" -> "libwildfly-client-config-java"
+"deps" -> { "libjboss-logging-java"; "libwildfly-common-java" }
+"mode" -> "apt"
+"version" -> "1.0.1-2"
+"url" -> "http://wildfly.org/"
+)

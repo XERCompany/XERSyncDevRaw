@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-h5pyd"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-requests-unixsocket"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-pytz"; "mingw-w64-clang-x86_64-python-pyjwt" }
+"mode" -> "pacman"
+"version" -> "0.24.0-1"
+"url" -> "https://github.com/HDFGroup/h5pyd"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlenc-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.52+dfsg-5"
+"url" -> "http://xmlenc.sourceforge.net"
+)

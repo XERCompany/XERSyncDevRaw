@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-podofo"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-fontconfig"; "mingw-w64-x86_64-freetype"; "mingw-w64-x86_64-libjpeg-turbo"; "mingw-w64-x86_64-libpng"; "mingw-w64-x86_64-libtiff"; "mingw-w64-x86_64-libxml2"; "mingw-w64-x86_64-openssl"; "mingw-w64-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.1.3-1"
+"url" -> "https://podofo.sourceforge.io/"
+)

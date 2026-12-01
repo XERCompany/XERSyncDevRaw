@@ -1,0 +1,7 @@
+(
+"target" -> "libpng-sixlegs-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0-3"
+"url" -> "http://www.sixlegs.com/software/png/"
+)

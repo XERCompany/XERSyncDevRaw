@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-xio-rate-driver"
+"deps" -> { "libc6"; "libglobus-common0"; "libglobus-xio0" }
+"mode" -> "apt"
+"version" -> "2.1-2"
+"url" -> "https://github.com/gridcf/gct/"
+)

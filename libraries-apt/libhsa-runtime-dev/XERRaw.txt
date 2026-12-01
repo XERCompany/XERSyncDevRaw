@@ -1,0 +1,7 @@
+(
+"target" -> "libhsa-runtime-dev"
+"deps" -> { "libhsa-runtime64-1" }
+"mode" -> "apt"
+"version" -> "5.0.0-1"
+"url" -> "https://github.com/RadeonOpenCompute/ROCR-Runtime/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libebml-dev"
+"deps" -> { "libebml5" }
+"mode" -> "apt"
+"version" -> "1.4.2-2"
+"url" -> "https://dl.matroska.org/downloads/libebml/"
+)

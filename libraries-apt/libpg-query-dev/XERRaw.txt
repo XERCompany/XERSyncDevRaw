@@ -1,0 +1,7 @@
+(
+"target" -> "libpg-query-dev"
+"deps" -> { "libpg-query1302.1" }
+"mode" -> "apt"
+"version" -> "13-2.1.0-2"
+"url" -> "https://github.com/pganalyze/libpg_query"
+)

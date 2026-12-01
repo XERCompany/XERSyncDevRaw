@@ -1,0 +1,7 @@
+(
+"target" -> "libokhttp-java"
+"deps" -> { "libbcprov-java"; "libokio-java" }
+"mode" -> "apt"
+"version" -> "3.13.1-3"
+"url" -> "https://github.com/square/okhttp"
+)

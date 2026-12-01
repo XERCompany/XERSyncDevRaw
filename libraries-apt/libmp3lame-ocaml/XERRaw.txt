@@ -1,0 +1,7 @@
+(
+"target" -> "libmp3lame-ocaml"
+"deps" -> { "libc6"; "libmp3lame0" }
+"mode" -> "apt"
+"version" -> "0.3.5-1build1"
+"url" -> "https://github.com/savonet/ocaml-lame"
+)

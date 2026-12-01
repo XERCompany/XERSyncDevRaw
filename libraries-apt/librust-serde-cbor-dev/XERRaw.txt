@@ -1,0 +1,6 @@
+(
+"target" -> "librust-serde-cbor-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.11.2-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsigscan-utils"
+"deps" -> { "libc6"; "libsigscan1" }
+"mode" -> "apt"
+"version" -> "20201117-1build1"
+"url" -> "https://github.com/libyal/libsigscan"
+)

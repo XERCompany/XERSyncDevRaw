@@ -1,0 +1,7 @@
+(
+"target" -> "librtmp-dev"
+"deps" -> { "librtmp1"; "libgmp-dev"; "libgnutls28-dev" }
+"mode" -> "apt"
+"version" -> "2.4+20151223.gitfa8646d.1-2build4"
+"url" -> "http://rtmpdump.mplayerhq.hu/"
+)

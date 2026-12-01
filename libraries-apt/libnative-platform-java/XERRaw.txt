@@ -1,0 +1,7 @@
+(
+"target" -> "libnative-platform-java"
+"deps" -> { "libnative-platform-jni" }
+"mode" -> "apt"
+"version" -> "0.14-5build1"
+"url" -> "https://github.com/adammurdoch/native-platform"
+)

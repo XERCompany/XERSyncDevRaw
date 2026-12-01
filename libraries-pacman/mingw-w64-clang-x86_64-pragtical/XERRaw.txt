@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-pragtical"
+"deps" -> { "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-harfbuzz"; "mingw-w64-clang-x86_64-luajit"; "mingw-w64-clang-x86_64-pcre2"; "mingw-w64-clang-x86_64-sdl3"; "mingw-w64-clang-x86_64-sdl3-image"; "mingw-w64-clang-x86_64-sdl3-mixer"; "mingw-w64-clang-x86_64-sdl3-net"; "mingw-w64-clang-x86_64-uchardet" }
+"mode" -> "pacman"
+"version" -> "3.14.0-1"
+"url" -> "https://pragtical.dev/"
+)

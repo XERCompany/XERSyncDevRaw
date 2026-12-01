@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-hal-perl"
+"deps" -> { "libboolean-perl"; "libclone-perl"; "libdata-visitor-perl"; "libfailures-perl"; "libhttp-message-perl"; "libjson-perl"; "liblog-any-perl"; "libmime-types-perl"; "libmoo-perl"; "libsafe-isa-perl"; "libstrictures-perl"; "libtype-tiny-perl"; "liburi-namespacemap-perl"; "liburi-perl"; "liburi-template-perl"; "libxml-regexp-perl" }
+"mode" -> "apt"
+"version" -> "1.001-1"
+"url" -> "https://metacpan.org/release/Data-HAL"
+)

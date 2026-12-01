@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-http-types-prof"
+"deps" -> { "libghc-http-types-dev" }
+"mode" -> "apt"
+"version" -> "0.12.3-4build2"
+"url" -> "https://github.com/aristidb/http-types"
+)

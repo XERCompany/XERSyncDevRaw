@@ -1,0 +1,7 @@
+(
+"target" -> "libavahi-client-dev"
+"deps" -> { "libavahi-client3"; "libavahi-common-dev"; "libdbus-1-dev" }
+"mode" -> "apt"
+"version" -> "0.8-5ubuntu5.5"
+"url" -> "http://avahi.org/"
+)

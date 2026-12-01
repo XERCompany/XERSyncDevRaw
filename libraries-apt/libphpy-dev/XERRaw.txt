@@ -1,0 +1,7 @@
+(
+"target" -> "libphpy-dev"
+"deps" -> { "libphpy1" }
+"mode" -> "apt"
+"version" -> "2.13.1-1"
+"url" -> "https://phonopy.github.io/phonopy/"
+)

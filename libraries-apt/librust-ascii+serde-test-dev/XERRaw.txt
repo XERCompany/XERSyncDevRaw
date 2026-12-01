@@ -1,0 +1,6 @@
+(
+"target" -> "librust-ascii+serde-test-dev"
+"deps" -> { "librust-ascii-dev" }
+"mode" -> "apt"
+"version" -> "0.9.3-1"
+)

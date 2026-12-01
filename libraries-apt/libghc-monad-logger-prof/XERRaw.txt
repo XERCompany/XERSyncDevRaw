@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-monad-logger-prof"
+"deps" -> { "libghc-monad-logger-dev" }
+"mode" -> "apt"
+"version" -> "0.3.34-1build1"
+"url" -> "https://github.com/snoyberg/monad-logger#readme"
+)

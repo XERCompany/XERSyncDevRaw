@@ -1,0 +1,7 @@
+(
+"target" -> "libpcp-web1"
+"deps" -> { "libc6"; "libpcp-mmv1"; "libpcp-pmda3"; "libpcp3"; "libuv1" }
+"mode" -> "apt"
+"version" -> "5.3.6-1build1"
+"url" -> "https://pcp.io"
+)

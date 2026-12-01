@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-d3-format"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:1.4.1-5.1"
+"url" -> "https://github.com/d3/d3-format"
+)

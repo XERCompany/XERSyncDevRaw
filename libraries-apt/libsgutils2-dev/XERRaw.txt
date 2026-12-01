@@ -1,0 +1,7 @@
+(
+"target" -> "libsgutils2-dev"
+"deps" -> { "libsgutils2-2" }
+"mode" -> "apt"
+"version" -> "1.46-1ubuntu0.22.04.2"
+"url" -> "http://sg.danny.cz/sg/"
+)

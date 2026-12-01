@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-profile-perl"
+"deps" -> { "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "1.0-5"
+"url" -> "https://metacpan.org/release/DBIx-Profile"
+)

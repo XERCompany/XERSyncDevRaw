@@ -1,0 +1,7 @@
+(
+"target" -> "libcmark-dev"
+"deps" -> { "libcmark0.30.2" }
+"mode" -> "apt"
+"version" -> "0.30.2-5"
+"url" -> "https://github.com/commonmark/cmark"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsimavrparts1"
+"deps" -> { "libc6"; "libgl1"; "libsimavr2" }
+"mode" -> "apt"
+"version" -> "1.6+dfsg-3"
+"url" -> "https://github.com/buserror/simavr"
+)

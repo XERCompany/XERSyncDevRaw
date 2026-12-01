@@ -1,0 +1,7 @@
+(
+"target" -> "libunsafe-mock-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "8.0-3"
+"url" -> "https://github.com/headius/unsafe-mock"
+)

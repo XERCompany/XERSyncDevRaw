@@ -1,0 +1,7 @@
+(
+"target" -> "lib32asan5-x32-cross"
+"deps" -> { "lib32gcc-s1-x32-cross"; "libc6-i386-x32-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

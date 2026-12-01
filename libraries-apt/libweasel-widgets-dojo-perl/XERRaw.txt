@@ -1,0 +1,7 @@
+(
+"target" -> "libweasel-widgets-dojo-perl"
+"deps" -> { "libmoose-perl"; "libweasel-perl" }
+"mode" -> "apt"
+"version" -> "0.07-1"
+"url" -> "https://metacpan.org/release/Weasel-Widgets-Dojo"
+)

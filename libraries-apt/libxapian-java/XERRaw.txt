@@ -1,0 +1,7 @@
+(
+"target" -> "libxapian-java"
+"deps" -> { "libxapian-jni" }
+"mode" -> "apt"
+"version" -> "1.4.18-2build3"
+"url" -> "https://xapian.org/"
+)

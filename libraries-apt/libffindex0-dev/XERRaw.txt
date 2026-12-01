@@ -1,0 +1,7 @@
+(
+"target" -> "libffindex0-dev"
+"deps" -> { "libffindex0" }
+"mode" -> "apt"
+"version" -> "0.9.9.9-5"
+"url" -> "https://github.com/ahcm/ffindex"
+)

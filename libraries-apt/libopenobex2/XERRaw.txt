@@ -1,0 +1,7 @@
+(
+"target" -> "libopenobex2"
+"deps" -> { "libc6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.7.2-2.1"
+"url" -> "http://sourceforge.net/projects/openobex/"
+)

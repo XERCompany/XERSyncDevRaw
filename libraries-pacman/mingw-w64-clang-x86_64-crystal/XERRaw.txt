@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-crystal"
+"deps" -> { "mingw-w64-clang-x86_64-gc"; "mingw-w64-clang-x86_64-pcre2"; "mingw-w64-clang-x86_64-libffi"; "mingw-w64-clang-x86_64-libiconv"; "mingw-w64-clang-x86_64-llvm-libs" }
+"mode" -> "pacman"
+"version" -> "1.22.3-2"
+"url" -> "https://crystal-lang.org/"
+)

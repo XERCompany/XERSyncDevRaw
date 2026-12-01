@@ -1,0 +1,7 @@
+(
+"target" -> "libnetcdff-dev"
+"deps" -> { "libnetcdff7"; "libnetcdf-dev" }
+"mode" -> "apt"
+"version" -> "4.5.4+ds-1"
+"url" -> "http://www.unidata.ucar.edu/software/netcdf/"
+)

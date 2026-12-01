@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pykwalify"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-dateutil"; "mingw-w64-clang-x86_64-python-docopt"; "mingw-w64-clang-x86_64-python-ruamel-yaml" }
+"mode" -> "pacman"
+"version" -> "1.8.0-3"
+"url" -> "https://github.com/grokzen/pykwalify"
+)

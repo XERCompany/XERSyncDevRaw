@@ -1,0 +1,7 @@
+(
+"target" -> "libinstpatch-1.0-2"
+"deps" -> { "libc6"; "libglib2.0-0"; "libsndfile1" }
+"mode" -> "apt"
+"version" -> "1.1.6-1"
+"url" -> "https://github.com/swami/libinstpatch"
+)

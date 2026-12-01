@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-gentoc-perl"
+"deps" -> { "libhtml-linklist-perl"; "libhtml-parser-perl"; "libhtml-simpleparse-perl"; "libgetopt-argvfile-perl" }
+"mode" -> "apt"
+"version" -> "3.20-2.1"
+"url" -> "https://metacpan.org/release/HTML-GenToc"
+)

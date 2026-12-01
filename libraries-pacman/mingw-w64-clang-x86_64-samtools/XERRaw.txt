@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-samtools"
+"deps" -> { "mingw-w64-clang-x86_64-bzip2"; "mingw-w64-clang-x86_64-htslib"; "mingw-w64-clang-x86_64-libdeflate"; "mingw-w64-clang-x86_64-ncurses"; "mingw-w64-clang-x86_64-xz"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.25-1"
+"url" -> "https://www.htslib.org/"
+)

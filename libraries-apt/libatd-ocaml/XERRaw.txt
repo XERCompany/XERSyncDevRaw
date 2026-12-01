@@ -1,0 +1,7 @@
+(
+"target" -> "libatd-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.2.1-1build2"
+"url" -> "https://github.com/ahrefs/atd"
+)

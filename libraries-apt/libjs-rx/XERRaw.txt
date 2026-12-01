@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-rx"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.1.0+dfsg1-2"
+"url" -> "https://github.com/Reactive-Extensions/RxJS"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcln6"
+"deps" -> { "libc6"; "libgcc-s1"; "libgmp10"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.3.6-4build1"
+"url" -> "http://www.ginac.de/CLN/"
+)

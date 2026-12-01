@@ -1,0 +1,7 @@
+(
+"target" -> "libinireader0"
+"deps" -> { "libc6"; "libgcc-s1"; "libinih1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "53-1ubuntu3"
+"url" -> "https://github.com/benhoyt/inih"
+)

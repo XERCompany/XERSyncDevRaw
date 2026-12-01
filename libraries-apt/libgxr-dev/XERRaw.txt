@@ -1,0 +1,7 @@
+(
+"target" -> "libgxr-dev"
+"deps" -> { "libcogl-dev"; "libcogl-path-dev"; "libgdk-pixbuf2.0-dev"; "libglib2.0-dev"; "libgraphene-1.0-dev"; "libgtk-3-dev"; "libgulkan-dev"; "libopenxr-dev"; "libgxr-0.15-0"; "libvulkan-dev" }
+"mode" -> "apt"
+"version" -> "0.15.1-2build1"
+"url" -> "https://gitlab.freedesktop.org/xrdesktop/gxr"
+)

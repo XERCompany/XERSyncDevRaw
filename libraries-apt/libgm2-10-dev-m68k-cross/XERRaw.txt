@@ -1,0 +1,7 @@
+(
+"target" -> "libgm2-10-dev-m68k-cross"
+"deps" -> { "libgm2-15-m68k-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-8ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

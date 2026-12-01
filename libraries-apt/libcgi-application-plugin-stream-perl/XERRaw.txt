@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-stream-perl"
+"deps" -> { "libcgi-application-perl"; "libfile-mmagic-perl" }
+"mode" -> "apt"
+"version" -> "2.12-1.1"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-Stream"
+)

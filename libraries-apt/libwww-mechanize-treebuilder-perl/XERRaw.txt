@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-mechanize-treebuilder-perl"
+"deps" -> { "libhtml-tree-perl"; "libhtml-treebuilder-xpath-perl"; "libmoose-perl"; "libmoosex-role-parameterized-perl" }
+"mode" -> "apt"
+"version" -> "1.20000-1.1"
+"url" -> "https://metacpan.org/release/WWW-Mechanize-TreeBuilder"
+)

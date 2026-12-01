@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-inkt-role-release-perl"
+"deps" -> { "libcpan-uploader-perl"; "libdist-inkt-perl"; "libmoose-perl"; "libpath-tiny-perl"; "libtype-tiny-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.004-2.1"
+"url" -> "https://metacpan.org/release/Dist-Inkt-Role-Release"
+)

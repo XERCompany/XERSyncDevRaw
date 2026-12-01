@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-wsdl-perl"
+"deps" -> { "libio-stringy-perl"; "libxml-writer-perl"; "libxml-xpath-perl" }
+"mode" -> "apt"
+"version" -> "0.063-1.1"
+"url" -> "https://metacpan.org/release/Pod-WSDL"
+)

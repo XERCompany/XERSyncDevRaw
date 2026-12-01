@@ -1,0 +1,7 @@
+(
+"target" -> "libparse-debian-packages-perl"
+"deps" -> { "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.03-2.1"
+"url" -> "https://metacpan.org/release/Parse-Debian-Packages"
+)

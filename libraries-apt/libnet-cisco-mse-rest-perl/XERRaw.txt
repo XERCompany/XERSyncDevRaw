@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-cisco-mse-rest-perl"
+"deps" -> { "libhttp-message-perl"; "libjson-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.2-1.1"
+"url" -> "https://github.com/fdurand/Net-Cisco-MSE-REST"
+)

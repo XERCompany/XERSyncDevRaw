@@ -1,0 +1,7 @@
+(
+"target" -> "libbiojava4-java"
+"deps" -> { "libbiojava4.0-java" }
+"mode" -> "apt"
+"version" -> "4.2.12+dfsg-6"
+"url" -> "https://www.biojava.org"
+)

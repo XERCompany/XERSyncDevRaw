@@ -1,0 +1,7 @@
+(
+"target" -> "libjna-java"
+"deps" -> { "libjna-jni" }
+"mode" -> "apt"
+"version" -> "5.9.0-1"
+"url" -> "https://github.com/twall/jna"
+)

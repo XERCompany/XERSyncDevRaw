@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-freerdp2-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.0-3"
+"url" -> "https://github.com/ArcticaProject/libpam-freerdp2"
+)

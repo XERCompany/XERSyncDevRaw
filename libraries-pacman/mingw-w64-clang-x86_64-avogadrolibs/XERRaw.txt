@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-avogadrolibs"
+"deps" -> { "mingw-w64-clang-x86_64-glew"; "mingw-w64-clang-x86_64-hdf5"; "mingw-w64-clang-x86_64-pugixml"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-spglib" }
+"mode" -> "pacman"
+"version" -> "2.1.0-1"
+"url" -> "https://www.openchemistry.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mathilda"
+"deps" -> { "mingw-w64-clang-x86_64-gmp"; "mingw-w64-clang-x86_64-fftw"; "mingw-w64-clang-x86_64-flint"; "mingw-w64-clang-x86_64-mpfr"; "mingw-w64-clang-x86_64-pcre2" }
+"mode" -> "pacman"
+"version" -> "0.6469-1"
+"url" -> "https://github.com/stblake/mathilda"
+)

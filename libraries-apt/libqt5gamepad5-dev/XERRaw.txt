@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5gamepad5-dev"
+"deps" -> { "libqt5gamepad5" }
+"mode" -> "apt"
+"version" -> "5.15.3-1"
+"url" -> "https://doc.qt.io/qt-5/qtgamepad-index.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mosquitto"
+"deps" -> { "mingw-w64-clang-x86_64-c-ares"; "mingw-w64-clang-x86_64-cjson"; "mingw-w64-clang-x86_64-libwebsockets"; "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "2.1.4-1"
+"url" -> "https://mosquitto.org"
+)

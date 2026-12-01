@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-runnable-perl"
+"deps" -> { "libclass-load-perl"; "liblist-someutils-perl"; "libmoose-perl"; "libmoosex-getopt-perl"; "libmoosex-types-path-class-perl"; "libmoosex-types-path-tiny-perl"; "libmoosex-types-perl"; "libnamespace-autoclean-perl"; "libparams-util-perl"; "libpath-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.10-1"
+"url" -> "https://metacpan.org/release/MooseX-Runnable"
+)

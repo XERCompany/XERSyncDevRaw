@@ -1,0 +1,7 @@
+(
+"target" -> "libafterburner.fx-java"
+"deps" -> { "libatinject-jsr330-api-java"; "libgeronimo-annotation-1.3-spec-java"; "libopenjfx-java" }
+"mode" -> "apt"
+"version" -> "1.7.0-3"
+"url" -> "http://afterburner.adam-bien.com"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libnotify-bin"
+"deps" -> { "libc6"; "libglib2.0-0"; "libnotify4" }
+"mode" -> "apt"
+"version" -> "0.7.9-3ubuntu5.22.04.1"
+)

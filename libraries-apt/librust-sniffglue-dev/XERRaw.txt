@@ -1,0 +1,6 @@
+(
+"target" -> "librust-sniffglue-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14.0-2"
+)

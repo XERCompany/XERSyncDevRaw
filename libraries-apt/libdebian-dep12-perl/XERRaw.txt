@@ -1,0 +1,7 @@
+(
+"target" -> "libdebian-dep12-perl"
+"deps" -> { "libdata-validate-email-perl"; "libdata-validate-uri-perl"; "libtext-bibtex-validate-perl"; "libyaml-libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.1.0-2"
+"url" -> "https://metacpan.org/release/Debian-DEP12"
+)

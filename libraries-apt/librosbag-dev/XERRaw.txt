@@ -1,0 +1,7 @@
+(
+"target" -> "librosbag-dev"
+"deps" -> { "librosbag4d"; "librosbag-storage-dev"; "librosconsole-dev"; "libroscpp-dev"; "libtopic-tools-dev"; "libxmlrpcpp-dev"; "libstd-srvs-dev" }
+"mode" -> "apt"
+"version" -> "1.15.14+ds-2build2"
+"url" -> "https://wiki.ros.org/ros_comm"
+)

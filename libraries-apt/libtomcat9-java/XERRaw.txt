@@ -1,0 +1,7 @@
+(
+"target" -> "libtomcat9-java"
+"deps" -> { "libeclipse-jdt-core-java" }
+"mode" -> "apt"
+"version" -> "9.0.58-1"
+"url" -> "http://tomcat.apache.org"
+)

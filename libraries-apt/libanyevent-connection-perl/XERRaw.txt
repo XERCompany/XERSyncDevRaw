@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-connection-perl"
+"deps" -> { "libanyevent-perl"; "libcommon-sense-perl"; "libobject-event-perl" }
+"mode" -> "apt"
+"version" -> "0.06-5"
+"url" -> "https://metacpan.org/release/AnyEvent-Connection"
+)

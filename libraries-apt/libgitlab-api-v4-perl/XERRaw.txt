@@ -1,0 +1,7 @@
+(
+"target" -> "libgitlab-api-v4-perl"
+"deps" -> { "libconst-fast-perl"; "libhttp-tiny-multipart-perl"; "libhttp-tiny-perl"; "libio-prompter-perl"; "libjson-perl"; "liblog-any-adapter-screen-perl"; "liblog-any-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libpath-tiny-perl"; "libstrictures-perl"; "libtry-tiny-perl"; "libtype-tiny-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.26-1"
+"url" -> "https://metacpan.org/release/GitLab-API-v4"
+)

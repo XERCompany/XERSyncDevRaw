@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-sphinx-basic-ng"
+"deps" -> { "mingw-w64-clang-x86_64-python-sphinx" }
+"mode" -> "pacman"
+"version" -> "1.0.0b2-4"
+"url" -> "https://github.com/pradyunsg/sphinx-basic-ng"
+)

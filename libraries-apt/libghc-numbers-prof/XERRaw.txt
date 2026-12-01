@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-numbers-prof"
+"deps" -> { "libghc-numbers-dev" }
+"mode" -> "apt"
+"version" -> "3000.2.0.2-3build2"
+"url" -> "https://github.com/jwiegley/numbers#readme"
+)

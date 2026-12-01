@@ -1,0 +1,7 @@
+(
+"target" -> "libsoci-postgresql4.0"
+"deps" -> { "libc6"; "libgcc-s1"; "libpq5"; "libsoci-core4.0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.0.1-5ubuntu1"
+"url" -> "http://soci.sourceforge.net/"
+)

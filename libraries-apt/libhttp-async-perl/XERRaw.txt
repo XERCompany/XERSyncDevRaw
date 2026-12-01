@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-async-perl"
+"deps" -> { "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.33-1"
+"url" -> "https://metacpan.org/release/HTTP-Async"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libodil-dev"
+"deps" -> { "libodil0"; "libboost-filesystem1.74-dev"; "libboost-log1.74-dev"; "libdcmtk-dev"; "libicu-dev"; "libjsoncpp-dev" }
+"mode" -> "apt"
+"version" -> "0.12.1-5build1"
+"url" -> "https://github.com/lamyj/odil"
+)

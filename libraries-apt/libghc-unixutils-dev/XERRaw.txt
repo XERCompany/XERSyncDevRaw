@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-unixutils-dev"
+"deps" -> { "libc6"; "libcrypt1"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.54.1-8build3"
+"url" -> "https://github.com/seereason/haskell-unixutils.git"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libc6-dbg-armhf-cross"
+"deps" -> { "libc6-armhf-cross" }
+"mode" -> "apt"
+"version" -> "2.35-0ubuntu1cross3"
+)

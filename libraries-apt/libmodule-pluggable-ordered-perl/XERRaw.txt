@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-pluggable-ordered-perl"
+"deps" -> { "libmodule-pluggable-perl"; "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "1.5-2.1"
+"url" -> "https://metacpan.org/release/Module-Pluggable-Ordered"
+)

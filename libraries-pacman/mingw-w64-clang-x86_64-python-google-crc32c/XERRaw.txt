@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-google-crc32c"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "1.9.0-1"
+"url" -> "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-crc32c"
+)

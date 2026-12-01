@@ -1,0 +1,7 @@
+(
+"target" -> "librole-rest-client-perl"
+"deps" -> { "libdata-serializer-perl"; "libhttp-message-perl"; "libhttp-thin-perl"; "libmoo-perl"; "libmoox-handlesvia-perl"; "libplack-perl"; "libtry-tiny-perl"; "libtype-tiny-perl"; "liburi-escape-xs-perl" }
+"mode" -> "apt"
+"version" -> "0.23-1"
+"url" -> "https://metacpan.org/release/Role-REST-Client"
+)

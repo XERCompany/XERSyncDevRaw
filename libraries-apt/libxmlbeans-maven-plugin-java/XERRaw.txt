@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlbeans-maven-plugin-java"
+"deps" -> { "libmaven3-core-java"; "libxml-commons-resolver1.1-java"; "libxmlbeans-java" }
+"mode" -> "apt"
+"version" -> "2.3.3-4"
+"url" -> "http://mojo.codehaus.org/xmlbeans-maven-plugin/"
+)

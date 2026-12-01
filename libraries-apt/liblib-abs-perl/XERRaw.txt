@@ -1,0 +1,7 @@
+(
+"target" -> "liblib-abs-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.95-1"
+"url" -> "https://metacpan.org/release/lib-abs"
+)

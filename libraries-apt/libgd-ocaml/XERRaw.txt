@@ -1,0 +1,7 @@
+(
+"target" -> "libgd-ocaml"
+"deps" -> { "libc6"; "libgd3" }
+"mode" -> "apt"
+"version" -> "1.0~alpha5-9build4"
+"url" -> "http://matt.gushee.net/software/gd4o/"
+)

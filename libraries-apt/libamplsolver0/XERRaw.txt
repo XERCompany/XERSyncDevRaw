@@ -1,0 +1,7 @@
+(
+"target" -> "libamplsolver0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0~20190702-2"
+"url" -> "https://ampl.com/netlib/ampl/"
+)

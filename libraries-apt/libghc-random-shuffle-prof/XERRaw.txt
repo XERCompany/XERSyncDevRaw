@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-random-shuffle-prof"
+"deps" -> { "libghc-random-shuffle-dev" }
+"mode" -> "apt"
+"version" -> "0.0.4-11build3"
+"url" -> "https://hackage.haskell.org/package/random-shuffle"
+)

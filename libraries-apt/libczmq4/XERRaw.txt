@@ -1,0 +1,7 @@
+(
+"target" -> "libczmq4"
+"deps" -> { "libc6"; "libsystemd0"; "libuuid1"; "libzmq5" }
+"mode" -> "apt"
+"version" -> "4.2.1-1"
+"url" -> "http://czmq.zeromq.org/"
+)

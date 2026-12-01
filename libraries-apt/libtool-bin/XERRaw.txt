@@ -1,0 +1,7 @@
+(
+"target" -> "libtool-bin"
+"deps" -> { "libtool" }
+"mode" -> "apt"
+"version" -> "2.4.6-15build2"
+"url" -> "https://www.gnu.org/software/libtool/"
+)

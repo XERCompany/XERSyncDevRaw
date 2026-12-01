@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-codeblocks"
+"deps" -> { "mingw-w64-clang-x86_64-drmingw"; "mingw-w64-clang-x86_64-hunspell"; "mingw-w64-clang-x86_64-tinyxml"; "mingw-w64-clang-x86_64-wxwidgets3.2-msw-libs" }
+"mode" -> "pacman"
+"version" -> "25.03-8"
+"url" -> "https://www.codeblocks.org/"
+)

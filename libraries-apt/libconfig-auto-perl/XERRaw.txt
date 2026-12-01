@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-auto-perl"
+"deps" -> { "libconfig-inifiles-perl"; "libio-string-perl"; "libxml-simple-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.44-1.1"
+"url" -> "https://metacpan.org/release/Config-Auto"
+)

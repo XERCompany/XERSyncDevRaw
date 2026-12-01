@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-epp-perl"
+"deps" -> { "libio-socket-ssl-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.22-1.1"
+"url" -> "https://metacpan.org/release/Net-EPP"
+)

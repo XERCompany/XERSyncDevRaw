@@ -1,0 +1,7 @@
+(
+"target" -> "libkqueue-dev"
+"deps" -> { "libkqueue0" }
+"mode" -> "apt"
+"version" -> "2.3.1-1"
+"url" -> "https://github.com/mheily/libkqueue/wiki"
+)

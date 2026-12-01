@@ -1,0 +1,7 @@
+(
+"target" -> "libaldmb1-dev"
+"deps" -> { "libaldmb1"; "libdumb1-dev"; "liballegro4-dev"; "libdumb1" }
+"mode" -> "apt"
+"version" -> "1:0.9.3-6build1"
+"url" -> "http://dumb.sourceforge.net/"
+)

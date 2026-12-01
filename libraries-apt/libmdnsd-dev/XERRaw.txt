@@ -1,0 +1,7 @@
+(
+"target" -> "libmdnsd-dev"
+"deps" -> { "libmdnsd1" }
+"mode" -> "apt"
+"version" -> "0.11-3"
+"url" -> "https://github.com/troglobit/mdnsd"
+)

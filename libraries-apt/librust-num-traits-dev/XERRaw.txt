@@ -1,0 +1,7 @@
+(
+"target" -> "librust-num-traits-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.14-1"
+"url" -> "https://github.com/rust-num/num-traits"
+)

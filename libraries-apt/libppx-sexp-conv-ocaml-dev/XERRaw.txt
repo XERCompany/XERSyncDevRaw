@@ -1,0 +1,7 @@
+(
+"target" -> "libppx-sexp-conv-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:0.14.3-1build1"
+"url" -> "https://github.com/janestreet/ppx_sexp_conv"
+)

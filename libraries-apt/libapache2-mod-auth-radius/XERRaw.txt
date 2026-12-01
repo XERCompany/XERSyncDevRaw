@@ -1,0 +1,6 @@
+(
+"target" -> "libapache2-mod-auth-radius"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.5.8-1.3"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmspack-dev"
+"deps" -> { "libmspack0" }
+"mode" -> "apt"
+"version" -> "0.10.1-2ubuntu0.1"
+"url" -> "https://www.cabextract.org.uk/libmspack/"
+)

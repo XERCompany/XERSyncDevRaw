@@ -1,0 +1,7 @@
+(
+"target" -> "libforest-perl"
+"deps" -> { "libmoose-perl"; "libmoosex-clone-perl" }
+"mode" -> "apt"
+"version" -> "0.10-1.1"
+"url" -> "https://metacpan.org/release/Forest/"
+)

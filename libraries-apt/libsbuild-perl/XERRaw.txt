@@ -1,0 +1,6 @@
+(
+"target" -> "libsbuild-perl"
+"deps" -> { "libdpkg-perl"; "libexception-class-perl"; "libfilesys-df-perl"; "libmime-lite-perl" }
+"mode" -> "apt"
+"version" -> "0.81.2ubuntu6.1"
+)

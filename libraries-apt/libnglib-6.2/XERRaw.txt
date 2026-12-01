@@ -1,0 +1,7 @@
+(
+"target" -> "libnglib-6.2"
+"deps" -> { "libc6"; "libgcc-s1"; "libgl1"; "libglu1-mesa"; "libmetis5"; "libocct-data-exchange-7.5"; "libocct-foundation-7.5"; "libocct-modeling-algorithms-7.5"; "libocct-modeling-data-7.5"; "libocct-ocaf-7.5"; "libopenmpi3"; "libpython3.10"; "libstdc++6"; "libtcl8.6"; "libtogl2" }
+"mode" -> "apt"
+"version" -> "6.2.2006+really6.2.1905+dfsg-5build1"
+"url" -> "https://ngsolve.org"
+)

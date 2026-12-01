@@ -1,0 +1,7 @@
+(
+"target" -> "libais-tools"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.17+git.20190917.master.e464cf8-3build1"
+"url" -> "https://github.com/schwehr/libais"
+)

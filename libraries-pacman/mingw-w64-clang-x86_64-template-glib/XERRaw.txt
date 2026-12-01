@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-template-glib"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gobject-introspection-runtime" }
+"mode" -> "pacman"
+"version" -> "3.36.3-2"
+"url" -> "https://gitlab.gnome.org/GNOME/template-glib"
+)

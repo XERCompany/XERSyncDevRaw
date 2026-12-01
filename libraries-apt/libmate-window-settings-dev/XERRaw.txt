@@ -1,0 +1,7 @@
+(
+"target" -> "libmate-window-settings-dev"
+"deps" -> { "libmate-window-settings1" }
+"mode" -> "apt"
+"version" -> "1.26.0-2ubuntu3"
+"url" -> "http://www.mate-desktop.org/"
+)

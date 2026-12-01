@@ -1,0 +1,7 @@
+(
+"target" -> "libsweble-common-java"
+"deps" -> { "libcommons-codec-java"; "libcommons-lang3-java"; "libxtc-rats-java" }
+"mode" -> "apt"
+"version" -> "3.0.8-2"
+"url" -> "https://github.com/sweble/osr-common"
+)

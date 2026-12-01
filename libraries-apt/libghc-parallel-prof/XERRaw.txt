@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-parallel-prof"
+"deps" -> { "libghc-parallel-dev" }
+"mode" -> "apt"
+"version" -> "3.2.2.0-3build2"
+"url" -> "https://hackage.haskell.org/package/parallel"
+)

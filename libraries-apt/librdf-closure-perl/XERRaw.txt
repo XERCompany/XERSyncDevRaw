@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-closure-perl"
+"deps" -> { "libdatetime-format-strptime-perl"; "libdatetime-format-xsd-perl"; "libdatetime-perl"; "libdatetime-timezone-perl"; "liberror-perl"; "libmodule-pluggable-perl"; "libnamespace-clean-perl"; "libnumber-fraction-perl"; "libossp-uuid-perl"; "libparse-recdescent-perl"; "librdf-trine-perl"; "liburi-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.001-5"
+"url" -> "https://metacpan.org/release/RDF-Closure"
+)

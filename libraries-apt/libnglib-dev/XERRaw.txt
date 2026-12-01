@@ -1,0 +1,7 @@
+(
+"target" -> "libnglib-dev"
+"deps" -> { "libnglib-6.2" }
+"mode" -> "apt"
+"version" -> "6.2.2006+really6.2.1905+dfsg-5build1"
+"url" -> "https://ngsolve.org"
+)

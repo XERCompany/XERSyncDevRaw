@@ -1,0 +1,7 @@
+(
+"target" -> "libjackson2-dataformat-xml-java"
+"deps" -> { "libjackson2-annotations-java"; "libjackson2-core-java"; "libjackson2-databind-java"; "libstax2-api-java" }
+"mode" -> "apt"
+"version" -> "2.13.0-2"
+"url" -> "https://github.com/FasterXML/jackson-dataformat-xml"
+)

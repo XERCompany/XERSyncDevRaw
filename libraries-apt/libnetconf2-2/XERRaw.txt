@@ -1,0 +1,7 @@
+(
+"target" -> "libnetconf2-2"
+"deps" -> { "libc6"; "libcrypt1"; "libssh-4"; "libssl3"; "libyang2" }
+"mode" -> "apt"
+"version" -> "2.0.24-3build1"
+"url" -> "https://github.com/CESNET/libnetconf2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-runsql-perl"
+"deps" -> { "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "0.22-1"
+"url" -> "https://metacpan.org/release/DBIx-RunSQL"
+)

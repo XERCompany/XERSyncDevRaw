@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pytorch"
+"deps" -> { "mingw-w64-clang-x86_64-glog"; "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-openblas"; "mingw-w64-clang-x86_64-protobuf"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-filelock"; "mingw-w64-clang-x86_64-python-fsspec"; "mingw-w64-clang-x86_64-python-jinja"; "mingw-w64-clang-x86_64-python-networkx"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-optree"; "mingw-w64-clang-x86_64-python-setuptools"; "mingw-w64-clang-x86_64-python-sympy"; "mingw-w64-clang-x86_64-python-typing_extensions"; "mingw-w64-clang-x86_64-sleef"; "mingw-w64-clang-x86_64-vulkan-loader" }
+"mode" -> "pacman"
+"version" -> "2.15.0-1"
+"url" -> "https://pytorch.org/"
+)

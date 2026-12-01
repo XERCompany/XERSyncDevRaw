@@ -1,0 +1,7 @@
+(
+"target" -> "libaspect-perl"
+"deps" -> { "libparams-util-perl"; "libsub-install-perl"; "libsub-uplevel-perl"; "libtask-weaken-perl" }
+"mode" -> "apt"
+"version" -> "1.04-1.1"
+"url" -> "https://metacpan.org/release/Aspect/"
+)

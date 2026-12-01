@@ -1,0 +1,7 @@
+(
+"target" -> "libspreadsheet-parseexcel-simple-perl"
+"deps" -> { "libspreadsheet-parseexcel-perl" }
+"mode" -> "apt"
+"version" -> "1.04-3"
+"url" -> "https://metacpan.org/release/Spreadsheet-ParseExcel-Simple"
+)

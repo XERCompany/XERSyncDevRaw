@@ -1,0 +1,7 @@
+(
+"target" -> "libeasybind-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.3-2"
+"url" -> "https://github.com/TomasMikula/EasyBind"
+)

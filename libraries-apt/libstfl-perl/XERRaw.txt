@@ -1,0 +1,7 @@
+(
+"target" -> "libstfl-perl"
+"deps" -> { "libc6"; "libncursesw6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "0.22-3build1"
+"url" -> "http://www.clifford.at/stfl/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbarcode-code128-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.21-2"
+"url" -> "https://metacpan.org/release/Barcode-Code128"
+)

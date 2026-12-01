@@ -1,0 +1,7 @@
+(
+"target" -> "libeb16-dev"
+"deps" -> { "libeb16" }
+"mode" -> "apt"
+"version" -> "4.4.3-13"
+"url" -> "http://www.sra.co.jp/people/m-kasahr/eb/"
+)

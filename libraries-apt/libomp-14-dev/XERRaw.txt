@@ -1,0 +1,7 @@
+(
+"target" -> "libomp-14-dev"
+"deps" -> { "libomp5-14"; "libc6"; "libelf1"; "libffi8"; "libgcc-s1"; "libllvm14"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:14.0.0-1ubuntu1"
+"url" -> "https://www.llvm.org/"
+)

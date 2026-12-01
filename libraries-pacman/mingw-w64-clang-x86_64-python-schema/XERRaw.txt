@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-schema"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.7.8-3"
+"url" -> "https://github.com/keleshev/schema"
+)

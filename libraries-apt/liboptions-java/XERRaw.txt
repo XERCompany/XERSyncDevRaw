@@ -1,0 +1,6 @@
+(
+"target" -> "liboptions-java"
+"deps" -> { "libjdom1-java" }
+"mode" -> "apt"
+"version" -> "0.0.20120113-3"
+)

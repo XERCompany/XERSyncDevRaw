@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libsndfile"
+"deps" -> { "mingw-w64-clang-x86_64-flac"; "mingw-w64-clang-x86_64-lame"; "mingw-w64-clang-x86_64-libogg"; "mingw-w64-clang-x86_64-libvorbis"; "mingw-w64-clang-x86_64-mpg123"; "mingw-w64-clang-x86_64-opus" }
+"mode" -> "pacman"
+"version" -> "1.2.2-1"
+"url" -> "https://libsndfile.github.io/libsndfile/"
+)

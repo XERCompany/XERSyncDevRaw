@@ -1,0 +1,6 @@
+(
+"target" -> "libtag-extras1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libtag1v5" }
+"mode" -> "apt"
+"version" -> "1.0.1-5"
+)

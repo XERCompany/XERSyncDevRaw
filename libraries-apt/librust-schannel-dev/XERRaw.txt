@@ -1,0 +1,6 @@
+(
+"target" -> "librust-schannel-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.19-1"
+)

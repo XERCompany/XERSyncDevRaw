@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-quickcheck-unicode-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.0.1.0-4build4"
+"url" -> "https://github.com/bos/quickcheck-unicode"
+)

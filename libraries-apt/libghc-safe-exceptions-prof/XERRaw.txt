@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-safe-exceptions-prof"
+"deps" -> { "libghc-safe-exceptions-dev" }
+"mode" -> "apt"
+"version" -> "0.1.7.0-6build2"
+"url" -> "https://github.com/fpco/safe-exceptions"
+)

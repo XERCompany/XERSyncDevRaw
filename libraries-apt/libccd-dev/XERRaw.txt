@@ -1,0 +1,7 @@
+(
+"target" -> "libccd-dev"
+"deps" -> { "libccd2" }
+"mode" -> "apt"
+"version" -> "2.1-2"
+"url" -> "http://libccd.danfis.cz/"
+)

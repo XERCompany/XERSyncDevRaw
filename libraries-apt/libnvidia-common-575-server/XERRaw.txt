@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-common-575-server"
+"deps" -> { "libnvidia-common-580-server" }
+"mode" -> "apt"
+"version" -> "575.57.08-0ubuntu0.22.04.3"
+"url" -> "http://www.nvidia.com"
+)

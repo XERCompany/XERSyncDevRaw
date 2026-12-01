@@ -1,0 +1,7 @@
+(
+"target" -> "libsaaj-java"
+"deps" -> { "libactivation-java" }
+"mode" -> "apt"
+"version" -> "1.4.0-3"
+"url" -> "https://javaee.github.io/javaee-spec/"
+)

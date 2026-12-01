@@ -1,0 +1,7 @@
+(
+"target" -> "libfolia14"
+"deps" -> { "libc6"; "libgcc-s1"; "libicu70"; "libstdc++6"; "libticcutils8"; "libxml2" }
+"mode" -> "apt"
+"version" -> "2.4-2build2"
+"url" -> "http://proycon.github.io/folia"
+)

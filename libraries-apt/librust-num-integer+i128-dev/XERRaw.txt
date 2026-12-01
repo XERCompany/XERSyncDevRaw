@@ -1,0 +1,7 @@
+(
+"target" -> "librust-num-integer+i128-dev"
+"deps" -> { "librust-num-integer-dev" }
+"mode" -> "apt"
+"version" -> "0.1.44-1"
+"url" -> "https://github.com/rust-num/num-integer"
+)

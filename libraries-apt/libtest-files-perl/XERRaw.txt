@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-files-perl"
+"deps" -> { "libalgorithm-diff-perl"; "libtext-diff-perl" }
+"mode" -> "apt"
+"version" -> "0.15-1"
+"url" -> "https://metacpan.org/release/Test-Files"
+)

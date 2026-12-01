@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-mab2-perl"
+"deps" -> { "libcatmandu-perl"; "libcatmandu-sru-perl"; "libmoo-perl"; "libreadonly-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.24-1"
+"url" -> "https://github.com/jorol/Catmandu-MAB2"
+)

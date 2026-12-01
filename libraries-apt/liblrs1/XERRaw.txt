@@ -1,0 +1,7 @@
+(
+"target" -> "liblrs1"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.71a-1"
+"url" -> "http://cgm.cs.mcgill.ca/~avis/C/lrs.html"
+)

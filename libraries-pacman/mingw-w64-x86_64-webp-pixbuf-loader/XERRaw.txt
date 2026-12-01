@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-webp-pixbuf-loader"
+"deps" -> { "mingw-w64-x86_64-libwebp"; "mingw-w64-x86_64-gdk-pixbuf2" }
+"mode" -> "pacman"
+"version" -> "0.2.7-2"
+"url" -> "https://github.com/aruiz/webp-pixbuf-loader"
+)

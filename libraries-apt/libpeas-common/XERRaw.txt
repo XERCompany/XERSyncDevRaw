@@ -1,0 +1,7 @@
+(
+"target" -> "libpeas-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.32.0-1"
+"url" -> "https://wiki.gnome.org/Projects/Libpeas"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librte-pdump22"
+"deps" -> { "libbsd0"; "libc6"; "libelf1"; "libfdt1"; "libnuma1"; "libpcap0.8"; "librte-bpf22"; "librte-eal22"; "librte-ethdev22"; "librte-kvargs22"; "librte-mbuf22"; "librte-mempool22"; "librte-meter22"; "librte-net22"; "librte-pcapng22"; "librte-ring22"; "librte-telemetry22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://doc.dpdk.org/guides/howto/packet_capture_framework.html"
+)

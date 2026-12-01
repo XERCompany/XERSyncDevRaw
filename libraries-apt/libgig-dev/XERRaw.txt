@@ -1,0 +1,7 @@
+(
+"target" -> "libgig-dev"
+"deps" -> { "libgig10"; "libakai0" }
+"mode" -> "apt"
+"version" -> "4.3.0~ds1-2"
+"url" -> "https://www.linuxsampler.org/libgig/"
+)

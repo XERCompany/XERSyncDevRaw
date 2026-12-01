@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-optional-args-prof"
+"deps" -> { "libghc-optional-args-dev" }
+"mode" -> "apt"
+"version" -> "1.0.2-2build1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfest-reflect-java"
+"deps" -> { "libfest-util-java" }
+"mode" -> "apt"
+"version" -> "1.4.1-4"
+"url" -> "https://github.com/alexruiz/fest-reflect/"
+)

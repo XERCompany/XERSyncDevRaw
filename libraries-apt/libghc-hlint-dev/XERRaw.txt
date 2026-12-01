@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hlint-dev"
+"deps" -> { "libc6"; "libgmp10"; "libyaml-0-2" }
+"mode" -> "apt"
+"version" -> "3.1.6-1build2.1"
+"url" -> "https://github.com/ndmitchell/hlint#readme"
+)

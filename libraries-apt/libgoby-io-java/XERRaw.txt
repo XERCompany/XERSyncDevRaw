@@ -1,0 +1,7 @@
+(
+"target" -> "libgoby-io-java"
+"deps" -> { "libcommons-cli-java"; "libcommons-configuration-java"; "libcommons-exec-java"; "libcommons-io-java"; "libcommons-lang-java"; "libcommons-logging-java"; "libcommons-math-java"; "libdsiutils-java"; "libfastutil-java"; "libguava-java"; "libhtsjdk-java"; "libicb-utils-java"; "libjsap-java"; "libprotobuf-java"; "libreflections-java"; "libslf4j-java"; "libxstream-java"; "libcommons-collections3-java"; "libjbzip2-java"; "libpj-java" }
+"mode" -> "apt"
+"version" -> "3.3.1+dfsg2-7"
+"url" -> "http://campagnelab.org/software/goby/"
+)

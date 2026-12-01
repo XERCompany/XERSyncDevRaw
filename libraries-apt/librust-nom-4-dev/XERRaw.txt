@@ -1,0 +1,6 @@
+(
+"target" -> "librust-nom-4-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.2.3-3"
+)

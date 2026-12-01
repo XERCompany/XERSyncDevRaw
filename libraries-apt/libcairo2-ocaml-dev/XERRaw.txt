@@ -1,0 +1,7 @@
+(
+"target" -> "libcairo2-ocaml-dev"
+"deps" -> { "libc6"; "libcairo2"; "libfontconfig1"; "libfreetype6" }
+"mode" -> "apt"
+"version" -> "0.6.2+dfsg-1build1"
+"url" -> "https://github.com/Chris00/ocaml-cairo"
+)

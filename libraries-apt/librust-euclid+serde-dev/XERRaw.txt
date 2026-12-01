@@ -1,0 +1,6 @@
+(
+"target" -> "librust-euclid+serde-dev"
+"deps" -> { "librust-euclid-dev" }
+"mode" -> "apt"
+"version" -> "0.20.0-1"
+)

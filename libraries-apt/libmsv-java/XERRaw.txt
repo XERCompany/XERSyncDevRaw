@@ -1,0 +1,7 @@
+(
+"target" -> "libmsv-java"
+"deps" -> { "libisorelax-java"; "librelaxng-datatype-java"; "libxerces2-java"; "libxml-commons-resolver1.1-java" }
+"mode" -> "apt"
+"version" -> "2009.1+dfsg1-6"
+"url" -> "https://github.com/kohsuke/msv"
+)

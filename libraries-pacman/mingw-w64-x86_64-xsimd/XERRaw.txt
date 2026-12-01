@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-xsimd"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "14.3.0-1"
+"url" -> "https://github.com/xtensor-stack/xsimd/"
+)

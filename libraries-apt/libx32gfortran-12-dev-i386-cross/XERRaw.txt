@@ -1,0 +1,7 @@
+(
+"target" -> "libx32gfortran-12-dev-i386-cross"
+"deps" -> { "libx32gcc-12-dev-i386-cross"; "libx32gfortran5-i386-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

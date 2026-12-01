@@ -1,0 +1,7 @@
+(
+"target" -> "libzimg2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.0.3+ds1-1"
+"url" -> "https://github.com/sekrit-twc/zimg"
+)

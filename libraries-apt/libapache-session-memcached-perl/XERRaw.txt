@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-session-memcached-perl"
+"deps" -> { "libapache-session-perl"; "libcache-memcached-perl" }
+"mode" -> "apt"
+"version" -> "0.03-3"
+"url" -> "https://metacpan.org/release/Apache-Session-Memcached"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5remoteobjects5-dev"
+"deps" -> { "libqt5remoteobjects5"; "libqt5remoteobjects5-bin" }
+"mode" -> "apt"
+"version" -> "5.15.3-1"
+"url" -> "https://doc.qt.io/qt-5/qtremoteobjects-index.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtaoframework-freeglut2.4-cil"
+"deps" -> { "libmono-corlib4.5-cil" }
+"mode" -> "apt"
+"version" -> "2.1.svn20090801-15"
+"url" -> "http://sourceforge.net/projects/taoframework/"
+)

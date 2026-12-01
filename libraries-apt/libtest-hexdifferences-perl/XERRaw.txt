@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-hexdifferences-perl"
+"deps" -> { "libsub-exporter-perl"; "libtest-differences-perl"; "libtest-nowarnings-perl"; "libtest-simple-perl"; "libtext-diff-perl"; "libversion-perl" }
+"mode" -> "apt"
+"version" -> "1.001-2"
+"url" -> "https://metacpan.org/release/Test-HexDifferences"
+)

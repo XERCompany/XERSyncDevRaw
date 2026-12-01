@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-static-hash-prof"
+"deps" -> { "libghc-static-hash-dev" }
+"mode" -> "apt"
+"version" -> "0.0.1-14build2"
+"url" -> "http://hackage.haskell.org/package/static-hash"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-haskell-lexer-prof"
+"deps" -> { "libghc-haskell-lexer-dev" }
+"mode" -> "apt"
+"version" -> "1.1-1build2"
+"url" -> "https://github.com/yav/haskell-lexer"
+)

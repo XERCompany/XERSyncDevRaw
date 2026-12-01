@@ -1,0 +1,7 @@
+(
+"target" -> "libpaps-dev"
+"deps" -> { "libpaps0"; "libpango1.0-dev" }
+"mode" -> "apt"
+"version" -> "0.6.8-7.1"
+"url" -> "http://paps.sourceforge.net/"
+)

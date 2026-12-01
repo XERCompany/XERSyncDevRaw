@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-unicode-linebreak"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-mime-charset" }
+"mode" -> "pacman"
+"version" -> "2019.001-2"
+"url" -> "https://metacpan.org/dist/Unicode-LineBreak"
+)

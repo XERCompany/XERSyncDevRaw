@@ -1,0 +1,6 @@
+(
+"target" -> "libhesiod0"
+"deps" -> { "libc6"; "libidn12" }
+"mode" -> "apt"
+"version" -> "3.2.1-3.1build1"
+)

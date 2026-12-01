@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-toml-f"
+"deps" -> { "mingw-w64-clang-x86_64-fc-libs" }
+"mode" -> "pacman"
+"version" -> "0.5.2-2"
+"url" -> "https://github.com/toml-f/toml-f"
+)

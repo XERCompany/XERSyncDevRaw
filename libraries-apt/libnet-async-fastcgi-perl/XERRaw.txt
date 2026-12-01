@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-async-fastcgi-perl"
+"deps" -> { "libhttp-message-perl"; "libio-async-perl"; "libnet-fastcgi-perl" }
+"mode" -> "apt"
+"version" -> "0.25-1.1"
+"url" -> "https://metacpan.org/release/Net-Async-FastCGI"
+)

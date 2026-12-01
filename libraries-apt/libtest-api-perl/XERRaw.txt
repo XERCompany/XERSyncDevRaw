@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-api-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.010-1"
+"url" -> "https://metacpan.org/module/Test::API"
+)

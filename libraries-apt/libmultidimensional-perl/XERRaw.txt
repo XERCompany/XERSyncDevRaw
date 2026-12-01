@@ -1,0 +1,7 @@
+(
+"target" -> "libmultidimensional-perl"
+"deps" -> { "libc6"; "libb-hooks-op-check-perl" }
+"mode" -> "apt"
+"version" -> "0.014-1build4"
+"url" -> "https://metacpan.org/release/multidimensional"
+)

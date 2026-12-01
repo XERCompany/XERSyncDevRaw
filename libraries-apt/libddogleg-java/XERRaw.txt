@@ -1,0 +1,7 @@
+(
+"target" -> "libddogleg-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.17+ds-3"
+"url" -> "http://ddogleg.org"
+)

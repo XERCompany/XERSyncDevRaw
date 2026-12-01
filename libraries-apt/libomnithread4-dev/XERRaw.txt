@@ -1,0 +1,7 @@
+(
+"target" -> "libomnithread4-dev"
+"deps" -> { "libomnithread4" }
+"mode" -> "apt"
+"version" -> "4.2.5-1"
+"url" -> "http://omniorb.sourceforge.net"
+)

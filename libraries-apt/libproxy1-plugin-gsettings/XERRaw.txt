@@ -1,0 +1,7 @@
+(
+"target" -> "libproxy1-plugin-gsettings"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libproxy1v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.4.17-2"
+"url" -> "https://libproxy.github.io/libproxy/"
+)

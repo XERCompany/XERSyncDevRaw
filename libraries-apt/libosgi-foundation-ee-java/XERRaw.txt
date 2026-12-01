@@ -1,0 +1,7 @@
+(
+"target" -> "libosgi-foundation-ee-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.2.0-4"
+"url" -> "http://www.osgi.org/Specifications/HomePage"
+)

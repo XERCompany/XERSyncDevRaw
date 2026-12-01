@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-symdump-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.18-4"
+"url" -> "https://metacpan.org/release/Devel-Symdump/"
+)

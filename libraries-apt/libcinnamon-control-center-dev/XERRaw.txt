@@ -1,0 +1,7 @@
+(
+"target" -> "libcinnamon-control-center-dev"
+"deps" -> { "libcinnamon-control-center1"; "libgtk-3-dev" }
+"mode" -> "apt"
+"version" -> "5.2.1-2"
+"url" -> "http://cinnamon.linuxmint.com/"
+)

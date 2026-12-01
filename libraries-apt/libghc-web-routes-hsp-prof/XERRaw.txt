@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-web-routes-hsp-prof"
+"deps" -> { "libghc-web-routes-hsp-dev" }
+"mode" -> "apt"
+"version" -> "0.24.6.1-7build2"
+"url" -> "https://hackage.haskell.org/package/web-routes-hsp"
+)

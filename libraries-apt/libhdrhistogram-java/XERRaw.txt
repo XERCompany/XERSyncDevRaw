@@ -1,0 +1,7 @@
+(
+"target" -> "libhdrhistogram-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.11-1"
+"url" -> "http://hdrhistogram.github.io/HdrHistogram/"
+)

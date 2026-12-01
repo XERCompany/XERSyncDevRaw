@@ -1,0 +1,7 @@
+(
+"target" -> "libintellij-extensions-java"
+"deps" -> { "libintellij-utils-java"; "libjdom2-intellij-java"; "libpicocontainer1-java" }
+"mode" -> "apt"
+"version" -> "183.5153.4-2"
+"url" -> "https://github.com/JetBrains/intellij-community"
+)

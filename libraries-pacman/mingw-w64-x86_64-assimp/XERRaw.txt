@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-assimp"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-minizip"; "mingw-w64-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "6.0.6-1"
+"url" -> "https://www.assimp.org/"
+)

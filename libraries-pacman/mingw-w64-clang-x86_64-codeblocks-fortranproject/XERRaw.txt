@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-codeblocks-fortranproject"
+"deps" -> { "mingw-w64-clang-x86_64-codeblocks"; "mingw-w64-clang-x86_64-tinyxml"; "mingw-w64-clang-x86_64-wxwidgets3.2-msw-libs" }
+"mode" -> "pacman"
+"version" -> "1.8.r407-1"
+"url" -> "https://www.codeblocks.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-fmlist-prof"
+"deps" -> { "libghc-fmlist-dev" }
+"mode" -> "apt"
+"version" -> "0.9.3-1build2"
+"url" -> "https://github.com/sjoerdvisscher/fmlist"
+)

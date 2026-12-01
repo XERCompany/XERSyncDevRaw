@@ -1,0 +1,7 @@
+(
+"target" -> "librte-metrics22"
+"deps" -> { "libbsd0"; "libc6"; "libfdt1"; "libjansson4"; "libnuma1"; "librte-eal22"; "librte-ethdev22"; "librte-kvargs22"; "librte-mbuf22"; "librte-mempool22"; "librte-meter22"; "librte-net22"; "librte-ring22"; "librte-telemetry22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://doc.dpdk.org/guides/prog_guide/metrics_lib.html"
+)

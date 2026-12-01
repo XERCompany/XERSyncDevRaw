@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-zxcvbn-c-prof"
+"deps" -> { "libghc-zxcvbn-c-dev" }
+"mode" -> "apt"
+"version" -> "1.0.1-6build2"
+"url" -> "https://hackage.haskell.org/package/zxcvbn-c"
+)

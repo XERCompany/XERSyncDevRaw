@@ -1,0 +1,6 @@
+(
+"target" -> "librust-selinux-sys-dev"
+"deps" -> { "libselinux1-dev" }
+"mode" -> "apt"
+"version" -> "0.5.1-1"
+)

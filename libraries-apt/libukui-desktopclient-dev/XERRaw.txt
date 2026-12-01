@@ -1,0 +1,7 @@
+(
+"target" -> "libukui-desktopclient-dev"
+"deps" -> { "libukui-desktopclient0" }
+"mode" -> "apt"
+"version" -> "1.0.1-2"
+"url" -> "https://github.com/ukui/ukui-interface"
+)

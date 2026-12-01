@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-any-adapter-screen-perl"
+"deps" -> { "liblog-any-perl" }
+"mode" -> "apt"
+"version" -> "0.140-2"
+"url" -> "https://metacpan.org/release/Log-Any-Adapter-Screen"
+)

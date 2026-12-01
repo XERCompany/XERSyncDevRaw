@@ -1,0 +1,7 @@
+(
+"target" -> "libimage-transport0d"
+"deps" -> { "libboost-filesystem1.74.0"; "libc6"; "libclass-loader1d"; "libconsole-bridge1.0"; "libgcc-s1"; "libmessage-filters1d"; "librosconsole3d"; "libroscpp-serialization0d"; "libroscpp4d"; "libroslib0d"; "librostime1d"; "libstdc++6"; "libtinyxml2-9" }
+"mode" -> "apt"
+"version" -> "1.12.0-9build4"
+"url" -> "https://wiki.ros.org/image_common"
+)

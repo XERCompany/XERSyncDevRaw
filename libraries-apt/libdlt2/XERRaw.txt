@@ -1,0 +1,7 @@
+(
+"target" -> "libdlt2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.18.6-2"
+"url" -> "https://at.projects.genivi.org/wiki/display/PROJ/Diagnostic+Log+and+Trace"
+)

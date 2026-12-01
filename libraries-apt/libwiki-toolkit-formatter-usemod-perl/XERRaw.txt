@@ -1,0 +1,7 @@
+(
+"target" -> "libwiki-toolkit-formatter-usemod-perl"
+"deps" -> { "liburi-find-delimited-perl"; "libhtml-parser-perl"; "libtext-wikiformat-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.25-1"
+"url" -> "http://search.cpan.org/dist/Wiki-Toolkit-Formatter-UseMod/"
+)

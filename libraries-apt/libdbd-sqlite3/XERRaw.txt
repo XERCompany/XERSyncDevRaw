@@ -1,0 +1,7 @@
+(
+"target" -> "libdbd-sqlite3"
+"deps" -> { "libc6"; "libdbi1"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "0.9.0-10"
+"url" -> "http://libdbi.sourceforge.net/"
+)

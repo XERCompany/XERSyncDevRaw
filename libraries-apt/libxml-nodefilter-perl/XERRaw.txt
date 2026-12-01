@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-nodefilter-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.01-7.1"
+"url" -> "https://metacpan.org/release/XML-NodeFilter"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwfut-0.2-dev"
+"deps" -> { "libcurl4-gnutls-dev"; "libsigc++-2.0-dev"; "libwfut-0.2-1" }
+"mode" -> "apt"
+"version" -> "0.2.3-8build1"
+"url" -> "https://www.worldforge.org/"
+)

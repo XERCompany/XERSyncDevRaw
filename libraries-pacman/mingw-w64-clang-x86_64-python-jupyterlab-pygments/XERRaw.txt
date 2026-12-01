@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-jupyterlab-pygments"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-pygments" }
+"mode" -> "pacman"
+"version" -> "0.3.0-4"
+"url" -> "https://github.com/jupyterlab/jupyterlab_pygments/"
+)

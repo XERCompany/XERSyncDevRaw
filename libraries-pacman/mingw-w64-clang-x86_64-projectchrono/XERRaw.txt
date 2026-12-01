@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-projectchrono"
+"deps" -> { "mingw-w64-clang-x86_64-glm"; "mingw-w64-clang-x86_64-glew"; "mingw-w64-clang-x86_64-glfw"; "mingw-w64-clang-x86_64-irrlicht"; "mingw-w64-clang-x86_64-opencascade"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-vsgimgui"; "mingw-w64-clang-x86_64-vsgxchange"; "mingw-w64-clang-x86_64-vulkan-loader"; "mingw-w64-clang-x86_64-vulkanscenegraph" }
+"mode" -> "pacman"
+"version" -> "10.0.0-4"
+"url" -> "https://projectchrono.org/"
+)

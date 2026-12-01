@@ -1,0 +1,7 @@
+(
+"target" -> "liblwp-useragent-chicaching-perl"
+"deps" -> { "libchi-perl"; "libwww-perl"; "libtype-tiny-perl"; "libtypes-uri-perl"; "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.04-1.1"
+"url" -> "https://metacpan.org/release/LWP-UserAgent-CHICaching"
+)

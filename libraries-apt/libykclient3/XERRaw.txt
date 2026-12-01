@@ -1,0 +1,7 @@
+(
+"target" -> "libykclient3"
+"deps" -> { "libc6"; "libcurl3-gnutls" }
+"mode" -> "apt"
+"version" -> "2.15-2"
+"url" -> "https://developers.yubico.com/yubico-c-client/"
+)

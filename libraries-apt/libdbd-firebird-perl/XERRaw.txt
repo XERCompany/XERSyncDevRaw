@@ -1,0 +1,7 @@
+(
+"target" -> "libdbd-firebird-perl"
+"deps" -> { "libc6"; "libfbclient2"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "1.34-1build1"
+"url" -> "https://metacpan.org/release/DBD-Firebird"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libfdf"
+"deps" -> { "mingw-w64-clang-x86_64-fc-libs" }
+"mode" -> "pacman"
+"version" -> "0.5.1-2"
+"url" -> "https://gitlab.com/siesta-project/libraries/libfdf"
+)

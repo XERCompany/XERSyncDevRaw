@@ -1,0 +1,7 @@
+(
+"target" -> "libs3d2"
+"deps" -> { "libc6"; "libfontconfig1"; "libfreetype6"; "libg3d0" }
+"mode" -> "apt"
+"version" -> "0.2.2.1-3build1"
+"url" -> "http://s3d.sourceforge.net/"
+)

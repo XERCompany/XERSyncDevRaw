@@ -1,0 +1,7 @@
+(
+"target" -> "libfelix-framework-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.6.1-2.1"
+"url" -> "http://felix.apache.org/site/apache-felix-framework.html"
+)

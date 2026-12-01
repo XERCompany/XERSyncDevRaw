@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-redisserver-perl"
+"deps" -> { "libmouse-perl" }
+"mode" -> "apt"
+"version" -> "0.21-2"
+"url" -> "https://github.com/typester/Test-RedisServer"
+)

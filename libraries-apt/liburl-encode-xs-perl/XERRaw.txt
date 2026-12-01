@@ -1,0 +1,7 @@
+(
+"target" -> "liburl-encode-xs-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.03-2build2"
+"url" -> "https://metacpan.org/release/URL-Encode-XS"
+)

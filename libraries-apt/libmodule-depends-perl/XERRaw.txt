@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-depends-perl"
+"deps" -> { "libclass-accessor-chained-perl"; "libenv-sanctify-perl"; "libfile-chdir-perl" }
+"mode" -> "apt"
+"version" -> "0.16-3"
+"url" -> "https://metacpan.org/release/Module-Depends"
+)

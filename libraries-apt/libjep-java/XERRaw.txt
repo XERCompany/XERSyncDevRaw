@@ -1,0 +1,7 @@
+(
+"target" -> "libjep-java"
+"deps" -> { "libjama-java" }
+"mode" -> "apt"
+"version" -> "2.4.1+ds-4"
+"url" -> "https://github.com/nathanfunk/jep-java-gpl"
+)

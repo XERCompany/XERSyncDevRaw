@@ -1,0 +1,7 @@
+(
+"target" -> "libmsnumpress-dev"
+"deps" -> { "libmsnumpress1"; "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.0.0-7"
+"url" -> "https://github.com/ms-numpress/ms-numpress"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libssl3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.0.2-0ubuntu1.30"
+"url" -> "https://www.openssl.org/"
+)

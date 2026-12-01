@@ -1,0 +1,7 @@
+(
+"target" -> "libimager-perl"
+"deps" -> { "libc6"; "libfreetype6"; "libgif7"; "libjpeg8"; "libpng16-16"; "libtiff5" }
+"mode" -> "apt"
+"version" -> "1.012+dfsg-2build1"
+"url" -> "http://imager.perl.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxfce4ui-glade"
+"deps" -> { "libc6"; "libgladeui-2-13"; "libglib2.0-0"; "libgtk-3-0"; "libxfce4ui-2-0" }
+"mode" -> "apt"
+"version" -> "4.16.1-1"
+"url" -> "https://docs.xfce.org/xfce/libxfce4ui/start"
+)

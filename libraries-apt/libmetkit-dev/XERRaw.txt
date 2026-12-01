@@ -1,0 +1,7 @@
+(
+"target" -> "libmetkit-dev"
+"deps" -> { "libmetkit0d"; "libeckit-dev"; "libodc-dev" }
+"mode" -> "apt"
+"version" -> "1.8.10-1"
+"url" -> "https://github.com/ecmwf/metkit"
+)

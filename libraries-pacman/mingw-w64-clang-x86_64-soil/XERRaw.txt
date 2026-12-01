@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-soil"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.16.0-4"
+"url" -> "https://lonesock.net/soil.html"
+)

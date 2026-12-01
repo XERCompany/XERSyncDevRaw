@@ -1,0 +1,7 @@
+(
+"target" -> "libredis-perl"
+"deps" -> { "libio-socket-timeout-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "2:1.9990-1"
+"url" -> "https://metacpan.org/release/Redis"
+)

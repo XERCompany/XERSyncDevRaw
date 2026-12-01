@@ -1,0 +1,7 @@
+(
+"target" -> "libblocksruntime-dev"
+"deps" -> { "libblocksruntime0" }
+"mode" -> "apt"
+"version" -> "0.4.1-1.1"
+"url" -> "http://compiler-rt.llvm.org/"
+)

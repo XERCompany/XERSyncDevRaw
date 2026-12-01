@@ -1,0 +1,7 @@
+(
+"target" -> "libunilog1"
+"deps" -> { "libboost-filesystem1.74.0"; "libc6"; "libgcc-s1"; "libgoogle-glog0v5"; "libstdc++6"; "libunwind8" }
+"mode" -> "apt"
+"version" -> "1.4.1-1"
+"url" -> "https://github.com/Xilinx/Vitis-AI"
+)

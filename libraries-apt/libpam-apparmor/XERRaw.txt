@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-apparmor"
+"deps" -> { "libapparmor1"; "libc6"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "3.0.4-2ubuntu2.5"
+"url" -> "https://apparmor.net/"
+)

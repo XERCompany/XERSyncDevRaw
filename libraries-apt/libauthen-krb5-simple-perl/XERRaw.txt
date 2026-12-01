@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-krb5-simple-perl"
+"deps" -> { "libc6"; "libkrb5-3" }
+"mode" -> "apt"
+"version" -> "0.43-2build10"
+"url" -> "http://search.cpan.org/dist/Authen-Krb5-Simple/"
+)

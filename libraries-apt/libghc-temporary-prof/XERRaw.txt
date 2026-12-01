@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-temporary-prof"
+"deps" -> { "libghc-temporary-dev" }
+"mode" -> "apt"
+"version" -> "1.3-2build2"
+"url" -> "https://github.com/feuerbach/temporary"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ng-log"
+"deps" -> { "mingw-w64-clang-x86_64-gflags"; "mingw-w64-clang-x86_64-libunwind"; "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "0.8.2-5"
+"url" -> "https://github.com/ng-log/ng-log"
+)

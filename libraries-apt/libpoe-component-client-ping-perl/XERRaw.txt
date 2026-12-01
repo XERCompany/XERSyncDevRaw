@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-client-ping-perl"
+"deps" -> { "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "1.177-1"
+"url" -> "https://metacpan.org/release/POE-Component-Client-Ping"
+)

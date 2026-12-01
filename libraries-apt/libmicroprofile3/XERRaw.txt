@@ -1,0 +1,7 @@
+(
+"target" -> "libmicroprofile3"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.1+ds-2"
+"url" -> "https://github.com/jonasmr/microprofile"
+)

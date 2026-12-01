@@ -1,0 +1,7 @@
+(
+"target" -> "libsubunit0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.4.0-3"
+"url" -> "https://code.launchpad.net/subunit"
+)

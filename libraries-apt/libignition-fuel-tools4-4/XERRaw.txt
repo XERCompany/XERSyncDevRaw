@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-fuel-tools4-4"
+"deps" -> { "libc6"; "libcurl4"; "libgcc-s1"; "libignition-common3-3"; "libignition-math6-6"; "libjsoncpp25"; "libprotobuf23"; "libstdc++6"; "libtinyxml2-9"; "libyaml-0-2"; "libzip4" }
+"mode" -> "apt"
+"version" -> "4.4.0+ds-3build1"
+"url" -> "https://ignitionrobotics.org/libs/fuel_tools"
+)

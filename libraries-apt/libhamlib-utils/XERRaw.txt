@@ -1,0 +1,7 @@
+(
+"target" -> "libhamlib-utils"
+"deps" -> { "libc6"; "libhamlib4"; "libreadline8"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "4.3.1-1build2"
+"url" -> "https://sourceforge.net/projects/hamlib/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxml++2.6-dev"
+"deps" -> { "libxml++2.6-2v5"; "libxml2-dev"; "libglibmm-2.4-dev" }
+"mode" -> "apt"
+"version" -> "2.40.1-3build3"
+"url" -> "http://libxmlplusplus.sourceforge.net/"
+)

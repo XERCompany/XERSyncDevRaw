@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-strophe"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.2.14+dfsg-8"
+"url" -> "https://strophe.im/strophejs/"
+)

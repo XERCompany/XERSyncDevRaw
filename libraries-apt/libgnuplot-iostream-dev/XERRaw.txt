@@ -1,0 +1,7 @@
+(
+"target" -> "libgnuplot-iostream-dev"
+"deps" -> { "libboost-filesystem-dev"; "libboost-iostreams-dev"; "libboost-system-dev" }
+"mode" -> "apt"
+"version" -> "0~20140302.gitc8919a0+dfsg-4"
+"url" -> "http://www.stahlke.org/dan/gnuplot-iostream/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmedc-dev"
+"deps" -> { "libhdf5-mpi-dev"; "libmedc11" }
+"mode" -> "apt"
+"version" -> "4.1.0+repack-3build1"
+"url" -> "http://www.salome-platform.org/user-section/about/med"
+)

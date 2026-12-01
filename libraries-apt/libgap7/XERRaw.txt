@@ -1,0 +1,7 @@
+(
+"target" -> "libgap7"
+"deps" -> { "libc6"; "libgmp10"; "libreadline8" }
+"mode" -> "apt"
+"version" -> "4.11.1-1"
+"url" -> "http://www.gap-system.org/"
+)

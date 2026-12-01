@@ -1,0 +1,7 @@
+(
+"target" -> "liblammps0"
+"deps" -> { "libc6"; "libcurl4"; "libfftw3-double3"; "libgcc-s1"; "libgomp1"; "libjpeg8"; "libkim-api2"; "libopenmpi3"; "libpng16-16"; "libpython3.10"; "libstdc++6"; "libvoro++1"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "20220106.git7586adbb6a+ds1-2"
+"url" -> "https://lammps.sandia.gov/"
+)

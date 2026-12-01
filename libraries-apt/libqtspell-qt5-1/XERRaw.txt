@@ -1,0 +1,7 @@
+(
+"target" -> "libqtspell-qt5-1"
+"deps" -> { "libqtspell-qt5-data"; "libc6"; "libenchant-2-2"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.1-2"
+"url" -> "https://github.com/manisandro/qtspell"
+)

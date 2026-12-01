@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-irc-core-prof"
+"deps" -> { "libghc-irc-core-dev" }
+"mode" -> "apt"
+"version" -> "2.8-1build1"
+"url" -> "https://github.com/glguy/irc-core"
+)

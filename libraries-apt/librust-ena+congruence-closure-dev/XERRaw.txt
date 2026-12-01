@@ -1,0 +1,7 @@
+(
+"target" -> "librust-ena+congruence-closure-dev"
+"deps" -> { "librust-ena-dev" }
+"mode" -> "apt"
+"version" -> "0.14.0-1"
+"url" -> "https://github.com/rust-lang-nursery/ena"
+)

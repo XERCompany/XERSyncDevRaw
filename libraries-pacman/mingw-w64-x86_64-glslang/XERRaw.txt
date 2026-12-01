@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-glslang"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-spirv-tools" }
+"mode" -> "pacman"
+"version" -> "16.6.0-1"
+"url" -> "https://github.com/KhronosGroup/glslang"
+)

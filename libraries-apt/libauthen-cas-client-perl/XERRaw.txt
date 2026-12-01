@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-cas-client-perl"
+"deps" -> { "liburi-perl"; "libwww-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.07-2"
+"url" -> "https://metacpan.org/release/Authen-CAS-Client"
+)

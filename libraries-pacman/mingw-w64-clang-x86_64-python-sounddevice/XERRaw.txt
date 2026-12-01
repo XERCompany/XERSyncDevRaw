@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-sounddevice"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-cffi"; "mingw-w64-clang-x86_64-portaudio" }
+"mode" -> "pacman"
+"version" -> "0.5.6-1"
+"url" -> "https://python-sounddevice.readthedocs.io/"
+)

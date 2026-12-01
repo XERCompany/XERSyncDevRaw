@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-libidn-perl"
+"deps" -> { "libc6"; "libidn12" }
+"mode" -> "apt"
+"version" -> "0.12.ds-3build6"
+"url" -> "https://metacpan.org/release/Net-LibIDN"
+)

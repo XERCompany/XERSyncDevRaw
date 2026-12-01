@@ -1,0 +1,7 @@
+(
+"target" -> "libclblas-dev"
+"deps" -> { "libclblas2" }
+"mode" -> "apt"
+"version" -> "2.12-1ubuntu2"
+"url" -> "https://github.com/clMathLibraries/clBLAS"
+)

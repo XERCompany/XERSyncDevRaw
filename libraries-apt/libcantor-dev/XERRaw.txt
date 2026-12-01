@@ -1,0 +1,7 @@
+(
+"target" -> "libcantor-dev"
+"deps" -> { "libcantorlibs28" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://edu.kde.org/"
+)

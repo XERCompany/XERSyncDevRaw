@@ -1,0 +1,7 @@
+(
+"target" -> "libhdf5-openmpi-hl-cpp-100"
+"deps" -> { "libc6"; "libgcc-s1"; "libhdf5-openmpi-hl-100"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.10.7+repack-4ubuntu2"
+"url" -> "http://hdfgroup.org/HDF5/"
+)

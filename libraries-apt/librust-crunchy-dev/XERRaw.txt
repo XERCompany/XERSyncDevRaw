@@ -1,0 +1,6 @@
+(
+"target" -> "librust-crunchy-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.2-1"
+)

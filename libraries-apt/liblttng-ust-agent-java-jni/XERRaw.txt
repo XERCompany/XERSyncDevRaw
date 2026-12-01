@@ -1,0 +1,7 @@
+(
+"target" -> "liblttng-ust-agent-java-jni"
+"deps" -> { "libc6"; "liblttng-ust1" }
+"mode" -> "apt"
+"version" -> "2.13.1-1ubuntu1"
+"url" -> "https://lttng.org/"
+)

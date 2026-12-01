@@ -1,0 +1,7 @@
+(
+"target" -> "libmediaart-2.0-0"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "1.9.5-2build1"
+"url" -> "https://wiki.gnome.org/MediaArtStorageSpec"
+)

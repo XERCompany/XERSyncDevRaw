@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-reportlab"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-pillow"; "mingw-w64-clang-x86_64-python-charset-normalizer" }
+"mode" -> "pacman"
+"version" -> "4.4.10-1"
+"url" -> "https://www.reportlab.com/"
+)

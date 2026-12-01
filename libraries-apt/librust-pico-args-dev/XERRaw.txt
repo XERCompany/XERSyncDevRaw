@@ -1,0 +1,6 @@
+(
+"target" -> "librust-pico-args-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.2-1"
+)

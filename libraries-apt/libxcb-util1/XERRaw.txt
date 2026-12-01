@@ -1,0 +1,7 @@
+(
+"target" -> "libxcb-util1"
+"deps" -> { "libc6"; "libxcb1" }
+"mode" -> "apt"
+"version" -> "0.4.0-1build2"
+"url" -> "http://xcb.freedesktop.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-either-prof"
+"deps" -> { "libghc-either-dev" }
+"mode" -> "apt"
+"version" -> "5.0.1.1-2build2"
+"url" -> "https://github.com/ekmett/either/"
+)

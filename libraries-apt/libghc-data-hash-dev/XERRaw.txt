@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-data-hash-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.0.1-7build2"
+"url" -> "http://hackage.haskell.org/package/data-hash"
+)

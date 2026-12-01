@@ -1,0 +1,7 @@
+(
+"target" -> "libnorm-dev"
+"deps" -> { "libnorm1"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "1.5.9+dfsg-2"
+"url" -> "https://www.nrl.navy.mil/itd/ncs/products/norm"
+)

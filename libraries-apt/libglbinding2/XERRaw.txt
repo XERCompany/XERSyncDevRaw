@@ -1,0 +1,7 @@
+(
+"target" -> "libglbinding2"
+"deps" -> { "libc6"; "libgcc-s1"; "libgl1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.1.1-2build1"
+"url" -> "https://github.com/cginternals/glbinding"
+)

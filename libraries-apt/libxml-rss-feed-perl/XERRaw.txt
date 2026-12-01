@@ -1,0 +1,6 @@
+(
+"target" -> "libxml-rss-feed-perl"
+"deps" -> { "libxml-rss-perl"; "libclone-perl"; "libhtml-parser-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "2.212-1.4"
+)

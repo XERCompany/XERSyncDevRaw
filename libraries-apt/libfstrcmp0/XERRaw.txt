@@ -1,0 +1,7 @@
+(
+"target" -> "libfstrcmp0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.7.D001-2"
+"url" -> "http://fstrcmp.sourceforge.net/"
+)

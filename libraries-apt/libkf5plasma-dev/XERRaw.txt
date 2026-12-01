@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5plasma-dev"
+"deps" -> { "libkf5package-dev"; "libkf5plasma5"; "libkf5plasmaquick5"; "libkf5service-dev"; "libkf5windowsystem-dev" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/plasma-framework"
+)

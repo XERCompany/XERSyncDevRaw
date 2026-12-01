@@ -1,0 +1,7 @@
+(
+"target" -> "librust-unicode-segmentation-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6.0-1"
+"url" -> "https://github.com/unicode-rs/unicode-segmentation"
+)

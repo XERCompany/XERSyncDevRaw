@@ -1,0 +1,7 @@
+(
+"target" -> "libamtk-5-0"
+"deps" -> { "libamtk-5-common"; "libc6"; "libglib2.0-0"; "libgtk-3-0" }
+"mode" -> "apt"
+"version" -> "5.2.0-1"
+"url" -> "https://wiki.gnome.org/Projects/Amtk"
+)

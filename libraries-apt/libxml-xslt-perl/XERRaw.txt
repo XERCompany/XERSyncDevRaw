@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-xslt-perl"
+"deps" -> { "libhtml-clean-perl"; "liburi-perl"; "libwww-perl"; "libxml-dom-perl" }
+"mode" -> "apt"
+"version" -> "0.48-5"
+"url" -> "https://metacpan.org/release/XML-XSLT"
+)

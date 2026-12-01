@@ -1,0 +1,7 @@
+(
+"target" -> "libpgobject-simple-role-perl"
+"deps" -> { "libmoo-perl"; "libpgobject-simple-perl" }
+"mode" -> "apt"
+"version" -> "2.000002-1.1"
+"url" -> "http://metacpan.org/release/PGObject-Simple-Role"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-model-perl"
+"deps" -> { "libboolean-perl"; "libcarp-assert-more-perl"; "libfile-homedir-perl"; "libhash-merge-perl"; "libjson-perl"; "liblist-moreutils-perl"; "liblog-log4perl-perl"; "libmouse-perl"; "libmousex-nativetraits-perl"; "libmousex-strictconstructor-perl"; "libparse-recdescent-perl"; "libpath-tiny-perl"; "libpod-pom-perl"; "libregexp-common-perl"; "libyaml-tiny-perl" }
+"mode" -> "apt"
+"version" -> "2.149-1"
+"url" -> "https://github.com/dod38fr/config-model/wiki"
+)

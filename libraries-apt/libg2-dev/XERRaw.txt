@@ -1,0 +1,7 @@
+(
+"target" -> "libg2-dev"
+"deps" -> { "libg20" }
+"mode" -> "apt"
+"version" -> "0.72-10build1"
+"url" -> "https://github.com/danielrmeyer/g2/"
+)

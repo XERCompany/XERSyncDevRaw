@@ -1,0 +1,7 @@
+(
+"target" -> "libsnapper5"
+"deps" -> { "libacl1"; "libboost-thread1.74.0"; "libbtrfs0"; "libc6"; "libgcc-s1"; "libmount1"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.9.0-1"
+"url" -> "http://snapper.io/"
+)

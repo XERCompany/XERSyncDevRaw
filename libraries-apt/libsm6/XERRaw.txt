@@ -1,0 +1,7 @@
+(
+"target" -> "libsm6"
+"deps" -> { "libc6"; "libice6"; "libuuid1" }
+"mode" -> "apt"
+"version" -> "2:1.2.3-1build2"
+"url" -> "https://www.x.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtbb-dev"
+"deps" -> { "libtbb12" }
+"mode" -> "apt"
+"version" -> "2021.5.0-7ubuntu2"
+"url" -> "https://www.threadingbuildingblocks.org/"
+)

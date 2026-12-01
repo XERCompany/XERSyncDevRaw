@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-engine-apache-perl"
+"deps" -> { "libcatalyst-perl"; "libapache2-mod-perl2" }
+"mode" -> "apt"
+"version" -> "1.16-2.1"
+"url" -> "https://metacpan.org/release/Catalyst-Engine-Apache"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libstring-koremutake-perl"
+"deps" -> { "liberror-perl" }
+"mode" -> "apt"
+"version" -> "0.30-5.1"
+"url" -> "https://metacpan.org/release/String-Koremutake"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-libzip"
+"deps" -> { "mingw-w64-x86_64-bzip2"; "mingw-w64-x86_64-gnutls"; "mingw-w64-x86_64-nettle"; "mingw-w64-x86_64-xz"; "mingw-w64-x86_64-zlib"; "mingw-w64-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "1.12.1-1"
+"url" -> "https://libzip.org/"
+)

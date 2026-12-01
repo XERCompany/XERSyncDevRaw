@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-katex"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.13.11+~cs6.0.0-2"
+"url" -> "https://github.com/Khan/KaTeX#readme"
+)

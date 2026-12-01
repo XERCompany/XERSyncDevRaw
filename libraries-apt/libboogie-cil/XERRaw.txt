@@ -1,0 +1,7 @@
+(
+"target" -> "libboogie-cil"
+"deps" -> { "libmono-corlib4.5-cil"; "libmono-system-core4.0-cil"; "libmono-system-drawing4.0-cil"; "libmono-system-numerics4.0-cil"; "libmono-system-runtime-caching4.0-cil"; "libmono-system-windows-forms4.0-cil"; "libmono-system-xml4.0-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "2.4.1+dfsg-0.1"
+"url" -> "http://research.microsoft.com/en-us/projects/boogie/"
+)

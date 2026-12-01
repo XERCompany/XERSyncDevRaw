@@ -1,0 +1,7 @@
+(
+"target" -> "libtimezonemap1-dev"
+"deps" -> { "libtimezonemap1"; "libglib2.0-dev"; "libgtk-3-dev"; "libjson-glib-dev" }
+"mode" -> "apt"
+"version" -> "0.4.6-2build2"
+"url" -> "https://launchpad.net/timezonemap"
+)

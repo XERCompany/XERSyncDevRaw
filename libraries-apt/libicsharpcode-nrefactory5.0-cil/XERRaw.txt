@@ -1,0 +1,7 @@
+(
+"target" -> "libicsharpcode-nrefactory5.0-cil"
+"deps" -> { "libmono-corlib4.5-cil"; "libmono-system-core4.0-cil"; "libmono-system-xml4.0-cil"; "libmono-system4.0-cil"; "libicsharpcode-nrefactory-cecil5.0-cil" }
+"mode" -> "apt"
+"version" -> "5.3.0+20130718.73b6d0f-4.1"
+"url" -> "https://github.com/icsharpcode/NRefactory"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjglobus-axisg-java"
+"deps" -> { "libjglobus-gss-java"; "libcommons-httpclient-java"; "libaxis-java"; "libservlet3.1-java" }
+"mode" -> "apt"
+"version" -> "2.1.0-8.1"
+"url" -> "https://github.com/jglobus/"
+)

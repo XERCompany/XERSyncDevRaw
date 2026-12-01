@@ -1,0 +1,7 @@
+(
+"target" -> "libalberta4"
+"deps" -> { "libc6"; "libtirpc3" }
+"mode" -> "apt"
+"version" -> "3.0.3-1"
+"url" -> "http://www.alberta-fem.de/"
+)

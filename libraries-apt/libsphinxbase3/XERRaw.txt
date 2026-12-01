@@ -1,0 +1,7 @@
+(
+"target" -> "libsphinxbase3"
+"deps" -> { "libblas3"; "libc6"; "liblapack3"; "libpulse0" }
+"mode" -> "apt"
+"version" -> "0.8+5prealpha+1-13build1"
+"url" -> "http://cmusphinx.sourceforge.net/"
+)

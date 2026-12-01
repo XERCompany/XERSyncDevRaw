@@ -1,0 +1,7 @@
+(
+"target" -> "libtinyobjloader-dev"
+"deps" -> { "libtinyobjloader1" }
+"mode" -> "apt"
+"version" -> "2.0.0~rc5+dfsg1-5build1"
+"url" -> "https://github.com/tinyobjloader/tinyobjloader"
+)

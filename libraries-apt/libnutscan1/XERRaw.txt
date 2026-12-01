@@ -1,0 +1,7 @@
+(
+"target" -> "libnutscan1"
+"deps" -> { "libc6"; "libltdl7" }
+"mode" -> "apt"
+"version" -> "2.7.4-14ubuntu2"
+"url" -> "https://networkupstools.org/"
+)

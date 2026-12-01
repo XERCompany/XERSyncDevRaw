@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-formvalidator-perl"
+"deps" -> { "libemail-valid-perl"; "libfile-mmagic-perl"; "libimage-size-perl"; "libmime-types-perl"; "libregexp-common-perl" }
+"mode" -> "apt"
+"version" -> "4.88-1"
+"url" -> "https://metacpan.org/release/Data-FormValidator"
+)

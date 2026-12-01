@@ -1,0 +1,7 @@
+(
+"target" -> "libt3key-dev"
+"deps" -> { "libt3key1"; "libt3config-dev" }
+"mode" -> "apt"
+"version" -> "0.2.10-1"
+"url" -> "https://os.ghalkes.nl/t3/libt3key.html"
+)

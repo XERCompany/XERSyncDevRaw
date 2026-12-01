@@ -1,0 +1,7 @@
+(
+"target" -> "libpdal-plugin-draco"
+"deps" -> { "libc6"; "libdraco4"; "libgcc-s1"; "libpdal-base13"; "libpdal-util13"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.3.0+ds-2ubuntu4"
+"url" -> "http://pdal.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcos4-dev"
+"deps" -> { "libcos4-2"; "libomniorb4-dev" }
+"mode" -> "apt"
+"version" -> "4.2.5-1"
+"url" -> "http://omniorb.sourceforge.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmlt7"
+"deps" -> { "libavcodec58"; "libavdevice58"; "libavfilter7"; "libavformat58"; "libavutil56"; "libc6"; "libebur128-1"; "libepoxy0"; "libexif12"; "libfftw3-double3"; "libfontconfig1"; "libgcc-s1"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libglx0"; "libjack-jackd2-0"; "libmlt++7"; "libmovit8"; "libopencv-contrib4.5d"; "libopencv-core4.5d"; "libopencv-imgproc4.5d"; "libopencv-video4.5d"; "libopengl0"; "libpango-1.0-0"; "libpangoft2-1.0-0"; "libqt5core5a"; "libqt5gui5"; "libqt5svg5"; "libqt5widgets5"; "libqt5xml5"; "librtaudio6"; "librubberband2"; "libsamplerate0"; "libsdl1.2debian"; "libsdl2-2.0-0"; "libsox3"; "libstdc++6"; "libswresample3"; "libswscale5"; "libvidstab1.1"; "libvorbisfile3"; "libx11-6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "7.4.0-1build1"
+"url" -> "https://www.mltframework.org"
+)

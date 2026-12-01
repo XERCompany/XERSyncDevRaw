@@ -1,0 +1,7 @@
+(
+"target" -> "libmate-panel-applet-dev"
+"deps" -> { "libglib2.0-dev"; "libgtk-3-dev"; "libmate-panel-applet-4-1" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "http://www.mate-desktop.org/"
+)

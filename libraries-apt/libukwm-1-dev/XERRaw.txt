@@ -1,0 +1,7 @@
+(
+"target" -> "libukwm-1-dev"
+"deps" -> { "libukwm-1-0"; "libgtk-3-dev"; "libcairo2-dev"; "libglib2.0-dev"; "libatk1.0-dev"; "libpango1.0-dev"; "libjson-glib-dev"; "libegl1-mesa-dev"; "libwayland-dev"; "libdrm-dev"; "libgbm-dev"; "libinput-dev"; "libudev-dev"; "libx11-dev"; "libxext-dev"; "libxdamage-dev"; "libxcomposite-dev"; "libxi-dev"; "libgdk-pixbuf2.0-dev"; "libxfixes-dev"; "libxrandr-dev" }
+"mode" -> "apt"
+"version" -> "1.2.0-1build1"
+"url" -> "http://www.ukui.org"
+)

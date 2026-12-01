@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-uglify"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.8.29-8"
+"url" -> "http://lisperator.net/uglifyjs/"
+)

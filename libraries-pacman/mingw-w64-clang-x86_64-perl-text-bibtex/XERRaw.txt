@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-text-bibtex"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "1.00-1"
+"url" -> "https://metacpan.org/dist/Text-BibTeX"
+)

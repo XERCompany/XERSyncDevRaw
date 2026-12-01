@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gi-gdkx11-prof"
+"deps" -> { "libghc-gi-gdkx11-dev" }
+"mode" -> "apt"
+"version" -> "3.0.10-1build1"
+"url" -> "https://github.com/haskell-gi/haskell-gi"
+)

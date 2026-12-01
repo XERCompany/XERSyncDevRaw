@@ -1,0 +1,7 @@
+(
+"target" -> "libclblas2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.12-1ubuntu2"
+"url" -> "https://github.com/clMathLibraries/clBLAS"
+)

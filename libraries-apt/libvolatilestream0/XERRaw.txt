@@ -1,0 +1,7 @@
+(
+"target" -> "libvolatilestream0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.2-1"
+"url" -> "http://www.virtualsquare.org/"
+)

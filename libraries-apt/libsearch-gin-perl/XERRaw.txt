@@ -1,0 +1,7 @@
+(
+"target" -> "libsearch-gin-perl"
+"deps" -> { "libdata-stream-bulk-perl"; "libmoose-perl"; "libmro-compat-perl"; "libnamespace-autoclean-perl"; "libscope-guard-perl"; "libset-object-perl"; "libtest-deep-perl" }
+"mode" -> "apt"
+"version" -> "0.11-2"
+"url" -> "https://metacpan.org/release/Search-GIN"
+)

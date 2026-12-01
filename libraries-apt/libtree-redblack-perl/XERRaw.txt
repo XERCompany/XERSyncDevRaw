@@ -1,0 +1,7 @@
+(
+"target" -> "libtree-redblack-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5-2.1"
+"url" -> "https://metacpan.org/release/Tree-RedBlack"
+)

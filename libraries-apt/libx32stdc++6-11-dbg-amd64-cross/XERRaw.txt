@@ -1,0 +1,7 @@
+(
+"target" -> "libx32stdc++6-11-dbg-amd64-cross"
+"deps" -> { "libx32stdc++6-amd64-cross"; "libstdc++-11-dev-amd64-cross"; "libc6-x32-amd64-cross"; "libx32gcc-s1-amd64-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-17ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgeoregression-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.20+ds-3"
+"url" -> "http://georegression.org"
+)

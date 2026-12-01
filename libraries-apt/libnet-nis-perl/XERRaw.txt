@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-nis-perl"
+"deps" -> { "libc6"; "libnsl2" }
+"mode" -> "apt"
+"version" -> "0.44-2build1"
+"url" -> "https://metacpan.org/release/Net-NIS"
+)

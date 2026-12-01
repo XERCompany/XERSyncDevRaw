@@ -1,0 +1,7 @@
+(
+"target" -> "libdancer-session-cookie-perl"
+"deps" -> { "libcrypt-cbc-perl"; "libcrypt-rijndael-perl"; "libdancer-perl"; "libperlx-maybe-perl"; "libsession-storage-secure-perl"; "libstring-crc32-perl"; "libtime-duration-parse-perl" }
+"mode" -> "apt"
+"version" -> "0.30-3"
+"url" -> "https://metacpan.org/release/Dancer-Session-Cookie"
+)

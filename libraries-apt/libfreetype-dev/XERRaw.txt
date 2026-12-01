@@ -1,0 +1,7 @@
+(
+"target" -> "libfreetype-dev"
+"deps" -> { "libfreetype6"; "libbrotli-dev"; "libc6-dev"; "libpng-dev" }
+"mode" -> "apt"
+"version" -> "2.11.1+dfsg-1ubuntu0.4"
+"url" -> "https://www.freetype.org"
+)

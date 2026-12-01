@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-tipsy"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "12-3"
+"url" -> "http://onehackoranother.com/projects/jquery/tipsy/"
+)

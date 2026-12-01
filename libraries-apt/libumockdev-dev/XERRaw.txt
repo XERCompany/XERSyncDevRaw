@@ -1,0 +1,7 @@
+(
+"target" -> "libumockdev-dev"
+"deps" -> { "libumockdev0"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.17.7-1"
+"url" -> "https://github.com/martinpitt/umockdev/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libktoblzcheck1v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.53-2build1"
+)

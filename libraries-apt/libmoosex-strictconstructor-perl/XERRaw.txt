@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-strictconstructor-perl"
+"deps" -> { "libmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.21-1"
+"url" -> "https://metacpan.org/release/MooseX-StrictConstructor"
+)

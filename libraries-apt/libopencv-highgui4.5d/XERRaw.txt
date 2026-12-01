@@ -1,0 +1,7 @@
+(
+"target" -> "libopencv-highgui4.5d"
+"deps" -> { "libc6"; "libcairo2"; "libgcc-s1"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libopencv-core4.5d"; "libopencv-imgcodecs4.5d"; "libopencv-imgproc4.5d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.5.4+dfsg-9ubuntu4"
+"url" -> "https://opencv.org"
+)

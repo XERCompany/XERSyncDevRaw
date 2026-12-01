@@ -1,0 +1,6 @@
+(
+"target" -> "libcogl20"
+"deps" -> { "libgl1"; "libc6"; "libcairo2"; "libdrm2"; "libegl1"; "libgbm1"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libwayland-client0"; "libwayland-egl1"; "libwayland-server0"; "libx11-6"; "libxdamage1"; "libxext6"; "libxfixes3"; "libxrandr2" }
+"mode" -> "apt"
+"version" -> "1.22.8-3build1"
+)

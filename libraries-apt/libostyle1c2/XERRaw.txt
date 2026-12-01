@@ -1,0 +1,7 @@
+(
+"target" -> "libostyle1c2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.4devel1-22"
+"url" -> "http://openjade.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libion0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.2.1+dfsg-1.1"
+"url" -> "https://ion.ocp.ohiou.edu/"
+)

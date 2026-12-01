@@ -1,0 +1,7 @@
+(
+"target" -> "libhtsengine1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.10-4"
+"url" -> "http://hts-engine.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdolfinx-real0.3"
+"deps" -> { "libbasix0"; "libblas3"; "libboost-timer1.74.0"; "libc6"; "libgcc-s1"; "libhdf5-openmpi-103-1"; "liblapack3"; "libopenmpi3"; "libpetsc-real3.15"; "libptscotch-6.1"; "libslepc-real3.15"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:0.3.0-13build1"
+"url" -> "http://fenicsproject.org"
+)

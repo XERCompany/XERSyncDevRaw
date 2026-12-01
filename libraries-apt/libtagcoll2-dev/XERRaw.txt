@@ -1,0 +1,7 @@
+(
+"target" -> "libtagcoll2-dev"
+"deps" -> { "libwibble-dev" }
+"mode" -> "apt"
+"version" -> "2.0.14-2build1"
+"url" -> "http://debtags.alioth.debian.org"
+)

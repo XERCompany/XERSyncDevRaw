@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-dbi-asform-perl"
+"deps" -> { "libclass-dbi-perl"; "libclass-dbi-plugin-type-perl"; "libdbi-perl"; "libhtml-tree-perl" }
+"mode" -> "apt"
+"version" -> "2.42-7"
+"url" -> "https://metacpan.org/release/Class-DBI-AsForm"
+)

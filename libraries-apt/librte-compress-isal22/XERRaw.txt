@@ -1,0 +1,7 @@
+(
+"target" -> "librte-compress-isal22"
+"deps" -> { "libbsd0"; "libc6"; "libfdt1"; "libisal2"; "libnuma1"; "librte-bus-vdev22"; "librte-compressdev22"; "librte-eal22"; "librte-kvargs22"; "librte-mbuf22"; "librte-mempool22"; "librte-ring22"; "librte-telemetry22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://doc.dpdk.org/guides/compressdevs/isal.html"
+)

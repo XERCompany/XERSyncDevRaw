@@ -1,0 +1,7 @@
+(
+"target" -> "libcommon-sense-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.75-2build1"
+"url" -> "https://metacpan.org/release/common-sense"
+)

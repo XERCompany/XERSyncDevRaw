@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-math-dev"
+"deps" -> { "libignition-math6-6"; "libignition-cmake-dev" }
+"mode" -> "apt"
+"version" -> "6.10.0+ds3-7"
+"url" -> "https://ignitionrobotics.org/libs/math"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtf2-ros-dev"
+"deps" -> { "libtf2-dev"; "libtf2-ros1d"; "libactionlib-dev"; "libactionlib-msgs-dev"; "libgeometry-msgs-dev"; "libmessage-filters-dev"; "libroscpp-dev"; "libtf2-msgs-dev" }
+"mode" -> "apt"
+"version" -> "0.7.5-9build1"
+"url" -> "https://wiki.ros.org/geometry2"
+)

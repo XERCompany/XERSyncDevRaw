@@ -1,0 +1,7 @@
+(
+"target" -> "libarrayfire-cpu-dev"
+"deps" -> { "libarrayfire-cpu3"; "libarrayfire-dev" }
+"mode" -> "apt"
+"version" -> "3.3.2+dfsg1-4ubuntu4"
+"url" -> "http://arrayfire.com/"
+)

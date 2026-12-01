@@ -1,0 +1,7 @@
+(
+"target" -> "libnucleotidelikelihoodcore0"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.10.4+dfsg-3"
+"url" -> "http://beast.bio.ed.ac.uk/"
+)

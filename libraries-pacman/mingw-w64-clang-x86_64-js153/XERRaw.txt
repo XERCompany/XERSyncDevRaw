@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-js153"
+"deps" -> { "mingw-w64-clang-x86_64-icu"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "153.5.0-1"
+"url" -> "https://spidermonkey.dev/"
+)

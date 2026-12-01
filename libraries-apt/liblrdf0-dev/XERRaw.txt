@@ -1,0 +1,7 @@
+(
+"target" -> "liblrdf0-dev"
+"deps" -> { "libraptor2-dev"; "liblrdf0" }
+"mode" -> "apt"
+"version" -> "0.6.1-2"
+"url" -> "https://github.com/swh/LRDF"
+)

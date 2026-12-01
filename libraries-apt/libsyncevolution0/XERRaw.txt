@@ -1,0 +1,7 @@
+(
+"target" -> "libsyncevolution0"
+"deps" -> { "libbluetooth3"; "libc6"; "libgcc-s1"; "libgdbussyncevo0"; "libglib2.0-0"; "libopenobex2"; "libsmltk0"; "libsoup2.4-1"; "libstdc++6"; "libsynthesis0v5" }
+"mode" -> "apt"
+"version" -> "2.0.0-3"
+"url" -> "https://www.syncevolution.org/"
+)

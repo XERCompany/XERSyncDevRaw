@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6webenginequickdelegatesqml6"
+"deps" -> { "libc6"; "libqt6core6"; "libqt6qml6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.2.4+dfsg-6ubuntu1"
+"url" -> "https://www.qt.io/developers/"
+)

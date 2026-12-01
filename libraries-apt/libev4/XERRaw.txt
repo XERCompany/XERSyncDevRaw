@@ -1,0 +1,7 @@
+(
+"target" -> "libev4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:4.33-1"
+"url" -> "http://software.schmorp.de/pkg/libev.html"
+)

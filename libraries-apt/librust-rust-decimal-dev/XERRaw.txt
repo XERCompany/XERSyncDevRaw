@@ -1,0 +1,6 @@
+(
+"target" -> "librust-rust-decimal-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.17.0-1"
+)

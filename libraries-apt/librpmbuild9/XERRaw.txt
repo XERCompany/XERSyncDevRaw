@@ -1,0 +1,7 @@
+(
+"target" -> "librpmbuild9"
+"deps" -> { "libc6"; "libdw1"; "libelf1"; "libgomp1"; "liblua5.3-0"; "libmagic1"; "libpopt0"; "librpm9"; "librpmio9" }
+"mode" -> "apt"
+"version" -> "4.17.0+dfsg1-4build1"
+"url" -> "https://rpm.org/"
+)

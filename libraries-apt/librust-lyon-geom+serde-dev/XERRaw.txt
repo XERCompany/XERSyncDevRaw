@@ -1,0 +1,6 @@
+(
+"target" -> "librust-lyon-geom+serde-dev"
+"deps" -> { "librust-lyon-geom-dev" }
+"mode" -> "apt"
+"version" -> "0.15.0-2"
+)

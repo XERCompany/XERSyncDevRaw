@@ -1,0 +1,7 @@
+(
+"target" -> "libgettext-commons-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.6-6"
+"url" -> "https://github.com/jgettext/gettext-commons"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkwaylandserver-dev"
+"deps" -> { "libkf5wayland-dev"; "libkwaylandserver5" }
+"mode" -> "apt"
+"version" -> "5.24.4-0ubuntu1"
+"url" -> "https://invent.kde.org/plasma/kwayland-server"
+)

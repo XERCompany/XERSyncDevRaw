@@ -1,0 +1,7 @@
+(
+"target" -> "libio-stringy-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.111-3"
+"url" -> "https://metacpan.org/release/IO-stringy"
+)

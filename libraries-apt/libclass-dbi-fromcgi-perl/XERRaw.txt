@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-dbi-fromcgi-perl"
+"deps" -> { "libclass-dbi-perl"; "libcgi-untaint-perl" }
+"mode" -> "apt"
+"version" -> "1.00-5.1"
+"url" -> "https://metacpan.org/release/Class-DBI-FromCGI"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-syn-mid+clone-impls-dev"
+"deps" -> { "librust-syn-mid-dev" }
+"mode" -> "apt"
+"version" -> "0.5.0-2"
+"url" -> "https://github.com/taiki-e/syn-mid"
+)

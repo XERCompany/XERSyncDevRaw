@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-searchbuilder-perl"
+"deps" -> { "libcache-simple-timedexpiry-perl"; "libclass-accessor-perl"; "libclass-returnvalue-perl"; "libclone-perl"; "libdbd-pg-perl"; "libdbix-dbschema-perl"; "libwant-perl" }
+"mode" -> "apt"
+"version" -> "1.71-2"
+"url" -> "https://metacpan.org/release/DBIx-SearchBuilder"
+)

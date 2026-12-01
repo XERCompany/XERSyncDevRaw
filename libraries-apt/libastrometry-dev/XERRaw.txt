@@ -1,0 +1,7 @@
+(
+"target" -> "libastrometry-dev"
+"deps" -> { "libastrometry0" }
+"mode" -> "apt"
+"version" -> "0.89+dfsg-1"
+"url" -> "http://www.astrometry.net"
+)

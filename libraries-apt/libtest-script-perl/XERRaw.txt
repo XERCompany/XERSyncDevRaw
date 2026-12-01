@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-script-perl"
+"deps" -> { "libcapture-tiny-perl"; "libprobe-perl-perl"; "libtest-simple-perl" }
+"mode" -> "apt"
+"version" -> "1.29-1"
+"url" -> "https://metacpan.org/release/Test-Script"
+)

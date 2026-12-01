@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-qgis"
+"deps" -> { "mingw-w64-clang-x86_64-draco"; "mingw-w64-clang-x86_64-exiv2"; "mingw-w64-clang-x86_64-gdal"; "mingw-w64-clang-x86_64-geos"; "mingw-w64-clang-x86_64-gsl"; "mingw-w64-clang-x86_64-hdf5"; "mingw-w64-clang-x86_64-libspatialite"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-libzip"; "mingw-w64-clang-x86_64-opencl-icd"; "mingw-w64-clang-x86_64-pdal"; "mingw-w64-clang-x86_64-proj"; "mingw-w64-clang-x86_64-protobuf"; "mingw-w64-clang-x86_64-python-gdal"; "mingw-w64-clang-x86_64-python-jinja"; "mingw-w64-clang-x86_64-python-owslib"; "mingw-w64-clang-x86_64-python-pyqt6"; "mingw-w64-clang-x86_64-python-qscintilla-qt6"; "mingw-w64-clang-x86_64-qca-qt6"; "mingw-w64-clang-x86_64-qscintilla-qt6"; "mingw-w64-clang-x86_64-qt6-3d"; "mingw-w64-clang-x86_64-qt6-5compat"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-qt6-declarative"; "mingw-w64-clang-x86_64-qt6-multimedia"; "mingw-w64-clang-x86_64-qt6-positioning"; "mingw-w64-clang-x86_64-qt6-serialport"; "mingw-w64-clang-x86_64-qt6-svg"; "mingw-w64-clang-x86_64-qt6-tools"; "mingw-w64-clang-x86_64-qtkeychain"; "mingw-w64-clang-x86_64-qwt-qt6"; "mingw-w64-clang-x86_64-sqlite"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "4.2.3-2"
+"url" -> "https://qgis.org/"
+)

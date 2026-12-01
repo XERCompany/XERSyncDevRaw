@@ -1,0 +1,7 @@
+(
+"target" -> "libsoup2.4-dev"
+"deps" -> { "libbrotli-dev"; "libglib2.0-dev"; "libpsl-dev"; "libsoup2.4-1"; "libsqlite3-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "2.74.2-3ubuntu0.10"
+"url" -> "https://wiki.gnome.org/Projects/libsoup"
+)

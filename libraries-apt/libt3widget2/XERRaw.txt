@@ -1,0 +1,7 @@
+(
+"target" -> "libt3widget2"
+"deps" -> { "libc6"; "libgcc-s1"; "libgpm2"; "libpcre2-8-0"; "libstdc++6"; "libt3key1"; "libt3window0"; "libtranscript1"; "libunistring2" }
+"mode" -> "apt"
+"version" -> "1.2.0-1build1"
+"url" -> "https://os.ghalkes.nl/t3/libt3widget.html"
+)

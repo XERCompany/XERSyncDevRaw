@@ -1,0 +1,7 @@
+(
+"target" -> "libarcus3"
+"deps" -> { "libc6"; "libgcc-s1"; "libprotobuf23"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.13.0-2build1"
+"url" -> "https://github.com/Ultimaker/libArcus"
+)

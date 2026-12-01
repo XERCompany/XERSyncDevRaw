@@ -1,0 +1,7 @@
+(
+"target" -> "libpackagekit-glib2-dev"
+"deps" -> { "libdbus-1-dev"; "libglib2.0-dev"; "libpackagekit-glib2-18"; "libsqlite3-dev" }
+"mode" -> "apt"
+"version" -> "1.2.5-2ubuntu3.1"
+"url" -> "https://www.freedesktop.org/software/PackageKit/"
+)

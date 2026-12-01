@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-role-modulemetadata-perl"
+"deps" -> { "libmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.006-2"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Role-ModuleMetadata"
+)

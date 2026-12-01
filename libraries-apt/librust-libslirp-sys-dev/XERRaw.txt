@@ -1,0 +1,7 @@
+(
+"target" -> "librust-libslirp-sys-dev"
+"deps" -> { "libslirp-dev"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "4.2.0-1"
+"url" -> "https://gitlab.freedesktop.org/slirp"
+)

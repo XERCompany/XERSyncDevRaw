@@ -1,0 +1,7 @@
+(
+"target" -> "libaldmb1"
+"deps" -> { "liballegro4.4"; "libc6"; "libdumb1" }
+"mode" -> "apt"
+"version" -> "1:0.9.3-6build1"
+"url" -> "http://dumb.sourceforge.net/"
+)

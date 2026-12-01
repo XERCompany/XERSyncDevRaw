@@ -1,0 +1,7 @@
+(
+"target" -> "libfreehep-util-java"
+"deps" -> { "libnb-org-openide-util-java" }
+"mode" -> "apt"
+"version" -> "2.0.2-7"
+"url" -> "http://java.freehep.org/"
+)

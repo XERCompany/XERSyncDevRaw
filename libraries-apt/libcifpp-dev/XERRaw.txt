@@ -1,0 +1,7 @@
+(
+"target" -> "libcifpp-dev"
+"deps" -> { "libcifpp2" }
+"mode" -> "apt"
+"version" -> "2.0.5-1build1"
+"url" -> "https://github.com/PDB-REDO/libcifpp"
+)

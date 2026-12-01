@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-event-cron-perl"
+"deps" -> { "libdatetime-perl"; "libdatetime-set-perl"; "libset-crontab-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1"
+"url" -> "https://metacpan.org/release/DateTime-Event-Cron"
+)

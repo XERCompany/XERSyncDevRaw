@@ -1,0 +1,7 @@
+(
+"target" -> "libticcutils8"
+"deps" -> { "libbz2-1.0"; "libc6"; "libgcc-s1"; "libicu70"; "libstdc++6"; "libtar0"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.24-2build2"
+"url" -> "https://github.com/LanguageMachines/ticcutils"
+)

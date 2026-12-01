@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-capture-tiny"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "0.50-4"
+"url" -> "https://metacpan.org/dist/Capture-Tiny"
+)

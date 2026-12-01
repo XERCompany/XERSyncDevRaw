@@ -1,0 +1,7 @@
+(
+"target" -> "libpcg-cpp-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.98.1-2"
+"url" -> "http://www.pcg-random.org"
+)

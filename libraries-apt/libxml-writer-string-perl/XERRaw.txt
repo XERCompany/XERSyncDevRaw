@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-writer-string-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1-1.1"
+"url" -> "http://search.cpan.org/dist/XML-Writer-String/"
+)

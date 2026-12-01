@@ -1,0 +1,7 @@
+(
+"target" -> "libcegui-mk2-dev"
+"deps" -> { "libcegui-mk2-0.8.7"; "libdevil-dev"; "libfreeimage-dev"; "libfreetype6-dev"; "libjpeg-dev"; "liblcms2-dev"; "libmng-dev"; "libpcre3-dev"; "libpng-dev"; "libtiff5-dev"; "libxerces-c3.2"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.8.7-9build4"
+"url" -> "https://www.cegui.org.uk/"
+)

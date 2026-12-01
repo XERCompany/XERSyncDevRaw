@@ -1,0 +1,6 @@
+(
+"target" -> "librust-winreg+serialization-serde-dev"
+"deps" -> { "librust-winreg-dev"; "librust-winreg+transactions-dev" }
+"mode" -> "apt"
+"version" -> "0.6.0-1"
+)

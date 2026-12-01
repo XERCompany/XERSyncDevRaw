@@ -1,0 +1,7 @@
+(
+"target" -> "librust-bzip2-sys-dev"
+"deps" -> { "libbz2-dev" }
+"mode" -> "apt"
+"version" -> "0.1.9-2"
+"url" -> "https://github.com/alexcrichton/bzip2-rs"
+)

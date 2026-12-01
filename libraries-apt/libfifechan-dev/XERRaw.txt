@@ -1,0 +1,7 @@
+(
+"target" -> "libfifechan-dev"
+"deps" -> { "libfifechan0.1.5" }
+"mode" -> "apt"
+"version" -> "0.1.5-2"
+"url" -> "http://fifengine.net/"
+)

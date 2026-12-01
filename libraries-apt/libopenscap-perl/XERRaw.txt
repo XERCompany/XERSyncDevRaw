@@ -1,0 +1,7 @@
+(
+"target" -> "libopenscap-perl"
+"deps" -> { "libc6"; "libopenscap8" }
+"mode" -> "apt"
+"version" -> "1.2.17-0.1ubuntu7"
+"url" -> "http://www.open-scap.org/"
+)

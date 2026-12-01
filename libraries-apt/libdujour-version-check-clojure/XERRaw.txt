@@ -1,0 +1,7 @@
+(
+"target" -> "libdujour-version-check-clojure"
+"deps" -> { "libcheshire-clojure"; "libclojure-java"; "libprismatic-schema-clojure"; "libpuppetlabs-http-client-clojure"; "libring-codec-clojure"; "libslingshot-clojure"; "libtools-logging-clojure"; "libversioneer-clojure" }
+"mode" -> "apt"
+"version" -> "0.2.3-1"
+"url" -> "https://github.com/puppetlabs/dujour-version-check"
+)

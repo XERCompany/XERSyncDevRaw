@@ -1,0 +1,7 @@
+(
+"target" -> "libiec61883-dev"
+"deps" -> { "libiec61883-0"; "libraw1394-dev"; "libc6"; "libraw1394-11" }
+"mode" -> "apt"
+"version" -> "1.2.0-4build3"
+"url" -> "https://ieee1394.wiki.kernel.org/index.php/Main_Page"
+)

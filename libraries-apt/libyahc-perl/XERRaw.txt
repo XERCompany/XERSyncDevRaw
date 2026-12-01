@@ -1,0 +1,7 @@
+(
+"target" -> "libyahc-perl"
+"deps" -> { "libev-perl"; "libio-socket-ssl-perl" }
+"mode" -> "apt"
+"version" -> "0.035-3"
+"url" -> "https://metacpan.org/release/YAHC"
+)

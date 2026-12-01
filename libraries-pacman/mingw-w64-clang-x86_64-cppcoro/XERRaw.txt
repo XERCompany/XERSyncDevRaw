@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-cppcoro"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "r390.a87e97f-3"
+"url" -> "https://github.com/lewissbaker/cppcoro"
+)

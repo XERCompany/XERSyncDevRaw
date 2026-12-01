@@ -1,0 +1,7 @@
+(
+"target" -> "libopenscenegraph161"
+"deps" -> { "libavcodec58"; "libavdevice58"; "libavformat58"; "libavutil56"; "libc6"; "libcairo2"; "libcoin80c"; "libcollada-dom2.5-dp0"; "libcurl4"; "libfontconfig1"; "libfreetype6"; "libgcc-s1"; "libgdal30"; "libgif7"; "libgl1"; "libglib2.0-0"; "libjpeg8"; "liblua5.2-0"; "libopenthreads21"; "libpng16-16"; "libpoppler-glib8"; "librsvg2-2"; "libstdc++6"; "libswresample3"; "libswscale5"; "libtiff5"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "3.6.5+dfsg1-7build3"
+"url" -> "http://www.openscenegraph.org/"
+)

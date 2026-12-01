@@ -1,0 +1,7 @@
+(
+"target" -> "libppi-xs-perl"
+"deps" -> { "libc6"; "libppi-perl" }
+"mode" -> "apt"
+"version" -> "0.910-1build4"
+"url" -> "https://metacpan.org/release/PPI-XS"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfuzzylite-dev"
+"deps" -> { "libfuzzylite6.0" }
+"mode" -> "apt"
+"version" -> "6.0+dfsg-3ubuntu1"
+"url" -> "http://www.fuzzylite.com/cpp/"
+)

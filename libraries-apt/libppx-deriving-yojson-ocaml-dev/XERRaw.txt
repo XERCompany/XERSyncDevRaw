@@ -1,0 +1,7 @@
+(
+"target" -> "libppx-deriving-yojson-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.6.1-2build1"
+"url" -> "https://github.com/whitequark/ppx_deriving_yojson"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjxp-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6.1-6.1"
+"url" -> "http://jxp.sourceforge.net/"
+)

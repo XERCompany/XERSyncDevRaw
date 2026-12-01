@@ -1,0 +1,7 @@
+(
+"target" -> "libpango1.0-0"
+"deps" -> { "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpangoft2-1.0-0"; "libpangoxft-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.50.6+ds-2"
+"url" -> "https://www.pango.org/"
+)

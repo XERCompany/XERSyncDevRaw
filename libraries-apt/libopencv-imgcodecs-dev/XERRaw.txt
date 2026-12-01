@@ -1,0 +1,7 @@
+(
+"target" -> "libopencv-imgcodecs-dev"
+"deps" -> { "libgdcm-dev"; "libopencv-imgcodecs4.5d"; "libopencv-imgproc-dev" }
+"mode" -> "apt"
+"version" -> "4.5.4+dfsg-9ubuntu4"
+"url" -> "https://opencv.org"
+)

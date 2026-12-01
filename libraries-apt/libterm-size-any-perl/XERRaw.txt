@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-size-any-perl"
+"deps" -> { "libdevel-hide-perl"; "libterm-size-perl-perl" }
+"mode" -> "apt"
+"version" -> "0.002-1"
+"url" -> "https://metacpan.org/release/Term-Size-Any"
+)

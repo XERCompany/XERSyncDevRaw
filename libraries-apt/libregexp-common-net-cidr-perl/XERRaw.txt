@@ -1,0 +1,7 @@
+(
+"target" -> "libregexp-common-net-cidr-perl"
+"deps" -> { "libregexp-common-perl" }
+"mode" -> "apt"
+"version" -> "0.03-1"
+"url" -> "https://metacpan.org/release/Regexp-Common-net-CIDR/"
+)

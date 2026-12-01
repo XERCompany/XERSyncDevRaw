@@ -1,0 +1,7 @@
+(
+"target" -> "libubertooth-dev"
+"deps" -> { "libubertooth1"; "libusb-1.0-0-dev"; "libpcap-dev"; "libbluetooth-dev"; "libbtbb-dev" }
+"mode" -> "apt"
+"version" -> "2018.12.R1-5"
+"url" -> "http://ubertooth.sourceforge.net/"
+)

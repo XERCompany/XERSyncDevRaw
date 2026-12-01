@@ -1,0 +1,7 @@
+(
+"target" -> "libusb-1.0-0-dev"
+"deps" -> { "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "2:1.0.25-1ubuntu2"
+"url" -> "http://www.libusb.info"
+)

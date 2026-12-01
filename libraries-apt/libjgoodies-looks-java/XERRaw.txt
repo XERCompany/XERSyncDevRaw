@@ -1,0 +1,7 @@
+(
+"target" -> "libjgoodies-looks-java"
+"deps" -> { "libjgoodies-common-java" }
+"mode" -> "apt"
+"version" -> "2.7.0-3"
+"url" -> "http://www.jgoodies.com/freeware/libraries/looks/"
+)

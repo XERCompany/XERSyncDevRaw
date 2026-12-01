@@ -1,0 +1,7 @@
+(
+"target" -> "libjline3-java"
+"deps" -> { "libjna-java"; "libjuniversalchardet-java" }
+"mode" -> "apt"
+"version" -> "3.3.1-2"
+"url" -> "https://github.com/jline/jline3"
+)

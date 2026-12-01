@@ -1,0 +1,7 @@
+(
+"target" -> "libevas1-engines-wayland"
+"deps" -> { "libc6"; "libecore-evas1"; "libecore-input1"; "libecore-wl2-1"; "libecore-x1"; "libecore1"; "libegl1"; "libeina1a"; "libevas1"; "libgles2"; "libwayland-egl1"; "libwayland-server0"; "libxkbcommon-x11-0"; "libxkbcommon0" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "https://www.enlightenment.org"
+)

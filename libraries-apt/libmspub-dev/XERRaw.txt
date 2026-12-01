@@ -1,0 +1,7 @@
+(
+"target" -> "libmspub-dev"
+"deps" -> { "libmspub-0.1-1"; "libicu-dev"; "librevenge-dev" }
+"mode" -> "apt"
+"version" -> "0.1.4-3build3"
+"url" -> "http://www.freedesktop.org/wiki/Software/libmspub"
+)

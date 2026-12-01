@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-boomerang-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.4.6-2build2"
+"url" -> "https://hackage.haskell.org/package/boomerang"
+)

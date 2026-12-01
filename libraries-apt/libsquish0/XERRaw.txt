@@ -1,0 +1,7 @@
+(
+"target" -> "libsquish0"
+"deps" -> { "libc6"; "libgcc-s1"; "libgomp1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.15-1build1"
+"url" -> "https://sourceforge.net/projects/libsquish"
+)

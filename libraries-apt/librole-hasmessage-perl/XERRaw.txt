@@ -1,0 +1,7 @@
+(
+"target" -> "librole-hasmessage-perl"
+"deps" -> { "libmoose-perl"; "libmoosex-role-parameterized-perl"; "libnamespace-clean-perl"; "libstring-errf-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.006-1.1"
+"url" -> "https://metacpan.org/release/Role-HasMessage/"
+)

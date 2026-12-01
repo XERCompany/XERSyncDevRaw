@@ -1,0 +1,7 @@
+(
+"target" -> "libfilezilla-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.36.0-2"
+"url" -> "https://lib.filezilla-project.org/"
+)

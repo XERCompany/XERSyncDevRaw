@@ -1,0 +1,7 @@
+(
+"target" -> "libcgroup-dev"
+"deps" -> { "libcgroup1" }
+"mode" -> "apt"
+"version" -> "2.0-2"
+"url" -> "http://libcg.sourceforge.net/"
+)

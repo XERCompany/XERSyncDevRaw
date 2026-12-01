@@ -1,0 +1,7 @@
+(
+"target" -> "libspa-0.2-bluetooth"
+"deps" -> { "libspa-0.2-modules"; "libbluetooth3"; "libc6"; "libdbus-1-3"; "libldacbt-abr2"; "libldacbt-enc2"; "libsbc1"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.3.48-1ubuntu1"
+"url" -> "https://pipewire.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl-pango-dev"
+"deps" -> { "libsdl-pango1"; "libsdl1.2-dev"; "libpango1.0-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2-8"
+"url" -> "http://sdlpango.sourceforge.net/"
+)

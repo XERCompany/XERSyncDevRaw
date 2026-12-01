@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-ini-perl"
+"deps" -> { "libmixin-linewise-perl" }
+"mode" -> "apt"
+"version" -> "1:0.027-1"
+"url" -> "https://metacpan.org/release/Config-INI"
+)

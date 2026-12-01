@@ -1,0 +1,7 @@
+(
+"target" -> "librust-libc+rustc-dep-of-std-dev"
+"deps" -> { "librust-libc-dev"; "librust-libc+rustc-std-workspace-core-dev" }
+"mode" -> "apt"
+"version" -> "0.2.103-1"
+"url" -> "https://github.com/rust-lang/libc"
+)

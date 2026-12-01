@@ -1,0 +1,7 @@
+(
+"target" -> "libastro-fits-cfitsio-perl"
+"deps" -> { "libc6"; "libcfitsio9" }
+"mode" -> "apt"
+"version" -> "1.15-1build2"
+"url" -> "https://metacpan.org/release/Astro-FITS-CFITSIO"
+)

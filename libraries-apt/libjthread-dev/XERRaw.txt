@@ -1,0 +1,7 @@
+(
+"target" -> "libjthread-dev"
+"deps" -> { "libjthread1.3.1" }
+"mode" -> "apt"
+"version" -> "1.3.1-3.1"
+"url" -> "http://research.edm.uhasselt.be/~jori/page/index.php?n=CS.Jthread"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkdtree++-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.1+git20101123-6build1"
+"url" -> "https://github.com/nvmd/libkdtree"
+)

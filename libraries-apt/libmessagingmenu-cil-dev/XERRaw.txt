@@ -1,0 +1,7 @@
+(
+"target" -> "libmessagingmenu-cil-dev"
+"deps" -> { "libgio2.0-cil-dev"; "libmessagingmenu12.10-cil" }
+"mode" -> "apt"
+"version" -> "1.0.1-1.1"
+"url" -> "https://www.meebey.net/projects/messagingmenu-sharp/"
+)

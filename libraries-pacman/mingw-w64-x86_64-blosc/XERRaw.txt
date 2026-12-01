@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-blosc"
+"deps" -> { "mingw-w64-x86_64-libwinpthread"; "mingw-w64-x86_64-lz4"; "mingw-w64-x86_64-snappy"; "mingw-w64-x86_64-zlib"; "mingw-w64-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "1.21.7-1"
+"url" -> "https://blosc.org/"
+)

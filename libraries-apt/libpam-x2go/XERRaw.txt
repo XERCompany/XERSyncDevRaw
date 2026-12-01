@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-x2go"
+"deps" -> { "libc6"; "libpam0g"; "libssh-4" }
+"mode" -> "apt"
+"version" -> "0.0.2.0-3"
+"url" -> "https://github.com/ArcticaProject/libpam-x2go"
+)

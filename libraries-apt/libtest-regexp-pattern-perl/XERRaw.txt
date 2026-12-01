@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-regexp-pattern-perl"
+"deps" -> { "libhash-defhash-perl"; "libregexp-pattern-perl" }
+"mode" -> "apt"
+"version" -> "0.009-2"
+"url" -> "https://metacpan.org/pod/Test::Regexp::Pattern"
+)

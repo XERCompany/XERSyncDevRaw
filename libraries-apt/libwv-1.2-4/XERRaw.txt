@@ -1,0 +1,7 @@
+(
+"target" -> "libwv-1.2-4"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgsf-1-114"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1.2.9-4.2build1"
+"url" -> "http://www.abisource.com/projects/"
+)

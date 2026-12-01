@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-crypto-api-prof"
+"deps" -> { "libghc-crypto-api-dev" }
+"mode" -> "apt"
+"version" -> "0.13.3-3build2"
+"url" -> "https://github.com/TomMD/crypto-api"
+)

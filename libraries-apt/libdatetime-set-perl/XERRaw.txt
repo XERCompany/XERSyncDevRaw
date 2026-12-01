@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-set-perl"
+"deps" -> { "libdatetime-perl"; "libparams-validate-perl"; "libset-infinite-perl" }
+"mode" -> "apt"
+"version" -> "0.3900-1.1"
+"url" -> "https://metacpan.org/release/DateTime-Set"
+)

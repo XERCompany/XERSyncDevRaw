@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-atom-fromowl-perl"
+"deps" -> { "libossp-uuid-perl"; "librdf-trinex-functions-perl"; "libxml-atom-perl"; "libnamespace-clean-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.102-1.1"
+"url" -> "https://metacpan.org/release/XML-Atom-FromOWL"
+)

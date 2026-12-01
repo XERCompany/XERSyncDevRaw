@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-dispatch-configurator-any-perl"
+"deps" -> { "libconfig-any-perl"; "liblog-dispatch-config-perl"; "liblog-dispatch-perl" }
+"mode" -> "apt"
+"version" -> "1.122640-1.1"
+"url" -> "https://metacpan.org/release/Log-Dispatch-Configurator-Any/"
+)

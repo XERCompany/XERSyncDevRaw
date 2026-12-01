@@ -1,0 +1,7 @@
+(
+"target" -> "libigdfcl1"
+"deps" -> { "libc6"; "libllvm12"; "libopencl-clang12"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.10840-1"
+"url" -> "https://github.com/intel/intel-graphics-compiler"
+)

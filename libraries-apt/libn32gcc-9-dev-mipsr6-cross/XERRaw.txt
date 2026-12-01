@@ -1,0 +1,7 @@
+(
+"target" -> "libn32gcc-9-dev-mipsr6-cross"
+"deps" -> { "lib64gcc-s1-mipsr6-cross"; "libn32gcc-s1-mipsr6-cross"; "lib64gomp1-mipsr6-cross"; "libn32gomp1-mipsr6-cross"; "lib64atomic1-mipsr6-cross"; "libn32atomic1-mipsr6-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

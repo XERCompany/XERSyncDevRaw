@@ -1,0 +1,7 @@
+(
+"target" -> "libbrial-groebner3"
+"deps" -> { "libbrial3"; "libc6"; "libgcc-s1"; "libm4ri-0.0.20200125"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.2.10-1build1"
+"url" -> "https://github.com/BRiAl"
+)

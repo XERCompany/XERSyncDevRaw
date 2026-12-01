@@ -1,0 +1,7 @@
+(
+"target" -> "librust-nitrokey-test-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.2-1"
+"url" -> "https://crates.io/crates/nitrokey-test"
+)

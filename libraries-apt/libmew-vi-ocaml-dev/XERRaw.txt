@@ -1,0 +1,7 @@
+(
+"target" -> "libmew-vi-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.0-1build3"
+"url" -> "https://github.com/kandu/mew_vi"
+)

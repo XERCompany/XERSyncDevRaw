@@ -1,0 +1,7 @@
+(
+"target" -> "libstarlink-ast-grf3d9"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "9.2.7+dfsg-1"
+"url" -> "https://starlink.eao.hawaii.edu/starlink/AST"
+)

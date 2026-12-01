@@ -1,0 +1,6 @@
+(
+"target" -> "libnetclasses-dev"
+"deps" -> { "libnetclasses0"; "libgnustep-base-dev" }
+"mode" -> "apt"
+"version" -> "1.06.dfsg-7build5"
+)

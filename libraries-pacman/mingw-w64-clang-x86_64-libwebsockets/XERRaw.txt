@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libwebsockets"
+"deps" -> { "mingw-w64-clang-x86_64-libuv"; "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "4.5.8-2"
+"url" -> "https://libwebsockets.org/"
+)

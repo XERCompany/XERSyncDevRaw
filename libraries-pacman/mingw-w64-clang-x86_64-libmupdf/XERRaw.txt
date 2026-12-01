@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libmupdf"
+"deps" -> { "mingw-w64-clang-x86_64-brotli"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-gumbo-parser"; "mingw-w64-clang-x86_64-harfbuzz"; "mingw-w64-clang-x86_64-jbig2dec"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-openjpeg2"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.28.7-1"
+"url" -> "https://mupdf.com/"
+)

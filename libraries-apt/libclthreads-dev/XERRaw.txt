@@ -1,0 +1,7 @@
+(
+"target" -> "libclthreads-dev"
+"deps" -> { "libclthreads2" }
+"mode" -> "apt"
+"version" -> "2.4.2-1build1"
+"url" -> "https://kokkinizita.linuxaudio.org/linuxaudio/"
+)

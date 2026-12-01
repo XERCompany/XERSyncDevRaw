@@ -1,0 +1,7 @@
+(
+"target" -> "libharfbuzz-dev"
+"deps" -> { "libharfbuzz0b"; "libharfbuzz-icu0"; "libharfbuzz-gobject0"; "libglib2.0-dev"; "libgraphite2-dev"; "libicu-dev"; "libfreetype6-dev" }
+"mode" -> "apt"
+"version" -> "2.7.4-1ubuntu3.2"
+"url" -> "https://www.freedesktop.org/wiki/Software/HarfBuzz"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libantelope-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.5.1-5"
+"url" -> "http://antelope.tigris.org"
+)

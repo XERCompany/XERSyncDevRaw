@@ -1,0 +1,7 @@
+(
+"target" -> "libpyzy-dev"
+"deps" -> { "libpyzy-1.0-0v5" }
+"mode" -> "apt"
+"version" -> "1.0.1-8"
+"url" -> "https://github.com/hsumita/libpyzy"
+)

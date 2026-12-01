@@ -1,0 +1,7 @@
+(
+"target" -> "libqtspell-qt5-html"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.1-2"
+"url" -> "https://github.com/manisandro/qtspell"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hex-prof"
+"deps" -> { "libghc-hex-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2-8build2"
+"url" -> "https://hackage.haskell.org/package/hex"
+)

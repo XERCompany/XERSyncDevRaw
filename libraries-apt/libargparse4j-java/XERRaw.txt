@@ -1,0 +1,7 @@
+(
+"target" -> "libargparse4j-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.4-1.1"
+"url" -> "http://argparse4j.sourceforge.net"
+)

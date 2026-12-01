@@ -1,0 +1,7 @@
+(
+"target" -> "libbctoolbox1"
+"deps" -> { "libc6"; "libgcc-s1"; "libmbedcrypto7"; "libmbedtls14"; "libmbedx509-1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.4.13-3build1"
+"url" -> "https://gitlab.linphone.org/BC/public/bctoolbox"
+)

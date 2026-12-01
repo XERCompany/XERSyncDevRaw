@@ -1,0 +1,7 @@
+(
+"target" -> "libosmo-abis-dev"
+"deps" -> { "libosmotrau2"; "libosmoabis9" }
+"mode" -> "apt"
+"version" -> "1.0.1-2build3"
+"url" -> "http://openbsc.osmocom.org/trac/wiki/libosmo-abis"
+)

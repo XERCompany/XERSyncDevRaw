@@ -1,0 +1,7 @@
+(
+"target" -> "libzeus-jscl-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.72-2"
+"url" -> "http://sourceforge.net/projects/zeus-jscl/"
+)

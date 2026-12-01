@@ -1,0 +1,7 @@
+(
+"target" -> "libpynac18py3"
+"deps" -> { "libc6"; "libflint-2.8.4"; "libgcc-s1"; "libgmp10"; "libsingular4m2n1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.7.29-2"
+"url" -> "http://pynac.org"
+)

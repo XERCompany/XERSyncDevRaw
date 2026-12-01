@@ -1,0 +1,7 @@
+(
+"target" -> "libdr-sundown-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.02-1build9"
+"url" -> "http://search.cpan.org/dist/DR-SunDown/"
+)

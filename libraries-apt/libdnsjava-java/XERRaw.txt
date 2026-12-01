@@ -1,0 +1,7 @@
+(
+"target" -> "libdnsjava-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.8-2"
+"url" -> "http://www.dnsjava.org"
+)

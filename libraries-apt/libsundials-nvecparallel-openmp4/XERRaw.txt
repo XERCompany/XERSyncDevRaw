@@ -1,0 +1,7 @@
+(
+"target" -> "libsundials-nvecparallel-openmp4"
+"deps" -> { "libc6"; "libgomp1" }
+"mode" -> "apt"
+"version" -> "5.8.0+dfsg-1build1"
+"url" -> "https://www.llnl.gov/CASC/sundials/"
+)

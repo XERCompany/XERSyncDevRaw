@@ -1,0 +1,7 @@
+(
+"target" -> "libcurator-client-java"
+"deps" -> { "libcurator-parent-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.7.1-3"
+"url" -> "http://curator.apache.org"
+)

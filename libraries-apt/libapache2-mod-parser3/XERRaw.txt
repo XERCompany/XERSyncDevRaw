@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-parser3"
+"deps" -> { "libc6"; "libcrypt1"; "libgc1"; "libgcc-s1"; "libltdl7"; "libpcre3"; "libstdc++6"; "libxml2"; "libxslt1.1" }
+"mode" -> "apt"
+"version" -> "3.4.6-3"
+"url" -> "http://www.parser.ru/en/"
+)

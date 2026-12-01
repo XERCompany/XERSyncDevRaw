@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-protobuf"
+"deps" -> { "mingw-w64-clang-x86_64-abseil-cpp"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "36.2-2"
+"url" -> "https://developers.google.com/protocol-buffers/"
+)

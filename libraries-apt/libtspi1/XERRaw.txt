@@ -1,0 +1,7 @@
+(
+"target" -> "libtspi1"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.3.15-0.2"
+"url" -> "http://trousers.sourceforge.net/"
+)

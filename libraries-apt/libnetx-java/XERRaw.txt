@@ -1,0 +1,7 @@
+(
+"target" -> "libnetx-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5-4"
+"url" -> "http://jnlp.sourceforge.net/netx/"
+)

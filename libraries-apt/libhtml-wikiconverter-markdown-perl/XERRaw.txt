@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-wikiconverter-markdown-perl"
+"deps" -> { "libparams-validate-perl"; "libhtml-parser-perl"; "libhtml-tagset-perl"; "libhtml-wikiconverter-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.06-2"
+"url" -> "https://metacpan.org/release/HTML-WikiConverter-Markdown"
+)

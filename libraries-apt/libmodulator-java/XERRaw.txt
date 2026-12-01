@@ -1,0 +1,7 @@
+(
+"target" -> "libmodulator-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0-3"
+"url" -> "https://github.com/headius/modulator"
+)

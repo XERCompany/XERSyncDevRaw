@@ -1,0 +1,7 @@
+(
+"target" -> "librpmio9"
+"deps" -> { "libbz2-1.0"; "libc6"; "libgcrypt20"; "liblua5.3-0"; "liblzma5"; "libpopt0"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "4.17.0+dfsg1-4build1"
+"url" -> "https://rpm.org/"
+)

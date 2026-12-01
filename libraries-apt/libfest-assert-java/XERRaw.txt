@@ -1,0 +1,7 @@
+(
+"target" -> "libfest-assert-java"
+"deps" -> { "libfest-util-java" }
+"mode" -> "apt"
+"version" -> "2.0~M10-1.1"
+"url" -> "http://code.google.com/p/fest/"
+)

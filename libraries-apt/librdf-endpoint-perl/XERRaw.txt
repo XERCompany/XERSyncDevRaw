@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-endpoint-perl"
+"deps" -> { "libfile-sharedir-perl"; "libhash-merge-simple-perl"; "libhtml-html5-writer-perl"; "libhttp-negotiate-perl"; "libplack-perl"; "librdf-query-perl"; "librdf-rdfa-generator-perl"; "librdf-trine-perl"; "librdf-trinex-compatibility-attean-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.11-1"
+"url" -> "https://metacpan.org/release/RDF-Endpoint"
+)

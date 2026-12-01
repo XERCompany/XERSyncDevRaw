@@ -1,0 +1,7 @@
+(
+"target" -> "libxneur-dev"
+"deps" -> { "libpcre3-dev"; "libenchant-2-dev"; "libxneur" }
+"mode" -> "apt"
+"version" -> "0.20.0-3"
+"url" -> "https://xneur.ru"
+)

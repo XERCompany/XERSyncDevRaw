@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libilbc"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.0.4-3"
+"url" -> "https://github.com/TimothyGu/libilbc/"
+)

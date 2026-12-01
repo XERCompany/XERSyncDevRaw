@@ -1,0 +1,7 @@
+(
+"target" -> "libdbd-sqlite2-perl"
+"deps" -> { "libc6"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "2:0.38-2build1"
+"url" -> "https://metacpan.org/release/DBD-SQLite2"
+)

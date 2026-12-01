@@ -1,0 +1,7 @@
+(
+"target" -> "libibdm1"
+"deps" -> { "libc6"; "libgcc-s1"; "libopensm9"; "libosmcomp5"; "libosmvendor5"; "libstdc++6"; "libtcl8.6" }
+"mode" -> "apt"
+"version" -> "1.5.7+0.2.gbd7e502-3"
+"url" -> "https://www.openfabrics.org/downloads/ibutils/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbond-dev"
+"deps" -> { "libstd-msgs-dev" }
+"mode" -> "apt"
+"version" -> "1.8.6-9"
+"url" -> "https://wiki.ros.org/bond_core"
+)

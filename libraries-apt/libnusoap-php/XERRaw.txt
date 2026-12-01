@@ -1,0 +1,7 @@
+(
+"target" -> "libnusoap-php"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.5-3"
+"url" -> "http://nusoap.sourceforge.net/"
+)

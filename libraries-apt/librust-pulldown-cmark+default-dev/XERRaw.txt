@@ -1,0 +1,6 @@
+(
+"target" -> "librust-pulldown-cmark+default-dev"
+"deps" -> { "librust-pulldown-cmark-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0-1"
+)

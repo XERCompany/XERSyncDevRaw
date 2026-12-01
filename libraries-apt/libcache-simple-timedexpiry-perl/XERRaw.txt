@@ -1,0 +1,7 @@
+(
+"target" -> "libcache-simple-timedexpiry-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.27-3"
+"url" -> "https://metacpan.org/release/Cache-Simple-TimedExpiry"
+)

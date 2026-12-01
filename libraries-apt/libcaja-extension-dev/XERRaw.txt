@@ -1,0 +1,7 @@
+(
+"target" -> "libcaja-extension-dev"
+"deps" -> { "libcaja-extension1"; "libgtk-3-dev" }
+"mode" -> "apt"
+"version" -> "1.26.0-1ubuntu1"
+"url" -> "https://mate-desktop.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-krokiet"
+"deps" -> { "mingw-w64-clang-x86_64-libheif"; "mingw-w64-clang-x86_64-dav1d" }
+"mode" -> "pacman"
+"version" -> "12.0.2-3"
+"url" -> "https://github.com/qarmin/czkawka"
+)

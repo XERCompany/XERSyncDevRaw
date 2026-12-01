@@ -1,0 +1,7 @@
+(
+"target" -> "libspnav0"
+"deps" -> { "libc6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "0.2.3-1"
+"url" -> "http://spacenav.sourceforge.net"
+)

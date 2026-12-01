@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-calltrace-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2-2.1"
+"url" -> "https://metacpan.org/release/Devel-CallTrace"
+)

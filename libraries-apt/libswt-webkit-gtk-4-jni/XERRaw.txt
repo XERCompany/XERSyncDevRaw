@@ -1,0 +1,7 @@
+(
+"target" -> "libswt-webkit-gtk-4-jni"
+"deps" -> { "libswt-gtk-4-jni"; "libwebkit2gtk-4.0-37"; "libc6" }
+"mode" -> "apt"
+"version" -> "4.20.0-2"
+"url" -> "http://www.eclipse.org/swt/"
+)

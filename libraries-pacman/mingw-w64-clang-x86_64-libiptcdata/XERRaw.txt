@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libiptcdata"
+"deps" -> { "mingw-w64-clang-x86_64-gettext-runtime" }
+"mode" -> "pacman"
+"version" -> "1.0.5-2"
+"url" -> "https://libiptcdata.sourceforge.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgetopt-simple-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.52-5.1"
+"url" -> "http://search.cpan.org/dist/Getopt-Simple/"
+)

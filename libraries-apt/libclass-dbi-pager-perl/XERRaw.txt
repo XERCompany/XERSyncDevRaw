@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-dbi-pager-perl"
+"deps" -> { "libclass-dbi-perl"; "libdata-page-perl"; "libexporter-lite-perl" }
+"mode" -> "apt"
+"version" -> "0.08-5"
+"url" -> "https://metacpan.org/release/Class-DBI-Pager"
+)

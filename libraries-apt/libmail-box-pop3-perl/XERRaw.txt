@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-box-pop3-perl"
+"deps" -> { "libmail-box-perl"; "libmail-message-perl"; "libmail-transport-perl" }
+"mode" -> "apt"
+"version" -> "3.005-1"
+"url" -> "https://metacpan.org/release/Mail-Box-POP3"
+)

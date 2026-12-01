@@ -1,0 +1,7 @@
+(
+"target" -> "libuutf-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.3-1"
+"url" -> "https://erratique.ch/software/uutf"
+)

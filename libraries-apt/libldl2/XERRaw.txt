@@ -1,0 +1,7 @@
+(
+"target" -> "libldl2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:5.10.1+dfsg-4build1"
+"url" -> "http://suitesparse.com"
+)

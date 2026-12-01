@@ -1,0 +1,7 @@
+(
+"target" -> "libgdata-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.18.1-2build1"
+"url" -> "https://wiki.gnome.org/Projects/libgdata"
+)

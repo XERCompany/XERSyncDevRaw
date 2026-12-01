@@ -1,0 +1,7 @@
+(
+"target" -> "librust-cloudabi+bitflags-dev"
+"deps" -> { "librust-cloudabi-dev" }
+"mode" -> "apt"
+"version" -> "0.0.3-1"
+"url" -> "https://nuxi.nl/cloudabi/"
+)

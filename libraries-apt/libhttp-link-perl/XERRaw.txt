@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-link-perl"
+"deps" -> { "libmime-ecoencode-perl"; "libstrictures-perl" }
+"mode" -> "apt"
+"version" -> "0.001-2"
+"url" -> "https://metacpan.org/release/HTTP-Link"
+)

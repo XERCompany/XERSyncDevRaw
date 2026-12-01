@@ -1,0 +1,7 @@
+(
+"target" -> "libosmgpsmap-1.0-1"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libsoup2.4-1" }
+"mode" -> "apt"
+"version" -> "1.2.0-1build1"
+"url" -> "https://nzjrs.github.com/osm-gps-map/"
+)

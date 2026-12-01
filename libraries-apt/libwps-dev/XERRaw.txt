@@ -1,0 +1,7 @@
+(
+"target" -> "libwps-dev"
+"deps" -> { "librevenge-dev"; "libwps-0.4-4" }
+"mode" -> "apt"
+"version" -> "0.4.12-2build1"
+"url" -> "https://sourceforge.net/projects/libwps/"
+)

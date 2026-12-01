@@ -1,0 +1,7 @@
+(
+"target" -> "libmlnlffi-smlnj"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "110.79-6"
+"url" -> "http://www.smlnj.org/"
+)

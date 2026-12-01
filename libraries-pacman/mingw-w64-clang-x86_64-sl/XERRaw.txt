@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sl"
+"deps" -> { "mingw-w64-clang-x86_64-ncurses" }
+"mode" -> "pacman"
+"version" -> "5.05-1"
+"url" -> "https://github.com/eyJhb/sl"
+)

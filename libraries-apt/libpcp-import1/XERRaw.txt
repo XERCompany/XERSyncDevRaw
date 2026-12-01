@@ -1,0 +1,7 @@
+(
+"target" -> "libpcp-import1"
+"deps" -> { "libc6"; "libpcp3" }
+"mode" -> "apt"
+"version" -> "5.3.6-1build1"
+"url" -> "https://pcp.io"
+)

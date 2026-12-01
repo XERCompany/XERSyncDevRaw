@@ -1,0 +1,7 @@
+(
+"target" -> "libattean-perl"
+"deps" -> { "libdatetime-format-w3cdtf-perl"; "libexporter-tiny-perl"; "libfile-slurp-perl"; "libhttp-negotiate-perl"; "libiri-perl"; "libjson-perl"; "liblist-moreutils-perl"; "libmath-cartesian-product-perl"; "libmodule-pluggable-perl"; "libmoo-perl"; "libmoox-log-any-perl"; "libnamespace-clean-perl"; "libperlio-layers-perl"; "librole-tiny-perl"; "libscalar-list-utils-perl"; "libset-scalar-perl"; "libsub-install-perl"; "libtext-csv-perl"; "libtext-table-perl"; "libtry-tiny-perl"; "libtype-tiny-perl"; "liburi-namespacemap-perl"; "liburi-perl"; "libuuid-tiny-perl"; "libwww-perl"; "libxml-sax-perl"; "libalgorithm-combinatorics-perl" }
+"mode" -> "apt"
+"version" -> "0.030-2"
+"url" -> "https://metacpan.org/release/Attean"
+)

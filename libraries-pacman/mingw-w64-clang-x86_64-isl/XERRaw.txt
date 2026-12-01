@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-isl"
+"deps" -> { "mingw-w64-clang-x86_64-gmp" }
+"mode" -> "pacman"
+"version" -> "0.28-1"
+"url" -> "https://libisl.sourceforge.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxnee0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.19-8"
+"url" -> "https://xnee.wordpress.com/"
+)

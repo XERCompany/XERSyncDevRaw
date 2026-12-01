@@ -1,0 +1,7 @@
+(
+"target" -> "libmodplug-dev"
+"deps" -> { "libmodplug1" }
+"mode" -> "apt"
+"version" -> "1:0.8.9.0-3"
+"url" -> "http://modplug-xmms.sourceforge.net/"
+)

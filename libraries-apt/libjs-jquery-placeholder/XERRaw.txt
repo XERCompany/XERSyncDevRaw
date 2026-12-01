@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-placeholder"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.1-2.1"
+"url" -> "https://github.com/mathiasbynens/jquery-placeholder"
+)

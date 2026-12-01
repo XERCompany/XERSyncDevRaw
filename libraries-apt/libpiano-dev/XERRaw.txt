@@ -1,0 +1,7 @@
+(
+"target" -> "libpiano-dev"
+"deps" -> { "libpiano0" }
+"mode" -> "apt"
+"version" -> "2020.11.28-1"
+"url" -> "https://6xq.net/pianobar/"
+)

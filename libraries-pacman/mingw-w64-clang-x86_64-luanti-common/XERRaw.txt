@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-luanti-common"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "5.18.0-2"
+"url" -> "https://www.luanti.org/"
+)

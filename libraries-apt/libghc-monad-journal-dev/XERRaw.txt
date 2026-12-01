@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-monad-journal-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.8.1-4build2"
+"url" -> "http://github.com/phaazon/monad-journal"
+)

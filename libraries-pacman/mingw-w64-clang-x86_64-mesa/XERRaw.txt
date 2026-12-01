@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mesa"
+"deps" -> { "mingw-w64-clang-x86_64-clang-libs"; "mingw-w64-clang-x86_64-libsystre"; "mingw-w64-clang-x86_64-libva"; "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-spirv-llvm-translator"; "mingw-w64-clang-x86_64-spirv-tools"; "mingw-w64-clang-x86_64-vulkan-loader"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "26.3.1-1"
+"url" -> "https://www.mesa3d.org/"
+)

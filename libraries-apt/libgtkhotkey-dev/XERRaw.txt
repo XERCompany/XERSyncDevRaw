@@ -1,0 +1,7 @@
+(
+"target" -> "libgtkhotkey-dev"
+"deps" -> { "libgtkhotkey1" }
+"mode" -> "apt"
+"version" -> "0.2.1-6build1"
+"url" -> "https://launchpad.net/gtkhotkey"
+)

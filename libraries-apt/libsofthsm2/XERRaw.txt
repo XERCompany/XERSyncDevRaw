@@ -1,0 +1,7 @@
+(
+"target" -> "libsofthsm2"
+"deps" -> { "libc6"; "libgcc-s1"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.6.1-2ubuntu1"
+"url" -> "https://www.opendnssec.org/softhsm/"
+)

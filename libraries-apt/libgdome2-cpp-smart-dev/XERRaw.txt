@@ -1,0 +1,7 @@
+(
+"target" -> "libgdome2-cpp-smart-dev"
+"deps" -> { "libgdome2-cpp-smart0v5"; "libgdome2-dev" }
+"mode" -> "apt"
+"version" -> "0.2.6-7build5"
+"url" -> "http://gmetadom.sourceforge.net/"
+)

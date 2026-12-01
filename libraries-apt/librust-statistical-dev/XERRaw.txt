@@ -1,0 +1,7 @@
+(
+"target" -> "librust-statistical-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-3"
+"url" -> "https://github.com/JeffBelgum/statistical"
+)

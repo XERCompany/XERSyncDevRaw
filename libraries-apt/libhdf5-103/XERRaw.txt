@@ -1,0 +1,7 @@
+(
+"target" -> "libhdf5-103"
+"deps" -> { "libhdf5-103-1"; "libhdf5-hl-100"; "libhdf5-hl-fortran-100" }
+"mode" -> "apt"
+"version" -> "1.10.7+repack-4ubuntu2"
+"url" -> "http://hdfgroup.org/HDF5/"
+)

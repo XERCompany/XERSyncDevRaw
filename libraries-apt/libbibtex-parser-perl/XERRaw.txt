@@ -1,0 +1,7 @@
+(
+"target" -> "libbibtex-parser-perl"
+"deps" -> { "libio-string-perl"; "liblatex-tounicode-perl"; "libtest-simple-perl" }
+"mode" -> "apt"
+"version" -> "1.03+dfsg-2"
+"url" -> "https://metacpan.org/release/BibTeX-Parser"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libatombus-perl"
+"deps" -> { "libatompub-perl"; "libdancer-perl"; "libdancer-plugin-dbic-perl"; "libdbd-sqlite3-perl"; "libdbix-class-perl"; "libsql-translator-perl"; "libuuid-tiny-perl"; "libxml-atom-perl"; "libxml-xpath-perl" }
+"mode" -> "apt"
+"version" -> "1.0405-5.1"
+"url" -> "http://search.cpan.org/dist/AtomBus/"
+)

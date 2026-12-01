@@ -1,0 +1,7 @@
+(
+"target" -> "librheolef-dev"
+"deps" -> { "librheolef1"; "libboost-dev"; "libboost-mpi-dev"; "libboost-iostreams-dev"; "libcgal-dev"; "libeigen3-dev"; "libsuitesparse-dev"; "liblapack-dev"; "libscotch-dev"; "libptscotch-dev"; "libmumps-scotch-dev"; "libmumps-ptscotch-dev" }
+"mode" -> "apt"
+"version" -> "7.1-7build1"
+"url" -> "http://ljk.imag.fr/membres/Pierre.Saramito/rheolef"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libseqlib-dev"
+"deps" -> { "libseqlib2"; "libfml-dev"; "libhts-dev"; "libjsoncpp-dev"; "libssw-dev"; "libbwa-dev" }
+"mode" -> "apt"
+"version" -> "1.2.0+dfsg-8build1"
+"url" -> "https://github.com/walaj/SeqLib"
+)

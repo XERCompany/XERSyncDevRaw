@@ -1,0 +1,7 @@
+(
+"target" -> "libsocket-msghdr-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.05-1build3"
+"url" -> "https://metacpan.org/release/Socket-MsgHdr"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libflint-arb-dev"
+"deps" -> { "libflint-arb2"; "libflint-dev" }
+"mode" -> "apt"
+"version" -> "1:2.22.1-1"
+"url" -> "https://github.com/fredrik-johansson/arb"
+)

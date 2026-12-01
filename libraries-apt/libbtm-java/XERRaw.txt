@@ -1,0 +1,7 @@
+(
+"target" -> "libbtm-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.4-6build1"
+"url" -> "https://github.com/bitronix/btm"
+)

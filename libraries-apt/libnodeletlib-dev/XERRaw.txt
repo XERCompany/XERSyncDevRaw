@@ -1,0 +1,7 @@
+(
+"target" -> "libnodeletlib-dev"
+"deps" -> { "libnodeletlib1d"; "libbondcpp-dev"; "librosconsole-dev"; "libroscpp-dev"; "libstd-msgs-dev"; "libnodelet-dev" }
+"mode" -> "apt"
+"version" -> "1.10.2-1build3"
+"url" -> "https://wiki.ros.org/nodelet_core"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5kio-dev"
+"deps" -> { "libkf5bookmarks-dev"; "libkf5completion-dev"; "libkf5itemviews-dev"; "libkf5jobwidgets-dev"; "libkf5service-dev"; "libkf5solid-dev"; "libkf5xmlgui-dev"; "libc6"; "libkf5kiofilewidgets5"; "libkf5kiowidgets5"; "libqt5core5a"; "libqt5gui5"; "libstdc++6"; "libkf5kiocore5"; "libkf5kiogui5"; "libkf5kiontlm5" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kio"
+)

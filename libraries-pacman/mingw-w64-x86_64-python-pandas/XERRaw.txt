@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-pandas"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-dateutil"; "mingw-w64-x86_64-python-numpy"; "mingw-w64-x86_64-python-pytz"; "mingw-w64-x86_64-python-tzdata" }
+"mode" -> "pacman"
+"version" -> "3.1.1-1"
+"url" -> "https://pandas.pydata.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libncarg-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6.6.2-10build2"
+"url" -> "https://www.ncl.ucar.edu/"
+)

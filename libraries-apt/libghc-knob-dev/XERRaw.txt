@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-knob-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.1-13build2"
+"url" -> "https://john-millikin.com/software/knob/"
+)

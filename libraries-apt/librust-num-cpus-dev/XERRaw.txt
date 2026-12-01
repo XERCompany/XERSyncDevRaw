@@ -1,0 +1,6 @@
+(
+"target" -> "librust-num-cpus-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.13.0-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libamazon-s3-perl"
+"deps" -> { "libclass-accessor-perl"; "libdigest-hmac-perl"; "libdigest-md5-file-perl"; "libhttp-date-perl"; "liblwp-useragent-determined-perl"; "liburi-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.45-2"
+"url" -> "https://metacpan.org/release/Amazon-S3"
+)

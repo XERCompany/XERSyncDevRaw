@@ -1,0 +1,7 @@
+(
+"target" -> "libtiledb2.6"
+"deps" -> { "libbz2-1.0"; "libc6"; "libcapnp-0.8.0"; "libcurl4"; "libfmt8"; "libgcc-s1"; "liblz4-1"; "libssl3"; "libstdc++6"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "2.6.2-2"
+"url" -> "https://tiledb.com/"
+)

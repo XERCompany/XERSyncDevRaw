@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-namespacesupport-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.12-1.1"
+"url" -> "https://metacpan.org/release/XML-NamespaceSupport"
+)

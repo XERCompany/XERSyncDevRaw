@@ -1,0 +1,7 @@
+(
+"target" -> "libnfft3-double2"
+"deps" -> { "libc6"; "libfftw3-double3"; "libgomp1" }
+"mode" -> "apt"
+"version" -> "3.3.2-2"
+"url" -> "http://www-user.tu-chemnitz.de/~potts/nfft"
+)

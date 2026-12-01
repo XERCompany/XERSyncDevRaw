@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-voikko"
+"deps" -> { "libreoffice-core" }
+"mode" -> "apt"
+"version" -> "5.0-4build1"
+"url" -> "http://voikko.sourceforge.net/"
+)

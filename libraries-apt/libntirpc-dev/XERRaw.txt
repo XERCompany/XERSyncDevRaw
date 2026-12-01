@@ -1,0 +1,7 @@
+(
+"target" -> "libntirpc-dev"
+"deps" -> { "libntirpc3.5" }
+"mode" -> "apt"
+"version" -> "3.5-2"
+"url" -> "https://github.com/nfs-ganesha/ntirpc"
+)

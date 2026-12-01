@@ -1,0 +1,7 @@
+(
+"target" -> "libtimedate-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3300-2"
+"url" -> "https://metacpan.org/release/TimeDate"
+)

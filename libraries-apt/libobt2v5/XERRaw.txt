@@ -1,0 +1,7 @@
+(
+"target" -> "libobt2v5"
+"deps" -> { "libc6"; "libglib2.0-0"; "libx11-6"; "libxext6"; "libxinerama1"; "libxml2"; "libxrandr2" }
+"mode" -> "apt"
+"version" -> "3.6.1-10"
+"url" -> "http://www.openbox.org"
+)

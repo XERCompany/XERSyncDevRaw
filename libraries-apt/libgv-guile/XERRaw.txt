@@ -1,0 +1,7 @@
+(
+"target" -> "libgv-guile"
+"deps" -> { "libc6"; "libcgraph6"; "libgvc6" }
+"mode" -> "apt"
+"version" -> "2.42.2-6"
+"url" -> "https://www.graphviz.org/"
+)

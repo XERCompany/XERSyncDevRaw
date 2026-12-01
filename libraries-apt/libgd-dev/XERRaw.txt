@@ -1,0 +1,7 @@
+(
+"target" -> "libgd-dev"
+"deps" -> { "libgd3"; "libpng-dev"; "libjpeg-dev"; "libfreetype6-dev"; "libxpm-dev"; "libx11-dev"; "libxt-dev"; "libfontconfig-dev"; "libvpx-dev"; "libtiff-dev" }
+"mode" -> "apt"
+"version" -> "2.3.0-2ubuntu2.3"
+"url" -> "http://www.libgd.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libstatgen-dev"
+"deps" -> { "libstatgen1" }
+"mode" -> "apt"
+"version" -> "1.0.15-4"
+"url" -> "https://genome.sph.umich.edu/wiki/C++_Library:_libStatGen"
+)

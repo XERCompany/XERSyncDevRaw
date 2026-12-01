@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5networkauth5"
+"deps" -> { "libc6"; "libqt5core5a"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.15.3-1"
+"url" -> "https://doc.qt.io/qt-5/qtnetworkauth-index.html"
+)

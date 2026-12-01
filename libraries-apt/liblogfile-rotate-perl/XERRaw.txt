@@ -1,0 +1,6 @@
+(
+"target" -> "liblogfile-rotate-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.04-6"
+)

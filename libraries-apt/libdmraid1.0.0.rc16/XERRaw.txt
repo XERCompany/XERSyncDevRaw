@@ -1,0 +1,7 @@
+(
+"target" -> "libdmraid1.0.0.rc16"
+"deps" -> { "libc6"; "libdevmapper1.02.1" }
+"mode" -> "apt"
+"version" -> "1.0.0.rc16-10ubuntu2"
+"url" -> "http://people.redhat.com/~heinzm/sw/dmraid/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxpresent1"
+"deps" -> { "libc6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "1.0.0-2build1"
+"url" -> "http://cgit.freedesktop.org/xorg/lib/libXpresent/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcache-fastmmap-perl"
+"deps" -> { "libc6"; "libcompress-lz4-perl"; "libcompress-snappy-perl" }
+"mode" -> "apt"
+"version" -> "1.57-1build1"
+"url" -> "https://metacpan.org/release/Cache-FastMmap"
+)

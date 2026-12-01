@@ -1,0 +1,7 @@
+(
+"target" -> "libfoma0-dev"
+"deps" -> { "libfoma-dev" }
+"mode" -> "apt"
+"version" -> "1:0.10.0-1"
+"url" -> "https://fomafst.github.io/"
+)

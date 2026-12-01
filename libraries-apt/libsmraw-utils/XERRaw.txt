@@ -1,0 +1,7 @@
+(
+"target" -> "libsmraw-utils"
+"deps" -> { "libc6"; "libfuse2"; "libsmraw1" }
+"mode" -> "apt"
+"version" -> "20181227-2build1"
+"url" -> "https://github.com/libyal/libsmraw"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjellyfish-2.0-dev"
+"deps" -> { "libjellyfish-2.0-2" }
+"mode" -> "apt"
+"version" -> "2.3.0-12ubuntu2"
+"url" -> "https://github.com/gmarcais/Jellyfish"
+)

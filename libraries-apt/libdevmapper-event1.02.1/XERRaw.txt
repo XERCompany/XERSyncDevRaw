@@ -1,0 +1,7 @@
+(
+"target" -> "libdevmapper-event1.02.1"
+"deps" -> { "libc6"; "libdevmapper1.02.1" }
+"mode" -> "apt"
+"version" -> "2:1.02.175-2.1ubuntu5"
+"url" -> "https://sourceware.org/lvm2/"
+)

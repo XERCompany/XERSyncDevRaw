@@ -1,0 +1,7 @@
+(
+"target" -> "libexception-class-dbi-perl"
+"deps" -> { "libdbi-perl"; "libexception-class-perl" }
+"mode" -> "apt"
+"version" -> "1.04-1"
+"url" -> "https://metacpan.org/release/Exception-Class-DBI"
+)

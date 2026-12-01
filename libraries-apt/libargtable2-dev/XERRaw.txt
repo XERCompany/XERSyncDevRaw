@@ -1,0 +1,7 @@
+(
+"target" -> "libargtable2-dev"
+"deps" -> { "libargtable2-0"; "libargtable2-docs" }
+"mode" -> "apt"
+"version" -> "13-1.1"
+"url" -> "http://argtable.sourceforge.net"
+)

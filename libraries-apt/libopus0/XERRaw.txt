@@ -1,0 +1,7 @@
+(
+"target" -> "libopus0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.3.1-0.1build2"
+"url" -> "http://www.opus-codec.org"
+)

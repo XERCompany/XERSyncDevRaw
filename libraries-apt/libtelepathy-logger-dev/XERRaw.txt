@@ -1,0 +1,7 @@
+(
+"target" -> "libtelepathy-logger-dev"
+"deps" -> { "libdbus-glib-1-dev"; "libglib2.0-dev"; "libtelepathy-logger3" }
+"mode" -> "apt"
+"version" -> "0.8.2-4"
+"url" -> "https://telepathy.freedesktop.org/wiki/"
+)

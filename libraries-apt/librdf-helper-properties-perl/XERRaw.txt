@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-helper-properties-perl"
+"deps" -> { "libmoo-perl"; "librdf-trine-perl"; "libtype-tiny-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.24-1.1"
+"url" -> "http://search.cpan.org/dist/RDF-Helper-Properties/"
+)

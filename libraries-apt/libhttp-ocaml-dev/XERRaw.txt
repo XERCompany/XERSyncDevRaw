@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.6-1build4"
+"url" -> "https://github.com/sacerdot/ocaml-http"
+)

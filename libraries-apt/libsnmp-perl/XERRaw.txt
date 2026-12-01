@@ -1,0 +1,7 @@
+(
+"target" -> "libsnmp-perl"
+"deps" -> { "libc6"; "libnetsnmptrapd40"; "libsnmp40" }
+"mode" -> "apt"
+"version" -> "5.9.1+dfsg-1ubuntu2"
+"url" -> "http://net-snmp.sourceforge.net/"
+)

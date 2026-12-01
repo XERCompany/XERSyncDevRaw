@@ -1,0 +1,7 @@
+(
+"target" -> "libhawtjni-generator-java"
+"deps" -> { "libhawtjni-runtime-java"; "libasm-java"; "libcommons-cli-java"; "libcommons-lang-java"; "libxbean-java" }
+"mode" -> "apt"
+"version" -> "1.17-1"
+"url" -> "http://fusesource.com/forge/sites/hawtjni/"
+)

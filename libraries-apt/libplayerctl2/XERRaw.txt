@@ -1,0 +1,7 @@
+(
+"target" -> "libplayerctl2"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "2.4.1-1"
+"url" -> "https://github.com/altdesktop/playerctl"
+)

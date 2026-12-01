@@ -1,0 +1,7 @@
+(
+"target" -> "libgnokii-dev"
+"deps" -> { "libgnokii7"; "libxpm-dev"; "libbluetooth-dev"; "libusb-dev"; "libpcsclite-dev"; "libical-dev"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "0.6.31+dfsg-2ubuntu10"
+"url" -> "http://gnokii.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-weaver-perl"
+"deps" -> { "libconfig-mvp-perl"; "libconfig-mvp-reader-ini-perl"; "libdatetime-perl"; "liblist-moreutils-perl"; "liblog-dispatchouli-perl"; "libmixin-linewise-perl"; "libmodule-runtime-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libparams-util-perl"; "libpod-elemental-perl"; "libstring-flogger-perl"; "libstring-formatter-perl"; "libstring-rewriteprefix-perl"; "libtext-template-perl" }
+"mode" -> "apt"
+"version" -> "4.018-1"
+"url" -> "https://metacpan.org/release/Pod-Weaver"
+)

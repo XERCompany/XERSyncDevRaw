@@ -1,0 +1,7 @@
+(
+"target" -> "libhamlib-perl"
+"deps" -> { "libc6"; "libhamlib4" }
+"mode" -> "apt"
+"version" -> "4.3.1-1build2"
+"url" -> "https://sourceforge.net/projects/hamlib/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libresolv-wrapper"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.1.7-1"
+"url" -> "https://cwrap.org/resolv_wrapper.html"
+)

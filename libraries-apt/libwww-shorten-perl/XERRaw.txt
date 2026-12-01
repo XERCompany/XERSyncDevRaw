@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-shorten-perl"
+"deps" -> { "libtry-tiny-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "3.094-1"
+"url" -> "https://metacpan.org/release/WWW-Shorten"
+)

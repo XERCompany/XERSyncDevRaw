@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-vector-algorithms-prof"
+"deps" -> { "libghc-vector-algorithms-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0.3-1build2"
+"url" -> "https://github.com/erikd/vector-algorithms/"
+)

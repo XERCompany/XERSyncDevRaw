@@ -1,0 +1,7 @@
+(
+"target" -> "libblosc-dev"
+"deps" -> { "libblosc1" }
+"mode" -> "apt"
+"version" -> "1.21.1+ds2-2"
+"url" -> "https://blosc.org/"
+)

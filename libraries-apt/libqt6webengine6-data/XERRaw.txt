@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6webengine6-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6.2.4+dfsg-6ubuntu1"
+"url" -> "https://www.qt.io/developers/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-namespacefactory-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.02-1.1"
+"url" -> "https://github.com/perigrin/xml-namespacefactory"
+)

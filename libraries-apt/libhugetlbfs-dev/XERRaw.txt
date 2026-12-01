@@ -1,0 +1,7 @@
+(
+"target" -> "libhugetlbfs-dev"
+"deps" -> { "libhugetlbfs0" }
+"mode" -> "apt"
+"version" -> "2.23-4"
+"url" -> "https://github.com/libhugetlbfs/libhugetlbfs"
+)

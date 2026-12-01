@@ -1,0 +1,7 @@
+(
+"target" -> "libgtksourceview-3.0-1"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libxml2"; "libgtksourceview-3.0-common" }
+"mode" -> "apt"
+"version" -> "3.24.11-2build1"
+"url" -> "https://wiki.gnome.org/Projects/GtkSourceView"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmrpt-expr-dev"
+"deps" -> { "libmrpt-expr2.4"; "libmrpt-common-dev"; "libmrpt-core-dev" }
+"mode" -> "apt"
+"version" -> "1:2.4.2+ds-2"
+"url" -> "https://www.mrpt.org/"
+)

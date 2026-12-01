@@ -1,0 +1,6 @@
+(
+"target" -> "librust-parking-lot-0.7+owning-ref-dev"
+"deps" -> { "librust-parking-lot-0.7-dev"; "librust-lock-api-0.1+owning-ref-dev" }
+"mode" -> "apt"
+"version" -> "0.7.1-1"
+)

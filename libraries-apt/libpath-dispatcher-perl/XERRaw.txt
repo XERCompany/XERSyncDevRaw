@@ -1,0 +1,7 @@
+(
+"target" -> "libpath-dispatcher-perl"
+"deps" -> { "libmoo-perl"; "libmoox-typetiny-perl"; "libtry-tiny-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.08-2"
+"url" -> "https://metacpan.org/release/Path-Dispatcher"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libapi-gitforge-perl"
+"deps" -> { "libgit-wrapper-perl"; "libgitlab-api-v4-perl"; "libnet-github-perl"; "librole-tiny-perl"; "libterm-ui-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.007-1"
+"url" -> "https://metacpan.org/release/API-GitForge"
+)

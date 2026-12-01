@@ -1,0 +1,7 @@
+(
+"target" -> "libnum-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4-2build1"
+"url" -> "https://github.com/ocaml/num"
+)

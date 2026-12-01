@@ -1,0 +1,7 @@
+(
+"target" -> "libfreecell-solver-dev"
+"deps" -> { "libfreecell-solver0" }
+"mode" -> "apt"
+"version" -> "5.0.0-2"
+"url" -> "http://fc-solve.shlomifish.org/"
+)

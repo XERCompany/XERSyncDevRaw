@@ -1,0 +1,7 @@
+(
+"target" -> "libtools-nrepl-clojure"
+"deps" -> { "libclojure-java"; "libtools-logging-clojure" }
+"mode" -> "apt"
+"version" -> "0.2.13-2"
+"url" -> "https://github.com/clojure/tools.nrepl"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-ipnet-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.2.0-1"
+)

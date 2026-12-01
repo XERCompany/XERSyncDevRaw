@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-script-provider-js"
+"deps" -> { "liblibreoffice-java"; "libreoffice-common"; "libreoffice-core-nogui"; "libreoffice-java-common" }
+"mode" -> "apt"
+"version" -> "1:7.3.2-0ubuntu2"
+"url" -> "http://www.libreoffice.org"
+)

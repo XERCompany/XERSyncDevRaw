@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ifelse-prof"
+"deps" -> { "libghc-ifelse-dev" }
+"mode" -> "apt"
+"version" -> "0.85-16build2"
+"url" -> "http://hackage.haskell.org/package/IfElse"
+)

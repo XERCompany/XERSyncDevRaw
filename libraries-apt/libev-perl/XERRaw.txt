@@ -1,0 +1,7 @@
+(
+"target" -> "libev-perl"
+"deps" -> { "libc6"; "libcommon-sense-perl" }
+"mode" -> "apt"
+"version" -> "4.33-1build2"
+"url" -> "https://metacpan.org/release/EV"
+)

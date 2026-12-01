@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-abstract-perl"
+"deps" -> { "libemail-simple-perl"; "libmodule-pluggable-perl"; "libmro-compat-perl" }
+"mode" -> "apt"
+"version" -> "3.009-1"
+"url" -> "https://metacpan.org/release/Email-Abstract"
+)

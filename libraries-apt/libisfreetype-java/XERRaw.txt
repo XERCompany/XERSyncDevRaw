@@ -1,0 +1,7 @@
+(
+"target" -> "libisfreetype-java"
+"deps" -> { "libisnativec-java"; "libisrt-java"; "libjna-java" }
+"mode" -> "apt"
+"version" -> "5.3.20100629-3.1"
+"url" -> "http://opensource.intarsys.de/home/en/index.php?n=OpenSource.IsFreeType"
+)

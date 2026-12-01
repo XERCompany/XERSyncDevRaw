@@ -1,0 +1,7 @@
+(
+"target" -> "libencode-eucjpms-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.07-3build9"
+"url" -> "http://search.cpan.org/dist/Encode-EUCJPMS/"
+)

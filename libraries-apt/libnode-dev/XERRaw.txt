@@ -1,0 +1,7 @@
+(
+"target" -> "libnode-dev"
+"deps" -> { "libssl-dev"; "libuv1-dev"; "libnode72" }
+"mode" -> "apt"
+"version" -> "12.22.9~dfsg-1ubuntu3"
+"url" -> "https://nodejs.org/"
+)

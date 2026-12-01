@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-vty-prof"
+"deps" -> { "libghc-vty-dev" }
+"mode" -> "apt"
+"version" -> "5.28.2-1build1"
+"url" -> "https://github.com/jtdaugherty/vty"
+)

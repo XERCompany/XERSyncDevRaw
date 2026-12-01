@@ -1,0 +1,7 @@
+(
+"target" -> "libscscp1-dev"
+"deps" -> { "libscscp1" }
+"mode" -> "apt"
+"version" -> "1.0.3+ds-6build1"
+"url" -> "https://www.imcce.fr/trip/scscp"
+)

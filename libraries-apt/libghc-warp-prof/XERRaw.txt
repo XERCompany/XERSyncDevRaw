@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-warp-prof"
+"deps" -> { "libghc-warp-dev" }
+"mode" -> "apt"
+"version" -> "3.3.13-1build2"
+"url" -> "https://github.com/yesodweb/wai"
+)

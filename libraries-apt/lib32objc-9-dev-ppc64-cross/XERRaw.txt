@@ -1,0 +1,7 @@
+(
+"target" -> "lib32objc-9-dev-ppc64-cross"
+"deps" -> { "lib32gcc-9-dev-ppc64-cross"; "lib32objc4-ppc64-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsylph-dev"
+"deps" -> { "libsylph1" }
+"mode" -> "apt"
+"version" -> "1.1.0-21build1"
+"url" -> "https://sylpheed.sraoss.jp/"
+)

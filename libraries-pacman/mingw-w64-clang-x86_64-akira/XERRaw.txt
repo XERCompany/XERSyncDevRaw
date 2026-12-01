@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-akira"
+"deps" -> { "mingw-w64-clang-x86_64-granite"; "mingw-w64-clang-x86_64-elementary-icon-theme"; "mingw-w64-clang-x86_64-gtk-elementary-theme"; "mingw-w64-clang-x86_64-libarchive"; "mingw-w64-clang-x86_64-goocanvas" }
+"mode" -> "pacman"
+"version" -> "0.0.16-4"
+"url" -> "https://github.com/akiraux/Akira"
+)

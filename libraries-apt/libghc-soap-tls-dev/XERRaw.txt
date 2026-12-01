@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-soap-tls-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.1.4-4build4"
+"url" -> "https://bitbucket.org/dpwiz/haskell-soap"
+)

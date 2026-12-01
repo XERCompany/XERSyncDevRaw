@@ -1,0 +1,7 @@
+(
+"target" -> "libncarg-dev"
+"deps" -> { "libncarg0"; "libudunits2-dev"; "libsphere-dev"; "libhdf4-alt-dev" }
+"mode" -> "apt"
+"version" -> "6.6.2-10build2"
+"url" -> "https://www.ncl.ucar.edu/"
+)

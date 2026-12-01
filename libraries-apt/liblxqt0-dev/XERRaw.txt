@@ -1,0 +1,7 @@
+(
+"target" -> "liblxqt0-dev"
+"deps" -> { "liblxqt0"; "libqt5xdg-dev"; "libqt5xdgiconloader-dev" }
+"mode" -> "apt"
+"version" -> "0.17.0-0ubuntu1"
+"url" -> "https://github.com/lxqt/liblxqt"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libzeitgeist-1.0-1"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "0.3.18-1ubuntu3"
+"url" -> "https://launchpad.net/libzeitgeist"
+)

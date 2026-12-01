@@ -1,0 +1,7 @@
+(
+"target" -> "libmilib-java"
+"deps" -> { "libcommons-compress-java"; "libcommons-io-java"; "libcommons-math3-java"; "libjackson2-databind-java"; "libjaxb-api-java"; "libjaxb-java"; "libredberry-pipe-java"; "libtrove3-java" }
+"mode" -> "apt"
+"version" -> "1.13-1"
+"url" -> "https://milaboratory.com/"
+)

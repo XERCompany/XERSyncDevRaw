@@ -1,0 +1,7 @@
+(
+"target" -> "libdevmapper-dev"
+"deps" -> { "libdevmapper1.02.1"; "libdevmapper-event1.02.1"; "libudev-dev"; "libselinux1-dev" }
+"mode" -> "apt"
+"version" -> "2:1.02.175-2.1ubuntu5"
+"url" -> "https://sourceware.org/lvm2/"
+)

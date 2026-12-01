@@ -1,0 +1,7 @@
+(
+"target" -> "libexpat-ocaml-dev"
+"deps" -> { "libexpat1-dev" }
+"mode" -> "apt"
+"version" -> "1.1.0-1build2"
+"url" -> "https://github.com/whitequark/ocaml-expat"
+)

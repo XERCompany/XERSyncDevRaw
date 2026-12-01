@@ -1,0 +1,7 @@
+(
+"target" -> "libjts-java"
+"deps" -> { "libcommons-lang3-java"; "libjdom2-java"; "libjson-simple-java" }
+"mode" -> "apt"
+"version" -> "1.18.2+ds-1"
+"url" -> "https://locationtech.github.io/jts/"
+)

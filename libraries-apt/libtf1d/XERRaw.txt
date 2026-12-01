@@ -1,0 +1,7 @@
+(
+"target" -> "libtf1d"
+"deps" -> { "libc6"; "libgcc-s1"; "librosconsole3d"; "libroscpp4d"; "librostime1d"; "libstdc++6"; "libtf2-2d"; "libtf2-ros1d" }
+"mode" -> "apt"
+"version" -> "1.13.2-8"
+"url" -> "https://wiki.ros.org/geometry"
+)

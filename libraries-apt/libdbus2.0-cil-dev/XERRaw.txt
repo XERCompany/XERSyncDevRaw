@@ -1,0 +1,7 @@
+(
+"target" -> "libdbus2.0-cil-dev"
+"deps" -> { "libdbus2.0-cil" }
+"mode" -> "apt"
+"version" -> "0.8.1-2"
+"url" -> "http://github.com/mono/dbus-sharp"
+)

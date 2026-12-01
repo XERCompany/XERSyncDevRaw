@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pyrr"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-multipledispatch"; "mingw-w64-clang-x86_64-python-numpy" }
+"mode" -> "pacman"
+"version" -> "0.10.3-8"
+"url" -> "https://github.com/adamlwgriffiths/Pyrr"
+)

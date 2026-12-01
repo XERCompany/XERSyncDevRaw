@@ -1,0 +1,7 @@
+(
+"target" -> "libmasonx-interp-withcallbacks-perl"
+"deps" -> { "libclass-container-perl"; "libhtml-mason-perl"; "libparams-callbackrequest-perl" }
+"mode" -> "apt"
+"version" -> "1.19-3.1"
+"url" -> "https://metacpan.org/release/MasonX-Interp-WithCallbacks"
+)

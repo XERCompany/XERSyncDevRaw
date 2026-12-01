@@ -1,0 +1,7 @@
+(
+"target" -> "libpwquality-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.4-1build2"
+"url" -> "https://github.com/libpwquality/libpwquality"
+)

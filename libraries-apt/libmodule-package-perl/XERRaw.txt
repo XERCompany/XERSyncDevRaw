@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-package-perl"
+"deps" -> { "libio-all-perl"; "libmodule-install-perl"; "libmodule-install-authorrequires-perl"; "libmodule-install-manifestskip-perl"; "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.30-2.1"
+"url" -> "http://search.cpan.org/dist/Module-Package/"
+)

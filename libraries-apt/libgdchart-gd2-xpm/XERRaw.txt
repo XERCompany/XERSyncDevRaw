@@ -1,0 +1,7 @@
+(
+"target" -> "libgdchart-gd2-xpm"
+"deps" -> { "libc6"; "libgd3" }
+"mode" -> "apt"
+"version" -> "0.11.5-10"
+"url" -> "http://www.fred.net/brv/chart/"
+)

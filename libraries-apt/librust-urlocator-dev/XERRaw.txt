@@ -1,0 +1,6 @@
+(
+"target" -> "librust-urlocator-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.4-1"
+)

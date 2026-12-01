@@ -1,0 +1,7 @@
+(
+"target" -> "libprefork-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.05-1"
+"url" -> "https://metacpan.org/release/prefork"
+)

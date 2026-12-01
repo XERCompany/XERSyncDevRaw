@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-site-plugin-java"
+"deps" -> { "libcommons-io-java"; "libcommons-lang3-java"; "libdoxia-core-java"; "libdoxia-java"; "libdoxia-sitetools-java"; "libjetty9-java"; "libmaven-archiver-java"; "libmaven-plugin-tools-java"; "libmaven-reporting-api-java"; "libmaven-reporting-exec-java"; "libmaven-shared-utils-java"; "libmaven3-core-java"; "libplexus-archiver-java"; "libplexus-classworlds-java"; "libplexus-i18n-java"; "libplexus-utils2-java"; "libservlet-api-java"; "libwagon-provider-api-java" }
+"mode" -> "apt"
+"version" -> "3.6-4"
+"url" -> "http://maven.apache.org/plugins/maven-site-plugin/"
+)

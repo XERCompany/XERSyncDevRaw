@@ -1,0 +1,7 @@
+(
+"target" -> "libpnglite-dev"
+"deps" -> { "libpnglite0" }
+"mode" -> "apt"
+"version" -> "0.1.17-2"
+"url" -> "https://sourceforge.net/projects/pnglite/"
+)

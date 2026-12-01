@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-parent-java"
+"deps" -> { "libapache-pom-java" }
+"mode" -> "apt"
+"version" -> "43-1"
+"url" -> "http://commons.apache.org"
+)

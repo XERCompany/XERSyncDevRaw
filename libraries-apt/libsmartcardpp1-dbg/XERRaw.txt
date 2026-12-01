@@ -1,0 +1,7 @@
+(
+"target" -> "libsmartcardpp1-dbg"
+"deps" -> { "libsmartcardpp1" }
+"mode" -> "apt"
+"version" -> "0.3.0-0ubuntu9"
+"url" -> "http://code.google.com/p/esteid/"
+)

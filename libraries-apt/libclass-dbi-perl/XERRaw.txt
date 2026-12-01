@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-dbi-perl"
+"deps" -> { "libclass-accessor-perl"; "libclass-data-inheritable-perl"; "libima-dbi-perl"; "libclass-trigger-perl"; "libuniversal-moniker-perl"; "libclone-perl" }
+"mode" -> "apt"
+"version" -> "3.0.17-4.1"
+"url" -> "http://search.cpan.org/~tmtm/Class-DBI/"
+)

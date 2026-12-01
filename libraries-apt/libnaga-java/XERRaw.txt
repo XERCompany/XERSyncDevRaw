@@ -1,0 +1,7 @@
+(
+"target" -> "libnaga-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0+svn80-4"
+"url" -> "https://code.google.com/p/naga/"
+)

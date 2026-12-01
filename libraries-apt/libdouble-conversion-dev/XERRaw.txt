@@ -1,0 +1,7 @@
+(
+"target" -> "libdouble-conversion-dev"
+"deps" -> { "libdouble-conversion3" }
+"mode" -> "apt"
+"version" -> "3.1.7-4"
+"url" -> "https://github.com/google/double-conversion"
+)

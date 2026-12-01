@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-zbar"
+"deps" -> { "mingw-w64-clang-x86_64-libiconv"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-imagemagick" }
+"mode" -> "pacman"
+"version" -> "0.23.95-1"
+"url" -> "https://github.com/mchehab/zbar"
+)

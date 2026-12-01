@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-minio-client"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2025.08.13-2"
+"url" -> "https://docs.min.io/community/minio-object-store/reference/minio-mc.html"
+)

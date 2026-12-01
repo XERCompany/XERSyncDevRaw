@@ -1,0 +1,7 @@
+(
+"target" -> "libfoonathan-memory0.7.1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.7.1-4"
+"url" -> "https://github.com/foonathan/memory"
+)

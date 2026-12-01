@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-perl"
+"deps" -> { "libany-uri-escape-perl"; "libapp-cmd-perl"; "libasa-perl"; "libcgi-expand-perl"; "libclass-method-modifiers-perl"; "libclone-perl"; "libconfig-onion-perl"; "libcpanel-json-xs-perl"; "libdata-compare-perl"; "libdata-util-perl"; "libhash-merge-simple-perl"; "libhttp-message-perl"; "libio-handle-util-perl"; "liblist-moreutils-perl"; "liblog-any-perl"; "libmime-types-perl"; "libmodule-info-perl"; "libmoo-perl"; "libmoox-aliases-perl"; "libnamespace-clean-perl"; "libpackage-stash-perl"; "libparser-mgc-perl"; "libpath-iterator-rule-perl"; "libpath-tiny-perl"; "librole-tiny-perl"; "libstring-camelcase-perl"; "libsub-exporter-perl"; "libtext-csv-perl"; "libtext-hogan-perl"; "libthrowable-perl"; "libtry-tiny-byclass-perl"; "liburi-perl"; "liburi-template-perl"; "libuuid-tiny-perl"; "libwww-perl"; "libyaml-libyaml-perl" }
+"mode" -> "apt"
+"version" -> "1.2016-1"
+"url" -> "https://librecat.org/Catmandu/"
+)

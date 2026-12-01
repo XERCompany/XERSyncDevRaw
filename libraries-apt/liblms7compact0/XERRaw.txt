@@ -1,0 +1,7 @@
+(
+"target" -> "liblms7compact0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.0.1+git20190125.bfd5418-1"
+"url" -> "https://github.com/xtrx-sdr/liblms7002m"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpackage-stash-perl"
+"deps" -> { "libmodule-implementation-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.39-1"
+"url" -> "https://metacpan.org/release/Package-Stash"
+)

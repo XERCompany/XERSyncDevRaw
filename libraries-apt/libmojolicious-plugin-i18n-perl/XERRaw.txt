@@ -1,0 +1,7 @@
+(
+"target" -> "libmojolicious-plugin-i18n-perl"
+"deps" -> { "libmojolicious-perl" }
+"mode" -> "apt"
+"version" -> "1.60-1"
+"url" -> "https://metacpan.org/release/Mojolicious-Plugin-I18N"
+)

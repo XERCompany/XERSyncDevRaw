@@ -1,0 +1,7 @@
+(
+"target" -> "libcglib-nodep-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.2.12-1build2"
+"url" -> "http://cglib.sourceforge.net"
+)

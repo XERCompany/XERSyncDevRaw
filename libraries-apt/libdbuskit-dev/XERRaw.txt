@@ -1,0 +1,7 @@
+(
+"target" -> "libdbuskit-dev"
+"deps" -> { "libdbuskit0"; "libgnustep-base-dev"; "libc6"; "libgnustep-base1.28"; "libobjc4" }
+"mode" -> "apt"
+"version" -> "0.1.1-3build5"
+"url" -> "http://gnustep.org"
+)

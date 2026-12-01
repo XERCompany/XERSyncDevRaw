@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-storage-mysql"
+"deps" -> { "libc6"; "libmysqlclient21"; "librdf0" }
+"mode" -> "apt"
+"version" -> "1.0.17-1.1ubuntu3"
+"url" -> "http://librdf.org/"
+)

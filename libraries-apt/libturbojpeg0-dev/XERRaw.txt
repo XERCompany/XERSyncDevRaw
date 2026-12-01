@@ -1,0 +1,7 @@
+(
+"target" -> "libturbojpeg0-dev"
+"deps" -> { "libturbojpeg"; "libjpeg-turbo8-dev" }
+"mode" -> "apt"
+"version" -> "2.1.2-0ubuntu1"
+"url" -> "http://libjpeg-turbo.virtualgl.org/"
+)

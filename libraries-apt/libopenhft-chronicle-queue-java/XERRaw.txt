@@ -1,0 +1,7 @@
+(
+"target" -> "libopenhft-chronicle-queue-java"
+"deps" -> { "libintellij-annotations-java"; "libopenhft-affinity-java"; "libopenhft-chronicle-core-java"; "libopenhft-chronicle-network-java"; "libopenhft-chronicle-threads-java"; "libopenhft-chronicle-wire-java"; "libopenhft-lang-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "3.6.0-2"
+"url" -> "https://github.com/OpenHFT/Chronicle-Queue"
+)

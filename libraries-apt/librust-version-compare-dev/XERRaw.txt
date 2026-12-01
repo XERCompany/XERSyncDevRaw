@@ -1,0 +1,7 @@
+(
+"target" -> "librust-version-compare-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.10-1"
+"url" -> "https://github.com/timvisee/version-compare"
+)

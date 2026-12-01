@@ -1,0 +1,7 @@
+(
+"target" -> "libshibsp-dev"
+"deps" -> { "libsaml-dev"; "libshibsp10"; "libxerces-c-dev"; "libxmltooling-dev" }
+"mode" -> "apt"
+"version" -> "3.3.0+dfsg1-1"
+"url" -> "https://shibboleth.net/"
+)

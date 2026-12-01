@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-blueprint-compiler"
+"deps" -> { "mingw-w64-clang-x86_64-python-gobject" }
+"mode" -> "pacman"
+"version" -> "0.22.2-4"
+"url" -> "https://jwestman.pages.gitlab.gnome.org/blueprint-compiler/"
+)

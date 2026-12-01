@@ -1,0 +1,6 @@
+(
+"target" -> "libvpb-dev"
+"deps" -> { "libvpb1" }
+"mode" -> "apt"
+"version" -> "4.2.61-1.2"
+)

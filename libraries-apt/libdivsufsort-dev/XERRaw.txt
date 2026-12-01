@@ -1,0 +1,7 @@
+(
+"target" -> "libdivsufsort-dev"
+"deps" -> { "libdivsufsort3" }
+"mode" -> "apt"
+"version" -> "2.0.1-5"
+"url" -> "https://github.com/y-256/libdivsufsort"
+)

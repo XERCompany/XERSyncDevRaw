@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ttf-cm-unicode"
+"deps" -> { "mingw-w64-clang-x86_64-fontconfig" }
+"mode" -> "pacman"
+"version" -> "0.7.0-3"
+"url" -> "http://canopus.iacp.dvo.ru/~panov/cm-unicode/"
+)

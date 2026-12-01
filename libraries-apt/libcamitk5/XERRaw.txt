@@ -1,0 +1,7 @@
+(
+"target" -> "libcamitk5"
+"deps" -> { "libqtpropertybrowser5"; "libc6"; "libgcc-s1"; "libgdcm3.0"; "libinsighttoolkit5.2"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libqt5xml5"; "libstdc++6"; "libvtk7.1p"; "libvtk7.1p-qt"; "libvtkgdcm3.0"; "libxerces-c3.2" }
+"mode" -> "apt"
+"version" -> "5.0.2-3"
+"url" -> "https://camitk.imag.fr/"
+)

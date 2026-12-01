@@ -1,0 +1,7 @@
+(
+"target" -> "libclaw-graphic-dev"
+"deps" -> { "libclaw-dev"; "libclaw-graphic1v5"; "libjpeg-dev"; "libpng-dev" }
+"mode" -> "apt"
+"version" -> "1.7.4-2build1"
+"url" -> "http://libclaw.sourceforge.net"
+)

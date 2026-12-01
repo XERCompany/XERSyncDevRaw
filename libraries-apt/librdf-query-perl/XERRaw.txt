@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-query-perl"
+"deps" -> { "libossp-uuid-perl"; "libdatetime-format-w3cdtf-perl"; "liberror-perl"; "libjson-perl"; "libparse-recdescent-perl"; "libset-scalar-perl"; "librdf-trine-perl"; "liburi-perl"; "libmodule-pluggable-perl"; "libcgi-pm-perl" }
+"mode" -> "apt"
+"version" -> "2.918-1.1"
+"url" -> "http://search.cpan.org/dist/RDF-Query/"
+)

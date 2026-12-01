@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-void-prof"
+"deps" -> { "libghc-void-dev" }
+"mode" -> "apt"
+"version" -> "0.7.3-2build2"
+"url" -> "http://github.com/ekmett/void"
+)

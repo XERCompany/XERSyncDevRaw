@@ -1,0 +1,7 @@
+(
+"target" -> "librest-0.7-0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libsoup-gnome2.4-1"; "libsoup2.4-1"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.8.1-1.1build2"
+"url" -> "https://wiki.gnome.org/Projects/Librest"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmariadb-dev-compat"
+"deps" -> { "libmariadb-dev" }
+"mode" -> "apt"
+"version" -> "1:10.6.7-2ubuntu1"
+"url" -> "https://mariadb.org/"
+)

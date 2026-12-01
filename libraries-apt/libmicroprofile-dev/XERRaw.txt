@@ -1,0 +1,7 @@
+(
+"target" -> "libmicroprofile-dev"
+"deps" -> { "libmicroprofile3" }
+"mode" -> "apt"
+"version" -> "3.1+ds-2"
+"url" -> "https://github.com/jonasmr/microprofile"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-either+serde-dev"
+"deps" -> { "librust-either-dev" }
+"mode" -> "apt"
+"version" -> "1.6.1-1"
+)

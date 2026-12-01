@@ -1,0 +1,7 @@
+(
+"target" -> "libpaho-mqttpp-dev"
+"deps" -> { "libpaho-mqttpp3-1" }
+"mode" -> "apt"
+"version" -> "1.2.0-2"
+"url" -> "https://github.com/eclipse/paho.mqtt.cpp/"
+)

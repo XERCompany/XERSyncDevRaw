@@ -1,0 +1,7 @@
+(
+"target" -> "librust-rustdoc-stripper-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.12-1"
+"url" -> "https://github.com/GuillaumeGomez/rustdoc-stripper"
+)

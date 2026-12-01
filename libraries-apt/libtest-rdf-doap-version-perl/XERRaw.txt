@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-rdf-doap-version-perl"
+"deps" -> { "librdf-trine-perl"; "liburi-perl"; "librdf-trin3-perl" }
+"mode" -> "apt"
+"version" -> "0.010-1.1"
+"url" -> "https://metacpan.org/release/Test-RDF-DOAP-Version"
+)

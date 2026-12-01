@@ -1,0 +1,6 @@
+(
+"target" -> "librust-simplelog-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.4-2ubuntu1"
+)

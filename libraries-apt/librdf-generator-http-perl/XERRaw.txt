@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-generator-http-perl"
+"deps" -> { "libhttp-message-perl"; "libmoo-perl"; "librdf-trine-perl"; "libtype-tiny-perl"; "liburi-namespacemap-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.003-2"
+"url" -> "https://metacpan.org/release/RDF-Generator-HTTP"
+)

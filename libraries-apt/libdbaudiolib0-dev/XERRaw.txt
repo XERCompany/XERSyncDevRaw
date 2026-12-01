@@ -1,0 +1,6 @@
+(
+"target" -> "libdbaudiolib0-dev"
+"deps" -> { "libc6-dev"; "libdbaudiolib0" }
+"mode" -> "apt"
+"version" -> "0.9.8-8"
+)

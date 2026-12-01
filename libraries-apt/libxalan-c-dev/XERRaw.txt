@@ -1,0 +1,7 @@
+(
+"target" -> "libxalan-c-dev"
+"deps" -> { "libc6-dev"; "libxalan-c112"; "libxerces-c-dev" }
+"mode" -> "apt"
+"version" -> "1.12-6build1"
+"url" -> "https://xalan.apache.org/xalan-c/"
+)

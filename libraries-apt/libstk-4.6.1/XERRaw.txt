@@ -1,0 +1,7 @@
+(
+"target" -> "libstk-4.6.1"
+"deps" -> { "libc6"; "libgcc-s1"; "librtaudio6"; "librtmidi6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.6.1+dfsg-3build2"
+"url" -> "https://ccrma.stanford.edu/software/stk/"
+)

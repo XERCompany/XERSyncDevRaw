@@ -1,0 +1,7 @@
+(
+"target" -> "libaften0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.0.8+git20100105-0ubuntu3"
+"url" -> "http://aften.sourceforge.net/"
+)

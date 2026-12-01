@@ -1,0 +1,7 @@
+(
+"target" -> "libreligion-islam-prayertimes-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.02-2"
+"url" -> "https://metacpan.org/release/Religion-Islam-PrayerTimes"
+)

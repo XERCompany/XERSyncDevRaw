@@ -1,0 +1,7 @@
+(
+"target" -> "libzvbi-dev"
+"deps" -> { "libzvbi0"; "libpng-dev" }
+"mode" -> "apt"
+"version" -> "0.2.35-19"
+"url" -> "http://zapping.sf.net/ZVBI"
+)

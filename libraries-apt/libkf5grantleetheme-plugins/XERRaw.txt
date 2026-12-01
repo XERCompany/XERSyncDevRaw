@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5grantleetheme-plugins"
+"deps" -> { "libc6"; "libgcc-s1"; "libgrantlee-templates5"; "libkf5configwidgets5"; "libkf5guiaddons-bin"; "libkf5guiaddons5"; "libkf5iconthemes5"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

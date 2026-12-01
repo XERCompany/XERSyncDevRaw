@@ -1,0 +1,7 @@
+(
+"target" -> "libowfat-dietlibc-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.30-3ubuntu1"
+"url" -> "http://www.fefe.de/libowfat/"
+)

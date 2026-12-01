@@ -1,0 +1,7 @@
+(
+"target" -> "libcairo-gobject-perl"
+"deps" -> { "libc6"; "libcairo-gobject2"; "libcairo2"; "libglib2.0-0"; "libcairo-perl"; "libglib-perl" }
+"mode" -> "apt"
+"version" -> "1.005-3build1"
+"url" -> "https://metacpan.org/release/Cairo-GObject"
+)

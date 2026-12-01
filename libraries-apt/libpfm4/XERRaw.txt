@@ -1,0 +1,7 @@
+(
+"target" -> "libpfm4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "4.11.1+git32-gd0b85fb-1ubuntu0.1"
+"url" -> "http://perfmon2.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdewalls-dev"
+"deps" -> { "libdewalls1" }
+"mode" -> "apt"
+"version" -> "1.0.0+ds1-9"
+"url" -> "https://github.com/jedwards1211/dewalls"
+)

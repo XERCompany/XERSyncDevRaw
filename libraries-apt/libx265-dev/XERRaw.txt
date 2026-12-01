@@ -1,0 +1,7 @@
+(
+"target" -> "libx265-dev"
+"deps" -> { "libx265-199" }
+"mode" -> "apt"
+"version" -> "3.5-2"
+"url" -> "http://x265.org"
+)

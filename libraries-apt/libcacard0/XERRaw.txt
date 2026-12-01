@@ -1,0 +1,7 @@
+(
+"target" -> "libcacard0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libnspr4"; "libnss3"; "libpcsclite1" }
+"mode" -> "apt"
+"version" -> "1:2.8.0-3build2"
+"url" -> "https://cgit.freedesktop.org/spice/libcacard/"
+)

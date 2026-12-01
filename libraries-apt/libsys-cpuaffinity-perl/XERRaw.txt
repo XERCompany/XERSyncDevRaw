@@ -1,0 +1,7 @@
+(
+"target" -> "libsys-cpuaffinity-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.13~03-1build1"
+"url" -> "https://metacpan.org/release/Sys-CpuAffinity"
+)

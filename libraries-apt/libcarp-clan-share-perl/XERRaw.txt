@@ -1,0 +1,7 @@
+(
+"target" -> "libcarp-clan-share-perl"
+"deps" -> { "libcarp-clan-perl" }
+"mode" -> "apt"
+"version" -> "0.013-2.1"
+"url" -> "https://metacpan.org/release/Carp-Clan-Share"
+)

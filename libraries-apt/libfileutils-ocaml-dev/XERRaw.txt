@@ -1,0 +1,7 @@
+(
+"target" -> "libfileutils-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.3-1build2"
+"url" -> "https://github.com/gildor478/ocaml-fileutils"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwlocate0"
+"deps" -> { "libc6"; "libiw30" }
+"mode" -> "apt"
+"version" -> "0.0git20130108-0ubuntu1"
+"url" -> "http://www.openwlanmap.org"
+)

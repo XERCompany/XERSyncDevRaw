@@ -1,0 +1,7 @@
+(
+"target" -> "libpolyclipping-dev"
+"deps" -> { "libpolyclipping22" }
+"mode" -> "apt"
+"version" -> "6.4.2-7"
+"url" -> "http://www.angusj.com/delphi/clipper.php"
+)

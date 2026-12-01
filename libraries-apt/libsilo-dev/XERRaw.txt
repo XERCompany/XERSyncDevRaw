@@ -1,0 +1,7 @@
+(
+"target" -> "libsilo-dev"
+"deps" -> { "libsiloh5-0" }
+"mode" -> "apt"
+"version" -> "4.11-2build1"
+"url" -> "https://wci.llnl.gov/simulation/computer-codes/silo/"
+)

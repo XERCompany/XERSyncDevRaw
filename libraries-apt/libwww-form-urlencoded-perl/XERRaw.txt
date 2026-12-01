@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-form-urlencoded-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.26-1"
+"url" -> "https://metacpan.org/release/WWW-Form-UrlEncoded"
+)

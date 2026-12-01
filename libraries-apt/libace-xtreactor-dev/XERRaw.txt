@@ -1,0 +1,7 @@
+(
+"target" -> "libace-xtreactor-dev"
+"deps" -> { "libace-xtreactor-7.0.6"; "libace-dev"; "libxt-dev" }
+"mode" -> "apt"
+"version" -> "7.0.6+dfsg-2"
+"url" -> "https://www.dre.vanderbilt.edu/~schmidt/ACE.html"
+)

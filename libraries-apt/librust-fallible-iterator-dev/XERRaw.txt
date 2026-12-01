@@ -1,0 +1,6 @@
+(
+"target" -> "librust-fallible-iterator-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.0-2"
+)

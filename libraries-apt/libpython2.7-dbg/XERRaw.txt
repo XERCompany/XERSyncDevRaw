@@ -1,0 +1,6 @@
+(
+"target" -> "libpython2.7-dbg"
+"deps" -> { "libpython2.7-stdlib"; "libbz2-1.0"; "libc6"; "libcrypt1"; "libdb5.3"; "libexpat1"; "libffi8"; "libncursesw6"; "libnsl2"; "libreadline8"; "libsqlite3-0"; "libssl3"; "libtinfo6"; "libtirpc3" }
+"mode" -> "apt"
+"version" -> "2.7.18-13ubuntu1"
+)

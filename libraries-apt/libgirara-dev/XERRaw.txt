@@ -1,0 +1,7 @@
+(
+"target" -> "libgirara-dev"
+"deps" -> { "libgirara-gtk3-3"; "libgtk-3-dev"; "libjson-c-dev"; "libpango1.0-dev" }
+"mode" -> "apt"
+"version" -> "0.3.7-1"
+"url" -> "https://pwmt.org/projects/girara/"
+)

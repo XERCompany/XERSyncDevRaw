@@ -1,0 +1,7 @@
+(
+"target" -> "libtsan0-armhf-cross"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "11.2.0-17ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

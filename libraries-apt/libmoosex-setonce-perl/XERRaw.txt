@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-setonce-perl"
+"deps" -> { "libmoose-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.200002-1.1"
+"url" -> "https://metacpan.org/release/MooseX-SetOnce/"
+)

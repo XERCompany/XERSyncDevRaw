@@ -1,0 +1,7 @@
+(
+"target" -> "libgwyddion20-dev"
+"deps" -> { "libgwyddion2-0" }
+"mode" -> "apt"
+"version" -> "2.60-2"
+"url" -> "http://gwyddion.net/"
+)

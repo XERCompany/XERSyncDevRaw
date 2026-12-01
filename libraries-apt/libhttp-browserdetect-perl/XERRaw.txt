@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-browserdetect-perl"
+"deps" -> { "libjson-pp-perl" }
+"mode" -> "apt"
+"version" -> "3.35-1"
+"url" -> "https://metacpan.org/release/HTTP-BrowserDetect"
+)

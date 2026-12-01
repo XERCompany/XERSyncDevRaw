@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-swi-prolog-pcre2"
+"deps" -> { "mingw-w64-clang-x86_64-swi-prolog-core"; "mingw-w64-clang-x86_64-pcre2" }
+"mode" -> "pacman"
+"version" -> "11.0.0-2"
+"url" -> "https://www.swi-prolog.org/"
+)

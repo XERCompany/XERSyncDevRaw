@@ -1,0 +1,7 @@
+(
+"target" -> "libedlib-dev"
+"deps" -> { "libedlib1" }
+"mode" -> "apt"
+"version" -> "1.2.7-3build1"
+"url" -> "https://github.com/Martinsos/edlib"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-deep-fuzzy-perl"
+"deps" -> { "libmath-round-perl"; "libtest-deep-perl" }
+"mode" -> "apt"
+"version" -> "0.01-1.1"
+"url" -> "https://metacpan.org/release/Test-Deep-Fuzzy"
+)

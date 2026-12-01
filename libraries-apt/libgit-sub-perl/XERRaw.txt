@@ -1,0 +1,7 @@
+(
+"target" -> "libgit-sub-perl"
+"deps" -> { "libfile-which-perl"; "libsystem-sub-perl" }
+"mode" -> "apt"
+"version" -> "0.163320-2.1"
+"url" -> "https://metacpan.org/release/Git-Sub"
+)

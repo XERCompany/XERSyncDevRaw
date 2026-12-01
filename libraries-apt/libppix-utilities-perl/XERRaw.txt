@@ -1,0 +1,7 @@
+(
+"target" -> "libppix-utilities-perl"
+"deps" -> { "libexception-class-perl"; "libppi-perl"; "libreadonly-perl"; "libtask-weaken-perl" }
+"mode" -> "apt"
+"version" -> "1.001000-2.1"
+"url" -> "https://metacpan.org/release/PPIx-Utilities"
+)

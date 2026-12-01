@@ -1,0 +1,7 @@
+(
+"target" -> "libhmmer2-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.2+dfsg-7"
+"url" -> "http://hmmer.janelia.org/"
+)

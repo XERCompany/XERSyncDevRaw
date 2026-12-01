@@ -1,0 +1,7 @@
+(
+"target" -> "libgail18"
+"deps" -> { "libatk1.0-0"; "libc6"; "libglib2.0-0"; "libgtk2.0-0"; "libpango-1.0-0" }
+"mode" -> "apt"
+"version" -> "2.24.33-2ubuntu2.1"
+"url" -> "http://www.gtk.org/"
+)

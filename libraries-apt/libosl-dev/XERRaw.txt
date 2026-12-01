@@ -1,0 +1,7 @@
+(
+"target" -> "libosl-dev"
+"deps" -> { "libosl1v5" }
+"mode" -> "apt"
+"version" -> "0.8.0-4ubuntu1"
+"url" -> "https://gps.tanaka.ecc.u-tokyo.ac.jp/gpsshogi/pukiwiki.php"
+)

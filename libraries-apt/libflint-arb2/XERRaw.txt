@@ -1,0 +1,7 @@
+(
+"target" -> "libflint-arb2"
+"deps" -> { "libc6"; "libflint-2.8.4"; "libgmp10"; "libmpfr6" }
+"mode" -> "apt"
+"version" -> "1:2.22.1-1"
+"url" -> "https://github.com/fredrik-johansson/arb"
+)

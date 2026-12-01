@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-cache-perl"
+"deps" -> { "libcatalyst-perl"; "libmro-compat-perl"; "libtask-weaken-perl" }
+"mode" -> "apt"
+"version" -> "0.12-2.1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Cache"
+)

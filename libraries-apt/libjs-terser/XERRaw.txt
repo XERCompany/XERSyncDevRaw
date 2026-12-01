@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-terser"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.1.2-10"
+"url" -> "https://terser.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-format-dbi-perl"
+"deps" -> { "libdatetime-perl"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "0.041-3"
+"url" -> "https://metacpan.org/release/DateTime-Format-DBI"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-icu"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "78.3-4"
+"url" -> "https://icu.unicode.org/home/"
+)

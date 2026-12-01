@@ -1,0 +1,7 @@
+(
+"target" -> "libstarlink-ast-dev"
+"deps" -> { "libstarlink-ast-err9"; "libstarlink-ast-grf3d9"; "libstarlink-ast9"; "libstarlink-pal-dev" }
+"mode" -> "apt"
+"version" -> "9.2.7+dfsg-1"
+"url" -> "https://starlink.eao.hawaii.edu/starlink/AST"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libipe7.2.24"
+"deps" -> { "libc6"; "libcairo2"; "libfreetype6"; "libgcc-s1"; "libgsl27"; "libjpeg8"; "liblua5.3-0"; "libpng16-16"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libspiro1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "7.2.24+dfsg1-1build1"
+"url" -> "http://ipe.otfried.org/"
+)

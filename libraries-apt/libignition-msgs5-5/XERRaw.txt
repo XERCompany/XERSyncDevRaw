@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-msgs5-5"
+"deps" -> { "libc6"; "libgcc-s1"; "libignition-math6-6"; "libprotobuf23"; "libstdc++6"; "libtinyxml2-9" }
+"mode" -> "apt"
+"version" -> "5.8.1+ds-2"
+"url" -> "https://ignitionrobotics.org/libs/msgs"
+)

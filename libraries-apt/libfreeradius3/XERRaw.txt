@@ -1,0 +1,7 @@
+(
+"target" -> "libfreeradius3"
+"deps" -> { "libc6"; "libcap2"; "libpcap0.8"; "libpcre3"; "libssl3"; "libtalloc2" }
+"mode" -> "apt"
+"version" -> "3.0.26~dfsg~git20220223.1.00ed0241fa-0ubuntu3.4"
+"url" -> "http://www.freeradius.org/"
+)

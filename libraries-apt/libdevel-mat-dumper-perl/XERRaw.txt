@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-mat-dumper-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.42-3build2"
+"url" -> "https://metacpan.org/release/Devel-MAT-Dumper"
+)

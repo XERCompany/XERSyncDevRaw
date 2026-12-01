@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-sparsematrix-perl"
+"deps" -> { "libmath-sparsevector-perl" }
+"mode" -> "apt"
+"version" -> "0.03-2"
+"url" -> "https://metacpan.org/release/Math-SparseMatrix"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwebservice-ils-perl"
+"deps" -> { "libclass-tiny-perl"; "libhash-merge-perl"; "libhttp-message-perl"; "libjson-perl"; "libmodern-perl-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.18-1"
+"url" -> "https://metacpan.org/release/WebService-ILS"
+)

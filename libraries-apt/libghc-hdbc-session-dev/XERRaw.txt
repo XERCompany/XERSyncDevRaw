@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hdbc-session-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.2.0-3build2"
+"url" -> "https://khibino.github.io/haskell-relational-record/"
+)

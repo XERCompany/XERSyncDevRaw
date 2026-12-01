@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-has-options-perl"
+"deps" -> { "libclass-load-perl"; "liblist-moreutils-perl"; "libmoose-perl"; "libpackage-stash-perl"; "libstring-rewriteprefix-perl" }
+"mode" -> "apt"
+"version" -> "0.003-2"
+"url" -> "https://metacpan.org/release/MooseX-Has-Options"
+)

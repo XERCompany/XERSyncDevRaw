@@ -1,0 +1,7 @@
+(
+"target" -> "libuninameslist-dev"
+"deps" -> { "libuninameslist1" }
+"mode" -> "apt"
+"version" -> "20211114-1"
+"url" -> "https://github.com/fontforge/libuninameslist"
+)

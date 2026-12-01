@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-marshmallow-sqlalchemy"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-marshmallow"; "mingw-w64-clang-x86_64-python-sqlalchemy" }
+"mode" -> "pacman"
+"version" -> "1.6.0-1"
+"url" -> "https://marshmallow-sqlalchemy.readthedocs.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-atlatl-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.2-1"
+"url" -> "https://github.com/tapeinosyne/atlatl"
+)

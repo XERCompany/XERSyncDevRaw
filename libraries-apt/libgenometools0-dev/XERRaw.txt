@@ -1,0 +1,7 @@
+(
+"target" -> "libgenometools0-dev"
+"deps" -> { "libgenometools0" }
+"mode" -> "apt"
+"version" -> "1.6.2+ds-2"
+"url" -> "http://genometools.org"
+)

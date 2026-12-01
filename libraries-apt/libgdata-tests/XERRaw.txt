@@ -1,0 +1,7 @@
+(
+"target" -> "libgdata-tests"
+"deps" -> { "libc6"; "libgdata22"; "libglib2.0-0"; "libjson-glib-1.0-0"; "libsoup2.4-1"; "libuhttpmock-0.0-0"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.18.1-2build1"
+"url" -> "https://wiki.gnome.org/Projects/libgdata"
+)

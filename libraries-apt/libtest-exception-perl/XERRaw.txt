@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-exception-perl"
+"deps" -> { "libsub-uplevel-perl" }
+"mode" -> "apt"
+"version" -> "0.43-1"
+"url" -> "https://metacpan.org/release/Test-Exception"
+)

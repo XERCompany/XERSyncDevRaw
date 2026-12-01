@@ -1,0 +1,7 @@
+(
+"target" -> "libio-compress-perl"
+"deps" -> { "libcompress-raw-bzip2-perl"; "libcompress-raw-zlib-perl" }
+"mode" -> "apt"
+"version" -> "2.102-1"
+"url" -> "https://metacpan.org/release/IO-Compress"
+)

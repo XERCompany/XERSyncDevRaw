@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-authentication-credential-http-perl"
+"deps" -> { "libcatalyst-perl"; "libclass-accessor-perl"; "libstring-escape-perl"; "liburi-perl"; "libossp-uuid-perl"; "libcatalyst-plugin-authentication-perl" }
+"mode" -> "apt"
+"version" -> "1.018-1"
+"url" -> "http://search.cpan.org/dist/Catalyst-Authentication-Credential-HTTP/"
+)

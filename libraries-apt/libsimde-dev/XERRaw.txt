@@ -1,0 +1,7 @@
+(
+"target" -> "libsimde-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.2-6"
+"url" -> "https://github.com/simd-everywhere/simde"
+)

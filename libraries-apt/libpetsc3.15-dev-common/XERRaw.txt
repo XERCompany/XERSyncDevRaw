@@ -1,0 +1,7 @@
+(
+"target" -> "libpetsc3.15-dev-common"
+"deps" -> { "libjs-jquery"; "libjs-jquery-ui"; "libjs-mathjax"; "libblas-dev"; "liblapack-dev"; "libsuitesparse-dev"; "libptscotch-dev"; "libscalapack-mpi-dev"; "libfftw3-dev"; "libfftw3-mpi-dev"; "libssl-dev"; "libhdf5-mpi-dev"; "libsuperlu-dev"; "libsuperlu-dist-dev"; "libx11-dev"; "libyaml-dev" }
+"mode" -> "apt"
+"version" -> "3.15.5+dfsg1-1build2"
+"url" -> "http://www.mcs.anl.gov/petsc"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libunbound8"
+"deps" -> { "libc6"; "libevent-2.1-7"; "libgmp10"; "libhogweed6"; "libnettle8" }
+"mode" -> "apt"
+"version" -> "1.13.1-1ubuntu5.17"
+"url" -> "https://www.unbound.net/"
+)

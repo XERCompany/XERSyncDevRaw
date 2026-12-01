@@ -1,0 +1,6 @@
+(
+"target" -> "librust-stream-cipher+blobby-dev"
+"deps" -> { "librust-stream-cipher-dev" }
+"mode" -> "apt"
+"version" -> "0.3.2-2"
+)

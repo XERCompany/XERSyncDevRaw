@@ -1,0 +1,7 @@
+(
+"target" -> "libccp4-dev"
+"deps" -> { "libccp4c0"; "libccp4f0" }
+"mode" -> "apt"
+"version" -> "6.5.1-5"
+"url" -> "http://www.ccp4.ac.uk/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libemboss-acd-perl"
+"deps" -> { "libparse-recdescent-perl" }
+"mode" -> "apt"
+"version" -> "2.2.0-11"
+"url" -> "http://embossgui.sourceforge.net/"
+)

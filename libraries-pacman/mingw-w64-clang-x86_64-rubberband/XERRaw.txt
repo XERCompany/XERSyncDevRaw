@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-rubberband"
+"deps" -> { "mingw-w64-clang-x86_64-fftw"; "mingw-w64-clang-x86_64-libsamplerate"; "mingw-w64-clang-x86_64-libsndfile"; "mingw-w64-clang-x86_64-vamp-plugin-sdk" }
+"mode" -> "pacman"
+"version" -> "4.0.0-1"
+"url" -> "https://breakfastquay.com/rubberband/"
+)

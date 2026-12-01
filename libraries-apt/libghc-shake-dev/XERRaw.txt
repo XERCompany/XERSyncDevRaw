@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-shake-dev"
+"deps" -> { "libghc-shake-data"; "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.19.1-2build1"
+"url" -> "https://shakebuild.com"
+)

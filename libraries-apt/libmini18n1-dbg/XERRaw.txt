@@ -1,0 +1,7 @@
+(
+"target" -> "libmini18n1-dbg"
+"deps" -> { "libmini18n1" }
+"mode" -> "apt"
+"version" -> "0.2.1-1"
+"url" -> "http://sourceforge.net/projects/yabause"
+)

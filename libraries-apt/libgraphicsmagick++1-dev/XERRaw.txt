@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphicsmagick++1-dev"
+"deps" -> { "libgraphicsmagick++-q16-12"; "libgraphicsmagick1-dev" }
+"mode" -> "apt"
+"version" -> "1.4+really1.3.38-1"
+"url" -> "http://www.graphicsmagick.org/"
+)

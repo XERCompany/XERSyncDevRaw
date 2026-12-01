@@ -1,0 +1,7 @@
+(
+"target" -> "libwiringpi-dev"
+"deps" -> { "libwiringpi2" }
+"mode" -> "apt"
+"version" -> "2.50-0ubuntu2"
+"url" -> "https://wiringpi.com/"
+)

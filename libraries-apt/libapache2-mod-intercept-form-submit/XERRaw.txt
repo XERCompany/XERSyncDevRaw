@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-intercept-form-submit"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.1.0-1"
+"url" -> "http://www.adelton.com/apache/mod_intercept_form_submit/"
+)

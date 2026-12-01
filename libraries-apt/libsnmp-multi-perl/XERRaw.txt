@@ -1,0 +1,7 @@
+(
+"target" -> "libsnmp-multi-perl"
+"deps" -> { "libsnmp-perl" }
+"mode" -> "apt"
+"version" -> "2.1-4.1"
+"url" -> "http://search.cpan.org/~tpg/SNMP-Multi-2.1/Multi.pm"
+)

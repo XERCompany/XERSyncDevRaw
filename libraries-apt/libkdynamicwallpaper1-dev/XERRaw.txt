@@ -1,0 +1,7 @@
+(
+"target" -> "libkdynamicwallpaper1-dev"
+"deps" -> { "libkdynamicwallpaper1" }
+"mode" -> "apt"
+"version" -> "3.3.6-0ubuntu1"
+"url" -> "https://github.com/zzag/plasma5-wallpapers-dynamic"
+)

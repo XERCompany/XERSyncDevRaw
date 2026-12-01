@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5incidenceeditor-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

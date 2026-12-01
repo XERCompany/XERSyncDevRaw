@@ -1,0 +1,7 @@
+(
+"target" -> "libglm-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.9.8+ds-2"
+"url" -> "https://glm.g-truc.net/"
+)

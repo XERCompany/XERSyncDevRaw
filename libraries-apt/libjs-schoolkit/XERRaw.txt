@@ -1,0 +1,6 @@
+(
+"target" -> "libjs-schoolkit"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2-2"
+)

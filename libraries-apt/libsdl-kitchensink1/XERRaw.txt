@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl-kitchensink1"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libsdl2-2.0-0"; "libswresample3"; "libswscale5" }
+"mode" -> "apt"
+"version" -> "1.0.9-3"
+"url" -> "https://github.com/katajakasa/SDL_kitchensink"
+)

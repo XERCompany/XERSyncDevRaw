@@ -1,0 +1,7 @@
+(
+"target" -> "libpmemkv-dev"
+"deps" -> { "libpmemkv1"; "libpmemobj-cpp-dev" }
+"mode" -> "apt"
+"version" -> "1.5.0-4build1"
+"url" -> "https://github.com/pmem/pmemkv"
+)

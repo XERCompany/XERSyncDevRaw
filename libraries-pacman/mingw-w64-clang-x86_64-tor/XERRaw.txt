@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tor"
+"deps" -> { "mingw-w64-clang-x86_64-libevent"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-xz"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "0.4.9.17-2"
+"url" -> "https://www.torproject.org/"
+)

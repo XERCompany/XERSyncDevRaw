@@ -1,0 +1,7 @@
+(
+"target" -> "libkdf5-2"
+"deps" -> { "libc6"; "libhdf5-103-1"; "libmbedtls-dev" }
+"mode" -> "apt"
+"version" -> "2.11.2+dfsg-4build2"
+"url" -> "https://github.com/ncbi/ncbi-vdb"
+)

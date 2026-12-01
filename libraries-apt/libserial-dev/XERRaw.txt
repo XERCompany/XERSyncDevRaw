@@ -1,0 +1,7 @@
+(
+"target" -> "libserial-dev"
+"deps" -> { "libserial1" }
+"mode" -> "apt"
+"version" -> "1.0.0-7"
+"url" -> "https://github.com/crayzeewulf/libserial"
+)

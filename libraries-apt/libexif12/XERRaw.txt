@@ -1,0 +1,7 @@
+(
+"target" -> "libexif12"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.6.24-1ubuntu0.22.04.1"
+"url" -> "https://libexif.github.io/"
+)

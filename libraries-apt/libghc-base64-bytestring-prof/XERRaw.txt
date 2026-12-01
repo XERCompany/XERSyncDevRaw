@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-base64-bytestring-prof"
+"deps" -> { "libghc-base64-bytestring-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0.3-1build2"
+"url" -> "https://github.com/haskell/base64-bytestring"
+)

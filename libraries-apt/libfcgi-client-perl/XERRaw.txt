@@ -1,0 +1,7 @@
+(
+"target" -> "libfcgi-client-perl"
+"deps" -> { "libmoo-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1"
+"url" -> "https://metacpan.org/release/FCGI-Client"
+)

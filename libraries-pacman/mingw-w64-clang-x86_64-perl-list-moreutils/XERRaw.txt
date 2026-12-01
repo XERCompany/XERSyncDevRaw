@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-list-moreutils"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-exporter-tiny"; "mingw-w64-clang-x86_64-perl-list-moreutils-xs" }
+"mode" -> "pacman"
+"version" -> "0.430-3"
+"url" -> "https://metacpan.org/dist/List-MoreUtils"
+)

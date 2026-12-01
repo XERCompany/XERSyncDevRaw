@@ -1,0 +1,7 @@
+(
+"target" -> "libnvvm4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "11.5.119~11.5.1-1ubuntu1"
+"url" -> "https://developer.nvidia.com/cuda-llvm-compiler"
+)

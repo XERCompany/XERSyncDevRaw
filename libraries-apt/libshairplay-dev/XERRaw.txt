@@ -1,0 +1,7 @@
+(
+"target" -> "libshairplay-dev"
+"deps" -> { "libshairplay0" }
+"mode" -> "apt"
+"version" -> "0.9.0~git20180824.096b61a+dfsg1-2"
+"url" -> "https://github.com/juhovh/shairplay"
+)

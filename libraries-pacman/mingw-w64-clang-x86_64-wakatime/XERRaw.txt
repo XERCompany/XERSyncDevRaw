@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-wakatime"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.28.4-1"
+"url" -> "https://github.com/wakatime/wakatime-cli"
+)

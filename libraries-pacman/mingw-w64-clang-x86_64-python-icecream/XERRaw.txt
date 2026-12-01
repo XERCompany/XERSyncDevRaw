@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-icecream"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-asttokens"; "mingw-w64-clang-x86_64-python-colorama"; "mingw-w64-clang-x86_64-python-executing"; "mingw-w64-clang-x86_64-python-pygments" }
+"mode" -> "pacman"
+"version" -> "2.3.0-1"
+"url" -> "https://github.com/gruns/icecream"
+)

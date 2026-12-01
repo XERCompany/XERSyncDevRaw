@@ -1,0 +1,6 @@
+(
+"target" -> "librust-cpp-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.6-1"
+)

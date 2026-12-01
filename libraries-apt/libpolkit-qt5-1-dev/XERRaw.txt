@@ -1,0 +1,7 @@
+(
+"target" -> "libpolkit-qt5-1-dev"
+"deps" -> { "libpolkit-qt5-1-1" }
+"mode" -> "apt"
+"version" -> "0.114.0-2"
+"url" -> "https://invent.kde.org/libraries/polkit-qt-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsvg-tt-graph-perl"
+"deps" -> { "libdatetime-perl"; "libmodern-perl-perl"; "libtemplate-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.04-1"
+"url" -> "https://metacpan.org/release/SVG-TT-Graph"
+)

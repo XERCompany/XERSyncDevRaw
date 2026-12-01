@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-clickable-email-perl"
+"deps" -> { "libemail-find-perl"; "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "0.01-2.1"
+"url" -> "https://metacpan.org/release/Template-Plugin-Clickable-Email"
+)

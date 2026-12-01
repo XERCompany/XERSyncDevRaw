@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libpst"
+"deps" -> { "mingw-w64-clang-x86_64-libgsf"; "mingw-w64-clang-x86_64-libiconv"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-libgd"; "mingw-w64-clang-x86_64-libsystre" }
+"mode" -> "pacman"
+"version" -> "0.6.76.r79.gcc600ee-1"
+"url" -> "https://github.com/pst-format/libpst"
+)

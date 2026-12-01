@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-template-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.60-1"
+"url" -> "https://metacpan.org/release/Text-Template"
+)

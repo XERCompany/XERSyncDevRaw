@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-crypto-numbers-prof"
+"deps" -> { "libghc-crypto-numbers-dev" }
+"mode" -> "apt"
+"version" -> "0.2.7-10build2"
+"url" -> "https://github.com/vincenthz/hs-crypto-numbers"
+)

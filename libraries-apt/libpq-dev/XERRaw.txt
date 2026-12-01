@@ -1,0 +1,7 @@
+(
+"target" -> "libpq-dev"
+"deps" -> { "libpq5"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "14.24-0ubuntu0.22.04.1"
+"url" -> "http://www.postgresql.org/"
+)

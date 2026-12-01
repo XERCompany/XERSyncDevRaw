@@ -1,0 +1,7 @@
+(
+"target" -> "libcoq-mathcomp"
+"deps" -> { "libcoq-mathcomp-algebra"; "libcoq-mathcomp-character"; "libcoq-mathcomp-field"; "libcoq-mathcomp-fingroup"; "libcoq-mathcomp-solvable"; "libcoq-mathcomp-ssreflect" }
+"mode" -> "apt"
+"version" -> "1.14.0-7"
+"url" -> "https://math-comp.github.io/math-comp/"
+)

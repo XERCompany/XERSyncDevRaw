@@ -1,0 +1,7 @@
+(
+"target" -> "libcache-memcached-libmemcached-perl"
+"deps" -> { "libmemcached-libmemcached-perl"; "libtask-weaken-perl" }
+"mode" -> "apt"
+"version" -> "0.04001-2"
+"url" -> "https://metacpan.org/release/Cache-Memcached-libmemcached"
+)

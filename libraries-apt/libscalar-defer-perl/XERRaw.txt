@@ -1,0 +1,7 @@
+(
+"target" -> "libscalar-defer-perl"
+"deps" -> { "libclass-insideout-perl"; "libexporter-lite-perl" }
+"mode" -> "apt"
+"version" -> "0.23-2.1"
+"url" -> "https://metacpan.org/release/Scalar-Defer"
+)

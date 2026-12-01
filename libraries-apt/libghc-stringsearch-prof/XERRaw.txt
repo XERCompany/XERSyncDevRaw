@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-stringsearch-prof"
+"deps" -> { "libghc-stringsearch-dev" }
+"mode" -> "apt"
+"version" -> "0.3.6.6-10build2"
+"url" -> "https://bitbucket.org/dafis/stringsearch"
+)

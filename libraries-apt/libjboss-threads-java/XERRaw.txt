@@ -1,0 +1,7 @@
+(
+"target" -> "libjboss-threads-java"
+"deps" -> { "libjboss-logging-java"; "libwildfly-common-java" }
+"mode" -> "apt"
+"version" -> "3.4.2-1"
+"url" -> "https://github.com/jbossas/jboss-threads"
+)

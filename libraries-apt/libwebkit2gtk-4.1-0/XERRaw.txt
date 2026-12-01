@@ -1,0 +1,7 @@
+(
+"target" -> "libwebkit2gtk-4.1-0"
+"deps" -> { "libjavascriptcoregtk-4.1-0"; "libatk1.0-0"; "libc6"; "libcairo2"; "libegl1"; "libenchant-2-2"; "libfontconfig1"; "libfreetype6"; "libgcc-s1"; "libgcrypt20"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libglx0"; "libgstreamer-gl1.0-0"; "libgstreamer-plugins-base1.0-0"; "libgstreamer1.0-0"; "libgtk-3-0"; "libharfbuzz-icu0"; "libharfbuzz0b"; "libhyphen0"; "libicu70"; "libjpeg8"; "liblcms2-2"; "libmanette-0.2-0"; "libnotify4"; "libopengl0"; "libopenjp2-7"; "libpango-1.0-0"; "libpng16-16"; "libseccomp2"; "libsecret-1-0"; "libsoup-3.0-0"; "libsqlite3-0"; "libstdc++6"; "libsystemd0"; "libtasn1-6"; "libwayland-client0"; "libwayland-egl1"; "libwayland-server0"; "libwebp7"; "libwebpdemux2"; "libwoff1"; "libx11-6"; "libxcomposite1"; "libxdamage1"; "libxml2"; "libxslt1.1" }
+"mode" -> "apt"
+"version" -> "2.36.0-2ubuntu1"
+"url" -> "https://webkitgtk.org/"
+)

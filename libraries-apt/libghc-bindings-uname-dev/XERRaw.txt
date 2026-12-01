@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bindings-uname-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1-4build2"
+"url" -> "https://hackage.haskell.org/package/bindings-uname"
+)

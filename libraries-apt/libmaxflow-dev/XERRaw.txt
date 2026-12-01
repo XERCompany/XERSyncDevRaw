@@ -1,0 +1,7 @@
+(
+"target" -> "libmaxflow-dev"
+"deps" -> { "libmaxflow0" }
+"mode" -> "apt"
+"version" -> "3.0.5-3"
+"url" -> "https://github.com/gerddie/maxflow"
+)

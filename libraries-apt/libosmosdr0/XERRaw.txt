@@ -1,0 +1,7 @@
+(
+"target" -> "libosmosdr0"
+"deps" -> { "libc6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.1.8.effcaa7-7"
+"url" -> "http://sdr.osmocom.org/trac/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxorg-gtest-dev"
+"deps" -> { "libgtest-dev"; "libxorg-gtest-data" }
+"mode" -> "apt"
+"version" -> "0.7.1-5ubuntu1"
+"url" -> "https://cgit.freedesktop.org/xorg/test/xorg-gtest/"
+)

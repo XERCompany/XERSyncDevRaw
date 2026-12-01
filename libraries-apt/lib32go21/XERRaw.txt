@@ -1,0 +1,7 @@
+(
+"target" -> "lib32go21"
+"deps" -> { "lib32gcc-s1"; "libc6-i386" }
+"mode" -> "apt"
+"version" -> "12.3.0-1ubuntu1~22.04.3"
+"url" -> "http://gcc.gnu.org/"
+)

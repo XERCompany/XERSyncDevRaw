@@ -1,0 +1,7 @@
+(
+"target" -> "libguice-java"
+"deps" -> { "libaopalliance-java"; "libatinject-jsr330-api-java"; "libguava-java"; "libjsr305-java" }
+"mode" -> "apt"
+"version" -> "4.2.3-2"
+"url" -> "https://github.com/google/guice"
+)

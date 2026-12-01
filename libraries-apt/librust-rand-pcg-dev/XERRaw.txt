@@ -1,0 +1,7 @@
+(
+"target" -> "librust-rand-pcg-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.1-2"
+"url" -> "https://rust-random.github.io/book"
+)

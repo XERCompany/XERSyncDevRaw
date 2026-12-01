@@ -1,0 +1,7 @@
+(
+"target" -> "libfcitx5core-dev"
+"deps" -> { "libfcitx5config-dev"; "libfcitx5core7"; "libfcitx5utils-dev" }
+"mode" -> "apt"
+"version" -> "5.0.14-1"
+"url" -> "https://github.com/fcitx/fcitx5"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblldb-11-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:11.1.0-6"
+"url" -> "https://www.llvm.org/"
+)

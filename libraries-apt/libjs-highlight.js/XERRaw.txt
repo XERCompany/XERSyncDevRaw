@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-highlight.js"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "9.18.5+dfsg1-1"
+"url" -> "https://highlightjs.org/"
+)

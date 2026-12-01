@@ -1,0 +1,7 @@
+(
+"target" -> "libpmemlog-dev"
+"deps" -> { "libpmem-dev"; "libpmemlog1"; "libndctl-dev"; "libdaxctl-dev" }
+"mode" -> "apt"
+"version" -> "1.11.1-3build1"
+"url" -> "https://pmem.io/pmdk/"
+)

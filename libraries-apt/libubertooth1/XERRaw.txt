@@ -1,0 +1,7 @@
+(
+"target" -> "libubertooth1"
+"deps" -> { "libbtbb1"; "libc6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "2018.12.R1-5"
+"url" -> "http://ubertooth.sourceforge.net/"
+)

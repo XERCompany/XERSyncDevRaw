@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-http-server-simple-stashwarnings-perl"
+"deps" -> { "libhttp-server-simple-perl"; "libtest-http-server-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2.1"
+"url" -> "https://metacpan.org/release/Test-HTTP-Server-Simple-StashWarnings"
+)

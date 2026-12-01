@@ -1,0 +1,7 @@
+(
+"target" -> "libcapnp-0.8.0"
+"deps" -> { "libc6"; "libgcc-s1"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.8.0-2ubuntu2"
+"url" -> "https://capnproto.org/"
+)

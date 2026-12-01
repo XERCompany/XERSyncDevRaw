@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-db-gff-perl"
+"deps" -> { "libapache-dbi-perl"; "libbio-perl-perl"; "libbio-db-biofetch-perl"; "libcgi-pm-perl" }
+"mode" -> "apt"
+"version" -> "1.7.4-1"
+"url" -> "https://metacpan.org/release/Bio-DB-GFF"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-perl-perl"
+"deps" -> { "libclass-method-modifiers-perl"; "liblist-moreutils-perl"; "libmodule-runtime-perl"; "librole-tiny-perl"; "libstrictures-perl" }
+"mode" -> "apt"
+"version" -> "0.002011-1"
+"url" -> "https://metacpan.org/release/Data-Perl"
+)

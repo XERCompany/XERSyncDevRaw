@@ -1,0 +1,7 @@
+(
+"target" -> "libstonithd26"
+"deps" -> { "libc6"; "libcrmcommon34"; "libcrmservice28"; "libglib2.0-0"; "libpils2"; "libqb100"; "libxml2" }
+"mode" -> "apt"
+"version" -> "2.1.2-1ubuntu3.1"
+"url" -> "https://www.clusterlabs.org/"
+)

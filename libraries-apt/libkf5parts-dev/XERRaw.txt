@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5parts-dev"
+"deps" -> { "libkf5kio-dev"; "libkf5parts5"; "libkf5textwidgets-dev"; "libkf5xmlgui-dev" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kparts"
+)

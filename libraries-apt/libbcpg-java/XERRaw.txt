@@ -1,0 +1,7 @@
+(
+"target" -> "libbcpg-java"
+"deps" -> { "libbcprov-java" }
+"mode" -> "apt"
+"version" -> "1.68-5"
+"url" -> "https://www.bouncycastle.org"
+)

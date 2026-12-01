@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-textile2-perl"
+"deps" -> { "libtemplate-perl"; "libtext-textile-perl" }
+"mode" -> "apt"
+"version" -> "1.21-5.1"
+"url" -> "https://metacpan.org/release/Template-Plugin-Textile2"
+)

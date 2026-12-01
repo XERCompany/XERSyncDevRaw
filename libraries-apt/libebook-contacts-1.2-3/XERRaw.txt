@@ -1,0 +1,7 @@
+(
+"target" -> "libebook-contacts-1.2-3"
+"deps" -> { "libc6"; "libcamel-1.2-63"; "libedataserver-1.2-26"; "libgcc-s1"; "libglib2.0-0"; "libphonenumber8"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.44.4-0ubuntu1.2"
+"url" -> "https://wiki.gnome.org/Apps/Evolution"
+)

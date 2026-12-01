@@ -1,0 +1,7 @@
+(
+"target" -> "librdkit1"
+"deps" -> { "libboost-iostreams1.74.0"; "libboost-python1.74.0"; "libboost-serialization1.74.0"; "libc6"; "libcairo2"; "libcoordgen3"; "libfreetype6"; "libgcc-s1"; "libmaeparser1"; "libpython3.10"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "202109.2-1build1"
+"url" -> "http://www.rdkit.org"
+)

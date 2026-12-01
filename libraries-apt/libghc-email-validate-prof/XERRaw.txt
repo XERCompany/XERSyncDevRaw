@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-email-validate-prof"
+"deps" -> { "libghc-email-validate-dev" }
+"mode" -> "apt"
+"version" -> "2.3.2.13-1build2"
+"url" -> "https://github.com/Porges/email-validate-hs"
+)

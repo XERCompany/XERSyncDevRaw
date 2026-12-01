@@ -1,0 +1,7 @@
+(
+"target" -> "libnetcdf19"
+"deps" -> { "libc6"; "libcurl4"; "libhdf5-103-1"; "libhdf5-hl-100" }
+"mode" -> "apt"
+"version" -> "1:4.8.1-1"
+"url" -> "http://www.unidata.ucar.edu/software/netcdf/"
+)

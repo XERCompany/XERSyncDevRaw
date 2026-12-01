@@ -1,0 +1,7 @@
+(
+"target" -> "libjetty9-extra-java"
+"deps" -> { "libasm-java"; "libjetty9-java"; "libjnr-unixsocket-java"; "libmail-java"; "libspring-beans-java"; "libtaglibs-standard-impl-java"; "libtaglibs-standard-spec-java"; "libtomcat9-java" }
+"mode" -> "apt"
+"version" -> "9.4.45-1"
+"url" -> "http://www.eclipse.org/jetty/"
+)

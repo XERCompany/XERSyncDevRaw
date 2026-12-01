@@ -1,0 +1,7 @@
+(
+"target" -> "libio-tee-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.66-1"
+"url" -> "https://metacpan.org/release/IO-Tee"
+)

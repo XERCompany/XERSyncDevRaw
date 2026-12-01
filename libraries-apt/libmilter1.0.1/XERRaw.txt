@@ -1,0 +1,7 @@
+(
+"target" -> "libmilter1.0.1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "8.15.2-22ubuntu3"
+"url" -> "http://www.sendmail.org"
+)

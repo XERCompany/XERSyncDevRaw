@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-size-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.211-1build1"
+"url" -> "https://metacpan.org/release/Term-Size"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxstream-java"
+"deps" -> { "libxpp3-java" }
+"mode" -> "apt"
+"version" -> "1.4.18-2"
+"url" -> "https://x-stream.github.io"
+)

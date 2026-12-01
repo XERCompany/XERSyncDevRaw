@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-idn-encode-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.500-2build1"
+"url" -> "https://metacpan.org/release/Net-IDN-Encode"
+)

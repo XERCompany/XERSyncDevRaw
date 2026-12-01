@@ -1,0 +1,7 @@
+(
+"target" -> "libprimecount-dev"
+"deps" -> { "libprimecount7"; "libprimecount-dev-common"; "libprimesieve-dev" }
+"mode" -> "apt"
+"version" -> "7.2+ds-6"
+"url" -> "https://github.com/kimwalisch/primecount"
+)

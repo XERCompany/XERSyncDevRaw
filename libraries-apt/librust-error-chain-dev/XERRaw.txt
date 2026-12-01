@@ -1,0 +1,6 @@
+(
+"target" -> "librust-error-chain-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.12.4-1"
+)

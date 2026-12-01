@@ -1,0 +1,7 @@
+(
+"target" -> "libxcb-xtest0"
+"deps" -> { "libc6"; "libxcb1" }
+"mode" -> "apt"
+"version" -> "1.14-3ubuntu3"
+"url" -> "https://xcb.freedesktop.org"
+)

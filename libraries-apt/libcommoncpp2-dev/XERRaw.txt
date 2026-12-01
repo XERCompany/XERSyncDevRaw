@@ -1,0 +1,7 @@
+(
+"target" -> "libcommoncpp2-dev"
+"deps" -> { "libccgnu2-1.8-0v5" }
+"mode" -> "apt"
+"version" -> "1.8.1-10"
+"url" -> "https://www.gnu.org/software/commoncpp/"
+)

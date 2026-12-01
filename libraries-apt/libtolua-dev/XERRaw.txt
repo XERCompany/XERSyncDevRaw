@@ -1,0 +1,7 @@
+(
+"target" -> "libtolua-dev"
+"deps" -> { "libc6"; "liblua5.2-0"; "liblua5.2-dev" }
+"mode" -> "apt"
+"version" -> "5.2.0-1build1"
+"url" -> "http://www.tecgraf.puc-rio.br/~celes/tolua/"
+)

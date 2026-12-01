@@ -1,0 +1,7 @@
+(
+"target" -> "libpocojwt80"
+"deps" -> { "libc6"; "libgcc-s1"; "libpococrypto80"; "libpocofoundation80"; "libpocojson80"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.11.0-3"
+"url" -> "https://pocoproject.org/"
+)

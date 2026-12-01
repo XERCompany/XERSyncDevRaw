@@ -1,0 +1,7 @@
+(
+"target" -> "libxine2-bin"
+"deps" -> { "libc6"; "libfreetype6" }
+"mode" -> "apt"
+"version" -> "1.2.11-2"
+"url" -> "https://xine-project.org/"
+)

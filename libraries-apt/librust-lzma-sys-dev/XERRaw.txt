@@ -1,0 +1,7 @@
+(
+"target" -> "librust-lzma-sys-dev"
+"deps" -> { "liblzma-dev" }
+"mode" -> "apt"
+"version" -> "0.1.15-1"
+"url" -> "https://github.com/alexcrichton/xz2-rs"
+)

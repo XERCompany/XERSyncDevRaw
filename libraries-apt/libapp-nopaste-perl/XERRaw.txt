@@ -1,0 +1,7 @@
+(
+"target" -> "libapp-nopaste-perl"
+"deps" -> { "libbrowser-open-perl"; "libclass-load-perl"; "libgetopt-long-descriptive-perl"; "libjson-maybexs-perl"; "libmodule-pluggable-perl"; "libmodule-runtime-perl"; "libnamespace-clean-perl"; "liburi-perl"; "libwww-mechanize-perl" }
+"mode" -> "apt"
+"version" -> "1.013-1"
+"url" -> "https://metacpan.org/release/App-Nopaste"
+)

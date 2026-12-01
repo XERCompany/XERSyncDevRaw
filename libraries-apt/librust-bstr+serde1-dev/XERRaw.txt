@@ -1,0 +1,7 @@
+(
+"target" -> "librust-bstr+serde1-dev"
+"deps" -> { "librust-bstr-dev"; "librust-bstr+std-dev" }
+"mode" -> "apt"
+"version" -> "0.2.17-1"
+"url" -> "https://github.com/BurntSushi/bstr"
+)

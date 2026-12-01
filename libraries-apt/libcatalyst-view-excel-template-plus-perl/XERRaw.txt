@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-view-excel-template-plus-perl"
+"deps" -> { "libcatalyst-perl"; "libexcel-template-plus-perl"; "libmro-compat-perl" }
+"mode" -> "apt"
+"version" -> "0.3-2.2"
+"url" -> "http://search.cpan.org/dist/Catalyst-View-Excel-Template-Plus/"
+)

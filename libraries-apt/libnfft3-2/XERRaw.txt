@@ -1,0 +1,7 @@
+(
+"target" -> "libnfft3-2"
+"deps" -> { "libnfft3-double2"; "libnfft3-long2"; "libnfft3-single2" }
+"mode" -> "apt"
+"version" -> "3.3.2-2"
+"url" -> "http://www-user.tu-chemnitz.de/~potts/nfft"
+)

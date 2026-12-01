@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-markdown-it"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "8.4.2-5"
+"url" -> "https://github.com/markdown-it/markdown-it"
+)

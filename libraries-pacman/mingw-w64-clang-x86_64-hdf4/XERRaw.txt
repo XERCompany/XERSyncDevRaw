@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-hdf4"
+"deps" -> { "mingw-w64-clang-x86_64-fc-libs"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "4.4.0-1"
+"url" -> "https://github.com/HDFGroup/hdf4"
+)

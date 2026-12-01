@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-sdl-image-prof"
+"deps" -> { "libghc-sdl-image-dev" }
+"mode" -> "apt"
+"version" -> "0.6.2.0-2build2"
+"url" -> "https://hackage.haskell.org/package/SDL-image"
+)

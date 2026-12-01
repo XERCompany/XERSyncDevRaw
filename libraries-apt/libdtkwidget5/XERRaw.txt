@@ -1,0 +1,7 @@
+(
+"target" -> "libdtkwidget5"
+"deps" -> { "libdtkcommon"; "libc6"; "libdtkcore5"; "libdtkgui5"; "libgcc-s1"; "libgsettings-qt1"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libqt5network5"; "libqt5printsupport5"; "libqt5widgets5"; "libqt5x11extras5"; "libstartup-notification0"; "libstdc++6"; "libx11-6"; "libxcb-util1"; "libxcb1"; "libxext6"; "libxi6" }
+"mode" -> "apt"
+"version" -> "5.5.37-1build1"
+"url" -> "https://github.com/linuxdeepin/dtkwidget"
+)

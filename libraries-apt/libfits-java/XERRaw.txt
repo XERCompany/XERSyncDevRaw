@@ -1,0 +1,7 @@
+(
+"target" -> "libfits-java"
+"deps" -> { "libcommons-compress-java" }
+"mode" -> "apt"
+"version" -> "1.15.2-2"
+"url" -> "https://nom-tam-fits.github.io/nom-tam-fits/"
+)

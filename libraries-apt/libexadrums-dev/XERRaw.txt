@@ -1,0 +1,7 @@
+(
+"target" -> "libexadrums-dev"
+"deps" -> { "libexadrums1"; "libtinyxml2-dev" }
+"mode" -> "apt"
+"version" -> "0.6.0-1build1"
+"url" -> "https://exadrums.com"
+)

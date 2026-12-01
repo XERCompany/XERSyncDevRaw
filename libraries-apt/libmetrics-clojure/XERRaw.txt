@@ -1,0 +1,7 @@
+(
+"target" -> "libmetrics-clojure"
+"deps" -> { "libcheshire-clojure"; "libclojure-java"; "libdropwizard-metrics-java" }
+"mode" -> "apt"
+"version" -> "2.9.0-2.1"
+"url" -> "https://github.com/sjl/metrics-clojure"
+)

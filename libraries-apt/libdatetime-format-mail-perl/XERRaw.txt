@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-format-mail-perl"
+"deps" -> { "libdatetime-perl"; "libparams-validate-perl" }
+"mode" -> "apt"
+"version" -> "0.4030-1.1"
+"url" -> "https://metacpan.org/release/DateTime-Format-Mail"
+)

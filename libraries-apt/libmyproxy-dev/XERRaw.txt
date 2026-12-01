@@ -1,0 +1,7 @@
+(
+"target" -> "libmyproxy-dev"
+"deps" -> { "libmyproxy6"; "libglobus-common-dev"; "libglobus-gssapi-gsi-dev"; "libglobus-gss-assist-dev"; "libglobus-gsi-sysconfig-dev"; "libglobus-gsi-cert-utils-dev"; "libglobus-gsi-proxy-core-dev"; "libglobus-gsi-credential-dev"; "libglobus-gsi-callback-dev" }
+"mode" -> "apt"
+"version" -> "6.2.9-2"
+"url" -> "http://grid.ncsa.illinois.edu/myproxy/"
+)

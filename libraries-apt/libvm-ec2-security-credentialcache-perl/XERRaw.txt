@@ -1,0 +1,7 @@
+(
+"target" -> "libvm-ec2-security-credentialcache-perl"
+"deps" -> { "libdatetime-format-iso8601-perl"; "libvm-ec2-perl" }
+"mode" -> "apt"
+"version" -> "0.23-1.1"
+"url" -> "https://metacpan.org/release/VM-EC2-Security-CredentialCache"
+)

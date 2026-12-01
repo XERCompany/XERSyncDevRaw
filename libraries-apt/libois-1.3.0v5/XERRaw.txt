@@ -1,0 +1,7 @@
+(
+"target" -> "libois-1.3.0v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "1.3.0+dfsg0-6build1"
+"url" -> "http://sourceforge.net/projects/wgois"
+)

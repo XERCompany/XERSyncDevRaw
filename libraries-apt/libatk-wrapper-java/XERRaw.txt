@@ -1,0 +1,7 @@
+(
+"target" -> "libatk-wrapper-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.38.0-5build1"
+"url" -> "https://ftp.gnome.org/pub/GNOME/sources/java-atk-wrapper/"
+)

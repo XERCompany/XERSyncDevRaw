@@ -1,0 +1,7 @@
+(
+"target" -> "libsnmp-session-perl"
+"deps" -> { "libnet-snmp-perl" }
+"mode" -> "apt"
+"version" -> "1.14~git20201002.0dedded-1"
+"url" -> "https://github.com/sleinen/snmp-session"
+)

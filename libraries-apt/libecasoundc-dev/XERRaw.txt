@@ -1,0 +1,7 @@
+(
+"target" -> "libecasoundc-dev"
+"deps" -> { "libecasoundc1v5" }
+"mode" -> "apt"
+"version" -> "2.9.3-4"
+"url" -> "https://www.eca.cx/ecasound/"
+)

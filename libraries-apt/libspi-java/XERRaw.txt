@@ -1,0 +1,7 @@
+(
+"target" -> "libspi-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.4-3"
+"url" -> "https://github.com/rspilker/spi"
+)

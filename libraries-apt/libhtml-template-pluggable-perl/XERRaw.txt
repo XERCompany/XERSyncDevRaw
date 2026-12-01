@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-template-pluggable-perl"
+"deps" -> { "libclass-trigger-perl"; "libhtml-template-perl"; "libregexp-common-perl" }
+"mode" -> "apt"
+"version" -> "0.17+~cs0.6-1"
+"url" -> "https://metacpan.org/release/HTML-Template-Pluggable"
+)

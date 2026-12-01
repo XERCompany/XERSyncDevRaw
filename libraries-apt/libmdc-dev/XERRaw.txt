@@ -1,0 +1,7 @@
+(
+"target" -> "libmdc-dev"
+"deps" -> { "libmdc3" }
+"mode" -> "apt"
+"version" -> "0.21.2+dfsg-1"
+"url" -> "http://xmedcon.sourceforge.net/"
+)

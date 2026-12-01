@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-htgroup-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.23-2.1"
+"url" -> "https://metacpan.org/release/Apache-Htgroup"
+)

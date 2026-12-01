@@ -1,0 +1,7 @@
+(
+"target" -> "libydpdict2-dev"
+"deps" -> { "libydpdict2" }
+"mode" -> "apt"
+"version" -> "1.0.4-3"
+"url" -> "http://toxygen.net/ydpdict/"
+)

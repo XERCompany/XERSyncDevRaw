@@ -1,0 +1,7 @@
+(
+"target" -> "libdvbv5-dev"
+"deps" -> { "libdvbv5-0" }
+"mode" -> "apt"
+"version" -> "1.22.1-2build1"
+"url" -> "https://linuxtv.org/downloads/v4l-utils/"
+)

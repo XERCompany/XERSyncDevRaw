@@ -1,0 +1,7 @@
+(
+"target" -> "libgtk3-webkit2-perl"
+"deps" -> { "libglib-object-introspection-perl"; "libgtk3-perl" }
+"mode" -> "apt"
+"version" -> "0.06-4"
+"url" -> "https://metacpan.org/release/Gtk3-WebKit"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libaudio-flac-header-perl"
+"deps" -> { "libc6"; "libflac8" }
+"mode" -> "apt"
+"version" -> "2.4-3build4"
+"url" -> "https://metacpan.org/release/Audio-FLAC-Header"
+)

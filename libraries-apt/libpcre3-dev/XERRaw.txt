@@ -1,0 +1,6 @@
+(
+"target" -> "libpcre3-dev"
+"deps" -> { "libc6-dev"; "libpcre3"; "libpcre16-3"; "libpcre32-3"; "libpcrecpp0v5" }
+"mode" -> "apt"
+"version" -> "2:8.39-13ubuntu0.22.04.1"
+)

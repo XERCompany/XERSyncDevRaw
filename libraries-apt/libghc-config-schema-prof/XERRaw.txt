@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-config-schema-prof"
+"deps" -> { "libghc-config-schema-dev" }
+"mode" -> "apt"
+"version" -> "1.2.0.0-1build2"
+"url" -> "https://github.com/glguy/config-schema"
+)

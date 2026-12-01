@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-rpc-fast-perl"
+"deps" -> { "libxml-hash-lx-perl"; "libxml-libxml-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.8-1"
+"url" -> "https://metacpan.org/release/XML-RPC-Fast"
+)

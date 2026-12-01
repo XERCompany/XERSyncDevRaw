@@ -1,0 +1,7 @@
+(
+"target" -> "libgeronimo-jms-1.1-spec-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1.1-1ubuntu2"
+"url" -> "https://geronimo.apache.org"
+)

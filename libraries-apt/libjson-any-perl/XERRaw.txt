@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-any-perl"
+"deps" -> { "libcpanel-json-xs-perl" }
+"mode" -> "apt"
+"version" -> "1.39-2"
+"url" -> "https://metacpan.org/release/JSON-Any"
+)

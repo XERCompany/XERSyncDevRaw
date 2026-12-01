@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-gl2ps"
+"deps" -> { "mingw-w64-x86_64-libpng"; "mingw-w64-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.4.3-1"
+"url" -> "https://geuz.org/gl2ps/"
+)

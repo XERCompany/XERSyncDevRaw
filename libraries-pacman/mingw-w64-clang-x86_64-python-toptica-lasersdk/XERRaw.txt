@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-toptica-lasersdk"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-ifaddr"; "mingw-w64-clang-x86_64-python-pyserial" }
+"mode" -> "pacman"
+"version" -> "3.4.0-1"
+"url" -> "https://toptica.github.io/python-lasersdk"
+)

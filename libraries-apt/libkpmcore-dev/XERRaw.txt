@@ -1,0 +1,7 @@
+(
+"target" -> "libkpmcore-dev"
+"deps" -> { "libkpmcore11" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://invent.kde.org/system/kpmcore"
+)

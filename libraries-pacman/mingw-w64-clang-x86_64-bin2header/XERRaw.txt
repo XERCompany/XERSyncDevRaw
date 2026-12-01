@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-bin2header"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.3.1-3"
+"url" -> "https://github.com/AntumDeluge/bin2header"
+)

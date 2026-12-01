@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libsodium"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.0.22-3"
+"url" -> "https://github.com/jedisct1/libsodium"
+)

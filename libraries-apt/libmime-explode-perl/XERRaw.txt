@@ -1,0 +1,7 @@
+(
+"target" -> "libmime-explode-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.39-3build8"
+"url" -> "https://metacpan.org/release/MIME-Explode"
+)

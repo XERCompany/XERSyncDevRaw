@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-template-expr-perl"
+"deps" -> { "libhtml-template-perl"; "libparse-recdescent-perl" }
+"mode" -> "apt"
+"version" -> "0.07-3.1"
+"url" -> "https://metacpan.org/release/HTML-Template-Expr"
+)

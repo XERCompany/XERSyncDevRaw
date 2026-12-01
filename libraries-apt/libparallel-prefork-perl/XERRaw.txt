@@ -1,0 +1,7 @@
+(
+"target" -> "libparallel-prefork-perl"
+"deps" -> { "libclass-accessor-lite-perl"; "liblist-moreutils-perl"; "libproc-wait3-perl"; "libscope-guard-perl"; "libsignal-mask-perl" }
+"mode" -> "apt"
+"version" -> "0.17-1.1"
+"url" -> "https://metacpan.org/release/Parallel-Prefork"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-th-data-compat-prof"
+"deps" -> { "libghc-th-data-compat-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.0-1build2"
+"url" -> "https://hackage.haskell.org/package/th-data-compat"
+)

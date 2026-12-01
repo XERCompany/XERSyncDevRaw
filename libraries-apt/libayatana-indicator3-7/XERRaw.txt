@@ -1,0 +1,7 @@
+(
+"target" -> "libayatana-indicator3-7"
+"deps" -> { "libayatana-ido3-0.4-0"; "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0" }
+"mode" -> "apt"
+"version" -> "0.9.1-1"
+"url" -> "https://github.com/AyatanaIndicators/libayatana-indicator"
+)

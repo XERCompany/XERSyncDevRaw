@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-glfw"
+"deps" -> { "mingw-w64-clang-x86_64-glfw"; "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "2.11.0-1"
+"url" -> "https://github.com/FlorianRhiem/pyGLFW"
+)

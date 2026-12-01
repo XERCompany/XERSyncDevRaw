@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-sdl-ttf-dev"
+"deps" -> { "libsdl-ttf2.0-dev"; "libc6"; "libgmp10"; "libsdl-ttf2.0-0"; "libsdl1.2debian" }
+"mode" -> "apt"
+"version" -> "0.6.3.0-2build2"
+"url" -> "https://hackage.haskell.org/package/SDL-ttf"
+)

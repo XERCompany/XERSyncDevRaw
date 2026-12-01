@@ -1,0 +1,7 @@
+(
+"target" -> "libcal3d12v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.11.0-7build1"
+"url" -> "https://gna.org/projects/cal3d/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpal-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5.1+dfsg-8"
+"url" -> "http://www.cebl.auckland.ac.nz/pal-project/"
+)

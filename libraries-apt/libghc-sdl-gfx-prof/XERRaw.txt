@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-sdl-gfx-prof"
+"deps" -> { "libghc-sdl-gfx-dev" }
+"mode" -> "apt"
+"version" -> "0.7.0.0-2build2"
+"url" -> "https://hackage.haskell.org/package/SDL-gfx"
+)

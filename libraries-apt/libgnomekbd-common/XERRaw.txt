@@ -1,0 +1,6 @@
+(
+"target" -> "libgnomekbd-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.26.1-2"
+)

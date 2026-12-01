@@ -1,0 +1,6 @@
+(
+"target" -> "libtext-wikiformat-perl"
+"deps" -> { "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.79-1.2"
+)

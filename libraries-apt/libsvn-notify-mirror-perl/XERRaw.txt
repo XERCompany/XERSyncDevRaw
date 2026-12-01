@@ -1,0 +1,7 @@
+(
+"target" -> "libsvn-notify-mirror-perl"
+"deps" -> { "libsvn-notify-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.04000-2"
+"url" -> "https://metacpan.org/release/SVN-Notify-Mirror"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libboolstuff-0.1-0-dbg"
+"deps" -> { "libboolstuff-0.1-0" }
+"mode" -> "apt"
+"version" -> "0.1.16-2"
+"url" -> "http://sarrazip.com/dev/boolstuff.html"
+)

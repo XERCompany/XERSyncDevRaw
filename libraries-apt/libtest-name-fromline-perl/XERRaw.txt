@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-name-fromline-perl"
+"deps" -> { "libfile-slurp-perl" }
+"mode" -> "apt"
+"version" -> "0.13-1.1"
+"url" -> "https://github.com/cho45/Test-Name-FromLine"
+)

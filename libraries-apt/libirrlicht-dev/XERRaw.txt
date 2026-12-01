@@ -1,0 +1,7 @@
+(
+"target" -> "libirrlicht-dev"
+"deps" -> { "libirrlicht1.8" }
+"mode" -> "apt"
+"version" -> "1.8.5+ds-2"
+"url" -> "http://irrlicht.sf.net"
+)

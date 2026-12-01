@@ -1,0 +1,7 @@
+(
+"target" -> "libmbtserver1"
+"deps" -> { "libc6"; "libgcc-s1"; "libmbt1"; "libstdc++6"; "libticcutils8"; "libtimbl4" }
+"mode" -> "apt"
+"version" -> "0.14-2"
+"url" -> "https://languagemachines.github.io/mbt/"
+)

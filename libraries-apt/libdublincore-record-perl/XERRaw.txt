@@ -1,0 +1,7 @@
+(
+"target" -> "libdublincore-record-perl"
+"deps" -> { "libclass-accessor-perl" }
+"mode" -> "apt"
+"version" -> "0.03-3.1"
+"url" -> "https://metacpan.org/release/DublinCore-Record"
+)

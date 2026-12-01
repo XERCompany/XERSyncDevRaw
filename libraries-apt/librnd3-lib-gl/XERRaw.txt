@@ -1,0 +1,7 @@
+(
+"target" -> "librnd3-lib-gl"
+"deps" -> { "libc6"; "libgl1"; "libglu1-mesa"; "librnd3" }
+"mode" -> "apt"
+"version" -> "3.1.0-3"
+"url" -> "http://repo.hu/projects/librnd"
+)

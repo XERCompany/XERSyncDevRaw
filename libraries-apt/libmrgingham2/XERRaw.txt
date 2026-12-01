@@ -1,0 +1,7 @@
+(
+"target" -> "libmrgingham2"
+"deps" -> { "libc6"; "libgcc-s1"; "libopencv-core4.5d"; "libopencv-features2d4.5d"; "libopencv-imgcodecs4.5d"; "libopencv-imgproc4.5d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.20-5"
+"url" -> "https://github.com/dkogan/mrgingham/"
+)

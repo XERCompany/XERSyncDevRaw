@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-dbi-mysql-perl"
+"deps" -> { "libclass-dbi-perl"; "libdbd-mysql-perl" }
+"mode" -> "apt"
+"version" -> "1.00-4.1"
+"url" -> "https://metacpan.org/release/Class-DBI-mysql"
+)

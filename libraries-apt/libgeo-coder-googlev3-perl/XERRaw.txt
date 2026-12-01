@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-coder-googlev3-perl"
+"deps" -> { "libjson-xs-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.17-1"
+"url" -> "https://metacpan.org/release/Geo-Coder-Googlev3"
+)

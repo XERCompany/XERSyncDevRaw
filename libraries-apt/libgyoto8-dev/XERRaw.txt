@@ -1,0 +1,7 @@
+(
+"target" -> "libgyoto8-dev"
+"deps" -> { "libgyoto8"; "libxerces-c-dev"; "libcfitsio-dev"; "libudunits2-dev"; "libboost-dev"; "libboost-mpi-dev" }
+"mode" -> "apt"
+"version" -> "1.4.4-7build1"
+"url" -> "http://gyoto.obspm.fr"
+)

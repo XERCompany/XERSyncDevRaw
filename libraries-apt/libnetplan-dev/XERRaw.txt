@@ -1,0 +1,7 @@
+(
+"target" -> "libnetplan-dev"
+"deps" -> { "libnetplan0" }
+"mode" -> "apt"
+"version" -> "0.107.1-3ubuntu0.22.04.5"
+"url" -> "https://netplan.io/"
+)

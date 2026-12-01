@@ -1,0 +1,7 @@
+(
+"target" -> "libqd-dev"
+"deps" -> { "libqd0v5" }
+"mode" -> "apt"
+"version" -> "2.3.23+dfsg.1-1"
+"url" -> "https://crd.lbl.gov/~dhbailey/mpdist/"
+)

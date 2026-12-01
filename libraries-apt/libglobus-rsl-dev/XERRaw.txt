@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-rsl-dev"
+"deps" -> { "libglobus-rsl2"; "libglobus-common-dev" }
+"mode" -> "apt"
+"version" -> "11.3-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

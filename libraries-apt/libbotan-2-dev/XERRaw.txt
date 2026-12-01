@@ -1,0 +1,7 @@
+(
+"target" -> "libbotan-2-dev"
+"deps" -> { "libbotan-2-19" }
+"mode" -> "apt"
+"version" -> "2.19.1+dfsg-2ubuntu1"
+"url" -> "https://botan.randombit.net/"
+)

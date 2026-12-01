@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-specio"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-clone"; "mingw-w64-clang-x86_64-perl-clone-choose"; "mingw-w64-clang-x86_64-perl-devel-stacktrace"; "mingw-w64-clang-x86_64-perl-eval-closure"; "mingw-w64-clang-x86_64-perl-mro-compat"; "mingw-w64-clang-x86_64-perl-role-tiny"; "mingw-w64-clang-x86_64-perl-test-fatal" }
+"mode" -> "pacman"
+"version" -> "0.53-2"
+"url" -> "https://metacpan.org/dist/Specio"
+)

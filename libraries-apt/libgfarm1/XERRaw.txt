@@ -1,0 +1,7 @@
+(
+"target" -> "libgfarm1"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "2.7.17+dfsg-1build2"
+"url" -> "https://sourceforge.net/p/gfarm/wiki/Home/"
+)

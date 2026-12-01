@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-dh-perl"
+"deps" -> { "libmath-bigint-gmp-perl" }
+"mode" -> "apt"
+"version" -> "0.07-2"
+"url" -> "http://search.cpan.org/dist/Crypt-DH/"
+)

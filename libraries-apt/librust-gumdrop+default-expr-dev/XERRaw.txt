@@ -1,0 +1,7 @@
+(
+"target" -> "librust-gumdrop+default-expr-dev"
+"deps" -> { "librust-gumdrop-dev" }
+"mode" -> "apt"
+"version" -> "0.7.0-2"
+"url" -> "https://github.com/murarth/gumdrop"
+)

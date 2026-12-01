@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-datetime-format-strptime"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-datetime"; "mingw-w64-clang-x86_64-perl-datetime-locale"; "mingw-w64-clang-x86_64-perl-datetime-timezone"; "mingw-w64-clang-x86_64-perl-params-validationcompiler" }
+"mode" -> "pacman"
+"version" -> "1.80-4"
+"url" -> "https://metacpan.org/dist/DateTime-Format-Strptime"
+)

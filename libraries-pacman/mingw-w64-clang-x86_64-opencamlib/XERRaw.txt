@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-opencamlib"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2023.01.11-9"
+"url" -> "https://github.com/aewallin/opencamlib"
+)

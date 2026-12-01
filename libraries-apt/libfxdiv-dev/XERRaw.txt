@@ -1,0 +1,7 @@
+(
+"target" -> "libfxdiv-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0~git20200417.b408327-3"
+"url" -> "https://github.com/Maratyszcza/FXDiv"
+)

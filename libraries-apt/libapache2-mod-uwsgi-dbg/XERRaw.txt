@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-uwsgi-dbg"
+"deps" -> { "libapache2-mod-uwsgi" }
+"mode" -> "apt"
+"version" -> "2.0.20-4"
+"url" -> "http://projects.unbit.it/uwsgi/"
+)

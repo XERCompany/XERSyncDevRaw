@@ -1,0 +1,7 @@
+(
+"target" -> "libcupt4-2"
+"deps" -> { "libc6"; "libgcc-s1"; "libgcrypt20"; "libstdc++6"; "libcupt-common" }
+"mode" -> "apt"
+"version" -> "2.10.4+nmu1build1"
+"url" -> "https://wiki.debian.org/Cupt"
+)

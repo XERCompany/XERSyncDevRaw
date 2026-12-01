@@ -1,0 +1,7 @@
+(
+"target" -> "libdnnl2"
+"deps" -> { "libc6"; "libgcc-s1"; "libgomp1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.2.4+ds-2"
+"url" -> "https://github.com/oneapi-src/oneDNN"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkpimgapicore5abi1"
+"deps" -> { "libkpimgapi-data"; "libqt5webengine5"; "libc6"; "libkf5wallet-bin"; "libkf5wallet5"; "libqt5core5a"; "libqt5gui5"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/libkgapi"
+)

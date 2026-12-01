@@ -1,0 +1,7 @@
+(
+"target" -> "libgsf-1-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.14.47-1ubuntu0.1"
+"url" -> "http://projects.gnome.org/libgsf/"
+)

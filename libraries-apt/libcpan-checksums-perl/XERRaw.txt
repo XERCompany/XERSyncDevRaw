@@ -1,0 +1,7 @@
+(
+"target" -> "libcpan-checksums-perl"
+"deps" -> { "libcompress-bzip2-perl"; "libdata-compare-perl" }
+"mode" -> "apt"
+"version" -> "2.14-1"
+"url" -> "https://metacpan.org/release/CPAN-Checksums"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bencode-prof"
+"deps" -> { "libghc-bencode-dev" }
+"mode" -> "apt"
+"version" -> "0.6.1.1-1build2"
+"url" -> "http://hackage.haskell.org/package/bencode"
+)

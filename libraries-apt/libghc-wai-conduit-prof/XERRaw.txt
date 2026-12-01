@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-wai-conduit-prof"
+"deps" -> { "libghc-wai-conduit-dev" }
+"mode" -> "apt"
+"version" -> "3.0.0.4-3build3"
+"url" -> "https://github.com/yesodweb/wai"
+)

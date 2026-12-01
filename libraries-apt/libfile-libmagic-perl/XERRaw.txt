@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-libmagic-perl"
+"deps" -> { "libc6"; "libmagic1" }
+"mode" -> "apt"
+"version" -> "1.23-1build2"
+"url" -> "https://metacpan.org/release/File-LibMagic"
+)

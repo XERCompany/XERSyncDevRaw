@@ -1,0 +1,7 @@
+(
+"target" -> "liballegro5-dev"
+"deps" -> { "liballegro5.2"; "libgl1-mesa-dev"; "libglu1-mesa-dev"; "libice-dev"; "libsm-dev"; "libx11-dev"; "libxcursor-dev"; "libxext-dev"; "libxinerama-dev"; "libxpm-dev"; "libxrandr-dev" }
+"mode" -> "apt"
+"version" -> "2:5.2.7.0-1build1"
+"url" -> "http://liballeg.org/"
+)

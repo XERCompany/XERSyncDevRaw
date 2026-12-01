@@ -1,0 +1,7 @@
+(
+"target" -> "libdecoration0-dev"
+"deps" -> { "libdecoration0"; "libx11-dev"; "libxrender-dev" }
+"mode" -> "apt"
+"version" -> "1:0.9.14.1+22.04.20211217-0ubuntu2"
+"url" -> "https://launchpad.net/compiz"
+)

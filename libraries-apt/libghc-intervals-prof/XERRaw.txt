@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-intervals-prof"
+"deps" -> { "libghc-intervals-dev" }
+"mode" -> "apt"
+"version" -> "0.9.1-1build2"
+"url" -> "https://github.com/ekmett/intervals"
+)

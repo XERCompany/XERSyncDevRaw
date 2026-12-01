@@ -1,0 +1,7 @@
+(
+"target" -> "liboxygenstyleconfig5-5"
+"deps" -> { "libc6"; "libkf5configcore5"; "libkf5configgui5"; "libkf5i18n5"; "libkf5widgetsaddons5"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:5.24.4-0ubuntu1"
+"url" -> "https://invent.kde.org/plasma/oxygen"
+)

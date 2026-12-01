@@ -1,0 +1,7 @@
+(
+"target" -> "libweb-query-perl"
+"deps" -> { "libhtml-parser-perl"; "libhtml-selector-xpath-perl"; "libhtml-treebuilder-libxml-perl"; "libhtml-treebuilder-xpath-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.39-1"
+"url" -> "https://metacpan.org/release/Web-Query"
+)

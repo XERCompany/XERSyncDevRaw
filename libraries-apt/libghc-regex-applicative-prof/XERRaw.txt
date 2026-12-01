@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-regex-applicative-prof"
+"deps" -> { "libghc-regex-applicative-dev" }
+"mode" -> "apt"
+"version" -> "0.3.3.1-1build2"
+"url" -> "https://github.com/feuerbach/regex-applicative"
+)

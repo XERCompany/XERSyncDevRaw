@@ -1,0 +1,7 @@
+(
+"target" -> "lib64gphobos-10-dev-powerpc-cross"
+"deps" -> { "lib64gphobos1-powerpc-cross"; "lib64gcc-10-dev-powerpc-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-8ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-qdarkstyle"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-qtpy" }
+"mode" -> "pacman"
+"version" -> "3.2.3-5"
+"url" -> "https://github.com/ColinDuquesnoy/QDarkStyleSheet"
+)

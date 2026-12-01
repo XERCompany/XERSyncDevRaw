@@ -1,0 +1,7 @@
+(
+"target" -> "libdee-qt5-3"
+"deps" -> { "libc6"; "libdee-1.0-4"; "libgcc-s1"; "libglib2.0-0"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.3+14.04.20140317-0ubuntu4"
+"url" -> "https://launchpad.net/dee-qt"
+)

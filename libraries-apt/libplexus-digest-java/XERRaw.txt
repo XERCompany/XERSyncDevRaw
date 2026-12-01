@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-digest-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1-6"
+"url" -> "https://codehaus-plexus.github.io/plexus-digest/"
+)

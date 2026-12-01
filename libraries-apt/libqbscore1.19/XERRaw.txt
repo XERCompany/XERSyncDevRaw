@@ -1,0 +1,7 @@
+(
+"target" -> "libqbscore1.19"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5network5"; "libqt5script5"; "libqt5xml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.19.2-1"
+"url" -> "https://wiki.qt.io/Qbs"
+)

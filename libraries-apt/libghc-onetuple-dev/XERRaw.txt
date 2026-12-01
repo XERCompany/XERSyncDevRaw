@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-onetuple-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.2.1-1build2"
+)

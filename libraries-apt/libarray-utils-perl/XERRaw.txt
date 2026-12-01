@@ -1,0 +1,7 @@
+(
+"target" -> "libarray-utils-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5-2"
+"url" -> "https://metacpan.org/release/Array-Utils"
+)

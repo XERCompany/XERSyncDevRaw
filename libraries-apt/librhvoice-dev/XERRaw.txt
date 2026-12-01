@@ -1,0 +1,7 @@
+(
+"target" -> "librhvoice-dev"
+"deps" -> { "librhvoice5"; "librhvoice-core4"; "librhvoice-audio2" }
+"mode" -> "apt"
+"version" -> "1.2.3+dfsg-3"
+"url" -> "https://github.com/Olga-Yakovleva/RHVoice"
+)

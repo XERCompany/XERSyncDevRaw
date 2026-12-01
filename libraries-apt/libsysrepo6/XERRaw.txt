@@ -1,0 +1,7 @@
+(
+"target" -> "libsysrepo6"
+"deps" -> { "libc6"; "libyang2" }
+"mode" -> "apt"
+"version" -> "2.0.53-6build1"
+"url" -> "https://github.com/sysrepo/sysrepo"
+)

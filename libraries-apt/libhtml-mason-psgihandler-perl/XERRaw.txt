@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-mason-psgihandler-perl"
+"deps" -> { "libcgi-psgi-perl"; "libhtml-mason-perl" }
+"mode" -> "apt"
+"version" -> "0.53-2"
+"url" -> "https://metacpan.org/release/HTML-Mason-PSGIHandler/"
+)

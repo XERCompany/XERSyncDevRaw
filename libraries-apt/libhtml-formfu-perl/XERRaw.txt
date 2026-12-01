@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-formfu-perl"
+"deps" -> { "libcgi-pm-perl"; "libclone-perl"; "libconfig-any-perl"; "libdata-visitor-perl"; "libdatetime-format-builder-perl"; "libdatetime-format-natural-perl"; "libdatetime-format-strptime-perl"; "libdatetime-locale-perl"; "libdatetime-perl"; "libemail-valid-perl"; "libfile-sharedir-perl"; "libhash-flatten-perl"; "libhtml-scrubber-perl"; "libhtml-tokeparser-simple-perl"; "libjson-maybexs-perl"; "liblist-moreutils-perl"; "libmoose-perl"; "libmoosex-aliases-perl"; "libmoosex-attribute-chained-perl"; "libnumber-format-perl"; "libpath-class-perl"; "libreadonly-perl"; "libregexp-common-perl"; "libscalar-list-utils-perl"; "libtask-weaken-perl"; "libwww-perl"; "libyaml-libyaml-perl" }
+"mode" -> "apt"
+"version" -> "2.07000-1"
+"url" -> "https://github.com/FormFu/HTML-FormFu"
+)

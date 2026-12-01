@@ -1,0 +1,7 @@
+(
+"target" -> "libsimgrid-java"
+"deps" -> { "libc6"; "libgcc-s1"; "libsimgrid3.30"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.30+dfsg-1"
+"url" -> "https://simgrid.org/"
+)

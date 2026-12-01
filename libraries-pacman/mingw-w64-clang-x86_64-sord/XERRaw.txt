@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sord"
+"deps" -> { "mingw-w64-clang-x86_64-pcre2"; "mingw-w64-clang-x86_64-serd"; "mingw-w64-clang-x86_64-zix" }
+"mode" -> "pacman"
+"version" -> "0.16.22-1"
+"url" -> "https://drobilla.net/software/sord.html"
+)

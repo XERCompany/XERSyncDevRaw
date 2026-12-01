@@ -1,0 +1,7 @@
+(
+"target" -> "liblensfun1"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libstdc++6"; "liblensfun-data-v1" }
+"mode" -> "apt"
+"version" -> "0.3.2-6"
+"url" -> "https://lensfun.github.io/"
+)

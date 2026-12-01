@@ -1,0 +1,7 @@
+(
+"target" -> "libfuntools-dev"
+"deps" -> { "libfuntools1"; "libwcstools-dev" }
+"mode" -> "apt"
+"version" -> "1.4.8-1"
+"url" -> "https://github.com/ericmandel/funtools"
+)

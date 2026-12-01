@@ -1,0 +1,7 @@
+(
+"target" -> "libduration-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.0-1build1"
+"url" -> "https://github.com/hannesm/duration"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libisrt-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.8.20100629-3"
+"url" -> "https://tracker.debian.org/pkg/libisrt-java"
+)

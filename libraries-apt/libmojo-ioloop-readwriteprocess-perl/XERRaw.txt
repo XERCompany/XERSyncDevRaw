@@ -1,0 +1,7 @@
+(
+"target" -> "libmojo-ioloop-readwriteprocess-perl"
+"deps" -> { "libmojolicious-perl" }
+"mode" -> "apt"
+"version" -> "0.28-1"
+"url" -> "https://metacpan.org/release/Mojo-IOLoop-ReadWriteProcess"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnemo-extension1"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0" }
+"mode" -> "apt"
+"version" -> "5.2.4-1"
+"url" -> "http://cinnamon.linuxmint.com/"
+)

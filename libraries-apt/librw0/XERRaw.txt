@@ -1,0 +1,7 @@
+(
+"target" -> "librw0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.9+ds1-1"
+"url" -> "https://sourceforge.net/projects/rankwidth"
+)

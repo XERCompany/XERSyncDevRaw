@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-rpc-common-perl"
+"deps" -> { "libclass-load-perl"; "libhttp-message-perl"; "libjson-perl"; "libmoose-perl"; "libmoosex-types-perl"; "libmro-compat-perl"; "libnamespace-clean-perl"; "libtry-tiny-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.11-2"
+"url" -> "https://metacpan.org/release/JSON-RPC-Common"
+)

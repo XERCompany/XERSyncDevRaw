@@ -1,0 +1,7 @@
+(
+"target" -> "libslvs1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.0.rc2+repack1-3"
+"url" -> "https://solvespace.com"
+)

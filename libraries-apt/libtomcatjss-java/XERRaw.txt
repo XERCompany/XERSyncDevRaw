@@ -1,0 +1,7 @@
+(
+"target" -> "libtomcatjss-java"
+"deps" -> { "libtomcat9-java"; "libjss-java"; "libcommons-lang3-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "8.0.0-2"
+"url" -> "http://pki.fedoraproject.org"
+)

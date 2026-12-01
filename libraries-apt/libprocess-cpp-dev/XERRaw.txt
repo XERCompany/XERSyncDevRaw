@@ -1,0 +1,7 @@
+(
+"target" -> "libprocess-cpp-dev"
+"deps" -> { "libprocess-cpp3"; "libproperties-cpp-dev" }
+"mode" -> "apt"
+"version" -> "3.0.1-9"
+"url" -> "https://gitlab.com/ubports/core/lib-cpp/process-cpp"
+)

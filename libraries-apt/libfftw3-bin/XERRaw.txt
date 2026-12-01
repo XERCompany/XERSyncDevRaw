@@ -1,0 +1,7 @@
+(
+"target" -> "libfftw3-bin"
+"deps" -> { "libc6"; "libfftw3-double3"; "libfftw3-long3"; "libfftw3-quad3"; "libfftw3-single3" }
+"mode" -> "apt"
+"version" -> "3.3.8-2ubuntu8"
+"url" -> "http://fftw.org"
+)

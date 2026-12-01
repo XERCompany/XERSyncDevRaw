@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-reply-perl"
+"deps" -> { "libemail-abstract-perl"; "libemail-address-xs-perl"; "libemail-mime-perl" }
+"mode" -> "apt"
+"version" -> "1.204-2"
+"url" -> "https://metacpan.org/release/Email-Reply"
+)

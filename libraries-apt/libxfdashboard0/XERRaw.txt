@@ -1,0 +1,7 @@
+(
+"target" -> "libxfdashboard0"
+"deps" -> { "libc6"; "libcairo2"; "libclutter-1.0-0"; "libcogl-path20"; "libcogl20"; "libgarcon-1-0"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0"; "libwnck-3-0"; "libx11-6"; "libxcomposite1"; "libxdamage1"; "libxfce4ui-2-0"; "libxfce4util7"; "libxfconf-0-3"; "libxinerama1" }
+"mode" -> "apt"
+"version" -> "0.8.1-0ubuntu1"
+"url" -> "https://docs.xfce.org/apps/xfdashboard/start"
+)

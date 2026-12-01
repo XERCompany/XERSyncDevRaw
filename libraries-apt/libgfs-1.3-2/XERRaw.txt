@@ -1,0 +1,7 @@
+(
+"target" -> "libgfs-1.3-2"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgts-0.7-5"; "libopenmpi3" }
+"mode" -> "apt"
+"version" -> "20131206+dfsg-19"
+"url" -> "http://gfs.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-distance-xs-perl"
+"deps" -> { "libc6"; "libgeo-distance-perl" }
+"mode" -> "apt"
+"version" -> "0.13-2build7"
+"url" -> "http://search.cpan.org/dist/Geo-Distance-XS/"
+)

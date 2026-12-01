@@ -1,0 +1,7 @@
+(
+"target" -> "libwoodstox-java"
+"deps" -> { "libknopflerfish-osgi-framework-java"; "libmsv-java"; "librelaxng-datatype-java"; "libstax2-api-java" }
+"mode" -> "apt"
+"version" -> "1:6.2.1-1"
+"url" -> "https://github.com/FasterXML/woodstox"
+)

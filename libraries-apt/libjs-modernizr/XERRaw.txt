@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-modernizr"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.6.2+ds1-4"
+"url" -> "https://modernizr.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsemver-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.3.0-2"
+"url" -> "https://github.com/grimradical/clj-semver"
+)

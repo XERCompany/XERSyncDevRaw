@@ -1,0 +1,7 @@
+(
+"target" -> "libantic-dev"
+"deps" -> { "libflint-dev"; "libantic0" }
+"mode" -> "apt"
+"version" -> "0.2.4+ds-2"
+"url" -> "https://github.com/wbhart/antic/"
+)

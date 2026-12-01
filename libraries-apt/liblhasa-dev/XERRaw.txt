@@ -1,0 +1,7 @@
+(
+"target" -> "liblhasa-dev"
+"deps" -> { "liblhasa0" }
+"mode" -> "apt"
+"version" -> "0.3.1-4"
+"url" -> "https://fragglet.github.io/lhasa/"
+)

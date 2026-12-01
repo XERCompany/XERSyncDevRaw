@@ -1,0 +1,7 @@
+(
+"target" -> "libmorfologik-stemming-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.9.0+dfsg-1"
+"url" -> "https://github.com/morfologik/"
+)

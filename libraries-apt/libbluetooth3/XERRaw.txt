@@ -1,0 +1,7 @@
+(
+"target" -> "libbluetooth3"
+"deps" -> { "libc6"; "libudev1" }
+"mode" -> "apt"
+"version" -> "5.64-0ubuntu1.6"
+"url" -> "http://www.bluez.org"
+)

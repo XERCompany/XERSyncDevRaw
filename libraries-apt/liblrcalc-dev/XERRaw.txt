@@ -1,0 +1,7 @@
+(
+"target" -> "liblrcalc-dev"
+"deps" -> { "liblrcalc1" }
+"mode" -> "apt"
+"version" -> "1.2-2"
+"url" -> "http://www.math.rutgers.edu/~asbuch/lrcalc/"
+)

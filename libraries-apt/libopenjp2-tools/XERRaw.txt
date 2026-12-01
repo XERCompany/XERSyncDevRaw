@@ -1,0 +1,7 @@
+(
+"target" -> "libopenjp2-tools"
+"deps" -> { "libc6"; "liblcms2-2"; "libopenjp2-7"; "libpng16-16"; "libtiff5" }
+"mode" -> "apt"
+"version" -> "2.4.0-6"
+"url" -> "https://www.openjpeg.org"
+)

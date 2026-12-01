@@ -1,0 +1,7 @@
+(
+"target" -> "libpci3"
+"deps" -> { "libc6"; "libudev1" }
+"mode" -> "apt"
+"version" -> "1:3.7.0-6"
+"url" -> "https://mj.ucw.cz/sw/pciutils/"
+)

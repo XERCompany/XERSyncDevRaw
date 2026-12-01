@@ -1,0 +1,7 @@
+(
+"target" -> "libganv-1-1v5"
+"deps" -> { "libc6"; "libcairo2"; "libcgraph6"; "libgcc-s1"; "libglib2.0-0"; "libgtk2.0-0"; "libgvc6"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libsigc++-2.0-0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.8.0-1"
+"url" -> "https://drobilla.net/software/ganv"
+)

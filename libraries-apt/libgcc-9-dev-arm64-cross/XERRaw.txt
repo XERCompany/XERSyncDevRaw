@@ -1,0 +1,7 @@
+(
+"target" -> "libgcc-9-dev-arm64-cross"
+"deps" -> { "libgcc-s1-arm64-cross"; "libgomp1-arm64-cross"; "libitm1-arm64-cross"; "libatomic1-arm64-cross"; "libasan5-arm64-cross"; "liblsan0-arm64-cross"; "libtsan0-arm64-cross"; "libubsan1-arm64-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

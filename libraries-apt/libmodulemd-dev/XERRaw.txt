@@ -1,0 +1,7 @@
+(
+"target" -> "libmodulemd-dev"
+"deps" -> { "libglib2.0-dev"; "libmodulemd2"; "librpm-dev"; "libyaml-dev" }
+"mode" -> "apt"
+"version" -> "2.13.0-1"
+"url" -> "https://github.com/fedora-modularity/libmodulemd"
+)

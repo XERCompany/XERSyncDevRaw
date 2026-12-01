@@ -1,0 +1,7 @@
+(
+"target" -> "libopencl-clang-dev"
+"deps" -> { "libopencl-clang13" }
+"mode" -> "apt"
+"version" -> "13.0.0-3"
+"url" -> "https://github.com/intel/opencl-clang"
+)

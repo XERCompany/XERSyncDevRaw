@@ -1,0 +1,7 @@
+(
+"target" -> "libthread-pool-simple-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.25-2.1"
+"url" -> "https://metacpan.org/release/Thread-Pool-Simple"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdtdinst-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20181222+dfsg2-6"
+"url" -> "https://github.com/relaxng/jing-trang"
+)

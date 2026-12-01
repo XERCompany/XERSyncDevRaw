@@ -1,0 +1,7 @@
+(
+"target" -> "libtkrzw-dev"
+"deps" -> { "libtkrzw1" }
+"mode" -> "apt"
+"version" -> "1.0.23-1"
+"url" -> "https://dbmx.net/tkrzw/"
+)

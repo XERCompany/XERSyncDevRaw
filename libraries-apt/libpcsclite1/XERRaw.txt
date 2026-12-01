@@ -1,0 +1,7 @@
+(
+"target" -> "libpcsclite1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.9.5-3ubuntu1"
+"url" -> "https://pcsclite.apdu.fr/"
+)

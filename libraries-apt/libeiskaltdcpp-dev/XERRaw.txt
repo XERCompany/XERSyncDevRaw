@@ -1,0 +1,7 @@
+(
+"target" -> "libeiskaltdcpp-dev"
+"deps" -> { "libeiskaltdcpp2.4" }
+"mode" -> "apt"
+"version" -> "2.4.2-1build2"
+"url" -> "https://github.com/eiskaltdcpp/eiskaltdcpp"
+)

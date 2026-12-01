@@ -1,0 +1,7 @@
+(
+"target" -> "libsqlite3-ocaml"
+"deps" -> { "libc6"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "5.0.2-1build2"
+"url" -> "http://mmottl.github.io/sqlite3-ocaml"
+)

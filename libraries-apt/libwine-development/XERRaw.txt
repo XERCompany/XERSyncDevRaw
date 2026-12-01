@@ -1,0 +1,7 @@
+(
+"target" -> "libwine-development"
+"deps" -> { "libc6"; "libfontconfig1"; "libfreetype6"; "libasound2"; "libfaudio0"; "libglib2.0-0"; "libgphoto2-6"; "libgphoto2-port12"; "libgstreamer-plugins-base1.0-0"; "libgstreamer1.0-0"; "liblcms2-2"; "libldap-2.5-0"; "libmpg123-0"; "libopenal1"; "libpcap0.8"; "libpulse0"; "libudev1"; "libunwind8"; "libvkd3d1"; "libx11-6"; "libxext6"; "libxml2"; "libz-mingw-w64" }
+"mode" -> "apt"
+"version" -> "6.0+repack-1ubuntu1"
+"url" -> "https://www.winehq.org"
+)

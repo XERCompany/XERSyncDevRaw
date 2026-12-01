@@ -1,0 +1,7 @@
+(
+"target" -> "libqdbm3++c2"
+"deps" -> { "libxqdbm3c2" }
+"mode" -> "apt"
+"version" -> "1.8.78-11build3"
+"url" -> "https://fallabs.com/qdbm/"
+)

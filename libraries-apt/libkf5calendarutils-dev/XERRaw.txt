@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5calendarutils-dev"
+"deps" -> { "libkf5calendarcore-dev"; "libkf5calendarutils5abi1"; "libkf5coreaddons-dev"; "libkf5kdelibs4support-dev" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/kcalutils"
+)

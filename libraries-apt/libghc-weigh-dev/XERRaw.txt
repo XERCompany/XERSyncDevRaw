@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-weigh-dev"
+"deps" -> { "libc6"; "libgmp10"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "0.0.16-1build4"
+"url" -> "https://github.com/fpco/weigh#readme"
+)

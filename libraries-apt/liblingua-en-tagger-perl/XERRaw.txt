@@ -1,0 +1,7 @@
+(
+"target" -> "liblingua-en-tagger-perl"
+"deps" -> { "libhtml-parser-perl"; "liblingua-stem-perl"; "libmemoize-expirelru-perl" }
+"mode" -> "apt"
+"version" -> "0.31-1"
+"url" -> "https://metacpan.org/release/Lingua-EN-Tagger"
+)

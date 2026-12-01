@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-xml-conduit-prof"
+"deps" -> { "libghc-xml-conduit-dev" }
+"mode" -> "apt"
+"version" -> "1.9.0.0-1build4"
+"url" -> "https://github.com/snoyberg/xml"
+)

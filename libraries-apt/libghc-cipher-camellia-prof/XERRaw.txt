@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cipher-camellia-prof"
+"deps" -> { "libghc-cipher-camellia-dev" }
+"mode" -> "apt"
+"version" -> "0.0.2-10build2"
+"url" -> "http://github.com/vincenthz/hs-crypto-cipher"
+)

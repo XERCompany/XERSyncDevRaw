@@ -1,0 +1,7 @@
+(
+"target" -> "libpocketsphinx3"
+"deps" -> { "libc6"; "libsphinxbase3" }
+"mode" -> "apt"
+"version" -> "0.8.0+real5prealpha+1-14ubuntu1"
+"url" -> "http://cmusphinx.sourceforge.net/"
+)

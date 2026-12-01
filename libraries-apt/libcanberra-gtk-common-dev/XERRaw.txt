@@ -1,0 +1,7 @@
+(
+"target" -> "libcanberra-gtk-common-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.30-10ubuntu1.22.04.1"
+"url" -> "http://0pointer.de/lennart/projects/libcanberra/"
+)

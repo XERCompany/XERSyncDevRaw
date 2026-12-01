@@ -1,0 +1,7 @@
+(
+"target" -> "libboost-thread1.74-dev"
+"deps" -> { "libboost1.74-dev"; "libboost-atomic1.74-dev"; "libboost-chrono1.74-dev"; "libboost-date-time1.74-dev"; "libboost-system1.74-dev"; "libboost-thread1.74.0" }
+"mode" -> "apt"
+"version" -> "1.74.0-14ubuntu3"
+"url" -> "http://www.boost.org/libs/thread/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcaca0"
+"deps" -> { "libc6"; "libncursesw6"; "libslang2"; "libstdc++6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "0.99.beta19-2.2ubuntu4.2"
+"url" -> "http://caca.zoy.org/wiki/libcaca"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libperlmenu-perl"
+"deps" -> { "libcurses-perl" }
+"mode" -> "apt"
+"version" -> "4.0-5.2"
+)

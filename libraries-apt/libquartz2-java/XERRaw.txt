@@ -1,0 +1,7 @@
+(
+"target" -> "libquartz2-java"
+"deps" -> { "libc3p0-java"; "libhikaricp-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.3.2-3"
+"url" -> "https://quartz-scheduler.org"
+)

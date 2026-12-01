@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-types-iso8601-perl"
+"deps" -> { "libaliased-perl"; "libdatetime-format-duration-perl"; "libdatetime-format-iso8601-perl"; "libdatetime-perl"; "libdatetime-timezone-perl"; "libmodule-runtime-perl"; "libmoose-perl"; "libmoosex-types-datetime-perl"; "libmoosex-types-perl"; "libnamespace-autoclean-perl"; "libsafe-isa-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.20-1"
+"url" -> "https://metacpan.org/release/MooseX-Types-ISO8601"
+)

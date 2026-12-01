@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-acid-state-prof"
+"deps" -> { "libghc-acid-state-dev" }
+"mode" -> "apt"
+"version" -> "0.16.0.1-1build3"
+"url" -> "https://github.com/acid-state/acid-state"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libangles-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.9.13-2"
+"url" -> "https://wiki.ros.org/angles"
+)

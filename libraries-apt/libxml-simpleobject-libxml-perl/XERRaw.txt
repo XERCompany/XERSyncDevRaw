@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-simpleobject-libxml-perl"
+"deps" -> { "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.53-3"
+"url" -> "https://metacpan.org/release/XML-SimpleObject"
+)

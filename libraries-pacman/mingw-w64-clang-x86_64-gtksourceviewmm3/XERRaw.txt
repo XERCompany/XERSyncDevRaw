@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gtksourceviewmm3"
+"deps" -> { "mingw-w64-clang-x86_64-atkmm"; "mingw-w64-clang-x86_64-cairomm"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-glibmm"; "mingw-w64-clang-x86_64-gtkmm3"; "mingw-w64-clang-x86_64-gtksourceview3"; "mingw-w64-clang-x86_64-libsigc++"; "mingw-w64-clang-x86_64-pangomm" }
+"mode" -> "pacman"
+"version" -> "3.21.3-4"
+"url" -> "https://www.gnome.org"
+)

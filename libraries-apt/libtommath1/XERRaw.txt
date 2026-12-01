@@ -1,0 +1,7 @@
+(
+"target" -> "libtommath1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.2.0-6ubuntu0.22.04.1"
+"url" -> "http://www.libtom.net/LibTomMath/"
+)

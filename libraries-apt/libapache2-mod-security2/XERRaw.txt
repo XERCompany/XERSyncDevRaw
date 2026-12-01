@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-security2"
+"deps" -> { "libxml2"; "libapr1"; "libaprutil1"; "libc6"; "libcurl3-gnutls"; "liblua5.1-0"; "libpcre3"; "libyajl2" }
+"mode" -> "apt"
+"version" -> "2.9.5-1"
+"url" -> "https://github.com/SpiderLapbs/ModSecurity"
+)

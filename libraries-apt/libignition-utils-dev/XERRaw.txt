@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-utils-dev"
+"deps" -> { "libcli11-dev"; "libignition-cmake-dev" }
+"mode" -> "apt"
+"version" -> "1.2.0+ds-1"
+"url" -> "http://ignitionrobotics.org/libs/utils"
+)

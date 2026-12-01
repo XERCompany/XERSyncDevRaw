@@ -1,0 +1,7 @@
+(
+"target" -> "libstellarsolver1"
+"deps" -> { "libc6"; "libcfitsio9"; "libgcc-s1"; "libgsl27"; "libqt5core5a"; "libqt5network5"; "libqt5widgets5"; "libstdc++6"; "libwcs7" }
+"mode" -> "apt"
+"version" -> "1.9-1"
+"url" -> "https://github.com/rlancaste/stellarsolver"
+)

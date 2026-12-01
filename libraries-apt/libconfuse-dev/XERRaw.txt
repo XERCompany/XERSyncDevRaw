@@ -1,0 +1,7 @@
+(
+"target" -> "libconfuse-dev"
+"deps" -> { "libconfuse2" }
+"mode" -> "apt"
+"version" -> "3.3-2"
+"url" -> "https://github.com/libconfuse/libconfuse"
+)

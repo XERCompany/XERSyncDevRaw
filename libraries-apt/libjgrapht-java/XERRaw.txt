@@ -1,0 +1,7 @@
+(
+"target" -> "libjgrapht-java"
+"deps" -> { "libantlr4-runtime-java"; "libcommons-text-java"; "libfastutil-java"; "libguava-java"; "libjheaps-java"; "libjgraphx-java" }
+"mode" -> "apt"
+"version" -> "1.5.1-3"
+"url" -> "https://jgrapht.org/"
+)

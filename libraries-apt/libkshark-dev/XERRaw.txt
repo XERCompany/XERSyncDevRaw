@@ -1,0 +1,7 @@
+(
+"target" -> "libkshark-dev"
+"deps" -> { "libkshark2" }
+"mode" -> "apt"
+"version" -> "2.0.2-2"
+"url" -> "https://kernelshark.org/"
+)

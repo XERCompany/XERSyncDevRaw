@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-distorm"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.5.2-8"
+"url" -> "https://github.com/gdabah/distorm"
+)

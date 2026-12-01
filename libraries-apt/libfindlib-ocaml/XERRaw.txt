@@ -1,0 +1,7 @@
+(
+"target" -> "libfindlib-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.9.1-1build2"
+"url" -> "http://projects.camlcity.org/projects/findlib.html"
+)

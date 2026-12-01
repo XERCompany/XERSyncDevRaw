@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-asn1-parse-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.9.5-2build2"
+"url" -> "https://github.com/vincenthz/hs-asn1"
+)

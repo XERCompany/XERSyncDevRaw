@@ -1,0 +1,7 @@
+(
+"target" -> "libdx4"
+"deps" -> { "libc6"; "libgl1"; "libglu1-mesa"; "libhdf4-0-alt"; "libmagickcore-6.q16-6"; "libnetcdf19"; "libx11-6"; "libxt6" }
+"mode" -> "apt"
+"version" -> "1:4.4.4-15"
+"url" -> "https://web.archive.org/web/20080812051658/http://www.opendx.org/"
+)

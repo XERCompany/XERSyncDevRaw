@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-any-adapter-tap-perl"
+"deps" -> { "liblog-any-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.3.3-1.1"
+"url" -> "https://github.com/nrdvana/perl-Log-Any-Adapter-TAP"
+)

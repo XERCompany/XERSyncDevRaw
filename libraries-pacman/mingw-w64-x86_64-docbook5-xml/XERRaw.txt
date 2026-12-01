@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-docbook5-xml"
+"deps" -> { "mingw-w64-x86_64-libxml2" }
+"mode" -> "pacman"
+"version" -> "5.1-3"
+"url" -> "https://docbook.org/schemas/5x"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsnapd-glib-dev"
+"deps" -> { "libsnapd-glib1"; "libglib2.0-dev"; "libsoup2.4-dev"; "libjson-glib-dev" }
+"mode" -> "apt"
+"version" -> "1.60-0ubuntu1"
+"url" -> "https://github.com/snapcore/snapd-glib"
+)

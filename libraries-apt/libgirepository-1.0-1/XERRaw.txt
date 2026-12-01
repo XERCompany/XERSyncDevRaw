@@ -1,0 +1,7 @@
+(
+"target" -> "libgirepository-1.0-1"
+"deps" -> { "libglib2.0-0"; "libc6"; "libffi8" }
+"mode" -> "apt"
+"version" -> "1.72.0-1"
+"url" -> "https://wiki.gnome.org/GObjectIntrospection"
+)

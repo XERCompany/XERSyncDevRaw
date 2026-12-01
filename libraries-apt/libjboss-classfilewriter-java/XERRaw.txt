@@ -1,0 +1,7 @@
+(
+"target" -> "libjboss-classfilewriter-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.5-1"
+"url" -> "https://github.com/jbossas/jboss-classfilewriter"
+)

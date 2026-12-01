@@ -1,0 +1,7 @@
+(
+"target" -> "libtrilead-ssh2-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6401+svn158-1.1"
+"url" -> "http://svn.svnkit.com/repos/3rdparty/com.trilead.ssh2/trunk/trilead-ssh2"
+)

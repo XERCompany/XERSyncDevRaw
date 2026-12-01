@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-vector-binary-instances-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.5.1-3build2"
+"url" -> "https://github.com/bos/vector-binary-instances"
+)

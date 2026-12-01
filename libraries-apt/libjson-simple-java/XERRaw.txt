@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-simple-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.0-1"
+"url" -> "https://github.com/cliftonlabs/json-simple"
+)

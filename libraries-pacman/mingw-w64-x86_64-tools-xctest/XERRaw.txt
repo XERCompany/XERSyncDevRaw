@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-tools-xctest"
+"deps" -> { "mingw-w64-x86_64-gnustep-base" }
+"mode" -> "pacman"
+"version" -> "0.1.1-6"
+"url" -> "https://gnustep.github.io/"
+)

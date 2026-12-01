@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-argon2-prof"
+"deps" -> { "libghc-argon2-dev" }
+"mode" -> "apt"
+"version" -> "1.3.0.1-7build3"
+"url" -> "https://github.com/ocharles/argon2.git"
+)

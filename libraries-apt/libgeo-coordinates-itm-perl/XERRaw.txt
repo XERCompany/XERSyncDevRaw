@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-coordinates-itm-perl"
+"deps" -> { "libtest-number-delta-perl" }
+"mode" -> "apt"
+"version" -> "0.02-2.1"
+"url" -> "https://metacpan.org/release/Geo-Coordinates-ITM"
+)

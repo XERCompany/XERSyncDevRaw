@@ -1,0 +1,7 @@
+(
+"target" -> "libopm-simulators-dev"
+"deps" -> { "libopm-grid-dev"; "libopm-models-dev"; "libboost-date-time-dev" }
+"mode" -> "apt"
+"version" -> "2021.10-4ubuntu1"
+"url" -> "http://opm-project.org"
+)

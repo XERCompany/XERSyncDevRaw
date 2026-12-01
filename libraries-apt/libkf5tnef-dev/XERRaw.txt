@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5tnef-dev"
+"deps" -> { "libkf5calendarcore-dev"; "libkf5tnef5" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/ktnef"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjlha-java-doc-ja"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.20050504-10.1"
+"url" -> "http://dangan.g.dgdg.jp/Content/Program/Java/jLHA/LhaLibrary.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcalcium0"
+"deps" -> { "libantic0"; "libc6"; "libflint-2.8.4"; "libflint-arb2"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.4.1-2.1"
+"url" -> "https://fredrikj.net/calcium"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librime-plugin-lua"
+"deps" -> { "libc6"; "libgcc-s1"; "libgoogle-glog0v5"; "liblua5.4-0"; "libopencc1.1"; "librime1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.7.3+dfsg3-2build2"
+"url" -> "https://github.com/hchunhui/librime-lua"
+)

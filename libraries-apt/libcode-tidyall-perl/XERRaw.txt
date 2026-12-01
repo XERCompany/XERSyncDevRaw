@@ -1,0 +1,7 @@
+(
+"target" -> "libcode-tidyall-perl"
+"deps" -> { "libcapture-tiny-perl"; "libconfig-ini-perl"; "libfile-pushd-perl"; "libfile-which-perl"; "libfile-zglob-perl"; "libipc-run3-perl"; "libipc-system-simple-perl"; "liblist-compare-perl"; "liblist-someutils-perl"; "liblog-any-perl"; "libmoo-perl"; "libpath-tiny-perl"; "libscope-guard-perl"; "libspecio-library-path-tiny-perl"; "libspecio-perl"; "libtext-diff-perl"; "libtime-duration-parse-perl"; "libtimedate-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.81~ds-2"
+"url" -> "https://metacpan.org/release/Code-TidyAll"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmongoc-1.0-0"
+"deps" -> { "libbson-1.0-0"; "libc6"; "libicu70"; "libmongocrypt0"; "libsasl2-2"; "libsnappy1v5"; "libssl3"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "1.21.0-1build1"
+"url" -> "https://github.com/mongodb/mongo-c-driver"
+)

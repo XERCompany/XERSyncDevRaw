@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-yi-frontend-pango-dev"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo2"; "libfontconfig1"; "libfreetype6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgmp10"; "libgtk2.0-0"; "libharfbuzz0b"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpangoft2-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.19.1-1"
+"url" -> "https://github.com/yi-editor/yi#readme"
+)

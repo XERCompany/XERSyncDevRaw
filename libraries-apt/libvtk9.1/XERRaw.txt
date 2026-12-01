@@ -1,0 +1,7 @@
+(
+"target" -> "libvtk9.1"
+"deps" -> { "libc6"; "libdouble-conversion3"; "libexpat1"; "libfreetype6"; "libgcc-s1"; "libgl2ps1.4"; "libglew2.2"; "libglx0"; "libhdf5-103-1"; "libjpeg8"; "libjsoncpp25"; "liblz4-1"; "liblzma5"; "libnetcdf19"; "libogg0"; "libopengl0"; "libopenmpi3"; "libpng16-16"; "libproj22"; "libsqlite3-0"; "libstdc++6"; "libtbb12"; "libtcl8.6"; "libtheora0"; "libtiff5"; "libtk8.6"; "libx11-6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "9.1.0+really9.1.0+dfsg2-3build1"
+"url" -> "https://www.vtk.org/"
+)

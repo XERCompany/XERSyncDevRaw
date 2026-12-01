@@ -1,0 +1,7 @@
+(
+"target" -> "libuhd4.1.0"
+"deps" -> { "libboost-chrono1.74.0"; "libboost-filesystem1.74.0"; "libboost-serialization1.74.0"; "libboost-thread1.74.0"; "libc6"; "libgcc-s1"; "libpython3.10"; "librte-eal22"; "librte-ethdev22"; "librte-hash22"; "librte-mbuf22"; "librte-mempool22"; "librte-ring22"; "libstdc++6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "4.1.0.5-3"
+"url" -> "https://www.ettus.com/sdr-software/uhd-usrp-hardware-driver/"
+)

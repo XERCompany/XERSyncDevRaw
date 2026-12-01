@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-scalapack"
+"deps" -> { "mingw-w64-clang-x86_64-fc-libs"; "mingw-w64-clang-x86_64-openblas" }
+"mode" -> "pacman"
+"version" -> "2.2.3-1"
+"url" -> "https://www.netlib.org/scalapack"
+)

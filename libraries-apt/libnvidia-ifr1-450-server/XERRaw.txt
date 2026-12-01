@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-ifr1-450-server"
+"deps" -> { "libnvidia-gl-450-server"; "libx11-6"; "libc6"; "libgl1" }
+"mode" -> "apt"
+"version" -> "450.172.01-0ubuntu3"
+"url" -> "http://www.nvidia.com"
+)

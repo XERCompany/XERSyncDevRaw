@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-qt-creator-devel"
+"deps" -> { "mingw-w64-clang-x86_64-qt-creator" }
+"mode" -> "pacman"
+"version" -> "21.0.0-2"
+"url" -> "https://www.qt.io/product/development-tools"
+)

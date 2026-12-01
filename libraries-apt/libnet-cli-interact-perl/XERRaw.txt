@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-cli-interact-perl"
+"deps" -> { "libclass-load-perl"; "libclass-mix-perl"; "libconfig-any-perl"; "libfile-sharedir-perl"; "libio-pty-perl"; "libipc-run-perl"; "liblog-dispatch-config-perl"; "liblog-dispatch-configurator-any-perl"; "libmoo-perl"; "libmoox-types-mooselike-perl"; "libnet-telnet-perl"; "libpath-class-perl"; "libsub-quote-perl" }
+"mode" -> "apt"
+"version" -> "2.300003-1"
+"url" -> "https://metacpan.org/release/Net-CLI-Interact"
+)

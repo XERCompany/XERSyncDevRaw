@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5network5"
+"deps" -> { "libssl3"; "libc6"; "libgssapi-krb5-2"; "libqt5core5a"; "libqt5dbus5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.15.3+dfsg-2"
+"url" -> "https://www.qt.io/developers/"
+)

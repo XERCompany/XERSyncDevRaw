@@ -1,0 +1,7 @@
+(
+"target" -> "libbread-board-perl"
+"deps" -> { "libmodule-runtime-perl"; "libmoose-perl"; "libmoosex-clone-perl"; "libmoosex-params-validate-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.37-1"
+"url" -> "https://github.com/stevan/BreadBoard"
+)

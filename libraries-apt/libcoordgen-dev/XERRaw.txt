@@ -1,0 +1,7 @@
+(
+"target" -> "libcoordgen-dev"
+"deps" -> { "libcoordgen3" }
+"mode" -> "apt"
+"version" -> "3.0.0-2"
+"url" -> "https://github.com/schrodinger/coordgenlibs"
+)

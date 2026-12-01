@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5people5"
+"deps" -> { "libkf5people-data"; "libc6"; "libkf5coreaddons5"; "libkf5i18n5"; "libkf5peoplebackend5"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libqt5sql5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kpeople"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjodreports-java"
+"deps" -> { "libjaxen-java"; "libcommons-logging-java"; "libfreemarker-java"; "libcommons-io-java"; "libxom-java" }
+"mode" -> "apt"
+"version" -> "2.4.0-3"
+"url" -> "http://www.artofsolving.com/opensource/jodreports"
+)

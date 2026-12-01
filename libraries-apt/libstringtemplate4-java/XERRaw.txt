@@ -1,0 +1,7 @@
+(
+"target" -> "libstringtemplate4-java"
+"deps" -> { "libantlr3-runtime-java" }
+"mode" -> "apt"
+"version" -> "4.0.8-2.1"
+"url" -> "http://www.stringtemplate.org"
+)

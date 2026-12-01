@@ -1,0 +1,7 @@
+(
+"target" -> "libgnatcoll-sqlite19-dev"
+"deps" -> { "libsqlite3-dev"; "libgnatcoll19-dev"; "libgnatcoll-sql3-dev"; "libc6-dev"; "libgnatcoll-sqlite20" }
+"mode" -> "apt"
+"version" -> "21.0.0-6"
+"url" -> "https://github.com/AdaCore/gnatcoll-db"
+)

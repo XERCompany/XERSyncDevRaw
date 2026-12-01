@@ -1,0 +1,7 @@
+(
+"target" -> "libxerces-c-samples"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libxerces-c3.2" }
+"mode" -> "apt"
+"version" -> "3.2.3+debian-3build1"
+"url" -> "https://xerces.apache.org/xerces-c/"
+)

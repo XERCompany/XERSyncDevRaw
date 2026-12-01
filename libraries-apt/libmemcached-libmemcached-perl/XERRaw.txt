@@ -1,0 +1,7 @@
+(
+"target" -> "libmemcached-libmemcached-perl"
+"deps" -> { "libc6"; "libmemcached11" }
+"mode" -> "apt"
+"version" -> "1.001801+dfsg-2build6"
+"url" -> "https://metacpan.org/release/Memcached-libmemcached"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgensio-dev"
+"deps" -> { "libgensio0" }
+"mode" -> "apt"
+"version" -> "2.3.5-1build2"
+"url" -> "https://github.com/cminyard/gensio"
+)

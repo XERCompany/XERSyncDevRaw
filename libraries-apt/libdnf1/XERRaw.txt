@@ -1,0 +1,7 @@
+(
+"target" -> "libdnf1"
+"deps" -> { "libdnf2" }
+"mode" -> "apt"
+"version" -> "0.55.2-6build2"
+"url" -> "https://github.com/rpm-software-management/libdnf"
+)

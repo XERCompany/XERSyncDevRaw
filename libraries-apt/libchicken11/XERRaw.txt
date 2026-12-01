@@ -1,0 +1,7 @@
+(
+"target" -> "libchicken11"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "5.2.0-2"
+"url" -> "http://www.call-cc.org"
+)

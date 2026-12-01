@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gtkmm3"
+"deps" -> { "mingw-w64-clang-x86_64-atkmm"; "mingw-w64-clang-x86_64-cairomm"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-glibmm"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-libsigc++"; "mingw-w64-clang-x86_64-pangomm" }
+"mode" -> "pacman"
+"version" -> "3.24.11-1"
+"url" -> "https://www.gtkmm.org/"
+)

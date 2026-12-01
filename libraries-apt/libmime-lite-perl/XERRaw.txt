@@ -1,0 +1,7 @@
+(
+"target" -> "libmime-lite-perl"
+"deps" -> { "libemail-date-format-perl"; "libmailtools-perl" }
+"mode" -> "apt"
+"version" -> "3.033-1"
+"url" -> "https://metacpan.org/release/MIME-Lite"
+)

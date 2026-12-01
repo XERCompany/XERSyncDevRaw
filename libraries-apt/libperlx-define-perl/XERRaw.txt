@@ -1,0 +1,7 @@
+(
+"target" -> "libperlx-define-perl"
+"deps" -> { "libkeyword-simple-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "0.101-4"
+"url" -> "https://metacpan.org/release/PerlX-Define"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjflex-maven-plugin-java"
+"deps" -> { "libcommons-io-java"; "libmaven3-core-java" }
+"mode" -> "apt"
+"version" -> "1.7.0-2"
+"url" -> "http://jflex-de.github.io/jflex-web/jflex-maven-plugin/"
+)

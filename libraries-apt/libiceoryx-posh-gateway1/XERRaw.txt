@@ -1,0 +1,7 @@
+(
+"target" -> "libiceoryx-posh-gateway1"
+"deps" -> { "libc6"; "libiceoryx-posh1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.1+dfsg-6"
+"url" -> "https://projects.eclipse.org/proposals/eclipse-iceoryx"
+)

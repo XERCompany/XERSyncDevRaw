@@ -1,0 +1,7 @@
+(
+"target" -> "libznz3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.0.1-8"
+"url" -> "https://github.com/NIFTI-Imaging/nifti_clib"
+)

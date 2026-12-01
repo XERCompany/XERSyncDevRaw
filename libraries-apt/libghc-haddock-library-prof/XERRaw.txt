@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-haddock-library-prof"
+"deps" -> { "libghc-haddock-library-dev" }
+"mode" -> "apt"
+"version" -> "1.8.0-1build2"
+"url" -> "https://www.haskell.org/haddock/"
+)

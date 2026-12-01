@@ -1,0 +1,7 @@
+(
+"target" -> "libblockdev-fs-dev"
+"deps" -> { "libblockdev-fs2"; "libparted-dev"; "libmount-dev"; "libblkid-dev" }
+"mode" -> "apt"
+"version" -> "2.26-1ubuntu0.1"
+"url" -> "https://github.com/storaged-project/libblockdev"
+)

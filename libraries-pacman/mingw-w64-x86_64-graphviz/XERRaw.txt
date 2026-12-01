@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-graphviz"
+"deps" -> { "mingw-w64-x86_64-cairo"; "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-devil"; "mingw-w64-x86_64-expat"; "mingw-w64-x86_64-freeglut"; "mingw-w64-x86_64-freetype"; "mingw-w64-x86_64-gettext-runtime"; "mingw-w64-x86_64-ghostscript"; "mingw-w64-x86_64-glib2"; "mingw-w64-x86_64-gts"; "mingw-w64-x86_64-libgd"; "mingw-w64-x86_64-libltdl"; "mingw-w64-x86_64-librsvg"; "mingw-w64-x86_64-libwebp"; "mingw-w64-x86_64-pango"; "mingw-w64-x86_64-poppler"; "mingw-w64-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "16.1.2-1"
+"url" -> "https://www.graphviz.org/"
+)

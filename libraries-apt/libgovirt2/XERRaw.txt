@@ -1,0 +1,6 @@
+(
+"target" -> "libgovirt2"
+"deps" -> { "libgovirt-common"; "libc6"; "libglib2.0-0"; "librest-0.7-0"; "libsoup2.4-1" }
+"mode" -> "apt"
+"version" -> "0.3.8-1"
+)

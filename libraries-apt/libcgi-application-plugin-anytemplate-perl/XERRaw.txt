@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-anytemplate-perl"
+"deps" -> { "libcgi-application-basic-plugin-bundle-perl"; "libcgi-application-perl"; "libclone-perl" }
+"mode" -> "apt"
+"version" -> "0.18-3"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-AnyTemplate"
+)

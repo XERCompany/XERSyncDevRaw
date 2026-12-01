@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-meiomask"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "12-3"
+"url" -> "http://www.meiocodigo.com/projects/meiomask"
+)

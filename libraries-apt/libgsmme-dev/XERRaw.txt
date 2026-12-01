@@ -1,0 +1,7 @@
+(
+"target" -> "libgsmme-dev"
+"deps" -> { "libgsmme1v5" }
+"mode" -> "apt"
+"version" -> "1.10+20120414.gita5e5ae9a-2"
+"url" -> "https://github.com/vbouchaud/gsmlib"
+)

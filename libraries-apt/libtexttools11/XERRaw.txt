@@ -1,0 +1,7 @@
+(
+"target" -> "libtexttools11"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnat-10"; "libncurses6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "2.1.0-18"
+"url" -> "http://www.pegasoft.ca/tt.html"
+)

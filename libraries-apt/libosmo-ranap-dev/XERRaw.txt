@@ -1,0 +1,7 @@
+(
+"target" -> "libosmo-ranap-dev"
+"deps" -> { "libosmo-ranap3" }
+"mode" -> "apt"
+"version" -> "0.6.1+dfsg1-2build2"
+"url" -> "https://projects.osmocom.org/projects/osmohnbgw"
+)

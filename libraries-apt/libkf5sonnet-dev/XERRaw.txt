@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5sonnet-dev"
+"deps" -> { "libkf5sonnet-dev-bin"; "libkf5sonnetcore5"; "libkf5sonnetui5"; "libc6"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/sonnet"
+)

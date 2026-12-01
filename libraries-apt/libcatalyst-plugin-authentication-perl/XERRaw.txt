@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-authentication-perl"
+"deps" -> { "libcatalyst-perl"; "libcatalyst-plugin-session-perl"; "libclass-inspector-perl"; "libmoose-perl"; "libmoosex-emulate-class-accessor-fast-perl"; "libmro-compat-perl"; "libnamespace-autoclean-perl"; "libstring-rewriteprefix-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.10023-3"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Authentication"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libshumate-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.7.1-1"
+"url" -> "https://gnome.pages.gitlab.gnome.org/libshumate"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-lookup-identity"
+"deps" -> { "libc6"; "libdbus-1-3" }
+"mode" -> "apt"
+"version" -> "1.0.0-1"
+"url" -> "http://www.adelton.com/apache/mod_lookup_identity/"
+)

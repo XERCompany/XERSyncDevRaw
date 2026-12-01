@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-rendezvous-publish-perl"
+"deps" -> { "libclass-accessor-lvalue-perl"; "libmodule-pluggable-perl" }
+"mode" -> "apt"
+"version" -> "0.04-4.1"
+"url" -> "https://metacpan.org/release/Net-Rendezvous-Publish"
+)

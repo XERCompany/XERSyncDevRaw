@@ -1,0 +1,7 @@
+(
+"target" -> "libgeners-dev"
+"deps" -> { "libgeners1"; "libbz2-dev" }
+"mode" -> "apt"
+"version" -> "0.0~svn60+ds-2"
+"url" -> "https://geners.hepforge.org/"
+)

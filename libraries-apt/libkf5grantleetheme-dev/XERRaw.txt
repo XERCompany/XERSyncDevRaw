@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5grantleetheme-dev"
+"deps" -> { "libgrantlee5-dev"; "libkf5grantleetheme5" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

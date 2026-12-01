@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-qalculate-gtk"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-libqalculate"; "mingw-w64-clang-x86_64-pango" }
+"mode" -> "pacman"
+"version" -> "5.13.0-1"
+"url" -> "https://qalculate.github.io/"
+)

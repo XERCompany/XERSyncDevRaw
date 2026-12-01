@@ -1,0 +1,7 @@
+(
+"target" -> "libgsmsd8"
+"deps" -> { "libc6"; "libdbi1"; "libgammu8"; "libmysqlclient21"; "libodbc1"; "libpq5" }
+"mode" -> "apt"
+"version" -> "1.42.0-5"
+"url" -> "https://wammu.eu/gammu/"
+)

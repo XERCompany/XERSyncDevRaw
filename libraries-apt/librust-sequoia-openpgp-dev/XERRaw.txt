@@ -1,0 +1,7 @@
+(
+"target" -> "librust-sequoia-openpgp-dev"
+"deps" -> { "librust-memsec-dev" }
+"mode" -> "apt"
+"version" -> "1.7.0-6"
+"url" -> "https://sequoia-pgp.org/"
+)

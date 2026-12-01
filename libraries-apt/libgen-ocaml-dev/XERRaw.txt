@@ -1,0 +1,7 @@
+(
+"target" -> "libgen-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.3-1build2"
+"url" -> "https://github.com/c-cube/gen"
+)

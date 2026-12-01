@@ -1,0 +1,7 @@
+(
+"target" -> "libgnustep-base-dev"
+"deps" -> { "libgnustep-base1.28" }
+"mode" -> "apt"
+"version" -> "1.28.0-4build1"
+"url" -> "http://gnustep.org"
+)

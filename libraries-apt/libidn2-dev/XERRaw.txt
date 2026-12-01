@@ -1,0 +1,7 @@
+(
+"target" -> "libidn2-dev"
+"deps" -> { "libidn2-0" }
+"mode" -> "apt"
+"version" -> "2.3.2-2build1"
+"url" -> "https://www.gnu.org/software/libidn/#libidn2"
+)

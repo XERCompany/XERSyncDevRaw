@@ -1,0 +1,7 @@
+(
+"target" -> "libstaden-read14"
+"deps" -> { "libbz2-1.0"; "libc6"; "libcurl3-gnutls"; "libhtscodecs2"; "liblzma5" }
+"mode" -> "apt"
+"version" -> "1.14.14+dfsg-1"
+"url" -> "https://github.com/jkbonfield/io_lib"
+)

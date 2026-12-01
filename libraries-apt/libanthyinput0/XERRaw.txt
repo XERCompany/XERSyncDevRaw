@@ -1,0 +1,7 @@
+(
+"target" -> "libanthyinput0"
+"deps" -> { "libanthy1"; "libc6" }
+"mode" -> "apt"
+"version" -> "1:0.4-2"
+"url" -> "https://wiki.debian.org/Teams/DebianAnthy"
+)

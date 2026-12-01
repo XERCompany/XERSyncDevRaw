@@ -1,0 +1,7 @@
+(
+"target" -> "libmovit-dev"
+"deps" -> { "libmovit8"; "libfftw3-dev"; "libepoxy-dev"; "libeigen3-dev" }
+"mode" -> "apt"
+"version" -> "1.6.3-5build1"
+"url" -> "http://movit.sesse.net/"
+)

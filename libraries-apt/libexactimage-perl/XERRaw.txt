@@ -1,0 +1,7 @@
+(
+"target" -> "libexactimage-perl"
+"deps" -> { "libagg2"; "libc6"; "libexpat1"; "libfreetype6"; "libgcc-s1"; "libgif7"; "libgomp1"; "libilmbase25"; "libjpeg8"; "libopenexr25"; "libpng16-16"; "libstdc++6"; "libtiff5" }
+"mode" -> "apt"
+"version" -> "1.0.2-8build3"
+"url" -> "https://exactcode.com/opensource/exactimage/"
+)

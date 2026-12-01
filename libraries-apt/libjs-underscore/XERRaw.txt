@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-underscore"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.13.2~dfsg-2"
+"url" -> "https://underscorejs.org/"
+)

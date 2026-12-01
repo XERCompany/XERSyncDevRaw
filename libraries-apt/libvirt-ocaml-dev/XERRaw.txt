@@ -1,0 +1,7 @@
+(
+"target" -> "libvirt-ocaml-dev"
+"deps" -> { "libvirt-dev"; "libvirt-ocaml" }
+"mode" -> "apt"
+"version" -> "0.6.1.5-1build5"
+"url" -> "http://libvirt.org/ocaml/"
+)

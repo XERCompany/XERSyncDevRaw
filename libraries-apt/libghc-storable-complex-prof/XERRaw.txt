@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-storable-complex-prof"
+"deps" -> { "libghc-storable-complex-dev" }
+"mode" -> "apt"
+"version" -> "0.2.3.0-2build2"
+"url" -> "https://github.com/cartazio/storable-complex"
+)

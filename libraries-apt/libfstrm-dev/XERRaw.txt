@@ -1,0 +1,7 @@
+(
+"target" -> "libfstrm-dev"
+"deps" -> { "libfstrm0" }
+"mode" -> "apt"
+"version" -> "0.6.1-1"
+"url" -> "https://github.com/farsightsec/fstrm"
+)

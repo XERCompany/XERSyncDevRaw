@@ -1,0 +1,7 @@
+(
+"target" -> "libmng2"
+"deps" -> { "libc6"; "libjpeg8"; "liblcms2-2" }
+"mode" -> "apt"
+"version" -> "2.0.3+dfsg-3"
+"url" -> "https://www.libmng.com"
+)

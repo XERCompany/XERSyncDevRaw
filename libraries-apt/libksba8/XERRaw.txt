@@ -1,0 +1,7 @@
+(
+"target" -> "libksba8"
+"deps" -> { "libc6"; "libgpg-error0" }
+"mode" -> "apt"
+"version" -> "1.6.0-2ubuntu0.2"
+"url" -> "https://www.gnupg.org/related_software/libksba/"
+)

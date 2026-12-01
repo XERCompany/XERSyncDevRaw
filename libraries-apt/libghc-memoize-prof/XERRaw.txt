@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-memoize-prof"
+"deps" -> { "libghc-memoize-dev" }
+"mode" -> "apt"
+"version" -> "0.8.1-6build2"
+"url" -> "http://hackage.haskell.org/package/memoize"
+)

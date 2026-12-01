@@ -1,0 +1,6 @@
+(
+"target" -> "librust-lock-api-0.1+owning-ref-dev"
+"deps" -> { "librust-lock-api-0.1-dev" }
+"mode" -> "apt"
+"version" -> "0.1.5-1"
+)

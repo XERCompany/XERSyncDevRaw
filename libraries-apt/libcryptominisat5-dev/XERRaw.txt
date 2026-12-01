@@ -1,0 +1,7 @@
+(
+"target" -> "libcryptominisat5-dev"
+"deps" -> { "libcryptominisat5-5.8" }
+"mode" -> "apt"
+"version" -> "5.8.0+dfsg1-2"
+"url" -> "https://www.msoos.org/"
+)

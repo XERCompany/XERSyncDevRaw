@@ -1,0 +1,7 @@
+(
+"target" -> "libwebkit2-sharp-4.0-cil-dev"
+"deps" -> { "libsoup2.4-cil-dev"; "libwebkit2-sharp-4.0-cil" }
+"mode" -> "apt"
+"version" -> "2.10.9+git20160917-1.1"
+"url" -> "https://github.com/hbons/webkit2-sharp"
+)

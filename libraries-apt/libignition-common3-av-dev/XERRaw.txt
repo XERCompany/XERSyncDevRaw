@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-common3-av-dev"
+"deps" -> { "libignition-cmake-dev"; "libignition-common3-core-dev"; "libavdevice-dev"; "libavformat-dev"; "libavcodec-dev"; "libswscale-dev"; "libavutil-dev"; "libignition-common3-av3" }
+"mode" -> "apt"
+"version" -> "3.14.0+dfsg-5"
+"url" -> "https://ignitionrobotics.org/libs/common"
+)

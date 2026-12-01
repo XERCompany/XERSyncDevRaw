@@ -1,0 +1,7 @@
+(
+"target" -> "libfastrtps2.5"
+"deps" -> { "libc6"; "libfastcdr1"; "libfoonathan-memory0.7.1"; "libgcc-s1"; "libsqlite3-0"; "libssl3"; "libstdc++6"; "libtinyxml2-9" }
+"mode" -> "apt"
+"version" -> "2.5.0+ds-3"
+"url" -> "https://github.com/eProsima/Fast-DDS"
+)

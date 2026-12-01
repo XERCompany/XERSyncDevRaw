@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-datetime-perl"
+"deps" -> { "libdatetime-format-strptime-perl"; "libdatetime-perl"; "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "0.06002-1.1"
+"url" -> "https://metacpan.org/release/Template-Plugin-DateTime"
+)

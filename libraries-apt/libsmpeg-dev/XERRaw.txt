@@ -1,0 +1,7 @@
+(
+"target" -> "libsmpeg-dev"
+"deps" -> { "libsmpeg0"; "libsdl1.2-dev" }
+"mode" -> "apt"
+"version" -> "0.4.5+cvs20030824-9"
+"url" -> "https://icculus.org/smpeg/"
+)

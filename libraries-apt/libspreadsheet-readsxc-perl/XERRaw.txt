@@ -1,0 +1,7 @@
+(
+"target" -> "libspreadsheet-readsxc-perl"
+"deps" -> { "libarchive-zip-perl"; "libfilter-signatures-perl"; "libmoo-perl"; "libperlio-gzip-perl"; "libperlx-maybe-perl"; "libxml-twig-perl"; "libxml-xpath-perl"; "libxml-xpathengine-perl" }
+"mode" -> "apt"
+"version" -> "0.35-1"
+"url" -> "https://metacpan.org/release/Spreadsheet-ReadSXC"
+)

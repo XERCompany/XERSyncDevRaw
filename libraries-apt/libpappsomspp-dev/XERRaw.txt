@@ -1,0 +1,7 @@
+(
+"target" -> "libpappsomspp-dev"
+"deps" -> { "libpappsomspp0" }
+"mode" -> "apt"
+"version" -> "0.8.48-1"
+"url" -> "http://pappso.inrae.fr/bioinfo"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libelpi-ocaml-dev"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.14.1-1"
+"url" -> "https://github.com/LPCIC/elpi"
+)

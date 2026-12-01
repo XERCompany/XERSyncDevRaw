@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-index-perl"
+"deps" -> { "libpod-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.14-4"
+"url" -> "https://metacpan.org/release/Pod-Index"
+)

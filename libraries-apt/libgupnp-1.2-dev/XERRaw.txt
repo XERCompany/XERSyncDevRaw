@@ -1,0 +1,7 @@
+(
+"target" -> "libgupnp-1.2-dev"
+"deps" -> { "libgupnp-1.2-1"; "libglib2.0-dev"; "libgssdp-1.2-dev"; "libsoup2.4-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "1.4.3-1"
+"url" -> "https://wiki.gnome.org/Projects/GUPnP"
+)

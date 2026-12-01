@@ -1,0 +1,7 @@
+(
+"target" -> "libiptables-chainmgr-perl"
+"deps" -> { "libiptables-parse-perl"; "libnetaddr-ip-perl" }
+"mode" -> "apt"
+"version" -> "1.6-2"
+"url" -> "https://metacpan.org/release/IPTables-ChainMgr"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-podspellingtests-perl"
+"deps" -> { "libdist-zilla-plugin-test-podspelling-perl" }
+"mode" -> "apt"
+"version" -> "2.007005-1.1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-Test-PodSpelling"
+)

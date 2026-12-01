@@ -1,0 +1,7 @@
+(
+"target" -> "libhunspell-1.7-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.7.0-4build1"
+"url" -> "https://hunspell.github.io/"
+)

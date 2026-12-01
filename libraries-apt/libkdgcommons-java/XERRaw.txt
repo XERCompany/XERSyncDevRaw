@@ -1,0 +1,7 @@
+(
+"target" -> "libkdgcommons-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.15-1.1"
+"url" -> "http://sourceforge.net/projects/kdgcommons/"
+)

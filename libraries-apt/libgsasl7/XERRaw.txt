@@ -1,0 +1,7 @@
+(
+"target" -> "libgsasl7"
+"deps" -> { "libc6"; "libgssapi-krb5-2"; "libidn12"; "libntlm0" }
+"mode" -> "apt"
+"version" -> "1.10.0-5"
+"url" -> "https://www.gnu.org/software/gsasl/"
+)

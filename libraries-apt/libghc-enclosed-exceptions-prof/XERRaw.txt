@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-enclosed-exceptions-prof"
+"deps" -> { "libghc-enclosed-exceptions-dev" }
+"mode" -> "apt"
+"version" -> "1.0.3-3build2"
+"url" -> "https://github.com/jcristovao/enclosed-exceptions"
+)

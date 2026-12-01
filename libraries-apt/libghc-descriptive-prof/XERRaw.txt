@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-descriptive-prof"
+"deps" -> { "libghc-descriptive-dev" }
+"mode" -> "apt"
+"version" -> "0.9.5-3build3"
+"url" -> "https://github.com/chrisdone/descriptive"
+)

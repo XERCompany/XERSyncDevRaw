@@ -1,0 +1,7 @@
+(
+"target" -> "libcodenarc-groovy-java"
+"deps" -> { "libgmetrics-groovy-java"; "liblog4j1.2-java" }
+"mode" -> "apt"
+"version" -> "0.23-5"
+"url" -> "http://codenarc.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkryo-java"
+"deps" -> { "libminlog-java"; "libobjenesis-java"; "libreflectasm-java" }
+"mode" -> "apt"
+"version" -> "2.20-7"
+"url" -> "https://github.com/EsotericSoftware/kryo"
+)

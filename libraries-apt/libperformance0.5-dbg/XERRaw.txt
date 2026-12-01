@@ -1,0 +1,7 @@
+(
+"target" -> "libperformance0.5-dbg"
+"deps" -> { "libperformance0.5" }
+"mode" -> "apt"
+"version" -> "0.5.0-1build5"
+"url" -> "http://gnustep.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblightcouch-java"
+"deps" -> { "libgoogle-gson-java"; "libhttpclient-java" }
+"mode" -> "apt"
+"version" -> "0.0.6-1.1"
+"url" -> "http://www.lightcouch.org"
+)

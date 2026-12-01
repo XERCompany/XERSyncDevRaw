@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-xsaccessor-perl"
+"deps" -> { "libclass-xsaccessor-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.009-1"
+"url" -> "https://metacpan.org/release/MooseX-XSAccessor"
+)

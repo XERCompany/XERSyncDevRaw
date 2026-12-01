@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-pluggable-fast-perl"
+"deps" -> { "libuniversal-exports-perl"; "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "0.19-2.1"
+"url" -> "https://metacpan.org/release/Module-Pluggable-Fast"
+)

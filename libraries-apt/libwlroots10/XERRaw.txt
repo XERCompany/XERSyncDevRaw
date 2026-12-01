@@ -1,0 +1,7 @@
+(
+"target" -> "libwlroots10"
+"deps" -> { "libc6"; "libdrm2"; "libegl1"; "libgbm1"; "libgles2"; "libinput10"; "libpixman-1-0"; "libseat1"; "libudev1"; "libwayland-client0"; "libwayland-server0"; "libxcb-composite0"; "libxcb-dri3-0"; "libxcb-icccm4"; "libxcb-present0"; "libxcb-render-util0"; "libxcb-render0"; "libxcb-res0"; "libxcb-shm0"; "libxcb-xfixes0"; "libxcb-xinput0"; "libxcb1"; "libxkbcommon0" }
+"mode" -> "apt"
+"version" -> "0.15.1-2"
+"url" -> "https://gitlab.freedesktop.org/wlroots/wlroots/"
+)

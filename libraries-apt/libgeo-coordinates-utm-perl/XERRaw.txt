@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-coordinates-utm-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.11-2"
+"url" -> "http://search.cpan.org/dist/Geo-Coordinates-UTM/"
+)

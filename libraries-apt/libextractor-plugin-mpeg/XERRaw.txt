@@ -1,0 +1,7 @@
+(
+"target" -> "libextractor-plugin-mpeg"
+"deps" -> { "libextractor3"; "libc6"; "libmpeg2-4" }
+"mode" -> "apt"
+"version" -> "1:1.11-5"
+"url" -> "https://www.gnu.org/software/libextractor/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libga2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:2.4.7-6"
+"url" -> "http://lancet.mit.edu/ga/"
+)

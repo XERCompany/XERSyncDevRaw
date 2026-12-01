@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-counterfile-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.04-5.1"
+"url" -> "https://metacpan.org/release/File-CounterFile/"
+)

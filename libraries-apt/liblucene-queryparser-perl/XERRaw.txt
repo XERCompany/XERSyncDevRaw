@@ -1,0 +1,7 @@
+(
+"target" -> "liblucene-queryparser-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.04-3"
+"url" -> "http://metacpan.org/release/Lucene-QueryParser/"
+)

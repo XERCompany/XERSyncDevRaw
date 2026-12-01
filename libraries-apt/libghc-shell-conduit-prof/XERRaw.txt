@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-shell-conduit-prof"
+"deps" -> { "libghc-shell-conduit-dev" }
+"mode" -> "apt"
+"version" -> "4.7.0-4build4"
+"url" -> "https://github.com/psibi/shell-conduit"
+)

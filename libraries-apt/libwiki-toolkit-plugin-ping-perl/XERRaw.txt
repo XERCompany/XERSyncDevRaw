@@ -1,0 +1,7 @@
+(
+"target" -> "libwiki-toolkit-plugin-ping-perl"
+"deps" -> { "libwww-perl"; "libwiki-toolkit-perl" }
+"mode" -> "apt"
+"version" -> "0.03-2"
+"url" -> "https://metacpan.org/release/Wiki-Toolkit-Plugin-Ping"
+)

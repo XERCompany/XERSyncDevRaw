@@ -1,0 +1,7 @@
+(
+"target" -> "libwildmidi2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.4.3-1"
+"url" -> "http://www.mindwerks.net/projects/wildmidi/"
+)

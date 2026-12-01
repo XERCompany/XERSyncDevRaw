@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-untaint-perl"
+"deps" -> { "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "1.26-7"
+"url" -> "https://metacpan.org/release/CGI-Untaint"
+)

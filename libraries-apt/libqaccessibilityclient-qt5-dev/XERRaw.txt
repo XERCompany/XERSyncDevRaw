@@ -1,0 +1,7 @@
+(
+"target" -> "libqaccessibilityclient-qt5-dev"
+"deps" -> { "libqaccessibilityclient-qt5-0" }
+"mode" -> "apt"
+"version" -> "0.4.1-1build1"
+"url" -> "https://phabricator.kde.org/source/libqaccessibilityclient"
+)

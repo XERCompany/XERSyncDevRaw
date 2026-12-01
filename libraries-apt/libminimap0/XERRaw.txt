@@ -1,0 +1,7 @@
+(
+"target" -> "libminimap0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.2-6"
+"url" -> "https://github.com/lh3/minimap"
+)

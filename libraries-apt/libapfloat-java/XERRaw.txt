@@ -1,0 +1,7 @@
+(
+"target" -> "libapfloat-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.10.1-2"
+"url" -> "http://www.apfloat.org/apfloat_java"
+)

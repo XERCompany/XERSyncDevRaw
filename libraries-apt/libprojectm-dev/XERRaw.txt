@@ -1,0 +1,7 @@
+(
+"target" -> "libprojectm-dev"
+"deps" -> { "libprojectm2v5" }
+"mode" -> "apt"
+"version" -> "2.1.0+dfsg-4ubuntu2"
+"url" -> "http://projectm.sf.net"
+)

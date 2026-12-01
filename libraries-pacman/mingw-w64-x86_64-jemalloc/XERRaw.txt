@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-jemalloc"
+"deps" -> { "mingw-w64-x86_64-cc-libs" }
+"mode" -> "pacman"
+"version" -> "5.4.0-2"
+"url" -> "http://jemalloc.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgettext-maven-plugin-java"
+"deps" -> { "libmaven-reporting-api-java"; "libmaven-reporting-impl-java"; "libmaven3-core-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "1.2.9-3"
+"url" -> "https://github.com/rlf/maven-gettext-plugin"
+)

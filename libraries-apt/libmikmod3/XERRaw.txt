@@ -1,0 +1,7 @@
+(
+"target" -> "libmikmod3"
+"deps" -> { "libc6"; "libopenal1"; "libpulse0"; "libsdl2-2.0-0" }
+"mode" -> "apt"
+"version" -> "3.3.11.1-6"
+"url" -> "http://mikmod.sf.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvariable-disposition-perl"
+"deps" -> { "libfuture-perl" }
+"mode" -> "apt"
+"version" -> "0.004-2"
+"url" -> "https://metacpan.org/release/Variable-Disposition"
+)

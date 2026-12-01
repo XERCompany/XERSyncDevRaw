@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-coin-or-clp"
+"deps" -> { "mingw-w64-clang-x86_64-coin-or-asl"; "mingw-w64-clang-x86_64-coin-or-coinutils"; "mingw-w64-clang-x86_64-coin-or-osi"; "mingw-w64-clang-x86_64-suitesparse" }
+"mode" -> "pacman"
+"version" -> "1.17.11-1"
+"url" -> "https://github.com/coin-or/Clp"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfelix-gogo-runtime-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.16.2-1.1"
+"url" -> "http://felix.apache.org/site/apache-felix-gogo.html"
+)

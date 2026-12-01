@@ -1,0 +1,7 @@
+(
+"target" -> "libphonon4qt5-dev"
+"deps" -> { "libphonon4qt5-4"; "libc6"; "libqt5core5a"; "libqt5designer5"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:4.11.1-4"
+"url" -> "https://phonon.kde.org/"
+)

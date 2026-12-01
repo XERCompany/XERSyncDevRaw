@@ -1,0 +1,7 @@
+(
+"target" -> "libgpaste-dev"
+"deps" -> { "libgpaste13"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "3.42.6-1"
+"url" -> "https://github.com/Keruspe/GPaste"
+)

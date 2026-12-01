@@ -1,0 +1,7 @@
+(
+"target" -> "libdart-optimizer-nlopt-dev"
+"deps" -> { "libdart-dev"; "libdart-optimizer-nlopt6.12"; "libnlopt-cxx-dev" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

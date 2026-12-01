@@ -1,0 +1,7 @@
+(
+"target" -> "libvtk7.1p-qt"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libqt5x11extras5"; "libstdc++6"; "libvtk7.1p" }
+"mode" -> "apt"
+"version" -> "7.1.1+dfsg2-10.1build1"
+"url" -> "http://www.vtk.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-reinterpret-cast-prof"
+"deps" -> { "libghc-reinterpret-cast-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0-2build2"
+"url" -> "https://github.com/nh2/reinterpret-cast"
+)

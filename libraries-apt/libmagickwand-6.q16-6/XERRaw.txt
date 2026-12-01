@@ -1,0 +1,7 @@
+(
+"target" -> "libmagickwand-6.q16-6"
+"deps" -> { "libc6"; "libgcc-s1"; "libgomp1"; "libmagickcore-6.q16-6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "8:6.9.11.60+dfsg-1.3build2"
+"url" -> "https://www.imagemagick.org/"
+)

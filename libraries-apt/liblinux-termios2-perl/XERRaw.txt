@@ -1,0 +1,7 @@
+(
+"target" -> "liblinux-termios2-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.01-2build2"
+"url" -> "https://metacpan.org/release/Linux-Termios2"
+)

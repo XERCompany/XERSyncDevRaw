@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-daemon-perl"
+"deps" -> { "libhttp-date-perl"; "libhttp-message-perl"; "libio-socket-ip-perl"; "liblwp-mediatypes-perl"; "libsocket-perl" }
+"mode" -> "apt"
+"version" -> "6.13-1ubuntu0.2"
+"url" -> "https://metacpan.org/release/HTTP-Daemon"
+)

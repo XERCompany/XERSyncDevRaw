@@ -1,0 +1,7 @@
+(
+"target" -> "libiddawc-dev"
+"deps" -> { "libiddawc1.1"; "liborcania-dev"; "libyder-dev"; "libulfius-dev"; "librhonabwy-dev"; "libgnutls28-dev"; "libjansson-dev" }
+"mode" -> "apt"
+"version" -> "1.1.1-2"
+"url" -> "https://github.com/babelouest/iddawc"
+)

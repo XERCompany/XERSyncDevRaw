@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-stuffer-perl"
+"deps" -> { "libemail-mime-perl"; "libemail-sender-perl"; "libparams-util-perl" }
+"mode" -> "apt"
+"version" -> "0.018-1"
+"url" -> "https://metacpan.org/release/Email-Stuffer"
+)

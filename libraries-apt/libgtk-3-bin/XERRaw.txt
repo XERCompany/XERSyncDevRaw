@@ -1,0 +1,7 @@
+(
+"target" -> "libgtk-3-bin"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libgtk-3-common" }
+"mode" -> "apt"
+"version" -> "3.24.33-1ubuntu2.2"
+"url" -> "https://www.gtk.org/"
+)

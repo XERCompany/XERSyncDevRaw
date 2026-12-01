@@ -1,0 +1,7 @@
+(
+"target" -> "libchafa-dev"
+"deps" -> { "libchafa0" }
+"mode" -> "apt"
+"version" -> "1.8.0-1"
+"url" -> "https://hpjansson.org/chafa/"
+)

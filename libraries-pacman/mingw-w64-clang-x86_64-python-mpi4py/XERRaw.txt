@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-mpi4py"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "4.1.2-2"
+"url" -> "https://mpi4py.github.io/mpi4py/stable/"
+)

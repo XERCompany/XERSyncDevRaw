@@ -1,0 +1,6 @@
+(
+"target" -> "librust-block-buffer-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.0-4"
+)

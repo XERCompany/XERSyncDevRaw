@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mypaint-brushes2"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.0.2-4"
+"url" -> "https://github.com/mypaint/mypaint-brushes"
+)

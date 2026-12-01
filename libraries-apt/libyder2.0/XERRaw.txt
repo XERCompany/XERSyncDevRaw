@@ -1,0 +1,7 @@
+(
+"target" -> "libyder2.0"
+"deps" -> { "libc6"; "liborcania2.2"; "libsystemd0" }
+"mode" -> "apt"
+"version" -> "1.4.14-1ubuntu2"
+"url" -> "https://github.com/babelouest/yder"
+)

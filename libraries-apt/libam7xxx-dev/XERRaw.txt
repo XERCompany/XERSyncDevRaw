@@ -1,0 +1,7 @@
+(
+"target" -> "libam7xxx-dev"
+"deps" -> { "libam7xxx0.1" }
+"mode" -> "apt"
+"version" -> "0.1.7-1build1"
+"url" -> "https://git.ao2.it/libam7xxx.git"
+)

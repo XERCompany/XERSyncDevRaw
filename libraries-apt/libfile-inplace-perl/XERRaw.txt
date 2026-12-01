@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-inplace-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.20-2"
+"url" -> "https://metacpan.org/release/File-Inplace"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-arbitrary-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.3-2"
+)

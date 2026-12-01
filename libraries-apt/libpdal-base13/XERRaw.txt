@@ -1,0 +1,7 @@
+(
+"target" -> "libpdal-base13"
+"deps" -> { "libc6"; "libcurl4"; "libgcc-s1"; "libgdal30"; "libgeotiff5"; "liblaszip8"; "libpdal-util13"; "libssl3"; "libstdc++6"; "libxml2"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "2.3.0+ds-2ubuntu4"
+"url" -> "http://pdal.io/"
+)

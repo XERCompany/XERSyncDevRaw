@@ -1,0 +1,7 @@
+(
+"target" -> "libasprintf-dev"
+"deps" -> { "libasprintf0v5" }
+"mode" -> "apt"
+"version" -> "0.21-4ubuntu4"
+"url" -> "https://www.gnu.org/software/gettext/"
+)

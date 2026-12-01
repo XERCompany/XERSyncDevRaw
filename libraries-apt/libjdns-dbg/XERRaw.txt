@@ -1,0 +1,7 @@
+(
+"target" -> "libjdns-dbg"
+"deps" -> { "libjdns2" }
+"mode" -> "apt"
+"version" -> "2.0.3-1.1build1"
+"url" -> "http://delta.affinix.com/jdns/"
+)

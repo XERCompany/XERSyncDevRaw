@@ -1,0 +1,7 @@
+(
+"target" -> "librust-vec-map-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.1-2"
+"url" -> "https://github.com/contain-rs/vec-map"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gio-prof"
+"deps" -> { "libghc-gio-dev" }
+"mode" -> "apt"
+"version" -> "0.13.8.1-1build1"
+"url" -> "http://projects.haskell.org/gtk2hs/"
+)

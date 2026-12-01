@@ -1,0 +1,7 @@
+(
+"target" -> "libstring-dirify-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.03-1.1"
+"url" -> "https://metacpan.org/release/String-Dirify"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-testu01"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.2.3-1"
+"url" -> "https://simul.iro.umontreal.ca/testu01/tu01.html"
+)

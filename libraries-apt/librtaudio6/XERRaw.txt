@@ -1,0 +1,7 @@
+(
+"target" -> "librtaudio6"
+"deps" -> { "libasound2"; "libc6"; "libgcc-s1"; "libjack-jackd2-0"; "libpulse0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.2.0~ds1-1"
+"url" -> "https://www.music.mcgill.ca/~gary/rtaudio/"
+)

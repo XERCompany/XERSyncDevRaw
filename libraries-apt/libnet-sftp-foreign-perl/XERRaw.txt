@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-sftp-foreign-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.93+dfsg-1"
+"url" -> "https://metacpan.org/release/Net-SFTP-Foreign"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtaglib-ocaml-dev"
+"deps" -> { "libtag1-dev"; "libtaglib-ocaml" }
+"mode" -> "apt"
+"version" -> "0.3.7-1build1"
+"url" -> "https://github.com/savonet/ocaml-taglib"
+)

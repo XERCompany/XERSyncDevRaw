@@ -1,0 +1,7 @@
+(
+"target" -> "libenca-dev"
+"deps" -> { "libenca0" }
+"mode" -> "apt"
+"version" -> "1.19-1"
+"url" -> "http://cihar.com/software/enca/"
+)

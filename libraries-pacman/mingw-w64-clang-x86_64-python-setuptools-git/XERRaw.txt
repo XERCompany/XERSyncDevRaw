@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-setuptools-git"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-git" }
+"mode" -> "pacman"
+"version" -> "1.2-9"
+"url" -> "https://github.com/msabramo/setuptools-git"
+)

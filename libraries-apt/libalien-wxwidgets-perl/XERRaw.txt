@@ -1,0 +1,7 @@
+(
+"target" -> "libalien-wxwidgets-perl"
+"deps" -> { "libwxgtk3.0-gtk3-dev"; "libwxgtk-media3.0-gtk3-dev"; "libmodule-pluggable-perl" }
+"mode" -> "apt"
+"version" -> "0.69+dfsg-3build3"
+"url" -> "https://metacpan.org/release/Alien-wxWidgets"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-variation-perl"
+"deps" -> { "libbio-perl-perl"; "libio-string-perl"; "libxml-twig-perl"; "libxml-writer-perl" }
+"mode" -> "apt"
+"version" -> "1.7.5-3"
+"url" -> "https://metacpan.org/release/Bio-Variation"
+)

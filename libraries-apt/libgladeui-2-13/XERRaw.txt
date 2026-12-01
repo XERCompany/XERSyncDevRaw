@@ -1,0 +1,7 @@
+(
+"target" -> "libgladeui-2-13"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libgjs0g"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpython3.10"; "libwebkit2gtk-4.0-37"; "libxml2"; "libgladeui-common" }
+"mode" -> "apt"
+"version" -> "3.38.2-7"
+"url" -> "https://glade.gnome.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-wizards-dev"
+"deps" -> { "libc6"; "libgmp10"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "1.0.3-2build2"
+"url" -> "https://hackage.haskell.org/package/wizards"
+)

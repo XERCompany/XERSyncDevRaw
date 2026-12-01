@@ -1,0 +1,7 @@
+(
+"target" -> "libn32gphobos76-mipsr6el-cross"
+"deps" -> { "libc6-mipsn32-mipsr6el-cross"; "libn32gcc-s1-mipsr6el-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

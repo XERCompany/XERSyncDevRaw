@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-xmlmessage-perl"
+"deps" -> { "libdbi-perl"; "libhtml-parser-perl"; "libxml-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.05-10.1"
+"url" -> "https://metacpan.org/release/DBIx-XMLMessage"
+)

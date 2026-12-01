@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-flat-perl"
+"deps" -> { "libfile-copy-recursive-perl"; "libfile-ncopy-perl"; "libfile-remove-perl"; "libfile-slurp-perl"; "libparams-util-perl"; "libprefork-perl"; "libtest-classapi-perl" }
+"mode" -> "apt"
+"version" -> "1.07-1"
+"url" -> "https://metacpan.org/release/File-Flat/"
+)

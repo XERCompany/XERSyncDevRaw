@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-handlesvia-perl"
+"deps" -> { "libclass-method-modifiers-perl"; "libdata-perl-perl"; "libmodule-runtime-perl"; "libmoo-perl"; "librole-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.001009-1"
+"url" -> "https://metacpan.org/release/MooX-HandlesVia"
+)

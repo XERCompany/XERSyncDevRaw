@@ -1,0 +1,7 @@
+(
+"target" -> "libnordlicht-dev"
+"deps" -> { "libnordlicht0" }
+"mode" -> "apt"
+"version" -> "0.4.5-2"
+"url" -> "https://github.com/nordlicht/nordlicht"
+)

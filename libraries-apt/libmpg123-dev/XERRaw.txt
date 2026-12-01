@@ -1,0 +1,7 @@
+(
+"target" -> "libmpg123-dev"
+"deps" -> { "libmpg123-0"; "libout123-0"; "libsyn123-0" }
+"mode" -> "apt"
+"version" -> "1.29.3-1ubuntu0.1"
+"url" -> "http://mpg123.org/"
+)

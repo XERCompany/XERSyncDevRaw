@@ -1,0 +1,7 @@
+(
+"target" -> "libsession-token-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.503-1build5"
+"url" -> "https://metacpan.org/release/Session-Token"
+)

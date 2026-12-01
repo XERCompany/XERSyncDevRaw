@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-gui6-6"
+"deps" -> { "libc6"; "libgcc-s1"; "libignition-common4-4"; "libignition-common4-events4"; "libignition-common4-graphics4"; "libignition-math6-6"; "libignition-plugin1-1"; "libignition-rendering6-6"; "libignition-transport11-11"; "libprotobuf23"; "libqt5core5a"; "libqt5gui5"; "libqt5qml5"; "libqt5quick5"; "libqt5widgets5"; "libstdc++6"; "libtinyxml2-9" }
+"mode" -> "apt"
+"version" -> "6.3.0+ds-0ubuntu1"
+"url" -> "https://ignitionrobotics.org/libs/gui"
+)

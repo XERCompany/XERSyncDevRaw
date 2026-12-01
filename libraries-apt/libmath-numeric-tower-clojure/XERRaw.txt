@@ -1,0 +1,6 @@
+(
+"target" -> "libmath-numeric-tower-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.0.4-1.1"
+)

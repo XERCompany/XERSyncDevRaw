@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-shiboken2"
+"deps" -> { "mingw-w64-clang-x86_64-clang-libs"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-qt5-xmlpatterns"; "mingw-w64-clang-x86_64-libxslt" }
+"mode" -> "pacman"
+"version" -> "5.15.19-1"
+"url" -> "https://doc.qt.io/qtforpython-5/"
+)

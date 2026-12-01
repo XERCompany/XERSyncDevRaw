@@ -1,0 +1,7 @@
+(
+"target" -> "librtlsdr-dev"
+"deps" -> { "librtlsdr0"; "libusb-1.0-0-dev" }
+"mode" -> "apt"
+"version" -> "0.6.0-4"
+"url" -> "http://sdr.osmocom.org/trac/wiki/rtl-sdr"
+)

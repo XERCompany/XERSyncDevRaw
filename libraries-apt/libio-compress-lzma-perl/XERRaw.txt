@@ -1,0 +1,7 @@
+(
+"target" -> "libio-compress-lzma-perl"
+"deps" -> { "libcompress-raw-lzma-perl"; "libio-compress-perl" }
+"mode" -> "apt"
+"version" -> "2.101-1"
+"url" -> "https://metacpan.org/release/IO-Compress-Lzma"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkrb5-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.19.2-2ubuntu0.12"
+"url" -> "http://web.mit.edu/kerberos/"
+)

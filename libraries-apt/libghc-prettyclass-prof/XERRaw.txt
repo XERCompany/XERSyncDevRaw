@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-prettyclass-prof"
+"deps" -> { "libghc-prettyclass-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0.0-9build2"
+"url" -> "http://hackage.haskell.org/package/prettyclass"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-krb5-perl"
+"deps" -> { "libc6"; "libcom-err2"; "libk5crypto3"; "libkrb5-3" }
+"mode" -> "apt"
+"version" -> "1.9-5build7"
+"url" -> "https://metacpan.org/release/Krb5"
+)

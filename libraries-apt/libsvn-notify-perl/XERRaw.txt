@@ -1,0 +1,7 @@
+(
+"target" -> "libsvn-notify-perl"
+"deps" -> { "libemail-address-xs-perl" }
+"mode" -> "apt"
+"version" -> "2.87-1"
+"url" -> "https://metacpan.org/release/SVN-Notify"
+)

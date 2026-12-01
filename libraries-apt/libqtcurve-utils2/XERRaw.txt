@@ -1,0 +1,7 @@
+(
+"target" -> "libqtcurve-utils2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libx11-6"; "libx11-xcb1"; "libxcb1" }
+"mode" -> "apt"
+"version" -> "1.9-7build4"
+"url" -> "https://invent.kde.org/system/qtcurve"
+)

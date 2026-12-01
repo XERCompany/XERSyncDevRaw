@@ -1,0 +1,7 @@
+(
+"target" -> "libjebl2-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1+git20201011.969bd4b-1"
+"url" -> "https://github.com/rambaut/jebl2"
+)

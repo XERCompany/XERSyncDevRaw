@@ -1,0 +1,7 @@
+(
+"target" -> "libgxccd"
+"deps" -> { "libc6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.0-2"
+"url" -> "https://github.com/indilib/indi-3rdparty"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsndio-dev"
+"deps" -> { "libsndio7.0" }
+"mode" -> "apt"
+"version" -> "1.8.1-1.1"
+"url" -> "http://www.sndio.org/"
+)

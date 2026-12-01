@@ -1,0 +1,7 @@
+(
+"target" -> "libzmq-jni"
+"deps" -> { "libc6"; "libstdc++6"; "libzmq5" }
+"mode" -> "apt"
+"version" -> "3.1.0-15.1build1"
+"url" -> "https://github.com/zeromq/jzmq"
+)

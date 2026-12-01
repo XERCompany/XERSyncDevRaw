@@ -1,0 +1,6 @@
+(
+"target" -> "libmutter-test-10"
+"deps" -> { "libmutter-10-0"; "libc6"; "libcairo2"; "libgles2"; "libglib2.0-0"; "libxcb1"; "libxext6" }
+"mode" -> "apt"
+"version" -> "42.0-3ubuntu2"
+)

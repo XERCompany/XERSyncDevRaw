@@ -1,0 +1,7 @@
+(
+"target" -> "libbeam-java"
+"deps" -> { "libmaven-compiler-plugin-java"; "libjoptsimple-java" }
+"mode" -> "apt"
+"version" -> "1.3.3-3"
+"url" -> "https://github.com/johnmay/beam/"
+)

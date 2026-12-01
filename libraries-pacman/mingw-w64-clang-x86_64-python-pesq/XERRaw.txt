@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pesq"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-numpy" }
+"mode" -> "pacman"
+"version" -> "0.0.4-8"
+"url" -> "https://github.com/ludlows/PESQ"
+)

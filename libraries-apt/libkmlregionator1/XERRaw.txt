@@ -1,0 +1,7 @@
+(
+"target" -> "libkmlregionator1"
+"deps" -> { "libc6"; "libgcc-s1"; "libkmlbase1"; "libkmlconvenience1"; "libkmldom1"; "libkmlengine1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.3.0-9"
+"url" -> "https://github.com/libkml/libkml"
+)

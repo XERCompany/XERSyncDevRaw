@@ -1,0 +1,7 @@
+(
+"target" -> "libgtk3-nocsd0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3-1ubuntu1"
+"url" -> "https://github.com/PCMan/gtk3-nocsd"
+)

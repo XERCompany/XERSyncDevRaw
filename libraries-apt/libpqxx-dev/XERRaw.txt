@@ -1,0 +1,7 @@
+(
+"target" -> "libpqxx-dev"
+"deps" -> { "libpq-dev"; "libpqxx-6.4" }
+"mode" -> "apt"
+"version" -> "6.4.5-2build1"
+"url" -> "https://github.com/jtv/libpqxx/"
+)

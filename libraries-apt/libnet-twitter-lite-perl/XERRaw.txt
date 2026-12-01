@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-twitter-lite-perl"
+"deps" -> { "libhttp-message-perl"; "libjson-perl"; "liblwp-protocol-https-perl"; "libnet-http-perl"; "libnet-oauth-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.12008-1"
+"url" -> "https://metacpan.org/release/Net-Twitter-Lite"
+)

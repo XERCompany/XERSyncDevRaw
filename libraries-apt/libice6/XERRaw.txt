@@ -1,0 +1,6 @@
+(
+"target" -> "libice6"
+"deps" -> { "libbsd0"; "libc6" }
+"mode" -> "apt"
+"version" -> "2:1.0.10-1build2"
+)

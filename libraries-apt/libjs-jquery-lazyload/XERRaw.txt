@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-lazyload"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.9.7-2"
+"url" -> "https://www.appelsiini.net/projects/lazyload"
+)

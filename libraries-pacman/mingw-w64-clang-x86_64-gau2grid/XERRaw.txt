@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gau2grid"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.0.7-2"
+"url" -> "https://gau2grid.readthedocs.io/en/latest"
+)

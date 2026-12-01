@@ -1,0 +1,7 @@
+(
+"target" -> "libforge1"
+"deps" -> { "libc6"; "libfontconfig1"; "libfreeimage3"; "libfreetype6"; "libgcc-s1"; "libgl1"; "libglbinding2"; "libglfw3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.1-3build1"
+"url" -> "https://github.com/arrayfire/forge"
+)

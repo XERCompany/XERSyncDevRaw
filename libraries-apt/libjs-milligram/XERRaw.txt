@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-milligram"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.1-2"
+"url" -> "https://milligram.io/"
+)

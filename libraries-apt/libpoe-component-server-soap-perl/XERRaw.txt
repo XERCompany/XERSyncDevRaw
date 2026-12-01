@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-server-soap-perl"
+"deps" -> { "libsoap-lite-perl"; "libpoe-perl"; "libpoe-component-server-simplehttp-perl" }
+"mode" -> "apt"
+"version" -> "1.14-2.1"
+"url" -> "https://metacpan.org/release/POE-Component-Server-SOAP"
+)

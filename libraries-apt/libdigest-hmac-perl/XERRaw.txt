@@ -1,0 +1,7 @@
+(
+"target" -> "libdigest-hmac-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.04+dfsg-1"
+"url" -> "https://metacpan.org/release/Digest-HMAC"
+)

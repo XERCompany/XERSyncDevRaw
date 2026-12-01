@@ -1,0 +1,7 @@
+(
+"target" -> "libvma"
+"deps" -> { "libc6"; "libvma9"; "libvma-dev" }
+"mode" -> "apt"
+"version" -> "9.2.2-1"
+"url" -> "https://github.com/Mellanox/libvma"
+)

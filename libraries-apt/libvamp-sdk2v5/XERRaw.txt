@@ -1,0 +1,7 @@
+(
+"target" -> "libvamp-sdk2v5"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.10.0-1"
+"url" -> "https://www.vamp-plugins.org/"
+)

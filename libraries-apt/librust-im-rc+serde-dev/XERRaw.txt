@@ -1,0 +1,7 @@
+(
+"target" -> "librust-im-rc+serde-dev"
+"deps" -> { "librust-im-rc-dev" }
+"mode" -> "apt"
+"version" -> "15.0.0-2"
+"url" -> "http://immutable.rs/"
+)

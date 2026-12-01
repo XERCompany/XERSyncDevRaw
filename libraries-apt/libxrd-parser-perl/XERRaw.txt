@@ -1,0 +1,7 @@
+(
+"target" -> "libxrd-parser-perl"
+"deps" -> { "libhttp-link-parser-perl"; "libossp-uuid-perl"; "librdf-trine-perl"; "liburi-perl"; "librole-commons-perl"; "libwww-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.201-5"
+"url" -> "https://metacpan.org/release/XRD-Parser"
+)

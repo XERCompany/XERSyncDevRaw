@@ -1,0 +1,7 @@
+(
+"target" -> "libmapscript-perl"
+"deps" -> { "libc6"; "libmapserver2"; "libperl5.34" }
+"mode" -> "apt"
+"version" -> "7.6.4-2build2"
+"url" -> "https://mapserver.org"
+)

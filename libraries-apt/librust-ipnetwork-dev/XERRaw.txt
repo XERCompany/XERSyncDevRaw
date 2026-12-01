@@ -1,0 +1,6 @@
+(
+"target" -> "librust-ipnetwork-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.17.0-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-crossbeam-channel-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.4-1"
+"url" -> "https://github.com/crossbeam-rs/crossbeam/tree/master/crossbeam-channel"
+)

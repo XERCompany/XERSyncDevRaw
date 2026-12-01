@@ -1,0 +1,7 @@
+(
+"target" -> "libparallel-forkmanager-perl"
+"deps" -> { "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "2.02-1"
+"url" -> "https://metacpan.org/release/Parallel-ForkManager"
+)

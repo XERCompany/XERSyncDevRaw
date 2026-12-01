@@ -1,0 +1,6 @@
+(
+"target" -> "libdb-java"
+"deps" -> { "libdb5.3-java" }
+"mode" -> "apt"
+"version" -> "1:5.3.21~exp1ubuntu4"
+)

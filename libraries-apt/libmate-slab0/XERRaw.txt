@@ -1,0 +1,7 @@
+(
+"target" -> "libmate-slab0"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libmate-desktop-2-17"; "libmate-menu2" }
+"mode" -> "apt"
+"version" -> "1.26.0-2ubuntu3"
+"url" -> "http://www.mate-desktop.org/"
+)

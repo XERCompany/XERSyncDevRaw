@@ -1,0 +1,6 @@
+(
+"target" -> "librust-quick-xml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.20.0-1"
+)

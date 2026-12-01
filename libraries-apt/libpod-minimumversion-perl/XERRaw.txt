@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-minimumversion-perl"
+"deps" -> { "libio-string-perl"; "libpod-parser-perl" }
+"mode" -> "apt"
+"version" -> "50-2"
+"url" -> "https://metacpan.org/release/Pod-MinimumVersion"
+)

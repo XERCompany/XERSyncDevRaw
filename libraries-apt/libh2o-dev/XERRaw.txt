@@ -1,0 +1,7 @@
+(
+"target" -> "libh2o-dev"
+"deps" -> { "libh2o0.13"; "libh2o-dev-common" }
+"mode" -> "apt"
+"version" -> "2.2.5+dfsg2-6.1ubuntu2"
+"url" -> "https://h2o.examp1e.net"
+)

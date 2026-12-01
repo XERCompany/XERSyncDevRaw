@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hookup-prof"
+"deps" -> { "libghc-hookup-dev" }
+"mode" -> "apt"
+"version" -> "0.4-2build3"
+"url" -> "https://github.com/glguy/irc-core"
+)

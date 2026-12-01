@@ -1,0 +1,7 @@
+(
+"target" -> "libdevice-usb-perl"
+"deps" -> { "libc6"; "libusb-0.1-4"; "libinline-perl"; "libinline-c-perl" }
+"mode" -> "apt"
+"version" -> "0.38-1build2"
+"url" -> "https://github.com/gwadej/perl-device-usb/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdart-gui-osg-dev"
+"deps" -> { "libdart-gui-dev"; "libdart-gui-osg6.12"; "libopenthreads-dev"; "libopenscenegraph-dev" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

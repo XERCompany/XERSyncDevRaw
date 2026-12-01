@@ -1,0 +1,7 @@
+(
+"target" -> "libjaxrs-api-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.2-2"
+"url" -> "https://github.com/eclipse-ee4j/jaxrs-api"
+)

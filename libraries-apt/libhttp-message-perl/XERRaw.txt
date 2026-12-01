@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-message-perl"
+"deps" -> { "libencode-locale-perl"; "libencode-perl"; "libhttp-date-perl"; "libio-html-perl"; "liblwp-mediatypes-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "6.36-1"
+"url" -> "https://metacpan.org/release/HTTP-Message"
+)

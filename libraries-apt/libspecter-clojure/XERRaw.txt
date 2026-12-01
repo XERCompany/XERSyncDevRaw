@@ -1,0 +1,7 @@
+(
+"target" -> "libspecter-clojure"
+"deps" -> { "libclojure-java"; "libriddley-clojure" }
+"mode" -> "apt"
+"version" -> "1.0.2-2.1"
+"url" -> "https://github.com/nathanmarz/specter"
+)

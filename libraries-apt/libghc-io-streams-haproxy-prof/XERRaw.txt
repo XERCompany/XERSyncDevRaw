@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-io-streams-haproxy-prof"
+"deps" -> { "libghc-io-streams-haproxy-dev" }
+"mode" -> "apt"
+"version" -> "1.0.1.0-3build3"
+"url" -> "http://snapframework.com/"
+)

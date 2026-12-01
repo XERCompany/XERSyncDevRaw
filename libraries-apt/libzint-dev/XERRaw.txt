@@ -1,0 +1,7 @@
+(
+"target" -> "libzint-dev"
+"deps" -> { "libzint2.10" }
+"mode" -> "apt"
+"version" -> "2.10.0-1"
+"url" -> "https://sourceforge.net/projects/zint/"
+)

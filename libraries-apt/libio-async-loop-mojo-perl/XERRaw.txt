@@ -1,0 +1,7 @@
+(
+"target" -> "libio-async-loop-mojo-perl"
+"deps" -> { "libio-async-perl"; "libmojolicious-perl" }
+"mode" -> "apt"
+"version" -> "0.07-1"
+"url" -> "https://metacpan.org/release/IO-Async-Loop-Mojo"
+)

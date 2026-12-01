@@ -1,0 +1,7 @@
+(
+"target" -> "liblapacke64-dev"
+"deps" -> { "liblapacke64"; "libblas64-dev"; "liblapack64-dev"; "libtmglib64-dev" }
+"mode" -> "apt"
+"version" -> "3.10.0-2ubuntu1"
+"url" -> "https://www.netlib.org/lapack/"
+)

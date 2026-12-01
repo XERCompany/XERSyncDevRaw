@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-ipympl"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-ipywidgets"; "mingw-w64-clang-x86_64-python-matplotlib" }
+"mode" -> "pacman"
+"version" -> "0.10.0-3"
+"url" -> "https://matplotlib.org/ipympl/"
+)

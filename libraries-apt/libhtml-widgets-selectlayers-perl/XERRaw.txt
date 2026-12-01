@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-widgets-selectlayers-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.07-3"
+"url" -> "https://metacpan.org/release/HTML-Widgets-SelectLayers"
+)

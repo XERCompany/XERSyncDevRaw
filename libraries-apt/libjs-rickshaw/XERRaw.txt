@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-rickshaw"
+"deps" -> { "libjs-d3" }
+"mode" -> "apt"
+"version" -> "1.5.1.dfsg-5"
+"url" -> "http://code.shutterstock.com/rickshaw/"
+)

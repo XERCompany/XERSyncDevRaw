@@ -1,0 +1,7 @@
+(
+"target" -> "libphysfs1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.0.2-5"
+"url" -> "https://www.icculus.org/physfs/"
+)

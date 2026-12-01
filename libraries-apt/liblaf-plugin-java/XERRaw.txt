@@ -1,0 +1,7 @@
+(
+"target" -> "liblaf-plugin-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "7.3+dfsg3-5"
+"url" -> "https://github.com/Insubstantial/insubstantial"
+)

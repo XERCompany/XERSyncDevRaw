@@ -1,0 +1,7 @@
+(
+"target" -> "liboobs-1-5"
+"deps" -> { "libc6"; "libdbus-1-3"; "libdbus-glib-1-2"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "3.0.0-4"
+"url" -> "https://developer.gnome.org/liboobs"
+)

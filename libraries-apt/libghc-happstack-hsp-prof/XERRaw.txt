@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-happstack-hsp-prof"
+"deps" -> { "libghc-happstack-hsp-dev" }
+"mode" -> "apt"
+"version" -> "7.3.7.4-1build4"
+"url" -> "http://www.happstack.com/"
+)

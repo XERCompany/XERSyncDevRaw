@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-p2-jarprocessor-java"
+"deps" -> { "libeclipse-core-jobs-java"; "libequinox-common-java" }
+"mode" -> "apt"
+"version" -> "1.2.0+eclipse4.21-1"
+"url" -> "http://www.eclipse.org/equinox/p2/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tls-prof"
+"deps" -> { "libghc-tls-dev" }
+"mode" -> "apt"
+"version" -> "1.5.4-1build2"
+"url" -> "http://github.com/vincenthz/hs-tls"
+)

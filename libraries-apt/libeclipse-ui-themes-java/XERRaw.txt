@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-ui-themes-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.1500+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/eclipse/platform-ui/"
+)

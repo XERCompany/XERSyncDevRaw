@@ -1,0 +1,7 @@
+(
+"target" -> "libgmpada10-dev"
+"deps" -> { "libgmp-dev"; "libgmpada8" }
+"mode" -> "apt"
+"version" -> "1.4-2"
+"url" -> "http://nicolas.boulenguez.free.fr"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjetty9-java"
+"deps" -> { "libel-api-java"; "libjsp-api-java"; "libservlet-api-java"; "libwebsocket-api-java" }
+"mode" -> "apt"
+"version" -> "9.4.45-1"
+"url" -> "http://www.eclipse.org/jetty/"
+)

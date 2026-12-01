@@ -1,0 +1,7 @@
+(
+"target" -> "libwxsmithlib-dev"
+"deps" -> { "libwxsmithlib0" }
+"mode" -> "apt"
+"version" -> "20.03-3.1"
+"url" -> "http://codeblocks.org"
+)

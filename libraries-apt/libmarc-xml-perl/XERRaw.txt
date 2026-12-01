@@ -1,0 +1,7 @@
+(
+"target" -> "libmarc-xml-perl"
+"deps" -> { "libmarc-charset-perl"; "libmarc-record-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "1.0.5-2"
+"url" -> "https://metacpan.org/release/MARC-XML"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgpars-groovy-java"
+"deps" -> { "libjcsp-java"; "libjsr166y-java"; "libmultiverse-core-java" }
+"mode" -> "apt"
+"version" -> "1.2.1-10"
+"url" -> "http://gpars.org"
+)

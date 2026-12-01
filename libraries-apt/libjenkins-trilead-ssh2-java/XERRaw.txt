@@ -1,0 +1,7 @@
+(
+"target" -> "libjenkins-trilead-ssh2-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "217-jenkins-8-2"
+"url" -> "https://github.com/jenkinsci/trilead-ssh2"
+)

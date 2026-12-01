@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pipes-parse-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "3.0.8-4build3"
+"url" -> "http://hackage.haskell.org/package/pipes-parse"
+)

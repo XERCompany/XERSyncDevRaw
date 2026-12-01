@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-verilator"
+"deps" -> { "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "5.054-1"
+"url" -> "https://www.veripool.org/verilator/"
+)

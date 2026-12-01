@@ -1,0 +1,7 @@
+(
+"target" -> "libn32atomic1-mips64el-cross"
+"deps" -> { "libc6-mipsn32-mips64el-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-1ubuntu1cross2"
+"url" -> "http://gcc.gnu.org/"
+)

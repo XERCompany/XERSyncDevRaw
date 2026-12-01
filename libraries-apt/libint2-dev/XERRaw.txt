@@ -1,0 +1,7 @@
+(
+"target" -> "libint2-dev"
+"deps" -> { "libint2-2"; "libboost-dev"; "libeigen3-dev" }
+"mode" -> "apt"
+"version" -> "2.7.1-2"
+"url" -> "https://github.com/evaleev/libint"
+)

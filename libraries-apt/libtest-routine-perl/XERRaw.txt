@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-routine-perl"
+"deps" -> { "libclass-load-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libnamespace-clean-perl"; "libparams-util-perl"; "libsub-exporter-perl"; "libtest-abortable-perl"; "libtest-simple-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.028-1"
+"url" -> "https://metacpan.org/release/Test-Routine"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libopencolorio-dev"
+"deps" -> { "libopencolorio1v5" }
+"mode" -> "apt"
+"version" -> "1.1.1~dfsg0-7.1build1"
+"url" -> "http://opencolorio.org"
+)

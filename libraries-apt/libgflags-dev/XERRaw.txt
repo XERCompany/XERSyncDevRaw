@@ -1,0 +1,7 @@
+(
+"target" -> "libgflags-dev"
+"deps" -> { "libgflags2.2" }
+"mode" -> "apt"
+"version" -> "2.2.2-2"
+"url" -> "https://gflags.github.io/gflags/"
+)

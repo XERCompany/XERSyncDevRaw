@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-hide-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0015-1"
+"url" -> "https://metacpan.org/release/Devel-Hide"
+)

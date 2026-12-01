@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-display-perl"
+"deps" -> { "libhtml-tokeparser-simple-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.40-2.1"
+"url" -> "https://metacpan.org/release/HTML-Display"
+)

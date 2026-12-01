@@ -1,0 +1,7 @@
+(
+"target" -> "libsparskit2.0"
+"deps" -> { "libc6"; "libgcc-s1"; "libgfortran5" }
+"mode" -> "apt"
+"version" -> "2.0.0-4"
+"url" -> "https://www-users.cs.umn.edu/~saad/software/SPARSKIT/"
+)

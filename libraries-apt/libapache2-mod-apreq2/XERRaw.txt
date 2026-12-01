@@ -1,0 +1,6 @@
+(
+"target" -> "libapache2-mod-apreq2"
+"deps" -> { "libapr1"; "libapreq2-3"; "libaprutil1"; "libc6" }
+"mode" -> "apt"
+"version" -> "2.13-7build2"
+)

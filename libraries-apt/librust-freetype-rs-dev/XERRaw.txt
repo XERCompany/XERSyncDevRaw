@@ -1,0 +1,7 @@
+(
+"target" -> "librust-freetype-rs-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.26.0-1"
+"url" -> "https://github.com/PistonDevelopers/freetype-rs"
+)

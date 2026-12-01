@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-monoid-extras-prof"
+"deps" -> { "libghc-monoid-extras-dev" }
+"mode" -> "apt"
+"version" -> "0.5.1-1build2"
+"url" -> "http://hackage.haskell.org/package/monoid-extras"
+)

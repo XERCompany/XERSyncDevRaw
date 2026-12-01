@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-cracklib-perl"
+"deps" -> { "libc6"; "libcrack2" }
+"mode" -> "apt"
+"version" -> "1.7-2build8"
+"url" -> "https://metacpan.org/release/Crypt-Cracklib"
+)

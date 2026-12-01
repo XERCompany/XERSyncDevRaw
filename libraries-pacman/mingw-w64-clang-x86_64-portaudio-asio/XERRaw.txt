@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-portaudio-asio"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1~19.7.0-7"
+"url" -> "https://www.portaudio.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libstopt4"
+"deps" -> { "libboost-mpi1.74.0"; "libboost-serialization1.74.0"; "libc6"; "libgcc-s1"; "libgeners1"; "libgomp1"; "libopenmpi3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.2+dfsg1-3"
+"url" -> "https://gitlab.com/stochastic-control/StOpt/"
+)

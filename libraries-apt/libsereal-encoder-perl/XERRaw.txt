@@ -1,0 +1,7 @@
+(
+"target" -> "libsereal-encoder-perl"
+"deps" -> { "libc6"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "4.023+ds-1"
+"url" -> "https://metacpan.org/release/Sereal-Encoder"
+)

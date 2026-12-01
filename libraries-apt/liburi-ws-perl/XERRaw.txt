@@ -1,0 +1,7 @@
+(
+"target" -> "liburi-ws-perl"
+"deps" -> { "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.03-2"
+"url" -> "https://metacpan.org/release/URI-ws"
+)

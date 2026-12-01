@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-most-perl"
+"deps" -> { "libexception-class-perl"; "libtest-deep-perl"; "libtest-differences-perl"; "libtest-exception-perl"; "libtest-simple-perl"; "libtest-warn-perl" }
+"mode" -> "apt"
+"version" -> "0.37-1"
+"url" -> "https://metacpan.org/release/Test-Most"
+)

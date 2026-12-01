@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-x509-prof"
+"deps" -> { "libghc-x509-dev" }
+"mode" -> "apt"
+"version" -> "1.7.5-2build2"
+"url" -> "http://github.com/vincenthz/hs-certificate"
+)

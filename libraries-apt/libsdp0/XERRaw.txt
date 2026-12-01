@@ -1,0 +1,7 @@
+(
+"target" -> "libsdp0"
+"deps" -> { "libblas3"; "libc6"; "liblapack3" }
+"mode" -> "apt"
+"version" -> "6.2.0-4"
+"url" -> "https://github.com/coin-or/Csdp"
+)

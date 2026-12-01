@@ -1,0 +1,7 @@
+(
+"target" -> "libmdock-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.1-2"
+"url" -> "https://github.com/matthewhorridge/mdock"
+)

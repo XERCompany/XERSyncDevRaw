@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-wst-sse-ui-java"
+"deps" -> { "libeclipse-wst-sse-core-java"; "libeclipse-wst-validation-java" }
+"mode" -> "apt"
+"version" -> "1.7.0+eclipse3.18-5"
+"url" -> "https://www.eclipse.org/webtools/"
+)

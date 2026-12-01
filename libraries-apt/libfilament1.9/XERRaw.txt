@@ -1,0 +1,7 @@
+(
+"target" -> "libfilament1.9"
+"deps" -> { "libastcenc1d"; "libatomic1"; "libc6"; "libdraco4"; "libgcc-s1"; "libglew2.2"; "libglx0"; "libmeshoptimizer1d"; "libopengl0"; "libpng16-16"; "libspirv-cross-c-shared0"; "libstb0"; "libstdc++6"; "libtinyexr1d"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "1.9.25+dfsg2-4build1"
+"url" -> "https://github.com/google/filament"
+)

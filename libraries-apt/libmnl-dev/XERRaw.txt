@@ -1,0 +1,7 @@
+(
+"target" -> "libmnl-dev"
+"deps" -> { "libmnl0" }
+"mode" -> "apt"
+"version" -> "1.0.4-3build2"
+"url" -> "https://netfilter.org/projects/libmnl/"
+)

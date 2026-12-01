@@ -1,0 +1,7 @@
+(
+"target" -> "librhash0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.4.2-1ubuntu1"
+"url" -> "http://rhash.sourceforge.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmrtd-dev"
+"deps" -> { "libmrtd0"; "libgcrypt20-dev"; "libnfc-dev" }
+"mode" -> "apt"
+"version" -> "0.1.6-3build1"
+"url" -> "https://github.com/rubund/mrtdreader"
+)

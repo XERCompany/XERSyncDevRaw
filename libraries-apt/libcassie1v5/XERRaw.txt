@@ -1,0 +1,7 @@
+(
+"target" -> "libcassie1v5"
+"deps" -> { "libboost-serialization1.74.0"; "libc6"; "libgcc-s1"; "libgomp1"; "libgoogle-glog0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.9-3build1"
+"url" -> "https://github.com/osallou/cassiopee-c"
+)

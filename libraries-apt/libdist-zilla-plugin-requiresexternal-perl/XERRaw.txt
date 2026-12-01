@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-requiresexternal-perl"
+"deps" -> { "libdist-zilla-perl"; "libenv-path-perl"; "liblist-moreutils-perl"; "libmodern-perl-perl"; "libmoose-perl"; "libmoosex-attributeshortcuts-perl"; "libmoosex-types-perl"; "libnamespace-autoclean-perl"; "libpath-class-perl"; "libtest-most-perl" }
+"mode" -> "apt"
+"version" -> "1.009-2"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-RequiresExternal"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-mint-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.5-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-network-bsd-prof"
+"deps" -> { "libghc-network-bsd-dev" }
+"mode" -> "apt"
+"version" -> "2.8.1.0-2build2"
+"url" -> "https://github.com/haskell/network-bsd"
+)

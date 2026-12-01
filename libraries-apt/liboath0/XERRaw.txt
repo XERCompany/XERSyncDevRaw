@@ -1,0 +1,7 @@
+(
+"target" -> "liboath0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.6.7-3ubuntu0.1"
+"url" -> "https://www.nongnu.org/oath-toolkit/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5textwidgets-dev"
+"deps" -> { "libkf5completion-dev"; "libkf5configwidgets-dev"; "libkf5sonnet-dev"; "libkf5textwidgets5"; "libc6"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/ktextwidgets"
+)

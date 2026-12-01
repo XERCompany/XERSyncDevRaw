@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-basic-prelude-prof"
+"deps" -> { "libghc-basic-prelude-dev" }
+"mode" -> "apt"
+"version" -> "0.7.0-4build3"
+"url" -> "https://github.com/snoyberg/basic-prelude"
+)

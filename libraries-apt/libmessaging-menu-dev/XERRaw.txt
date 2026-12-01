@@ -1,0 +1,7 @@
+(
+"target" -> "libmessaging-menu-dev"
+"deps" -> { "libmessaging-menu0"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "22.2.0-1"
+"url" -> "https://github.com/AyatanaIndicators/ayatana-indicator-messages"
+)

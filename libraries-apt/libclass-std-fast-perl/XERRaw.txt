@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-std-fast-perl"
+"deps" -> { "libclass-std-perl" }
+"mode" -> "apt"
+"version" -> "0.0.8-2.1"
+"url" -> "https://metacpan.org/release/Class-Std-Fast"
+)

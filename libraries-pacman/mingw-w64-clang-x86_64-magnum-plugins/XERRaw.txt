@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-magnum-plugins"
+"deps" -> { "mingw-w64-clang-x86_64-magnum"; "mingw-w64-clang-x86_64-assimp"; "mingw-w64-clang-x86_64-devil"; "mingw-w64-clang-x86_64-faad2"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-harfbuzz"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libpng" }
+"mode" -> "pacman"
+"version" -> "2020.06-7"
+"url" -> "https://magnum.graphics/"
+)

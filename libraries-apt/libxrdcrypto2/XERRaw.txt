@@ -1,0 +1,7 @@
+(
+"target" -> "libxrdcrypto2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libxrdutils3" }
+"mode" -> "apt"
+"version" -> "5.4.1-1"
+"url" -> "http://xrootd.org/"
+)

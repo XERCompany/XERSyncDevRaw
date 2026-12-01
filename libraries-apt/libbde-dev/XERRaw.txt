@@ -1,0 +1,7 @@
+(
+"target" -> "libbde-dev"
+"deps" -> { "libbde1" }
+"mode" -> "apt"
+"version" -> "20190102-2build1"
+"url" -> "https://github.com/libyal/libbde"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpam0g"
+"deps" -> { "libaudit1"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.4.0-11ubuntu2.8"
+"url" -> "http://www.linux-pam.org/"
+)

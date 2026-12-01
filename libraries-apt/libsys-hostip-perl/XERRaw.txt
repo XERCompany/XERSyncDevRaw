@@ -1,0 +1,7 @@
+(
+"target" -> "libsys-hostip-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.120-1"
+"url" -> "https://metacpan.org/release/Sys-HostIP"
+)

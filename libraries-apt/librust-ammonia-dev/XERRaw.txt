@@ -1,0 +1,6 @@
+(
+"target" -> "librust-ammonia-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.1.2-1"
+)

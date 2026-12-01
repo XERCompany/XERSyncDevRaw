@@ -1,0 +1,7 @@
+(
+"target" -> "libcasa-mirlib6"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.4.0-2build1"
+"url" -> "https://casacore.github.io/casacore"
+)

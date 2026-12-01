@@ -1,0 +1,7 @@
+(
+"target" -> "libots0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.5.0-6"
+"url" -> "http://libots.sourceforge.net/"
+)

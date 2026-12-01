@@ -1,0 +1,7 @@
+(
+"target" -> "libmshr2019.2"
+"deps" -> { "libboost-filesystem1.74.0"; "libc6"; "libdolfin2019.2"; "libgcc-s1"; "libgmp10"; "libmpfr6"; "libopenmpi3"; "libstdc++6"; "libtet1.5" }
+"mode" -> "apt"
+"version" -> "2019.2.0~git20200924.c27eb18+dfsg1-7build1"
+"url" -> "http://fenicsproject.org"
+)

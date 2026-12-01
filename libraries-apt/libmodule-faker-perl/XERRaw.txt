@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-faker-perl"
+"deps" -> { "libarchive-any-create-perl"; "libcpan-distnameinfo-perl"; "libcpan-meta-requirements-perl"; "libdata-optlist-perl"; "libencode-perl"; "libfile-next-perl"; "libgetopt-long-descriptive-perl"; "libmoose-perl"; "libpath-class-perl"; "libtext-template-perl" }
+"mode" -> "apt"
+"version" -> "0.022-1"
+"url" -> "https://metacpan.org/release/Module-Faker"
+)

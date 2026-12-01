@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-aztecgen"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.0.1-2"
+"url" -> "https://aztecgen.sourceforge.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkqueue0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.3.1-1"
+"url" -> "https://github.com/mheily/libkqueue/wiki"
+)

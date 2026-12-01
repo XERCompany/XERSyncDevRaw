@@ -1,0 +1,7 @@
+(
+"target" -> "libecap3-dev"
+"deps" -> { "libecap3" }
+"mode" -> "apt"
+"version" -> "1.0.1-3.2ubuntu4"
+"url" -> "http://www.e-cap.org/Downloads"
+)

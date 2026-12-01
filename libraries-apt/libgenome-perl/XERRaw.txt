@@ -1,0 +1,7 @@
+(
+"target" -> "libgenome-perl"
+"deps" -> { "libgetopt-complete-perl"; "libio-string-perl"; "libur-perl" }
+"mode" -> "apt"
+"version" -> "0.06-6"
+"url" -> "https://metacpan.org/release/Genome"
+)

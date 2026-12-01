@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-conduit-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.3.2-1build3"
+"url" -> "http://github.com/snoyberg/conduit"
+)

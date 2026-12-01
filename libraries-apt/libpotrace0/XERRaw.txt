@@ -1,0 +1,7 @@
+(
+"target" -> "libpotrace0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.16-2"
+"url" -> "http://potrace.sourceforge.net/"
+)

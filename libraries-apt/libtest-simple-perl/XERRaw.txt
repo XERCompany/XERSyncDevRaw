@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-simple-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.302188-1"
+"url" -> "https://metacpan.org/release/Test-Simple/"
+)

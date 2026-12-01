@@ -1,0 +1,7 @@
+(
+"target" -> "libocsigenserver-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.0.1-1build3"
+"url" -> "http://ocsigen.org/ocsigenserver/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libminimap2-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.24+dfsg-2"
+"url" -> "https://github.com/lh3/minimap2"
+)

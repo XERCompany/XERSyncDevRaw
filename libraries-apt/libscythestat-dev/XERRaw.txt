@@ -1,0 +1,7 @@
+(
+"target" -> "libscythestat-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.3-1"
+"url" -> "http://scythe.wustl.edu"
+)

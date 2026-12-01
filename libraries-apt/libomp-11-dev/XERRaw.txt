@@ -1,0 +1,7 @@
+(
+"target" -> "libomp-11-dev"
+"deps" -> { "libomp5-11"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:11.1.0-6"
+"url" -> "https://www.llvm.org/"
+)

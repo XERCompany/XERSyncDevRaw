@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-trin3-perl"
+"deps" -> { "libossp-uuid-perl"; "libwww-perl"; "liblog-log4perl-perl"; "libmodule-runtime-perl"; "librdf-ns-perl"; "librdf-trine-perl"; "liburi-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "0.206-2.1"
+"url" -> "https://metacpan.org/release/RDF-TriN3"
+)

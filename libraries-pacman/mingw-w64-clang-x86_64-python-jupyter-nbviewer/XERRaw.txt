@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-jupyter-nbviewer"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-elasticsearch"; "mingw-w64-clang-x86_64-python-ipython"; "mingw-w64-clang-x86_64-python-jupyter-nbconvert"; "mingw-w64-clang-x86_64-python-jupyter-nbformat"; "mingw-w64-clang-x86_64-python-jupyter_client"; "mingw-w64-clang-x86_64-python-markdown"; "mingw-w64-clang-x86_64-python-pycurl"; "mingw-w64-clang-x86_64-python-statsd" }
+"mode" -> "pacman"
+"version" -> "1.0.1-10"
+"url" -> "https://jupyter.org"
+)

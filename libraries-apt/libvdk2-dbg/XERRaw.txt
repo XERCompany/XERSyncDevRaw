@@ -1,0 +1,7 @@
+(
+"target" -> "libvdk2-dbg"
+"deps" -> { "libvdk2-2c2"; "libvdk2-dev" }
+"mode" -> "apt"
+"version" -> "2.4.0-5.5build2"
+"url" -> "https://sf.net/projects/vdkbuilder/"
+)

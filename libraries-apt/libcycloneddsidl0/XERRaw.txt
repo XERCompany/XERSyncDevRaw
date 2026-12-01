@@ -1,0 +1,7 @@
+(
+"target" -> "libcycloneddsidl0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.8.2-5"
+"url" -> "https://projects.eclipse.org/projects/iot.cyclonedds"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libflorist2020-dev"
+"deps" -> { "libflorist2020" }
+"mode" -> "apt"
+"version" -> "2017-9"
+)

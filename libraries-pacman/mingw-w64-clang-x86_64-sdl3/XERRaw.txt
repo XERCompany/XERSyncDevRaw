@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sdl3"
+"deps" -> { "mingw-w64-clang-x86_64-libiconv" }
+"mode" -> "pacman"
+"version" -> "3.4.20-1"
+"url" -> "https://libsdl.org/"
+)

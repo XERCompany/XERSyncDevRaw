@@ -1,0 +1,7 @@
+(
+"target" -> "libopenipmi0"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "2.0.29-0.1ubuntu6"
+"url" -> "http://openipmi.sourceforge.net/"
+)

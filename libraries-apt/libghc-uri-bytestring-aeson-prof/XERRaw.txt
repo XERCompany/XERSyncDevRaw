@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-uri-bytestring-aeson-prof"
+"deps" -> { "libghc-uri-bytestring-aeson-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.8-1build2"
+"url" -> "https://github.com/reactormonk/uri-bytestring-aeson"
+)

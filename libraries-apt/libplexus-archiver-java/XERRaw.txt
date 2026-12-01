@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-archiver-java"
+"deps" -> { "libcommons-compress-java"; "libplexus-io-java"; "libplexus-utils2-java"; "libsnappy-java"; "libxz-java" }
+"mode" -> "apt"
+"version" -> "3.6.0-2"
+"url" -> "https://codehaus-plexus.github.io/plexus-archiver/"
+)

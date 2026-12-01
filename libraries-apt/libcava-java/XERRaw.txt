@@ -1,0 +1,7 @@
+(
+"target" -> "libcava-java"
+"deps" -> { "libguava-java" }
+"mode" -> "apt"
+"version" -> "0.6.0-1.1"
+"url" -> "https://github.com/ConsenSys/cava"
+)

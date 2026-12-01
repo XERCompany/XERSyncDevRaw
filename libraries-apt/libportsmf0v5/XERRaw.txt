@@ -1,0 +1,7 @@
+(
+"target" -> "libportsmf0v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.1~svn20101010-5ubuntu2"
+"url" -> "http://portmedia.sourceforge.net/"
+)

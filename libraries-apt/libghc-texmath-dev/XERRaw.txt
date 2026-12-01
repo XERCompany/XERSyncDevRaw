@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-texmath-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.12.0.2-1build5"
+"url" -> "https://github.com/jgm/texmath"
+)

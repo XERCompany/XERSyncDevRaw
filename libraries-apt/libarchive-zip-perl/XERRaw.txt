@@ -1,0 +1,7 @@
+(
+"target" -> "libarchive-zip-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.68-1"
+"url" -> "https://metacpan.org/release/Archive-Zip"
+)

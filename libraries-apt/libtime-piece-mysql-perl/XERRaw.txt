@@ -1,0 +1,7 @@
+(
+"target" -> "libtime-piece-mysql-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.06-2.1"
+"url" -> "http://search.cpan.org/dist/Time-Piece-MySQL/"
+)

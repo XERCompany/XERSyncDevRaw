@@ -1,0 +1,7 @@
+(
+"target" -> "librevenge-dev"
+"deps" -> { "librevenge-0.0-0" }
+"mode" -> "apt"
+"version" -> "0.0.4-6ubuntu7"
+"url" -> "http://sourceforge.net/p/libwpd/wiki/librevenge/"
+)

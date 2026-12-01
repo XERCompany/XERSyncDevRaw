@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-format-mysql-perl"
+"deps" -> { "libdatetime-format-builder-perl"; "libdatetime-perl" }
+"mode" -> "apt"
+"version" -> "0.07.01-1"
+"url" -> "https://metacpan.org/release/DateTime-Format-MySQL"
+)

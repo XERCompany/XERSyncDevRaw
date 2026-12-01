@@ -1,0 +1,7 @@
+(
+"target" -> "libyaml-cpp-dev"
+"deps" -> { "libyaml-cpp0.7" }
+"mode" -> "apt"
+"version" -> "0.7.0+dfsg-8build1"
+"url" -> "https://github.com/jbeder/yaml-cpp"
+)

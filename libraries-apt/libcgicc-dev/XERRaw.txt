@@ -1,0 +1,7 @@
+(
+"target" -> "libcgicc-dev"
+"deps" -> { "libcgicc3" }
+"mode" -> "apt"
+"version" -> "3.2.19-0.2build1"
+"url" -> "http://www.gnu.org/software/cgicc/"
+)

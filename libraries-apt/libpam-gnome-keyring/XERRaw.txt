@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-gnome-keyring"
+"deps" -> { "libc6"; "libpam0g"; "libselinux1"; "libpam-runtime" }
+"mode" -> "apt"
+"version" -> "40.0-3ubuntu3"
+"url" -> "https://wiki.gnome.org/GnomeKeyring"
+)

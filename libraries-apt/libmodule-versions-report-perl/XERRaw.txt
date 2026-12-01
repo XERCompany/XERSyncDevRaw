@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-versions-report-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.06-2"
+"url" -> "https://metacpan.org/release/Module-Versions-Report"
+)

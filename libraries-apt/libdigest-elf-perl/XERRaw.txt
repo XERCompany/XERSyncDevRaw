@@ -1,0 +1,7 @@
+(
+"target" -> "libdigest-elf-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.42-1build6"
+"url" -> "https://metacpan.org/release/Digest-Elf"
+)

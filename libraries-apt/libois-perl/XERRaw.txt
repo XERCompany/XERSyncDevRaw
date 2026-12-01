@@ -1,0 +1,7 @@
+(
+"target" -> "libois-perl"
+"deps" -> { "libc6"; "libgcc-s1"; "libois-1.3.0v5" }
+"mode" -> "apt"
+"version" -> "0.10-1build5"
+"url" -> "https://metacpan.org/release/OIS"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmstoolkit82"
+"deps" -> { "libc6"; "libexpat1"; "libgcc-s1"; "libsqlite3-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "82-7"
+"url" -> "https://github.com/mhoopmann/mstoolkit"
+)

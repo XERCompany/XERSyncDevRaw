@@ -1,0 +1,7 @@
+(
+"target" -> "libmanette-0.2-0"
+"deps" -> { "libc6"; "libevdev2"; "libglib2.0-0"; "libgudev-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.2.6-3build1"
+"url" -> "https://gitlab.gnome.org/aplazas/libmanette"
+)

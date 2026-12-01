@@ -1,0 +1,7 @@
+(
+"target" -> "libgladeui-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.38.2-7"
+"url" -> "https://glade.gnome.org/"
+)

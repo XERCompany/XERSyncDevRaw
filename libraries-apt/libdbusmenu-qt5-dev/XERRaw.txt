@@ -1,0 +1,7 @@
+(
+"target" -> "libdbusmenu-qt5-dev"
+"deps" -> { "libdbusmenu-qt5-2" }
+"mode" -> "apt"
+"version" -> "0.9.3+16.04.20160218-2build1"
+"url" -> "https://launchpad.net/libdbusmenu-qt"
+)

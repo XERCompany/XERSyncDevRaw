@@ -1,0 +1,7 @@
+(
+"target" -> "libnids-dev"
+"deps" -> { "libnids1.21"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "1.25-1"
+"url" -> "https://github.com/MITRECND/libnids/"
+)

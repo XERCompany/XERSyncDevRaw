@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-filter-perl"
+"deps" -> { "libio-pty-easy-perl"; "libmoose-perl"; "libscope-guard-perl"; "libterm-readkey-perl" }
+"mode" -> "apt"
+"version" -> "0.03-2"
+"url" -> "https://metacpan.org/release/Term-Filter"
+)

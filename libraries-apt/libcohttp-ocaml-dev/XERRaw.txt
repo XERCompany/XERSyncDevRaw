@@ -1,0 +1,7 @@
+(
+"target" -> "libcohttp-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.0.0-1build2"
+"url" -> "https://github.com/mirage/ocaml-cohttp"
+)

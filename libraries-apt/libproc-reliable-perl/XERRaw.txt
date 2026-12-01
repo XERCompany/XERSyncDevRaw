@@ -1,0 +1,7 @@
+(
+"target" -> "libproc-reliable-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.16-2"
+"url" -> "https://metacpan.org/release/Proc-Reliable"
+)

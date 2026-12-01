@@ -1,0 +1,7 @@
+(
+"target" -> "libposix-atfork-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.04-2build1"
+"url" -> "https://metacpan.org/release/POSIX-AtFork"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmagpie-perl"
+"deps" -> { "libbread-board-perl"; "libclass-load-perl"; "libdata-printer-perl"; "libhttp-negotiate-perl"; "libhttp-throwable-perl"; "libmoose-perl"; "libmoosex-role-parameterized-perl"; "libmoosex-traits-perl"; "libmoosex-types-path-class-perl"; "libplack-perl"; "libtry-tiny-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "1.163200-1"
+"url" -> "http://search.cpan.org/dist/Magpie/"
+)

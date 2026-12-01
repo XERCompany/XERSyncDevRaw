@@ -1,0 +1,7 @@
+(
+"target" -> "libobject-pad-classattr-struct-perl"
+"deps" -> { "libobject-pad-perl" }
+"mode" -> "apt"
+"version" -> "0.03-1build1"
+"url" -> "https://metacpan.org/release/Object-Pad-ClassAttr-Struct"
+)

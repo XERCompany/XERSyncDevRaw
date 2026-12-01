@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gtkdatabox"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-pango" }
+"mode" -> "pacman"
+"version" -> "1.0.0-2"
+"url" -> "https://gtkdatabox.sourceforge.io"
+)

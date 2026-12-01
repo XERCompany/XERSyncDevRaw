@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-quassel"
+"deps" -> { "mingw-w64-clang-x86_64-qca-qt5"; "mingw-w64-clang-x86_64-qt5-base"; "mingw-w64-clang-x86_64-qt5-multimedia"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "0.14.0-5"
+"url" -> "https://quassel-irc.org/"
+)

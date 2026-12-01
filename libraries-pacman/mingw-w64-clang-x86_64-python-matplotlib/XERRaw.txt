@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-matplotlib"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-contourpy"; "mingw-w64-clang-x86_64-python-cycler"; "mingw-w64-clang-x86_64-python-fonttools"; "mingw-w64-clang-x86_64-python-kiwisolver"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-pillow"; "mingw-w64-clang-x86_64-python-pyparsing"; "mingw-w64-clang-x86_64-python-dateutil"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-libraqm"; "mingw-w64-clang-x86_64-qhull" }
+"mode" -> "pacman"
+"version" -> "3.11.2-3"
+"url" -> "https://matplotlib.org/"
+)

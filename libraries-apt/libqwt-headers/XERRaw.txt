@@ -1,0 +1,7 @@
+(
+"target" -> "libqwt-headers"
+"deps" -> { "libqwt-qt5-dev" }
+"mode" -> "apt"
+"version" -> "6.1.4-2"
+"url" -> "http://qwt.sourceforge.net"
+)

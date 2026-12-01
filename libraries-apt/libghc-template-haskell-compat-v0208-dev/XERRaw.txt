@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-template-haskell-compat-v0208-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.2.1-1build1"
+"url" -> "https://github.com/nikita-volkov/template-haskell-compat-v0208"
+)

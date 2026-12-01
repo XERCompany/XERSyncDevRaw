@@ -1,0 +1,7 @@
+(
+"target" -> "libppx-compare-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14.0-1build6"
+"url" -> "https://github.com/janestreet/ppx_compare"
+)

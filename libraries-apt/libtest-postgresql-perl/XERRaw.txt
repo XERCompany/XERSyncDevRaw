@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-postgresql-perl"
+"deps" -> { "libdbd-pg-perl"; "libdbi-perl"; "libfile-which-perl"; "libfunction-parameters-perl"; "libmoo-perl"; "libtry-tiny-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.29-1"
+"url" -> "https://metacpan.org/release/Test-PostgreSQL"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libuser"
+"deps" -> { "libc6"; "libglib2.0-0"; "libpam0g"; "libpopt0"; "libselinux1"; "libuser1" }
+"mode" -> "apt"
+"version" -> "1:0.63~dfsg-4build1"
+"url" -> "https://pagure.io/libuser/"
+)

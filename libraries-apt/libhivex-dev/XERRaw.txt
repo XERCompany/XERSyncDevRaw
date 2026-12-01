@@ -1,0 +1,7 @@
+(
+"target" -> "libhivex-dev"
+"deps" -> { "libhivex0" }
+"mode" -> "apt"
+"version" -> "1.3.21-1ubuntu5"
+"url" -> "http://libguestfs.org/"
+)

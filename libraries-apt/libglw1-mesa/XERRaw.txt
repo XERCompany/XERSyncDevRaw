@@ -1,0 +1,7 @@
+(
+"target" -> "libglw1-mesa"
+"deps" -> { "libc6"; "libgl1"; "libx11-6"; "libxm4"; "libxt6" }
+"mode" -> "apt"
+"version" -> "8.0.0-1.1build1"
+"url" -> "http://mesa3d.sourceforge.net/"
+)

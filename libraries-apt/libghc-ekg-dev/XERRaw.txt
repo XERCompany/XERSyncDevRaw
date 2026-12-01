@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ekg-dev"
+"deps" -> { "libghc-ekg-data"; "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.4.0.15-6build5"
+"url" -> "https://github.com/tibbe/ekg"
+)

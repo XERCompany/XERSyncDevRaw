@@ -1,0 +1,7 @@
+(
+"target" -> "libcctz-dev"
+"deps" -> { "libcctz2" }
+"mode" -> "apt"
+"version" -> "2.3+dfsg1-3build1"
+"url" -> "https://github.com/google/cctz"
+)

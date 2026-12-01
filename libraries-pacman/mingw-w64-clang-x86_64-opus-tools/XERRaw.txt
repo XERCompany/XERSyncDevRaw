@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-opus-tools"
+"deps" -> { "mingw-w64-clang-x86_64-flac"; "mingw-w64-clang-x86_64-libogg"; "mingw-w64-clang-x86_64-opus"; "mingw-w64-clang-x86_64-opusfile"; "mingw-w64-clang-x86_64-libopusenc" }
+"mode" -> "pacman"
+"version" -> "0.2-6"
+"url" -> "https://www.opus-codec.org/"
+)

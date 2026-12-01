@@ -1,0 +1,7 @@
+(
+"target" -> "libappimage0"
+"deps" -> { "libarchive13"; "libc6"; "libcairo2"; "libglib2.0-0"; "libsquashfuse0" }
+"mode" -> "apt"
+"version" -> "0.1.10+dfsg-0ubuntu1"
+"url" -> "https://github.com/AppImage/libappimage"
+)

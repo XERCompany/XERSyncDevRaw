@@ -1,0 +1,6 @@
+(
+"target" -> "libc6-m68k-cross"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.35-0ubuntu3cross4"
+)

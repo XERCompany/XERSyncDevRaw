@@ -1,0 +1,7 @@
+(
+"target" -> "libvmatch-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.1+dfsg-7"
+"url" -> "http://www.vmatch.de"
+)

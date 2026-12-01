@@ -1,0 +1,7 @@
+(
+"target" -> "libkiokudb-backend-dbi-perl"
+"deps" -> { "libclass-accessor-grouped-perl"; "libclass-load-perl"; "libdata-stream-bulk-perl"; "libdbi-perl"; "libdbix-class-perl"; "libjson-perl"; "libkiokudb-perl"; "liblist-moreutils-perl"; "libmoose-perl"; "libmoosex-types-perl"; "libnamespace-autoclean-perl"; "libnamespace-clean-perl"; "libsearch-gin-perl"; "libsql-abstract-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.23-2"
+"url" -> "https://metacpan.org/release/KiokuDB-Backend-DBI"
+)

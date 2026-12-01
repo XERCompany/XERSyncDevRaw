@@ -1,0 +1,7 @@
+(
+"target" -> "libmircookie2"
+"deps" -> { "libc6"; "libgcc-s1"; "libnettle8"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.7.0-0ubuntu3"
+"url" -> "https://mir-server.io/"
+)

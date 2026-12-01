@@ -1,0 +1,7 @@
+(
+"target" -> "libgraph-easy-as-svg-perl"
+"deps" -> { "libgraph-easy-perl"; "libimage-info-perl" }
+"mode" -> "apt"
+"version" -> "0.28-1"
+"url" -> "https://metacpan.org/release/Graph-Easy-As_svg"
+)

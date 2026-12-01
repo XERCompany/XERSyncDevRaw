@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-blaze-textual-prof"
+"deps" -> { "libghc-blaze-textual-dev" }
+"mode" -> "apt"
+"version" -> "0.2.1.0-9build2"
+"url" -> "http://github.com/bos/blaze-textual"
+)

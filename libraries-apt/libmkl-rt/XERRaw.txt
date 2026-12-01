@@ -1,0 +1,7 @@
+(
+"target" -> "libmkl-rt"
+"deps" -> { "libc6"; "libmkl-meta-interface"; "libmkl-meta-threading"; "libmkl-meta-computational"; "libmkl-locale"; "libblas3"; "liblapack3" }
+"mode" -> "apt"
+"version" -> "2020.4.304-2ubuntu3"
+"url" -> "https://software.intel.com/en-us/mkl"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libspiro"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1~20240903-1"
+"url" -> "https://libspiro.sourceforge.io/"
+)

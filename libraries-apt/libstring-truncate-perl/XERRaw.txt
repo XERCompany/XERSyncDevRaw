@@ -1,0 +1,7 @@
+(
+"target" -> "libstring-truncate-perl"
+"deps" -> { "libsub-install-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "1.100602-1.1"
+"url" -> "https://metacpan.org/release/String-Truncate"
+)

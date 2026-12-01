@@ -1,0 +1,7 @@
+(
+"target" -> "libgluegen2-build-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.2-8"
+"url" -> "http://jogamp.org"
+)

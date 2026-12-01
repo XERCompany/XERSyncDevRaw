@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-vector-space-prof"
+"deps" -> { "libghc-vector-space-dev" }
+"mode" -> "apt"
+"version" -> "0.16-1build2"
+"url" -> "http://hackage.haskell.org/package/vector-space"
+)

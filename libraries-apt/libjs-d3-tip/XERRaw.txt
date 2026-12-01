@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-d3-tip"
+"deps" -> { "libjs-d3" }
+"mode" -> "apt"
+"version" -> "0.7.1-2"
+"url" -> "https://github.com/Caged/d3-tip"
+)

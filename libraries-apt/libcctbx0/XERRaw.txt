@@ -1,0 +1,7 @@
+(
+"target" -> "libcctbx0"
+"deps" -> { "libboost-numpy1.74.0"; "libboost-python1.74.0"; "libboost-thread1.74.0"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2021.12+ds1-4ubuntu1"
+"url" -> "https://github.com/cctbx/cctbx_project"
+)

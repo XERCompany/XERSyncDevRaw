@@ -1,0 +1,7 @@
+(
+"target" -> "libgcc-10-dev-armhf-cross"
+"deps" -> { "libgcc-s1-armhf-cross"; "libgomp1-armhf-cross"; "libatomic1-armhf-cross"; "libasan6-armhf-cross"; "libubsan1-armhf-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-8ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

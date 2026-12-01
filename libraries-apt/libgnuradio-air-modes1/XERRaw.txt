@@ -1,0 +1,7 @@
+(
+"target" -> "libgnuradio-air-modes1"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnuradio-pmt3.10.1"; "libgnuradio-runtime3.10.1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.0.20210211-2build2"
+"url" -> "https://github.com/bistromath/gr-air-modes"
+)

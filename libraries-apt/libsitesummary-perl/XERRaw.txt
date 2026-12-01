@@ -1,0 +1,7 @@
+(
+"target" -> "libsitesummary-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.51"
+"url" -> "https://wiki.debian.org/DebianEdu/HowTo/SiteSummary"
+)

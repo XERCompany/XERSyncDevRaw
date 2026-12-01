@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-http-client-restricted-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.0.3-2build2"
+"url" -> "https://hackage.haskell.org/package/http-client-restricted"
+)

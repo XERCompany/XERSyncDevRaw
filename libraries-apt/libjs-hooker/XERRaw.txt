@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-hooker"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.3+~0.2.31-1"
+"url" -> "https://github.com/cowboy/javascript-hooker"
+)

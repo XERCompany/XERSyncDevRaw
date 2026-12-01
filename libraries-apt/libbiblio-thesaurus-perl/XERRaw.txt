@@ -1,0 +1,7 @@
+(
+"target" -> "libbiblio-thesaurus-perl"
+"deps" -> { "libcgi-pm-perl" }
+"mode" -> "apt"
+"version" -> "0.43-2.1"
+"url" -> "https://metacpan.org/release/Biblio-Thesaurus"
+)

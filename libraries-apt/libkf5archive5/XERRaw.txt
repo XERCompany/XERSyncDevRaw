@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5archive5"
+"deps" -> { "libbz2-1.0"; "libc6"; "liblzma5"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/karchive"
+)

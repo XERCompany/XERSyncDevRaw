@@ -1,0 +1,7 @@
+(
+"target" -> "libjfreesvg-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.1-2"
+"url" -> "http://www.jfree.org/jfreesvg"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpstoedit-dev"
+"deps" -> { "libpstoedit0c2a"; "libmagick++-dev"; "libplot-dev" }
+"mode" -> "apt"
+"version" -> "3.78-1"
+"url" -> "http://www.pstoedit.net/"
+)

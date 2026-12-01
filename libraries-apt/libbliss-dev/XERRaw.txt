@@ -1,0 +1,7 @@
+(
+"target" -> "libbliss-dev"
+"deps" -> { "libbliss2"; "libbliss-dev-common"; "libgmp-dev" }
+"mode" -> "apt"
+"version" -> "0.73-5"
+"url" -> "http://www.tcs.hut.fi/Software/bliss/"
+)

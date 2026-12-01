@@ -1,0 +1,7 @@
+(
+"target" -> "librust-termios-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.3-1"
+"url" -> "https://github.com/dcuddeback/termios-rs"
+)

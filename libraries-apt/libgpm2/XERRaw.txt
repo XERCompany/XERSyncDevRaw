@@ -1,0 +1,7 @@
+(
+"target" -> "libgpm2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.20.7-10build1"
+"url" -> "https://nico.schottelius.org/software/gpm/"
+)

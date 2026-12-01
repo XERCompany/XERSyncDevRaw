@@ -1,0 +1,6 @@
+(
+"target" -> "libimage-imlib2-perl"
+"deps" -> { "libc6"; "libimlib2" }
+"mode" -> "apt"
+"version" -> "2.03-1build10"
+)

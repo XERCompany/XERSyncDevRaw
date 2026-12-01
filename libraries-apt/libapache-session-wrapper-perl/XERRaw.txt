@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-session-wrapper-perl"
+"deps" -> { "libapache-session-perl"; "libparams-validate-perl"; "libclass-container-perl"; "libexception-class-perl" }
+"mode" -> "apt"
+"version" -> "0.34-3"
+"url" -> "https://metacpan.org/release/Apache-Session-Wrapper"
+)

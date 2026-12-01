@@ -1,0 +1,7 @@
+(
+"target" -> "libparlatype-dev"
+"deps" -> { "libparlatype5"; "libglib2.0-dev"; "libgtk-3-dev" }
+"mode" -> "apt"
+"version" -> "3.0-2"
+"url" -> "https://www.parlatype.org/"
+)

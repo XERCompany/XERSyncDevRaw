@@ -1,0 +1,7 @@
+(
+"target" -> "libndpi-dev"
+"deps" -> { "libndpi4.2"; "libgcrypt20-dev" }
+"mode" -> "apt"
+"version" -> "4.2-2"
+"url" -> "http://www.ntop.org/products/ndpi/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgnomecanvasmm-2.6-1v5"
+"deps" -> { "libart-2.0-2"; "libatkmm-1.6-1v5"; "libc6"; "libgcc-s1"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libglibmm-2.4-1v5"; "libgnomecanvas2-0"; "libgtkmm-2.4-1v5"; "libpangomm-1.4-1v5"; "libsigc++-2.0-0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.26.0-3.1build1"
+"url" -> "http://www.gtkmm.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblwp-authen-oauth2-perl"
+"deps" -> { "libhttp-message-perl"; "libjson-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.18-1"
+"url" -> "https://metacpan.org/release/LWP-Authen-OAuth2"
+)

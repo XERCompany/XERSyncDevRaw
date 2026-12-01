@@ -1,0 +1,7 @@
+(
+"target" -> "libgeonames-dev"
+"deps" -> { "libgeonames0"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.2+17.04.20170220-0ubuntu4"
+"url" -> "https://launchpad.net/geonames"
+)

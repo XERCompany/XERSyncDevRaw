@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-icestorm"
+"deps" -> { "mingw-w64-clang-x86_64-libftdi" }
+"mode" -> "pacman"
+"version" -> "0.0.r822.1a40ae7-2"
+"url" -> "http://www.clifford.at/icestorm/"
+)

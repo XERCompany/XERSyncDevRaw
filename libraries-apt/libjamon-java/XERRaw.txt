@@ -1,0 +1,7 @@
+(
+"target" -> "libjamon-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.7-7"
+"url" -> "http://jamonapi.sourceforge.net"
+)

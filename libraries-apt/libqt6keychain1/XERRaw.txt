@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6keychain1"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libqt6core6"; "libqt6dbus6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.13.2-5"
+"url" -> "https://github.com/frankosterfeld/qtkeychain"
+)

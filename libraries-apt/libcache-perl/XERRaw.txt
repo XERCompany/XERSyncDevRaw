@@ -1,0 +1,7 @@
+(
+"target" -> "libcache-perl"
+"deps" -> { "libfile-nfslock-perl"; "libio-string-perl"; "libheap-perl"; "libtimedate-perl" }
+"mode" -> "apt"
+"version" -> "2.11-1.1"
+"url" -> "https://metacpan.org/release/Cache"
+)

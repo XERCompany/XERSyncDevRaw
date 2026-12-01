@@ -1,0 +1,7 @@
+(
+"target" -> "libcache-memcached-managed-perl"
+"deps" -> { "libcache-memcached-perl" }
+"mode" -> "apt"
+"version" -> "0.26-1"
+"url" -> "https://metacpan.org/release/Cache-Memcached-Managed"
+)

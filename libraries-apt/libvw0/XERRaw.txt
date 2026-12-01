@@ -1,0 +1,7 @@
+(
+"target" -> "libvw0"
+"deps" -> { "libboost-program-options1.74.0"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "8.6.1.dfsg1-1build3"
+"url" -> "http://hunch.net/~vw/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-address-xs-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.04-1build6"
+"url" -> "https://metacpan.org/release/Email-Address-XS"
+)

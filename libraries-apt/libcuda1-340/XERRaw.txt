@@ -1,0 +1,6 @@
+(
+"target" -> "libcuda1-340"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "340.108-0ubuntu8"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cryptonite-conduit-prof"
+"deps" -> { "libghc-cryptonite-conduit-dev" }
+"mode" -> "apt"
+"version" -> "0.2.2-5build4"
+"url" -> "https://github.com/haskell-crypto/cryptonite-conduit"
+)

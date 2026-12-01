@@ -1,0 +1,7 @@
+(
+"target" -> "lib32gphobos1-s390x-cross"
+"deps" -> { "lib32gcc-s1-s390x-cross"; "libc6-s390-s390x-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-8ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

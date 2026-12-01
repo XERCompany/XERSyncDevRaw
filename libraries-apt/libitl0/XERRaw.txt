@@ -1,0 +1,7 @@
+(
+"target" -> "libitl0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.8.0-2"
+"url" -> "http://www.arabeyes.org/project.php?proj=ITL"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-raw-strings-qq-prof"
+"deps" -> { "libghc-raw-strings-qq-dev" }
+"mode" -> "apt"
+"version" -> "1.1-3build2"
+"url" -> "https://github.com/23Skidoo/raw-strings-qq"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5positioning5"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.15.3+dfsg-3"
+"url" -> "https://doc.qt.io/qt-5/qtlocation-index.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdjconsole-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.3-3build1"
+"url" -> "http://djplay.sourceforge.net/"
+)

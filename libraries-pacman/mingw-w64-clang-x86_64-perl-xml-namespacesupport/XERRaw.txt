@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-xml-namespacesupport"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "1.12-2"
+"url" -> "https://metacpan.org/dist/XML-NamespaceSupport"
+)

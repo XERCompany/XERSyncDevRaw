@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-dump-oneline-perl"
+"deps" -> { "libdata-dmp-perl" }
+"mode" -> "apt"
+"version" -> "0.080-1"
+"url" -> "https://metacpan.org/release/Data-Dump-OneLine"
+)

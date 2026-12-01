@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphviz-perl"
+"deps" -> { "libipc-run-perl"; "libparse-recdescent-perl"; "libxml-twig-perl"; "libxml-xpath-perl" }
+"mode" -> "apt"
+"version" -> "2.24-1"
+"url" -> "https://metacpan.org/release/GraphViz"
+)

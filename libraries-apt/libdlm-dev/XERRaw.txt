@@ -1,0 +1,7 @@
+(
+"target" -> "libdlm-dev"
+"deps" -> { "libdlm3" }
+"mode" -> "apt"
+"version" -> "4.1.1-1build1"
+"url" -> "https://pagure.io/dlm"
+)

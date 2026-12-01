@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-frameworkadmin-java"
+"deps" -> { "libequinox-common-java" }
+"mode" -> "apt"
+"version" -> "2.2.0+eclipse4.21-1"
+"url" -> "http://www.eclipse.org/equinox/p2/"
+)

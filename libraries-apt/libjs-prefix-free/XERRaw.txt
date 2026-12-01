@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-prefix-free"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.10+repack-4"
+"url" -> "https://leaverou.github.io/prefixfree/"
+)

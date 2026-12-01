@@ -1,0 +1,7 @@
+(
+"target" -> "libfreefare-dev"
+"deps" -> { "libfreefare0"; "libnfc-dev" }
+"mode" -> "apt"
+"version" -> "0.4.0-2.1build1"
+"url" -> "https://code.google.com/p/libfreefare/"
+)

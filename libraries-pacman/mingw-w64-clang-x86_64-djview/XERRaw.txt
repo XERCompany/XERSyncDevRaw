@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-djview"
+"deps" -> { "mingw-w64-clang-x86_64-djvulibre"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-qt6-5compat"; "mingw-w64-clang-x86_64-qt6-base" }
+"mode" -> "pacman"
+"version" -> "4.12.3-1"
+"url" -> "https://djvu.sourceforge.io/djview4.html"
+)

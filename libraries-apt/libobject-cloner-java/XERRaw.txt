@@ -1,0 +1,7 @@
+(
+"target" -> "libobject-cloner-java"
+"deps" -> { "libobjenesis-java" }
+"mode" -> "apt"
+"version" -> "0.2~git95dba2c-2"
+"url" -> "https://github.com/kamranzafar/object-cloner"
+)

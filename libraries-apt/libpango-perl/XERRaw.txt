@@ -1,0 +1,7 @@
+(
+"target" -> "libpango-perl"
+"deps" -> { "libc6"; "libcairo2"; "libglib2.0-0"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libcairo-perl"; "libglib-perl" }
+"mode" -> "apt"
+"version" -> "1.227-3build3"
+"url" -> "http://gtk2-perl.sourceforge.net/"
+)

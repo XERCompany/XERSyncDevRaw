@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-tacacsplus-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.28-1build2"
+"url" -> "https://metacpan.org/release/Authen-TacacsPlus"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-choose-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.745-1"
+"url" -> "https://metacpan.org/release/Term-Choose"
+)

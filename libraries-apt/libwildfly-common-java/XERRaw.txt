@@ -1,0 +1,7 @@
+(
+"target" -> "libwildfly-common-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5.4-1"
+"url" -> "http://wildfly.org/"
+)

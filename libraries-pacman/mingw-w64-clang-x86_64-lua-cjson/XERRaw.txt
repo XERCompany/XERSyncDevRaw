@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-lua-cjson"
+"deps" -> { "mingw-w64-clang-x86_64-lua" }
+"mode" -> "pacman"
+"version" -> "2.1.0.20-1"
+"url" -> "https://github.com/openresty/lua-cjson"
+)

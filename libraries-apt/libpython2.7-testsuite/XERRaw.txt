@@ -1,0 +1,6 @@
+(
+"target" -> "libpython2.7-testsuite"
+"deps" -> { "libpython2.7-stdlib" }
+"mode" -> "apt"
+"version" -> "2.7.18-13ubuntu1"
+)

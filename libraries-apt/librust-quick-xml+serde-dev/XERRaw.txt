@@ -1,0 +1,6 @@
+(
+"target" -> "librust-quick-xml+serde-dev"
+"deps" -> { "librust-quick-xml-dev" }
+"mode" -> "apt"
+"version" -> "0.20.0-1"
+)

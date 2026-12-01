@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5kmahjongglib5"
+"deps" -> { "libc6"; "libkf5completion5"; "libkf5configcore5"; "libkf5configwidgets5"; "libkf5i18n5"; "libkf5widgetsaddons5"; "libqt5core5a"; "libqt5gui5"; "libqt5svg5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://games.kde.org/"
+)

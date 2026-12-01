@@ -1,0 +1,7 @@
+(
+"target" -> "libmirplatform-dev"
+"deps" -> { "libmirplatform23"; "libmircommon-dev"; "libboost-program-options-dev" }
+"mode" -> "apt"
+"version" -> "2.7.0-0ubuntu3"
+"url" -> "https://mir-server.io/"
+)

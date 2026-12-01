@@ -1,0 +1,7 @@
+(
+"target" -> "libgcr-ui-3-1"
+"deps" -> { "libgck-1-0"; "libgcr-base-3-1"; "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0" }
+"mode" -> "apt"
+"version" -> "3.40.0-4"
+"url" -> "https://wiki.gnome.org/Projects/GnomeKeyring"
+)

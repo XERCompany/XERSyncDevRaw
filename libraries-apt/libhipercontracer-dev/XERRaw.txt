@@ -1,0 +1,7 @@
+(
+"target" -> "libhipercontracer-dev"
+"deps" -> { "libboost-date-time-dev"; "libboost-filesystem-dev"; "libboost-iostreams-dev"; "libboost-log-dev"; "libboost-system-dev"; "libboost-thread-dev"; "libhipercontracer1" }
+"mode" -> "apt"
+"version" -> "1.6.5-1"
+"url" -> "https://www.uni-due.de/~be0001/hipercontracer/"
+)

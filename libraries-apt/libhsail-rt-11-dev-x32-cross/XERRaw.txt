@@ -1,0 +1,7 @@
+(
+"target" -> "libhsail-rt-11-dev-x32-cross"
+"deps" -> { "libgcc-11-dev-x32-cross"; "libhsail-rt0-x32-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-16ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

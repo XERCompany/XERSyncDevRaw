@@ -1,0 +1,7 @@
+(
+"target" -> "libconfigreader-simple-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.295-1"
+"url" -> "https://metacpan.org/release/ConfigReader-Simple"
+)

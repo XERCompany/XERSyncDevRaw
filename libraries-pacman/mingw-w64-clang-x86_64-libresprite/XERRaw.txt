@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libresprite"
+"deps" -> { "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-giflib"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libwebp"; "mingw-w64-clang-x86_64-pixman"; "mingw-w64-clang-x86_64-sdl2-image"; "mingw-w64-clang-x86_64-tinyxml2"; "mingw-w64-clang-x86_64-v8"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-libarchive" }
+"mode" -> "pacman"
+"version" -> "1.3-2"
+"url" -> "https://libresprite.github.io/"
+)

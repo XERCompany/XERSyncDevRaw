@@ -1,0 +1,7 @@
+(
+"target" -> "libsql-splitstatement-perl"
+"deps" -> { "libclass-accessor-perl"; "liblist-moreutils-perl"; "libregexp-common-perl"; "libsql-tokenizer-perl" }
+"mode" -> "apt"
+"version" -> "1.00023-1"
+"url" -> "https://metacpan.org/release/SQL-SplitStatement"
+)

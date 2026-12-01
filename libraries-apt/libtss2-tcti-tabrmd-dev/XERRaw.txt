@@ -1,0 +1,7 @@
+(
+"target" -> "libtss2-tcti-tabrmd-dev"
+"deps" -> { "libtss2-tcti-tabrmd0" }
+"mode" -> "apt"
+"version" -> "2.4.0-1"
+"url" -> "https://github.com/intel/tpm2-abrmd"
+)

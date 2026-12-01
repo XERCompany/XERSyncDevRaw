@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-www-mechanize-perl"
+"deps" -> { "libcarp-assert-more-perl"; "libhtml-form-perl"; "libhtml-parser-perl"; "libhttp-server-simple-perl"; "libtest-longstring-perl"; "liburi-perl"; "libwww-mechanize-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.54-1"
+"url" -> "https://metacpan.org/release/Test-WWW-Mechanize"
+)

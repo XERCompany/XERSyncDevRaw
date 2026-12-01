@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-class-tree-nestedset-perl"
+"deps" -> { "libdbicx-testdatabase-perl"; "libdbix-class-perl" }
+"mode" -> "apt"
+"version" -> "0.10-1.1"
+"url" -> "http://search.cpan.org/dist/DBIx-Class-Tree-NestedSet/"
+)

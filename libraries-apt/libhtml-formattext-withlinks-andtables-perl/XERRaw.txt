@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-formattext-withlinks-andtables-perl"
+"deps" -> { "libhtml-format-perl"; "libhtml-formattext-withlinks-perl"; "libhtml-tree-perl" }
+"mode" -> "apt"
+"version" -> "0.07-1"
+"url" -> "https://metacpan.org/release/HTML-FormatText-WithLinks-AndTables"
+)

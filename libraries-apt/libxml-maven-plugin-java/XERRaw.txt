@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-maven-plugin-java"
+"deps" -> { "libmaven3-core-java"; "libplexus-io-java"; "libplexus-resources-java"; "libxerces2-java"; "libxml-commons-resolver1.1-java" }
+"mode" -> "apt"
+"version" -> "1.0.1-4"
+"url" -> "https://github.com/mojohaus/xml-maven-plugin/"
+)

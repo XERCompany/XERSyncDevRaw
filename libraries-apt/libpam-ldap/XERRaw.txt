@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-ldap"
+"deps" -> { "libc6"; "libcrypt1"; "libldap-2.5-0"; "libpam0g"; "libpam-runtime" }
+"mode" -> "apt"
+"version" -> "186-4ubuntu2"
+"url" -> "http://www.padl.com/OSS/pam_ldap.html"
+)

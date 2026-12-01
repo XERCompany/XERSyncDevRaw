@@ -1,0 +1,7 @@
+(
+"target" -> "libyaml-0-2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.2.2-1build2"
+"url" -> "https://github.com/yaml/libyaml"
+)

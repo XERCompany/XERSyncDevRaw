@@ -1,0 +1,7 @@
+(
+"target" -> "libnids1.21"
+"deps" -> { "libc6"; "libglib2.0-0"; "libnet1"; "libpcap0.8" }
+"mode" -> "apt"
+"version" -> "1.25-1"
+"url" -> "https://github.com/MITRECND/libnids/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgnome-bluetooth-3.0-13"
+"deps" -> { "libc6"; "libglib2.0-0"; "libudev1"; "libupower-glib3" }
+"mode" -> "apt"
+"version" -> "42.0-5"
+"url" -> "https://wiki.gnome.org/Projects/GnomeBluetooth"
+)

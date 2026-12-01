@@ -1,0 +1,7 @@
+(
+"target" -> "libcmark-gfm-extensions0.29.0.gfm.3"
+"deps" -> { "libc6"; "libcmark-gfm0.29.0.gfm.3" }
+"mode" -> "apt"
+"version" -> "0.29.0.gfm.3-3"
+"url" -> "https://github.com/github/cmark"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libopenjp2-7"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.4.0-6ubuntu0.5"
+"url" -> "https://www.openjpeg.org"
+)

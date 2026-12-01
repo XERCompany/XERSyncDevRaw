@@ -1,0 +1,7 @@
+(
+"target" -> "libtermkey1"
+"deps" -> { "libc6"; "libunibilium4" }
+"mode" -> "apt"
+"version" -> "0.22-1"
+"url" -> "http://www.leonerd.org.uk/code/libtermkey/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5sql5-mysql"
+"deps" -> { "libc6"; "libmysqlclient21"; "libqt5core5a"; "libqt5sql5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.15.3+dfsg-2"
+"url" -> "https://www.qt.io/developers/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-cninja"
+"deps" -> { "mingw-w64-clang-x86_64-cmake"; "mingw-w64-clang-x86_64-clang"; "mingw-w64-clang-x86_64-lld"; "mingw-w64-clang-x86_64-ninja"; "mingw-w64-clang-x86_64-libc++" }
+"mode" -> "pacman"
+"version" -> "3.7.9-2"
+"url" -> "https://github.com/jcelerier/cninja"
+)

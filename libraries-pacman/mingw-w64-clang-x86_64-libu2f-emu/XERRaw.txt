@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libu2f-emu"
+"deps" -> { "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "0.0.0.r148.gd1c4b9c-2"
+"url" -> "https://github.com/Agnoctopus/libu2f-emu"
+)

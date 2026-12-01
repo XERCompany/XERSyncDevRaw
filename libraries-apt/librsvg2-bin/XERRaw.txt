@@ -1,0 +1,7 @@
+(
+"target" -> "librsvg2-bin"
+"deps" -> { "librsvg2-2"; "libc6"; "libcairo2"; "libgcc-s1"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libxml2" }
+"mode" -> "apt"
+"version" -> "2.52.5+dfsg-3"
+"url" -> "https://wiki.gnome.org/Projects/LibRsvg"
+)

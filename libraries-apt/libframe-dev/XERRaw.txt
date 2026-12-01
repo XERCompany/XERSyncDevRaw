@@ -1,0 +1,7 @@
+(
+"target" -> "libframe-dev"
+"deps" -> { "libframe6" }
+"mode" -> "apt"
+"version" -> "2.5.0daily13.06.05+16.10.20160809-0ubuntu3"
+"url" -> "https://launchpad.net/frame"
+)

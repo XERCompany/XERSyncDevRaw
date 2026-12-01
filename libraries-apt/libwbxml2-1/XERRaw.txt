@@ -1,0 +1,7 @@
+(
+"target" -> "libwbxml2-1"
+"deps" -> { "libc6"; "libexpat1" }
+"mode" -> "apt"
+"version" -> "0.11.7+dfsg-1"
+"url" -> "https://github.com/libwbxml/libwbxml"
+)

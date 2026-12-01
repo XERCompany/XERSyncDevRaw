@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-lambdahack-prof"
+"deps" -> { "libghc-lambdahack-dev" }
+"mode" -> "apt"
+"version" -> "0.9.5.0-3build1"
+"url" -> "https://github.com/LambdaHack/LambdaHack"
+)

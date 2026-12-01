@@ -1,0 +1,7 @@
+(
+"target" -> "libgtksourceview-5-0"
+"deps" -> { "libc6"; "libcairo2"; "libfontconfig1"; "libfribidi0"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-4-1"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpangoft2-1.0-0"; "libpcre2-8-0"; "libxml2"; "libgtksourceview-5-common" }
+"mode" -> "apt"
+"version" -> "5.4.0-1"
+"url" -> "https://wiki.gnome.org/Projects/GtkSourceView"
+)

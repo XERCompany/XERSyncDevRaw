@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-help-ru"
+"deps" -> { "libreoffice-common"; "libreoffice-l10n-ru"; "libreoffice-help-common" }
+"mode" -> "apt"
+"version" -> "1:7.3.7-0ubuntu0.22.04.13"
+"url" -> "http://www.libreoffice.org"
+)

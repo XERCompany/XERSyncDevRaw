@@ -1,0 +1,7 @@
+(
+"target" -> "libmpc3"
+"deps" -> { "libc6"; "libgmp10"; "libmpfr6" }
+"mode" -> "apt"
+"version" -> "1.2.1-2build1"
+"url" -> "http://www.multiprecision.org/mpc/"
+)

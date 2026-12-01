@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-json-escape-perl"
+"deps" -> { "libjson-perl"; "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "0.2-1.1"
+"url" -> "http://search.cpan.org/dist/Template-Plugin-JSON-Escape/"
+)

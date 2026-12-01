@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-alien-build-plugin-download-gitlab"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-alien-build"; "mingw-w64-clang-x86_64-perl-path-tiny"; "mingw-w64-clang-x86_64-perl-uri" }
+"mode" -> "pacman"
+"version" -> "0.01-2"
+"url" -> "https://metacpan.org/dist/Alien-Build-Plugin-Download-GitLab"
+)

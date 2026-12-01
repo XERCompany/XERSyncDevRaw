@@ -1,0 +1,7 @@
+(
+"target" -> "libcifpp2"
+"deps" -> { "libboost-iostreams1.74.0"; "libc6"; "libgcc-s1"; "libstdc++6"; "libcifpp-data" }
+"mode" -> "apt"
+"version" -> "2.0.5-1build1"
+"url" -> "https://github.com/PDB-REDO/libcifpp"
+)

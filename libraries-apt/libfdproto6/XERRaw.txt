@@ -1,0 +1,7 @@
+(
+"target" -> "libfdproto6"
+"deps" -> { "libc6"; "libidn12" }
+"mode" -> "apt"
+"version" -> "1.2.1-8build1"
+"url" -> "http://www.freediameter.net/trac/"
+)

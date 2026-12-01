@@ -1,0 +1,7 @@
+(
+"target" -> "libmagma-dev"
+"deps" -> { "libmagma2"; "libmagma-sparse2" }
+"mode" -> "apt"
+"version" -> "2.5.4+ds-3"
+"url" -> "https://icl.cs.utk.edu/magma/"
+)

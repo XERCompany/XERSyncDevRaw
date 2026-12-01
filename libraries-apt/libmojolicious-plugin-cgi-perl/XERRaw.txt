@@ -1,0 +1,7 @@
+(
+"target" -> "libmojolicious-plugin-cgi-perl"
+"deps" -> { "libio-pipely-perl"; "libmojolicious-perl" }
+"mode" -> "apt"
+"version" -> "0.40-1"
+"url" -> "https://metacpan.org/release/Mojolicious-Plugin-CGI"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libventrilo3-0"
+"deps" -> { "libc6"; "libgsm1"; "libopus0"; "libspeex1" }
+"mode" -> "apt"
+"version" -> "1.2.5-4.1build1"
+"url" -> "http://www.mangler.org"
+)

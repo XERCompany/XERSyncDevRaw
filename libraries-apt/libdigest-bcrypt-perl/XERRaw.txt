@@ -1,0 +1,7 @@
+(
+"target" -> "libdigest-bcrypt-perl"
+"deps" -> { "libcrypt-eksblowfish-perl" }
+"mode" -> "apt"
+"version" -> "1.209-3"
+"url" -> "https://metacpan.org/release/Digest-Bcrypt"
+)

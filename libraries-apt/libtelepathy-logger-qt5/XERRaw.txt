@@ -1,0 +1,7 @@
+(
+"target" -> "libtelepathy-logger-qt5"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libqt5core5a"; "libqt5dbus5"; "libstdc++6"; "libtelepathy-glib0"; "libtelepathy-logger3"; "libtelepathy-qt5-0" }
+"mode" -> "apt"
+"version" -> "17.09.0-1"
+"url" -> "https://projects.kde.org/projects/extragear/network/telepathy/telepathy-logger-qt"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpgpool0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "4.1.4-6build1"
+"url" -> "https://www.pgpool.net/mediawiki/index.php/Main_Page"
+)

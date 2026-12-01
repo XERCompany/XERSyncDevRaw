@@ -1,0 +1,7 @@
+(
+"target" -> "libopm-upscaling"
+"deps" -> { "libblas3"; "libc6"; "libgcc-s1"; "libgomp1"; "liblapack3"; "libopenmpi3"; "libstdc++6"; "libumfpack5" }
+"mode" -> "apt"
+"version" -> "2021.10-4"
+"url" -> "http://opm-project.org"
+)

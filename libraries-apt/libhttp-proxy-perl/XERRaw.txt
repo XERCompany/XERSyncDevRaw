@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-proxy-perl"
+"deps" -> { "libhttp-daemon-perl"; "libio-socket-ip-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.304-4"
+"url" -> "https://metacpan.org/release/HTTP-Proxy"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libchm-dev"
+"deps" -> { "libchm1" }
+"mode" -> "apt"
+"version" -> "2:0.40a-7"
+"url" -> "https://github.com/jedwing/CHMLib"
+)

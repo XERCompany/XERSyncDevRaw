@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-paraview"
+"deps" -> { "mingw-w64-clang-x86_64-adios2"; "mingw-w64-clang-x86_64-anari-sdk"; "mingw-w64-clang-x86_64-alembic"; "mingw-w64-clang-x86_64-double-conversion"; "mingw-w64-clang-x86_64-cgns"; "mingw-w64-clang-x86_64-ffmpeg"; "mingw-w64-clang-x86_64-fmt"; "mingw-w64-clang-x86_64-hdf5"; "mingw-w64-clang-x86_64-jsoncpp"; "mingw-w64-clang-x86_64-liblas"; "mingw-w64-clang-x86_64-lz4"; "mingw-w64-clang-x86_64-netcdf"; "mingw-w64-clang-x86_64-opencascade"; "mingw-w64-clang-x86_64-openvdb"; "mingw-w64-clang-x86_64-pugixml"; "mingw-w64-clang-x86_64-protobuf"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-qt6-5compat"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-qt6-tools"; "mingw-w64-clang-x86_64-tbb"; "mingw-w64-clang-x86_64-viskores"; "mingw-w64-clang-x86_64-vtk"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-gdal"; "mingw-w64-clang-x86_64-gl2ps"; "mingw-w64-clang-x86_64-openturns"; "mingw-w64-clang-x86_64-pdal"; "mingw-w64-clang-x86_64-seacas" }
+"mode" -> "pacman"
+"version" -> "6.1.1-4"
+"url" -> "https://www.paraview.org/"
+)

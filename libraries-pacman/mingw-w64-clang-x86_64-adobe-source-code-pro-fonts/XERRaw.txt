@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-adobe-source-code-pro-fonts"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.042u+1.062i+1.026vf-1"
+"url" -> "https://adobe-fonts.github.io/source-code-pro/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-role-tiny"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "2.002005-2"
+"url" -> "https://metacpan.org/dist/Role-Tiny"
+)

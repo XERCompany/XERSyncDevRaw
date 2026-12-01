@@ -1,0 +1,7 @@
+(
+"target" -> "libnetty-tcnative-jni"
+"deps" -> { "libapr1"; "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "2.0.28-1build1"
+"url" -> "https://github.com/netty/netty-tcnative/"
+)

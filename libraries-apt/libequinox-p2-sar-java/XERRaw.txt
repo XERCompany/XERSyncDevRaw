@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-p2-sar-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.0+eclipse4.21-1"
+"url" -> "http://www.eclipse.org/equinox/p2/"
+)

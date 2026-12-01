@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-preferences-java"
+"deps" -> { "libequinox-common-java"; "libequinox-registry-java" }
+"mode" -> "apt"
+"version" -> "3.8.200+eclipse4.19-1"
+"url" -> "http://www.eclipse.org/equinox/bundles/"
+)

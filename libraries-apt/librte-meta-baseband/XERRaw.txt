@@ -1,0 +1,7 @@
+(
+"target" -> "librte-meta-baseband"
+"deps" -> { "librte-baseband-acc100-22"; "librte-baseband-fpga-5gnr-fec22"; "librte-baseband-fpga-lte-fec22"; "librte-baseband-la12xx22"; "librte-baseband-null22"; "librte-baseband-turbo-sw22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://www.dpdk.org"
+)

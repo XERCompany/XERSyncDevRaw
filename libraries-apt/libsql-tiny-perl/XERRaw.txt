@@ -1,0 +1,7 @@
+(
+"target" -> "libsql-tiny-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.04-1"
+"url" -> "https://metacpan.org/release/SQL-Tiny"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgtk-layer-shell-dev"
+"deps" -> { "libgtk-layer-shell0" }
+"mode" -> "apt"
+"version" -> "0.7.0-1"
+"url" -> "https://github.com/wmww/gtk-layer-shell"
+)

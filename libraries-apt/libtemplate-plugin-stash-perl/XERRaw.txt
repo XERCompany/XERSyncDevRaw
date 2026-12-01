@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-stash-perl"
+"deps" -> { "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "1.006-1.1"
+"url" -> "https://metacpan.org/release/Template-Plugin-Stash"
+)

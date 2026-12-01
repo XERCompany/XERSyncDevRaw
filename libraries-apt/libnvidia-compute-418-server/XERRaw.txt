@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-compute-418-server"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "418.226.00-0ubuntu4"
+"url" -> "http://www.nvidia.com"
+)

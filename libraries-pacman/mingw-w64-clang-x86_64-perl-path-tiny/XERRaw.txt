@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-path-tiny"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "0.150-2"
+"url" -> "https://metacpan.org/dist/Path-Tiny"
+)

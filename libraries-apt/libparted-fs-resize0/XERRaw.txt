@@ -1,0 +1,7 @@
+(
+"target" -> "libparted-fs-resize0"
+"deps" -> { "libc6"; "libparted2" }
+"mode" -> "apt"
+"version" -> "3.4-2build1"
+"url" -> "https://www.gnu.org/software/parted"
+)

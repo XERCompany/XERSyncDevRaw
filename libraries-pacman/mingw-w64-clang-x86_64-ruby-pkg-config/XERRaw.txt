@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ruby-pkg-config"
+"deps" -> { "mingw-w64-clang-x86_64-ruby" }
+"mode" -> "pacman"
+"version" -> "1.6.8-1"
+"url" -> "https://github.com/ruby-gnome2/pkg-config"
+)

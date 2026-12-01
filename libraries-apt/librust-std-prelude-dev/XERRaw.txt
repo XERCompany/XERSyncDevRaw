@@ -1,0 +1,6 @@
+(
+"target" -> "librust-std-prelude-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.12-1"
+)

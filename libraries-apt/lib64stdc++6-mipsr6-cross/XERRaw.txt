@@ -1,0 +1,7 @@
+(
+"target" -> "lib64stdc++6-mipsr6-cross"
+"deps" -> { "lib64gcc-s1-mipsr6-cross"; "libc6-mips64-mipsr6-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-1ubuntu1cross2"
+"url" -> "http://gcc.gnu.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjsch-java"
+"deps" -> { "libjzlib-java" }
+"mode" -> "apt"
+"version" -> "0.1.55-1"
+"url" -> "http://www.jcraft.com/jsch/"
+)

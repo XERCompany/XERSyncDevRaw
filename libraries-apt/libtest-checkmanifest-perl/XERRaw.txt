@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-checkmanifest-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.42-1"
+"url" -> "https://metacpan.org/release/Test-CheckManifest"
+)

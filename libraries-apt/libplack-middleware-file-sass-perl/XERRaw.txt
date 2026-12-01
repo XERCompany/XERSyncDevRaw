@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-middleware-file-sass-perl"
+"deps" -> { "libplack-perl" }
+"mode" -> "apt"
+"version" -> "0.03-4.1"
+"url" -> "http://search.cpan.org/dist/plack-middleware-file-sass/"
+)

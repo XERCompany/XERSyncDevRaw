@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mathjax2"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.7.9-1"
+"url" -> "https://www.mathjax.org/"
+)

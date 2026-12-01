@@ -1,0 +1,7 @@
+(
+"target" -> "libmarble-dev"
+"deps" -> { "libastro-dev"; "libmarblewidget-qt5-28"; "libqt5svg5-dev"; "libqt5webkit5-dev"; "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://marble.kde.org/"
+)

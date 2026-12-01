@@ -1,0 +1,7 @@
+(
+"target" -> "libstarpumpi-1.3-3"
+"deps" -> { "libc6"; "libopenmpi3"; "libstarpu-1.3-8" }
+"mode" -> "apt"
+"version" -> "1.3.9+dfsg-1"
+"url" -> "https://starpu.gitlabpages.inria.fr/"
+)

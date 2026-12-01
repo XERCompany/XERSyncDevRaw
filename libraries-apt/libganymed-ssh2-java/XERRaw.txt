@@ -1,0 +1,7 @@
+(
+"target" -> "libganymed-ssh2-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "250-3"
+"url" -> "http://www.cleondris.ch/ssh2/"
+)

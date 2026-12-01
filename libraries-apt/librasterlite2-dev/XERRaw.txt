@@ -1,0 +1,7 @@
+(
+"target" -> "librasterlite2-dev"
+"deps" -> { "librasterlite2-1" }
+"mode" -> "apt"
+"version" -> "1.1.0~beta1-2build1"
+"url" -> "https://www.gaia-gis.it/fossil/librasterlite2/"
+)

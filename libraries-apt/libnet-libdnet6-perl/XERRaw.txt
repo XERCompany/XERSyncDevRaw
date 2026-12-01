@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-libdnet6-perl"
+"deps" -> { "libnet-ipv6addr-perl"; "libnet-libdnet-perl" }
+"mode" -> "apt"
+"version" -> "0.28-1"
+"url" -> "https://metacpan.org/release/Net-Libdnet6"
+)

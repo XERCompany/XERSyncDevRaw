@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-grpc"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-abseil-cpp"; "mingw-w64-x86_64-openssl"; "mingw-w64-x86_64-re2"; "mingw-w64-x86_64-zlib"; "mingw-w64-x86_64-c-ares"; "mingw-w64-x86_64-protobuf" }
+"mode" -> "pacman"
+"version" -> "1.85.0-4"
+"url" -> "https://www.grpc.io/"
+)

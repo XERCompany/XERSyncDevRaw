@@ -1,0 +1,7 @@
+(
+"target" -> "libmrpt-gui2.4"
+"deps" -> { "libc6"; "libgcc-s1"; "libglfw3"; "libglx0"; "libmrpt-config2.4"; "libmrpt-core2.4"; "libmrpt-img2.4"; "libmrpt-nanogui2.4"; "libmrpt-opengl2.4"; "libmrpt-system2.4"; "libopencv-core4.5d"; "libopencv-imgproc4.5d"; "libopengl0"; "libqt5core5a"; "libqt5widgets5"; "libstdc++6"; "libwxbase3.0-0v5"; "libwxgtk3.0-gtk3-0v5" }
+"mode" -> "apt"
+"version" -> "1:2.4.2+ds-2"
+"url" -> "https://www.mrpt.org/"
+)

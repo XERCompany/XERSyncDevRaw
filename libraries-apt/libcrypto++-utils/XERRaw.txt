@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypto++-utils"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "8.6.0-2ubuntu1"
+"url" -> "https://www.cryptopp.com"
+)

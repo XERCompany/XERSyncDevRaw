@@ -1,0 +1,7 @@
+(
+"target" -> "libdbd-ldap-perl"
+"deps" -> { "libnet-ldap-perl"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "0.20-1.1"
+"url" -> "http://search.cpan.org/dist/DBD-LDAP/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-smtp-tls-perl"
+"deps" -> { "libdigest-hmac-perl"; "libio-socket-ssl-perl"; "libnet-ssleay-perl" }
+"mode" -> "apt"
+"version" -> "0.12-3"
+"url" -> "https://metacpan.org/release/Net-SMTP-TLS"
+)

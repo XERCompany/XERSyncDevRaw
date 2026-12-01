@@ -1,0 +1,7 @@
+(
+"target" -> "libtorch-test"
+"deps" -> { "libtorch1.8"; "libbenchmark1"; "libc6"; "libgcc-s1"; "libgflags2.2"; "libgomp1"; "libgoogle-glog0v5"; "libprotobuf23"; "libstdc++6"; "libunwind8" }
+"mode" -> "apt"
+"version" -> "1.8.1-4"
+"url" -> "https://pytorch.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-wikipedia-perl"
+"deps" -> { "libtext-autoformat-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "2.05-1"
+"url" -> "https://metacpan.org/release/WWW-Wikipedia"
+)

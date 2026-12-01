@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-slang-perl"
+"deps" -> { "libc6"; "libslang2" }
+"mode" -> "apt"
+"version" -> "0.07-13build4"
+"url" -> "https://metacpan.org/release/Term-Slang"
+)

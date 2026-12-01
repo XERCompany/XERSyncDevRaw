@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gram-job-manager-callout-error-dev"
+"deps" -> { "libglobus-gram-job-manager-callout-error0"; "libglobus-common-dev" }
+"mode" -> "apt"
+"version" -> "4.2-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

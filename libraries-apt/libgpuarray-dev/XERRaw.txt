@@ -1,0 +1,7 @@
+(
+"target" -> "libgpuarray-dev"
+"deps" -> { "libgpuarray3" }
+"mode" -> "apt"
+"version" -> "0.7.6-9build1"
+"url" -> "https://github.com/Theano/libgpuarray"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-mio-0.6-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.23-2"
+"url" -> "https://github.com/tokio-rs/mio"
+)

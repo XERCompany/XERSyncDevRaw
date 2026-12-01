@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-quart"
+"deps" -> { "mingw-w64-clang-x86_64-hypercorn"; "mingw-w64-clang-x86_64-python-aiofiles"; "mingw-w64-clang-x86_64-python-blinker"; "mingw-w64-clang-x86_64-python-click"; "mingw-w64-clang-x86_64-python-flask"; "mingw-w64-clang-x86_64-python-itsdangerous"; "mingw-w64-clang-x86_64-python-jinja"; "mingw-w64-clang-x86_64-python-markupsafe"; "mingw-w64-clang-x86_64-python-werkzeug" }
+"mode" -> "pacman"
+"version" -> "0.23.1-2"
+"url" -> "https://quart.palletsprojects.com/"
+)

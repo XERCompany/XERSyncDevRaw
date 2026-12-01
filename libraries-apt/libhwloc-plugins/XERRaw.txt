@@ -1,0 +1,7 @@
+(
+"target" -> "libhwloc-plugins"
+"deps" -> { "libc6"; "libpciaccess0"; "libx11-6"; "libxml2"; "libxnvctrl0"; "libhwloc15" }
+"mode" -> "apt"
+"version" -> "2.7.0-2"
+"url" -> "https://www.open-mpi.org/projects/hwloc/"
+)

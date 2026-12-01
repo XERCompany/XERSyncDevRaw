@@ -1,0 +1,7 @@
+(
+"target" -> "libgtk2.0-cil-dev"
+"deps" -> { "libglib2.0-cil-dev"; "libgtk2.0-cil" }
+"mode" -> "apt"
+"version" -> "2.12.40-3ubuntu1"
+"url" -> "http://www.mono-project.com/GtkSharp"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libaudio-rpld-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.006-1.1"
+"url" -> "http://search.cpan.org/dist/Audio-RPLD/"
+)

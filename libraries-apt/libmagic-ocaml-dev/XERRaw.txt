@@ -1,0 +1,7 @@
+(
+"target" -> "libmagic-ocaml-dev"
+"deps" -> { "libmagic-dev"; "libmagic-ocaml" }
+"mode" -> "apt"
+"version" -> "0.7.3-5build12"
+"url" -> "http://sourceforge.net/projects/ocaml-magic/"
+)

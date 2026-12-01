@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-modulebuildtiny-fallback-perl"
+"deps" -> { "libdist-zilla-perl"; "libdist-zilla-plugin-modulebuildtiny-perl"; "libmoose-perl"; "libmoosex-types-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.025-1.1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-ModuleBuildTiny-Fallback"
+)

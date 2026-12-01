@@ -1,0 +1,7 @@
+(
+"target" -> "libpulse-ocaml"
+"deps" -> { "libc6"; "libpulse0" }
+"mode" -> "apt"
+"version" -> "0.1.4-1build1"
+"url" -> "https://github.com/savonet/ocaml-pulseaudio"
+)

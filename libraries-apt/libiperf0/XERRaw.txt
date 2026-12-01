@@ -1,0 +1,7 @@
+(
+"target" -> "libiperf0"
+"deps" -> { "libc6"; "libsctp1"; "libssl3" }
+"mode" -> "apt"
+"version" -> "3.9-1build1"
+"url" -> "http://software.es.net/iperf/"
+)

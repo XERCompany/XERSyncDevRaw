@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-mods-perl"
+"deps" -> { "libcatmandu-perl"; "libmods-record-perl" }
+"mode" -> "apt"
+"version" -> "0.31-1.1"
+"url" -> "https://github.com/LibreCat/Catmandu-MODS"
+)

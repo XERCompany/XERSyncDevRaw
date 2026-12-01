@@ -1,0 +1,7 @@
+(
+"target" -> "libfixposix-dev"
+"deps" -> { "libfixposix3" }
+"mode" -> "apt"
+"version" -> "1:0.4.3-1"
+"url" -> "https://common-lisp.net/project/iolib/"
+)

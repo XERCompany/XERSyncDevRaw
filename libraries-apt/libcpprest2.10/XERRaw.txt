@@ -1,0 +1,7 @@
+(
+"target" -> "libcpprest2.10"
+"deps" -> { "libbrotli1"; "libc6"; "libgcc-s1"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.10.18-1build2"
+"url" -> "https://github.com/Microsoft/cpprestsdk"
+)

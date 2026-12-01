@@ -1,0 +1,7 @@
+(
+"target" -> "libopenjpip-server"
+"deps" -> { "libwww-perl"; "libc6"; "libcurl3-gnutls"; "libfcgi0ldbl" }
+"mode" -> "apt"
+"version" -> "2.4.0-6"
+"url" -> "https://www.openjpeg.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-shared-io-java"
+"deps" -> { "libmaven-shared-utils-java"; "libmaven3-core-java"; "libwagon-provider-api-java" }
+"mode" -> "apt"
+"version" -> "3.0.0-3"
+"url" -> "http://maven.apache.org/shared/maven-shared-io/"
+)

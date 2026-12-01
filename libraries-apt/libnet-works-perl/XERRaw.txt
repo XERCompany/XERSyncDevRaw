@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-works-perl"
+"deps" -> { "liblist-allutils-perl"; "libmath-int128-perl"; "libmoo-perl"; "libnamespace-autoclean-perl"; "libsub-quote-perl" }
+"mode" -> "apt"
+"version" -> "0.22-1.1"
+"url" -> "https://metacpan.org/release/Net-Works"
+)

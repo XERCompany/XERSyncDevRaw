@@ -1,0 +1,7 @@
+(
+"target" -> "libopam-file-format-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.3-1build1"
+"url" -> "https://github.com/ocaml/opam-file-format/"
+)

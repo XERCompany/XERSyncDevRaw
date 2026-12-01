@@ -1,0 +1,7 @@
+(
+"target" -> "libguac-client-vnc0"
+"deps" -> { "libc6"; "libcairo2"; "libgcrypt20"; "libguac19"; "libpulse0"; "libssh2-1"; "libssl3"; "libvncclient1" }
+"mode" -> "apt"
+"version" -> "1.3.0-1.1"
+"url" -> "https://guacamole.apache.org/"
+)

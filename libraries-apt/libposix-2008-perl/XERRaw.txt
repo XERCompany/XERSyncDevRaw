@@ -1,0 +1,7 @@
+(
+"target" -> "libposix-2008-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.16-1build4"
+"url" -> "https://metacpan.org/release/POSIX-2008"
+)

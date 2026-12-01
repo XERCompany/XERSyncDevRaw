@@ -1,0 +1,7 @@
+(
+"target" -> "libtesseract4"
+"deps" -> { "libarchive13"; "libc6"; "libgcc-s1"; "libgomp1"; "liblept5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.1.1-2.1build1"
+"url" -> "https://github.com/tesseract-ocr/"
+)

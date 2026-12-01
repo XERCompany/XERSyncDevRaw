@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-actionrole-checktrailingslash-perl"
+"deps" -> { "libcatalyst-controller-actionrole-perl"; "libcatalyst-perl"; "libmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.01-1.1"
+"url" -> "https://metacpan.org/release/Catalyst-ActionRole-CheckTrailingSlash"
+)

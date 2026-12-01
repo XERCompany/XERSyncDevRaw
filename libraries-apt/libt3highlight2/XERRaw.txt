@@ -1,0 +1,7 @@
+(
+"target" -> "libt3highlight2"
+"deps" -> { "libc6"; "libpcre2-8-0"; "libt3config0" }
+"mode" -> "apt"
+"version" -> "0.5.0-1"
+"url" -> "https://os.ghalkes.nl/t3/libt3highlight.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-accessor-classy-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.1-2.1"
+"url" -> "https://metacpan.org/release/Class-Accessor-Classy"
+)

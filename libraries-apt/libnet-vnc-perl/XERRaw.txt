@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-vnc-perl"
+"deps" -> { "libclass-accessor-perl"; "libcrypt-des-perl"; "libimage-imlib2-perl" }
+"mode" -> "apt"
+"version" -> "0.40-2.1"
+"url" -> "https://metacpan.org/release/Net-VNC"
+)

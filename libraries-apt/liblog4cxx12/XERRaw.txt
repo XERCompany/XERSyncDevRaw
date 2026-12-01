@@ -1,0 +1,7 @@
+(
+"target" -> "liblog4cxx12"
+"deps" -> { "libapr1"; "libaprutil1"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.12.1-4"
+"url" -> "https://logging.apache.org/log4cxx/index.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjcdf-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.4+dfsg-1"
+"url" -> "http://www.star.bristol.ac.uk/~mbt/jcdf"
+)

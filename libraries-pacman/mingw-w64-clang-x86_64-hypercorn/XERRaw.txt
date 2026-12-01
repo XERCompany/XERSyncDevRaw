@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-hypercorn"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-h11"; "mingw-w64-clang-x86_64-python-h2"; "mingw-w64-clang-x86_64-python-priority"; "mingw-w64-clang-x86_64-python-toml"; "mingw-w64-clang-x86_64-python-typing_extensions"; "mingw-w64-clang-x86_64-python-wsproto" }
+"mode" -> "pacman"
+"version" -> "0.18.0-3"
+"url" -> "https://hypercorn.readthedocs.io/"
+)

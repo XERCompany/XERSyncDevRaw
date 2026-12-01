@@ -1,0 +1,7 @@
+(
+"target" -> "libgtkhex-3-0"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo2"; "libgail-3-0"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0"; "libpangocairo-1.0-0" }
+"mode" -> "apt"
+"version" -> "3.41.1-1"
+"url" -> "https://wiki.gnome.org/Apps/Ghex"
+)

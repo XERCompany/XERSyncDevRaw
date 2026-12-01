@@ -1,0 +1,7 @@
+(
+"target" -> "librunning-commentary-perl"
+"deps" -> { "libkeyword-simple-perl"; "liblexical-failure-perl" }
+"mode" -> "apt"
+"version" -> "0.000005-1.1"
+"url" -> "https://metacpan.org/release/Running-Commentary"
+)

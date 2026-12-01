@@ -1,0 +1,6 @@
+(
+"target" -> "libzmf-0.0-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libicu70"; "libpng16-16"; "librevenge-0.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.0.2-1build7"
+)

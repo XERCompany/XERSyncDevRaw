@@ -1,0 +1,7 @@
+(
+"target" -> "libpolymake-dev-common"
+"deps" -> { "libflint-dev"; "libgmp-dev"; "libmpfr-dev" }
+"mode" -> "apt"
+"version" -> "4.4-4build2"
+"url" -> "http://www.polymake.org/"
+)

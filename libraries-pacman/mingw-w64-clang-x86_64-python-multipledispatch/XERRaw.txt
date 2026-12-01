@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-multipledispatch"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "1.0.0-5"
+"url" -> "https://pypi.org/project/multipledispatch/"
+)

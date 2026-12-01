@@ -1,0 +1,7 @@
+(
+"target" -> "libxs-parse-sublike-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.16-1build1"
+"url" -> "https://metacpan.org/release/XS-Parse-Sublike"
+)

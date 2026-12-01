@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-iospec-prof"
+"deps" -> { "libghc-iospec-dev" }
+"mode" -> "apt"
+"version" -> "0.3.1.1-2build4"
+"url" -> "https://hackage.haskell.org/package/IOSpec"
+)

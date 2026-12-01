@@ -1,0 +1,7 @@
+(
+"target" -> "liblttng-ust-dev"
+"deps" -> { "liblttng-ust1"; "liblttng-ust-ctl5"; "liblttng-ust-python-agent1"; "liburcu-dev" }
+"mode" -> "apt"
+"version" -> "2.13.1-1ubuntu1"
+"url" -> "https://lttng.org/"
+)

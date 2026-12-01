@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jsxc"
+"deps" -> { "libjs-bootstrap"; "libjs-i18next"; "libjs-jquery"; "libjs-jquery-colorbox"; "libjs-jquery-fullscreen"; "libjs-jquery-slimscroll"; "libjs-jquery-ui"; "libjs-prettify"; "libjs-strophe"; "libjs-strophejs-plugin-chatstates"; "libjs-strophejs-plugin-mam"; "libjs-strophejs-plugin-rsm" }
+"mode" -> "apt"
+"version" -> "3.4.4+dfsg-2"
+"url" -> "https://github.com/sualko/jsxc"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-ttyrec-plus-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.09-1.1"
+"url" -> "http://search.cpan.org/dist/Term-TtyRec-Plus/"
+)

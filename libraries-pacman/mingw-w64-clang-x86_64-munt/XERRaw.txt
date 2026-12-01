@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-munt"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-portaudio"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-qt6-multimedia" }
+"mode" -> "pacman"
+"version" -> "2.8.4-1"
+"url" -> "https://munt.sourceforge.net/"
+)

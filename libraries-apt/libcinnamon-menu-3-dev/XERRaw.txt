@@ -1,0 +1,7 @@
+(
+"target" -> "libcinnamon-menu-3-dev"
+"deps" -> { "libcinnamon-menu-3-0"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "5.2.0-2"
+"url" -> "http://cinnamon.linuxmint.com"
+)

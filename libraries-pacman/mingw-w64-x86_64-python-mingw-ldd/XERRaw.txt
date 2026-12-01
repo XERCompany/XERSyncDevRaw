@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-mingw-ldd"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-pefile" }
+"mode" -> "pacman"
+"version" -> "0.2.1-7"
+"url" -> "https://github.com/nurupo/mingw-ldd"
+)

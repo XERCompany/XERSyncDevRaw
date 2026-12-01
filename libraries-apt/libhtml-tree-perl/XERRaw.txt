@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-tree-perl"
+"deps" -> { "libhtml-parser-perl"; "libhtml-tagset-perl" }
+"mode" -> "apt"
+"version" -> "5.07-2"
+"url" -> "https://metacpan.org/release/HTML-Tree"
+)

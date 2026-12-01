@@ -1,0 +1,7 @@
+(
+"target" -> "libluajit-5.1-2"
+"deps" -> { "libluajit-5.1-common"; "libc6"; "libgcc-s1" }
+"mode" -> "apt"
+"version" -> "2.1.0~beta3+dfsg-6"
+"url" -> "http://luajit.org"
+)

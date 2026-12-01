@@ -1,0 +1,7 @@
+(
+"target" -> "libcamitk5-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.0.2-3"
+"url" -> "https://camitk.imag.fr/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libayatana-appindicator-dev"
+"deps" -> { "libayatana-indicator-dev"; "libdbusmenu-glib-dev"; "libgtk2.0-dev"; "libayatana-appindicator1" }
+"mode" -> "apt"
+"version" -> "0.5.90-7ubuntu2"
+"url" -> "https://github.com/AyatanaIndicators/libayatana-appindicator"
+)

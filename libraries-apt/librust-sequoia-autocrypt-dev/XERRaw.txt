@@ -1,0 +1,7 @@
+(
+"target" -> "librust-sequoia-autocrypt-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.24.0-1"
+"url" -> "https://sequoia-pgp.org/"
+)

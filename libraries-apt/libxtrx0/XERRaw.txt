@@ -1,0 +1,7 @@
+(
+"target" -> "libxtrx0"
+"deps" -> { "libc6"; "liblms7compact0"; "libxtrxdsp0"; "libxtrxll0" }
+"mode" -> "apt"
+"version" -> "0.0.1+git20191219.98458ce-2"
+"url" -> "https://github.com/xtrx-sdr/libxtrx"
+)

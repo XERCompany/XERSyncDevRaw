@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5hunspellinputmethod5"
+"deps" -> { "libc6"; "libhunspell-1.7-0"; "libqt5core5a"; "libqt5virtualkeyboard5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.15.3+dfsg-1"
+"url" -> "https://doc.qt.io/qt-5/qtvirtualkeyboard-index.html"
+)

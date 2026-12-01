@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-configuration-perl"
+"deps" -> { "libconfig-ini-perl"; "liblist-allutils-perl"; "libmoose-perl"; "libmoosex-types-path-class-perl"; "libmoosex-types-perl"; "libnamespace-autoclean-perl"; "libpath-class-perl"; "libtext-autoformat-perl" }
+"mode" -> "apt"
+"version" -> "0.2-1.1"
+"url" -> "https://metacpan.org/release/MooseX-Configuration/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-openvdb"
+"deps" -> { "mingw-w64-clang-x86_64-blosc"; "mingw-w64-clang-x86_64-imath"; "mingw-w64-clang-x86_64-jemalloc"; "mingw-w64-clang-x86_64-tbb"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "13.0.0-2"
+"url" -> "https://www.openvdb.org/"
+)

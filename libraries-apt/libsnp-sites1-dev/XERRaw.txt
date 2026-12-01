@@ -1,0 +1,7 @@
+(
+"target" -> "libsnp-sites1-dev"
+"deps" -> { "libsnp-sites1" }
+"mode" -> "apt"
+"version" -> "2.5.1-2"
+"url" -> "https://github.com/sanger-pathogens/snp-sites"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmqdb-perl"
+"deps" -> { "libdbd-mysql-perl"; "libdbd-sqlite3-perl"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "0.954-2"
+"url" -> "https://metacpan.org/release/MQdb"
+)

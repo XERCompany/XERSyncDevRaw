@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-chmlib"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.40-1"
+"url" -> "http://www.jedrea.com/chmlib/"
+)

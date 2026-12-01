@@ -1,0 +1,6 @@
+(
+"target" -> "libxcomposite1"
+"deps" -> { "libc6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "1:0.4.5-1build2"
+)

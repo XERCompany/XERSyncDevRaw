@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-test-notabs-perl"
+"deps" -> { "libdata-section-perl"; "libdist-zilla-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libpath-tiny-perl"; "libsub-exporter-formethods-perl" }
+"mode" -> "apt"
+"version" -> "0.15-3"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-Test-NoTabs"
+)

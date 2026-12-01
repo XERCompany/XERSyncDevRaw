@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5libkleo-dev"
+"deps" -> { "libboost-dev"; "libgpgme-dev"; "libgpgmepp-dev"; "libkf5itemmodels-dev"; "libkf5libkleo5abi1"; "libkf5widgetsaddons-dev" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

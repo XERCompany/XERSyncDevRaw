@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-scotch"
+"deps" -> { "mingw-w64-clang-x86_64-bzip2"; "mingw-w64-clang-x86_64-xz"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "7.0.18-1"
+"url" -> "https://www.labri.fr/perso/pelegrin/scotch/"
+)

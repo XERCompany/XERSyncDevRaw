@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-freedb-perl"
+"deps" -> { "libc6"; "libcddb-file-perl"; "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.10-2build1"
+"url" -> "https://metacpan.org/release/Net-FreeDB"
+)

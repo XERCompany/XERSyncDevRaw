@@ -1,0 +1,7 @@
+(
+"target" -> "libfilehandle-fmode-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14-2build4"
+"url" -> "https://metacpan.org/release/FileHandle-Fmode"
+)

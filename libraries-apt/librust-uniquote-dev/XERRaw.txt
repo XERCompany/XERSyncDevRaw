@@ -1,0 +1,6 @@
+(
+"target" -> "librust-uniquote-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0.0-1"
+)

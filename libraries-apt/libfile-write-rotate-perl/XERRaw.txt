@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-write-rotate-perl"
+"deps" -> { "libfile-flock-retry-perl"; "libfile-which-perl"; "libproc-pid-file-perl" }
+"mode" -> "apt"
+"version" -> "0.321-1"
+"url" -> "https://metacpan.org/release/File-Write-Rotate"
+)

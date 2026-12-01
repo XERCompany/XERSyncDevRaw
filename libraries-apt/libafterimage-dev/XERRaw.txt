@@ -1,0 +1,7 @@
+(
+"target" -> "libafterimage-dev"
+"deps" -> { "libafterimage0"; "libc6-dev"; "libfreetype6-dev"; "libice-dev"; "libjpeg-dev"; "libpng-dev"; "librsvg2-dev"; "libsm-dev"; "libtiff5-dev"; "libxext-dev"; "libxinerama-dev" }
+"mode" -> "apt"
+"version" -> "2.2.12-15"
+"url" -> "http://www.afterstep.org/"
+)

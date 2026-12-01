@@ -1,0 +1,7 @@
+(
+"target" -> "libini4j-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.4-1"
+"url" -> "http://www.ini4j.org"
+)

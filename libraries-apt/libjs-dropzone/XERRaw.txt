@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-dropzone"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.7.2+dfsg-1"
+"url" -> "https://github.com/enyo/dropzone"
+)

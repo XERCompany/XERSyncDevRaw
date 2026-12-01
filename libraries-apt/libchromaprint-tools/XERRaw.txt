@@ -1,0 +1,7 @@
+(
+"target" -> "libchromaprint-tools"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libchromaprint1"; "libgcc-s1"; "libstdc++6"; "libswresample3" }
+"mode" -> "apt"
+"version" -> "1.5.1-2"
+"url" -> "https://acoustid.org/chromaprint"
+)

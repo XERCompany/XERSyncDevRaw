@@ -1,0 +1,7 @@
+(
+"target" -> "libx500-dn-perl"
+"deps" -> { "libparse-recdescent-perl" }
+"mode" -> "apt"
+"version" -> "0.29-5"
+"url" -> "https://metacpan.org/release/X500-DN"
+)

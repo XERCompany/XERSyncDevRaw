@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-extra-cmake-modules"
+"deps" -> { "mingw-w64-clang-x86_64-cmake" }
+"mode" -> "pacman"
+"version" -> "6.32.0-1"
+"url" -> "https://community.kde.org/Frameworks/"
+)

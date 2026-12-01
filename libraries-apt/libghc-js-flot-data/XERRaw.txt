@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-js-flot-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.3-9build2"
+"url" -> "https://github.com/ndmitchell/js-flot#readme"
+)

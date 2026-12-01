@@ -1,0 +1,7 @@
+(
+"target" -> "libregfi-dev"
+"deps" -> { "libregfi1" }
+"mode" -> "apt"
+"version" -> "1.0.1+svn287-9"
+"url" -> "http://projects.sentinelchicken.org/reglookup/"
+)

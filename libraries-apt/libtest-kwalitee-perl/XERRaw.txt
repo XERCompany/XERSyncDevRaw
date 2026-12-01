@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-kwalitee-perl"
+"deps" -> { "libmodule-cpants-analyse-perl" }
+"mode" -> "apt"
+"version" -> "1.28-1"
+"url" -> "https://metacpan.org/release/Test-Kwalitee"
+)

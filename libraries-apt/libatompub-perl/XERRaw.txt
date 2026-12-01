@@ -1,0 +1,7 @@
+(
+"target" -> "libatompub-perl"
+"deps" -> { "libclass-accessor-perl"; "libclass-data-inheritable-perl"; "libdatetime-perl"; "libdatetime-format-w3cdtf-perl"; "libdatetime-timezone-perl"; "libfile-slurp-perl"; "libmime-types-perl"; "libperl6-export-attrs-perl"; "libxml-atom-service-perl"; "libhttp-date-perl"; "libhttp-message-perl" }
+"mode" -> "apt"
+"version" -> "0.3.7-3"
+"url" -> "http://search.cpan.org/dist/Atompub/"
+)

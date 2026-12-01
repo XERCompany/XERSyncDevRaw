@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-dbus-hslogger-prof"
+"deps" -> { "libghc-dbus-hslogger-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.1-2build4.1"
+"url" -> "https://github.com/IvanMalison/dbus-hslogger#readme"
+)

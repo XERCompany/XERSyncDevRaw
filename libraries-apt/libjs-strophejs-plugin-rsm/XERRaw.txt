@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-strophejs-plugin-rsm"
+"deps" -> { "libjs-strophe" }
+"mode" -> "apt"
+"version" -> "0.0.2-2"
+"url" -> "https://github.com/strophe/strophejs-plugin-rsm"
+)

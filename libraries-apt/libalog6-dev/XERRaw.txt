@@ -1,0 +1,7 @@
+(
+"target" -> "libalog6-dev"
+"deps" -> { "libalog0.6.2" }
+"mode" -> "apt"
+"version" -> "0.6.1-4"
+"url" -> "https://www.codelabs.ch/alog/"
+)

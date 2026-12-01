@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-carp-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2-2.1"
+"url" -> "https://metacpan.org/release/Test-Carp"
+)

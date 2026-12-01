@@ -1,0 +1,7 @@
+(
+"target" -> "libboilerpipe-java"
+"deps" -> { "libnekohtml-java"; "libxerces2-java" }
+"mode" -> "apt"
+"version" -> "1.2.0-2"
+"url" -> "https://github.com/kohlschutter/boilerpipe"
+)

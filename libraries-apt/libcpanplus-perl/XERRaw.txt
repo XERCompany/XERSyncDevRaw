@@ -1,0 +1,7 @@
+(
+"target" -> "libcpanplus-perl"
+"deps" -> { "libarchive-extract-perl"; "liblog-message-perl"; "libmodule-pluggable-perl"; "libobject-accessor-perl"; "libpackage-constants-perl"; "libterm-ui-perl" }
+"mode" -> "apt"
+"version" -> "0.9914-1"
+"url" -> "https://metacpan.org/release/CPANPLUS"
+)

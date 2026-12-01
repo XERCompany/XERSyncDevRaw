@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-datatables-extensions"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "0.0+git20150910.28fd64e+dfsg-5"
+"url" -> "https://datatables.net/extensions/"
+)

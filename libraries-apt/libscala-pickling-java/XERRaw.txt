@@ -1,0 +1,7 @@
+(
+"target" -> "libscala-pickling-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.10.1+repack-2"
+"url" -> "https://github.com/scala/pickling"
+)

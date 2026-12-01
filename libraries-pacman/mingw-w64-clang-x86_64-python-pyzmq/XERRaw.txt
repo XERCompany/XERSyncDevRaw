@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pyzmq"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-zeromq" }
+"mode" -> "pacman"
+"version" -> "27.3.0-1"
+"url" -> "https://www.zeromq.org/languages/python"
+)

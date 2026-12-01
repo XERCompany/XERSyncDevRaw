@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-autoflush-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.06-1.1"
+"url" -> "http://metacpan.org/release/Devel-Autoflush"
+)

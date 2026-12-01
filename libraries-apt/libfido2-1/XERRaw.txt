@@ -1,0 +1,7 @@
+(
+"target" -> "libfido2-1"
+"deps" -> { "libc6"; "libcbor0.8"; "libssl3"; "libudev1" }
+"mode" -> "apt"
+"version" -> "1.10.0-1"
+"url" -> "https://developers.yubico.com/libfido2/"
+)

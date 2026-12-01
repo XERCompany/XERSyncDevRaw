@@ -1,0 +1,7 @@
+(
+"target" -> "libsoup2.4-cil-dev"
+"deps" -> { "libsoup2.4-cil" }
+"mode" -> "apt"
+"version" -> "2.42.2+git20151219-3"
+"url" -> "https://github.com/stsundermann/soup-sharp"
+)

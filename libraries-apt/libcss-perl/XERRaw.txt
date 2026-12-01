@@ -1,0 +1,7 @@
+(
+"target" -> "libcss-perl"
+"deps" -> { "libparse-recdescent-perl" }
+"mode" -> "apt"
+"version" -> "1.09-1.1"
+"url" -> "http://search.cpan.org/dist/CSS/"
+)

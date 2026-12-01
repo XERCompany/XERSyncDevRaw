@@ -1,0 +1,7 @@
+(
+"target" -> "libvirt-sanlock"
+"deps" -> { "libvirt0"; "libc6"; "libgcc-s1"; "libglib2.0-0"; "libsanlock-client1" }
+"mode" -> "apt"
+"version" -> "8.0.0-1ubuntu7"
+"url" -> "https://libvirt.org/"
+)

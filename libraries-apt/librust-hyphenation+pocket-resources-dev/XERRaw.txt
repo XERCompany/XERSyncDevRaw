@@ -1,0 +1,7 @@
+(
+"target" -> "librust-hyphenation+pocket-resources-dev"
+"deps" -> { "librust-hyphenation-dev" }
+"mode" -> "apt"
+"version" -> "0.7.1-1"
+"url" -> "https://github.com/tapeinosyne/hyphenation"
+)

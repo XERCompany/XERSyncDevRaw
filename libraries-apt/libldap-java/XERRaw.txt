@@ -1,0 +1,7 @@
+(
+"target" -> "libldap-java"
+"deps" -> { "libjss-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "5.0.0+dfsg1-1"
+"url" -> "http://www.mozilla.org/directory/javasdk.html"
+)

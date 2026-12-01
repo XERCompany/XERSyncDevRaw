@@ -1,0 +1,7 @@
+(
+"target" -> "libcinnamon-desktop-dev"
+"deps" -> { "libcinnamon-desktop4"; "libcvc0"; "libgtk-3-dev"; "libpulse-dev"; "libxkbfile-dev" }
+"mode" -> "apt"
+"version" -> "5.2.1-1"
+"url" -> "http://cinnamon.linuxmint.com/"
+)

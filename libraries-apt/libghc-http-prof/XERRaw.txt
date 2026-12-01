@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-http-prof"
+"deps" -> { "libghc-http-dev" }
+"mode" -> "apt"
+"version" -> "1:4000.3.14-2build2"
+"url" -> "https://github.com/haskell/HTTP"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-async-io-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6.0-1"
+"url" -> "https://github.com/smol-rs/async-io"
+)

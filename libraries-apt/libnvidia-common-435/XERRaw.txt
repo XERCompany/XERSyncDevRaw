@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-common-435"
+"deps" -> { "libnvidia-common-455" }
+"mode" -> "apt"
+"version" -> "455.45.01-0ubuntu1"
+"url" -> "http://www.nvidia.com"
+)

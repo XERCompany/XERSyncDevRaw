@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libvncserver"
+"deps" -> { "mingw-w64-clang-x86_64-gnutls"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libgcrypt"; "mingw-w64-clang-x86_64-lzo2"; "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "0.9.15-5"
+"url" -> "https://libvnc.github.io/"
+)

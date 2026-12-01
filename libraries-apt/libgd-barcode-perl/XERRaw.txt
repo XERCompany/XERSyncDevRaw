@@ -1,0 +1,7 @@
+(
+"target" -> "libgd-barcode-perl"
+"deps" -> { "libgd-perl" }
+"mode" -> "apt"
+"version" -> "1.15-7"
+"url" -> "https://metacpan.org/release/GD-Barcode"
+)

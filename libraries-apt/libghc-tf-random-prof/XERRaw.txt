@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tf-random-prof"
+"deps" -> { "libghc-tf-random-dev" }
+"mode" -> "apt"
+"version" -> "0.5-10build2"
+"url" -> "https://hackage.haskell.org/package/tf-random"
+)

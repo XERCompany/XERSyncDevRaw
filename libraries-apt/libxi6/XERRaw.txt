@@ -1,0 +1,7 @@
+(
+"target" -> "libxi6"
+"deps" -> { "libc6"; "libx11-6"; "libxext6" }
+"mode" -> "apt"
+"version" -> "2:1.8-1ubuntu0.1"
+"url" -> "https://www.x.org/"
+)

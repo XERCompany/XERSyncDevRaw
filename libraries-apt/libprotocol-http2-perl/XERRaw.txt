@@ -1,0 +1,7 @@
+(
+"target" -> "libprotocol-http2-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.10-1"
+"url" -> "https://metacpan.org/release/Protocol-HTTP2"
+)

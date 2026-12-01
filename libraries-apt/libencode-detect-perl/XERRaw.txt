@@ -1,0 +1,7 @@
+(
+"target" -> "libencode-detect-perl"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.01-5build5"
+"url" -> "https://metacpan.org/release/Encode-Detect"
+)

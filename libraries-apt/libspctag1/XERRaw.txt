@@ -1,0 +1,7 @@
+(
+"target" -> "libspctag1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.2-1"
+"url" -> "https://sourceforge.net/projects/libspctag/"
+)

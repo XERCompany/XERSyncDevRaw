@@ -1,0 +1,7 @@
+(
+"target" -> "libjspeex-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.7-4.1"
+"url" -> "http://jspeex.sourceforge.net"
+)

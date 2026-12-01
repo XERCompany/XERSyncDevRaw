@@ -1,0 +1,7 @@
+(
+"target" -> "libcoverartcc1v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libjansson4"; "libneon27-gnutls"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.0+git20150706-9"
+"url" -> "https://musicbrainz.org/doc/libcoverart"
+)

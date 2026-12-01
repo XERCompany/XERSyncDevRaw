@@ -1,0 +1,7 @@
+(
+"target" -> "libgweather-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "40.0-5build1"
+"url" -> "https://wiki.gnome.org/Projects/LibGWeather"
+)

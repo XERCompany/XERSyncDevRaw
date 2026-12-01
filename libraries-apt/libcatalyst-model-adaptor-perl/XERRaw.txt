@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-model-adaptor-perl"
+"deps" -> { "libcatalyst-perl"; "libmro-compat-perl" }
+"mode" -> "apt"
+"version" -> "0.10-2.1"
+"url" -> "https://metacpan.org/release/Catalyst-Model-Adaptor"
+)

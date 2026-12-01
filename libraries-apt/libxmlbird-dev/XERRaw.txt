@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlbird-dev"
+"deps" -> { "libxmlbird1" }
+"mode" -> "apt"
+"version" -> "1.2.12-1"
+"url" -> "https://birdfont.org/xmlbird.php"
+)

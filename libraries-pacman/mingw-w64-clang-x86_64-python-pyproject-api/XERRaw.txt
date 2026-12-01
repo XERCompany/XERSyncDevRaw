@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pyproject-api"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-packaging" }
+"mode" -> "pacman"
+"version" -> "1.12.6-1"
+"url" -> "https://pyproject-api.readthedocs.io/"
+)

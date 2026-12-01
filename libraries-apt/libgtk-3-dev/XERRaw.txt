@@ -1,0 +1,7 @@
+(
+"target" -> "libgtk-3-dev"
+"deps" -> { "libatk-bridge2.0-dev"; "libatk1.0-dev"; "libcairo2-dev"; "libegl1-mesa-dev"; "libepoxy-dev"; "libfontconfig1-dev"; "libfribidi-dev"; "libgdk-pixbuf-2.0-dev"; "libglib2.0-dev"; "libpango1.0-dev"; "libwayland-dev"; "libx11-dev"; "libxcomposite-dev"; "libxcursor-dev"; "libxdamage-dev"; "libxext-dev"; "libxfixes-dev"; "libxi-dev"; "libxinerama-dev"; "libxkbcommon-dev"; "libxrandr-dev"; "libgtk-3-common"; "libgtk-3-0" }
+"mode" -> "apt"
+"version" -> "3.24.33-1ubuntu2.2"
+"url" -> "https://www.gtk.org/"
+)

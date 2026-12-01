@@ -1,0 +1,7 @@
+(
+"target" -> "libfreerdp-shadow-subsystem2-2"
+"deps" -> { "libc6"; "libfreerdp-shadow2-2"; "libfreerdp2-2"; "libpam0g"; "libwinpr2-2"; "libx11-6"; "libxdamage1"; "libxext6"; "libxfixes3"; "libxinerama1"; "libxtst6" }
+"mode" -> "apt"
+"version" -> "2.6.1+dfsg1-3ubuntu2.11"
+"url" -> "https://www.freerdp.com/"
+)

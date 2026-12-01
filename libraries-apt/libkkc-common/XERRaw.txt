@@ -1,0 +1,7 @@
+(
+"target" -> "libkkc-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.5-7build1"
+"url" -> "https://github.com/ueno/libkkc"
+)

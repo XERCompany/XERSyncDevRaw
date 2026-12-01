@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-fd"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "10.5.2-1"
+"url" -> "https://github.com/sharkdp/fd"
+)

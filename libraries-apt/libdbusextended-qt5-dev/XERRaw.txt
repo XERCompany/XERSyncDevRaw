@@ -1,0 +1,7 @@
+(
+"target" -> "libdbusextended-qt5-dev"
+"deps" -> { "libdbusextended-qt5-1" }
+"mode" -> "apt"
+"version" -> "0.0.3-5"
+"url" -> "https://github.com/nemomobile/qtdbusextended"
+)

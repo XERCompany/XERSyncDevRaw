@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-trine-serializer-rdfa-perl"
+"deps" -> { "librdf-rdfa-generator-perl"; "librdf-trine-perl"; "librdf-trinex-compatibility-attean-perl" }
+"mode" -> "apt"
+"version" -> "0.101-1.1"
+"url" -> "https://metacpan.org/release/RDF-Trine-Serializer-RDFa"
+)

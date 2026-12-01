@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphite2-utils"
+"deps" -> { "libc6"; "libgcc-s1"; "libgraphite2-3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.3.14-1build2"
+"url" -> "http://graphite.sil.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-inline-perl"
+"deps" -> { "libalgorithm-dependency-perl"; "libclass-autouse-perl"; "libconfig-tiny-perl"; "libfile-chmod-perl"; "libfile-find-rule-perl"; "libfile-flat-perl"; "libfile-remove-perl"; "libparams-util-perl"; "libpath-tiny-perl"; "libpod-tests-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "2.214-1"
+"url" -> "https://metacpan.org/release/Test-Inline"
+)

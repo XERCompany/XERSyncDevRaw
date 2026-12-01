@@ -1,0 +1,7 @@
+(
+"target" -> "libgdcm3.0"
+"deps" -> { "libc6"; "libcharls2"; "libexpat1"; "libgcc-s1"; "libjson-c5"; "libopenjp2-7"; "libsocket++1"; "libssl3"; "libstdc++6"; "libuuid1" }
+"mode" -> "apt"
+"version" -> "3.0.10-1build2"
+"url" -> "http://gdcm.sourceforge.net/"
+)

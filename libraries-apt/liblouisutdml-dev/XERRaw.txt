@@ -1,0 +1,7 @@
+(
+"target" -> "liblouisutdml-dev"
+"deps" -> { "liblouisutdml9"; "liblouis-dev" }
+"mode" -> "apt"
+"version" -> "2.10.0-4"
+"url" -> "http://liblouis.org/"
+)

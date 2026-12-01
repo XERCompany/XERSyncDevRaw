@@ -1,0 +1,7 @@
+(
+"target" -> "libpoppler-glib8"
+"deps" -> { "libpoppler118"; "libc6"; "libcairo2"; "libfreetype6"; "libglib2.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "22.02.0-2ubuntu0.15"
+"url" -> "https://poppler.freedesktop.org/"
+)

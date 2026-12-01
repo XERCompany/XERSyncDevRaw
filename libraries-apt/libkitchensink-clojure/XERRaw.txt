@@ -1,0 +1,7 @@
+(
+"target" -> "libkitchensink-clojure"
+"deps" -> { "libcheshire-clojure"; "libclj-digest-clojure"; "libclj-time-clojure"; "libclojure-java"; "libdynapath-clojure"; "libini4j-java"; "libraynes-fs-clojure"; "libslingshot-clojure"; "libtools-cli-clojure"; "libtools-logging-clojure" }
+"mode" -> "apt"
+"version" -> "3.1.1-3"
+"url" -> "https://github.com/puppetlabs/clj-kitchensink"
+)

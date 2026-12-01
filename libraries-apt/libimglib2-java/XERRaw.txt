@@ -1,0 +1,7 @@
+(
+"target" -> "libimglib2-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.5.0-1"
+"url" -> "http://imglib2.net/"
+)

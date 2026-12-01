@@ -1,0 +1,7 @@
+(
+"target" -> "libgfortran-12-dev-sh4-cross"
+"deps" -> { "libgcc-12-dev-sh4-cross"; "libgfortran5-sh4-cross" }
+"mode" -> "apt"
+"version" -> "12-20220302-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

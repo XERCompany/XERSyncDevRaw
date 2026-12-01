@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-linkeddata-perl"
+"deps" -> { "libhtml-html5-writer-perl"; "libmoo-perl"; "libmoox-log-any-perl"; "libnamespace-autoclean-perl"; "libplack-perl"; "librdf-helper-properties-perl"; "librdf-ns-curated-perl"; "librdf-rdfa-generator-perl"; "librdf-trine-perl"; "librdf-trine-serializer-rdfa-perl"; "librdf-trinex-compatibility-attean-perl"; "libtry-tiny-perl"; "libtype-tiny-perl"; "liburi-namespacemap-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.940-1.1"
+"url" -> "https://metacpan.org/release/RDF-LinkedData"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblircclient-dev"
+"deps" -> { "liblirc-dev" }
+"mode" -> "apt"
+"version" -> "0.10.1-6.3ubuntu1"
+"url" -> "https://sf.net/p/lirc"
+)

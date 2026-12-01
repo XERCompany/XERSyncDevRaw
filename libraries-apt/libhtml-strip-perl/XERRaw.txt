@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-strip-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.10-2build2"
+"url" -> "https://metacpan.org/release/HTML-Strip"
+)

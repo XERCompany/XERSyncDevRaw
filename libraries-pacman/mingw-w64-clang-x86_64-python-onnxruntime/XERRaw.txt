@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-onnxruntime"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-flatbuffers"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-protobuf"; "mingw-w64-clang-x86_64-abseil-cpp"; "mingw-w64-clang-x86_64-onnx"; "mingw-w64-clang-x86_64-protobuf"; "mingw-w64-clang-x86_64-re2" }
+"mode" -> "pacman"
+"version" -> "1.29.0-2"
+"url" -> "https://onnxruntime.ai"
+)

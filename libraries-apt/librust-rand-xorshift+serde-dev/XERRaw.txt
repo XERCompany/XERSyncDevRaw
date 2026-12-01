@@ -1,0 +1,7 @@
+(
+"target" -> "librust-rand-xorshift+serde-dev"
+"deps" -> { "librust-rand-xorshift-dev" }
+"mode" -> "apt"
+"version" -> "0.3.0-2"
+"url" -> "https://rust-random.github.io/book"
+)

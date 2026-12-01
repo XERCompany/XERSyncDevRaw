@@ -1,0 +1,7 @@
+(
+"target" -> "libsvn-web-perl"
+"deps" -> { "libexception-class-perl"; "libhtml-parser-perl"; "libhttp-server-simple-perl"; "liblocale-maketext-lexicon-perl"; "libplack-perl"; "libsvn-perl"; "libtemplate-perl"; "libtemplate-plugin-number-format-perl"; "libtimedate-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.63-3"
+"url" -> "http://search.cpan.org/dist/SVN-Web/"
+)

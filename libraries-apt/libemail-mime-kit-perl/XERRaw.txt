@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-mime-kit-perl"
+"deps" -> { "libemail-messageid-perl"; "libemail-mime-perl"; "libjson-perl"; "libmodule-runtime-perl"; "libmoose-perl"; "libstring-rewriteprefix-perl"; "libyaml-libyaml-perl" }
+"mode" -> "apt"
+"version" -> "3.000006-1.1"
+"url" -> "https://metacpan.org/release/Email-MIME-Kit"
+)

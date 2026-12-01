@@ -1,0 +1,7 @@
+(
+"target" -> "librinci-perl"
+"deps" -> { "libdata-sah-normalize-perl" }
+"mode" -> "apt"
+"version" -> "1.1.100-1"
+"url" -> "https://metacpan.org/release/Rinci"
+)

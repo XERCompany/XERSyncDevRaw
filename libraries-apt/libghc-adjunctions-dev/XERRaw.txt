@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-adjunctions-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "4.4-6build2"
+"url" -> "https://github.com/ekmett/adjunctions/"
+)

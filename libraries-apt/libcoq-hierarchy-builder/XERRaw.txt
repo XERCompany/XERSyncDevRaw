@@ -1,0 +1,7 @@
+(
+"target" -> "libcoq-hierarchy-builder"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.1-2"
+"url" -> "https://github.com/math-comp/hierarchy-builder"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-cookie-splitter-perl"
+"deps" -> { "libnamespace-clean-perl"; "libcgi-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.05-2"
+"url" -> "https://metacpan.org/release/CGI-Cookie-Splitter"
+)

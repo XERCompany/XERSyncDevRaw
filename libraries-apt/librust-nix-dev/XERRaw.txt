@@ -1,0 +1,6 @@
+(
+"target" -> "librust-nix-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.23.1-1"
+)

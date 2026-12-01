@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-ifaddr"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.2.0-6"
+"url" -> "https://github.com/pydron/ifaddr"
+)

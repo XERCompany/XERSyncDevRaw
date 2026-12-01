@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-qmk"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-hid"; "mingw-w64-clang-x86_64-python-milc"; "mingw-w64-clang-x86_64-python-pyusb"; "mingw-w64-clang-x86_64-python-setuptools"; "mingw-w64-clang-x86_64-python-dotty-dict"; "mingw-w64-clang-x86_64-python-hjson"; "mingw-w64-clang-x86_64-python-jsonschema"; "mingw-w64-clang-x86_64-python-pillow"; "mingw-w64-clang-x86_64-python-pygments"; "mingw-w64-clang-x86_64-python-pyserial" }
+"mode" -> "pacman"
+"version" -> "1.2.0-4"
+"url" -> "https://qmk.fm"
+)

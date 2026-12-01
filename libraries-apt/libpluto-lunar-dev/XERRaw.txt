@@ -1,0 +1,7 @@
+(
+"target" -> "libpluto-lunar-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0~git20180825.e34c1d1-1build1"
+"url" -> "http://www.projectpluto.com/source.htm#astrocalc"
+)

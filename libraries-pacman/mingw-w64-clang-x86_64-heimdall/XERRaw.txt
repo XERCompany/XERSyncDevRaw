@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-heimdall"
+"deps" -> { "mingw-w64-clang-x86_64-qt5-base"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "r180.3997d5c-3"
+"url" -> "https://glassechidna.com.au/heimdall/"
+)

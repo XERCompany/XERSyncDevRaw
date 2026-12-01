@@ -1,0 +1,7 @@
+(
+"target" -> "librna-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.4.17+dfsg-2build2"
+"url" -> "https://www.tbi.univie.ac.at/RNA/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-parser-perl"
+"deps" -> { "libc6"; "libhtml-tagset-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "3.76-1ubuntu0.1"
+"url" -> "https://metacpan.org/release/HTML-Parser"
+)

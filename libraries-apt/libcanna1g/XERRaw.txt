@@ -1,0 +1,7 @@
+(
+"target" -> "libcanna1g"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.7p3-17"
+"url" -> "http://canna.sourceforge.jp/"
+)

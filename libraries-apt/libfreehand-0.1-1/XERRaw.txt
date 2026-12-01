@@ -1,0 +1,7 @@
+(
+"target" -> "libfreehand-0.1-1"
+"deps" -> { "libc6"; "libgcc-s1"; "liblcms2-2"; "librevenge-0.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.1.2-3build2"
+"url" -> "http://freedesktop.org/wiki/Software/libfreehand"
+)

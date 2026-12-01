@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pdfminer"
+"deps" -> { "mingw-w64-clang-x86_64-python-charset-normalizer"; "mingw-w64-clang-x86_64-python-cryptography" }
+"mode" -> "pacman"
+"version" -> "20260107-2"
+"url" -> "https://github.com/pdfminer/pdfminer.six"
+)

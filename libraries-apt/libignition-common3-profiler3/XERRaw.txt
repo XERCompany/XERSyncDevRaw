@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-common3-profiler3"
+"deps" -> { "libc6"; "libgcc-s1"; "libignition-common3-3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.14.0+dfsg-5"
+"url" -> "https://ignitionrobotics.org/libs/common"
+)

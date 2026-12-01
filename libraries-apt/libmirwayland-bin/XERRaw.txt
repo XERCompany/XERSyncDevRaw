@@ -1,0 +1,7 @@
+(
+"target" -> "libmirwayland-bin"
+"deps" -> { "libc6"; "libgcc-s1"; "libglibmm-2.4-1v5"; "libstdc++6"; "libxml++2.6-2v5" }
+"mode" -> "apt"
+"version" -> "2.7.0-0ubuntu3"
+"url" -> "https://mir-server.io/"
+)

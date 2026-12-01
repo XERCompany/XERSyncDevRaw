@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-subcalls-perl"
+"deps" -> { "libhook-lexwrap-perl" }
+"mode" -> "apt"
+"version" -> "1.10-1"
+"url" -> "https://metacpan.org/release/Test-SubCalls"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtrilinos-muelu-13.2"
+"deps" -> { "libc6"; "libgcc-s1"; "libopenmpi3"; "libptscotch-6.1"; "libstdc++6"; "libtrilinos-amesos2-13.2"; "libtrilinos-belos-13.2"; "libtrilinos-ifpack2-13.2"; "libtrilinos-kokkos-13.2"; "libtrilinos-kokkos-kernels-13.2"; "libtrilinos-ml-13.2"; "libtrilinos-shards-13.2"; "libtrilinos-stratimikos-13.2"; "libtrilinos-teko-13.2"; "libtrilinos-teuchos-13.2"; "libtrilinos-thyra-13.2"; "libtrilinos-tpetra-13.2"; "libtrilinos-xpetra-13.2"; "libtrilinos-zoltan-13.2"; "libtrilinos-zoltan2-13.2" }
+"mode" -> "apt"
+"version" -> "13.2.0-1ubuntu1"
+"url" -> "https://trilinos.github.io/"
+)

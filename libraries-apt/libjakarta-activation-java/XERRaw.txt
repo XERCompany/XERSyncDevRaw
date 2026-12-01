@@ -1,0 +1,7 @@
+(
+"target" -> "libjakarta-activation-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.0-1"
+"url" -> "https://eclipse-ee4j.github.io/jaf/"
+)

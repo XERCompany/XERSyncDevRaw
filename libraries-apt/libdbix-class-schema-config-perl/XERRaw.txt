@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-class-schema-config-perl"
+"deps" -> { "libconfig-any-perl"; "libdbix-class-perl"; "libfile-homedir-perl"; "libhash-merge-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "0.001013-2"
+"url" -> "https://metacpan.org/release/DBIx-Class-Schema-Config"
+)

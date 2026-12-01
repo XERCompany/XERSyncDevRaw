@@ -1,0 +1,7 @@
+(
+"target" -> "libjboss-vfs-java"
+"deps" -> { "libjboss-logging-java" }
+"mode" -> "apt"
+"version" -> "3.2.15.Final-2"
+"url" -> "http://www.jboss.org"
+)

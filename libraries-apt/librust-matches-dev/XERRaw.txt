@@ -1,0 +1,6 @@
+(
+"target" -> "librust-matches-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.8-1"
+)

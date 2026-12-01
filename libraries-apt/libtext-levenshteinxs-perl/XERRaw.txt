@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-levenshteinxs-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.03-4build10"
+"url" -> "https://metacpan.org/release/Text-LevenshteinXS"
+)

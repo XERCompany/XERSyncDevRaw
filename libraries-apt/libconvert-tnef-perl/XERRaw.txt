@@ -1,0 +1,7 @@
+(
+"target" -> "libconvert-tnef-perl"
+"deps" -> { "libio-stringy-perl"; "libmime-tools-perl" }
+"mode" -> "apt"
+"version" -> "0.18-1.1"
+"url" -> "http://search.cpan.org/dist/Convert-TNEF/"
+)

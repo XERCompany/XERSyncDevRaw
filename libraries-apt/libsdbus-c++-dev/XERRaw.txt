@@ -1,0 +1,7 @@
+(
+"target" -> "libsdbus-c++-dev"
+"deps" -> { "libsdbus-c++1" }
+"mode" -> "apt"
+"version" -> "1.1.0-3"
+"url" -> "https://github.com/Kistler-Group/sdbus-cpp"
+)

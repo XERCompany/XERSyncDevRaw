@@ -1,0 +1,7 @@
+(
+"target" -> "libmercator-0.3-4"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libwfmath-1.0-1v5" }
+"mode" -> "apt"
+"version" -> "0.3.3-6"
+"url" -> "https://www.worldforge.org/"
+)

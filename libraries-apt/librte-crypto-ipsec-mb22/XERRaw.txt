@@ -1,0 +1,7 @@
+(
+"target" -> "librte-crypto-ipsec-mb22"
+"deps" -> { "libbsd0"; "libc6"; "libfdt1"; "libipsec-mb1"; "libnuma1"; "librte-bus-vdev22"; "librte-cryptodev22"; "librte-eal22"; "librte-kvargs22"; "librte-mbuf22"; "librte-mempool22"; "librte-net22"; "librte-rcu22"; "librte-ring22"; "librte-security22"; "librte-telemetry22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://www.dpdk.org"
+)

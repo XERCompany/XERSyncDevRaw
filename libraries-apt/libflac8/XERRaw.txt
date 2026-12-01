@@ -1,0 +1,7 @@
+(
+"target" -> "libflac8"
+"deps" -> { "libc6"; "libogg0" }
+"mode" -> "apt"
+"version" -> "1.3.3-2ubuntu0.2"
+"url" -> "https://xiph.org/flac/"
+)

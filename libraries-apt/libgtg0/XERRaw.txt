@@ -1,0 +1,7 @@
+(
+"target" -> "libgtg0"
+"deps" -> { "libc6"; "libgfortran5"; "libopen-trace-format1" }
+"mode" -> "apt"
+"version" -> "0.2-2+dfsg-7"
+"url" -> "https://gforge.inria.fr/projects/gtg/"
+)

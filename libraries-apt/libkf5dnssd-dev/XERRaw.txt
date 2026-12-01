@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5dnssd-dev"
+"deps" -> { "libkf5dnssd5" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kdnssd"
+)

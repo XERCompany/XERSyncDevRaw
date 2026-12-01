@@ -1,0 +1,7 @@
+(
+"target" -> "libqmi-proxy"
+"deps" -> { "libqmi-glib5"; "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "1.32.0-1ubuntu0.22.04.1"
+"url" -> "https://www.freedesktop.org/wiki/Software/libqmi"
+)

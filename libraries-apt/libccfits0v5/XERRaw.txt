@@ -1,0 +1,7 @@
+(
+"target" -> "libccfits0v5"
+"deps" -> { "libc6"; "libcfitsio9"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.6+dfsg-1"
+"url" -> "http://heasarc.gsfc.nasa.gov/fitsio/CCfits/"
+)

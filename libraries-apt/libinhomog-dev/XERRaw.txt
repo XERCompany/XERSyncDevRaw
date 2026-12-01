@@ -1,0 +1,7 @@
+(
+"target" -> "libinhomog-dev"
+"deps" -> { "libinhomog0" }
+"mode" -> "apt"
+"version" -> "0.1.9.2-1build2"
+"url" -> "https://bitbucket.org/broukema/inhomog"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-f3d"
+"deps" -> { "mingw-w64-clang-x86_64-imath"; "mingw-w64-clang-x86_64-libwebp"; "mingw-w64-clang-x86_64-openexr"; "mingw-w64-clang-x86_64-vtk"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "4.0.1-1"
+"url" -> "https://github.com/f3d-app/f3d"
+)

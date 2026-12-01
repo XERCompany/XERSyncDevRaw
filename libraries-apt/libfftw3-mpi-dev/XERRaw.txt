@@ -1,0 +1,7 @@
+(
+"target" -> "libfftw3-mpi-dev"
+"deps" -> { "libfftw3-mpi3" }
+"mode" -> "apt"
+"version" -> "3.3.8-2ubuntu8"
+"url" -> "http://fftw.org"
+)

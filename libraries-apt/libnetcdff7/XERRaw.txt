@@ -1,0 +1,7 @@
+(
+"target" -> "libnetcdff7"
+"deps" -> { "libc6"; "libgfortran5"; "libnetcdf19" }
+"mode" -> "apt"
+"version" -> "4.5.4+ds-1"
+"url" -> "http://www.unidata.ucar.edu/software/netcdf/"
+)

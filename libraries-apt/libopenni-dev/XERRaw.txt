@@ -1,0 +1,6 @@
+(
+"target" -> "libopenni-dev"
+"deps" -> { "libopenni0" }
+"mode" -> "apt"
+"version" -> "1.5.4.0+dfsg-5"
+)

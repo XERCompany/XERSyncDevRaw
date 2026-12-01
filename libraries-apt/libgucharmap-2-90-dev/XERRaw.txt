@@ -1,0 +1,7 @@
+(
+"target" -> "libgucharmap-2-90-dev"
+"deps" -> { "libglib2.0-dev"; "libgtk-3-dev"; "libgucharmap-2-90-7"; "libpcre2-dev" }
+"mode" -> "apt"
+"version" -> "1:14.0.3-1"
+"url" -> "https://wiki.gnome.org/Apps/Gucharmap"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblogger-simple-perl"
+"deps" -> { "libobject-insideout-perl"; "libtest-pod-perl" }
+"mode" -> "apt"
+"version" -> "2.0-1.1"
+"url" -> "https://metacpan.org/release/Logger-Simple"
+)

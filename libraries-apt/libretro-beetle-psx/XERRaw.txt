@@ -1,0 +1,7 @@
+(
+"target" -> "libretro-beetle-psx"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libtrio2" }
+"mode" -> "apt"
+"version" -> "0.9.38.6+git20151019-3build1"
+"url" -> "https://github.com/libretro/beetle-psx-libretro"
+)

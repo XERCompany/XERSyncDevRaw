@@ -1,0 +1,7 @@
+(
+"target" -> "liblombok-java"
+"deps" -> { "libosgi-annotation-java" }
+"mode" -> "apt"
+"version" -> "1.18.12-1"
+"url" -> "https://projectlombok.org"
+)

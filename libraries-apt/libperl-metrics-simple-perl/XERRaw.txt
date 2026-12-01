@@ -1,0 +1,7 @@
+(
+"target" -> "libperl-metrics-simple-perl"
+"deps" -> { "libjson-pp-perl"; "libppi-perl"; "libreadonly-perl"; "libstatistics-basic-perl" }
+"mode" -> "apt"
+"version" -> "1.0.1-1"
+"url" -> "https://metacpan.org/release/Perl-Metrics-Simple"
+)

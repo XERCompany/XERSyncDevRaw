@@ -1,0 +1,7 @@
+(
+"target" -> "libspecio-perl"
+"deps" -> { "libdevel-stacktrace-perl"; "libeval-closure-perl"; "libmodule-runtime-perl"; "libmro-compat-perl"; "librole-tiny-perl"; "libsub-quote-perl"; "libxstring-perl" }
+"mode" -> "apt"
+"version" -> "0.47-1"
+"url" -> "https://metacpan.org/release/Specio"
+)

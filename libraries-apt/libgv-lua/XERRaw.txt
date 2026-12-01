@@ -1,0 +1,7 @@
+(
+"target" -> "libgv-lua"
+"deps" -> { "libc6"; "libcgraph6"; "libgvc6"; "liblua5.2-0" }
+"mode" -> "apt"
+"version" -> "2.42.2-6"
+"url" -> "https://www.graphviz.org/"
+)

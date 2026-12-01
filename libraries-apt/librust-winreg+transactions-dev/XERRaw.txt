@@ -1,0 +1,6 @@
+(
+"target" -> "librust-winreg+transactions-dev"
+"deps" -> { "librust-winreg-dev" }
+"mode" -> "apt"
+"version" -> "0.6.0-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnl-3-200"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.5.0-0.1"
+"url" -> "http://www.infradead.org/~tgr/libnl/"
+)

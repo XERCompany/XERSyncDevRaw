@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5xmlgui-bin"
+"deps" -> { "libc6"; "libkf5configcore5"; "libkf5i18n5"; "libqt5core5a"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu2"
+"url" -> "https://invent.kde.org/frameworks/kxmlgui"
+)

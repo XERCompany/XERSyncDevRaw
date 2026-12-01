@@ -1,0 +1,7 @@
+(
+"target" -> "libnlopt-cxx0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.7.1-3build1"
+"url" -> "https://github.com/stevengj/nlopt"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-float-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.013-1.1"
+"url" -> "https://metacpan.org/release/Data-Float"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjfugue-java"
+"deps" -> { "libxom-java" }
+"mode" -> "apt"
+"version" -> "4.0.3-5"
+"url" -> "http://www.jfugue.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnginx-mod-mail"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.18.0-6ubuntu14.24"
+"url" -> "https://nginx.net"
+)

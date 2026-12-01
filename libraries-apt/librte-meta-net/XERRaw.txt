@@ -1,0 +1,7 @@
+(
+"target" -> "librte-meta-net"
+"deps" -> { "librte-net-af-packet22"; "librte-net-af-xdp22"; "librte-net-ark22"; "librte-net-atlantic22"; "librte-net-avp22"; "librte-net-axgbe22"; "librte-net-bnx2x22"; "librte-net-bnxt22"; "librte-net-bond22"; "librte-net-cnxk22"; "librte-net-cxgbe22"; "librte-net-dpaa2-22"; "librte-net-dpaa22"; "librte-net-e1000-22"; "librte-net-ena22"; "librte-net-enetc22"; "librte-net-enetfec22"; "librte-net-enic22"; "librte-net-failsafe22"; "librte-net-fm10k22"; "librte-net-hinic22"; "librte-net-hns3-22"; "librte-net-i40e22"; "librte-net-iavf22"; "librte-net-ice22"; "librte-net-igc22"; "librte-net-ionic22"; "librte-net-ipn3ke22"; "librte-net-ixgbe22"; "librte-net-kni22"; "librte-net-liquidio22"; "librte-net-memif22"; "librte-net-mlx4-22"; "librte-net-mlx5-22"; "librte-net-netvsc22"; "librte-net-nfp22"; "librte-net-ngbe22"; "librte-net-null22"; "librte-net-octeontx-ep22"; "librte-net-octeontx2-22"; "librte-net-octeontx22"; "librte-net-pcap22"; "librte-net-pfe22"; "librte-net-qede22"; "librte-net-ring22"; "librte-net-sfc22"; "librte-net-softnic22"; "librte-net-tap22"; "librte-net-thunderx22"; "librte-net-txgbe22"; "librte-net-vdev-netvsc22"; "librte-net-vhost22"; "librte-net-virtio22"; "librte-net-vmxnet3-22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://www.dpdk.org"
+)

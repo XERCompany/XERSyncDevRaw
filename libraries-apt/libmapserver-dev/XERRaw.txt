@@ -1,0 +1,7 @@
+(
+"target" -> "libmapserver-dev"
+"deps" -> { "libmapserver2" }
+"mode" -> "apt"
+"version" -> "7.6.4-2build2"
+"url" -> "https://mapserver.org"
+)

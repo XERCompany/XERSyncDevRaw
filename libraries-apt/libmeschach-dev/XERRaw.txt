@@ -1,0 +1,7 @@
+(
+"target" -> "libmeschach-dev"
+"deps" -> { "libmeschach1.2"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "1.2b-17build1"
+"url" -> "https://maths.anu.edu.au/research/cma-proceedings/meschach-matrix-computations-c"
+)

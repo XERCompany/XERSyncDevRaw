@@ -1,0 +1,7 @@
+(
+"target" -> "libdirectory-scratch-perl"
+"deps" -> { "libpath-class-perl"; "libpath-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.18-1"
+"url" -> "https://metacpan.org/release/Directory-Scratch"
+)

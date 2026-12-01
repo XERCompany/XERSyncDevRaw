@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-security-java"
+"deps" -> { "libcommons-codec-java"; "libslf4j-java"; "libwoodstox-java" }
+"mode" -> "apt"
+"version" -> "2.1.7-2"
+"url" -> "http://santuario.apache.org"
+)

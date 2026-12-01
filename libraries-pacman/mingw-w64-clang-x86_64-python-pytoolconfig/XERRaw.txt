@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pytoolconfig"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-packaging" }
+"mode" -> "pacman"
+"version" -> "1.3.1-4"
+"url" -> "https://github.com/bageljrkhanofemus/pytoolconfig"
+)

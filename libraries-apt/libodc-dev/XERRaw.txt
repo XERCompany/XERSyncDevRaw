@@ -1,0 +1,7 @@
+(
+"target" -> "libodc-dev"
+"deps" -> { "libodc-0d"; "libeckit-dev" }
+"mode" -> "apt"
+"version" -> "1.4.4-1"
+"url" -> "https://github.com/ecmwf/odc"
+)

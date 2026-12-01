@@ -1,0 +1,6 @@
+(
+"target" -> "librust-anyhow-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.44-2"
+)

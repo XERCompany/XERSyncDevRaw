@@ -1,0 +1,7 @@
+(
+"target" -> "libgnatprj8"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnat-10"; "libxmlada-dom7"; "libxmlada-input7"; "libxmlada-sax7"; "libxmlada-schema7"; "libxmlada-unicode7" }
+"mode" -> "apt"
+"version" -> "2021.0.0.0778b109-5"
+"url" -> "https://github.com/AdaCore/gprbuild"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libarmnn-dev"
+"deps" -> { "libarmnn22" }
+"mode" -> "apt"
+"version" -> "20.08-10build1"
+)

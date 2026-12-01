@@ -1,0 +1,7 @@
+(
+"target" -> "libopkele3v5"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libexpat1"; "libgcc-s1"; "libssl3"; "libstdc++6"; "libtidy5deb1" }
+"mode" -> "apt"
+"version" -> "2.0.4+git20140305.9651b55-5build1"
+"url" -> "http://kin.klever.net/libopkele/"
+)

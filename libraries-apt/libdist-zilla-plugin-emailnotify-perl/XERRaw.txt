@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-emailnotify-perl"
+"deps" -> { "libdist-zilla-perl"; "libemail-stuffer-perl"; "libmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.004-1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-EmailNotify"
+)

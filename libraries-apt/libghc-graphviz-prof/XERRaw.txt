@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-graphviz-prof"
+"deps" -> { "libghc-graphviz-dev" }
+"mode" -> "apt"
+"version" -> "2999.20.0.4-1build4"
+"url" -> "http://projects.haskell.org/graphviz/"
+)

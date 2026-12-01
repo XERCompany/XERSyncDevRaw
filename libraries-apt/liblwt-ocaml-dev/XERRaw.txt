@@ -1,0 +1,7 @@
+(
+"target" -> "liblwt-ocaml-dev"
+"deps" -> { "libev-dev"; "libc6" }
+"mode" -> "apt"
+"version" -> "5.5.0-1build2"
+"url" -> "https://ocsigen.org/lwt"
+)

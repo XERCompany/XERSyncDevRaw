@@ -1,0 +1,7 @@
+(
+"target" -> "librust-pcre2-sys-dev"
+"deps" -> { "libpcre2-dev" }
+"mode" -> "apt"
+"version" -> "0.2.5-1"
+"url" -> "https://github.com/BurntSushi/rust-pcre2"
+)

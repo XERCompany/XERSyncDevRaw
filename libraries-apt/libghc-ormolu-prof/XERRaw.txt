@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ormolu-prof"
+"deps" -> { "libghc-ormolu-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2.0-1build2.1"
+"url" -> "https://github.com/tweag/ormolu"
+)

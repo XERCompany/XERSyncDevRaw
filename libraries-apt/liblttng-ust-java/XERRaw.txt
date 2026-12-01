@@ -1,0 +1,7 @@
+(
+"target" -> "liblttng-ust-java"
+"deps" -> { "liblttng-ust-java-jni" }
+"mode" -> "apt"
+"version" -> "2.13.1-1ubuntu1"
+"url" -> "https://lttng.org/"
+)

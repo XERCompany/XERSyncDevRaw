@@ -1,0 +1,7 @@
+(
+"target" -> "liboscar4-java"
+"deps" -> { "libautomaton-java"; "libcommons-io-java"; "libcommons-lang-java"; "libcommons-math-java"; "libguava-java"; "libicu4j-java"; "libjaxen-java"; "libjregex-java"; "liblog4j2-java"; "libopennlp-maxent-java"; "libopsin-java"; "libslf4j-java"; "libxom-java" }
+"mode" -> "apt"
+"version" -> "5.1.2+dfsg-1"
+"url" -> "https://github.com/blueobelisk/oscar4"
+)

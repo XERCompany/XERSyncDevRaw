@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-binaryen"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "133-1"
+"url" -> "https://github.com/WebAssembly/binaryen"
+)

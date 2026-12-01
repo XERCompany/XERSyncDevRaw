@@ -1,0 +1,7 @@
+(
+"target" -> "liboidc-agent-dev"
+"deps" -> { "liboidc-agent4" }
+"mode" -> "apt"
+"version" -> "4.2.6-1"
+"url" -> "https://github.com/indigo-dc/oidc-agent/"
+)

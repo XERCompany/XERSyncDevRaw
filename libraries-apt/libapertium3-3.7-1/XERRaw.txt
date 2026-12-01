@@ -1,0 +1,7 @@
+(
+"target" -> "libapertium3-3.7-1"
+"deps" -> { "libc6"; "libgcc-s1"; "liblttoolbox3-3.5-1"; "libpcre3"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "3.7.2-2build2"
+"url" -> "https://apertium.org/"
+)

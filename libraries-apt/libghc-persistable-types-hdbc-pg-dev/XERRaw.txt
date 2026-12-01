@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-persistable-types-hdbc-pg-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.0.3.5-2build4"
+"url" -> "https://khibino.github.io/haskell-relational-record/"
+)

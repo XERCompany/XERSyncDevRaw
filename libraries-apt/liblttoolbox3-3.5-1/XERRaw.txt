@@ -1,0 +1,7 @@
+(
+"target" -> "liblttoolbox3-3.5-1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "3.5.4-1build1"
+"url" -> "https://apertium.org/"
+)

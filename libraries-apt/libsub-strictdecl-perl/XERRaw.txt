@@ -1,0 +1,7 @@
+(
+"target" -> "libsub-strictdecl-perl"
+"deps" -> { "liblexical-sealrequirehints-perl" }
+"mode" -> "apt"
+"version" -> "0.005-2build1"
+"url" -> "https://metacpan.org/release/Sub-StrictDecl"
+)

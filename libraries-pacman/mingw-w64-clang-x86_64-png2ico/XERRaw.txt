@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-png2ico"
+"deps" -> { "mingw-w64-clang-x86_64-libpng" }
+"mode" -> "pacman"
+"version" -> "2002.12.08-4"
+"url" -> "https://www.winterdrache.de/freeware/png2ico/"
+)

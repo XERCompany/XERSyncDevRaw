@@ -1,0 +1,7 @@
+(
+"target" -> "libgetopt-lucid-perl"
+"deps" -> { "libexception-class-perl" }
+"mode" -> "apt"
+"version" -> "1.10-1"
+"url" -> "https://metacpan.org/release/Getopt-Lucid"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-xupdate-libxml-perl"
+"deps" -> { "libxml-libxml-perl"; "libxml-libxml-iterator-perl" }
+"mode" -> "apt"
+"version" -> "0.6.0-3.1"
+"url" -> "http://search.cpan.org/~pajas/XML-XUpdate-LibXML/"
+)

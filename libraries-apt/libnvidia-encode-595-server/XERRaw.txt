@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-encode-595-server"
+"deps" -> { "libc6"; "libnvidia-decode-595-server" }
+"mode" -> "apt"
+"version" -> "595.91.07-0ubuntu0.22.04.1"
+"url" -> "http://www.nvidia.com"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gi-harfbuzz-prof"
+"deps" -> { "libghc-gi-harfbuzz-dev" }
+"mode" -> "apt"
+"version" -> "0.0.3-3"
+"url" -> "https://github.com/haskell-gi/haskell-gi"
+)

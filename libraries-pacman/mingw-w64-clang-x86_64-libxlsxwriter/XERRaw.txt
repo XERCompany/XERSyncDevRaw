@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libxlsxwriter"
+"deps" -> { "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.2.5-1"
+"url" -> "https://github.com/jmcnamara/libxlsxwriter"
+)

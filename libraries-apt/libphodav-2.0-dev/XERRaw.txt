@@ -1,0 +1,7 @@
+(
+"target" -> "libphodav-2.0-dev"
+"deps" -> { "libglib2.0-dev"; "libphodav-2.0-0"; "libsoup2.4-dev" }
+"mode" -> "apt"
+"version" -> "2.5-1"
+"url" -> "https://wiki.gnome.org/phodav"
+)

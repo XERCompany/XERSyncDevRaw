@@ -1,0 +1,7 @@
+(
+"target" -> "libstatistics-test-randomwalk-perl"
+"deps" -> { "libclass-xsaccessor-perl"; "libparams-util-perl"; "libstatistics-test-sequence-perl" }
+"mode" -> "apt"
+"version" -> "0.02-2.1"
+"url" -> "https://metacpan.org/release/Statistics-Test-RandomWalk"
+)

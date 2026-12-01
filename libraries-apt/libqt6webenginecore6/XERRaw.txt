@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6webenginecore6"
+"deps" -> { "libqt6webengine6-data"; "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libdbus-1-3"; "libevent-2.1-7"; "libexpat1"; "libfontconfig1"; "libfreetype6"; "libgcc-s1"; "libicu70"; "libjpeg8"; "liblcms2-2"; "libminizip1"; "libnspr4"; "libnss3"; "libopus0"; "libpng16-16"; "libqt6core6"; "libqt6gui6"; "libqt6network6"; "libqt6positioning6"; "libqt6qml6"; "libqt6quick6"; "libqt6webchannel6"; "libre2-9"; "libsnappy1v5"; "libstdc++6"; "libvpx7"; "libwebp7"; "libwebpdemux2"; "libwebpmux3"; "libx11-6"; "libxcb1"; "libxcomposite1"; "libxdamage1"; "libxext6"; "libxfixes3"; "libxkbcommon0"; "libxkbfile1"; "libxml2"; "libxrandr2"; "libxshmfence1"; "libxslt1.1"; "libxtst6" }
+"mode" -> "apt"
+"version" -> "6.2.4+dfsg-6ubuntu1"
+"url" -> "https://www.qt.io/developers/"
+)

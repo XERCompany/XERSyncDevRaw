@@ -1,0 +1,7 @@
+(
+"target" -> "libfinance-qif-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.02-1.1"
+"url" -> "http://search.cpan.org/dist/Finance-QIF/"
+)

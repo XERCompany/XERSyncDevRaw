@@ -1,0 +1,7 @@
+(
+"target" -> "librust-strum-macros-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.19.2-1"
+"url" -> "https://github.com/Peternator7/strum"
+)

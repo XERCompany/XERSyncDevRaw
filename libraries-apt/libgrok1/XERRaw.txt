@@ -1,0 +1,7 @@
+(
+"target" -> "libgrok1"
+"deps" -> { "libc6"; "libevent-2.1-7"; "libpcre3"; "libtirpc3"; "libtokyocabinet9" }
+"mode" -> "apt"
+"version" -> "1.20110708.1-7"
+"url" -> "https://github.com/jordansissel/grok"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libui-gxmlcpp-dev"
+"deps" -> { "libui-gxmlcpp5v5"; "libxml2-dev"; "libxslt1-dev"; "libboost-all-dev" }
+"mode" -> "apt"
+"version" -> "1.4.5-1build1"
+"url" -> "http://ui-gxmlcpp.sourceforge.net/"
+)

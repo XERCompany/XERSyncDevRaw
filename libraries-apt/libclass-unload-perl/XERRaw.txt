@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-unload-perl"
+"deps" -> { "libclass-inspector-perl" }
+"mode" -> "apt"
+"version" -> "0.11-1"
+"url" -> "https://metacpan.org/release/Class-Unload"
+)

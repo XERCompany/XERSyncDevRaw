@@ -1,0 +1,7 @@
+(
+"target" -> "libgrpc10"
+"deps" -> { "libabsl20210324"; "libc-ares2"; "libc6"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.30.2-3build6"
+"url" -> "https://www.grpc.io/"
+)

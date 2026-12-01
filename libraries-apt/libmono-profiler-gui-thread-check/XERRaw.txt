@@ -1,0 +1,7 @@
+(
+"target" -> "libmono-profiler-gui-thread-check"
+"deps" -> { "libc6"; "libglib2.0-0"; "libmonosgen-2.0-1" }
+"mode" -> "apt"
+"version" -> "2.99.3-4build1"
+"url" -> "http://www.mono-project.com/GtkSharp"
+)

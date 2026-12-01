@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-swish-prof"
+"deps" -> { "libghc-swish-dev" }
+"mode" -> "apt"
+"version" -> "0.10.1.0-1"
+"url" -> "https://gitlab.com/dburke/swish"
+)

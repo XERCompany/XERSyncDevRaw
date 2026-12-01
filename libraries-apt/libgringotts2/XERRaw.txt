@@ -1,0 +1,7 @@
+(
+"target" -> "libgringotts2"
+"deps" -> { "libbz2-1.0"; "libc6"; "libmcrypt4"; "libmhash2" }
+"mode" -> "apt"
+"version" -> "1:1.2.1-16"
+"url" -> "http://gringotts.shlomifish.org"
+)

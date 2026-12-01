@@ -1,0 +1,7 @@
+(
+"target" -> "libido3-0.1-dev"
+"deps" -> { "libido3-0.1-0"; "libglib2.0-dev"; "libgtk-3-dev" }
+"mode" -> "apt"
+"version" -> "13.10.0+17.04.20161028-0ubuntu3"
+"url" -> "https://launchpad.net/ido"
+)

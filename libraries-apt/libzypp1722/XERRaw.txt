@@ -1,0 +1,7 @@
+(
+"target" -> "libzypp1722"
+"deps" -> { "libboost-thread1.74.0"; "libc6"; "libcurl4"; "libgcc-s1"; "libglib2.0-0"; "libgpgme11"; "libproxy1v5"; "librpm9"; "libsigc++-2.0-0v5"; "libsolv1"; "libsolvext1"; "libssl3"; "libstdc++6"; "libudev1"; "libxml2"; "libyaml-cpp0.7"; "libsolv-tools" }
+"mode" -> "apt"
+"version" -> "17.25.7-2.1"
+"url" -> "https://github.com/openSUSE/libzypp"
+)

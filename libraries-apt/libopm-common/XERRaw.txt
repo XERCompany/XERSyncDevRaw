@@ -1,0 +1,7 @@
+(
+"target" -> "libopm-common"
+"deps" -> { "libc6"; "libcjson1"; "libfmt8"; "libgcc-s1"; "libgomp1"; "libpython3.10"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2021.10-3"
+"url" -> "http://opm-project.org"
+)

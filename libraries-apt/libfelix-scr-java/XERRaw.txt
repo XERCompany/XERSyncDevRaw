@@ -1,0 +1,7 @@
+(
+"target" -> "libfelix-scr-java"
+"deps" -> { "libanimal-sniffer-java" }
+"mode" -> "apt"
+"version" -> "2.1.20-2"
+"url" -> "https://github.com/apache/felix-dev/tree/master/scr"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnss-tls"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.1-1"
+"url" -> "https://github.com/dimkr/nss-tls"
+)

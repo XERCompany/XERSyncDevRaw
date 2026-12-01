@@ -1,0 +1,7 @@
+(
+"target" -> "libdmalloc5"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "5.5.2-14build1"
+"url" -> "http://dmalloc.com/"
+)

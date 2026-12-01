@@ -1,0 +1,7 @@
+(
+"target" -> "libobjc4"
+"deps" -> { "libc6"; "libgc1"; "libgcc-s1" }
+"mode" -> "apt"
+"version" -> "12-20220319-1ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

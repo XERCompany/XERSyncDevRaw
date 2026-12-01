@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-texlive-font-utils"
+"deps" -> { "mingw-w64-clang-x86_64-texlive-core" }
+"mode" -> "pacman"
+"version" -> "2026.20261120-1"
+"url" -> "https://tug.org/texlive/"
+)

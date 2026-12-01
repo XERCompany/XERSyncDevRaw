@@ -1,0 +1,7 @@
+(
+"target" -> "libfrei0r-ocaml-dev"
+"deps" -> { "libfrei0r-ocaml" }
+"mode" -> "apt"
+"version" -> "0.1.2-1build1"
+"url" -> "https://github.com/savonet/ocaml-frei0r"
+)

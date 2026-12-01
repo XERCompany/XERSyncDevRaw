@@ -1,0 +1,7 @@
+(
+"target" -> "libwyhash-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0~2.gbp234f0c6-1"
+"url" -> "https://github.com/wangyi-fudan/wyhash"
+)

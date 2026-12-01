@@ -1,0 +1,7 @@
+(
+"target" -> "libgretl1-dev"
+"deps" -> { "libgretl1" }
+"mode" -> "apt"
+"version" -> "2022a-1"
+"url" -> "http://gretl.sourceforge.net/"
+)

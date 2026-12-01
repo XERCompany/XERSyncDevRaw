@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-trompeloeil"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "49-1"
+"url" -> "https://github.com/rollbear/trompeloeil"
+)

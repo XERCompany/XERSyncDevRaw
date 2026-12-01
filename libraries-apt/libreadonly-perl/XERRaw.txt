@@ -1,0 +1,7 @@
+(
+"target" -> "libreadonly-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.050-3"
+"url" -> "https://metacpan.org/release/Readonly"
+)

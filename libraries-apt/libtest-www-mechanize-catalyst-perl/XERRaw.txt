@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-www-mechanize-catalyst-perl"
+"deps" -> { "libcatalyst-perl"; "libclass-load-perl"; "libmoose-perl"; "libnamespace-clean-perl"; "libtest-www-mechanize-perl"; "libwww-mechanize-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.62-1"
+"url" -> "https://metacpan.org/release/Test-WWW-Mechanize-Catalyst"
+)

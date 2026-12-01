@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-i18n-perl"
+"deps" -> { "libcatalyst-perl"; "liblocale-maketext-lexicon-perl"; "libmro-compat-perl" }
+"mode" -> "apt"
+"version" -> "0.10-3.1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-I18N"
+)

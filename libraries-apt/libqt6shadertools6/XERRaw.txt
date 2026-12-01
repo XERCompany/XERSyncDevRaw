@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6shadertools6"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt6core6"; "libqt6gui6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.2.4-2"
+"url" -> "https://www.qt.io/developers/"
+)

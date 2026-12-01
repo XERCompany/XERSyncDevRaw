@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-restrict-perl"
+"deps" -> { "libdata-dump-perl"; "libhtml-parser-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libscalar-list-utils-perl"; "libsub-quote-perl"; "libtype-tiny-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "3.0.0-1"
+"url" -> "https://metacpan.org/release/HTML-Restrict"
+)

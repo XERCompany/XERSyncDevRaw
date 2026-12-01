@@ -1,0 +1,7 @@
+(
+"target" -> "liblink-grammar-dev"
+"deps" -> { "liblink-grammar5"; "libhunspell-dev"; "libpcre2-dev"; "libsqlite3-dev" }
+"mode" -> "apt"
+"version" -> "5.10.2~dfsg-2ubuntu1"
+"url" -> "https://www.abisource.com/projects/link-grammar/"
+)

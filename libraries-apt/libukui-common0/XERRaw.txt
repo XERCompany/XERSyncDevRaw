@@ -1,0 +1,7 @@
+(
+"target" -> "libukui-common0"
+"deps" -> { "libc6"; "libgcc-s1"; "libiniparser1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.1-2"
+"url" -> "https://github.com/ukui/ukui-interface"
+)

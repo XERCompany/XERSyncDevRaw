@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-widelands"
+"deps" -> { "mingw-w64-clang-x86_64-sdl2-mixer"; "mingw-w64-clang-x86_64-sdl2-image"; "mingw-w64-clang-x86_64-sdl2-ttf"; "mingw-w64-clang-x86_64-icu"; "mingw-w64-clang-x86_64-lua"; "mingw-w64-clang-x86_64-glew"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-dbus"; "mingw-w64-clang-x86_64-minizip" }
+"mode" -> "pacman"
+"version" -> "1.3.1-6"
+"url" -> "https://widelands.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libalien-sdl-perl"
+"deps" -> { "libcapture-tiny-perl"; "libfile-sharedir-perl"; "libfile-which-perl" }
+"mode" -> "apt"
+"version" -> "1.446-3.1"
+"url" -> "https://metacpan.org/release/Alien-SDL"
+)

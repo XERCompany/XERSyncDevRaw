@@ -1,0 +1,7 @@
+(
+"target" -> "libpyzy-1.0-0v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libsqlite3-0"; "libstdc++6"; "libuuid1" }
+"mode" -> "apt"
+"version" -> "1.0.1-8"
+"url" -> "https://github.com/hsumita/libpyzy"
+)

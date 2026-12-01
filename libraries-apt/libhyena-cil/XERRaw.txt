@@ -1,0 +1,7 @@
+(
+"target" -> "libhyena-cil"
+"deps" -> { "libc6"; "libcairo2"; "libglib2.0-0"; "libglib2.0-cil"; "libgtk2.0-0"; "libgtk2.0-cil"; "libmono-cairo4.0-cil"; "libmono-corlib4.5-cil"; "libmono-posix4.0-cil"; "libmono-system-core4.0-cil"; "libmono-system-data4.0-cil"; "libmono-system-transactions4.0-cil"; "libmono-system-xml4.0-cil"; "libmono-system4.0-cil"; "libpangocairo-1.0-0"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "0.5-4.1"
+"url" -> "http://live.gnome.org/Hyena"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvotequorum-dev"
+"deps" -> { "libcorosync-common-dev"; "libvotequorum8" }
+"mode" -> "apt"
+"version" -> "3.1.6-1ubuntu1.2"
+"url" -> "https://corosync.github.io/corosync/"
+)

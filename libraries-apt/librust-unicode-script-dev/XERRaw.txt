@@ -1,0 +1,7 @@
+(
+"target" -> "librust-unicode-script-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.2-4"
+"url" -> "https://github.com/unicode-rs/unicode-script"
+)

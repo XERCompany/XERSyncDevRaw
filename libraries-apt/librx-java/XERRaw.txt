@@ -1,0 +1,7 @@
+(
+"target" -> "librx-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0.7+ds-2"
+"url" -> "https://github.com/ReactiveX/RxJava"
+)

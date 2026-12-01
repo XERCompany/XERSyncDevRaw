@@ -1,0 +1,6 @@
+(
+"target" -> "libgnome-menu-3-0"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "3.36.0-1ubuntu3"
+)

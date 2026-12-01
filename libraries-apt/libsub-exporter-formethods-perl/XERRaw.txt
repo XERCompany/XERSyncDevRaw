@@ -1,0 +1,7 @@
+(
+"target" -> "libsub-exporter-formethods-perl"
+"deps" -> { "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.100054-1"
+"url" -> "https://metacpan.org/release/Sub-Exporter-ForMethods"
+)

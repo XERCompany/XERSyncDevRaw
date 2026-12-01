@@ -1,0 +1,7 @@
+(
+"target" -> "liblog4j2-java"
+"deps" -> { "liblightcouch-java"; "libmongodb-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.17.1-1"
+"url" -> "https://logging.apache.org/log4j/2.x/"
+)

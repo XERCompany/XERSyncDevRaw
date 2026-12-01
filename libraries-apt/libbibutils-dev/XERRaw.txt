@@ -1,0 +1,7 @@
+(
+"target" -> "libbibutils-dev"
+"deps" -> { "libbibutils8" }
+"mode" -> "apt"
+"version" -> "7.2-1"
+"url" -> "https://sourceforge.net/projects/bibutils/"
+)

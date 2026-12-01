@@ -1,0 +1,7 @@
+(
+"target" -> "libstring-flogger-perl"
+"deps" -> { "libjson-maybexs-perl"; "libparams-util-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "1.101245-2"
+"url" -> "https://metacpan.org/release/String-Flogger"
+)

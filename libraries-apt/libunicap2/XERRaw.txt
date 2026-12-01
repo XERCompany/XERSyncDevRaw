@@ -1,0 +1,7 @@
+(
+"target" -> "libunicap2"
+"deps" -> { "libc6"; "libraw1394-11"; "libv4l-0" }
+"mode" -> "apt"
+"version" -> "0.9.12+repack20150328.0.git2c600ae-3"
+"url" -> "http://unicap-imaging.org/"
+)

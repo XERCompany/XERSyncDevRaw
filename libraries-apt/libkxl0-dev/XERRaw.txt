@@ -1,0 +1,7 @@
+(
+"target" -> "libkxl0-dev"
+"deps" -> { "libkxl0"; "libx11-dev" }
+"mode" -> "apt"
+"version" -> "1.1.7-17"
+"url" -> "https://tracker.debian.org/pkg/kxl"
+)

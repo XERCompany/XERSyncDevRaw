@@ -1,0 +1,7 @@
+(
+"target" -> "librplay-perl"
+"deps" -> { "libperl4-corelibs-perl" }
+"mode" -> "apt"
+"version" -> "3.3.2-18"
+"url" -> "http://rplay.doit.org/"
+)

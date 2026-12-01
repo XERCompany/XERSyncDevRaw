@@ -1,0 +1,7 @@
+(
+"target" -> "libgridsite-dev"
+"deps" -> { "libgridsite6" }
+"mode" -> "apt"
+"version" -> "3.0.0~20180202git2fdbc6f-3build3"
+"url" -> "https://github.com/CESNET/gridsite"
+)

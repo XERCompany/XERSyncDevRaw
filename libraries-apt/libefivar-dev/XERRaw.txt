@@ -1,0 +1,7 @@
+(
+"target" -> "libefivar-dev"
+"deps" -> { "libefivar1" }
+"mode" -> "apt"
+"version" -> "37-6ubuntu2"
+"url" -> "https://github.com/rhinstaller/efivar"
+)

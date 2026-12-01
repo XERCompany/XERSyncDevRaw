@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-ipfree-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.160000-1"
+"url" -> "https://metacpan.org/release/Geo-IPfree"
+)

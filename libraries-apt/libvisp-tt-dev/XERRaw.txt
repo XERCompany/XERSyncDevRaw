@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-tt-dev"
+"deps" -> { "libvisp-vision-dev"; "libvisp-tt3.5" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

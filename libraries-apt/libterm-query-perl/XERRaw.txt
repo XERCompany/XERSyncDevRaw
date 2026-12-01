@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-query-perl"
+"deps" -> { "libarray-printcols-perl" }
+"mode" -> "apt"
+"version" -> "2.0-10"
+"url" -> "https://metacpan.org/release/Term-Query"
+)

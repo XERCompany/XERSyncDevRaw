@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-serialise-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.3.0-2build4"
+"url" -> "https://github.com/well-typed/cborg"
+)

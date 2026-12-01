@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery.quicksearch"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.4-1.1"
+"url" -> "http://plugins.jquery.com/jquery.quicksearch/"
+)

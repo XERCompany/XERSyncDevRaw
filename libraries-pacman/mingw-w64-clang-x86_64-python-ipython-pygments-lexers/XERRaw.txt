@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-ipython-pygments-lexers"
+"deps" -> { "mingw-w64-clang-x86_64-python-pygments" }
+"mode" -> "pacman"
+"version" -> "1.1.1-3"
+"url" -> "https://github.com/ipython/ipython-pygments-lexers"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqsastime-dev"
+"deps" -> { "libqsastime0" }
+"mode" -> "apt"
+"version" -> "5.15.0+dfsg-24build2"
+"url" -> "http://www.plplot.org"
+)

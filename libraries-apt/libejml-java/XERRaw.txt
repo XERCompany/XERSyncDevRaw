@@ -1,0 +1,7 @@
+(
+"target" -> "libejml-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.38+ds-1"
+"url" -> "http://ejml.org/wiki"
+)

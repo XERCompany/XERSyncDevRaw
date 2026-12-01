@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-folder-perl"
+"deps" -> { "libemail-foldertype-perl"; "libemail-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.860-1"
+"url" -> "https://metacpan.org/release/Email-Folder"
+)

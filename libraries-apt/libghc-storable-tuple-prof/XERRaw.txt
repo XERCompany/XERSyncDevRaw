@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-storable-tuple-prof"
+"deps" -> { "libghc-storable-tuple-dev" }
+"mode" -> "apt"
+"version" -> "0.0.3.3-4build2"
+"url" -> "http://code.haskell.org/~thielema/storable-tuple/"
+)

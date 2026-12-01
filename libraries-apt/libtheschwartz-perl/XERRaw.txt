@@ -1,0 +1,7 @@
+(
+"target" -> "libtheschwartz-perl"
+"deps" -> { "libdata-objectdriver-perl" }
+"mode" -> "apt"
+"version" -> "1.12-1"
+"url" -> "http://metacpan.org/release/TheSchwartz/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdatapager-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.01-2.2"
+"url" -> "http://search.cpan.org/~vidul/"
+)

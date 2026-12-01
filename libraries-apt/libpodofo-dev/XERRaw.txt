@@ -1,0 +1,7 @@
+(
+"target" -> "libpodofo-dev"
+"deps" -> { "libboost-dev"; "libpodofo0.9.7"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "0.9.7+dfsg-3"
+"url" -> "http://podofo.sourceforge.net"
+)

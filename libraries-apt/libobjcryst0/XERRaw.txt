@@ -1,0 +1,7 @@
+(
+"target" -> "libobjcryst0"
+"deps" -> { "libc6"; "libcctbx0"; "libgcc-s1"; "libnewmat10ldbl"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2021.1.2+ds1-3"
+"url" -> "https://github.com/diffpy/libobjcryst"
+)

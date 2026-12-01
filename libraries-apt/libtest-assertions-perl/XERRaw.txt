@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-assertions-perl"
+"deps" -> { "liblog-trace-perl" }
+"mode" -> "apt"
+"version" -> "1.054-3"
+"url" -> "https://metacpan.org/release/Test-Assertions"
+)

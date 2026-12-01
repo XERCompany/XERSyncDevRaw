@@ -1,0 +1,7 @@
+(
+"target" -> "libgnutlsxx28"
+"deps" -> { "libgnutls30"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.7.3-4ubuntu1.9"
+"url" -> "https://www.gnutls.org/"
+)

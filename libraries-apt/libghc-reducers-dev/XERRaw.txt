@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-reducers-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "3.12.3-3build2"
+"url" -> "https://github.com/ekmett/reducers/"
+)

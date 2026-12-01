@@ -1,0 +1,7 @@
+(
+"target" -> "libkim-api-dev"
+"deps" -> { "libkim-api2"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.2.1-1"
+"url" -> "https://openkim.org"
+)

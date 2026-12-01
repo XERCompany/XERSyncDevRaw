@@ -1,0 +1,7 @@
+(
+"target" -> "libcollada-urdf1d"
+"deps" -> { "libassimp5"; "libc6"; "libcollada-dom2.5-dp0"; "libgcc-s1"; "libgeometric-shapes5d"; "libresource-retriever0d"; "librosconsole3d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.12.13-7"
+"url" -> "https://wiki.ros.org/collada_urdf"
+)

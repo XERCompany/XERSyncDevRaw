@@ -1,0 +1,7 @@
+(
+"target" -> "libitl-gobject0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libitl0" }
+"mode" -> "apt"
+"version" -> "0.3-1"
+"url" -> "https://github.com/aelmahmoudy/libitl-gobject"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-imgviz"
+"deps" -> { "mingw-w64-clang-x86_64-python-cmap"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-pillow" }
+"mode" -> "pacman"
+"version" -> "2.1.0-1"
+"url" -> "https://github.com/wkentaro/imgviz"
+)

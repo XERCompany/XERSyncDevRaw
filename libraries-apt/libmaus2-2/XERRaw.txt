@@ -1,0 +1,7 @@
+(
+"target" -> "libmaus2-2"
+"deps" -> { "libc6"; "libgcc-s1"; "libgmp10"; "libgomp1"; "libgpgme11"; "libnettle8"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.0.810+ds-1"
+"url" -> "https://gitlab.com/german.tischler/libmaus2"
+)

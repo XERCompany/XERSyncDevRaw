@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-singleton-perl"
+"deps" -> { "libapache2-mod-perl2"; "libcgi-pm-perl" }
+"mode" -> "apt"
+"version" -> "0.17-1"
+"url" -> "https://metacpan.org/release/Apache-Singleton"
+)

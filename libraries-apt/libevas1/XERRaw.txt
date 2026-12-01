@@ -1,0 +1,7 @@
+(
+"target" -> "libevas1"
+"deps" -> { "libevas1-engines-x"; "libc6"; "libecore1"; "libector1"; "libeet1"; "libeina1a"; "libemile1"; "libfontconfig1"; "libfreetype6"; "libfribidi0"; "libgif7"; "libharfbuzz0b"; "libheif1"; "libjpeg8"; "libluajit-5.1-2"; "liblz4-1"; "libopenjp2-7"; "libpng16-16"; "libtiff5"; "libwebp7"; "libwebpdemux2" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "https://www.enlightenment.org"
+)

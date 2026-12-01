@@ -1,0 +1,7 @@
+(
+"target" -> "libglyr1"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libglib2.0-0"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "1.0.10-1"
+"url" -> "https://github.com/sahib/glyr"
+)

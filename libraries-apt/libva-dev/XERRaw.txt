@@ -1,0 +1,7 @@
+(
+"target" -> "libva-dev"
+"deps" -> { "libva-drm2"; "libva-glx2"; "libva-wayland2"; "libva-x11-2"; "libva2"; "libwayland-dev"; "libset-scalar-perl" }
+"mode" -> "apt"
+"version" -> "2.14.0-1"
+"url" -> "https://01.org/linuxmedia/vaapi"
+)

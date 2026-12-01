@@ -1,0 +1,7 @@
+(
+"target" -> "libtf-dev"
+"deps" -> { "libtf1d"; "libgeometry-msgs-dev"; "libmessage-filters-dev"; "libroscpp-dev"; "libsensor-msgs-dev"; "libstd-msgs-dev"; "libtf2-ros-dev"; "librosconsole-dev" }
+"mode" -> "apt"
+"version" -> "1.13.2-8"
+"url" -> "https://wiki.ros.org/geometry"
+)

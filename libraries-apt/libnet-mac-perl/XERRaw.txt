@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-mac-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.103622-2.1"
+"url" -> "https://metacpan.org/release/Net-MAC"
+)

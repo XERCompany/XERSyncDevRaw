@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-uglymemo-prof"
+"deps" -> { "libghc-uglymemo-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.1-6build2"
+"url" -> "http://hackage.haskell.org/package/uglymemo"
+)

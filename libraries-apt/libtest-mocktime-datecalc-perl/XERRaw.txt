@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-mocktime-datecalc-perl"
+"deps" -> { "libdate-calc-perl" }
+"mode" -> "apt"
+"version" -> "7+ds-1"
+"url" -> "https://metacpan.org/release/Test-MockTime-DateCalc"
+)

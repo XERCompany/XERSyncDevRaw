@@ -1,0 +1,6 @@
+(
+"target" -> "librust-log+serde-dev"
+"deps" -> { "librust-log-dev" }
+"mode" -> "apt"
+"version" -> "0.4.11-2"
+)

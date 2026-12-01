@@ -1,0 +1,7 @@
+(
+"target" -> "libbde-utils"
+"deps" -> { "libbde1"; "libbfio1"; "libc6"; "libfuse2" }
+"mode" -> "apt"
+"version" -> "20190102-2build1"
+"url" -> "https://github.com/libyal/libbde"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-thin-perl"
+"deps" -> { "libclass-method-modifiers-perl"; "libhash-multivalue-perl"; "libhttp-message-perl"; "libsafe-isa-perl" }
+"mode" -> "apt"
+"version" -> "0.006-1.1"
+"url" -> "https://metacpan.org/release/HTTP-Thin"
+)

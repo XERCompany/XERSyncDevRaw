@@ -1,0 +1,7 @@
+(
+"target" -> "libdleyna-connector-dbus-1.0-1"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "0.3.0-2build1"
+"url" -> "https://01.org/dleyna/"
+)

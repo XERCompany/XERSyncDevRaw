@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-twitter-types-lens-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.10.0-1build5"
+"url" -> "https://github.com/himura/twitter-types"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-compile-soap-perl"
+"deps" -> { "libfile-slurper-perl"; "libnet-http-perl"; "libwww-perl"; "libxml-compile-cache-perl"; "libxml-compile-perl" }
+"mode" -> "apt"
+"version" -> "3.27+ds-1"
+"url" -> "https://metacpan.org/release/XML-Compile-SOAP"
+)

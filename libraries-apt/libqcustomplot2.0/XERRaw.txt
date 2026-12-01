@@ -1,0 +1,7 @@
+(
+"target" -> "libqcustomplot2.0"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5printsupport5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.0.1+dfsg1-5"
+"url" -> "https://www.qcustomplot.com"
+)

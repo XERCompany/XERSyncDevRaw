@@ -1,0 +1,7 @@
+(
+"target" -> "libarray-refelem-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.00+ds-1build6"
+"url" -> "https://metacpan.org/release/Array-RefElem"
+)

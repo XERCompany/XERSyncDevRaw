@@ -1,0 +1,7 @@
+(
+"target" -> "liblexical-persistence-perl"
+"deps" -> { "libdevel-lexalias-perl"; "libpadwalker-perl" }
+"mode" -> "apt"
+"version" -> "1.023-1"
+"url" -> "https://metacpan.org/release/Lexical-Persistence"
+)

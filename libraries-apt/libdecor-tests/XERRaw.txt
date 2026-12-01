@@ -1,0 +1,7 @@
+(
+"target" -> "libdecor-tests"
+"deps" -> { "libc6"; "libdbus-1-3"; "libdecor-0-0"; "libegl1"; "libgcc-s1"; "libopengl0"; "libstdc++6"; "libwayland-client0"; "libwayland-cursor0"; "libwayland-egl1"; "libxkbcommon0" }
+"mode" -> "apt"
+"version" -> "0.1.0-3build1"
+"url" -> "https://gitlab.gnome.org/jadahl/libdecor"
+)

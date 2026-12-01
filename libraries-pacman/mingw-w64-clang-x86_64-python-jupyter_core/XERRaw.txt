@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-jupyter_core"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-platformdirs"; "mingw-w64-clang-x86_64-python-pywin32"; "mingw-w64-clang-x86_64-python-traitlets" }
+"mode" -> "pacman"
+"version" -> "5.9.1-4"
+"url" -> "https://jupyter-core.readthedocs.io/"
+)

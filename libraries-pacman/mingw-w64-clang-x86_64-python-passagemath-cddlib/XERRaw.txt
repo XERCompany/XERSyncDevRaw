@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-passagemath-cddlib"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-cysignals"; "mingw-w64-clang-x86_64-python-passagemath-environment" }
+"mode" -> "pacman"
+"version" -> "10.8.14-1"
+"url" -> "https://github.com/passagemath/passagemath"
+)

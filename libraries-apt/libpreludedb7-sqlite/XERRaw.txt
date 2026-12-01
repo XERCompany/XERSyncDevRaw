@@ -1,0 +1,7 @@
+(
+"target" -> "libpreludedb7-sqlite"
+"deps" -> { "libc6"; "libprelude28"; "libpreludedb7"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "5.2.0-2build1"
+"url" -> "https://www.prelude-siem.org/"
+)

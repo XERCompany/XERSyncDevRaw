@@ -1,0 +1,7 @@
+(
+"target" -> "libfl-dev"
+"deps" -> { "libfl2" }
+"mode" -> "apt"
+"version" -> "2.6.4-8build2"
+"url" -> "https://github.com/westes/flex"
+)

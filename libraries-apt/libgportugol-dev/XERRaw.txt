@@ -1,0 +1,7 @@
+(
+"target" -> "libgportugol-dev"
+"deps" -> { "libgportugol0"; "libantlr-dev"; "libpcre3-dev" }
+"mode" -> "apt"
+"version" -> "1.1-7"
+"url" -> "https://github.com/thiago-silva/gpt"
+)

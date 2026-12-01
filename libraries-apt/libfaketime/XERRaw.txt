@@ -1,0 +1,7 @@
+(
+"target" -> "libfaketime"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.9.8-9"
+"url" -> "https://github.com/wolfcw/libfaketime"
+)

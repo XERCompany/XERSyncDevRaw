@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-inet6glue-perl"
+"deps" -> { "libio-socket-ip-perl" }
+"mode" -> "apt"
+"version" -> "0.604-1"
+"url" -> "https://metacpan.org/release/Net-INET6Glue"
+)

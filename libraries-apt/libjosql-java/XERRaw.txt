@@ -1,0 +1,7 @@
+(
+"target" -> "libjosql-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.2+dfsg-1"
+"url" -> "http://josql.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmgl-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "8.0.1-1"
+"url" -> "http://mathgl.sourceforge.net/doc_en/Main.html"
+)

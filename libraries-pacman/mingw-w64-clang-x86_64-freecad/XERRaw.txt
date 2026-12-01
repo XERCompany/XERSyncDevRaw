@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-freecad"
+"deps" -> { "mingw-w64-clang-x86_64-boost-libs"; "mingw-w64-clang-x86_64-coin"; "mingw-w64-clang-x86_64-fmt"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-med"; "mingw-w64-clang-x86_64-opencascade"; "mingw-w64-clang-x86_64-openscad"; "mingw-w64-clang-x86_64-pybind11"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-pivy"; "mingw-w64-clang-x86_64-pyside6"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-qt6-svg"; "mingw-w64-clang-x86_64-xerces-c"; "mingw-w64-clang-x86_64-vtk"; "mingw-w64-clang-x86_64-yaml-cpp"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.1.4-1"
+"url" -> "https://freecadweb.org/"
+)

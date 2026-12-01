@@ -1,0 +1,7 @@
+(
+"target" -> "libscannotation-java"
+"deps" -> { "libjavassist-java" }
+"mode" -> "apt"
+"version" -> "1.0.2+svn20110812-3.1"
+"url" -> "http://scannotation.sourceforge.net"
+)

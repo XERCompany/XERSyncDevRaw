@@ -1,0 +1,7 @@
+(
+"target" -> "libref-util-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.204-1"
+"url" -> "https://metacpan.org/release/Ref-Util"
+)

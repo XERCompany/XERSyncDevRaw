@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-pangomm"
+"deps" -> { "mingw-w64-clang-x86_64-cairomm"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-glibmm"; "mingw-w64-clang-x86_64-libsigc++"; "mingw-w64-clang-x86_64-pango" }
+"mode" -> "pacman"
+"version" -> "2.46.5-1"
+"url" -> "https://www.gtkmm.org/"
+)

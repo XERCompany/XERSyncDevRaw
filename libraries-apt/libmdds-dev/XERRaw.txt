@@ -1,0 +1,7 @@
+(
+"target" -> "libmdds-dev"
+"deps" -> { "libboost-dev" }
+"mode" -> "apt"
+"version" -> "2.0.2-1"
+"url" -> "https://gitlab.com/mdds/mdds"
+)

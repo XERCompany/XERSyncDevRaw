@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-pytest-benchmark"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-py-cpuinfo2"; "mingw-w64-x86_64-python-pytest" }
+"mode" -> "pacman"
+"version" -> "5.3.1-1"
+"url" -> "https://github.com/ionelmc/pytest-benchmark"
+)

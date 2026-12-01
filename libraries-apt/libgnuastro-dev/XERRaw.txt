@@ -1,0 +1,7 @@
+(
+"target" -> "libgnuastro-dev"
+"deps" -> { "libgnuastro14" }
+"mode" -> "apt"
+"version" -> "0.16.1-1build1"
+"url" -> "https://www.gnu.org/software/gnuastro"
+)

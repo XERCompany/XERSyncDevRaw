@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-rapidfuzz"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "3.14.6-2"
+"url" -> "https://rapidfuzz.github.io/RapidFuzz/"
+)

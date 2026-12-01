@@ -1,0 +1,7 @@
+(
+"target" -> "libervia-cli"
+"deps" -> { "libervia-backend" }
+"mode" -> "apt"
+"version" -> "0.8.0-2"
+"url" -> "https://www.salut-a-toi.org/"
+)

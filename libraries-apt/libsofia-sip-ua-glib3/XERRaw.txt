@@ -1,0 +1,7 @@
+(
+"target" -> "libsofia-sip-ua-glib3"
+"deps" -> { "libsofia-sip-ua0"; "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "1.12.11+20110422.1-2.1ubuntu2"
+"url" -> "http://sofia-sip.sourceforge.net/"
+)

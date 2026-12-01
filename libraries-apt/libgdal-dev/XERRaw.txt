@@ -1,0 +1,7 @@
+(
+"target" -> "libgdal-dev"
+"deps" -> { "libgdal30"; "libc6-dev"; "libarmadillo-dev"; "libblosc-dev"; "libcfitsio-dev"; "libcharls-dev"; "libcurl4-gnutls-dev"; "libdeflate-dev"; "libexpat1-dev"; "libfreexl-dev"; "libfyba-dev"; "libgeos-dev"; "libgeotiff-dev"; "libgif-dev"; "libhdf4-alt-dev"; "libhdf5-dev"; "libheif-dev"; "libjpeg-dev"; "libjson-c-dev"; "libkml-dev"; "libltdl-dev"; "liblz4-dev"; "liblzma-dev"; "libnetcdf-dev"; "libogdi-dev"; "libopenjp2-7-dev"; "libpcre2-dev"; "libpng-dev"; "libpoppler-private-dev"; "libpq-dev"; "libproj-dev"; "libqhull-dev"; "libspatialite-dev"; "libsqlite3-dev"; "libtiff-dev"; "liburiparser-dev"; "libwebp-dev"; "libxerces-c-dev"; "libxml2-dev"; "libzstd-dev" }
+"mode" -> "apt"
+"version" -> "3.4.1+dfsg-1build4"
+"url" -> "http://www.gdal.org/"
+)

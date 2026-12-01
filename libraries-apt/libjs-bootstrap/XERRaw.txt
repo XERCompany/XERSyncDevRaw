@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-bootstrap"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.4.1+dfsg-2"
+"url" -> "https://getbootstrap.com/"
+)

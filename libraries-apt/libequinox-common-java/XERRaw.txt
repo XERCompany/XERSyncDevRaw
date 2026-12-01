@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-common-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.14.100+eclipse4.19-1"
+"url" -> "http://www.eclipse.org/equinox/bundles/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-xslate-perl"
+"deps" -> { "libc6"; "libdata-messagepack-perl"; "libmouse-perl" }
+"mode" -> "apt"
+"version" -> "3.5.9-1build1"
+"url" -> "https://metacpan.org/release/Text-Xslate"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwebm-tools"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libwebm1" }
+"mode" -> "apt"
+"version" -> "1.0.0.28-1"
+"url" -> "https://chromium.googlesource.com/webm/libwebm"
+)

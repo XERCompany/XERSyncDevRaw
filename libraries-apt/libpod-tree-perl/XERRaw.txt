@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-tree-perl"
+"deps" -> { "libhtml-stream-perl"; "libio-string-perl"; "libtext-template-perl" }
+"mode" -> "apt"
+"version" -> "1.31-1"
+"url" -> "https://metacpan.org/release/Pod-Tree"
+)

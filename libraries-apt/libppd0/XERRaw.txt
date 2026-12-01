@@ -1,0 +1,7 @@
+(
+"target" -> "libppd0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2:0.10-8"
+"url" -> "http://sourceforge.net/project/showfiles.php?group_id=3800&package_id=11729"
+)

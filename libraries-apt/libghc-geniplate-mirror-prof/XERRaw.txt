@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-geniplate-mirror-prof"
+"deps" -> { "libghc-geniplate-mirror-dev" }
+"mode" -> "apt"
+"version" -> "0.7.7-1build2"
+"url" -> "https://github.com/danr/geniplate"
+)

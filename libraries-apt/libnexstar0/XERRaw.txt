@@ -1,0 +1,7 @@
+(
+"target" -> "libnexstar0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.15-1"
+"url" -> "https://sourceforge.net/projects/libnexstar"
+)

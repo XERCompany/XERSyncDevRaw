@@ -1,0 +1,7 @@
+(
+"target" -> "libgd-graph-perl"
+"deps" -> { "libgd-perl"; "libgd-text-perl" }
+"mode" -> "apt"
+"version" -> "1.54~ds-3"
+"url" -> "https://metacpan.org/release/GDGraph"
+)

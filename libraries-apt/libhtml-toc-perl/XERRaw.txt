@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-toc-perl"
+"deps" -> { "libhtml-parser-perl" }
+"mode" -> "apt"
+"version" -> "1.12-2"
+"url" -> "https://metacpan.org/release/HTML-Toc"
+)

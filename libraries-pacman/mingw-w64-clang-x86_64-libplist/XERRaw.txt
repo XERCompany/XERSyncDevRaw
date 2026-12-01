@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libplist"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.7.0-4"
+"url" -> "https://www.libimobiledevice.org/"
+)

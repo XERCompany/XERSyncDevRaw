@@ -1,0 +1,7 @@
+(
+"target" -> "libxml++2.6-2v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libglibmm-2.4-1v5"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "2.40.1-3build3"
+"url" -> "http://libxmlplusplus.sourceforge.net/"
+)

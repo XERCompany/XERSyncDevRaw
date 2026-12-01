@@ -1,0 +1,7 @@
+(
+"target" -> "libvirt-daemon-driver-storage-zfs"
+"deps" -> { "libvirt-daemon"; "libvirt0"; "libc6"; "libgcc-s1"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "8.0.0-1ubuntu7"
+"url" -> "https://libvirt.org/"
+)

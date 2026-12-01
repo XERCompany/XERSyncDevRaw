@@ -1,0 +1,7 @@
+(
+"target" -> "libbase64-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.5.0-1build1"
+"url" -> "https://github.com/mirage/ocaml-base64"
+)

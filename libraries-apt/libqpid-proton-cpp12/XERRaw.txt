@@ -1,0 +1,7 @@
+(
+"target" -> "libqpid-proton-cpp12"
+"deps" -> { "libc6"; "libgcc-s1"; "libqpid-proton11"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.22.0-5.1ubuntu2"
+"url" -> "https://qpid.apache.org/proton/"
+)

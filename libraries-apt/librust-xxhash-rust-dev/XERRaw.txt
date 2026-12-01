@@ -1,0 +1,6 @@
+(
+"target" -> "librust-xxhash-rust-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.2-1"
+)

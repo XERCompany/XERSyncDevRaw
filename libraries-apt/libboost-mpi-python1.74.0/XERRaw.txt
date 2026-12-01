@@ -1,0 +1,7 @@
+(
+"target" -> "libboost-mpi-python1.74.0"
+"deps" -> { "libboost-mpi1.74.0"; "libboost-python1.74.0"; "libboost-serialization1.74.0"; "libc6"; "libgcc-s1"; "libopenmpi3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.74.0-14ubuntu3"
+"url" -> "http://www.boost.org/doc/html/mpi/python.html"
+)

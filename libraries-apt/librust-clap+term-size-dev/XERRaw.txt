@@ -1,0 +1,7 @@
+(
+"target" -> "librust-clap+term-size-dev"
+"deps" -> { "librust-clap-dev" }
+"mode" -> "apt"
+"version" -> "2.33.3-1"
+"url" -> "https://clap.rs/"
+)

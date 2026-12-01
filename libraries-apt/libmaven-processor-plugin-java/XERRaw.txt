@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-processor-plugin-java"
+"deps" -> { "libmaven-plugin-tools-java"; "libmaven3-core-java"; "libplexus-compiler-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "3.3.3-1"
+"url" -> "http://bsorrentino.github.io/maven-annotation-plugin/"
+)

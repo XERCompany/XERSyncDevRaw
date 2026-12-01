@@ -1,0 +1,7 @@
+(
+"target" -> "libcom-hypirion-io-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.3.1-4"
+"url" -> "https://github.com/hyPiRion/com.hypirion.io"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-trust-json-document"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.4~dfsg-10"
+"url" -> "https://github.com/anvilresearch/json-document"
+)

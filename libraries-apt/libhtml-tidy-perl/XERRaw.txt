@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-tidy-perl"
+"deps" -> { "libc6"; "libtidy5deb1" }
+"mode" -> "apt"
+"version" -> "1.60-4build3"
+"url" -> "https://metacpan.org/release/HTML-Tidy"
+)

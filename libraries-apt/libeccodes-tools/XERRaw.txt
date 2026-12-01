@@ -1,0 +1,7 @@
+(
+"target" -> "libeccodes-tools"
+"deps" -> { "libc6"; "libeccodes0"; "libnetcdf19" }
+"mode" -> "apt"
+"version" -> "2.24.2-1"
+"url" -> "https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home"
+)

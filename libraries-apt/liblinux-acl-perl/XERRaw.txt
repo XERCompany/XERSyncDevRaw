@@ -1,0 +1,7 @@
+(
+"target" -> "liblinux-acl-perl"
+"deps" -> { "libacl1"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.05-1build4"
+"url" -> "https://metacpan.org/release/Linux-ACL"
+)

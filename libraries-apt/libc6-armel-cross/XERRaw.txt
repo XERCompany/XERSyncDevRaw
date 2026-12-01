@@ -1,0 +1,6 @@
+(
+"target" -> "libc6-armel-cross"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.35-0ubuntu1cross3"
+)

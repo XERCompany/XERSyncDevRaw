@@ -1,0 +1,7 @@
+(
+"target" -> "libucl1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.03+repack-6"
+"url" -> "https://www.oberhumer.com/opensource/ucl/"
+)

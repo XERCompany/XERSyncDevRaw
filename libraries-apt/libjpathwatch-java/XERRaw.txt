@@ -1,0 +1,7 @@
+(
+"target" -> "libjpathwatch-java"
+"deps" -> { "libjpathwatch-java-jni" }
+"mode" -> "apt"
+"version" -> "0.95-5"
+"url" -> "http://jpathwatch.wordpress.com"
+)

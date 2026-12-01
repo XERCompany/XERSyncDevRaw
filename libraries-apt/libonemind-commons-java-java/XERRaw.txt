@@ -1,0 +1,7 @@
+(
+"target" -> "libonemind-commons-java-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5.5-7"
+"url" -> "http://onemind-commons.sourceforge.net/commons-java/"
+)

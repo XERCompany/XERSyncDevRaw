@@ -1,0 +1,7 @@
+(
+"target" -> "libjgoodies-forms-java"
+"deps" -> { "libjgoodies-common-java" }
+"mode" -> "apt"
+"version" -> "1.9.0-3.1"
+"url" -> "http://www.jgoodies.com/freeware/forms/"
+)

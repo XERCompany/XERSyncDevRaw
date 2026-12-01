@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5akonadixml5"
+"deps" -> { "libc6"; "libgcc-s1"; "libkf5akonadicore5abi2"; "libkf5coreaddons5"; "libkf5i18n5"; "libqt5core5a"; "libqt5xml5"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu3"
+"url" -> "http://pim.kde.org/akonadi"
+)

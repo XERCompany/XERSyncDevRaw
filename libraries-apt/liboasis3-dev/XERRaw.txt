@@ -1,0 +1,7 @@
+(
+"target" -> "liboasis3-dev"
+"deps" -> { "liboasis3-0d" }
+"mode" -> "apt"
+"version" -> "3.mct+dfsg.121022-16build1"
+"url" -> "https://www.prism.enes.org/PAEs/coupling_IO/software_OASIS3.php"
+)

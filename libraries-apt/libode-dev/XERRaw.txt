@@ -1,0 +1,7 @@
+(
+"target" -> "libode-dev"
+"deps" -> { "libode8" }
+"mode" -> "apt"
+"version" -> "2:0.16.2-1"
+"url" -> "http://www.ode.org/"
+)

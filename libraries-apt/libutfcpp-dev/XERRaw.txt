@@ -1,0 +1,7 @@
+(
+"target" -> "libutfcpp-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.2.1-2"
+"url" -> "https://github.com/nemtrif/utfcpp"
+)

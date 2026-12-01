@@ -1,0 +1,7 @@
+(
+"target" -> "libautobox-dump-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20090426.1746-3.1"
+"url" -> "https://metacpan.org/release/autobox-dump"
+)

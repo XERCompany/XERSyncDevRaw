@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-haxml-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1:1.25.5-2build3.1"
+"url" -> "http://projects.haskell.org/HaXml/"
+)

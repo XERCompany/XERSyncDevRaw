@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-lumis"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.10.2-2"
+"url" -> "https://github.com/leandrocp/lumis"
+)

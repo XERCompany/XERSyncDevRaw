@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-tagfilter-perl"
+"deps" -> { "libhtml-parser-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "1.03-5"
+"url" -> "https://metacpan.org/release/HTML-TagFilter"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgnunet-dev"
+"deps" -> { "libextractor-dev"; "libgcrypt20-dev"; "libgnunet0.15"; "libmicrohttpd-dev" }
+"mode" -> "apt"
+"version" -> "0.15.3-4"
+"url" -> "https://gnunet.org"
+)

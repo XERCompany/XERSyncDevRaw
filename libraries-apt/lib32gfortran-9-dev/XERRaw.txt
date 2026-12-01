@@ -1,0 +1,7 @@
+(
+"target" -> "lib32gfortran-9-dev"
+"deps" -> { "lib32gcc-9-dev"; "lib32gfortran5" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmatekbd-dev"
+"deps" -> { "libglib2.0-dev"; "libgtk-3-dev"; "libmatekbd4"; "libx11-dev"; "libxklavier-dev" }
+"mode" -> "apt"
+"version" -> "1.26.0-1"
+"url" -> "http://www.mate-desktop.org/"
+)

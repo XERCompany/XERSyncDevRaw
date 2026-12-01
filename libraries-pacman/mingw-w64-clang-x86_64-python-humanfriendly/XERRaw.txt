@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-humanfriendly"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-pyreadline3" }
+"mode" -> "pacman"
+"version" -> "10.0-3"
+"url" -> "https://humanfriendly.readthedocs.io/"
+)

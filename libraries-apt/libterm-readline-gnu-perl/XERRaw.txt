@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-readline-gnu-perl"
+"deps" -> { "libc6"; "libreadline8"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "1.42-2build1"
+"url" -> "https://metacpan.org/release/Term-ReadLine-Gnu"
+)

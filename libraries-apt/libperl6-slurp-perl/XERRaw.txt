@@ -1,0 +1,7 @@
+(
+"target" -> "libperl6-slurp-perl"
+"deps" -> { "libperl6-export-perl" }
+"mode" -> "apt"
+"version" -> "0.051005-1.1"
+"url" -> "https://metacpan.org/release/Perl6-Slurp"
+)

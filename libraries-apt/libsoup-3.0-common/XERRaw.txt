@@ -1,0 +1,7 @@
+(
+"target" -> "libsoup-3.0-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0.5-1"
+"url" -> "https://wiki.gnome.org/Projects/libsoup"
+)

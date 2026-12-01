@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-ip-perl"
+"deps" -> { "libc6"; "libgeoip1" }
+"mode" -> "apt"
+"version" -> "1.51-2build2"
+"url" -> "https://metacpan.org/release/Geo-IP"
+)

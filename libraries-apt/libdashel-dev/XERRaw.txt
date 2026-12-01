@@ -1,0 +1,7 @@
+(
+"target" -> "libdashel-dev"
+"deps" -> { "libdashel1" }
+"mode" -> "apt"
+"version" -> "1.3.3-5build1"
+"url" -> "http://aseba-community.github.io/dashel/"
+)

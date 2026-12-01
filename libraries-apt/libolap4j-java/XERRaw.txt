@@ -1,0 +1,7 @@
+(
+"target" -> "libolap4j-java"
+"deps" -> { "libxerces2-java" }
+"mode" -> "apt"
+"version" -> "1.2.0-2"
+"url" -> "http://www.olap4j.org/"
+)

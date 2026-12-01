@@ -1,0 +1,7 @@
+(
+"target" -> "libunity-misc-dev"
+"deps" -> { "libunity-misc4"; "libglib2.0-dev"; "libgtk-3-dev" }
+"mode" -> "apt"
+"version" -> "4.0.5+14.04.20140115-0ubuntu3"
+"url" -> "https://launchpad.net/libunity-misc"
+)

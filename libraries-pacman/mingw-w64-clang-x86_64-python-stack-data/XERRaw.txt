@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-stack-data"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-executing"; "mingw-w64-clang-x86_64-python-asttokens"; "mingw-w64-clang-x86_64-python-pure-eval" }
+"mode" -> "pacman"
+"version" -> "0.6.3-4"
+"url" -> "https://github.com/alexmojaki/stack_data"
+)

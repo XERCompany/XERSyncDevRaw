@@ -1,0 +1,7 @@
+(
+"target" -> "libghmm-dev"
+"deps" -> { "libghmm1" }
+"mode" -> "apt"
+"version" -> "0.9~rc3-4"
+"url" -> "https://sourceforge.net/p/ghmm/wiki/Home/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-liborigin"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.0.4-1"
+"url" -> "https://sourceforge.net/projects/liborigin/"
+)

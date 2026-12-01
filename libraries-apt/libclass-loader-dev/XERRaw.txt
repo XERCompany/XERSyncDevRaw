@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-loader-dev"
+"deps" -> { "libclass-loader1d"; "libpoco-dev"; "libconsole-bridge-dev"; "libboost-thread-dev"; "libboost-system-dev" }
+"mode" -> "apt"
+"version" -> "0.5.0-5build1"
+"url" -> "https://wiki.ros.org/class_loader"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libchemistry-formula-perl"
+"deps" -> { "libchemistry-elements-perl"; "libregexp-common-perl"; "libreadonly-perl" }
+"mode" -> "apt"
+"version" -> "3.0.1-1.3"
+"url" -> "http://cars9.uchicago.edu/~ravel/software/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmixin-linewise-perl"
+"deps" -> { "libperlio-utf8-strict-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.110-2"
+"url" -> "https://metacpan.org/release/Mixin-Linewise"
+)

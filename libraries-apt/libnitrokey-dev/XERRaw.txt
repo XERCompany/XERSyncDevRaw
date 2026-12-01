@@ -1,0 +1,7 @@
+(
+"target" -> "libnitrokey-dev"
+"deps" -> { "libnitrokey3"; "libhidapi-dev" }
+"mode" -> "apt"
+"version" -> "3.6-1"
+"url" -> "https://github.com/Nitrokey/libnitrokey"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5kdelibs4support5"
+"deps" -> { "libkf5kdelibs4support-data"; "libc6"; "libice6"; "libkf5auth5"; "libkf5codecs5"; "libkf5completion5"; "libkf5configcore5"; "libkf5configgui5"; "libkf5configwidgets5"; "libkf5coreaddons5"; "libkf5crash5"; "libkf5globalaccel-bin"; "libkf5globalaccel5"; "libkf5guiaddons-bin"; "libkf5guiaddons5"; "libkf5i18n5"; "libkf5iconthemes5"; "libkf5jobwidgets5"; "libkf5kiocore5"; "libkf5kiofilewidgets5"; "libkf5kiowidgets5"; "libkf5notifications5"; "libkf5parts5"; "libkf5service-bin"; "libkf5service5"; "libkf5solid5"; "libkf5textwidgets5"; "libkf5widgetsaddons5"; "libkf5windowsystem5"; "libkf5xmlgui5"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libqt5network5"; "libqt5printsupport5"; "libqt5svg5"; "libqt5widgets5"; "libqt5x11extras5"; "libsm6"; "libstdc++6"; "libx11-6"; "libxcb1" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kdelibs4support"
+)

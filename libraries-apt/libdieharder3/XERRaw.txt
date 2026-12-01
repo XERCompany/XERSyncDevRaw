@@ -1,0 +1,7 @@
+(
+"target" -> "libdieharder3"
+"deps" -> { "libc6"; "libgsl27" }
+"mode" -> "apt"
+"version" -> "3.31.1.2-1build1"
+"url" -> "http://webhome.phy.duke.edu/~rgb/General/dieharder.php"
+)

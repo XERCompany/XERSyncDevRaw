@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-asn1-types-prof"
+"deps" -> { "libghc-asn1-types-dev" }
+"mode" -> "apt"
+"version" -> "0.3.4-1build2"
+"url" -> "http://github.com/vincenthz/hs-asn1"
+)

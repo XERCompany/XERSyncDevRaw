@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-riscv64-unknown-elf-gcc"
+"deps" -> { "mingw-w64-clang-x86_64-riscv64-unknown-elf-binutils"; "mingw-w64-clang-x86_64-riscv64-unknown-elf-newlib"; "mingw-w64-clang-x86_64-gmp"; "mingw-w64-clang-x86_64-isl"; "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-mpc"; "mingw-w64-clang-x86_64-mpfr"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "16.1.0-1"
+"url" -> "https://www.gnu.org/software/gcc/gcc.html"
+)

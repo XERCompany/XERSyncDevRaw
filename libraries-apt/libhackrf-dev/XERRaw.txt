@@ -1,0 +1,7 @@
+(
+"target" -> "libhackrf-dev"
+"deps" -> { "libhackrf0" }
+"mode" -> "apt"
+"version" -> "2021.03.1-2"
+"url" -> "http://greatscottgadgets.com/hackrf/"
+)

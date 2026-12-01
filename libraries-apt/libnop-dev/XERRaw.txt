@@ -1,0 +1,7 @@
+(
+"target" -> "libnop-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0~git20200728.45dfe0f-4"
+"url" -> "https://github.com/google/libnop"
+)

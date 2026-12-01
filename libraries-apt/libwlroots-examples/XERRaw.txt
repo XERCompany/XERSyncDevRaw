@@ -1,0 +1,7 @@
+(
+"target" -> "libwlroots-examples"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libdrm2"; "libegl1"; "libgbm1"; "libgles2"; "libpng16-16"; "libwayland-client0"; "libwayland-cursor0"; "libwayland-egl1"; "libwayland-server0"; "libwlroots10"; "libxkbcommon0" }
+"mode" -> "apt"
+"version" -> "0.15.1-2"
+"url" -> "https://gitlab.freedesktop.org/wlroots/wlroots/"
+)

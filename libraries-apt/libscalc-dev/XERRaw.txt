@@ -1,0 +1,7 @@
+(
+"target" -> "libscalc-dev"
+"deps" -> { "libscalc0v5" }
+"mode" -> "apt"
+"version" -> "0.2.4-5build1"
+"url" -> "http://rubyforge.org/frs/?group_id=1477"
+)

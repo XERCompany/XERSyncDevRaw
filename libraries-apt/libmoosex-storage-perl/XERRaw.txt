@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-storage-perl"
+"deps" -> { "libio-stringy-perl"; "libjson-maybexs-perl"; "libmodule-runtime-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libstring-rewriteprefix-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.53-1"
+"url" -> "https://metacpan.org/release/MooseX-Storage"
+)

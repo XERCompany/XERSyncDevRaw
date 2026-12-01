@@ -1,0 +1,7 @@
+(
+"target" -> "libmupdf-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.19.0+ds1-2"
+"url" -> "http://mupdf.com/"
+)

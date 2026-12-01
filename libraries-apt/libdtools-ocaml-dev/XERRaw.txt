@@ -1,0 +1,7 @@
+(
+"target" -> "libdtools-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.4-1build2"
+"url" -> "https://github.com/savonet/ocaml-dtools"
+)

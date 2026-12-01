@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-exec-plugin-java"
+"deps" -> { "libexec-maven-plugin-java" }
+"mode" -> "apt"
+"version" -> "1.6.0-4.1"
+"url" -> "http://www.mojohaus.org/exec-maven-plugin/"
+)

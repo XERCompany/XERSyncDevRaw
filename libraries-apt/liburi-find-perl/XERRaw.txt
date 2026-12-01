@@ -1,0 +1,7 @@
+(
+"target" -> "liburi-find-perl"
+"deps" -> { "liburi-perl"; "libcgi-pm-perl" }
+"mode" -> "apt"
+"version" -> "20160806-2"
+"url" -> "https://metacpan.org/release/URI-Find"
+)

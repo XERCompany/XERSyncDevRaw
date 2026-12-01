@@ -1,0 +1,7 @@
+(
+"target" -> "libraptor2-0-dbg"
+"deps" -> { "libraptor2-0" }
+"mode" -> "apt"
+"version" -> "2.0.15-0ubuntu4.1"
+"url" -> "http://librdf.org/raptor/"
+)

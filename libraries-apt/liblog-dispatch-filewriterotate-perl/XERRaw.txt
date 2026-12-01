@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-dispatch-filewriterotate-perl"
+"deps" -> { "libfile-write-rotate-perl"; "liblog-dispatch-perl" }
+"mode" -> "apt"
+"version" -> "0.062-1"
+"url" -> "https://metacpan.org/release/Log-Dispatch-FileWriteRotate"
+)

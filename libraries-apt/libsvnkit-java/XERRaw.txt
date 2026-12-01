@@ -1,0 +1,7 @@
+(
+"target" -> "libsvnkit-java"
+"deps" -> { "libjna-java"; "libsequence-library-java"; "libsqljet-java"; "libtrilead-ssh2-java" }
+"mode" -> "apt"
+"version" -> "1.10.3-1"
+"url" -> "https://svnkit.com"
+)

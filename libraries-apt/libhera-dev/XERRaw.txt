@@ -1,0 +1,7 @@
+(
+"target" -> "libhera-dev"
+"deps" -> { "libboost-dev"; "libphat-dev" }
+"mode" -> "apt"
+"version" -> "0~git20210508+dfsg-1"
+"url" -> "https://github.com/grey-narn/hera/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjgit-java"
+"deps" -> { "libeclipse-jdt-annotation-java"; "libgoogle-gson-java"; "libhttpclient-java"; "libjavaewah-java"; "libjetty9-java"; "libjsch-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "4.11.9-1"
+"url" -> "https://www.eclipse.org/jgit/"
+)

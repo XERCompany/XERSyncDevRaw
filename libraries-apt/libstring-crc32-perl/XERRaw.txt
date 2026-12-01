@@ -1,0 +1,7 @@
+(
+"target" -> "libstring-crc32-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.100-1build1"
+"url" -> "https://metacpan.org/release/String-CRC32"
+)

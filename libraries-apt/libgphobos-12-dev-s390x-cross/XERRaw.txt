@@ -1,0 +1,7 @@
+(
+"target" -> "libgphobos-12-dev-s390x-cross"
+"deps" -> { "libgphobos3-s390x-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

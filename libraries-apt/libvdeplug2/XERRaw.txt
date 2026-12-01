@@ -1,0 +1,7 @@
+(
+"target" -> "libvdeplug2"
+"deps" -> { "libc6"; "libexecs0" }
+"mode" -> "apt"
+"version" -> "4.0.1-3"
+"url" -> "http://wiki.virtualsquare.org/"
+)

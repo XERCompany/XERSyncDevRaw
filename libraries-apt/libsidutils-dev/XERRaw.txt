@@ -1,0 +1,6 @@
+(
+"target" -> "libsidutils-dev"
+"deps" -> { "libsidutils0" }
+"mode" -> "apt"
+"version" -> "2.1.1-15ubuntu2"
+)

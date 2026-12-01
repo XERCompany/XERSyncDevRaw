@@ -1,0 +1,7 @@
+(
+"target" -> "libmlt++-dev"
+"deps" -> { "libmlt++7" }
+"mode" -> "apt"
+"version" -> "7.4.0-1build1"
+"url" -> "https://www.mltframework.org"
+)

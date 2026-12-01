@@ -1,0 +1,7 @@
+(
+"target" -> "liblist-utilsby-xs-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.05-1build3"
+"url" -> "https://metacpan.org/release/List-UtilsBy-XS"
+)

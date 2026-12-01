@@ -1,0 +1,7 @@
+(
+"target" -> "libgraph-readwrite-perl"
+"deps" -> { "libgraph-perl"; "libio-all-perl"; "libparse-yapp-perl"; "libxml-parser-perl"; "libxml-writer-perl" }
+"mode" -> "apt"
+"version" -> "2.10-1"
+"url" -> "https://metacpan.org/release/Graph-ReadWrite"
+)

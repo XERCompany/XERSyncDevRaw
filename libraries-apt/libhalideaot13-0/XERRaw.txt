@@ -1,0 +1,7 @@
+(
+"target" -> "libhalideaot13-0"
+"deps" -> { "libllvm13" }
+"mode" -> "apt"
+"version" -> "13.0.4-1ubuntu2"
+"url" -> "https://halide-lang.org/"
+)

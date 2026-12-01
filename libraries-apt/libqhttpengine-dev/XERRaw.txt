@@ -1,0 +1,7 @@
+(
+"target" -> "libqhttpengine-dev"
+"deps" -> { "libqhttpengine0" }
+"mode" -> "apt"
+"version" -> "0.1.0+dfsg1-1.1"
+"url" -> "https://github.com/nitroshare/qhttpengine"
+)

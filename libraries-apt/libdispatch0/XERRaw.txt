@@ -1,0 +1,7 @@
+(
+"target" -> "libdispatch0"
+"deps" -> { "libblocksruntime0"; "libc6"; "libkqueue0"; "libpthread-workqueue0" }
+"mode" -> "apt"
+"version" -> "0~svn197-3.3ubuntu2"
+"url" -> "http://libdispatch.macosforge.org/"
+)

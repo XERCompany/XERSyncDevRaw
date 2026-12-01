@@ -1,0 +1,7 @@
+(
+"target" -> "libhamlib2-tcl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.3.1-1build2"
+"url" -> "https://sourceforge.net/projects/hamlib/"
+)

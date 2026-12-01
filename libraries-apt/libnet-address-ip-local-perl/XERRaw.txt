@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-address-ip-local-perl"
+"deps" -> { "liberror-perl"; "libio-socket-inet6-perl" }
+"mode" -> "apt"
+"version" -> "0.1.2-3.1"
+"url" -> "https://metacpan.org/release/Net-Address-IP-Local"
+)

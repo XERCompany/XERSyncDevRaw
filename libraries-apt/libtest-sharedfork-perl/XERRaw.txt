@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-sharedfork-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.35-1"
+"url" -> "https://metacpan.org/release/Test-SharedFork"
+)

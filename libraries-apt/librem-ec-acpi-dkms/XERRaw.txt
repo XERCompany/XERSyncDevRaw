@@ -1,0 +1,7 @@
+(
+"target" -> "librem-ec-acpi-dkms"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.1-2ubuntu2"
+"url" -> "https://source.puri.sm/nicole.faerber/librem-ec-acpi-dkms"
+)

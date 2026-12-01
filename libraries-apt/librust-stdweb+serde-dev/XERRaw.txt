@@ -1,0 +1,7 @@
+(
+"target" -> "librust-stdweb+serde-dev"
+"deps" -> { "librust-stdweb-dev" }
+"mode" -> "apt"
+"version" -> "0.4.20-2"
+"url" -> "https://github.com/koute/stdweb"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-samtools-perl"
+"deps" -> { "libc6"; "libbio-perl-perl" }
+"mode" -> "apt"
+"version" -> "1.43-3build2"
+"url" -> "https://metacpan.org/release/Bio-SamTools"
+)

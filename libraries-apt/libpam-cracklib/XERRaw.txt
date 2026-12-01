@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-cracklib"
+"deps" -> { "libc6"; "libcrack2"; "libpam0g"; "libpam-runtime" }
+"mode" -> "apt"
+"version" -> "1.4.0-11ubuntu2.8"
+"url" -> "http://www.linux-pam.org/"
+)

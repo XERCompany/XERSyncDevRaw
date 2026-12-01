@@ -1,0 +1,7 @@
+(
+"target" -> "libcarrotsearch-randomizedtesting-java"
+"deps" -> { "libasm-java"; "libguava-java"; "libcommons-io-java"; "libsimple-xml-java" }
+"mode" -> "apt"
+"version" -> "2.7.8-2"
+"url" -> "http://labs.carrotsearch.com/randomizedtesting.html"
+)

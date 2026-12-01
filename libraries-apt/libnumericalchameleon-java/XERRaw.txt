@@ -1,0 +1,7 @@
+(
+"target" -> "libnumericalchameleon-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0.0+ds-1"
+"url" -> "https://numericalchameleon.loefflmann.net/de/index.html"
+)

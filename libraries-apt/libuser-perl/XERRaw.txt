@@ -1,0 +1,6 @@
+(
+"target" -> "libuser-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.9-1.1"
+)

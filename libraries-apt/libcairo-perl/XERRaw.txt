@@ -1,0 +1,7 @@
+(
+"target" -> "libcairo-perl"
+"deps" -> { "libc6"; "libcairo2" }
+"mode" -> "apt"
+"version" -> "1.109-2build1"
+"url" -> "http://gtk2-perl.sourceforge.net/"
+)

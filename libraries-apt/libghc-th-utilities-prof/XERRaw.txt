@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-th-utilities-prof"
+"deps" -> { "libghc-th-utilities-dev" }
+"mode" -> "apt"
+"version" -> "0.2.4.0-1build4"
+"url" -> "https://github.com/fpco/th-utilities#readme"
+)

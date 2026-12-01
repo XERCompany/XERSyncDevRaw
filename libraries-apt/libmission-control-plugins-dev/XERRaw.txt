@@ -1,0 +1,7 @@
+(
+"target" -> "libmission-control-plugins-dev"
+"deps" -> { "libmission-control-plugins0"; "libtelepathy-glib-dev" }
+"mode" -> "apt"
+"version" -> "1:5.16.5-2ubuntu1"
+"url" -> "https://telepathy.freedesktop.org/wiki/"
+)

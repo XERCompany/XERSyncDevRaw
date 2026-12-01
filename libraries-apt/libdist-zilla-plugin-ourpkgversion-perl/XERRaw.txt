@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-ourpkgversion-perl"
+"deps" -> { "libdist-zilla-perl"; "libmoose-perl"; "libmoosex-types-perl-perl"; "libnamespace-autoclean-perl"; "libpath-class-perl"; "libppi-perl"; "libtest-exception-perl" }
+"mode" -> "apt"
+"version" -> "1:0.21-1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-OurPkgVersion"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libshout-tools"
+"deps" -> { "libc6"; "libshout3" }
+"mode" -> "apt"
+"version" -> "2.4.5-1build3"
+"url" -> "https://www.icecast.org/"
+)

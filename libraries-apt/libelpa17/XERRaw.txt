@@ -1,0 +1,7 @@
+(
+"target" -> "libelpa17"
+"deps" -> { "libblas3"; "libc6"; "libgcc-s1"; "libgfortran5"; "liblapack3"; "libopenmpi3"; "libscalapack-openmpi2.1" }
+"mode" -> "apt"
+"version" -> "2021.11.001-1"
+"url" -> "http://elpa.mpcdf.mpg.de/"
+)

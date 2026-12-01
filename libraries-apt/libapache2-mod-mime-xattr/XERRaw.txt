@@ -1,0 +1,6 @@
+(
+"target" -> "libapache2-mod-mime-xattr"
+"deps" -> { "libapr1"; "libattr1"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.4-6"
+)

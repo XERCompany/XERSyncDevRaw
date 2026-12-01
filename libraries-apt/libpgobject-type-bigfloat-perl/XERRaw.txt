@@ -1,0 +1,7 @@
+(
+"target" -> "libpgobject-type-bigfloat-perl"
+"deps" -> { "libpgobject-perl"; "libmath-bigint-perl" }
+"mode" -> "apt"
+"version" -> "2.001-1"
+"url" -> "https://metacpan.org/release/PGObject-Type-BigFloat"
+)

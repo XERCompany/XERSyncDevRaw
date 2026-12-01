@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-ldap-server-test-perl"
+"deps" -> { "libdata-dump-perl"; "libnet-ldap-perl"; "libnet-ldap-server-perl"; "libnet-ldap-sid-perl" }
+"mode" -> "apt"
+"version" -> "0.22-1"
+"url" -> "https://metacpan.org/release/Net-LDAP-Server-Test"
+)

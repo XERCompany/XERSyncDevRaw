@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tasty-expected-failure-prof"
+"deps" -> { "libghc-tasty-expected-failure-dev" }
+"mode" -> "apt"
+"version" -> "0.11.1.2-1build4"
+"url" -> "https://github.com/nomeata/tasty-expected-failure"
+)

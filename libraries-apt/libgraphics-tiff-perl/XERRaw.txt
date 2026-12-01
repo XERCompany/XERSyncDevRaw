@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphics-tiff-perl"
+"deps" -> { "libc6"; "libtiff5"; "libreadonly-perl" }
+"mode" -> "apt"
+"version" -> "18-1build1"
+"url" -> "https://metacpan.org/release/Graphics-TIFF"
+)

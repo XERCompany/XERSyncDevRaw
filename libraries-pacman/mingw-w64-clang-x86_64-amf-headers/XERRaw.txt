@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-amf-headers"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.5.3-1"
+"url" -> "https://github.com/GPUOpen-LibrariesAndSDKs/AMF/"
+)

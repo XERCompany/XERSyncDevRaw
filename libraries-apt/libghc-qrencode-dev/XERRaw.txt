@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-qrencode-dev"
+"deps" -> { "libqrencode-dev"; "libc6"; "libgmp10"; "libqrencode4" }
+"mode" -> "apt"
+"version" -> "1.0.4-11build2"
+"url" -> "https://github.com/jamessanders/haskell-qrencode"
+)

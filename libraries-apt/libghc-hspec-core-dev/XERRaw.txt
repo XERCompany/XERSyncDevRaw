@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hspec-core-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.7.1-1build6"
+"url" -> "http://hspec.github.io/"
+)

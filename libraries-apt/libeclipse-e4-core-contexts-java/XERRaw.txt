@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-e4-core-contexts-java"
+"deps" -> { "libatinject-jsr330-api-java"; "libeclipse-osgi-services-java" }
+"mode" -> "apt"
+"version" -> "1.8.400+eclipse4.19-1"
+"url" -> "http://www.eclipse.org/eclipse/platform-core/"
+)

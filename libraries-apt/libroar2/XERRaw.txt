@@ -1,0 +1,7 @@
+(
+"target" -> "libroar2"
+"deps" -> { "libc6"; "libspeex1"; "libspeexdsp1"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "1.0~beta12-4"
+"url" -> "http://roaraudio.keep-cool.org/"
+)

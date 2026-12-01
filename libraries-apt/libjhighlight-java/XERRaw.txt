@@ -1,0 +1,7 @@
+(
+"target" -> "libjhighlight-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0-3"
+"url" -> "https://jhighlight.dev.java.net"
+)

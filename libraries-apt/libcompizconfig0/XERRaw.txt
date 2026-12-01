@@ -1,0 +1,7 @@
+(
+"target" -> "libcompizconfig0"
+"deps" -> { "libc6"; "libgcc-s1"; "libprotobuf23"; "libstdc++6"; "libx11-6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1:0.9.14.1+22.04.20211217-0ubuntu2"
+"url" -> "https://launchpad.net/compiz"
+)

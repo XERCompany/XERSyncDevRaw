@@ -1,0 +1,7 @@
+(
+"target" -> "libsearch-elasticsearch-client-1-0-perl"
+"deps" -> { "libdevel-globaldestruction-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libsearch-elasticsearch-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "6.81-1"
+"url" -> "https://metacpan.org/release/Search-Elasticsearch-Client-1_0"
+)

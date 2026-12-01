@@ -1,0 +1,7 @@
+(
+"target" -> "libhbaapi-dev"
+"deps" -> { "libhbaapi2" }
+"mode" -> "apt"
+"version" -> "2.2.9-3"
+"url" -> "http://www.open-fcoe.org"
+)

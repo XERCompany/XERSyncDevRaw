@@ -1,0 +1,7 @@
+(
+"target" -> "libmetview-dev"
+"deps" -> { "libmetview0d"; "libxxhash-dev"; "libsnappy-dev"; "liblz4-dev"; "libbz2-dev" }
+"mode" -> "apt"
+"version" -> "5.14.1-1"
+"url" -> "https://software.ecmwf.int/wiki/display/METV/Metview"
+)

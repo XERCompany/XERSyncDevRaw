@@ -1,0 +1,7 @@
+(
+"target" -> "libkafs-client0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.5-2"
+"url" -> "https://www.infradead.org/~dhowells/kafs/"
+)

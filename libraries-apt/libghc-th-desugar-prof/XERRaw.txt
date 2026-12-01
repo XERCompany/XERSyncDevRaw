@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-th-desugar-prof"
+"deps" -> { "libghc-th-desugar-dev" }
+"mode" -> "apt"
+"version" -> "1.10-1build4"
+"url" -> "https://github.com/goldfirere/th-desugar"
+)

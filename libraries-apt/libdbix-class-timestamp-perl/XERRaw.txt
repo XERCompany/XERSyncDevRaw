@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-class-timestamp-perl"
+"deps" -> { "libdatetime-perl"; "libdbix-class-dynamicdefault-perl"; "libdbix-class-perl" }
+"mode" -> "apt"
+"version" -> "0.14-2"
+"url" -> "https://metacpan.org/release/DBIx-Class-TimeStamp"
+)

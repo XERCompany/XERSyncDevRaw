@@ -1,0 +1,7 @@
+(
+"target" -> "librlottie0-1"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.1+dfsg-2"
+"url" -> "https://github.com/Samsung/rlottie"
+)

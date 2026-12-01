@@ -1,0 +1,6 @@
+(
+"target" -> "librust-nom+default-dev"
+"deps" -> { "librust-nom-dev"; "librust-nom+std-dev"; "librust-nom+lexical-dev" }
+"mode" -> "apt"
+"version" -> "5.0.1-4"
+)

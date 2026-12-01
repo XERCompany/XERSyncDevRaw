@@ -1,0 +1,7 @@
+(
+"target" -> "libdancer-logger-psgi-perl"
+"deps" -> { "libdancer-perl"; "libplack-perl" }
+"mode" -> "apt"
+"version" -> "1.0.1-2.1"
+"url" -> "https://metacpan.org/release/Dancer-Logger-PSGI"
+)

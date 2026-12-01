@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-b-hooks-endofscope"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-module-implementation"; "mingw-w64-clang-x86_64-perl-module-runtime"; "mingw-w64-clang-x86_64-perl-sub-exporter"; "mingw-w64-clang-x86_64-perl-sub-exporter-progressive"; "mingw-w64-clang-x86_64-perl-try-tiny"; "mingw-w64-clang-x86_64-perl-variable-magic" }
+"mode" -> "pacman"
+"version" -> "0.28-2"
+"url" -> "https://metacpan.org/dist/B-Hooks-EndOfScope"
+)

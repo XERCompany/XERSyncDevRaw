@@ -1,0 +1,7 @@
+(
+"target" -> "libzed-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.1.0-1build3"
+"url" -> "https://github.com/ocaml-community/zed"
+)

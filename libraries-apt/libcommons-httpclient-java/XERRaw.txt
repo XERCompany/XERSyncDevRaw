@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-httpclient-java"
+"deps" -> { "libcommons-codec-java"; "libcommons-logging-java" }
+"mode" -> "apt"
+"version" -> "3.1-16"
+"url" -> "http://hc.apache.org/httpclient-3.x"
+)

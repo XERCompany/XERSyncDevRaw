@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetimex-easy-perl"
+"deps" -> { "libdatetime-format-flexible-perl"; "libdatetime-format-ical-perl"; "libdatetime-format-natural-perl"; "libdatetime-perl"; "libtimedate-perl" }
+"mode" -> "apt"
+"version" -> "0.089-3"
+"url" -> "https://metacpan.org/release/DateTimeX-Easy"
+)

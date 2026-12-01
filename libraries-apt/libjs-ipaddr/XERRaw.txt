@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-ipaddr"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.1~dfsg-3"
+"url" -> "https://github.com/whitequark/ipaddr.js"
+)

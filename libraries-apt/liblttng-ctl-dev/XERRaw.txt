@@ -1,0 +1,7 @@
+(
+"target" -> "liblttng-ctl-dev"
+"deps" -> { "liblttng-ctl0" }
+"mode" -> "apt"
+"version" -> "2.13.4-1build1"
+"url" -> "https://lttng.org/"
+)

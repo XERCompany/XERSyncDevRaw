@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-common4-events4"
+"deps" -> { "libc6"; "libgcc-s1"; "libignition-common4-4"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.5.0+ds-1"
+"url" -> "https://ignitionrobotics.org/libs/common"
+)

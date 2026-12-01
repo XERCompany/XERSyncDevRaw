@@ -1,0 +1,7 @@
+(
+"target" -> "libcubeb-dev"
+"deps" -> { "libcubeb0"; "libspeexdsp-dev" }
+"mode" -> "apt"
+"version" -> "0.0~git20220309.6e5b9fe+ds-1"
+"url" -> "https://github.com/mozilla/cubeb"
+)

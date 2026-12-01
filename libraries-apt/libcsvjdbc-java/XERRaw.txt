@@ -1,0 +1,7 @@
+(
+"target" -> "libcsvjdbc-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.36+ds-1"
+"url" -> "http://csvjdbc.sourceforge.net"
+)

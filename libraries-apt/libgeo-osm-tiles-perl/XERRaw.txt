@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-osm-tiles-perl"
+"deps" -> { "libwww-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.04-5"
+"url" -> "https://metacpan.org/release/Geo-OSM-Tiles"
+)

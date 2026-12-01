@@ -1,0 +1,7 @@
+(
+"target" -> "libmetis-edf-dev"
+"deps" -> { "libmetis-edf4.1" }
+"mode" -> "apt"
+"version" -> "4.1-2-4build2"
+"url" -> "http://glaros.dtc.umn.edu/gkhome/metis/metis/overview"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcobertura-java"
+"deps" -> { "libasm-java"; "libcommons-lang3-java"; "libjaxen-java"; "liblogback-java"; "liboro-java"; "libservlet3.1-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.1.1-2"
+"url" -> "https://cobertura.github.io/cobertura/"
+)

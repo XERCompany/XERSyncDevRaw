@@ -1,0 +1,7 @@
+(
+"target" -> "libqrtr-glib-dev"
+"deps" -> { "libglib2.0-dev"; "libqrtr-glib0" }
+"mode" -> "apt"
+"version" -> "1.2.2-1"
+"url" -> "https://gitlab.freedesktop.org/mobile-broadband/libqrtr-glib/"
+)

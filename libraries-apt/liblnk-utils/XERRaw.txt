@@ -1,0 +1,7 @@
+(
+"target" -> "liblnk-utils"
+"deps" -> { "libc6"; "liblnk1" }
+"mode" -> "apt"
+"version" -> "20181227-1.1build2"
+"url" -> "https://github.com/libyal/liblnk"
+)

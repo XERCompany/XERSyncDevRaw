@@ -1,0 +1,7 @@
+(
+"target" -> "libglfw3"
+"deps" -> { "libgl1"; "libc6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "3.3.6-1"
+"url" -> "https://www.glfw.org/"
+)

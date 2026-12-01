@@ -1,0 +1,7 @@
+(
+"target" -> "libkiwix10"
+"deps" -> { "libc6"; "libcurl4"; "libgcc-s1"; "libicu70"; "libmicrohttpd12"; "libpugixml1v5"; "libstdc++6"; "libxapian30"; "libzim7" }
+"mode" -> "apt"
+"version" -> "10.0.0+dfsg-2build1"
+"url" -> "https://github.com/kiwix/libkiwix"
+)

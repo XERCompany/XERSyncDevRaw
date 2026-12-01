@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-cluster-perl"
+"deps" -> { "libbio-perl-perl"; "libbio-variation-perl" }
+"mode" -> "apt"
+"version" -> "1.7.3-5"
+"url" -> "https://metacpan.org/release/Bio-Cluster"
+)

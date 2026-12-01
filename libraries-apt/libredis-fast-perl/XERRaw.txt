@@ -1,0 +1,7 @@
+(
+"target" -> "libredis-fast-perl"
+"deps" -> { "libc6"; "libhiredis0.14"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.33+dfsg-1build1"
+"url" -> "https://metacpan.org/release/Redis-Fast"
+)

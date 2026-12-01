@@ -1,0 +1,7 @@
+(
+"target" -> "libio-digest-perl"
+"deps" -> { "libperlio-via-dynamic-perl" }
+"mode" -> "apt"
+"version" -> "0.11-1.1"
+"url" -> "https://metacpan.org/release/IO-Digest/"
+)

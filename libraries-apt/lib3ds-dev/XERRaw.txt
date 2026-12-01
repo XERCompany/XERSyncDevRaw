@@ -1,0 +1,7 @@
+(
+"target" -> "lib3ds-dev"
+"deps" -> { "lib3ds-1-3"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.3.0-10"
+"url" -> "http://www.lib3ds.org/"
+)

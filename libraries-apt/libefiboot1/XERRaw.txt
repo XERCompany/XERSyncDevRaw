@@ -1,0 +1,7 @@
+(
+"target" -> "libefiboot1"
+"deps" -> { "libc6"; "libefivar1" }
+"mode" -> "apt"
+"version" -> "37-6ubuntu2"
+"url" -> "https://github.com/rhinstaller/efivar"
+)

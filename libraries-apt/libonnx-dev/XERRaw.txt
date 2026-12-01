@@ -1,0 +1,7 @@
+(
+"target" -> "libonnx-dev"
+"deps" -> { "libonnx1"; "libonnxifi" }
+"mode" -> "apt"
+"version" -> "1.7.0+dfsg-3ubuntu2"
+"url" -> "https://onnx.ai"
+)

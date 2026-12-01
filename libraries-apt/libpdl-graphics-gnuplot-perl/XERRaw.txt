@@ -1,0 +1,7 @@
+(
+"target" -> "libpdl-graphics-gnuplot-perl"
+"deps" -> { "libalien-gnuplot-perl"; "libipc-run-perl"; "libsafe-isa-perl" }
+"mode" -> "apt"
+"version" -> "2.020-1"
+"url" -> "https://metacpan.org/release/PDL-Graphics-Gnuplot"
+)

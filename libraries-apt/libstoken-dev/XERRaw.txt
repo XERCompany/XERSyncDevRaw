@@ -1,0 +1,7 @@
+(
+"target" -> "libstoken-dev"
+"deps" -> { "libstoken1"; "libtomcrypt-dev" }
+"mode" -> "apt"
+"version" -> "0.92-1"
+"url" -> "http://stoken.sf.net/"
+)

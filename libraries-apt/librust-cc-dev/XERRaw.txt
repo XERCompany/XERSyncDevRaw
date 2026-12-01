@@ -1,0 +1,7 @@
+(
+"target" -> "librust-cc-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.71-2"
+"url" -> "https://github.com/alexcrichton/cc-rs"
+)

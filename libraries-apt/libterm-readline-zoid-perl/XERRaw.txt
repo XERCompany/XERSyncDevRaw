@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-readline-zoid-perl"
+"deps" -> { "libterm-readkey-perl" }
+"mode" -> "apt"
+"version" -> "0.07-3"
+"url" -> "https://metacpan.org/release/Term-ReadLine-Zoid"
+)

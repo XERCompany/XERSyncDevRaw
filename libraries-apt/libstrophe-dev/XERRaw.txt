@@ -1,0 +1,7 @@
+(
+"target" -> "libstrophe-dev"
+"deps" -> { "libexpat1-dev"; "libssl-dev"; "libstrophe0" }
+"mode" -> "apt"
+"version" -> "0.11.0-1build1"
+"url" -> "http://strophe.im/"
+)

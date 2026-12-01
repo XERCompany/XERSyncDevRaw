@@ -1,0 +1,7 @@
+(
+"target" -> "libtiles-java"
+"deps" -> { "libcommons-digester-java"; "libguava-java"; "libmvel-java"; "libognl-java"; "libslf4j-java"; "libtiles-autotag-java"; "libtiles-request-java"; "libvelocity-tools-java" }
+"mode" -> "apt"
+"version" -> "3.0.7-4"
+"url" -> "http://tiles.apache.org"
+)

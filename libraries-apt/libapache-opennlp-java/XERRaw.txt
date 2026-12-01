@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-opennlp-java"
+"deps" -> { "libmaven-bundle-plugin-java"; "libmaven-compiler-plugin-java"; "libmaven-dependency-plugin-java"; "libmaven-jar-plugin-java"; "libapache-pom-java"; "libosgi-compendium-java"; "libosgi-core-java" }
+"mode" -> "apt"
+"version" -> "1.9.4-1"
+"url" -> "https://opennlp.apache.org"
+)

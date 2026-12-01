@@ -1,0 +1,7 @@
+(
+"target" -> "libboulder-perl"
+"deps" -> { "libxml-parser-perl" }
+"mode" -> "apt"
+"version" -> "1.30-5.1"
+"url" -> "https://metacpan.org/release/Boulder"
+)

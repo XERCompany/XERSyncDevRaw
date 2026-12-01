@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-gl-418-server"
+"deps" -> { "libnvidia-common-418-server"; "libc6"; "libgcc-s1"; "libnvidia-compute-418-server"; "libx11-6"; "libxext6" }
+"mode" -> "apt"
+"version" -> "418.226.00-0ubuntu4"
+"url" -> "http://www.nvidia.com"
+)

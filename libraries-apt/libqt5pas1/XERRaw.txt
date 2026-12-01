@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5pas1"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5network5"; "libqt5printsupport5"; "libqt5widgets5"; "libqt5x11extras5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.6+2.0.8+dfsg-2"
+"url" -> "http://users.telenet.be/Jan.Van.hijfte/qtforfpc/fpcqt4.html"
+)

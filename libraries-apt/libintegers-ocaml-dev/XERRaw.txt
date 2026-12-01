@@ -1,0 +1,7 @@
+(
+"target" -> "libintegers-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.1-1build1"
+"url" -> "https://github.com/ocamllabs/ocaml-integers"
+)

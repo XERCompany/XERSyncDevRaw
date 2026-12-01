@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libvoikko"
+"deps" -> { "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "4.3.3-3"
+"url" -> "https://voikko.puimula.org/"
+)

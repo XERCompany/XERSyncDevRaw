@@ -1,0 +1,7 @@
+(
+"target" -> "libcollada-urdf-dev"
+"deps" -> { "libcollada-urdf1d"; "libangles-dev"; "libcollada-parser-dev"; "libresource-retriever-dev"; "liburdf-dev"; "libgeometric-shapes-dev"; "libtf-dev"; "libassimp-dev"; "libcollada-dom-dev" }
+"mode" -> "apt"
+"version" -> "1.12.13-7"
+"url" -> "https://wiki.ros.org/collada_urdf"
+)

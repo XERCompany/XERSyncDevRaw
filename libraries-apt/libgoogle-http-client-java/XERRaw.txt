@@ -1,0 +1,7 @@
+(
+"target" -> "libgoogle-http-client-java"
+"deps" -> { "libguava-java"; "libhttpclient-java"; "libhttpcore-java"; "libjackson2-core-java"; "libjsr305-java"; "libopencensus-java" }
+"mode" -> "apt"
+"version" -> "1.40.1-1"
+"url" -> "https://github.com/googleapis/google-http-java-client"
+)

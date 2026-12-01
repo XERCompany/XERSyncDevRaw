@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-curl-simple-perl"
+"deps" -> { "libhttp-message-perl"; "libmoose-perl"; "libnamespace-clean-perl"; "libscalar-list-utils-perl"; "libwww-curl-perl" }
+"mode" -> "apt"
+"version" -> "0.100191-2"
+"url" -> "https://metacpan.org/release/WWW-Curl-Simple"
+)

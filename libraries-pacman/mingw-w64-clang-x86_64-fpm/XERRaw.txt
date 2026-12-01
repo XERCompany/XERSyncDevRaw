@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-fpm"
+"deps" -> { "mingw-w64-clang-x86_64-fc-libs" }
+"mode" -> "pacman"
+"version" -> "0.14.0-2"
+"url" -> "https://github.com/fortran-lang/fpm"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-test-perl"
+"deps" -> { "libcgi-pm-perl"; "libhtml-tree-perl"; "libhttp-message-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "1.111-1.1"
+"url" -> "https://metacpan.org/release/CGI-Test"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwayland-egl1-mesa"
+"deps" -> { "libegl1"; "libwayland-egl1" }
+"mode" -> "apt"
+"version" -> "22.0.1-1ubuntu2"
+"url" -> "https://mesa3d.org/"
+)

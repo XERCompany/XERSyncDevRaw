@@ -1,0 +1,7 @@
+(
+"target" -> "libxcb-xfixes0-dev"
+"deps" -> { "libxcb-xfixes0"; "libxcb1-dev"; "libxcb-render0-dev"; "libxcb-shape0-dev" }
+"mode" -> "apt"
+"version" -> "1.14-3ubuntu3"
+"url" -> "https://xcb.freedesktop.org"
+)

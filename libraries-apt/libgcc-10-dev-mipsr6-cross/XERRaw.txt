@@ -1,0 +1,7 @@
+(
+"target" -> "libgcc-10-dev-mipsr6-cross"
+"deps" -> { "libgcc-s1-mipsr6-cross"; "libgomp1-mipsr6-cross"; "libatomic1-mipsr6-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-1ubuntu1cross2"
+"url" -> "http://gcc.gnu.org/"
+)

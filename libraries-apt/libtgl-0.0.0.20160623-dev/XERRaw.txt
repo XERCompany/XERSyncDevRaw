@@ -1,0 +1,7 @@
+(
+"target" -> "libtgl-0.0.0.20160623-dev"
+"deps" -> { "libtgl-0.0.0.20160623-0" }
+"mode" -> "apt"
+"version" -> "2.0.1+git20160323.ffb04cac-3ubuntu1"
+"url" -> "https://github.com/vysheng/tgl"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjhlabs-filters-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.235-4"
+"url" -> "http://www.jhlabs.com/ip/filters/index.html"
+)

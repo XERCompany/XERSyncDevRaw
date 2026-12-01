@@ -1,0 +1,7 @@
+(
+"target" -> "librust-time-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.5-3"
+"url" -> "https://time-rs.github.io"
+)

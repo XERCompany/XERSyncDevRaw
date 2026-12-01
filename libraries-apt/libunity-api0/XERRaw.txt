@@ -1,0 +1,7 @@
+(
+"target" -> "libunity-api0"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "8.7+17.04.20170404-0ubuntu5"
+"url" -> "https://launchpad.net/unity-api"
+)

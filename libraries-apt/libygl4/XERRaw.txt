@@ -1,0 +1,6 @@
+(
+"target" -> "libygl4"
+"deps" -> { "libc6"; "libgl1"; "libglu1-mesa"; "libx11-6"; "libxext6" }
+"mode" -> "apt"
+"version" -> "4.2e-5"
+)

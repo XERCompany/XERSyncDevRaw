@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-backstretch"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "2.1.17-4"
+"url" -> "https://github.com/jquery-backstretch/jquery-backstretch"
+)

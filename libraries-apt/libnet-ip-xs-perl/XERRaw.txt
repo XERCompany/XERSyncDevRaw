@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-ip-xs-perl"
+"deps" -> { "libio-capture-perl"; "libtie-simple-perl"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.21-1build4"
+"url" -> "https://metacpan.org/release/Net-IP-XS"
+)

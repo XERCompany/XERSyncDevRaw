@@ -1,0 +1,7 @@
+(
+"target" -> "libiniparser1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "4.1-4ubuntu4.2"
+"url" -> "http://ndevilla.free.fr/iniparser/"
+)

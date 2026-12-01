@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-yarl"
+"deps" -> { "mingw-w64-clang-x86_64-python-idna"; "mingw-w64-clang-x86_64-python-multidict"; "mingw-w64-clang-x86_64-python-propcache" }
+"mode" -> "pacman"
+"version" -> "1.25.1-1"
+"url" -> "https://yarl.aio-libs.org/"
+)

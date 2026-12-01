@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-class-inflatecolumn-serializer-perl"
+"deps" -> { "libdbix-class-perl"; "libjson-maybexs-perl"; "libnamespace-clean-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1"
+"url" -> "https://metacpan.org/release/DBIx-Class-InflateColumn-Serializer"
+)

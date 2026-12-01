@@ -1,0 +1,6 @@
+(
+"target" -> "libset-crontab-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.03-1.1"
+)

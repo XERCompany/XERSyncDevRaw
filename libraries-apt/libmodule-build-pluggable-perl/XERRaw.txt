@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-build-pluggable-perl"
+"deps" -> { "libclass-accessor-lite-perl"; "libclass-method-modifiers-perl"; "libdata-optlist-perl"; "libmodule-build-perl"; "libtest-sharedfork-perl" }
+"mode" -> "apt"
+"version" -> "0.10-1.1"
+"url" -> "https://metacpan.org/release/Module-Build-Pluggable"
+)

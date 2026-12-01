@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-pcap-perl"
+"deps" -> { "libc6"; "libpcap0.8" }
+"mode" -> "apt"
+"version" -> "0.20-1build1"
+"url" -> "https://metacpan.org/release/Net-Pcap"
+)

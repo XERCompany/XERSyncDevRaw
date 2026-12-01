@@ -1,0 +1,7 @@
+(
+"target" -> "libqm-dsp0"
+"deps" -> { "libatlas3-base"; "libblas3"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.7.1-5"
+"url" -> "https://code.soundsoftware.ac.uk/projects/qm-dsp"
+)

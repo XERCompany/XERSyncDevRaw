@@ -1,0 +1,7 @@
+(
+"target" -> "libgm2-9-dev-mips64r6el-cross"
+"deps" -> { "libgm2-0-mips64r6el-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

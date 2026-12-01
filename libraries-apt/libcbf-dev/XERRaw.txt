@@ -1,0 +1,7 @@
+(
+"target" -> "libcbf-dev"
+"deps" -> { "libcbf1"; "libhdf5-dev" }
+"mode" -> "apt"
+"version" -> "0.9.6+dfsg1-3build1"
+"url" -> "http://www.bernstein-plus-sons.com/software/CBF/"
+)

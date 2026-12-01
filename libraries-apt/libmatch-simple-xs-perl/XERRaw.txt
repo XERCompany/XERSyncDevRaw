@@ -1,0 +1,7 @@
+(
+"target" -> "libmatch-simple-xs-perl"
+"deps" -> { "libexporter-tiny-perl"; "liblist-moreutils-perl"; "libsub-infix-perl"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.001-2build8"
+"url" -> "https://metacpan.org/release/match-simple-XS"
+)

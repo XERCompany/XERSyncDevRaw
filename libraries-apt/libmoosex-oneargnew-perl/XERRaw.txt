@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-oneargnew-perl"
+"deps" -> { "libmoose-perl"; "libmoosex-role-parameterized-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.005-1"
+"url" -> "https://metacpan.org/release/MooseX-OneArgNew"
+)

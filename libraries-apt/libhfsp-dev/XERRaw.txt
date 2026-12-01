@@ -1,0 +1,6 @@
+(
+"target" -> "libhfsp-dev"
+"deps" -> { "libhfsp0"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "1.0.4-16build2"
+)

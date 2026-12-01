@@ -1,0 +1,7 @@
+(
+"target" -> "libminidns-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-2"
+"url" -> "https://github.com/minidns/minidns"
+)

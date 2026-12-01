@@ -1,0 +1,7 @@
+(
+"target" -> "libvariantslib-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:0.14.0-1build3"
+"url" -> "https://github.com/janestreet/variantslib"
+)

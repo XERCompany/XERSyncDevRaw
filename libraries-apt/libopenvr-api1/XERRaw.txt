@@ -1,0 +1,7 @@
+(
+"target" -> "libopenvr-api1"
+"deps" -> { "libc6"; "libgcc-s1"; "libjsoncpp25"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.12.5~ds1-1build2"
+"url" -> "https://github.com/ValveSoftware/openvr"
+)

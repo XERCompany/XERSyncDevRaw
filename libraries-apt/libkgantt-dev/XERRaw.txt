@@ -1,0 +1,7 @@
+(
+"target" -> "libkgantt-dev"
+"deps" -> { "libkgantt2" }
+"mode" -> "apt"
+"version" -> "2.8.0-1"
+"url" -> "https://cgit.kde.org/kdiagram.git"
+)

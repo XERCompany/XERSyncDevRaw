@@ -1,0 +1,7 @@
+(
+"target" -> "libautobox-perl"
+"deps" -> { "libc6"; "libscope-guard-perl" }
+"mode" -> "apt"
+"version" -> "3.0.1-1build4"
+"url" -> "https://metacpan.org/release/autobox"
+)

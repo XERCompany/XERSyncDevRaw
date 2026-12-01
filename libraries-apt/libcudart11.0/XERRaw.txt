@@ -1,0 +1,7 @@
+(
+"target" -> "libcudart11.0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "11.5.117~11.5.1-1ubuntu1"
+"url" -> "https://developer.nvidia.com/cuda-zone"
+)

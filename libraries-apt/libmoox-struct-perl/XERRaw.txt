@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-struct-perl"
+"deps" -> { "libb-hooks-endofscope-perl"; "libexporter-tiny-perl"; "libmoo-perl"; "libnamespace-autoclean-perl"; "libobject-id-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.020-1"
+"url" -> "https://metacpan.org/release/MooX-Struct"
+)

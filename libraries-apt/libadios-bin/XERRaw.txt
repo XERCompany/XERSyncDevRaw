@@ -1,0 +1,7 @@
+(
+"target" -> "libadios-bin"
+"deps" -> { "libblosc1"; "libbz2-1.0"; "libc6"; "libhdf5-mpich-103-1"; "libhdf5-mpich-hl-100"; "libhdf5-openmpi-103-1"; "liblz4-1"; "libmpich12"; "libnetcdf-mpi-19"; "libnetcdf19"; "libopenmpi3"; "libsz2" }
+"mode" -> "apt"
+"version" -> "1.13.1-30build2"
+"url" -> "https://www.olcf.ornl.gov/center-projects/adios/"
+)

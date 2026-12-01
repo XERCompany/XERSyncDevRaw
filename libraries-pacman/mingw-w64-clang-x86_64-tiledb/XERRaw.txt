@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tiledb"
+"deps" -> { "mingw-w64-clang-x86_64-aws-c-common"; "mingw-w64-clang-x86_64-aws-crt-cpp"; "mingw-w64-clang-x86_64-aws-sdk-cpp"; "mingw-w64-clang-x86_64-bzip2"; "mingw-w64-clang-x86_64-file"; "mingw-w64-clang-x86_64-fmt"; "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-lz4"; "mingw-w64-clang-x86_64-spdlog"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "2.27.0-8"
+"url" -> "https://tiledb.com/"
+)

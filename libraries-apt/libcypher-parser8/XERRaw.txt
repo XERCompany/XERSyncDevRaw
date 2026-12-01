@@ -1,0 +1,7 @@
+(
+"target" -> "libcypher-parser8"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.6.0-1"
+"url" -> "https://cleishm.github.io/libcypher-parser/"
+)

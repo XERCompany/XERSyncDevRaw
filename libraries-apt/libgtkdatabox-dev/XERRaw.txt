@@ -1,0 +1,7 @@
+(
+"target" -> "libgtkdatabox-dev"
+"deps" -> { "libgtkdatabox1"; "libgtk-3-dev" }
+"mode" -> "apt"
+"version" -> "1:1.0.0-1"
+"url" -> "http://sourceforge.net/projects/gtkdatabox"
+)

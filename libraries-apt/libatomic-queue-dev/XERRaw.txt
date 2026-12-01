@@ -1,0 +1,7 @@
+(
+"target" -> "libatomic-queue-dev"
+"deps" -> { "libatomic-queue0"; "libboost-dev" }
+"mode" -> "apt"
+"version" -> "0.0+git20211209.7db4cea-1"
+"url" -> "https://github.com/max0x7ba/atomic_queue"
+)

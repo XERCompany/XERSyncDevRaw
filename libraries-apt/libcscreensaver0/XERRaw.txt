@@ -1,0 +1,7 @@
+(
+"target" -> "libcscreensaver0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgtk-3-0"; "libpam0g"; "libx11-6"; "libxext6"; "libxinerama1"; "libxrandr2" }
+"mode" -> "apt"
+"version" -> "5.2.1-1"
+"url" -> "http://cinnamon.linuxmint.com/"
+)

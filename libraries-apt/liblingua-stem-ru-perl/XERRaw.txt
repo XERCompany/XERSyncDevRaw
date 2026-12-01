@@ -1,0 +1,7 @@
+(
+"target" -> "liblingua-stem-ru-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.04-2"
+"url" -> "https://metacpan.org/release/Lingua-Stem-Ru"
+)

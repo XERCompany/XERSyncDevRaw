@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tidal-prof"
+"deps" -> { "libghc-tidal-dev" }
+"mode" -> "apt"
+"version" -> "1.5.2-1build1"
+"url" -> "http://tidalcycles.org/"
+)

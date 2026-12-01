@@ -1,0 +1,7 @@
+(
+"target" -> "libapp-control-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.02-3"
+"url" -> "https://metacpan.org/release/App-Control"
+)

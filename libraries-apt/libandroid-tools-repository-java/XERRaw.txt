@@ -1,0 +1,7 @@
+(
+"target" -> "libandroid-tools-repository-java"
+"deps" -> { "libandroid-tools-common-java"; "libcommons-compress-java" }
+"mode" -> "apt"
+"version" -> "2.2.2-3"
+"url" -> "https://android.googlesource.com/platform/tools/base/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-aiohttp"
+"deps" -> { "mingw-w64-clang-x86_64-python-aiohappyeyeballs"; "mingw-w64-clang-x86_64-python-aiosignal"; "mingw-w64-clang-x86_64-python-attrs"; "mingw-w64-clang-x86_64-python-frozenlist"; "mingw-w64-clang-x86_64-python-multidict"; "mingw-w64-clang-x86_64-python-propcache"; "mingw-w64-clang-x86_64-python-yarl" }
+"mode" -> "pacman"
+"version" -> "3.14.5-1"
+"url" -> "https://docs.aiohttp.org/"
+)

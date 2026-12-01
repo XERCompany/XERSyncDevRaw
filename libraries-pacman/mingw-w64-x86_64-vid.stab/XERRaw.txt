@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-vid.stab"
+"deps" -> { "mingw-w64-x86_64-cc-libs" }
+"mode" -> "pacman"
+"version" -> "1.1.2-1"
+"url" -> "http://public.hronopik.de/vid.stab"
+)

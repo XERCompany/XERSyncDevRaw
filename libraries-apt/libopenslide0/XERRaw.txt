@@ -1,0 +1,7 @@
+(
+"target" -> "libopenslide0"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libjpeg8"; "libopenjp2-7"; "libpng16-16"; "libsqlite3-0"; "libtiff5"; "libxml2" }
+"mode" -> "apt"
+"version" -> "3.4.1+dfsg-5build1"
+"url" -> "https://openslide.org"
+)

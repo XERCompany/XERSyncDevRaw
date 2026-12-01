@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-nouislider"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "15.5.1+ds-3"
+"url" -> "https://refreshless.com/nouislider/"
+)

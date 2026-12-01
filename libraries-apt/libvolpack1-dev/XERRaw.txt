@@ -1,0 +1,7 @@
+(
+"target" -> "libvolpack1-dev"
+"deps" -> { "libvolpack1" }
+"mode" -> "apt"
+"version" -> "1.0b3-9"
+"url" -> "https://graphics.stanford.edu/software/volpack/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbs2b-dev"
+"deps" -> { "libbs2b0" }
+"mode" -> "apt"
+"version" -> "3.1.0+dfsg-2.2build1"
+"url" -> "http://bs2b.sourceforge.net/"
+)

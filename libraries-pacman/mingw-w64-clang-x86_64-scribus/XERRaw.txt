@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-scribus"
+"deps" -> { "mingw-w64-clang-x86_64-boost"; "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-graphicsmagick"; "mingw-w64-clang-x86_64-harfbuzz-icu"; "mingw-w64-clang-x86_64-hunspell"; "mingw-w64-clang-x86_64-lcms2"; "mingw-w64-clang-x86_64-libcdr"; "mingw-w64-clang-x86_64-libfreehand"; "mingw-w64-clang-x86_64-libmspub"; "mingw-w64-clang-x86_64-libpagemaker"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libqxp"; "mingw-w64-clang-x86_64-librevenge"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-libvisio"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-libzmf"; "mingw-w64-clang-x86_64-OpenSceneGraph"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-podofo"; "mingw-w64-clang-x86_64-poppler"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-qt5-base"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.6.6-6"
+"url" -> "https://www.scribus.net"
+)

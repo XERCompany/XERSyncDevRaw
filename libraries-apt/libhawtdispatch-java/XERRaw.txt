@@ -1,0 +1,7 @@
+(
+"target" -> "libhawtdispatch-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.22-3"
+"url" -> "https://github.com/fusesource/hawtdispatch"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-model-openssh-perl"
+"deps" -> { "libconfig-model-perl"; "libfile-homedir-perl"; "liblog-log4perl-perl"; "libmouse-perl" }
+"mode" -> "apt"
+"version" -> "2.8.7.1-1"
+"url" -> "https://metacpan.org/release/Config-Model-OpenSsh"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libparse-plainconfig-perl"
+"deps" -> { "libclass-ehierarchy-perl"; "libparanoid-perl" }
+"mode" -> "apt"
+"version" -> "3.05-1.1"
+"url" -> "https://metacpan.org/release/Parse-PlainConfig"
+)

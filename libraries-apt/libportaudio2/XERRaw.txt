@@ -1,0 +1,7 @@
+(
+"target" -> "libportaudio2"
+"deps" -> { "libasound2"; "libc6"; "libjack-jackd2-0" }
+"mode" -> "apt"
+"version" -> "19.6.0-1.1"
+"url" -> "http://www.portaudio.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libuu0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.5.20-13"
+"url" -> "http://www.fpx.de/fp/Software/UUDeview/"
+)

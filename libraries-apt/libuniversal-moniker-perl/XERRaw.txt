@@ -1,0 +1,7 @@
+(
+"target" -> "libuniversal-moniker-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.08-8.1"
+"url" -> "https://metacpan.org/release/UNIVERSAL-moniker"
+)

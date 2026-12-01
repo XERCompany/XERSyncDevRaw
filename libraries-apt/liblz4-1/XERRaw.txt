@@ -1,0 +1,7 @@
+(
+"target" -> "liblz4-1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.9.3-2build2"
+"url" -> "https://github.com/Cyan4973/lz4"
+)

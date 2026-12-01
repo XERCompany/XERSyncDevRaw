@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-methodattributes-perl"
+"deps" -> { "libmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.32-1"
+"url" -> "https://metacpan.org/release/MooseX-MethodAttributes"
+)

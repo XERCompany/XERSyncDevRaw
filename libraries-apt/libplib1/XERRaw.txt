@@ -1,0 +1,7 @@
+(
+"target" -> "libplib1"
+"deps" -> { "libgl1"; "libc6"; "libgcc-s1"; "libstdc++6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "1.8.5-13"
+"url" -> "http://plib.sourceforge.net/"
+)

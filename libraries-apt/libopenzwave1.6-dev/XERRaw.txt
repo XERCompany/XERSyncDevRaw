@@ -1,0 +1,7 @@
+(
+"target" -> "libopenzwave1.6-dev"
+"deps" -> { "libopenzwave1.6" }
+"mode" -> "apt"
+"version" -> "1.6.1914+ds-1"
+"url" -> "http://www.openzwave.net/"
+)

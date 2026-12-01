@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-sbv-prof"
+"deps" -> { "libghc-sbv-dev" }
+"mode" -> "apt"
+"version" -> "8.7-1build3"
+"url" -> "http://leventerkok.github.com/sbv/"
+)

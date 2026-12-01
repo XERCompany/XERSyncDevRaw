@@ -1,0 +1,7 @@
+(
+"target" -> "libjenkins-json-java"
+"deps" -> { "libcommons-beanutils-java"; "libcommons-collections3-java"; "libcommons-lang-java"; "libcommons-logging-java"; "libezmorph-java" }
+"mode" -> "apt"
+"version" -> "2.4-jenkins-3-6"
+"url" -> "https://github.com/jenkinsci/json-lib"
+)

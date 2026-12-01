@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-backbone"
+"deps" -> { "libjs-underscore" }
+"mode" -> "apt"
+"version" -> "1.4.0~dfsg+~1.4.5-2"
+"url" -> "https://backbonejs.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-repgrep"
+"deps" -> { "mingw-w64-clang-x86_64-ripgrep" }
+"mode" -> "pacman"
+"version" -> "0.17.1-1"
+"url" -> "https://github.com/acheronfail/repgrep/"
+)

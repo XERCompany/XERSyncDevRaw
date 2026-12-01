@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-fancybox"
+"deps" -> { "libjs-jquery"; "libjs-jquery-easing"; "libjs-jquery-mousewheel" }
+"mode" -> "apt"
+"version" -> "12-3"
+"url" -> "http://fancybox.net/"
+)

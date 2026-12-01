@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-algorithm-diff"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "1.201-3"
+"url" -> "https://metacpan.org/dist/Algorithm-Diff"
+)

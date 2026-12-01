@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-cover-perl"
+"deps" -> { "libb-debug-perl"; "libhtml-parser-perl"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.36-2build2"
+"url" -> "https://metacpan.org/release/Devel-Cover"
+)

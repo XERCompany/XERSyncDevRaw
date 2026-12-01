@@ -1,0 +1,7 @@
+(
+"target" -> "libmrpt-hmtslam-dev"
+"deps" -> { "libmrpt-hmtslam2.4"; "libmrpt-common-dev"; "libmrpt-graphslam-dev" }
+"mode" -> "apt"
+"version" -> "1:2.4.2+ds-2"
+"url" -> "https://www.mrpt.org/"
+)

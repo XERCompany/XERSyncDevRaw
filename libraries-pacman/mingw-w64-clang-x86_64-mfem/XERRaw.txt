@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mfem"
+"deps" -> { "mingw-w64-clang-x86_64-adios2"; "mingw-w64-clang-x86_64-ginkgo"; "mingw-w64-clang-x86_64-hdf5"; "mingw-w64-clang-x86_64-netcdf"; "mingw-w64-clang-x86_64-metis"; "mingw-w64-clang-x86_64-mpfr"; "mingw-w64-clang-x86_64-openblas"; "mingw-w64-clang-x86_64-suitesparse"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "4.10-1"
+"url" -> "https://mfem.org/"
+)

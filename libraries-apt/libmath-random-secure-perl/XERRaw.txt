@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-random-secure-perl"
+"deps" -> { "libcrypt-random-source-perl"; "libmath-random-isaac-perl"; "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.080001-1.1"
+"url" -> "https://metacpan.org/release/Math-Random-Secure"
+)

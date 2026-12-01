@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hsyslog-prof"
+"deps" -> { "libghc-hsyslog-dev" }
+"mode" -> "apt"
+"version" -> "5.0.2-2build2"
+"url" -> "http://github.com/peti/hsyslog"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libanjuta-dev"
+"deps" -> { "libanjuta-3-0"; "libgtk-3-dev"; "libgdl-3-dev" }
+"mode" -> "apt"
+"version" -> "2:3.34.0-5"
+"url" -> "http://www.anjuta.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdeal.ii-dev"
+"deps" -> { "libadolc-dev"; "libarpack2-dev"; "libassimp-dev"; "libboost-iostreams-dev"; "libboost-math-dev"; "libboost-serialization-dev"; "libboost-system-dev"; "libboost-thread-dev"; "libdeal.ii-9.3.2"; "libgmsh-dev"; "libgsl-dev"; "libhdf5-dev"; "libhdf5-mpi-dev"; "liblapack-dev"; "libmetis-dev"; "libmuparser-dev"; "libocct-data-exchange-dev"; "libocct-foundation-dev"; "libocct-ocaf-dev"; "libocct-visualization-dev"; "libp4est-dev"; "libscalapack-mpi-dev"; "libsuitesparse-dev"; "libsundials-dev"; "libtbb2-dev" }
+"mode" -> "apt"
+"version" -> "9.3.2-1~exp1ubuntu1"
+"url" -> "http://www.dealii.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblocale-gettext-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.07-4build3"
+"url" -> "https://metacpan.org/release/gettext"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libappmenu-gtk2-parser0"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "0.7.6-2"
+"url" -> "https://github.com/rilian-la-te/vala-panel-appmenu/tree/master/subprojects/appmenu-gtk-module"
+)

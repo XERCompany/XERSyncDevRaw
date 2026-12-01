@@ -1,0 +1,7 @@
+(
+"target" -> "libcanberra-gtk-dev"
+"deps" -> { "libcanberra-gtk0"; "libcanberra-dev"; "libgtk2.0-dev"; "libcanberra-gtk-common-dev" }
+"mode" -> "apt"
+"version" -> "0.30-10ubuntu1"
+"url" -> "http://0pointer.de/lennart/projects/libcanberra/"
+)

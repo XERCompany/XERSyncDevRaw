@@ -1,0 +1,7 @@
+(
+"target" -> "libdrm2"
+"deps" -> { "libdrm-common"; "libc6" }
+"mode" -> "apt"
+"version" -> "2.4.113-2~ubuntu0.22.04.1"
+"url" -> "https://cgit.freedesktop.org/mesa/drm/"
+)

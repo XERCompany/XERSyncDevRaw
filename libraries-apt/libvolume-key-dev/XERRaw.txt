@@ -1,0 +1,7 @@
+(
+"target" -> "libvolume-key-dev"
+"deps" -> { "libvolume-key1" }
+"mode" -> "apt"
+"version" -> "0.3.12-3.1build3"
+"url" -> "https://pagure.io/volume_key"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcxx-serial-dev"
+"deps" -> { "libcxx-serial1" }
+"mode" -> "apt"
+"version" -> "1.2.1-5"
+"url" -> "http://wjwwood.io/serial/"
+)

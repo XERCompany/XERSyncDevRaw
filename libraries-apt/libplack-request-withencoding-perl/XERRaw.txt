@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-request-withencoding-perl"
+"deps" -> { "libhash-multivalue-perl"; "libplack-perl" }
+"mode" -> "apt"
+"version" -> "0.14-1"
+"url" -> "https://metacpan.org/release/Plack-Request-WithEncoding"
+)

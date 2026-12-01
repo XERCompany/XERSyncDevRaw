@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-math-depends-perl"
+"deps" -> { "libparams-util-perl" }
+"mode" -> "apt"
+"version" -> "0.02-3"
+"url" -> "https://metacpan.org/release/Module-Math-Depends"
+)

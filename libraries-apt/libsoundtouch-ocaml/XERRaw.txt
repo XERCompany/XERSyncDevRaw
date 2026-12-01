@@ -1,0 +1,7 @@
+(
+"target" -> "libsoundtouch-ocaml"
+"deps" -> { "libc6"; "libgcc-s1"; "libsoundtouch1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.1.9-1build1"
+"url" -> "https://github.com/savonet/ocaml-soundtouch"
+)

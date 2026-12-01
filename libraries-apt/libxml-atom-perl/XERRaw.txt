@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-atom-perl"
+"deps" -> { "libcgi-pm-perl"; "libclass-data-inheritable-perl"; "libdatetime-perl"; "libdatetime-timezone-perl"; "libhtml-parser-perl"; "liblwp-authen-wsse-perl"; "liburi-perl"; "libwww-perl"; "libxml-libxml-perl"; "libxml-libxslt-perl"; "libxml-xpath-perl" }
+"mode" -> "apt"
+"version" -> "0.43-1"
+"url" -> "https://metacpan.org/release/XML-Atom"
+)

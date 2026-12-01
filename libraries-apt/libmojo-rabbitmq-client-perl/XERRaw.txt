@@ -1,0 +1,7 @@
+(
+"target" -> "libmojo-rabbitmq-client-perl"
+"deps" -> { "libfile-sharedir-perl"; "libmojolicious-perl"; "libnet-amqp-perl" }
+"mode" -> "apt"
+"version" -> "0.3.1-2"
+"url" -> "https://metacpan.org/release/Mojo-RabbitMQ-Client"
+)

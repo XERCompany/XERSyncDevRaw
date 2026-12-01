@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libnumbertext"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.0.11-2"
+"url" -> "https://github.com/Numbertext/libnumbertext"
+)

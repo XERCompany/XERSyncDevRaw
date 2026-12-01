@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-decode-470"
+"deps" -> { "libnvidia-compute-470"; "libc6"; "libx11-6"; "libxext6" }
+"mode" -> "apt"
+"version" -> "470.103.01-0ubuntu2"
+"url" -> "http://www.nvidia.com"
+)

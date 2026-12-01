@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-csrf-perl"
+"deps" -> { "libbytes-random-secure-perl"; "libdigest-hmac-perl" }
+"mode" -> "apt"
+"version" -> "1.00-1.1"
+"url" -> "https://metacpan.org/release/WWW-CSRF"
+)

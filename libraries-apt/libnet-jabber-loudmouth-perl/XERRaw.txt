@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-jabber-loudmouth-perl"
+"deps" -> { "libc6"; "libglib2.0-0"; "libloudmouth1-0"; "libglib-perl" }
+"mode" -> "apt"
+"version" -> "0.07-3build8"
+"url" -> "https://metacpan.org/release/Net-Jabber-Loudmouth"
+)

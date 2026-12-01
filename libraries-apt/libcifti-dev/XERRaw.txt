@@ -1,0 +1,7 @@
+(
+"target" -> "libcifti-dev"
+"deps" -> { "libboost-dev"; "libcifti0"; "libxml++2.6-dev" }
+"mode" -> "apt"
+"version" -> "1.6.0-2"
+"url" -> "https://github.com/Washington-University/CiftiLib"
+)

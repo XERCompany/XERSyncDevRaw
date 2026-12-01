@@ -1,0 +1,7 @@
+(
+"target" -> "libcairo-script-interpreter2"
+"deps" -> { "libc6"; "libcairo2"; "libfontconfig1"; "libfreetype6"; "liblzo2-2" }
+"mode" -> "apt"
+"version" -> "1.16.0-5ubuntu2.1"
+"url" -> "https://cairographics.org/"
+)

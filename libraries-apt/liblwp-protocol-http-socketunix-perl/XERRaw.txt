@@ -1,0 +1,7 @@
+(
+"target" -> "liblwp-protocol-http-socketunix-perl"
+"deps" -> { "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.02-3.1"
+"url" -> "https://metacpan.org/release/LWP-Protocol-http-SocketUnix"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libraft-dev"
+"deps" -> { "libraft0" }
+"mode" -> "apt"
+"version" -> "0.11.3-3"
+"url" -> "https://github.com/canonical/raft"
+)

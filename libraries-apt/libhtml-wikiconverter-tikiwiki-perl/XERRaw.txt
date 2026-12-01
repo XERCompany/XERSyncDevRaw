@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-wikiconverter-tikiwiki-perl"
+"deps" -> { "libhtml-wikiconverter-perl" }
+"mode" -> "apt"
+"version" -> "0.50-2"
+"url" -> "https://metacpan.org/release/HTML-WikiConverter-TikiWiki"
+)

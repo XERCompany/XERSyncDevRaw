@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-hunspell-perl"
+"deps" -> { "libc6"; "libgcc-s1"; "libhunspell-1.7-0" }
+"mode" -> "apt"
+"version" -> "2.14-1build5"
+"url" -> "https://metacpan.org/release/Text-Hunspell"
+)

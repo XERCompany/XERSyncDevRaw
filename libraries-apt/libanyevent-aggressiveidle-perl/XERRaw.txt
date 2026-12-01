@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-aggressiveidle-perl"
+"deps" -> { "libanyevent-perl" }
+"mode" -> "apt"
+"version" -> "0.04-1.1"
+"url" -> "http://search.cpan.org/~unera/AnyEvent-AggressiveIdle/"
+)

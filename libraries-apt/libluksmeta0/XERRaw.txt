@@ -1,0 +1,7 @@
+(
+"target" -> "libluksmeta0"
+"deps" -> { "libc6"; "libcryptsetup12" }
+"mode" -> "apt"
+"version" -> "9-3"
+"url" -> "https://github.com/latchset/luksmeta"
+)

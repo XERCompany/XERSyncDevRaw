@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-perl-file-which"
+"deps" -> { "mingw-w64-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "1.27-7"
+"url" -> "https://metacpan.org/dist/File-Which"
+)

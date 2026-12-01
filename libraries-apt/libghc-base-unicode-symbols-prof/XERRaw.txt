@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-base-unicode-symbols-prof"
+"deps" -> { "libghc-base-unicode-symbols-dev" }
+"mode" -> "apt"
+"version" -> "0.2.4.2-1build2"
+"url" -> "http://haskell.org/haskellwiki/Unicode-symbols"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtakari-polyglot-maven-java"
+"deps" -> { "libcommons-logging-java" }
+"mode" -> "apt"
+"version" -> "0.4.6-1"
+"url" -> "https://github.com/takari/polyglot-maven"
+)

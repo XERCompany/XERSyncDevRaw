@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-stmonadtrans-prof"
+"deps" -> { "libghc-stmonadtrans-dev" }
+"mode" -> "apt"
+"version" -> "0.4.4-1build2"
+"url" -> "http://hackage.haskell.org/package/STMonadTrans"
+)

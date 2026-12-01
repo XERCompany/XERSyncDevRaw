@@ -1,0 +1,6 @@
+(
+"target" -> "librust-libz-sys+default-dev"
+"deps" -> { "librust-libz-sys-dev" }
+"mode" -> "apt"
+"version" -> "1.1.2-3"
+)

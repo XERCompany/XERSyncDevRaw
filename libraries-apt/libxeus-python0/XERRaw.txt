@@ -1,0 +1,7 @@
+(
+"target" -> "libxeus-python0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libxeus1"; "libzmq5" }
+"mode" -> "apt"
+"version" -> "0.12.5-1build1"
+"url" -> "https://github.com/jupyter-xeus/xeus-python"
+)

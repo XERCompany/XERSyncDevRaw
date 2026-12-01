@@ -1,0 +1,7 @@
+(
+"target" -> "librust-gir-format-check-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.1-2"
+"url" -> "https://github.com/gtk-rs/gir-format-check"
+)

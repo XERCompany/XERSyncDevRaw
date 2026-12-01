@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-xmlf90"
+"deps" -> { "mingw-w64-clang-x86_64-fc-libs" }
+"mode" -> "pacman"
+"version" -> "1.6.3-3"
+"url" -> "https://gitlab.com/siesta-project/libraries/xmlf90"
+)

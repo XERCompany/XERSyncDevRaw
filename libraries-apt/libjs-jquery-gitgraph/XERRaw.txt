@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-gitgraph"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "0.0~git20170511.0.5fcc26b+dfsg-3"
+"url" -> "https://github.com/bluef/gitgraph.js"
+)

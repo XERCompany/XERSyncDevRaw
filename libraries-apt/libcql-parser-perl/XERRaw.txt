@@ -1,0 +1,7 @@
+(
+"target" -> "libcql-parser-perl"
+"deps" -> { "libclass-accessor-perl"; "libclone-perl"; "libstring-tokenizer-perl" }
+"mode" -> "apt"
+"version" -> "1.13-1"
+"url" -> "https://metacpan.org/release/CQL-Parser"
+)

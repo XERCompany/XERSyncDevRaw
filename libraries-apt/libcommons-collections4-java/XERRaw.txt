@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-collections4-java"
+"deps" -> { "libcommons-parent-java" }
+"mode" -> "apt"
+"version" -> "4.2-1"
+"url" -> "http://commons.apache.org/collections/"
+)

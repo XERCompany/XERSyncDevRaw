@@ -1,0 +1,7 @@
+(
+"target" -> "libhugs-x11-bundled"
+"deps" -> { "libc6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "98.200609.21-6"
+"url" -> "https://www.haskell.org/hugs/"
+)

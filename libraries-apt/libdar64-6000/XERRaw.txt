@@ -1,0 +1,7 @@
+(
+"target" -> "libdar64-6000"
+"deps" -> { "libargon2-1"; "libbz2-1.0"; "libc6"; "libgcc-s1"; "libgcrypt20"; "liblz4-1"; "liblzma5"; "liblzo2-2"; "libstdc++6"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "2.7.3-1"
+"url" -> "http://dar.linux.free.fr/"
+)

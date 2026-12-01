@@ -1,0 +1,7 @@
+(
+"target" -> "libnotcurses-core3"
+"deps" -> { "libc6"; "libdeflate0"; "libgpm2"; "libqrcodegen1"; "libtinfo6"; "libunistring2" }
+"mode" -> "apt"
+"version" -> "3.0.6+dfsg.1-1"
+"url" -> "https://nick-black.com/dankwiki/index.php/Notcurses"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxbase64-dev"
+"deps" -> { "libxbase64-1"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "3.1.2-13build1"
+"url" -> "http://sourceforge.net/projects/xdb/"
+)

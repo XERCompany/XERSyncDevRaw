@@ -1,0 +1,7 @@
+(
+"target" -> "libdataquay-dev"
+"deps" -> { "libdataquay0"; "librdf0-dev" }
+"mode" -> "apt"
+"version" -> "0.9.1-1build1"
+"url" -> "http://breakfastquay.com/dataquay/"
+)

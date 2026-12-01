@@ -1,0 +1,7 @@
+(
+"target" -> "librust-cairo-rs-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14.9-2"
+"url" -> "https://gtk-rs.org/"
+)

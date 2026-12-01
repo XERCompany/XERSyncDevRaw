@@ -1,0 +1,7 @@
+(
+"target" -> "liblasi-dev"
+"deps" -> { "liblasi0"; "libpango1.0-dev"; "libfreetype6-dev" }
+"mode" -> "apt"
+"version" -> "1.1.0-2ubuntu3"
+"url" -> "http://sourceforge.net/projects/lasi"
+)

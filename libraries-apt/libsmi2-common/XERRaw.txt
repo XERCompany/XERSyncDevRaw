@@ -1,0 +1,7 @@
+(
+"target" -> "libsmi2-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.8+dfsg2-16"
+"url" -> "http://www.ibr.cs.tu-bs.de/projects/libsmi/"
+)

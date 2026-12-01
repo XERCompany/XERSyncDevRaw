@@ -1,0 +1,6 @@
+(
+"target" -> "libwibble-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1-2"
+)

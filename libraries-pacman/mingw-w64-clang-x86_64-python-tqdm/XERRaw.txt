@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-tqdm"
+"deps" -> { "mingw-w64-clang-x86_64-python-colorama" }
+"mode" -> "pacman"
+"version" -> "4.70.1-1"
+"url" -> "https://tqdm.github.io/"
+)

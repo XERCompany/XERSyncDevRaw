@@ -1,0 +1,7 @@
+(
+"target" -> "libsdformat-dev"
+"deps" -> { "libignition-math-dev"; "libignition-utils-dev"; "libsdformat12-12" }
+"mode" -> "apt"
+"version" -> "12.3.0+ds-2"
+"url" -> "http://sdformat.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgetopt-euclid-perl"
+"deps" -> { "libpod-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.4.5-3"
+"url" -> "https://metacpan.org/release/Getopt-Euclid"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-text-manipulate-prof"
+"deps" -> { "libghc-text-manipulate-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0.1-2build1"
+"url" -> "https://github.com/brendanhay/text-manipulate"
+)

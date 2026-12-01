@@ -1,0 +1,7 @@
+(
+"target" -> "libqgisgrass7-3.22.4"
+"deps" -> { "libc6"; "libgcc-s1"; "libqgis-core3.22.4"; "libqgis-gui3.22.4"; "libqt5core5a"; "libqt5gui5"; "libqt5webkit5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.22.4+dfsg-3build1"
+"url" -> "https://qgis.org/"
+)

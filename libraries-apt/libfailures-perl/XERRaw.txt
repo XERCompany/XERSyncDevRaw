@@ -1,0 +1,7 @@
+(
+"target" -> "libfailures-perl"
+"deps" -> { "libclass-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.004-1.1"
+"url" -> "https://metacpan.org/release/failures"
+)

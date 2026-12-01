@@ -1,0 +1,7 @@
+(
+"target" -> "librust-wincolor-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-1"
+"url" -> "https://github.com/BurntSushi/termcolor/tree/master/wincolor"
+)

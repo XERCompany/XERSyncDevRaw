@@ -1,0 +1,7 @@
+(
+"target" -> "libfastahack0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.0+dfsg-9"
+"url" -> "https://github.com/ekg/fastahack"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbpp-qt2"
+"deps" -> { "libbpp-core4"; "libbpp-phyl12"; "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.4.1-6"
+"url" -> "http://biopp.univ-montp2.fr/wiki/index.php/Main_Page"
+)

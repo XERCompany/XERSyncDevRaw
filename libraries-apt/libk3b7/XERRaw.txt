@@ -1,0 +1,7 @@
+(
+"target" -> "libk3b7"
+"deps" -> { "libc6"; "libdvdread8"; "libflac++6v5"; "libkf5cddb5"; "libkf5completion5"; "libkf5configcore5"; "libkf5configwidgets5"; "libkf5coreaddons5"; "libkf5filemetadata3"; "libkf5i18n5"; "libkf5iconthemes5"; "libkf5kcmutils5"; "libkf5kiocore5"; "libkf5service-bin"; "libkf5service5"; "libkf5solid5"; "libkf5widgetsaddons5"; "libmpcdec6"; "libogg0"; "libqt5core5a"; "libqt5gui5"; "libqt5network5"; "libqt5widgets5"; "libqt5xml5"; "libsamplerate0"; "libsndfile1"; "libstdc++6"; "libtag1v5"; "libvorbis0a"; "libvorbisenc2"; "libvorbisfile3" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://userbase.kde.org/K3b"
+)

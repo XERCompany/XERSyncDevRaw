@@ -1,0 +1,7 @@
+(
+"target" -> "libtiles-autotag-java"
+"deps" -> { "libmaven3-core-java"; "libplexus-build-api-java"; "libqdox-java"; "libxpp3-java"; "libxstream-java" }
+"mode" -> "apt"
+"version" -> "1.2-3"
+"url" -> "https://tiles.apache.org/tiles-autotag/"
+)

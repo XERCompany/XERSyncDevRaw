@@ -1,0 +1,7 @@
+(
+"target" -> "lib32gphobos2-ppc64-cross"
+"deps" -> { "lib32gcc-s1-ppc64-cross"; "libc6-powerpc-ppc64-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-16ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

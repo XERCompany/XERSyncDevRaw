@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-munge-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.097-1"
+"url" -> "https://metacpan.org/release/Data-Munge"
+)

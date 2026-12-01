@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-pymol"
+"deps" -> { "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-glew"; "mingw-w64-clang-x86_64-glm"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-python-pyqt6"; "mingw-w64-clang-x86_64-netcdf"; "mingw-w64-clang-x86_64-netcdf-cxx"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-numpy" }
+"mode" -> "pacman"
+"version" -> "3.1.0-5"
+"url" -> "https://pymol.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-diaginc-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.008-2"
+"url" -> "https://metacpan.org/release/Test-DiagINC"
+)

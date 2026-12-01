@@ -1,0 +1,7 @@
+(
+"target" -> "librviz-dev"
+"deps" -> { "librviz6d"; "libimage-transport-dev"; "libinteractive-markers-dev"; "liblaser-geometry-dev"; "libmap-msgs-dev"; "libmessage-filters-dev"; "libnav-msgs-dev"; "libresource-retriever-dev"; "librosbag-dev"; "librosconsole-dev"; "libroscpp-dev"; "libroslib-dev"; "libsensor-msgs-dev"; "libstd-msgs-dev"; "libstd-srvs-dev"; "libtf-dev"; "liburdf-dev"; "libvisualization-msgs-dev"; "libogre-1.12-dev" }
+"mode" -> "apt"
+"version" -> "1.14.14+dfsg-1build1"
+"url" -> "https://wiki.ros.org/rviz"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-eksblowfish-perl"
+"deps" -> { "libc6"; "libclass-mix-perl" }
+"mode" -> "apt"
+"version" -> "0.009-2build7"
+"url" -> "https://metacpan.org/release/Crypt-Eksblowfish"
+)

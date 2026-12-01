@@ -1,0 +1,7 @@
+(
+"target" -> "libsaxonb-java"
+"deps" -> { "libdom4j-java"; "libjdom1-java"; "libxom-java" }
+"mode" -> "apt"
+"version" -> "9.1.0.8+dfsg-2"
+"url" -> "http://saxon.sourceforge.net/"
+)

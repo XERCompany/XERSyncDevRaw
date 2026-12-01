@@ -1,0 +1,7 @@
+(
+"target" -> "libnumber-bytes-human-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.11-1"
+"url" -> "https://metacpan.org/release/Number-Bytes-Human"
+)

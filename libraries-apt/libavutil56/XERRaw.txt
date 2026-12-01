@@ -1,0 +1,7 @@
+(
+"target" -> "libavutil56"
+"deps" -> { "libc6"; "libdrm2"; "libmfx1"; "libva-drm2"; "libva-x11-2"; "libva2"; "libvdpau1"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "7:4.4.1-3ubuntu5"
+"url" -> "https://ffmpeg.org/"
+)

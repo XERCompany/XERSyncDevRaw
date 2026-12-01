@@ -1,0 +1,7 @@
+(
+"target" -> "libyajl-dev"
+"deps" -> { "libyajl2" }
+"mode" -> "apt"
+"version" -> "2.1.0-3ubuntu0.22.04.1"
+"url" -> "http://lloyd.github.com/yajl/"
+)

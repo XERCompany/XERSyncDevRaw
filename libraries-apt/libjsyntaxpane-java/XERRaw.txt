@@ -1,0 +1,7 @@
+(
+"target" -> "libjsyntaxpane-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.6~r156-7.1"
+"url" -> "http://code.google.com/p/jsyntaxpane/"
+)

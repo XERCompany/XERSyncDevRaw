@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hxt-relaxng-prof"
+"deps" -> { "libghc-hxt-relaxng-dev" }
+"mode" -> "apt"
+"version" -> "9.1.5.5-12build4"
+"url" -> "https://github.com/UweSchmidt/hxt"
+)

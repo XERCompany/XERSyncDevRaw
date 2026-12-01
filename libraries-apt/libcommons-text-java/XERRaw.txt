@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-text-java"
+"deps" -> { "libmaven-jar-plugin-java"; "libcommons-lang3-java" }
+"mode" -> "apt"
+"version" -> "1.9-2"
+"url" -> "https://github.com/apache/commons-text"
+)

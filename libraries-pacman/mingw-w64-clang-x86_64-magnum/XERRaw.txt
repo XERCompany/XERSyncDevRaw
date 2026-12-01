@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-magnum"
+"deps" -> { "mingw-w64-clang-x86_64-corrade"; "mingw-w64-clang-x86_64-openal"; "mingw-w64-clang-x86_64-glfw"; "mingw-w64-clang-x86_64-vulkan-loader" }
+"mode" -> "pacman"
+"version" -> "2020.06-8"
+"url" -> "https://magnum.graphics/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libeina1a"
+"deps" -> { "libc6"; "libunwind8" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "https://www.enlightenment.org"
+)

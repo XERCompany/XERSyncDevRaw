@@ -1,0 +1,7 @@
+(
+"target" -> "libjarchivelib-java"
+"deps" -> { "libmaven-bundle-plugin-java"; "libmaven-compiler-plugin-java"; "libcommons-compress-java" }
+"mode" -> "apt"
+"version" -> "1.2.0-2"
+"url" -> "https://rauschig.org/jarchivelib"
+)

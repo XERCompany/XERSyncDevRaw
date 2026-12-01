@@ -1,0 +1,7 @@
+(
+"target" -> "libcctbx-dev"
+"deps" -> { "libcctbx0" }
+"mode" -> "apt"
+"version" -> "2021.12+ds1-4ubuntu1"
+"url" -> "https://github.com/cctbx/cctbx_project"
+)

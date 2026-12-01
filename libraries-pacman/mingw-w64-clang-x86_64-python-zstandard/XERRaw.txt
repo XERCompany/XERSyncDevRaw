@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-zstandard"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.25.0-3"
+"url" -> "https://python-zstandard.readthedocs.io/"
+)

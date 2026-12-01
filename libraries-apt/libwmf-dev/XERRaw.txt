@@ -1,0 +1,7 @@
+(
+"target" -> "libwmf-dev"
+"deps" -> { "libwmf-0.2-7"; "libwmflite-0.2-7"; "libfreetype-dev"; "libx11-dev" }
+"mode" -> "apt"
+"version" -> "0.2.12-5ubuntu1"
+"url" -> "http://wvware.sourceforge.net/libwmf.html"
+)

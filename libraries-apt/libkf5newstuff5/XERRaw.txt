@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5newstuff5"
+"deps" -> { "libkf5newstuff-data"; "libc6"; "libkf5completion5"; "libkf5configcore5"; "libkf5configgui5"; "libkf5coreaddons5"; "libkf5i18n5"; "libkf5iconthemes5"; "libkf5itemviews5"; "libkf5jobwidgets5"; "libkf5kiogui5"; "libkf5newstuffcore5"; "libkf5service-bin"; "libkf5service5"; "libkf5widgetsaddons5"; "libkf5xmlgui5"; "libqt5core5a"; "libqt5gui5"; "libqt5qml5"; "libqt5quick5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/knewstuff"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libonig-dev"
+"deps" -> { "libonig5" }
+"mode" -> "apt"
+"version" -> "6.9.7.1-2build1"
+"url" -> "https://github.com/kkos/oniguruma"
+)

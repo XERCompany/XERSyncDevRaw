@@ -1,0 +1,7 @@
+(
+"target" -> "libtk-gbarr-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.08-3"
+"url" -> "https://metacpan.org/release/Tk-GBARR"
+)

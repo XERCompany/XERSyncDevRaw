@@ -1,0 +1,7 @@
+(
+"target" -> "libgrilo-0.3-dev"
+"deps" -> { "libgrilo-0.3-0"; "libxml2-dev"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.3.14-1build1"
+"url" -> "https://wiki.gnome.org/Projects/Grilo"
+)

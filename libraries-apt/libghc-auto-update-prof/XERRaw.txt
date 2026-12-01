@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-auto-update-prof"
+"deps" -> { "libghc-auto-update-dev" }
+"mode" -> "apt"
+"version" -> "0.1.6-1build2"
+"url" -> "https://github.com/yesodweb/wai"
+)

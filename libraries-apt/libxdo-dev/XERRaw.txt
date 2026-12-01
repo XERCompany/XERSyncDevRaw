@@ -1,0 +1,7 @@
+(
+"target" -> "libxdo-dev"
+"deps" -> { "libx11-dev"; "libxdo3" }
+"mode" -> "apt"
+"version" -> "1:3.20160805.1-4"
+"url" -> "https://github.com/jordansissel/xdotool/"
+)

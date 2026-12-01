@@ -1,0 +1,7 @@
+(
+"target" -> "libclanlib-dev"
+"deps" -> { "libclanapp-1.0v5"; "libclansdl-1.0v5" }
+"mode" -> "apt"
+"version" -> "1.0~svn3827-8"
+"url" -> "https://github.com/sphair/ClanLib"
+)

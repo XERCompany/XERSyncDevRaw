@@ -1,0 +1,7 @@
+(
+"target" -> "libhaapi1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.2.1-0ubuntu3"
+"url" -> "http://www.open-fcoe.org"
+)

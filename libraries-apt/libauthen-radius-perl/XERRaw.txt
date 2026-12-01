@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-radius-perl"
+"deps" -> { "libdata-hexdump-perl"; "libnet-ip-perl" }
+"mode" -> "apt"
+"version" -> "0.32-1"
+"url" -> "https://metacpan.org/release/Authen-Radius"
+)

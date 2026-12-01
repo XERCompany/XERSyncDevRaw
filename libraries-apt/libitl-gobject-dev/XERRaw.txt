@@ -1,0 +1,7 @@
+(
+"target" -> "libitl-gobject-dev"
+"deps" -> { "libitl-gobject0" }
+"mode" -> "apt"
+"version" -> "0.3-1"
+"url" -> "https://github.com/aelmahmoudy/libitl-gobject"
+)

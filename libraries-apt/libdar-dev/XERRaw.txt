@@ -1,0 +1,7 @@
+(
+"target" -> "libdar-dev"
+"deps" -> { "libdar64-6000"; "libbz2-dev"; "libzstd-dev"; "liblzo2-dev"; "liblzma-dev"; "liblz4-dev"; "libgcrypt20-dev"; "libgpg-error-dev"; "libassuan-dev"; "libargon2-dev" }
+"mode" -> "apt"
+"version" -> "2.7.3-1"
+"url" -> "http://dar.linux.free.fr/"
+)

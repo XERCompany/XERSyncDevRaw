@@ -1,0 +1,7 @@
+(
+"target" -> "libfprint-2-tod-dev"
+"deps" -> { "libfprint-2-tod1"; "libfprint-2-dev"; "libglib2.0-dev"; "libgudev-1.0-dev"; "libgusb-dev"; "libpixman-1-dev"; "libnss3-dev" }
+"mode" -> "apt"
+"version" -> "1:1.94.3+tod1-0ubuntu2~22.04.08"
+"url" -> "https://www.freedesktop.org/wiki/Software/fprint/libfprint"
+)

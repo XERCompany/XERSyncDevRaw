@@ -1,0 +1,7 @@
+(
+"target" -> "libsrt1.4-gnutls"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnutls30"; "libnettle8"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.4.4-4"
+"url" -> "https://github.com/Haivision/srt"
+)

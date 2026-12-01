@@ -1,0 +1,7 @@
+(
+"target" -> "libbliss2"
+"deps" -> { "libc6"; "libgcc-s1"; "libgmp10"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.73-5"
+"url" -> "http://www.tcs.hut.fi/Software/bliss/"
+)

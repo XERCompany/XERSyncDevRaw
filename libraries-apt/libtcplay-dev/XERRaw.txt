@@ -1,0 +1,7 @@
+(
+"target" -> "libtcplay-dev"
+"deps" -> { "libtcplay" }
+"mode" -> "apt"
+"version" -> "1.1-6"
+"url" -> "https://github.com/bwalex/tc-play"
+)

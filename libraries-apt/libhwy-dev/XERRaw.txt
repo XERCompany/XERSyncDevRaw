@@ -1,0 +1,7 @@
+(
+"target" -> "libhwy-dev"
+"deps" -> { "libhwy0" }
+"mode" -> "apt"
+"version" -> "0.16.0-1"
+"url" -> "https://github.com/google/highway"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvtk7.1p"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libexpat1"; "libfontconfig1"; "libfreetype6"; "libgcc-s1"; "libgdal30"; "libgl1"; "libgl2ps1.4"; "libglew2.2"; "libhdf5-openmpi-103-1"; "libjpeg8"; "libjsoncpp25"; "libmysqlclient21"; "libnetcdf-c++4"; "libnetcdf19"; "libodbc2"; "libogg0"; "libopenmpi3"; "libpng16-16"; "libpq5"; "libpython3.10"; "libsqlite3-0"; "libstdc++6"; "libswscale5"; "libtcl8.6"; "libtheora0"; "libtiff5"; "libtk8.6"; "libx11-6"; "libxml2"; "libxt6" }
+"mode" -> "apt"
+"version" -> "7.1.1+dfsg2-10.1build1"
+"url" -> "http://www.vtk.org/"
+)

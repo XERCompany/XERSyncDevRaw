@@ -1,0 +1,7 @@
+(
+"target" -> "libjruby-joni-java"
+"deps" -> { "libjcodings-java" }
+"mode" -> "apt"
+"version" -> "2.1.41-2"
+"url" -> "https://github.com/jruby/joni/"
+)

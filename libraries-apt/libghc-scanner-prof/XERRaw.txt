@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-scanner-prof"
+"deps" -> { "libghc-scanner-dev" }
+"mode" -> "apt"
+"version" -> "0.3.1-1build2"
+"url" -> "https://github.com/Yuras/scanner"
+)

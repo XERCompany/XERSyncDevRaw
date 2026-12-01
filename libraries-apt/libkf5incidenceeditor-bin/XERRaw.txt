@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5incidenceeditor-bin"
+"deps" -> { "libc6"; "libgcc-s1"; "libkf5akonadicalendar5abi2"; "libkf5akonadicore-bin"; "libkf5akonadicore5abi2"; "libkf5calendarcore5abi2"; "libkf5calendarsupport5abi1"; "libkf5incidenceeditor5abi2"; "libqt5core5a"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

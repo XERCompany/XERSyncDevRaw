@@ -1,0 +1,7 @@
+(
+"target" -> "libmatroska7"
+"deps" -> { "libc6"; "libebml5"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.6.3-2"
+"url" -> "https://www.matroska.org/"
+)

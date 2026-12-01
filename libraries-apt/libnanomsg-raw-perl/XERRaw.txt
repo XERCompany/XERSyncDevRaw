@@ -1,0 +1,7 @@
+(
+"target" -> "libnanomsg-raw-perl"
+"deps" -> { "libc6"; "libnanomsg5" }
+"mode" -> "apt"
+"version" -> "0.10-1build6"
+"url" -> "https://metacpan.org/pod/NanoMsg::Raw"
+)

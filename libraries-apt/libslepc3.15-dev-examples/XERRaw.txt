@@ -1,0 +1,7 @@
+(
+"target" -> "libslepc3.15-dev-examples"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.15.2+dfsg1-2"
+"url" -> "http://slepc.upv.es/"
+)

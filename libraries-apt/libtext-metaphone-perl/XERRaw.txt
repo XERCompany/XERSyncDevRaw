@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-metaphone-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "20160805-1build6"
+"url" -> "https://metacpan.org/release/Text-Metaphone"
+)

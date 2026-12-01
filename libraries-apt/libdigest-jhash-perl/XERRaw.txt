@@ -1,0 +1,7 @@
+(
+"target" -> "libdigest-jhash-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.10-1build5"
+"url" -> "https://metacpan.org/release/Digest-JHash"
+)

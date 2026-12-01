@@ -1,0 +1,7 @@
+(
+"target" -> "libgcrypt20"
+"deps" -> { "libc6"; "libgpg-error0" }
+"mode" -> "apt"
+"version" -> "1.9.4-3ubuntu3.3"
+"url" -> "https://directory.fsf.org/project/libgcrypt/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkpimitinerary-dev"
+"deps" -> { "libkf5mime-dev"; "libkpimitinerary5" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu2"
+"url" -> "https://projects.kde.org/projects/kde/pim/kitinerary/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libbiblio-isis-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.24-1.4"
+)

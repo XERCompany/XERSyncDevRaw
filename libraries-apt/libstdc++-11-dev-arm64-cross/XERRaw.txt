@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++-11-dev-arm64-cross"
+"deps" -> { "libgcc-11-dev-arm64-cross"; "libstdc++6-arm64-cross"; "libc6-dev-arm64-cross" }
+"mode" -> "apt"
+"version" -> "11.4.0-1ubuntu1~22.04.3cross1"
+"url" -> "http://gcc.gnu.org/"
+)

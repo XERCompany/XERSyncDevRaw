@@ -1,0 +1,6 @@
+(
+"target" -> "libphp-jpgraph"
+"deps" -> { "libapache2-mod-php" }
+"mode" -> "apt"
+"version" -> "1.5.2-13.1"
+)

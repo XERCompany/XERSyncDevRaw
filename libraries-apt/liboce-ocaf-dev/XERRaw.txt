@@ -1,0 +1,7 @@
+(
+"target" -> "liboce-ocaf-dev"
+"deps" -> { "liboce-foundation-dev"; "liboce-modeling-dev"; "liboce-ocaf-lite-dev"; "liboce-visualization-dev"; "liboce-ocaf11" }
+"mode" -> "apt"
+"version" -> "0.18.3-2"
+"url" -> "https://github.com/tpaviot/oce/wiki"
+)

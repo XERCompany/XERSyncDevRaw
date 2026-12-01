@@ -1,0 +1,7 @@
+(
+"target" -> "liboptimade-filter-perl"
+"deps" -> { "libparse-yapp-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.10.2-1"
+"url" -> "https://metacpan.org/release/OPTIMADE-Filter"
+)

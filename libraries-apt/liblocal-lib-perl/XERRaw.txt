@@ -1,0 +1,7 @@
+(
+"target" -> "liblocal-lib-perl"
+"deps" -> { "libmodule-build-perl" }
+"mode" -> "apt"
+"version" -> "2.000028-1"
+"url" -> "https://metacpan.org/release/local-lib"
+)

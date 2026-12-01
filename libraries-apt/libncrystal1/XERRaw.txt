@@ -1,0 +1,7 @@
+(
+"target" -> "libncrystal1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.7.3+ds1-4"
+"url" -> "https://mctools.github.io/ncrystal/"
+)

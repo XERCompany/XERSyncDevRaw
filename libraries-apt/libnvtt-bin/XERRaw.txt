@@ -1,0 +1,7 @@
+(
+"target" -> "libnvtt-bin"
+"deps" -> { "libnvtt2"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.0.8-1+dfsg-8.2build4"
+"url" -> "https://github.com/castano/nvidia-texture-tools"
+)

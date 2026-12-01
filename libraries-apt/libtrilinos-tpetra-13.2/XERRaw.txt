@@ -1,0 +1,7 @@
+(
+"target" -> "libtrilinos-tpetra-13.2"
+"deps" -> { "libc6"; "libgcc-s1"; "libopenmpi3"; "libstdc++6"; "libtrilinos-epetra-13.2"; "libtrilinos-kokkos-13.2"; "libtrilinos-kokkos-kernels-13.2"; "libtrilinos-teuchos-13.2" }
+"mode" -> "apt"
+"version" -> "13.2.0-1ubuntu1"
+"url" -> "https://trilinos.github.io/"
+)

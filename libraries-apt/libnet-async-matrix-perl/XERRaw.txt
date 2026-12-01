@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-async-matrix-perl"
+"deps" -> { "libdata-dump-perl"; "libfuture-perl"; "libio-async-perl"; "libjson-maybexs-perl"; "libnet-async-http-perl"; "libstring-tagged-perl"; "libstruct-dumb-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.19-2"
+"url" -> "https://metacpan.org/release/Net-Async-Matrix"
+)

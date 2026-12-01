@@ -1,0 +1,7 @@
+(
+"target" -> "libnetconf2-dev"
+"deps" -> { "libnetconf2-2"; "libyang2-dev" }
+"mode" -> "apt"
+"version" -> "2.0.24-3build1"
+"url" -> "https://github.com/CESNET/libnetconf2"
+)

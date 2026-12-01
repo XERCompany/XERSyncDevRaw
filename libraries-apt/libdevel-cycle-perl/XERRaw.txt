@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-cycle-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.12-1"
+"url" -> "https://metacpan.org/release/Devel-Cycle"
+)

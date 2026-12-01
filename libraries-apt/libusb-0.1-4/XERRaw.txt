@@ -1,0 +1,7 @@
+(
+"target" -> "libusb-0.1-4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2:0.1.12-32build3"
+"url" -> "http://www.linux-usb.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmodulemd2"
+"deps" -> { "libc6"; "libglib2.0-0"; "libmagic1"; "librpmio9"; "libyaml-0-2" }
+"mode" -> "apt"
+"version" -> "2.13.0-1"
+"url" -> "https://github.com/fedora-modularity/libmodulemd"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtxw2-java"
+"deps" -> { "libargs4j-java"; "libcodemodel-java"; "librngom-java"; "libxsom-java" }
+"mode" -> "apt"
+"version" -> "2.3.0.1-10"
+"url" -> "https://javaee.github.io/jaxb-v2/"
+)

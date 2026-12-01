@@ -1,0 +1,7 @@
+(
+"target" -> "libdolfinx-complex-dev"
+"deps" -> { "libdolfinx-complex0.3"; "libpetsc-complex3.15-dev"; "libslepc-complex3.15-dev" }
+"mode" -> "apt"
+"version" -> "1:0.3.0-13build1"
+"url" -> "http://fenicsproject.org"
+)

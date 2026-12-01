@@ -1,0 +1,7 @@
+(
+"target" -> "libthrift-0.16.0"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5network5"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.16.0-2"
+"url" -> "https://thrift.apache.org/"
+)

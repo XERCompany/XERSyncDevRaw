@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-file-location-prof"
+"deps" -> { "libghc-file-location-dev" }
+"mode" -> "apt"
+"version" -> "0.4.9.1-3build4"
+"url" -> "https://github.com/gregwebs/FileLocation.hs"
+)

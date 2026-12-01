@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-fb-prof"
+"deps" -> { "libghc-fb-dev" }
+"mode" -> "apt"
+"version" -> "2.1.1-1build1"
+"url" -> "https://github.com/psibi/fb"
+)

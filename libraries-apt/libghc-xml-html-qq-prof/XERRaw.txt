@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-xml-html-qq-prof"
+"deps" -> { "libghc-xml-html-qq-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.1-2build4"
+"url" -> "https://github.com/cdepillabout/xml-html-qq"
+)

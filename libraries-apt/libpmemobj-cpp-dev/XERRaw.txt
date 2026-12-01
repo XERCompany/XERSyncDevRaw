@@ -1,0 +1,7 @@
+(
+"target" -> "libpmemobj-cpp-dev"
+"deps" -> { "libpmemobj-dev" }
+"mode" -> "apt"
+"version" -> "1.13.0-3"
+"url" -> "https://pmem.io/pmdk/cpp_obj/"
+)

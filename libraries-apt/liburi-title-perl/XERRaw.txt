@@ -1,0 +1,7 @@
+(
+"target" -> "liburi-title-perl"
+"deps" -> { "libfile-type-perl"; "libhtml-parser-perl"; "libimage-size-perl"; "libmodule-pluggable-perl"; "libmp3-info-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.902-2"
+"url" -> "https://metacpan.org/release/URI-Title"
+)

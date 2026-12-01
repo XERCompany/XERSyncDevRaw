@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-utility-ht-prof"
+"deps" -> { "libghc-utility-ht-dev" }
+"mode" -> "apt"
+"version" -> "0.0.15-1build2"
+"url" -> "http://hackage.haskell.org/package/utility-ht"
+)

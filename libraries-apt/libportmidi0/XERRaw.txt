@@ -1,0 +1,7 @@
+(
+"target" -> "libportmidi0"
+"deps" -> { "libasound2"; "libc6" }
+"mode" -> "apt"
+"version" -> "1:217-6"
+"url" -> "http://portmedia.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjalali-dev"
+"deps" -> { "libjalali0" }
+"mode" -> "apt"
+"version" -> "0.4.1-2build1"
+"url" -> "http://savannah.nongnu.org/projects/jcal/"
+)

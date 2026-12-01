@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-common-dev"
+"deps" -> { "libglobus-common0"; "libltdl-dev" }
+"mode" -> "apt"
+"version" -> "18.11-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

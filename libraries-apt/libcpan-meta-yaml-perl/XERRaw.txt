@@ -1,0 +1,7 @@
+(
+"target" -> "libcpan-meta-yaml-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.018-1"
+"url" -> "https://metacpan.org/release/CPAN-Meta-YAML"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libopenexr25"
+"deps" -> { "libc6"; "libgcc-s1"; "libilmbase25"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.5.7-1"
+"url" -> "http://www.openexr.com"
+)

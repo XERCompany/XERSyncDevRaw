@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-isbn-perl"
+"deps" -> { "libbusiness-isbn-data-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "3.006-1"
+"url" -> "https://sourceforge.net/projects/perl-isbn/"
+)

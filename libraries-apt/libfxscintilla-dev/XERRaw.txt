@@ -1,0 +1,7 @@
+(
+"target" -> "libfxscintilla-dev"
+"deps" -> { "libfxscintilla19" }
+"mode" -> "apt"
+"version" -> "2.11.0-0ubuntu3"
+"url" -> "http://www.nongnu.org/fxscintilla/"
+)

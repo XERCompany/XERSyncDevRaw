@@ -1,0 +1,7 @@
+(
+"target" -> "libapp-cli-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.313-2"
+"url" -> "https://metacpan.org/release/App-CLI"
+)

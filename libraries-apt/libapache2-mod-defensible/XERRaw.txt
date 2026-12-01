@@ -1,0 +1,6 @@
+(
+"target" -> "libapache2-mod-defensible"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.4-3.2"
+)

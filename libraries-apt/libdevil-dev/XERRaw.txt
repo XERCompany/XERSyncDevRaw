@@ -1,0 +1,7 @@
+(
+"target" -> "libdevil-dev"
+"deps" -> { "libdevil1c2"; "liblcms2-dev"; "libtiff-dev" }
+"mode" -> "apt"
+"version" -> "1.7.8-10build2"
+"url" -> "http://openil.sourceforge.net/"
+)

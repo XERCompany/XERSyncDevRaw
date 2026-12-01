@@ -1,0 +1,7 @@
+(
+"target" -> "libmrpt-gui-dev"
+"deps" -> { "libmrpt-gui2.4"; "libmrpt-common-dev"; "libmrpt-opengl-dev"; "libmrpt-nanogui-dev" }
+"mode" -> "apt"
+"version" -> "1:2.4.2+ds-2"
+"url" -> "https://www.mrpt.org/"
+)

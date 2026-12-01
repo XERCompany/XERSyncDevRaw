@@ -1,0 +1,7 @@
+(
+"target" -> "librygel-db-2.6-2"
+"deps" -> { "libc6"; "libglib2.0-0"; "librygel-core-2.6-2"; "libsqlite3-0"; "libunistring2" }
+"mode" -> "apt"
+"version" -> "0.40.3-1ubuntu2"
+"url" -> "https://wiki.gnome.org/Projects/Rygel"
+)

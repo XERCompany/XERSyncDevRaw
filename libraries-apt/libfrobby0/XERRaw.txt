@@ -1,0 +1,7 @@
+(
+"target" -> "libfrobby0"
+"deps" -> { "libc6"; "libgcc-s1"; "libgmp10"; "libgmpxx4ldbl"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.9.5-4"
+"url" -> "https://github.com/Macaulay2/frobby"
+)

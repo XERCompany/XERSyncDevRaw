@@ -1,0 +1,7 @@
+(
+"target" -> "libclj-yaml-clojure"
+"deps" -> { "libclojure-java"; "libordered-clojure"; "libyaml-snake-java" }
+"mode" -> "apt"
+"version" -> "0.7.0-1"
+"url" -> "https://github.com/clj-commons/clj-yaml"
+)

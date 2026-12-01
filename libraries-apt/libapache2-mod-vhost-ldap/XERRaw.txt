@@ -1,0 +1,6 @@
+(
+"target" -> "libapache2-mod-vhost-ldap"
+"deps" -> { "libc6"; "libldap-2.5-0" }
+"mode" -> "apt"
+"version" -> "2.4.0-1build1"
+)

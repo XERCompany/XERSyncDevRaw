@@ -1,0 +1,7 @@
+(
+"target" -> "libcpan-meta-requirements-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.140-1"
+"url" -> "https://metacpan.org/release/CPAN-Meta-Requirements"
+)

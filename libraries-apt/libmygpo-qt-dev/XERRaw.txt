@@ -1,0 +1,7 @@
+(
+"target" -> "libmygpo-qt-dev"
+"deps" -> { "libmygpo-qt5-1" }
+"mode" -> "apt"
+"version" -> "1.1.0-4"
+"url" -> "http://wiki.gpodder.org/wiki/Libmygpo-qt"
+)

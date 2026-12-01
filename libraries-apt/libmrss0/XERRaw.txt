@@ -1,0 +1,7 @@
+(
+"target" -> "libmrss0"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libnxml0" }
+"mode" -> "apt"
+"version" -> "0.19.2-7"
+"url" -> "https://github.com/bakulf/libmrss"
+)

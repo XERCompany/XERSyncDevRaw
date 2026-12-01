@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tasty-hedgehog-prof"
+"deps" -> { "libghc-tasty-hedgehog-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0.2-2build1"
+"url" -> "https://github.com/qfpl/tasty-hedgehog"
+)

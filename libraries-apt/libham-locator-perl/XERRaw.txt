@@ -1,0 +1,7 @@
+(
+"target" -> "libham-locator-perl"
+"deps" -> { "libclass-accessor-perl" }
+"mode" -> "apt"
+"version" -> "0.1000-2"
+"url" -> "https://metacpan.org/release/Ham-Locator"
+)

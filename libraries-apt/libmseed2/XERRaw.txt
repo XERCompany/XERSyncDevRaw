@@ -1,0 +1,7 @@
+(
+"target" -> "libmseed2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.19.6-3"
+"url" -> "https://ds.iris.edu/ds/nodes/dmc/software/downloads/libmseed/"
+)

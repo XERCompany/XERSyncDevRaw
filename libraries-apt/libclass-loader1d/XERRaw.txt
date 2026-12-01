@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-loader1d"
+"deps" -> { "libboost-thread1.74.0"; "libc6"; "libconsole-bridge1.0"; "libgcc-s1"; "libpocofoundation80"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.5.0-5build1"
+"url" -> "https://wiki.ros.org/class_loader"
+)

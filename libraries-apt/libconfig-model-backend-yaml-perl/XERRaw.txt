@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-model-backend-yaml-perl"
+"deps" -> { "libboolean-perl"; "libconfig-model-perl"; "liblog-log4perl-perl"; "libyaml-libyaml-perl" }
+"mode" -> "apt"
+"version" -> "2.134-1"
+"url" -> "https://metacpan.org/release/Config-Model-Backend-Yaml"
+)

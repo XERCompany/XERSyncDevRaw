@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-popper.js"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.16.1+ds-5"
+"url" -> "https://popper.js.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl2-mixer-dev"
+"deps" -> { "libsdl2-mixer-2.0-0"; "libsdl2-dev" }
+"mode" -> "apt"
+"version" -> "2.0.4+dfsg1-4build1"
+"url" -> "https://www.libsdl.org/projects/SDL_mixer/"
+)

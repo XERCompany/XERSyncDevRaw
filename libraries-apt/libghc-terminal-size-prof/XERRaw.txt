@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-terminal-size-prof"
+"deps" -> { "libghc-terminal-size-dev" }
+"mode" -> "apt"
+"version" -> "0.3.2.1-7build2"
+"url" -> "https://hackage.haskell.org/package/terminal-size"
+)

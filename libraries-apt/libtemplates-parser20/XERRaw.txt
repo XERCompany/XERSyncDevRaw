@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplates-parser20"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnat-10"; "libxmlada-dom7"; "libxmlada-input7"; "libxmlada-sax7"; "libxmlada-unicode7" }
+"mode" -> "apt"
+"version" -> "21.0.0-2"
+"url" -> "https://github.com/AdaCore/templates-parser"
+)

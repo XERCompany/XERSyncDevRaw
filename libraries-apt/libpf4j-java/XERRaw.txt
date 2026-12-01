@@ -1,0 +1,7 @@
+(
+"target" -> "libpf4j-java"
+"deps" -> { "libasm-java"; "libsemver-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "3.6.0+dfsg-3"
+"url" -> "http://www.pf4j.org/"
+)

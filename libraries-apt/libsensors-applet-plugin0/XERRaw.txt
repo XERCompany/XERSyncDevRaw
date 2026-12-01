@@ -1,0 +1,7 @@
+(
+"target" -> "libsensors-applet-plugin0"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "3.0.0+git6-0.5ubuntu1"
+"url" -> "http://sensors-applet.sourceforge.net/"
+)

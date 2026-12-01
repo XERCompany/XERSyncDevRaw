@@ -1,0 +1,7 @@
+(
+"target" -> "libgnat-11-i386-cross"
+"deps" -> { "libc6-i386-cross"; "libgcc-s1-i386-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-17ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

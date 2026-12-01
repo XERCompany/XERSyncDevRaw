@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-gmail-imap-label-perl"
+"deps" -> { "libencode-imaputf7-perl"; "libgetopt-long-descriptive-perl"; "libpoe-component-sslify-perl"; "libpoe-perl"; "libregexp-common-perl" }
+"mode" -> "apt"
+"version" -> "0.008-1"
+"url" -> "https://metacpan.org/release/Net-Gmail-IMAP-Label"
+)

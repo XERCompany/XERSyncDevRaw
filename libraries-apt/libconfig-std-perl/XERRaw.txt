@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-std-perl"
+"deps" -> { "libclass-std-perl" }
+"mode" -> "apt"
+"version" -> "0.903-1"
+"url" -> "https://metacpan.org/release/Config-Std"
+)

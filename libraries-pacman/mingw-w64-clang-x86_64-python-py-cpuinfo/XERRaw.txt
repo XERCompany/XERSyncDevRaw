@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-py-cpuinfo"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "9.0.0-7"
+"url" -> "https://github.com/workhorsy/py-cpuinfo"
+)

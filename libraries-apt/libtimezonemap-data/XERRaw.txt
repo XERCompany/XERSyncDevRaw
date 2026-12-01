@@ -1,0 +1,7 @@
+(
+"target" -> "libtimezonemap-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.6-2build2"
+"url" -> "https://launchpad.net/timezonemap"
+)

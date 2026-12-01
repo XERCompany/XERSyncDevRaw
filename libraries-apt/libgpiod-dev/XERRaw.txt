@@ -1,0 +1,7 @@
+(
+"target" -> "libgpiod-dev"
+"deps" -> { "libgpiod2" }
+"mode" -> "apt"
+"version" -> "1.6.3-1build1"
+"url" -> "https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git"
+)

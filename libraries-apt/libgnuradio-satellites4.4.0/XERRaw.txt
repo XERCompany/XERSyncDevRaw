@@ -1,0 +1,7 @@
+(
+"target" -> "libgnuradio-satellites4.4.0"
+"deps" -> { "libc6"; "libfmt8"; "libgcc-s1"; "libgnuradio-pmt3.10.1"; "libgnuradio-runtime3.10.1"; "libstdc++6"; "libvolk2.5" }
+"mode" -> "apt"
+"version" -> "4.4.0-2build1"
+"url" -> "https://github.com/daniestevez/gr-satellites"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvirtodbc0"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "7.2.5.1+dfsg1-0.2"
+"url" -> "http://vos.openlinksw.com/owiki/wiki/VOS/"
+)

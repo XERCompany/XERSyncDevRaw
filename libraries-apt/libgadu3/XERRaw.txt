@@ -1,0 +1,7 @@
+(
+"target" -> "libgadu3"
+"deps" -> { "libc6"; "libgnutls30"; "libprotobuf-c1" }
+"mode" -> "apt"
+"version" -> "1:1.12.2-6"
+"url" -> "http://toxygen.net/libgadu/"
+)

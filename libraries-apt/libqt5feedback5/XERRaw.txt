@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5feedback5"
+"deps" -> { "libc6"; "libqt5core5a"; "libqt5multimedia5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.0~git20180903.a14bd0b-3"
+"url" -> "http://qt-project.org/"
+)

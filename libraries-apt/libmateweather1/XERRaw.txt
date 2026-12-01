@@ -1,0 +1,7 @@
+(
+"target" -> "libmateweather1"
+"deps" -> { "libmateweather-common"; "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libsoup2.4-1"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1.26.0-1"
+"url" -> "http://www.mate-desktop.org/"
+)

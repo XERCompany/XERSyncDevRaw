@@ -1,0 +1,7 @@
+(
+"target" -> "libngraph0"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgsl27"; "libgtk-3-0"; "libgtksourceview-4-0"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libreadline8" }
+"mode" -> "apt"
+"version" -> "6.09.05-1"
+"url" -> "http://hito.music.coocan.jp/ngraph/ngraph-gtk.html"
+)

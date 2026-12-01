@@ -1,0 +1,7 @@
+(
+"target" -> "libjackson2-jr-java"
+"deps" -> { "libjackson2-core-java" }
+"mode" -> "apt"
+"version" -> "2.13.0-2"
+"url" -> "https://github.com/FasterXML/jackson-jr"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdnf2"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libgpgme11"; "libjson-c5"; "libmodulemd2"; "librepo0"; "librpm9"; "librpmio9"; "libsmartcols1"; "libsolv1"; "libsolvext1"; "libsqlite3-0"; "libssl3"; "libstdc++6"; "libdnf2-common" }
+"mode" -> "apt"
+"version" -> "0.55.2-6build2"
+"url" -> "https://github.com/rpm-software-management/libdnf"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-file-sharedir-perl"
+"deps" -> { "libclass-tiny-perl"; "libfile-copy-recursive-perl"; "libfile-sharedir-perl"; "libpath-tiny-perl"; "libscope-guard-perl" }
+"mode" -> "apt"
+"version" -> "1.001002-1"
+"url" -> "https://metacpan.org/release/Test-File-ShareDir"
+)

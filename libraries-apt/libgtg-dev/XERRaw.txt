@@ -1,0 +1,7 @@
+(
+"target" -> "libgtg-dev"
+"deps" -> { "libgtg0" }
+"mode" -> "apt"
+"version" -> "0.2-2+dfsg-7"
+"url" -> "https://gforge.inria.fr/projects/gtg/"
+)

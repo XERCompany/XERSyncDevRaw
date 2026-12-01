@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalystx-injectcomponent-perl"
+"deps" -> { "libcatalyst-perl"; "libclass-inspector-perl"; "libmodule-pluggable-perl" }
+"mode" -> "apt"
+"version" -> "0.025-1.1"
+"url" -> "https://metacpan.org/release/CatalystX-InjectComponent/"
+)

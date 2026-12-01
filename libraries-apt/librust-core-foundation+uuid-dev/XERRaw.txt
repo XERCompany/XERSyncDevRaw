@@ -1,0 +1,7 @@
+(
+"target" -> "librust-core-foundation+uuid-dev"
+"deps" -> { "librust-core-foundation-dev" }
+"mode" -> "apt"
+"version" -> "0.9.1-1"
+"url" -> "https://github.com/servo/core-foundation-rs"
+)

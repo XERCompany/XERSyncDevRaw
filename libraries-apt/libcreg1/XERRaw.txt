@@ -1,0 +1,7 @@
+(
+"target" -> "libcreg1"
+"deps" -> { "libbfio1"; "libc6" }
+"mode" -> "apt"
+"version" -> "20200725-1build1"
+"url" -> "https://github.com/libyal/libcreg"
+)

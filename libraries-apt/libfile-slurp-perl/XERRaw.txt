@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-slurp-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "9999.32-1"
+"url" -> "https://metacpan.org/release/File-Slurp"
+)

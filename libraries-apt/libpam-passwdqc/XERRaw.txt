@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-passwdqc"
+"deps" -> { "libc6"; "libcrypt1"; "libpam0g"; "libpasswdqc1"; "libpam-runtime" }
+"mode" -> "apt"
+"version" -> "2.0.2-1"
+"url" -> "https://www.openwall.com/passwdqc/"
+)

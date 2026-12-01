@@ -1,0 +1,7 @@
+(
+"target" -> "libvorbisidec-dev"
+"deps" -> { "libvorbisidec1"; "libogg-dev" }
+"mode" -> "apt"
+"version" -> "1.2.1+git20180316-7"
+"url" -> "https://wiki.xiph.org/index.php/Tremor"
+)

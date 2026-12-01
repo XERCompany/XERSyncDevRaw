@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-mvp-perl"
+"deps" -> { "libclass-load-perl"; "libmodule-pluggable-perl"; "libmoose-perl"; "libmoosex-oneargnew-perl"; "libparams-util-perl"; "librole-hasmessage-perl"; "librole-identifiable-perl"; "libthrowable-perl"; "libtie-ixhash-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "2.200012-1"
+"url" -> "https://metacpan.org/release/Config-MVP"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcunit1-ncurses-dev"
+"deps" -> { "libcunit1-ncurses" }
+"mode" -> "apt"
+"version" -> "2.1-3-dfsg-2.4"
+"url" -> "http://cunit.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-fitesque-rdf-perl"
+"deps" -> { "libattean-perl"; "libhttp-message-perl"; "libmoo-perl"; "libpath-tiny-perl"; "librdf-ns-curated-perl"; "librdf-prefixes-perl"; "libtest-fitesque-perl"; "libtry-tiny-perl"; "libtype-tiny-perl"; "libtypes-path-tiny-perl"; "libtypes-uri-perl"; "liburi-namespacemap-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.018-2"
+"url" -> "https://metacpan.org/release/Test-FITesque-RDF"
+)

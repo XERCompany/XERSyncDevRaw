@@ -1,0 +1,7 @@
+(
+"target" -> "libgoocanvas-2.0-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.4-1build1"
+"url" -> "https://wiki.gnome.org/action/show/Projects/GooCanvas"
+)

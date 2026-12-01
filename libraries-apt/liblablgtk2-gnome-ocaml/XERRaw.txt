@@ -1,0 +1,7 @@
+(
+"target" -> "liblablgtk2-gnome-ocaml"
+"deps" -> { "libc6"; "librsvg2-2" }
+"mode" -> "apt"
+"version" -> "2.18.12-1"
+"url" -> "http://garrigue.github.io/lablgtk/"
+)

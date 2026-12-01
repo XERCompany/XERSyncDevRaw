@@ -1,0 +1,7 @@
+(
+"target" -> "libdbd-pgsql"
+"deps" -> { "libc6"; "libdbi1"; "libpq5" }
+"mode" -> "apt"
+"version" -> "0.9.0-10"
+"url" -> "http://libdbi.sourceforge.net/"
+)

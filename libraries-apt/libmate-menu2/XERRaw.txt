@@ -1,0 +1,7 @@
+(
+"target" -> "libmate-menu2"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "1.26.0-2ubuntu2"
+"url" -> "http://www.mate-desktop.org/"
+)

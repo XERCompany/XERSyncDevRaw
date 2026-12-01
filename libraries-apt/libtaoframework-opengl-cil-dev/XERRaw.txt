@@ -1,0 +1,7 @@
+(
+"target" -> "libtaoframework-opengl-cil-dev"
+"deps" -> { "libtaoframework-opengl3.0-cil" }
+"mode" -> "apt"
+"version" -> "2.1.svn20090801-15"
+"url" -> "http://sourceforge.net/projects/taoframework/"
+)

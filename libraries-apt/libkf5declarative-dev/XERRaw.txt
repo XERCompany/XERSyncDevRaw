@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5declarative-dev"
+"deps" -> { "libkf5calendarevents5"; "libkf5declarative5"; "libkf5kio-dev"; "libkf5package-dev"; "libkf5quickaddons5" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kdeclarative"
+)

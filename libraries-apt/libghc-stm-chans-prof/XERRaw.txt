@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-stm-chans-prof"
+"deps" -> { "libghc-stm-chans-dev" }
+"mode" -> "apt"
+"version" -> "3.0.0.4-9build2"
+"url" -> "http://code.haskell.org/~wren/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "mingw-w64-clang-x86_64-windows-default-manifest"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "20260815-1"
+)

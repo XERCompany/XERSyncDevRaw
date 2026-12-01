@@ -1,0 +1,7 @@
+(
+"target" -> "libnb-svnclientadapter-java"
+"deps" -> { "libsvn-java" }
+"mode" -> "apt"
+"version" -> "6.7-0ubuntu2"
+"url" -> "http://subclipse.tigris.org/svnClientAdapter.html"
+)

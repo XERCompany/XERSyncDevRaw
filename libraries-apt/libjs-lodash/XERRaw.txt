@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-lodash"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.17.21+dfsg+~cs8.31.198.20210220-5"
+"url" -> "https://lodash.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnode72"
+"deps" -> { "libbrotli1"; "libc-ares2"; "libc6"; "libgcc-s1"; "libicu70"; "libnghttp2-14"; "libstdc++6"; "libuv1" }
+"mode" -> "apt"
+"version" -> "12.22.9~dfsg-1ubuntu3"
+"url" -> "https://nodejs.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgeronimo-j2ee-connector-1.5-spec-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.0-2"
+"url" -> "http://geronimo.apache.org"
+)

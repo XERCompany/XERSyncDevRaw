@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-recordparser-perl"
+"deps" -> { "libclass-accessor-perl"; "libio-stringy-perl"; "liblist-moreutils-perl"; "libreadonly-perl"; "libtext-autoformat-perl" }
+"mode" -> "apt"
+"version" -> "1.6.5-2"
+"url" -> "https://metacpan.org/release/Text-RecordParser"
+)

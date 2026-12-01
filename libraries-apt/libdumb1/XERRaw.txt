@@ -1,0 +1,7 @@
+(
+"target" -> "libdumb1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:0.9.3-6build1"
+"url" -> "http://dumb.sourceforge.net/"
+)

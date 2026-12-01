@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-flac"
+"deps" -> { "mingw-w64-clang-x86_64-libogg"; "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "1.5.0-3"
+"url" -> "https://xiph.org/flac/"
+)

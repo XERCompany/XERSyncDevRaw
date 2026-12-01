@@ -1,0 +1,6 @@
+(
+"target" -> "librust-inotify+futures-core-dev"
+"deps" -> { "librust-inotify-dev" }
+"mode" -> "apt"
+"version" -> "0.9.6-1"
+)

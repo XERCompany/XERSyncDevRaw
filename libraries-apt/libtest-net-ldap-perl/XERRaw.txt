@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-net-ldap-perl"
+"deps" -> { "libnet-ldap-perl" }
+"mode" -> "apt"
+"version" -> "0.07-1"
+"url" -> "https://metacpan.org/release/Test-Net-LDAP"
+)

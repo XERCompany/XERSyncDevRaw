@@ -1,0 +1,7 @@
+(
+"target" -> "libjcip-annotations-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20060626-6"
+"url" -> "http://www.jcip.net"
+)

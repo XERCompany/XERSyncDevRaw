@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-controller-formbuilder-perl"
+"deps" -> { "libcatalyst-perl"; "libcgi-formbuilder-perl"; "libclass-data-inheritable-perl"; "libclass-inspector-perl"; "libmro-compat-perl"; "libtest-www-mechanize-catalyst-perl"; "libtie-ixhash-perl" }
+"mode" -> "apt"
+"version" -> "0.06-2.1"
+"url" -> "https://metacpan.org/release/Catalyst-Controller-FormBuilder"
+)

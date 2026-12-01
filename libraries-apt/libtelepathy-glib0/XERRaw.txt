@@ -1,0 +1,7 @@
+(
+"target" -> "libtelepathy-glib0"
+"deps" -> { "libc6"; "libdbus-1-3"; "libdbus-glib-1-2"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "0.24.1-3"
+"url" -> "https://telepathy.freedesktop.org/wiki/"
+)

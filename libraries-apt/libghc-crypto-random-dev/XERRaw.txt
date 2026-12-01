@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-crypto-random-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.0.9-9build2"
+"url" -> "https://github.com/vincenthz/hs-crypto-random"
+)

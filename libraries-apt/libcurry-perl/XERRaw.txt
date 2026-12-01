@@ -1,0 +1,7 @@
+(
+"target" -> "libcurry-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.000001-1"
+"url" -> "https://metacpan.org/release/curry"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-uulib-prof"
+"deps" -> { "libghc-uulib-dev" }
+"mode" -> "apt"
+"version" -> "0.9.24-1build2"
+"url" -> "https://github.com/UU-ComputerScience/uulib"
+)

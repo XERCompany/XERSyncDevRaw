@@ -1,0 +1,7 @@
+(
+"target" -> "libglib2.0-cil"
+"deps" -> { "libglib2.0-0"; "libmono-corlib4.5-cil"; "libmono-system4.0-cil"; "libc6" }
+"mode" -> "apt"
+"version" -> "2.12.40-3ubuntu1"
+"url" -> "http://www.mono-project.com/GtkSharp"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblinux-epoll-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.018-1build1"
+"url" -> "https://metacpan.org/release/Linux-Epoll"
+)

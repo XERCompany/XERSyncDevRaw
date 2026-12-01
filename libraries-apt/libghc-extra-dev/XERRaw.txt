@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-extra-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.7.4-1build1"
+"url" -> "https://github.com/ndmitchell/extra#readme"
+)

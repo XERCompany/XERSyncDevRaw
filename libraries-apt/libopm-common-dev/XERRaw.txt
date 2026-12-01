@@ -1,0 +1,7 @@
+(
+"target" -> "libopm-common-dev"
+"deps" -> { "libcjson-dev"; "libfmt-dev"; "libboost-system-dev"; "libpython3-dev" }
+"mode" -> "apt"
+"version" -> "2021.10-3"
+"url" -> "http://opm-project.org"
+)

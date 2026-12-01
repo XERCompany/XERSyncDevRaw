@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-types-stringlike-perl"
+"deps" -> { "libmoosex-types-perl" }
+"mode" -> "apt"
+"version" -> "0.003-2"
+"url" -> "https://metacpan.org/release/MooseX-Types-Stringlike"
+)

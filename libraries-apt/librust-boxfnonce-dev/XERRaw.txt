@@ -1,0 +1,7 @@
+(
+"target" -> "librust-boxfnonce-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.1-2"
+"url" -> "https://github.com/stbuehler/rust-boxfnonce"
+)

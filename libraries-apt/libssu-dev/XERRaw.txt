@@ -1,0 +1,7 @@
+(
+"target" -> "libssu-dev"
+"deps" -> { "libssu0" }
+"mode" -> "apt"
+"version" -> "0.10.0-3build1"
+"url" -> "https://github.com/biocore/unifrac"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libunity-settings-daemon1"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgnome-desktop-3-19"; "libgtk-3-0"; "libx11-6"; "libxext6"; "libxrandr2" }
+"mode" -> "apt"
+"version" -> "15.04.1+21.10.20220207-0ubuntu1"
+)

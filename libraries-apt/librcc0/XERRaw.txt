@@ -1,0 +1,7 @@
+(
+"target" -> "librcc0"
+"deps" -> { "librcd0"; "libenca0"; "libaspell15"; "libc6"; "libdb5.3"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.2.12-0.1"
+"url" -> "http://rusxmms.sourceforge.net/"
+)

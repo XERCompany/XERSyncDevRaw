@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5ldap5abi1"
+"deps" -> { "libkf5ldap-data"; "libc6"; "libkf5configcore5"; "libkf5coreaddons5"; "libkf5i18n5"; "libkf5kiocore5"; "libkf5widgetsaddons5"; "libldap-2.5-0"; "libqt5core5a"; "libqt5gui5"; "libqt5keychain1"; "libqt5widgets5"; "libsasl2-2"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/kldap"
+)

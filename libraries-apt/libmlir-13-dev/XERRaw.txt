@@ -1,0 +1,7 @@
+(
+"target" -> "libmlir-13-dev"
+"deps" -> { "libmlir-13" }
+"mode" -> "apt"
+"version" -> "1:13.0.1-2ubuntu2.2"
+"url" -> "https://www.llvm.org/"
+)

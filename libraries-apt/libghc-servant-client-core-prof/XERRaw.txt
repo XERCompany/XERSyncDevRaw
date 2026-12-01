@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-servant-client-core-prof"
+"deps" -> { "libghc-servant-client-core-dev" }
+"mode" -> "apt"
+"version" -> "0.16-2build3"
+"url" -> "http://haskell-servant.readthedocs.org/"
+)

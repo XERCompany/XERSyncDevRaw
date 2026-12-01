@@ -1,0 +1,7 @@
+(
+"target" -> "libaribb24-dev"
+"deps" -> { "libaribb24-0" }
+"mode" -> "apt"
+"version" -> "1.0.3-2"
+"url" -> "https://github.com/nkoriyama/aribb24"
+)

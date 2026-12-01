@@ -1,0 +1,7 @@
+(
+"target" -> "libb-perlreq-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.82-6build1"
+"url" -> "https://metacpan.org/release/rpm-build-perl"
+)

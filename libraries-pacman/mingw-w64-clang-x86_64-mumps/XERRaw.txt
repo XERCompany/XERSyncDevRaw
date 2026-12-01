@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mumps"
+"deps" -> { "mingw-w64-clang-x86_64-fc-libs"; "mingw-w64-clang-x86_64-openblas"; "mingw-w64-clang-x86_64-metis"; "mingw-w64-clang-x86_64-msmpi"; "mingw-w64-clang-x86_64-parmetis"; "mingw-w64-clang-x86_64-scalapack"; "mingw-w64-clang-x86_64-scotch" }
+"mode" -> "pacman"
+"version" -> "5.9.2-1"
+"url" -> "https://mumps-solver.org"
+)

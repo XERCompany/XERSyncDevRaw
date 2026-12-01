@@ -1,0 +1,7 @@
+(
+"target" -> "libmtj-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.14+dfsg-7"
+"url" -> "https://github.com/fommil/matrix-toolkits-java/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-cap"
+"deps" -> { "libc6"; "libcap2"; "libpam0g"; "libpam-runtime" }
+"mode" -> "apt"
+"version" -> "1:2.44-1ubuntu0.22.04.3"
+"url" -> "https://sites.google.com/site/fullycapable/"
+)

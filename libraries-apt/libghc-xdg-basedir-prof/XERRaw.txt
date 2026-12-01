@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-xdg-basedir-prof"
+"deps" -> { "libghc-xdg-basedir-dev" }
+"mode" -> "apt"
+"version" -> "0.2.2-11build2"
+"url" -> "https://github.com/willdonnelly/xdg-basedir"
+)

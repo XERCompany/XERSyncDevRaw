@@ -1,0 +1,7 @@
+(
+"target" -> "libsgml-parser-opensp-perl"
+"deps" -> { "libc6"; "libgcc-s1"; "libosp5"; "libstdc++6"; "libclass-accessor-perl" }
+"mode" -> "apt"
+"version" -> "0.994-3build9"
+"url" -> "https://metacpan.org/release/SGML-Parser-OpenSP"
+)

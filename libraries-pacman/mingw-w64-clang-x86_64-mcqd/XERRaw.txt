@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mcqd"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.0.0-1"
+"url" -> "http://insilab.org/maxclique/"
+)

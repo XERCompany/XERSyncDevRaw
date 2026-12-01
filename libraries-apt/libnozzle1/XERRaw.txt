@@ -1,0 +1,7 @@
+(
+"target" -> "libnozzle1"
+"deps" -> { "libc6"; "libnl-3-200"; "libnl-route-3-200" }
+"mode" -> "apt"
+"version" -> "1.23-2build1"
+"url" -> "https://kronosnet.org/"
+)

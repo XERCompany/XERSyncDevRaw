@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hstringtemplate-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.8.7-5build2"
+"url" -> "https://hackage.haskell.org/package/HStringTemplate"
+)

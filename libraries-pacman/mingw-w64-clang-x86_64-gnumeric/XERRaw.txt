@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gnumeric"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-atk"; "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-goffice"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-libgsf"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-pango" }
+"mode" -> "pacman"
+"version" -> "1.12.62-1"
+"url" -> "http://www.gnumeric.org"
+)

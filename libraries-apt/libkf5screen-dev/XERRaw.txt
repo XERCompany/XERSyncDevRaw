@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5screen-dev"
+"deps" -> { "libkf5screen7" }
+"mode" -> "apt"
+"version" -> "4:5.24.4-0ubuntu1"
+"url" -> "https://invent.kde.org/plasma/libkscreen"
+)

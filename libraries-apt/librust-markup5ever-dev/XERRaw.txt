@@ -1,0 +1,6 @@
+(
+"target" -> "librust-markup5ever-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.10.0-1"
+)

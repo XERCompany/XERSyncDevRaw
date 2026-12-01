@@ -1,0 +1,7 @@
+(
+"target" -> "libdropwizard-metrics-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.2.6-1"
+"url" -> "https://dropwizard.github.io/metrics/"
+)

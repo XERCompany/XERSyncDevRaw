@@ -1,0 +1,7 @@
+(
+"target" -> "libperl-critic-policy-variables-prohibitlooponhash-perl"
+"deps" -> { "libperl-critic-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.008-1"
+"url" -> "https://metacpan.org/release/Perl-Critic-Policy-Variables-ProhibitLoopOnHash"
+)

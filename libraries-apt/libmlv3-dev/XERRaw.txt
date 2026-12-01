@@ -1,0 +1,7 @@
+(
+"target" -> "libmlv3-dev"
+"deps" -> { "libmlv3"; "libsdl1.2-dev"; "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "3.1.0-7"
+"url" -> "http://www-igm.univ-mlv.fr/~boussica/mlv/index.html"
+)

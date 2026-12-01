@@ -1,0 +1,7 @@
+(
+"target" -> "libzfs4linux"
+"deps" -> { "libblkid1"; "libc6"; "libnvpair3linux"; "libssl3"; "libudev1"; "libuuid1"; "libuutil3linux" }
+"mode" -> "apt"
+"version" -> "2.1.5-1ubuntu6~22.04.7"
+"url" -> "https://zfsonlinux.org/"
+)

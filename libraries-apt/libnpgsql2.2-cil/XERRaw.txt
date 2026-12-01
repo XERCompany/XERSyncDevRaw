@@ -1,0 +1,7 @@
+(
+"target" -> "libnpgsql2.2-cil"
+"deps" -> { "libmono-corlib4.5-cil"; "libmono-security4.0-cil"; "libmono-system-core4.0-cil"; "libmono-system-data4.0-cil"; "libmono-system-ldap4.0-cil"; "libmono-system-transactions4.0-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "2.2.7+dfsg3-1"
+"url" -> "http://www.npgsql.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfaifa-dev"
+"deps" -> { "libfaifa0" }
+"mode" -> "apt"
+"version" -> "0.2~svn82-2build1"
+"url" -> "https://dev.open-plc.org/"
+)

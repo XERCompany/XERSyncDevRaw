@@ -1,0 +1,7 @@
+(
+"target" -> "libdevice-usb-pcsensor-hidtemper-perl"
+"deps" -> { "libdevice-usb-perl" }
+"mode" -> "apt"
+"version" -> "2:0.04-1"
+"url" -> "http://search.cpan.org/dist/Device-USB-PCSensor-HidTEMPer/lib/Device/USB/PCSensor/HidTEMPer/TEMPer.pm"
+)

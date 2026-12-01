@@ -1,0 +1,7 @@
+(
+"target" -> "libslang2-pic"
+"deps" -> { "libslang2-dev" }
+"mode" -> "apt"
+"version" -> "2.3.2-5build4"
+"url" -> "http://www.jedsoft.org/slang/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-rustyline+dirs-dev"
+"deps" -> { "librust-rustyline-dev" }
+"mode" -> "apt"
+"version" -> "6.3.0-3"
+)

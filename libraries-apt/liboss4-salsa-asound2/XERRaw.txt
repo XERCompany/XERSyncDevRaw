@@ -1,0 +1,6 @@
+(
+"target" -> "liboss4-salsa-asound2"
+"deps" -> { "liboss4-salsa2" }
+"mode" -> "apt"
+"version" -> "4.2-build2010-5ubuntu9"
+)

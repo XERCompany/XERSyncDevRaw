@@ -1,0 +1,7 @@
+(
+"target" -> "libcvc4-dev"
+"deps" -> { "libcvc4-7"; "libcvc4parser7"; "libgmp-dev" }
+"mode" -> "apt"
+"version" -> "1.8-2"
+"url" -> "https://cvc4.github.io/"
+)

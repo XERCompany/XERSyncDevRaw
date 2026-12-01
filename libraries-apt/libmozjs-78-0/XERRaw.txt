@@ -1,0 +1,7 @@
+(
+"target" -> "libmozjs-78-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "78.15.0-4ubuntu1"
+"url" -> "https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey"
+)

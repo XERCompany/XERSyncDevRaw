@@ -1,0 +1,7 @@
+(
+"target" -> "libhdfeos0"
+"deps" -> { "libc6"; "libhdf4-0-alt" }
+"mode" -> "apt"
+"version" -> "2.20v1.00-1build1"
+"url" -> "http://www.hdfeos.org"
+)

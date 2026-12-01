@@ -1,0 +1,7 @@
+(
+"target" -> "libopenvdb-tools"
+"deps" -> { "libc6"; "libgcc-s1"; "libglfw3"; "libglu1-mesa"; "libilmbase25"; "liblog4cplus-2.0.5"; "libopenexr25"; "libopengl0"; "libopenvdb8.1"; "libstdc++6"; "libtbb2" }
+"mode" -> "apt"
+"version" -> "8.1.0-3build1"
+"url" -> "http://openvdb.org"
+)

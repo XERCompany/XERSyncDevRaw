@@ -1,0 +1,7 @@
+(
+"target" -> "libfarstream-0.2-dev"
+"deps" -> { "libfarstream-0.2-5"; "libgstreamer1.0-dev" }
+"mode" -> "apt"
+"version" -> "0.2.9-1"
+"url" -> "https://www.freedesktop.org/wiki/Software/Farstream/"
+)

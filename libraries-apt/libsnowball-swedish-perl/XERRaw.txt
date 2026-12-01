@@ -1,0 +1,7 @@
+(
+"target" -> "libsnowball-swedish-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2-4"
+"url" -> "https://metacpan.org/release/Snowball-Swedish/"
+)

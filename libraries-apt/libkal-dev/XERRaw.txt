@@ -1,0 +1,7 @@
+(
+"target" -> "libkal-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.0-2ubuntu1"
+"url" -> "http://www.etf.cuni.cz/~tomasek/pub/my/"
+)

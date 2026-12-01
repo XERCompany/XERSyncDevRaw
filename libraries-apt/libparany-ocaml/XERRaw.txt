@@ -1,0 +1,7 @@
+(
+"target" -> "libparany-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "12.1.2-1build1"
+"url" -> "https://github.com/UnixJunkie/parany"
+)

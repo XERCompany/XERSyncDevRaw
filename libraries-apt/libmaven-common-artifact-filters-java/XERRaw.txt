@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-common-artifact-filters-java"
+"deps" -> { "libcommons-io-java"; "libmaven-shared-utils-java"; "libmaven3-core-java" }
+"mode" -> "apt"
+"version" -> "3.1.1-1"
+"url" -> "https://maven.apache.org/shared/maven-common-artifact-filters/"
+)

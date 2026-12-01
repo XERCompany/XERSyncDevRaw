@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5kexiv2-dev"
+"deps" -> { "libkf5kexiv2-15.0.0" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://invent.kde.org/graphics/libkexiv2"
+)

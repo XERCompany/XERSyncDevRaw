@@ -1,0 +1,7 @@
+(
+"target" -> "libaudio-wma-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.3-3"
+"url" -> "https://metacpan.org/release/Audio-WMA"
+)

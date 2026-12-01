@@ -1,0 +1,7 @@
+(
+"target" -> "liblcmaps-without-gsi-dev"
+"deps" -> { "liblcmaps-without-gsi0" }
+"mode" -> "apt"
+"version" -> "1.6.6-2.1build1"
+"url" -> "http://wiki.nikhef.nl/grid/Site_Access_Control"
+)

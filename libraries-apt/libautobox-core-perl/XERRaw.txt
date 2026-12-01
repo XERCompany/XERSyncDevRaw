@@ -1,0 +1,7 @@
+(
+"target" -> "libautobox-core-perl"
+"deps" -> { "libautobox-perl"; "libwant-perl" }
+"mode" -> "apt"
+"version" -> "1.33-1"
+"url" -> "https://metacpan.org/release/autobox-Core"
+)

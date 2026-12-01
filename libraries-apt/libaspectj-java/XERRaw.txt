@@ -1,0 +1,7 @@
+(
+"target" -> "libaspectj-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.9.2-2"
+"url" -> "http://www.eclipse.org/aspectj"
+)

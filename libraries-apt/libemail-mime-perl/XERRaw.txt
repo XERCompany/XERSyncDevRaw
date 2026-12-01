@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-mime-perl"
+"deps" -> { "libemail-address-xs-perl"; "libemail-messageid-perl"; "libemail-mime-contenttype-perl"; "libemail-mime-encodings-perl"; "libemail-simple-perl"; "libmime-types-perl"; "libmodule-runtime-perl" }
+"mode" -> "apt"
+"version" -> "1.952-1"
+"url" -> "https://metacpan.org/release/Email-MIME"
+)

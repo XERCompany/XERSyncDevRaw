@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-pwquality"
+"deps" -> { "libc6"; "libpam0g"; "libpwquality1"; "libpam-runtime" }
+"mode" -> "apt"
+"version" -> "1.4.4-1build2"
+"url" -> "https://github.com/libpwquality/libpwquality"
+)

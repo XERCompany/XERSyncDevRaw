@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-hyphen-en"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.8.8-3"
+"url" -> "https://hunspell.sourceforge.io/"
+)

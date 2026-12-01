@@ -1,0 +1,7 @@
+(
+"target" -> "libparse-bbcode-perl"
+"deps" -> { "libclass-accessor-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.15-1.1"
+"url" -> "https://metacpan.org/release/Parse-BBCode"
+)

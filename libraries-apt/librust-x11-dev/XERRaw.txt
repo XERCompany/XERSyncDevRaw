@@ -1,0 +1,6 @@
+(
+"target" -> "librust-x11-dev"
+"deps" -> { "libx11-dev" }
+"mode" -> "apt"
+"version" -> "2.18.2-2"
+)

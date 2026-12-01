@@ -1,0 +1,7 @@
+(
+"target" -> "libencode-base58-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.01-1.1"
+"url" -> "https://metacpan.org/release/Encode-Base58"
+)

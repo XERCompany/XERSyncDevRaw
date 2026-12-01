@@ -1,0 +1,7 @@
+(
+"target" -> "libqwtmathml-qt5-6"
+"deps" -> { "libqwt-qt5-6"; "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libqt5xml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.1.4-2"
+"url" -> "http://qwt.sourceforge.net"
+)

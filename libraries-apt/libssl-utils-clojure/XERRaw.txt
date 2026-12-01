@@ -1,0 +1,7 @@
+(
+"target" -> "libssl-utils-clojure"
+"deps" -> { "libbcpkix-java"; "libclj-time-clojure"; "libclojure-java"; "libcommons-codec-java"; "libprismatic-schema-clojure"; "libpuppetlabs-i18n-clojure"; "libraynes-fs-clojure"; "libtools-logging-clojure" }
+"mode" -> "apt"
+"version" -> "3.3.0-1"
+"url" -> "https://github.com/puppetlabs/jvm-ssl-utils"
+)

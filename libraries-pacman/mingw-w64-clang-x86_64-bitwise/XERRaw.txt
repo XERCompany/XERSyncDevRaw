@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-bitwise"
+"deps" -> { "mingw-w64-clang-x86_64-ncurses"; "mingw-w64-clang-x86_64-readline" }
+"mode" -> "pacman"
+"version" -> "0.70-1"
+"url" -> "https://github.com/mellowcandle/bitwise"
+)

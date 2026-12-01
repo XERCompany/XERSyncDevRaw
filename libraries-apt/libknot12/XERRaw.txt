@@ -1,0 +1,7 @@
+(
+"target" -> "libknot12"
+"deps" -> { "libbpf0"; "libc6"; "libdnssec8"; "liblmdb0" }
+"mode" -> "apt"
+"version" -> "3.1.6-1ubuntu1"
+"url" -> "https://www.knot-dns.cz/"
+)

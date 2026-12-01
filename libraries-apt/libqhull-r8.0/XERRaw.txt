@@ -1,0 +1,7 @@
+(
+"target" -> "libqhull-r8.0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2020.2-4"
+"url" -> "https://www.qhull.org"
+)

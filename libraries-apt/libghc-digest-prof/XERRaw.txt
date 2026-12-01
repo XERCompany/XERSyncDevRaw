@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-digest-prof"
+"deps" -> { "libghc-digest-dev" }
+"mode" -> "apt"
+"version" -> "0.0.1.2-10build2"
+"url" -> "http://hackage.haskell.org/package/digest"
+)

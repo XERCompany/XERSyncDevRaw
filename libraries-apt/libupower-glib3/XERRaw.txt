@@ -1,0 +1,7 @@
+(
+"target" -> "libupower-glib3"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "0.99.17-1"
+"url" -> "https://upower.freedesktop.org/"
+)

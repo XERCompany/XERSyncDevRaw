@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-searchio-hmmer-perl"
+"deps" -> { "libbio-perl-perl"; "libio-string-perl" }
+"mode" -> "apt"
+"version" -> "1.7.3-2"
+"url" -> "https://metacpan.org/release/Bio-SearchIO-hmmer"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-bitmask-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.91-2.1"
+"url" -> "http://search.cpan.org/dist/Data-BitMask/"
+)

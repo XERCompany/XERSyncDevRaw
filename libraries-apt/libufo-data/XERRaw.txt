@@ -1,0 +1,7 @@
+(
+"target" -> "libufo-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.16.0.52.gbd831ab-1build2"
+"url" -> "http://ufo.kit.edu/"
+)

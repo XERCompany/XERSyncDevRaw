@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-insideout-perl"
+"deps" -> { "libmoose-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "0.106-3.1"
+"url" -> "https://metacpan.org/release/MooseX-InsideOut"
+)

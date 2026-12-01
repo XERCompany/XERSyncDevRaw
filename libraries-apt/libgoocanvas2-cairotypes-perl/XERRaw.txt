@@ -1,0 +1,7 @@
+(
+"target" -> "libgoocanvas2-cairotypes-perl"
+"deps" -> { "libgoocanvas2-perl"; "libgtk3-perl"; "libc6"; "libcairo-gobject2"; "libgoocanvas-2.0-9" }
+"mode" -> "apt"
+"version" -> "0.001-1build1"
+"url" -> "https://metacpan.org/release/GooCanvas2-CairoTypes"
+)

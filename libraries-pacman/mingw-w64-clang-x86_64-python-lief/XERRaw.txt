@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-lief"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-mbedtls"; "mingw-w64-clang-x86_64-nlohmann-json"; "mingw-w64-clang-x86_64-spdlog"; "mingw-w64-clang-x86_64-tl-expected" }
+"mode" -> "pacman"
+"version" -> "0.17.6-4"
+"url" -> "https://github.com/lief-project/LIEF/"
+)

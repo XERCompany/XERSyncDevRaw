@@ -1,0 +1,7 @@
+(
+"target" -> "libconversant-disruptor-java"
+"deps" -> { "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "1.2.15-1"
+"url" -> "https://github.com/conversant/disruptor"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liboclgrind-21.10"
+"deps" -> { "libc6"; "libgcc-s1"; "libllvm13"; "libreadline8"; "libstdc++6"; "libclang-common-13-dev" }
+"mode" -> "apt"
+"version" -> "21.10-1"
+"url" -> "https://github.com/jrprice/Oclgrind"
+)

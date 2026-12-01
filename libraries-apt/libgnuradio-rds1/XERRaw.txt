@@ -1,0 +1,7 @@
+(
+"target" -> "libgnuradio-rds1"
+"deps" -> { "libboost-locale1.74.0"; "libc6"; "libgcc-s1"; "libgnuradio-pmt3.10.1"; "libgnuradio-runtime3.10.1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.10-1build1"
+"url" -> "https://github.com/bastibl/gr-rds"
+)

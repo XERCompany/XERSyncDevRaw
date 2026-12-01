@@ -1,0 +1,6 @@
+(
+"target" -> "libjaula-dev"
+"deps" -> { "libjaula1" }
+"mode" -> "apt"
+"version" -> "1.4.0-6"
+)

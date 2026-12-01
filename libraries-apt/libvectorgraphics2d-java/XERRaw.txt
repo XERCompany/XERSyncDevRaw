@@ -1,0 +1,7 @@
+(
+"target" -> "libvectorgraphics2d-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.13-2"
+"url" -> "https://github.com/eseifert/vectorgraphics2d"
+)

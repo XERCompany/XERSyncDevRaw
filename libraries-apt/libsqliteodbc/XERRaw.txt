@@ -1,0 +1,7 @@
+(
+"target" -> "libsqliteodbc"
+"deps" -> { "libc6"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "0.9998-3"
+"url" -> "http://www.ch-werner.de/sqliteodbc/"
+)

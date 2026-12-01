@@ -1,0 +1,6 @@
+(
+"target" -> "librlog-dev"
+"deps" -> { "librlog5v5" }
+"mode" -> "apt"
+"version" -> "1.4-4.1"
+)

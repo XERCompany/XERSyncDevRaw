@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-app-command-authordebs-perl"
+"deps" -> { "libdist-zilla-perl" }
+"mode" -> "apt"
+"version" -> "0.003-1.1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-App-Command-Authordebs"
+)

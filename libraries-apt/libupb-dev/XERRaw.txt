@@ -1,0 +1,7 @@
+(
+"target" -> "libupb-dev"
+"deps" -> { "libupb0" }
+"mode" -> "apt"
+"version" -> "0.0.0~git200730-1"
+"url" -> "https://github.com/protocolbuffers/upb/wiki"
+)

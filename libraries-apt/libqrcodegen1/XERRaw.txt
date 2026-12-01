@@ -1,0 +1,7 @@
+(
+"target" -> "libqrcodegen1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.7.0-2"
+"url" -> "https://github.com/nayuki/QR-Code-generator"
+)

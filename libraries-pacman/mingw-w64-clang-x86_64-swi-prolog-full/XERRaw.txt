@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-swi-prolog-full"
+"deps" -> { "mingw-w64-clang-x86_64-swi-prolog-archive"; "mingw-w64-clang-x86_64-swi-prolog-bdb"; "mingw-w64-clang-x86_64-swi-prolog-core"; "mingw-w64-clang-x86_64-swi-prolog-doc"; "mingw-w64-clang-x86_64-swi-prolog-edit"; "mingw-w64-clang-x86_64-swi-prolog-examples"; "mingw-w64-clang-x86_64-swi-prolog-json"; "mingw-w64-clang-x86_64-swi-prolog-odbc"; "mingw-w64-clang-x86_64-swi-prolog-packages"; "mingw-w64-clang-x86_64-swi-prolog-pcre2"; "mingw-w64-clang-x86_64-swi-prolog-python"; "mingw-w64-clang-x86_64-swi-prolog-ssl"; "mingw-w64-clang-x86_64-swi-prolog-tests"; "mingw-w64-clang-x86_64-swi-prolog-x"; "mingw-w64-clang-x86_64-swi-prolog-yaml" }
+"mode" -> "pacman"
+"version" -> "11.0.0-2"
+"url" -> "https://www.swi-prolog.org/"
+)

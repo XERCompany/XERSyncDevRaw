@@ -1,0 +1,7 @@
+(
+"target" -> "libgoocanvasmm-2.0-dev"
+"deps" -> { "libgoocanvasmm-2.0-6"; "libgoocanvas-2.0-dev"; "libgtkmm-3.0-dev"; "libglibmm-2.4-dev" }
+"mode" -> "apt"
+"version" -> "1.90.11-3build1"
+"url" -> "https://wiki.gnome.org/Projects/GooCanvas"
+)

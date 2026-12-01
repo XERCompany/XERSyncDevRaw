@@ -1,0 +1,7 @@
+(
+"target" -> "libvcflib1"
+"deps" -> { "libc6"; "libdisorder0"; "libfastahack0"; "libgcc-s1"; "libsmithwaterman0"; "libstdc++6"; "libtabixpp0" }
+"mode" -> "apt"
+"version" -> "1.0.3+dfsg-1"
+"url" -> "https://github.com/vcflib/vcflib"
+)

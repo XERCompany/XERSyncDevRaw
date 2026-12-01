@@ -1,0 +1,7 @@
+(
+"target" -> "libcheshire-clojure"
+"deps" -> { "libclojure-java"; "libjackson2-core-java"; "libjackson2-dataformat-cbor"; "libjackson2-dataformat-smile"; "libtigris-clojure" }
+"mode" -> "apt"
+"version" -> "5.7.1-1.1"
+"url" -> "https://github.com/dakrone/cheshire"
+)

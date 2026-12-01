@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-monadprompt-prof"
+"deps" -> { "libghc-monadprompt-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0.5-10build2"
+"url" -> "https://hackage.haskell.org/package/MonadPrompt"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libogdi-dev"
+"deps" -> { "libogdi4.1" }
+"mode" -> "apt"
+"version" -> "4.1.0+ds-5"
+"url" -> "http://ogdi.sourceforge.net/"
+)

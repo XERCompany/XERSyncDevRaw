@@ -1,0 +1,7 @@
+(
+"target" -> "libsfark-dev"
+"deps" -> { "libsfark0" }
+"mode" -> "apt"
+"version" -> "2.24-4"
+"url" -> "https://github.com/raboof/sfArkLib"
+)

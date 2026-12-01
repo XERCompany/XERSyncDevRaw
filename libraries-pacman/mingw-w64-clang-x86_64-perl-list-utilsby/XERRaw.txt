@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-list-utilsby"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "0.12-3"
+"url" -> "https://metacpan.org/dist/List-UtilsBy"
+)

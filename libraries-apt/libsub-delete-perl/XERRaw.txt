@@ -1,0 +1,7 @@
+(
+"target" -> "libsub-delete-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.00002-2.1"
+"url" -> "https://metacpan.org/release/Sub-Delete"
+)

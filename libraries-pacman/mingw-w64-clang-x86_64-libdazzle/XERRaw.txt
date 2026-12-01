@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libdazzle"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gtk3" }
+"mode" -> "pacman"
+"version" -> "3.44.0-3"
+"url" -> "https://gitlab.gnome.org/GNOME/libdazzle"
+)

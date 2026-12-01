@@ -1,0 +1,7 @@
+(
+"target" -> "libminc-dev"
+"deps" -> { "libminc2-5.2.0"; "libnetcdf-dev"; "libhdf5-dev" }
+"mode" -> "apt"
+"version" -> "2.4.03-5"
+"url" -> "https://github.com/BIC-MNI/libminc"
+)

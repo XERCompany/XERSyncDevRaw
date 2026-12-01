@@ -1,0 +1,7 @@
+(
+"target" -> "libudisks2-qt5-dev"
+"deps" -> { "libudisks2-qt5-0" }
+"mode" -> "apt"
+"version" -> "5.0.6-1"
+"url" -> "https://github.com/linuxdeepin/udisks2-qt5"
+)

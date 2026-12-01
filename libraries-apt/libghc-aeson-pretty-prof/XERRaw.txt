@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-aeson-pretty-prof"
+"deps" -> { "libghc-aeson-pretty-dev" }
+"mode" -> "apt"
+"version" -> "0.8.8-1build4.1"
+"url" -> "http://github.com/informatikr/aeson-pretty"
+)

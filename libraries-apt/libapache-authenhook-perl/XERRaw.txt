@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-authenhook-perl"
+"deps" -> { "libc6"; "libapache2-mod-perl2" }
+"mode" -> "apt"
+"version" -> "2.00-04+pristine-7build2"
+"url" -> "https://metacpan.org/release/Apache-AuthenHook"
+)

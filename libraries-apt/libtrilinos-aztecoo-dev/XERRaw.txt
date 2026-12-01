@@ -1,0 +1,7 @@
+(
+"target" -> "libtrilinos-aztecoo-dev"
+"deps" -> { "liblapack-dev"; "libtrilinos-aztecoo-13.2" }
+"mode" -> "apt"
+"version" -> "13.2.0-1ubuntu1"
+"url" -> "https://trilinos.github.io/"
+)

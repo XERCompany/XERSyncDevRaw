@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-dsa-perl"
+"deps" -> { "libconvert-asn1-perl"; "libconvert-pem-perl"; "libdata-buffer-perl"; "libfile-which-perl" }
+"mode" -> "apt"
+"version" -> "1.17-4"
+"url" -> "https://metacpan.org/release/Crypt-DSA"
+)

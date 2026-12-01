@@ -1,0 +1,6 @@
+(
+"target" -> "librust-petgraph+serde-1-dev"
+"deps" -> { "librust-petgraph-dev"; "librust-petgraph+serde-dev"; "librust-petgraph+serde-derive-dev" }
+"mode" -> "apt"
+"version" -> "0.5.1-2"
+)

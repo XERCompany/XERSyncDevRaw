@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-server-perl"
+"deps" -> { "libcgi-application-perl"; "libcgi-pm-perl"; "libhttp-message-perl"; "libhttp-server-simple-perl"; "libhttp-server-simple-static-perl"; "libio-capture-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.063-4"
+"url" -> "https://metacpan.org/release/CGI-Application-Server"
+)

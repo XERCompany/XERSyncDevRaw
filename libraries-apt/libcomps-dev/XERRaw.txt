@@ -1,0 +1,7 @@
+(
+"target" -> "libcomps-dev"
+"deps" -> { "libcomps0"; "libglib2.0-dev"; "libssl-dev"; "libcurl4-gnutls-dev"; "libattr1-dev"; "libgpgme-dev" }
+"mode" -> "apt"
+"version" -> "0.1.15-5build1"
+"url" -> "https://github.com/rpm-software-management/libcomps"
+)

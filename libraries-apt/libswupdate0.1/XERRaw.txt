@@ -1,0 +1,7 @@
+(
+"target" -> "libswupdate0.1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2021.11-1"
+"url" -> "https://sbabic.github.io/swupdate"
+)

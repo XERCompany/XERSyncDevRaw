@@ -1,0 +1,6 @@
+(
+"target" -> "libcogl-path-dev"
+"deps" -> { "libcogl-dev" }
+"mode" -> "apt"
+"version" -> "1.22.8-3build1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtag1v5-vanilla"
+"deps" -> { "libc6"; "libgcc-s1"; "libicu70"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.11.1+dfsg.1-3ubuntu3"
+"url" -> "http://taglib.github.io/"
+)

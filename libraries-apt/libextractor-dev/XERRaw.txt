@@ -1,0 +1,7 @@
+(
+"target" -> "libextractor-dev"
+"deps" -> { "libextractor3" }
+"mode" -> "apt"
+"version" -> "1:1.11-5"
+"url" -> "https://www.gnu.org/software/libextractor/"
+)

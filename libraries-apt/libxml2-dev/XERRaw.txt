@@ -1,0 +1,7 @@
+(
+"target" -> "libxml2-dev"
+"deps" -> { "libicu-dev"; "libxml2" }
+"mode" -> "apt"
+"version" -> "2.9.13+dfsg-1ubuntu0.14"
+"url" -> "http://xmlsoft.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfuse-perl"
+"deps" -> { "libc6"; "libfuse2" }
+"mode" -> "apt"
+"version" -> "0.16.1+20180422git6becd92d7fce3fc411d7c-5build1"
+"url" -> "https://metacpan.org/release/Fuse"
+)

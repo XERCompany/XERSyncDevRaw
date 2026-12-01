@@ -1,0 +1,7 @@
+(
+"target" -> "libfvde-dev"
+"deps" -> { "libfvde1" }
+"mode" -> "apt"
+"version" -> "20190104-1.1build2"
+"url" -> "https://github.com/libyal/libfvde"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpdf-fdf-simple-perl"
+"deps" -> { "libclass-accessor-perl"; "libfile-sharedir-perl"; "libparse-recdescent-perl" }
+"mode" -> "apt"
+"version" -> "0.21-3"
+"url" -> "https://metacpan.org/release/PDF-FDF-Simple"
+)

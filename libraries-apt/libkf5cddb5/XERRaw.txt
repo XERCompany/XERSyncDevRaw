@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5cddb5"
+"deps" -> { "libc6"; "libgcc-s1"; "libkf5configcore5"; "libkf5configgui5"; "libkf5coreaddons5"; "libkf5i18n5"; "libkf5kiocore5"; "libmusicbrainz5cc2v5"; "libqt5core5a"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://invent.kde.org/multimedia/libkcddb"
+)

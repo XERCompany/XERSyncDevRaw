@@ -1,0 +1,7 @@
+(
+"target" -> "libhtscodecs2"
+"deps" -> { "libbz2-1.0"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.1.1-3"
+"url" -> "https://github.com/jkbonfield/htscodecs/"
+)

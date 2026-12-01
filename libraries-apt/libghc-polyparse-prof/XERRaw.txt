@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-polyparse-prof"
+"deps" -> { "libghc-polyparse-dev" }
+"mode" -> "apt"
+"version" -> "1.13-1build2"
+"url" -> "http://code.haskell.org/~malcolm/polyparse/"
+)

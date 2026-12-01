@@ -1,0 +1,7 @@
+(
+"target" -> "libmialm-dev"
+"deps" -> { "libmialm3" }
+"mode" -> "apt"
+"version" -> "1.0.9-3"
+"url" -> "http://mia.sourceforge.net"
+)

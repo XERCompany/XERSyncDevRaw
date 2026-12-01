@@ -1,0 +1,7 @@
+(
+"target" -> "libgmbal-pfl-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.0.1-b003-2"
+"url" -> "https://javaee.github.io/gmbal-pfl/"
+)

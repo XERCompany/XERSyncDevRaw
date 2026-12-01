@@ -1,0 +1,7 @@
+(
+"target" -> "libvisualization-msgs-dev"
+"deps" -> { "libgeometry-msgs-dev" }
+"mode" -> "apt"
+"version" -> "1.13.1-1"
+"url" -> "https://wiki.ros.org/common_msgs"
+)

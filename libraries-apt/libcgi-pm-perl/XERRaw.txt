@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-pm-perl"
+"deps" -> { "libhtml-parser-perl" }
+"mode" -> "apt"
+"version" -> "4.54-1"
+"url" -> "https://metacpan.org/release/CGI"
+)

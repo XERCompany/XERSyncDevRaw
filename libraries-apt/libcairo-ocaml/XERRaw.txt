@@ -1,0 +1,7 @@
+(
+"target" -> "libcairo-ocaml"
+"deps" -> { "libc6"; "libcairo2"; "libfontconfig1"; "libfreetype6"; "libglib2.0-0"; "libpango-1.0-0"; "libpangocairo-1.0-0" }
+"mode" -> "apt"
+"version" -> "1:1.2.0-8build5"
+"url" -> "http://cairographics.org/cairo-ocaml/"
+)

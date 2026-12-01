@@ -1,0 +1,7 @@
+(
+"target" -> "libharp-dev"
+"deps" -> { "libharp12"; "libjs-jquery"; "libjs-mathjax"; "libjs-underscore"; "libjs-sphinxdoc" }
+"mode" -> "apt"
+"version" -> "1.14-1"
+"url" -> "https://github.com/stcorp/harp"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-strict-perl"
+"deps" -> { "libdevel-cover-perl" }
+"mode" -> "apt"
+"version" -> "0.52-1"
+"url" -> "https://metacpan.org/release/Test-Strict"
+)

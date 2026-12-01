@@ -1,0 +1,7 @@
+(
+"target" -> "libayatana-common0"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "0.9.7-1"
+"url" -> "https://github.com/AyatanaIndicators/libayatana-common"
+)

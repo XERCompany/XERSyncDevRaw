@@ -1,0 +1,7 @@
+(
+"target" -> "libmarc-charset-perl"
+"deps" -> { "libxml-sax-perl"; "libclass-accessor-perl" }
+"mode" -> "apt"
+"version" -> "1.35-3build1"
+"url" -> "https://metacpan.org/release/MARC-Charset"
+)

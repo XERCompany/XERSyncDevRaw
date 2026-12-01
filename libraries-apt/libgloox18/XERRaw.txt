@@ -1,0 +1,7 @@
+(
+"target" -> "libgloox18"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnutls30"; "libidn12"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.24-2build1"
+"url" -> "https://camaya.net/gloox/"
+)

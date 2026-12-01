@@ -1,0 +1,7 @@
+(
+"target" -> "libpeasd-3-dev"
+"deps" -> { "libgtkd-3-dev"; "libpeas-dev"; "libpeasd-3-0" }
+"mode" -> "apt"
+"version" -> "3.10.0-1ubuntu1"
+"url" -> "https://gtkd.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdolphinvcs-dev"
+"deps" -> { "libdolphinvcs5"; "libkf5kio-dev" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://apps.kde.org/en/dolphin"
+)

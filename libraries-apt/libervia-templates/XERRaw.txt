@@ -1,0 +1,7 @@
+(
+"target" -> "libervia-templates"
+"deps" -> { "libervia-cli" }
+"mode" -> "apt"
+"version" -> "0.8.0+dfsg-2"
+"url" -> "https://www.salut-a-toi.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxine2-xvdr"
+"deps" -> { "libc6"; "libxine2"; "libxine2-ffmpeg" }
+"mode" -> "apt"
+"version" -> "2.2.0+git20211212-2.1"
+"url" -> "http://sourceforge.net/projects/xineliboutput"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-openocd"
+"deps" -> { "mingw-w64-clang-x86_64-hidapi"; "mingw-w64-clang-x86_64-libusb"; "mingw-w64-clang-x86_64-libftdi"; "mingw-w64-clang-x86_64-libjaylink"; "mingw-w64-clang-x86_64-capstone" }
+"mode" -> "pacman"
+"version" -> "0.12.0-4"
+"url" -> "https://openocd.org/"
+)

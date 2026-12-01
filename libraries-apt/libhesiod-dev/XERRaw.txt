@@ -1,0 +1,6 @@
+(
+"target" -> "libhesiod-dev"
+"deps" -> { "libhesiod0" }
+"mode" -> "apt"
+"version" -> "3.2.1-3.1build1"
+)

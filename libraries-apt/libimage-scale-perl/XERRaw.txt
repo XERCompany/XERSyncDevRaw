@@ -1,0 +1,7 @@
+(
+"target" -> "libimage-scale-perl"
+"deps" -> { "libc6"; "libgif7"; "libjpeg8"; "libpng16-16" }
+"mode" -> "apt"
+"version" -> "0.14+dfsg-2build1"
+"url" -> "https://metacpan.org/release/Image-Scale"
+)

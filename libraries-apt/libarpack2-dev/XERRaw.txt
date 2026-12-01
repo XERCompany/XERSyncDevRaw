@@ -1,0 +1,7 @@
+(
+"target" -> "libarpack2-dev"
+"deps" -> { "libarpack2"; "libblas-dev"; "liblapack-dev" }
+"mode" -> "apt"
+"version" -> "3.8.0-1"
+"url" -> "https://github.com/opencollab/arpack-ng"
+)

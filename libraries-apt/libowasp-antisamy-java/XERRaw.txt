@@ -1,0 +1,7 @@
+(
+"target" -> "libowasp-antisamy-java"
+"deps" -> { "libbatik-java"; "libcommons-httpclient-java"; "libnekohtml-java" }
+"mode" -> "apt"
+"version" -> "1.5.3+dfsg-1.1"
+"url" -> "https://code.google.com/p/owaspantisamy/"
+)

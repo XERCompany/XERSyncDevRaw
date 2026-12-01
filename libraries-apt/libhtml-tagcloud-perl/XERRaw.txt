@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-tagcloud-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.38-2.1"
+"url" -> "https://metacpan.org/release/HTML-TagCloud"
+)

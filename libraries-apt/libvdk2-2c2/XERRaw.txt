@@ -1,0 +1,7 @@
+(
+"target" -> "libvdk2-2c2"
+"deps" -> { "libc6"; "libgcc-s1"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk2.0-0"; "libpango-1.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.4.0-5.5build2"
+"url" -> "https://sf.net/projects/vdkbuilder/"
+)

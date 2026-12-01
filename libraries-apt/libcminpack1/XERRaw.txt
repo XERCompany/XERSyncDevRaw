@@ -1,0 +1,7 @@
+(
+"target" -> "libcminpack1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.3.6-4"
+"url" -> "http://devernay.free.fr/hacks/cminpack/index.html"
+)

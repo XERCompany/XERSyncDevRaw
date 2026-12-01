@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-gui-dev"
+"deps" -> { "libtinyxml2-dev"; "libprotoc-dev"; "libprotobuf-dev"; "libeigen3-dev"; "libignition-cmake-dev"; "libignition-math-dev"; "libignition-common-dev"; "libignition-plugin-dev"; "libignition-rendering-ogre1-dev"; "libignition-transport-dev"; "libignition-msgs-dev"; "libignition-gui6-6" }
+"mode" -> "apt"
+"version" -> "6.3.0+ds-0ubuntu1"
+"url" -> "https://ignitionrobotics.org/libs/gui"
+)

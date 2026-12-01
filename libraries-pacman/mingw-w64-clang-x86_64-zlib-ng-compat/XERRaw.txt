@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-zlib-ng-compat"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.3.3-5"
+"url" -> "https://github.com/zlib-ng/zlib-ng"
+)

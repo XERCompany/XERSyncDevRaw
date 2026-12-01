@@ -1,0 +1,7 @@
+(
+"target" -> "libwim-dev"
+"deps" -> { "libwim15" }
+"mode" -> "apt"
+"version" -> "1.13.5-1build1"
+"url" -> "http://wimlib.net/"
+)

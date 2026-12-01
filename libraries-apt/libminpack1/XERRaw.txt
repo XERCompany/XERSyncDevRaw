@@ -1,0 +1,7 @@
+(
+"target" -> "libminpack1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "19961126+dfsg1-5build1"
+"url" -> "https://www.netlib.org/minpack/"
+)

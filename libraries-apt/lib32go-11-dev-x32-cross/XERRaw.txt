@@ -1,0 +1,7 @@
+(
+"target" -> "lib32go-11-dev-x32-cross"
+"deps" -> { "lib32gcc-11-dev-x32-cross"; "lib32go19-x32-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-16ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtrilead-putty-extension-java"
+"deps" -> { "libjenkins-trilead-ssh2-java" }
+"mode" -> "apt"
+"version" -> "1.2-2"
+"url" -> "https://trilead-putty-extension.kohsuke.org/"
+)

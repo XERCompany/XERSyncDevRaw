@@ -1,0 +1,7 @@
+(
+"target" -> "libalsa-ocaml-dev"
+"deps" -> { "libasound2-dev"; "libalsa-ocaml" }
+"mode" -> "apt"
+"version" -> "0.3.0-1build2"
+"url" -> "https://github.com/savonet/ocaml-alsa"
+)

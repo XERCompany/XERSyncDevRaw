@@ -1,0 +1,7 @@
+(
+"target" -> "liboxford-calendar-perl"
+"deps" -> { "libdate-calc-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "2.12-1"
+"url" -> "https://metacpan.org/release/Oxford-Calendar"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-cubew"
+"deps" -> { "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "4.8.2-2"
+"url" -> "http://www.scalasca.org/software/cube-4.x/download.html"
+)

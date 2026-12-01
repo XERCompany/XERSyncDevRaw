@@ -1,0 +1,7 @@
+(
+"target" -> "libcamlpdf-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.4-1build1"
+"url" -> "https://github.com/johnwhitington/camlpdf"
+)

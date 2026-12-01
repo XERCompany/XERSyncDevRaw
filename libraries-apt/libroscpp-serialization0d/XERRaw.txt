@@ -1,0 +1,7 @@
+(
+"target" -> "libroscpp-serialization0d"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.7.2-8build1"
+"url" -> "https://wiki.ros.org/cpp_common"
+)

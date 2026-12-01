@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-lib2geom"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-double-conversion"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gsl" }
+"mode" -> "pacman"
+"version" -> "1.4-2"
+"url" -> "https://gitlab.com/inkscape/lib2geom"
+)

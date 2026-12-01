@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-usql"
+"deps" -> { "mingw-w64-clang-x86_64-antlr3" }
+"mode" -> "pacman"
+"version" -> "0.8.1-4"
+"url" -> "https://github.com/cybergarage/usql"
+)

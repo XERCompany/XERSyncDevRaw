@@ -1,0 +1,7 @@
+(
+"target" -> "libmlpack-dev"
+"deps" -> { "libmlpack3"; "libarmadillo-dev"; "liblapack-dev"; "libxml2-dev"; "libboost-dev"; "libboost-program-options-dev"; "libboost-serialization-dev"; "libboost-test-dev" }
+"mode" -> "apt"
+"version" -> "3.4.2-5ubuntu1"
+"url" -> "https://www.mlpack.org/"
+)

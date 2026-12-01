@@ -1,0 +1,7 @@
+(
+"target" -> "liblocale-subcountry-perl"
+"deps" -> { "libjson-perl" }
+"mode" -> "apt"
+"version" -> "2.07-1"
+"url" -> "https://metacpan.org/release/Locale-SubCountry"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbwa-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.17-6"
+"url" -> "http://bio-bwa.sourceforge.net/"
+)

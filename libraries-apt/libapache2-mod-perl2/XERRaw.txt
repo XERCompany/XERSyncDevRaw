@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-perl2"
+"deps" -> { "libapr1"; "libaprutil1"; "libc6"; "libperl5.34"; "libdevel-symdump-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "2.0.12-1build1"
+"url" -> "https://perl.apache.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libopenvdb-dev"
+"deps" -> { "libblosc-dev"; "libilmbase-dev"; "libopenvdb8.1"; "libtbb-dev" }
+"mode" -> "apt"
+"version" -> "8.1.0-3build1"
+"url" -> "http://openvdb.org"
+)

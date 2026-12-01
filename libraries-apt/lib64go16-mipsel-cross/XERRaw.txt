@@ -1,0 +1,7 @@
+(
+"target" -> "lib64go16-mipsel-cross"
+"deps" -> { "lib64gcc-s1-mipsel-cross"; "libc6-mips64-mipsel-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-1ubuntu1cross2"
+"url" -> "http://gcc.gnu.org/"
+)

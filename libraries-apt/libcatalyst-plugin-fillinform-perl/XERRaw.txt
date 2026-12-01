@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-fillinform-perl"
+"deps" -> { "libcatalyst-perl"; "libhtml-fillinform-perl" }
+"mode" -> "apt"
+"version" -> "0.12-1.1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-FillInForm/"
+)

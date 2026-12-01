@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-dirlist-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.05-2"
+"url" -> "https://metacpan.org/release/File-DirList"
+)

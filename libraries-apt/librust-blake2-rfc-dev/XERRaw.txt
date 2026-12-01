@@ -1,0 +1,6 @@
+(
+"target" -> "librust-blake2-rfc-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.18-4"
+)

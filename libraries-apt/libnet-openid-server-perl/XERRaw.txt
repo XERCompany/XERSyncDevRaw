@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-openid-server-perl"
+"deps" -> { "liburi-perl"; "libdigest-sha-perl"; "libnet-openid-common-perl" }
+"mode" -> "apt"
+"version" -> "1.09-3"
+"url" -> "https://metacpan.org/release/Net-OpenID-Server/"
+)

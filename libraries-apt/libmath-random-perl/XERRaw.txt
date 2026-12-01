@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-random-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.72-2build1"
+"url" -> "https://metacpan.org/release/Math-Random"
+)

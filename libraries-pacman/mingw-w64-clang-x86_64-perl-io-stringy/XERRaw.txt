@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-io-stringy"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "2.113-1"
+"url" -> "https://metacpan.org/dist/IO-Stringy"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgrantlee5-dev"
+"deps" -> { "libgrantlee-templates5"; "libgrantlee-textdocument5" }
+"mode" -> "apt"
+"version" -> "5.2.0-3"
+"url" -> "http://www.grantlee.org/"
+)

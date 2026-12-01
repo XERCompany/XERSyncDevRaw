@@ -1,0 +1,7 @@
+(
+"target" -> "libtest2-plugin-nowarnings-perl"
+"deps" -> { "libtest-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1"
+"url" -> "https://metacpan.org/release/Test2-Plugin-NoWarnings"
+)

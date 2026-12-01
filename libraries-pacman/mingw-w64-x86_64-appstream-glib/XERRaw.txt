@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-appstream-glib"
+"deps" -> { "mingw-w64-x86_64-curl"; "mingw-w64-x86_64-gdk-pixbuf2"; "mingw-w64-x86_64-gettext-runtime"; "mingw-w64-x86_64-glib2"; "mingw-w64-x86_64-json-glib"; "mingw-w64-x86_64-libarchive" }
+"mode" -> "pacman"
+"version" -> "0.8.4-1"
+"url" -> "https://people.freedesktop.org/~hughsient/appstream-glib/"
+)

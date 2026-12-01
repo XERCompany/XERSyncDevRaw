@@ -1,0 +1,7 @@
+(
+"target" -> "libaubio5"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libfftw3-single3"; "libsamplerate0"; "libsndfile1"; "libswresample3" }
+"mode" -> "apt"
+"version" -> "0.4.9-4.1build2"
+"url" -> "https://aubio.org"
+)

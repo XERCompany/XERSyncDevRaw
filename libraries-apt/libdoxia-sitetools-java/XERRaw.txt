@@ -1,0 +1,7 @@
+(
+"target" -> "libdoxia-sitetools-java"
+"deps" -> { "libcommons-collections3-java"; "libcommons-io-java"; "libcommons-lang3-java"; "libdoxia-core-java"; "libdoxia-java"; "libmaven-parent-java"; "libmaven-reporting-api-java"; "libmaven3-core-java"; "libplexus-component-annotations-java"; "libplexus-container-default-java"; "libplexus-i18n-java"; "libplexus-interpolation-java"; "libplexus-utils2-java"; "libplexus-velocity-java"; "libvelocity-tools-java"; "libxalan2-java" }
+"mode" -> "apt"
+"version" -> "1.7.5-2"
+"url" -> "http://maven.apache.org/doxia/doxia-sitetools/"
+)

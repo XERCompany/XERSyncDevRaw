@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++-10-dev-armhf-cross"
+"deps" -> { "libgcc-10-dev-armhf-cross"; "libstdc++6-armhf-cross"; "libc6-dev-armhf-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-8ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

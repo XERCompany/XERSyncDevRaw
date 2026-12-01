@@ -1,0 +1,7 @@
+(
+"target" -> "librm-dev"
+"deps" -> { "librm0"; "libsoup2.4-dev"; "libglib2.0-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "2.2.2+really2.1.4-0.1build1"
+"url" -> "https://gitlab.com/tabos/librm"
+)

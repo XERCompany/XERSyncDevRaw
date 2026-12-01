@@ -1,0 +1,7 @@
+(
+"target" -> "librust-rand-core+std-dev"
+"deps" -> { "librust-rand-core-dev"; "librust-rand-core+getrandom-dev" }
+"mode" -> "apt"
+"version" -> "0.6.3-2"
+"url" -> "https://rust-random.github.io/book"
+)

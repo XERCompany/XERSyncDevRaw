@@ -1,0 +1,6 @@
+(
+"target" -> "libgnome-desktop-3-dev"
+"deps" -> { "libgnome-desktop-3-19"; "libgtk-3-dev"; "libseccomp-dev"; "libsystemd-dev"; "libudev-dev"; "libxkbregistry-dev" }
+"mode" -> "apt"
+"version" -> "42.9-0ubuntu1"
+)

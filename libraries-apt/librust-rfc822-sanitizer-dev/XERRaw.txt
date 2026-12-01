@@ -1,0 +1,7 @@
+(
+"target" -> "librust-rfc822-sanitizer-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.3-2"
+"url" -> "https://gitlab.com/alatiera/rfc822_sanitizer"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-scheduler-event-generator0"
+"deps" -> { "libc6"; "libglobus-common0"; "libglobus-xio-gsi-driver" }
+"mode" -> "apt"
+"version" -> "6.4-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

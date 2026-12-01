@@ -1,0 +1,7 @@
+(
+"target" -> "libextractor-plugins-all"
+"deps" -> { "libextractor-plugin-archive"; "libextractor-plugin-av"; "libextractor-plugin-exiv2"; "libextractor-plugin-flac"; "libextractor-plugin-gif"; "libextractor-plugin-gstreamer"; "libextractor-plugin-html"; "libextractor-plugin-jpeg"; "libextractor-plugin-midi"; "libextractor-plugin-mpeg"; "libextractor-plugin-ogg"; "libextractor-plugin-ole2"; "libextractor-plugin-pdf"; "libextractor-plugin-rpm"; "libextractor-plugin-thumbnailgtk"; "libextractor-plugin-tiff"; "libextractor-plugins-misc"; "libextractor3" }
+"mode" -> "apt"
+"version" -> "1:1.11-5"
+"url" -> "https://www.gnu.org/software/libextractor/"
+)

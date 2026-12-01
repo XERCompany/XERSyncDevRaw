@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-virt-viewer"
+"deps" -> { "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-gtk-vnc"; "mingw-w64-clang-x86_64-libgovirt"; "mingw-w64-clang-x86_64-librest"; "mingw-w64-clang-x86_64-libvirt"; "mingw-w64-clang-x86_64-libvirt-glib"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-opus"; "mingw-w64-clang-x86_64-pango"; "mingw-w64-clang-x86_64-spice-gtk" }
+"mode" -> "pacman"
+"version" -> "11.0-7"
+"url" -> "https://gitlab.com/virt-viewer/virt-viewer"
+)

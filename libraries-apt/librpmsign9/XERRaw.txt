@@ -1,0 +1,7 @@
+(
+"target" -> "librpmsign9"
+"deps" -> { "libc6"; "libfsverity0"; "libpopt0"; "librpm9"; "librpmio9" }
+"mode" -> "apt"
+"version" -> "4.17.0+dfsg1-4build1"
+"url" -> "https://rpm.org/"
+)

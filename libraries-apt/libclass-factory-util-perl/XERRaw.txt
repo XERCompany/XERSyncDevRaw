@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-factory-util-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.7-3.1"
+"url" -> "https://metacpan.org/release/Class-Factory-Util"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmypaint-1.5-1"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgomp1"; "libjson-c5"; "libmypaint-common" }
+"mode" -> "apt"
+"version" -> "1.6.0-2"
+"url" -> "https://github.com/mypaint/libmypaint"
+)

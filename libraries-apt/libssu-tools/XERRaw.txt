@@ -1,0 +1,7 @@
+(
+"target" -> "libssu-tools"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libsz2"; "libssu0" }
+"mode" -> "apt"
+"version" -> "0.10.0-3build1"
+"url" -> "https://github.com/biocore/unifrac"
+)

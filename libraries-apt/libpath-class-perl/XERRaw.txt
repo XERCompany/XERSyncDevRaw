@@ -1,0 +1,7 @@
+(
+"target" -> "libpath-class-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.37-1"
+"url" -> "https://metacpan.org/release/Path-Class"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libarmnn22"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "20.08-10build1"
+)

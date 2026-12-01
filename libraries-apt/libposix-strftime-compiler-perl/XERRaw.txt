@@ -1,0 +1,7 @@
+(
+"target" -> "libposix-strftime-compiler-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.44-1"
+"url" -> "https://metacpan.org/release/POSIX-strftime-Compiler"
+)

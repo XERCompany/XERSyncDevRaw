@@ -1,0 +1,7 @@
+(
+"target" -> "libodbcinst2"
+"deps" -> { "libc6"; "libltdl7" }
+"mode" -> "apt"
+"version" -> "2.3.9-5ubuntu0.1"
+"url" -> "http://www.unixodbc.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-compiler-java"
+"deps" -> { "libcommons-lang-java"; "libmaven3-core-java"; "libplexus-container-default-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "2.8.8-2"
+"url" -> "https://codehaus-plexus.github.io/plexus-compiler/"
+)

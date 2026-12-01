@@ -1,0 +1,7 @@
+(
+"target" -> "libmozjs-102-dev"
+"deps" -> { "libmozjs-102-0"; "libc6"; "libgcc-s1"; "libreadline8"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "102.15.1-0ubuntu0.22.04.1"
+"url" -> "https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey"
+)

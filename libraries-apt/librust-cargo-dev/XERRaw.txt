@@ -1,0 +1,7 @@
+(
+"target" -> "librust-cargo-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.57.0-1"
+"url" -> "https://crates.io"
+)

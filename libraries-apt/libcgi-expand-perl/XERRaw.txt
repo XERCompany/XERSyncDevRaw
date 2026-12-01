@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-expand-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.05-4"
+"url" -> "https://metacpan.org/release/CGI-Expand"
+)

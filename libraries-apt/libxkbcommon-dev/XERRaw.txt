@@ -1,0 +1,7 @@
+(
+"target" -> "libxkbcommon-dev"
+"deps" -> { "libxkbcommon0" }
+"mode" -> "apt"
+"version" -> "1.4.0-1"
+"url" -> "http://www.xkbcommon.org/"
+)

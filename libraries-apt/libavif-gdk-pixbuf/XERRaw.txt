@@ -1,0 +1,7 @@
+(
+"target" -> "libavif-gdk-pixbuf"
+"deps" -> { "libavif13"; "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "0.9.3-3"
+"url" -> "https://github.com/AOMediaCodec/libavif"
+)

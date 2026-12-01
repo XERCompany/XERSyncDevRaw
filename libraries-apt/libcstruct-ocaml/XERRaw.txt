@@ -1,0 +1,7 @@
+(
+"target" -> "libcstruct-ocaml"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "6.0.1-1build3"
+"url" -> "https://github.com/mirage/ocaml-cstruct"
+)

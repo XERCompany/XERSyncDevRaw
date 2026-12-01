@@ -1,0 +1,7 @@
+(
+"target" -> "libgfortran-11-dev-s390x-cross"
+"deps" -> { "libgcc-11-dev-s390x-cross"; "libgfortran5-s390x-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-17ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

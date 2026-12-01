@@ -1,0 +1,7 @@
+(
+"target" -> "libprojectm2v5"
+"deps" -> { "libc6"; "libftgl2"; "libgcc-s1"; "libgl1"; "libglew2.2"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.1.0+dfsg-4ubuntu2"
+"url" -> "http://projectm.sf.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbyteman-java"
+"deps" -> { "libmaven-bundle-plugin-java"; "libmaven-compiler-plugin-java"; "libmaven-jar-plugin-java"; "libmaven-plugin-tools-java"; "libmaven-shade-plugin-java"; "libasm-java"; "libmaven3-core-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "4.0.18-1"
+"url" -> "https://byteman.jboss.org"
+)

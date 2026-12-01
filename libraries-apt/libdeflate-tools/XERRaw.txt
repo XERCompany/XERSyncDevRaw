@@ -1,0 +1,7 @@
+(
+"target" -> "libdeflate-tools"
+"deps" -> { "libdeflate0"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.10-2"
+"url" -> "https://github.com/ebiggers/libdeflate"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gst-plugins-rs"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-dav1d"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gst-devtools"; "mingw-w64-clang-x86_64-gst-plugins-bad-libs"; "mingw-w64-clang-x86_64-gst-plugins-bad"; "mingw-w64-clang-x86_64-gst-plugins-base"; "mingw-w64-clang-x86_64-gstreamer"; "mingw-w64-clang-x86_64-gtk4"; "mingw-w64-clang-x86_64-libsodium"; "mingw-w64-clang-x86_64-libwebp"; "mingw-w64-clang-x86_64-pango" }
+"mode" -> "pacman"
+"version" -> "1.28.9-1"
+"url" -> "https://gitlab.freedesktop.org/gstreamer/gst-plugins-rs"
+)

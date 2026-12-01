@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-xml-hamlet-prof"
+"deps" -> { "libghc-xml-hamlet-dev" }
+"mode" -> "apt"
+"version" -> "0.5.0.1-1build4"
+"url" -> "http://www.yesodweb.com/"
+)

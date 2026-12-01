@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypto-random-clojure"
+"deps" -> { "libclojure-java"; "libcommons-codec-java" }
+"mode" -> "apt"
+"version" -> "1.2.1-1"
+"url" -> "https://github.com/weavejester/crypto-random"
+)

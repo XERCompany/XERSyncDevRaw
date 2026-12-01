@@ -1,0 +1,7 @@
+(
+"target" -> "libfreenect-demos"
+"deps" -> { "libfreenect-bin" }
+"mode" -> "apt"
+"version" -> "1:0.5.3-2"
+"url" -> "http://openkinect.org/"
+)

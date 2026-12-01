@@ -1,0 +1,7 @@
+(
+"target" -> "libindigo-dev"
+"deps" -> { "libindigo0d" }
+"mode" -> "apt"
+"version" -> "1.2.3-3.1"
+"url" -> "https://lifescience.opensource.epam.com/indigo/index.html"
+)

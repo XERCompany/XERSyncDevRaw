@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-view-pdf-reuse-perl"
+"deps" -> { "libcatalyst-perl"; "libcatalyst-view-tt-perl"; "libpdf-reuse-perl" }
+"mode" -> "apt"
+"version" -> "0.4-2.1"
+"url" -> "http://search.cpan.org/dist/Catalyst-View-PDF-Reuse/"
+)

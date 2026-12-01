@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-charls"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.4.5-1"
+"url" -> "https://github.com/team-charls/charls"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-pom-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.01-3"
+"url" -> "https://metacpan.org/release/Pod-POM"
+)

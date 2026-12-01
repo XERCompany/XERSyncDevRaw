@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-haskell-src-prof"
+"deps" -> { "libghc-haskell-src-dev" }
+"mode" -> "apt"
+"version" -> "1.0.3.1-1build2"
+"url" -> "https://hackage.haskell.org/package/haskell-src"
+)

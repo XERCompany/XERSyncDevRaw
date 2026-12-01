@@ -1,0 +1,7 @@
+(
+"target" -> "libgoogle-gson-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.8.8-1"
+"url" -> "https://github.com/google/gson"
+)

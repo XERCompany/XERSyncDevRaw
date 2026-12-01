@@ -1,0 +1,7 @@
+(
+"target" -> "libnss-pgsql2"
+"deps" -> { "libc6"; "libpq5" }
+"mode" -> "apt"
+"version" -> "1.4.0debian-8"
+"url" -> "http://pgfoundry.org/projects/sysauth/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libx32stdc++6-12-dbg-i386-cross"
+"deps" -> { "libx32stdc++6-i386-cross"; "libstdc++-12-dev-i386-cross"; "libc6-x32-i386-cross"; "libx32gcc-s1-i386-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

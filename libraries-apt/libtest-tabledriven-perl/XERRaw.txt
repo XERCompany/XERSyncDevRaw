@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-tabledriven-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.02-1.1"
+"url" -> "http://search.cpan.org/dist/Test-TableDriven/"
+)

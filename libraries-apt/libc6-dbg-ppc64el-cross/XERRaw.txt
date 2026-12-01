@@ -1,0 +1,6 @@
+(
+"target" -> "libc6-dbg-ppc64el-cross"
+"deps" -> { "libc6-ppc64el-cross" }
+"mode" -> "apt"
+"version" -> "2.35-0ubuntu1cross3"
+)

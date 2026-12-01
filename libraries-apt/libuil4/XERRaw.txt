@@ -1,0 +1,7 @@
+(
+"target" -> "libuil4"
+"deps" -> { "libc6"; "libmrm4"; "libxm4"; "libxt6" }
+"mode" -> "apt"
+"version" -> "2.3.8-3"
+"url" -> "https://motif.ics.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libunix-configfile-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6-3"
+"url" -> "https://metacpan.org/release/Unix-ConfigFile"
+)

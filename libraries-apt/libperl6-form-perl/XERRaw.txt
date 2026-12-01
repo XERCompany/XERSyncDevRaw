@@ -1,0 +1,7 @@
+(
+"target" -> "libperl6-form-perl"
+"deps" -> { "libperl6-export-perl" }
+"mode" -> "apt"
+"version" -> "0.090-1.1"
+"url" -> "https://metacpan.org/release/Perl6-Form"
+)

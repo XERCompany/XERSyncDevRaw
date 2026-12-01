@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-hogan-perl"
+"deps" -> { "libclone-perl"; "libref-util-perl"; "libtext-trim-perl" }
+"mode" -> "apt"
+"version" -> "2.03-1"
+"url" -> "https://metacpan.org/release/Text-Hogan"
+)

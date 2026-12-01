@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-path-prof"
+"deps" -> { "libghc-path-dev" }
+"mode" -> "apt"
+"version" -> "0.7.0-3build2"
+"url" -> "https://hackage.haskell.org/package/path"
+)

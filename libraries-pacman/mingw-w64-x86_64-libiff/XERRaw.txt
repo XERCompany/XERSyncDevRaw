@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-libiff"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.1.r60.g0290be4-2"
+"url" -> "https://github.com/svanderburg/libiff"
+)

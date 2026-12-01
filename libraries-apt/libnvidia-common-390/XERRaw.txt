@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-common-390"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "390.147-0ubuntu1"
+"url" -> "http://www.nvidia.com"
+)

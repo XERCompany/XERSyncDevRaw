@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ghc-events-prof"
+"deps" -> { "libghc-ghc-events-dev" }
+"mode" -> "apt"
+"version" -> "0.13.0-1build3.1"
+"url" -> "https://hackage.haskell.org/package/ghc-events"
+)

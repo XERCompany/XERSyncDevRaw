@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-ui-ide-application-java"
+"deps" -> { "libeclipse-core-commands-java"; "libeclipse-e4-ui-di-java"; "libeclipse-e4-ui-model-workbench-java"; "libeclipse-e4-ui-workbench-java"; "libeclipse-e4-ui-workbench3-java"; "libeclipse-jface-java"; "libeclipse-ui-ide-java"; "libeclipse-ui-workbench-java"; "libeclipse-urischeme-java"; "libatinject-jsr330-api-java"; "libeclipse-core-filesystem-java"; "libeclipse-core-jobs-java"; "libeclipse-core-net-java"; "libeclipse-core-resources-java"; "libeclipse-core-runtime-java"; "libeclipse-e4-core-contexts-java"; "libeclipse-e4-core-di-annotations-java"; "libeclipse-e4-core-di-extensions-java"; "libeclipse-e4-core-services-java"; "libeclipse-osgi-services-java"; "libequinox-app-java"; "libequinox-common-java"; "libequinox-preferences-java"; "libequinox-registry-java"; "libicu4j-java"; "libswt-gtk-4-java" }
+"mode" -> "apt"
+"version" -> "1.4.100+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/eclipse/platform-ui/"
+)

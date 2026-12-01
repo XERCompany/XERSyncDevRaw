@@ -1,0 +1,7 @@
+(
+"target" -> "libocp-indent-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.8.2-1build4"
+"url" -> "http://www.typerex.org/ocp-indent.html"
+)

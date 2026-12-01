@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-imapclient-perl"
+"deps" -> { "libio-socket-ip-perl"; "libparse-recdescent-perl" }
+"mode" -> "apt"
+"version" -> "3.43-1"
+"url" -> "https://metacpan.org/release/Mail-IMAPClient"
+)

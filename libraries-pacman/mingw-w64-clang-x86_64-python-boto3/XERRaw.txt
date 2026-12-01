@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-boto3"
+"deps" -> { "mingw-w64-clang-x86_64-python-botocore"; "mingw-w64-clang-x86_64-python-jmespath"; "mingw-w64-clang-x86_64-python-s3transfer" }
+"mode" -> "pacman"
+"version" -> "1.44.15-1"
+"url" -> "https://github.com/boto/boto3"
+)

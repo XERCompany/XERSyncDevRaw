@@ -1,0 +1,7 @@
+(
+"target" -> "libyaml-syck-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.34-1build2"
+"url" -> "https://metacpan.org/release/YAML-Syck"
+)

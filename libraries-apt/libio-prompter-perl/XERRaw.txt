@@ -1,0 +1,7 @@
+(
+"target" -> "libio-prompter-perl"
+"deps" -> { "libcontextual-return-perl" }
+"mode" -> "apt"
+"version" -> "0.004015-1"
+"url" -> "https://metacpan.org/release/IO-Prompter"
+)

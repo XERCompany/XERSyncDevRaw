@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-timezone-perl"
+"deps" -> { "libclass-singleton-perl"; "libmodule-runtime-perl"; "libnamespace-autoclean-perl"; "libparams-validationcompiler-perl"; "libscalar-list-utils-perl"; "libspecio-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1:2.51-1+2021e"
+"url" -> "http://datetime.perl.org/"
+)

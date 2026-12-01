@@ -1,0 +1,7 @@
+(
+"target" -> "libsbjson2.3"
+"deps" -> { "libc6"; "libgnustep-base1.28"; "libobjc4" }
+"mode" -> "apt"
+"version" -> "2.3.2-4build4"
+"url" -> "https://stig.github.com/json-framework"
+)

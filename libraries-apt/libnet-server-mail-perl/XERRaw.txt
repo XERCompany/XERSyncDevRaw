@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-server-mail-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.28-1"
+"url" -> "https://metacpan.org/release/Net-Server-Mail"
+)

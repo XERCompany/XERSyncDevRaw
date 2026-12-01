@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-xls-perl"
+"deps" -> { "libcatmandu-perl"; "libexcel-writer-xlsx-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libspreadsheet-parseexcel-perl"; "libspreadsheet-parsexlsx-perl"; "libspreadsheet-writeexcel-perl"; "libtype-tiny-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.10-1"
+"url" -> "https://metacpan.org/release/Catmandu-XLS"
+)

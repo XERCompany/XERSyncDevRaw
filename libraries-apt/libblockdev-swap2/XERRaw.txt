@@ -1,0 +1,7 @@
+(
+"target" -> "libblockdev-swap2"
+"deps" -> { "libblkid1"; "libblockdev-utils2"; "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "2.26-1ubuntu0.1"
+"url" -> "https://github.com/storaged-project/libblockdev"
+)

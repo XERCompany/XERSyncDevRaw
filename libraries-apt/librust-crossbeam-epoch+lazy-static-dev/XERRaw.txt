@@ -1,0 +1,7 @@
+(
+"target" -> "librust-crossbeam-epoch+lazy-static-dev"
+"deps" -> { "librust-crossbeam-epoch-dev" }
+"mode" -> "apt"
+"version" -> "0.8.2-2"
+"url" -> "https://github.com/crossbeam-rs/crossbeam/tree/master/crossbeam-epoch"
+)

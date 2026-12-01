@@ -1,0 +1,7 @@
+(
+"target" -> "libio-socket-portstate-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.03-1.1"
+"url" -> "https://metacpan.org/release/IO-Socket-PortState"
+)

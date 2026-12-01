@@ -1,0 +1,7 @@
+(
+"target" -> "libgoogle-protocolbuffers-perl"
+"deps" -> { "libclass-accessor-perl"; "libparse-recdescent-perl" }
+"mode" -> "apt"
+"version" -> "0.12-2"
+"url" -> "https://metacpan.org/release/Google-ProtocolBuffers"
+)

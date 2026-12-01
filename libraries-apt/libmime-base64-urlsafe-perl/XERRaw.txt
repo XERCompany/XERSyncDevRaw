@@ -1,0 +1,7 @@
+(
+"target" -> "libmime-base64-urlsafe-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.01-2.1"
+"url" -> "https://metacpan.org/release/MIME-Base64-URLSafe"
+)

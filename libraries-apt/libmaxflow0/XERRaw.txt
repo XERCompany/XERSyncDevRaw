@@ -1,0 +1,7 @@
+(
+"target" -> "libmaxflow0"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.0.5-3"
+"url" -> "https://github.com/gerddie/maxflow"
+)

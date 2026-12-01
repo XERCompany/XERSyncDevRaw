@@ -1,0 +1,7 @@
+(
+"target" -> "liblingua-en-words2nums-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.19-2.1"
+"url" -> "http://kitenet.net/~joey/code/words2nums/"
+)

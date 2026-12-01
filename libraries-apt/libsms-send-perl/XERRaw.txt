@@ -1,0 +1,7 @@
+(
+"target" -> "libsms-send-perl"
+"deps" -> { "libclass-adapter-perl"; "libmodule-pluggable-perl"; "libparams-util-perl" }
+"mode" -> "apt"
+"version" -> "1.06-3"
+"url" -> "https://metacpan.org/release/SMS-Send"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-tiff-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.0-2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libguestfs0"
+"deps" -> { "libacl1"; "libaugeas0"; "libc6"; "libcap2"; "libfuse2"; "libhivex0"; "libjansson4"; "libpcre2-8-0"; "librpm9"; "libselinux1"; "libsystemd0"; "libtirpc3"; "libtsk19"; "libvirt0"; "libxml2"; "libyara8" }
+"mode" -> "apt"
+"version" -> "1:1.46.2-10ubuntu3"
+"url" -> "http://libguestfs.org"
+)

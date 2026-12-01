@@ -1,0 +1,7 @@
+(
+"target" -> "libmorfologik-stemming2-java"
+"deps" -> { "libcarrotsearch-hppc-java"; "libjcommander-java" }
+"mode" -> "apt"
+"version" -> "2.1.6-2"
+"url" -> "https://github.com/morfologik/morfologik-stemming"
+)

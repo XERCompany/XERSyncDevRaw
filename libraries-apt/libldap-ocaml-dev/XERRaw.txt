@@ -1,0 +1,7 @@
+(
+"target" -> "libldap-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.4.2-1build3"
+"url" -> "https://github.com/kit-ty-kate/ocamldap"
+)

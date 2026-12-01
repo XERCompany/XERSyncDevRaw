@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-akismet-perl"
+"deps" -> { "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.05-3"
+"url" -> "https://metacpan.org/release/Net-Akismet"
+)

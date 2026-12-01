@@ -1,0 +1,7 @@
+(
+"target" -> "libcppunit-dev"
+"deps" -> { "libcppunit-1.15-0" }
+"mode" -> "apt"
+"version" -> "1.15.1-4"
+"url" -> "https://www.freedesktop.org/wiki/Software/cppunit"
+)

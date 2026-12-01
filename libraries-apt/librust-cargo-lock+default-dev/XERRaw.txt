@@ -1,0 +1,7 @@
+(
+"target" -> "librust-cargo-lock+default-dev"
+"deps" -> { "librust-cargo-lock-dev"; "librust-cargo-lock+cli-dev"; "librust-cargo-lock+dependency-tree-dev" }
+"mode" -> "apt"
+"version" -> "4.0.1-2"
+"url" -> "https://rustsec.org"
+)

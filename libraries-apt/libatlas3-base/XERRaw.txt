@@ -1,0 +1,7 @@
+(
+"target" -> "libatlas3-base"
+"deps" -> { "libc6"; "libgcc-s1"; "libgfortran5" }
+"mode" -> "apt"
+"version" -> "3.10.3-12ubuntu1"
+"url" -> "http://math-atlas.sourceforge.net/"
+)

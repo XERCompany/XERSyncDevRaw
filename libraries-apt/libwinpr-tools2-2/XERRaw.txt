@@ -1,0 +1,7 @@
+(
+"target" -> "libwinpr-tools2-2"
+"deps" -> { "libc6"; "libssl3"; "libwinpr2-2" }
+"mode" -> "apt"
+"version" -> "2.6.1+dfsg1-3ubuntu2.11"
+"url" -> "https://www.freerdp.com/"
+)

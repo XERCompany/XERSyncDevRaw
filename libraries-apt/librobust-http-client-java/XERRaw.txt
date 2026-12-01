@@ -1,0 +1,7 @@
+(
+"target" -> "librobust-http-client-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2-4"
+"url" -> "http://java.net/projects/robust-http-client"
+)

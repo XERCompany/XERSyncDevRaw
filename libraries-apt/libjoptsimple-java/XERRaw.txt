@@ -1,0 +1,7 @@
+(
+"target" -> "libjoptsimple-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.0.4-4"
+"url" -> "https://github.com/jopt-simple/jopt-simple"
+)

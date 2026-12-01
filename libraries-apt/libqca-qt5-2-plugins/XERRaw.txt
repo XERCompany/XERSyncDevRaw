@@ -1,0 +1,7 @@
+(
+"target" -> "libqca-qt5-2-plugins"
+"deps" -> { "libc6"; "libgcc-s1"; "libqca-qt5-2"; "libqt5core5a"; "libsasl2-2"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.3.4-1build1"
+"url" -> "https://userbase.kde.org/QCA"
+)

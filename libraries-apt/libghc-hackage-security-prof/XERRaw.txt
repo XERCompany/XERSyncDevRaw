@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hackage-security-prof"
+"deps" -> { "libghc-hackage-security-dev" }
+"mode" -> "apt"
+"version" -> "0.6.0.1-2build3"
+"url" -> "https://github.com/haskell/hackage-security"
+)

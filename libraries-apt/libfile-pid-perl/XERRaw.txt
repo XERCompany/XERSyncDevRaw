@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-pid-perl"
+"deps" -> { "libclass-accessor-perl" }
+"mode" -> "apt"
+"version" -> "1.01-2.1"
+"url" -> "https://metacpan.org/release/File-Pid"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libowlapi-java"
+"deps" -> { "libatinject-jsr330-api-java"; "libcaffeine-java"; "libcommons-codec-java"; "libcommons-io-java"; "libcommons-logging-java"; "libcommons-rdf-java"; "libguava-java"; "libhppcrt-java"; "libhttpclient-java"; "libhttpcore-java"; "libjackson2-annotations-java"; "libjackson2-core-java"; "libjackson2-databind-java"; "libjsr305-java"; "librdf4j-java"; "libslf4j-java"; "libxz-java" }
+"mode" -> "apt"
+"version" -> "5.1.20-1"
+"url" -> "https://github.com/owlcs/owlapi"
+)

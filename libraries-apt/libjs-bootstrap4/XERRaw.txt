@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-bootstrap4"
+"deps" -> { "libjs-popper.js" }
+"mode" -> "apt"
+"version" -> "4.6.0+dfsg1-4"
+"url" -> "https://getbootstrap.com/"
+)

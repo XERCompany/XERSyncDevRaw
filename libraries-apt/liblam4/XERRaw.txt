@@ -1,0 +1,6 @@
+(
+"target" -> "liblam4"
+"deps" -> { "libc6"; "libgcc-s1"; "libltdl7"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "7.1.4-7"
+)

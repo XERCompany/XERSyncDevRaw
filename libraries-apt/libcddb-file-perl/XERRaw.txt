@@ -1,0 +1,7 @@
+(
+"target" -> "libcddb-file-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.05-2.1"
+"url" -> "https://metacpan.org/release/CDDB-File"
+)

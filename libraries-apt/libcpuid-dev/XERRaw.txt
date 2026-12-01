@@ -1,0 +1,7 @@
+(
+"target" -> "libcpuid-dev"
+"deps" -> { "libcpuid15" }
+"mode" -> "apt"
+"version" -> "0.5.1+repack1-1"
+"url" -> "https://github.com/anrieff/libcpuid"
+)

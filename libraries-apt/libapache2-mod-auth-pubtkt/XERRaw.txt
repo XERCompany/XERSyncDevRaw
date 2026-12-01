@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-auth-pubtkt"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.13-1build1"
+"url" -> "https://neon1.net/mod_auth_pubtkt/"
+)

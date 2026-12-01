@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-traitfor-meta-class-betteranonclassnames-perl"
+"deps" -> { "libautobox-core-perl"; "libmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.002003-1.1"
+"url" -> "https://metacpan.org/release/MooseX-TraitFor-Meta-Class-BetterAnonClassNames"
+)

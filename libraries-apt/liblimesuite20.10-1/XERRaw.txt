@@ -1,0 +1,7 @@
+(
+"target" -> "liblimesuite20.10-1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "20.10.0+dfsg-5"
+"url" -> "https://myriadrf.org/projects/lime-suite/"
+)

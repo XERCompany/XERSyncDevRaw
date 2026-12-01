@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-i18n-java"
+"deps" -> { "libplexus-container-default-java" }
+"mode" -> "apt"
+"version" -> "1.0-beta-10-5"
+"url" -> "https://codehaus-plexus.github.io/plexus-i18n/"
+)

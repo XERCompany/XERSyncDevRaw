@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-oauth2-authorizationserver-perl"
+"deps" -> { "libcrypt-jwt-perl"; "libcryptx-perl"; "libmoo-perl"; "libtry-tiny-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.28-1"
+"url" -> "https://metacpan.org/release/Net-OAuth2-AuthorizationServer"
+)

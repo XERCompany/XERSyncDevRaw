@@ -1,0 +1,7 @@
+(
+"target" -> "libc++-13-dev"
+"deps" -> { "libc++1-13"; "libunwind-13-dev" }
+"mode" -> "apt"
+"version" -> "1:13.0.1-2ubuntu2"
+"url" -> "https://www.llvm.org/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-generic-array-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14.4-1"
+)

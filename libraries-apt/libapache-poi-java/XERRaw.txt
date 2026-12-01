@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-poi-java"
+"deps" -> { "libcommons-codec-java"; "libcommons-collections4-java"; "libcommons-compress-java"; "libcommons-logging-java"; "libcommons-math3-java"; "libcurvesapi-java"; "libdom4j-java"; "libjaxb-java"; "liblog4j1.2-java"; "libxmlbeans-java" }
+"mode" -> "apt"
+"version" -> "4.0.1-3"
+"url" -> "https://poi.apache.org"
+)

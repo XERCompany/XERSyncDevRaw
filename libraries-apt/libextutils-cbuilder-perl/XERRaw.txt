@@ -1,0 +1,7 @@
+(
+"target" -> "libextutils-cbuilder-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.280236-1"
+"url" -> "https://metacpan.org/release/ExtUtils-CBuilder"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlsec1-nss"
+"deps" -> { "libc6"; "libnspr4"; "libnss3"; "libxml2"; "libxmlsec1" }
+"mode" -> "apt"
+"version" -> "1.2.33-1build2"
+"url" -> "https://www.aleksey.com/xmlsec/"
+)

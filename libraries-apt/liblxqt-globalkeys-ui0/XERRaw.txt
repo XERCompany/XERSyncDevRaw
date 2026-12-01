@@ -1,0 +1,7 @@
+(
+"target" -> "liblxqt-globalkeys-ui0"
+"deps" -> { "libc6"; "liblxqt-globalkeys0"; "libqt5core5a"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.17.0-0ubuntu1"
+"url" -> "https://github.com/lxqt/lxqt-globalkeys"
+)

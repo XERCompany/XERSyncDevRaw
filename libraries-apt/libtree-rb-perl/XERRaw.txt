@@ -1,0 +1,7 @@
+(
+"target" -> "libtree-rb-perl"
+"deps" -> { "libenum-perl" }
+"mode" -> "apt"
+"version" -> "0.500006-1"
+"url" -> "https://metacpan.org/release/Tree-RB"
+)

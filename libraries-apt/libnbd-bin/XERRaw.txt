@@ -1,0 +1,7 @@
+(
+"target" -> "libnbd-bin"
+"deps" -> { "libc6"; "libfuse3-3"; "libnbd0" }
+"mode" -> "apt"
+"version" -> "1.10.5-1"
+"url" -> "https://github.com/libguestfs/libnbd"
+)

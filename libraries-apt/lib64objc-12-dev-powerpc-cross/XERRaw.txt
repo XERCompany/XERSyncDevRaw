@@ -1,0 +1,7 @@
+(
+"target" -> "lib64objc-12-dev-powerpc-cross"
+"deps" -> { "lib64gcc-12-dev-powerpc-cross"; "lib64objc4-powerpc-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

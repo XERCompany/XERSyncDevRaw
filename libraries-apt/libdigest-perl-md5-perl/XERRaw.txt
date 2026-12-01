@@ -1,0 +1,7 @@
+(
+"target" -> "libdigest-perl-md5-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.9-1.1"
+"url" -> "https://metacpan.org/release/Digest-Perl-MD5"
+)

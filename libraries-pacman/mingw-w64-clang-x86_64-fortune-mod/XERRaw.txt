@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-fortune-mod"
+"deps" -> { "mingw-w64-clang-x86_64-recode"; "mingw-w64-clang-x86_64-libsystre" }
+"mode" -> "pacman"
+"version" -> "3.26.1-1"
+"url" -> "https://www.shlomifish.org/open-source/projects/fortune-mod/"
+)

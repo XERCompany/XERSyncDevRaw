@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-markup-perl"
+"deps" -> { "libfile-bom-perl"; "libhtml-parser-perl"; "libhtml-tagset-perl"; "libparse-bbcode-perl"; "libtext-markdown-perl"; "libtext-mediawikiformat-perl"; "libtext-multimarkdown-perl"; "libtext-textile-perl"; "libtext-trac-perl"; "libtext-wikicreole-perl" }
+"mode" -> "apt"
+"version" -> "0.24-1"
+"url" -> "https://metacpan.org/release/Text-Markup"
+)

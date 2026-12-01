@@ -1,0 +1,6 @@
+(
+"target" -> "libgepub-0.6-dev"
+"deps" -> { "libarchive-dev"; "libgepub-0.6-0"; "libglib2.0-dev"; "libsoup2.4-dev"; "libwebkit2gtk-4.0-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "0.6.0-2"
+)

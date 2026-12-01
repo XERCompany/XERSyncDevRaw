@@ -1,0 +1,6 @@
+(
+"target" -> "libgamin-dev"
+"deps" -> { "libgamin0" }
+"mode" -> "apt"
+"version" -> "0.1.10-6"
+)

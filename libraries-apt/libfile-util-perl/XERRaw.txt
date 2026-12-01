@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-util-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.201720-1"
+"url" -> "https://metacpan.org/release/File-Util"
+)

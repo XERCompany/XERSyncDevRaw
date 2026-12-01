@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-simple-reflect-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.3.3-3build2"
+"url" -> "http://twanvl.nl/blog/haskell/simple-reflection-of-expressions"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpcl-ros-tf1d"
+"deps" -> { "libc6"; "libgcc-s1"; "libpcl-common1.12"; "librosconsole3d"; "librostime1d"; "libstdc++6"; "libtf1d"; "libtf2-2d" }
+"mode" -> "apt"
+"version" -> "1.7.4-1"
+"url" -> "http://wiki.ros.org/perception_pcl"
+)

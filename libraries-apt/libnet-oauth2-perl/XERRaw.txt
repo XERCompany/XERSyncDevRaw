@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-oauth2-perl"
+"deps" -> { "libhttp-message-perl"; "libjson-maybexs-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.67-1"
+"url" -> "https://metacpan.org/release/Net-OAuth2"
+)

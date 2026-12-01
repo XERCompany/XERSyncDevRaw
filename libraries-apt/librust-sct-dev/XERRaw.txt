@@ -1,0 +1,7 @@
+(
+"target" -> "librust-sct-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.0-2"
+"url" -> "https://github.com/ctz/sct.rs"
+)

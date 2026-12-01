@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-scheduler-event-generator-dev"
+"deps" -> { "libglobus-scheduler-event-generator0"; "libglobus-common-dev"; "libglobus-xio-dev"; "libglobus-gram-protocol-dev"; "libglobus-xio-gsi-driver-dev"; "libltdl-dev" }
+"mode" -> "apt"
+"version" -> "6.4-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

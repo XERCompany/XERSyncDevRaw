@@ -1,0 +1,7 @@
+(
+"target" -> "libslf4j-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.7.32-1"
+"url" -> "http://www.slf4j.org"
+)

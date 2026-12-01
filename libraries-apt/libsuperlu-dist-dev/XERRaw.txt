@@ -1,0 +1,7 @@
+(
+"target" -> "libsuperlu-dist-dev"
+"deps" -> { "libsuperlu-dist7"; "libblas3"; "libc6"; "libopenmpi3" }
+"mode" -> "apt"
+"version" -> "7.2.0+dfsg1-2"
+"url" -> "https://github.com/xiaoyeli/superlu_dist"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-p11-kit"
+"deps" -> { "mingw-w64-x86_64-libffi"; "mingw-w64-x86_64-libtasn1"; "mingw-w64-x86_64-gettext-runtime" }
+"mode" -> "pacman"
+"version" -> "0.26.6-1"
+"url" -> "https://p11-glue.freedesktop.org/p11-kit.html"
+)

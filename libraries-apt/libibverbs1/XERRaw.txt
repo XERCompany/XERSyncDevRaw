@@ -1,0 +1,7 @@
+(
+"target" -> "libibverbs1"
+"deps" -> { "libc6"; "libnl-3-200"; "libnl-route-3-200" }
+"mode" -> "apt"
+"version" -> "39.0-1"
+"url" -> "https://github.com/linux-rdma/rdma-core"
+)

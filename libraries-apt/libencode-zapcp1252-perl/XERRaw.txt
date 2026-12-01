@@ -1,0 +1,7 @@
+(
+"target" -> "libencode-zapcp1252-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.40-1"
+"url" -> "https://metacpan.org/release/Encode-ZapCP1252"
+)

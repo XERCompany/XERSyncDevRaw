@@ -1,0 +1,7 @@
+(
+"target" -> "libshiro-java"
+"deps" -> { "libcommons-beanutils-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "1.3.2-5"
+"url" -> "http://shiro.apache.org"
+)

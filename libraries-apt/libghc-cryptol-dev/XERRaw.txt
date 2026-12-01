@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cryptol-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.8.0-1build5.1"
+"url" -> "http://www.cryptol.net/"
+)

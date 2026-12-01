@@ -1,0 +1,7 @@
+(
+"target" -> "libfriso0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.6.4+ds-2"
+"url" -> "https://github.com/lionsoul2014/friso"
+)

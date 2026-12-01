@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-qt5-webglplugin-debug"
+"deps" -> { "mingw-w64-clang-x86_64-qt5-websockets-debug"; "mingw-w64-clang-x86_64-qt5-webglplugin" }
+"mode" -> "pacman"
+"version" -> "5.15.19-1"
+"url" -> "https://www.qt.io/"
+)

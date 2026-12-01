@@ -1,0 +1,7 @@
+(
+"target" -> "libwhisker2-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.5-1.2"
+"url" -> "http://www.wiretrip.net/rfp/lw.asp"
+)

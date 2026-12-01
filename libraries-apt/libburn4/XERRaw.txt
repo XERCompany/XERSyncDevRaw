@@ -1,0 +1,7 @@
+(
+"target" -> "libburn4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.5.4-1"
+"url" -> "http://libburnia-project.org"
+)

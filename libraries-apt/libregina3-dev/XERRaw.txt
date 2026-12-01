@@ -1,0 +1,7 @@
+(
+"target" -> "libregina3-dev"
+"deps" -> { "libregina3"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "3.6-2.4"
+"url" -> "http://regina-rexx.sourceforge.net/"
+)

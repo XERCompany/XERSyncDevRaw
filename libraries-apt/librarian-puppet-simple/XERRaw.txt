@@ -1,0 +1,7 @@
+(
+"target" -> "librarian-puppet-simple"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.5-4"
+"url" -> "https://github.com/bodepd/librarian-puppet-simple"
+)

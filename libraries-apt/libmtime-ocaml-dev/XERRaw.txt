@@ -1,0 +1,7 @@
+(
+"target" -> "libmtime-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.0-2build1"
+"url" -> "https://erratique.ch/software/mtime"
+)

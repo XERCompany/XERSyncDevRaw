@@ -1,0 +1,7 @@
+(
+"target" -> "libreadline-java"
+"deps" -> { "libc6"; "libedit2"; "libreadline8" }
+"mode" -> "apt"
+"version" -> "0.8.0.1+dfsg-10build1"
+"url" -> "https://github.com/aclemons/java-readline"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdebbugs-perl"
+"deps" -> { "libmailtools-perl"; "libmime-tools-perl"; "libio-stringy-perl"; "libmldbm-perl"; "liburi-perl"; "libsoap-lite-perl"; "libcgi-simple-perl"; "libparams-validate-perl"; "libtext-template-perl"; "libsafe-hole-perl"; "libmail-rfc822-address-perl"; "liblist-moreutils-perl"; "libfile-libmagic-perl"; "libgravatar-url-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "2.6.0ubuntu1"
+"url" -> "https://salsa.debian.org/debbugs-team"
+)

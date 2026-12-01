@@ -1,0 +1,7 @@
+(
+"target" -> "libooptools-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.8-1build3"
+"url" -> "http://www.feynarts.de/looptools/"
+)

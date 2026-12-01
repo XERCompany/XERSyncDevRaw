@@ -1,0 +1,7 @@
+(
+"target" -> "libcap-ng-utils"
+"deps" -> { "libc6"; "libcap-ng0" }
+"mode" -> "apt"
+"version" -> "0.7.9-2.2build3"
+"url" -> "http://people.redhat.com/sgrubb/libcap-ng"
+)

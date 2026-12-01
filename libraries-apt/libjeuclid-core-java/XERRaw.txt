@@ -1,0 +1,7 @@
+(
+"target" -> "libjeuclid-core-java"
+"deps" -> { "libxmlgraphics-commons-java"; "libcommons-logging-java"; "libbatik-java" }
+"mode" -> "apt"
+"version" -> "3.1.9-5"
+"url" -> "http://jeuclid.sourceforge.net"
+)

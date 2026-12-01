@@ -1,0 +1,7 @@
+(
+"target" -> "libnacl-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20110221-6.1"
+"url" -> "https://nacl.cr.yp.to/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-forkobject-perl"
+"deps" -> { "libanyevent-tools-perl"; "libanyevent-serialize-perl"; "libdevel-globaldestruction-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1.1"
+"url" -> "http://search.cpan.org/perldoc?AnyEvent::ForkObject"
+)

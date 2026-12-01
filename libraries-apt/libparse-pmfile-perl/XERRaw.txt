@@ -1,0 +1,7 @@
+(
+"target" -> "libparse-pmfile-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.43-1"
+"url" -> "https://metacpan.org/release/Parse-PMFile"
+)

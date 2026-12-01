@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-data-accessor-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.04004-2"
+"url" -> "https://metacpan.org/release/Class-Data-Accessor"
+)

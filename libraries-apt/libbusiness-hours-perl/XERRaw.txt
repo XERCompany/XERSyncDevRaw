@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-hours-perl"
+"deps" -> { "libset-intspan-perl" }
+"mode" -> "apt"
+"version" -> "0.13-1"
+"url" -> "https://metacpan.org/release/Business-Hours"
+)

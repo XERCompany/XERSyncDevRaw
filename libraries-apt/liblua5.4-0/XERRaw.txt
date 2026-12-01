@@ -1,0 +1,7 @@
+(
+"target" -> "liblua5.4-0"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.4.4-1"
+"url" -> "http://www.lua.org"
+)

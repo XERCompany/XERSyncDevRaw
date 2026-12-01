@@ -1,0 +1,7 @@
+(
+"target" -> "libmenlo-legacy-perl"
+"deps" -> { "libmenlo-perl"; "libversion-perl" }
+"mode" -> "apt"
+"version" -> "1.9022-1.1"
+"url" -> "https://metacpan.org/release/Menlo-Legacy"
+)

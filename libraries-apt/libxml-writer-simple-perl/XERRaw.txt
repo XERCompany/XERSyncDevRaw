@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-writer-simple-perl"
+"deps" -> { "libxml-dt-perl"; "libxml-dtdparser-perl" }
+"mode" -> "apt"
+"version" -> "0.12-1.1"
+"url" -> "https://metacpan.org/release/XML-Writer-Simple"
+)

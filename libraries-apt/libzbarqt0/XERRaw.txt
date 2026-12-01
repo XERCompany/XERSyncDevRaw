@@ -1,0 +1,7 @@
+(
+"target" -> "libzbarqt0"
+"deps" -> { "libzbar0"; "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libqt5x11extras5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.23.92-4build2"
+"url" -> "https://github.com/mchehab/zbar"
+)

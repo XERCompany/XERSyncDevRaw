@@ -1,0 +1,7 @@
+(
+"target" -> "libslang2-modules"
+"deps" -> { "libc6"; "libonig5"; "libpcre3"; "libpng16-16" }
+"mode" -> "apt"
+"version" -> "2.3.2-5build4"
+"url" -> "http://www.jedsoft.org/slang/"
+)

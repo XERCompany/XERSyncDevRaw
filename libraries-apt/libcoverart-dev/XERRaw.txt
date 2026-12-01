@@ -1,0 +1,7 @@
+(
+"target" -> "libcoverart-dev"
+"deps" -> { "libcoverart1"; "libcoverartcc1v5"; "libneon27-gnutls-dev"; "libjansson-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0+git20150706-9"
+"url" -> "https://musicbrainz.org/doc/libcoverart"
+)

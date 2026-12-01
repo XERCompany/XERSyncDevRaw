@@ -1,0 +1,7 @@
+(
+"target" -> "libogre-next-dev"
+"deps" -> { "libboost-dev"; "libboost-thread-dev"; "libogrenexthlmspbs2.2.5"; "libogrenexthlmsunlit2.2.5"; "libogrenextmain2.2.5"; "libogrenextmeshlodgenerator2.2.5"; "libogrenextoverlay2.2.5"; "libogrenextplanarreflections2.2.5"; "libogrenextsceneformat2.2.5" }
+"mode" -> "apt"
+"version" -> "2.2.5+dfsg3-0ubuntu2"
+"url" -> "https://github.com/OGRECave/ogre-next"
+)

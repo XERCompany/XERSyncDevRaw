@@ -1,0 +1,7 @@
+(
+"target" -> "libauth-yubikey-decrypter-perl"
+"deps" -> { "libcrypt-rijndael-perl" }
+"mode" -> "apt"
+"version" -> "0.07-2.1"
+"url" -> "https://metacpan.org/release/Auth-Yubikey_Decrypter"
+)

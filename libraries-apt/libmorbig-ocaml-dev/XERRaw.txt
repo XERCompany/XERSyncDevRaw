@@ -1,0 +1,7 @@
+(
+"target" -> "libmorbig-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.10.4-5build3"
+"url" -> "https://github.com/colis-anr/morbig"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-blaze-builder-prof"
+"deps" -> { "libghc-blaze-builder-dev" }
+"mode" -> "apt"
+"version" -> "0.4.1.0-4build2"
+"url" -> "https://github.com/lpsmith/blaze-builder"
+)

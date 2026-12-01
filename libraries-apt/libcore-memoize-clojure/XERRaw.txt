@@ -1,0 +1,7 @@
+(
+"target" -> "libcore-memoize-clojure"
+"deps" -> { "libclojure-java"; "libcore-cache-clojure" }
+"mode" -> "apt"
+"version" -> "0.7.1-1"
+"url" -> "https://github.com/clojure/core.memoize"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgnatcoll-python19-dev"
+"deps" -> { "libgnatcoll19-dev"; "libpython2.7-dev"; "libgnatcoll-python19" }
+"mode" -> "apt"
+"version" -> "21.0.0-2"
+"url" -> "https://github.com/AdaCore/gnatcoll-bindings"
+)

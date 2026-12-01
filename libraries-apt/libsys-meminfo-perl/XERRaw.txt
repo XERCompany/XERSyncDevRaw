@@ -1,0 +1,7 @@
+(
+"target" -> "libsys-meminfo-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.99-1build5"
+"url" -> "https://metacpan.org/release/Sys-MemInfo"
+)

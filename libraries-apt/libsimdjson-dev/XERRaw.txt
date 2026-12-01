@@ -1,0 +1,7 @@
+(
+"target" -> "libsimdjson-dev"
+"deps" -> { "libsimdjson9" }
+"mode" -> "apt"
+"version" -> "1.0.2-2"
+"url" -> "https://github.com/lemire/simdjson"
+)

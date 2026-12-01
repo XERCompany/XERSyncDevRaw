@@ -1,0 +1,7 @@
+(
+"target" -> "libhdf4-0-alt"
+"deps" -> { "libc6"; "libjpeg8"; "libtirpc3" }
+"mode" -> "apt"
+"version" -> "4.2.15-4"
+"url" -> "http://www.hdfgroup.com/"
+)

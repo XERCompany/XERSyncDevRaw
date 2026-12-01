@@ -1,0 +1,7 @@
+(
+"target" -> "libcli11-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.2+ds-1"
+"url" -> "https://github.com/CLIUtils/CLI11"
+)

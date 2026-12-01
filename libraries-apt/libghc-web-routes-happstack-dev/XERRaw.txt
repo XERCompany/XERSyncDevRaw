@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-web-routes-happstack-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.23.12-1build3"
+"url" -> "http://hackage.haskell.org/package/web-routes-happstack"
+)

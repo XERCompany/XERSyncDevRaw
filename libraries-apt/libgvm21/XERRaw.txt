@@ -1,0 +1,7 @@
+(
+"target" -> "libgvm21"
+"deps" -> { "libc6"; "libcrypt1"; "libgcrypt20"; "libglib2.0-0"; "libgnutls30"; "libgpg-error0"; "libgpgme11"; "libhiredis0.14"; "libldap-2.5-0"; "libnet1"; "libradcli4"; "libssh-gcrypt-4"; "libuuid1"; "libxml2" }
+"mode" -> "apt"
+"version" -> "21.4.3-1"
+"url" -> "https://www.greenbone.net/"
+)

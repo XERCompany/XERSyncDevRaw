@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5akonadisearch-dev"
+"deps" -> { "libkf5akonadi-dev"; "libkf5akonadimime-dev"; "libkf5akonadisearchcore5"; "libkf5akonadisearchdebug5"; "libkf5akonadisearchpim5"; "libkf5akonadisearchxapian5"; "libkf5akonadiserver-dev"; "libkf5calendarcore-dev"; "libkf5contacts-dev"; "libkf5coreaddons-dev"; "libkf5mime-dev"; "libxapian-dev" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/akonadi-search"
+)

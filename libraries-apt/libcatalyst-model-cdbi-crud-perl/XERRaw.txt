@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-model-cdbi-crud-perl"
+"deps" -> { "libcatalyst-model-cdbi-perl"; "libcatalyst-perl"; "libcatalyst-view-tt-perl"; "libclass-dbi-asform-perl"; "libclass-dbi-fromform-perl"; "libclass-dbi-loader-perl"; "libclass-dbi-perl"; "libclass-dbi-plugin-retrieveall-perl"; "libtemplate-plugin-class-perl" }
+"mode" -> "apt"
+"version" -> "0.04-3.1"
+"url" -> "https://metacpan.org/release/Catalyst-Model-CDBI-CRUD"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libatteanx-endpoint-perl"
+"deps" -> { "libattean-perl"; "libfile-sharedir-perl"; "libhtml-html5-writer-perl"; "libhttp-negotiate-perl"; "libjs-codemirror"; "libjson-perl"; "liblist-moreutils-perl"; "libmoo-perl"; "libmoox-log-any-perl"; "libnamespace-clean-perl"; "libplack-perl"; "libtrycatch-perl"; "libtype-tiny-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.002-5"
+"url" -> "https://metacpan.org/release/AtteanX-Endpoint"
+)

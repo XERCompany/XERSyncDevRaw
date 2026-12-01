@@ -1,0 +1,7 @@
+(
+"target" -> "libxslt1-dev"
+"deps" -> { "libxml2-dev"; "libxslt1.1" }
+"mode" -> "apt"
+"version" -> "1.1.34-4ubuntu0.22.04.5"
+"url" -> "http://xmlsoft.org/xslt/"
+)

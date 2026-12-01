@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl-image1.2"
+"deps" -> { "libc6"; "libjpeg8"; "libpng16-16"; "libsdl1.2debian"; "libtiff5"; "libwebp7" }
+"mode" -> "apt"
+"version" -> "1.2.12-13build1"
+"url" -> "https://www.libsdl.org/projects/SDL_image/"
+)

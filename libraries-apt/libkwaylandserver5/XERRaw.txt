@@ -1,0 +1,7 @@
+(
+"target" -> "libkwaylandserver5"
+"deps" -> { "libc6"; "libegl1"; "libqt5core5a"; "libqt5gui5"; "libstdc++6"; "libwayland-server0" }
+"mode" -> "apt"
+"version" -> "5.24.4-0ubuntu1"
+"url" -> "https://invent.kde.org/plasma/kwayland-server"
+)

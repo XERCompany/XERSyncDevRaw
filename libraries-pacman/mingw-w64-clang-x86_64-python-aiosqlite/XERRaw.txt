@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-aiosqlite"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-typing_extensions" }
+"mode" -> "pacman"
+"version" -> "0.22.1-3"
+"url" -> "https://aiosqlite.omnilib.dev/"
+)

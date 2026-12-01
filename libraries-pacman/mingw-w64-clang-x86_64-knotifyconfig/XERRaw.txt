@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-knotifyconfig"
+"deps" -> { "mingw-w64-clang-x86_64-kconfig"; "mingw-w64-clang-x86_64-ki18n"; "mingw-w64-clang-x86_64-kio"; "mingw-w64-clang-x86_64-phonon"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-qt6-multimedia" }
+"mode" -> "pacman"
+"version" -> "6.32.0-1"
+"url" -> "https://community.kde.org/Frameworks/"
+)

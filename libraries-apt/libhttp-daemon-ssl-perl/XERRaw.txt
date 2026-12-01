@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-daemon-ssl-perl"
+"deps" -> { "libhttp-daemon-perl"; "libio-socket-ssl-perl" }
+"mode" -> "apt"
+"version" -> "1.05-01-2"
+"url" -> "https://metacpan.org/release/HTTP-Daemon-SSL"
+)

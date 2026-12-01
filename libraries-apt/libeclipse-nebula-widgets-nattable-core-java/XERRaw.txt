@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-nebula-widgets-nattable-core-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.0+dfsg-1"
+"url" -> "https://www.eclipse.org/nattable/"
+)

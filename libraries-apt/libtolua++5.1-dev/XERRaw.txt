@@ -1,0 +1,7 @@
+(
+"target" -> "libtolua++5.1-dev"
+"deps" -> { "libc6"; "liblua5.1-0" }
+"mode" -> "apt"
+"version" -> "1.0.93+repack-0ubuntu2"
+"url" -> "http://www.codenix.com/~tolua/"
+)

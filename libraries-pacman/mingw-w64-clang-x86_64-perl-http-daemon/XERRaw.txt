@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-http-daemon"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-http-date"; "mingw-w64-clang-x86_64-perl-http-message"; "mingw-w64-clang-x86_64-perl-lwp-mediatypes" }
+"mode" -> "pacman"
+"version" -> "6.17-2"
+"url" -> "https://metacpan.org/dist/HTTP-Daemon"
+)

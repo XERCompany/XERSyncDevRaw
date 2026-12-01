@@ -1,0 +1,7 @@
+(
+"target" -> "libgeronimo-jta-1.2-spec-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0~alpha-1-2"
+"url" -> "http://geronimo.apache.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcode-tidyall-plugin-yamlfrontmatter-perl"
+"deps" -> { "libcode-tidyall-perl"; "libmoo-perl"; "libnamespace-autoclean-perl"; "libpath-tiny-perl"; "libtry-tiny-perl"; "libyaml-pp-perl" }
+"mode" -> "apt"
+"version" -> "1.000003-1"
+"url" -> "https://metacpan.org/release/Code-TidyAll-Plugin-YAMLFrontMatter"
+)

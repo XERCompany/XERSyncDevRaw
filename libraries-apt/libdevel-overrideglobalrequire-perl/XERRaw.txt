@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-overrideglobalrequire-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.001-1.1"
+"url" -> "https://metacpan.org/release/Devel-OverrideGlobalRequire/"
+)

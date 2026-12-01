@@ -1,0 +1,7 @@
+(
+"target" -> "libfolia-dev"
+"deps" -> { "libfolia14" }
+"mode" -> "apt"
+"version" -> "2.4-2build2"
+"url" -> "http://proycon.github.io/folia"
+)

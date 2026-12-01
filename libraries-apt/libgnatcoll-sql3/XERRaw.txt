@@ -1,0 +1,7 @@
+(
+"target" -> "libgnatcoll-sql3"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnat-10"; "libgnatcoll19" }
+"mode" -> "apt"
+"version" -> "21.0.0-6"
+"url" -> "https://github.com/AdaCore/gnatcoll-db"
+)

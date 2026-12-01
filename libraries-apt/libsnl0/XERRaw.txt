@@ -1,0 +1,7 @@
+(
+"target" -> "libsnl0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.2.1.svn.18-1.1build1"
+"url" -> "http://libsnl.sourceforge.net/"
+)

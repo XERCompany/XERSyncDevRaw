@@ -1,0 +1,7 @@
+(
+"target" -> "libounit-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.2.6-1"
+"url" -> "https://github.com/gildor478/ounit"
+)

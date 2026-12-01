@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-stestr"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-cliff"; "mingw-w64-clang-x86_64-python-fixtures"; "mingw-w64-clang-x86_64-python-pbr"; "mingw-w64-clang-x86_64-python-subunit"; "mingw-w64-clang-x86_64-python-testtools"; "mingw-w64-clang-x86_64-python-tomlkit"; "mingw-w64-clang-x86_64-python-voluptuous"; "mingw-w64-clang-x86_64-python-yaml" }
+"mode" -> "pacman"
+"version" -> "4.2.1-2"
+"url" -> "https://stestr.readthedocs.io/"
+)

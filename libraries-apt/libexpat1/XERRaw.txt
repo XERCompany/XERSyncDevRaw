@@ -1,0 +1,7 @@
+(
+"target" -> "libexpat1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.4.7-1ubuntu0.11"
+"url" -> "https://libexpat.github.io/"
+)

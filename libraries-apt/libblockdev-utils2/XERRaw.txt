@@ -1,0 +1,7 @@
+(
+"target" -> "libblockdev-utils2"
+"deps" -> { "libc6"; "libglib2.0-0"; "libkmod2"; "libudev1" }
+"mode" -> "apt"
+"version" -> "2.26-1ubuntu0.1"
+"url" -> "https://github.com/storaged-project/libblockdev"
+)

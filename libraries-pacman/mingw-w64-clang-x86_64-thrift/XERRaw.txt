@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-thrift"
+"deps" -> { "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "0.25.0-2"
+"url" -> "https://thrift.apache.org/"
+)

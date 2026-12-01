@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl-ttf2.0-0"
+"deps" -> { "libc6"; "libfreetype6"; "libsdl1.2debian" }
+"mode" -> "apt"
+"version" -> "2.0.11-6"
+"url" -> "https://www.libsdl.org/projects/SDL_ttf/"
+)

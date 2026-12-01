@@ -1,0 +1,7 @@
+(
+"target" -> "libthai-dev"
+"deps" -> { "libdatrie-dev"; "libthai0" }
+"mode" -> "apt"
+"version" -> "0.1.29-1build1"
+"url" -> "https://linux.thai.net/projects/libthai"
+)

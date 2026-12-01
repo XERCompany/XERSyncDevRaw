@@ -1,0 +1,6 @@
+(
+"target" -> "libiconv-hook1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.0.20021209-12"
+)

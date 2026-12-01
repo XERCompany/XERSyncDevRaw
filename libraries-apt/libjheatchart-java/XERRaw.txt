@@ -1,0 +1,7 @@
+(
+"target" -> "libjheatchart-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6-1.1"
+"url" -> "http://www.javaheatmap.com/"
+)

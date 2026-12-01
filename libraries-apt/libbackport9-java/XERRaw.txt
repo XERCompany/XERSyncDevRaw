@@ -1,0 +1,7 @@
+(
+"target" -> "libbackport9-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.10-2"
+"url" -> "https://github.com/headius/backport9"
+)

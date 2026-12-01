@@ -1,0 +1,7 @@
+(
+"target" -> "libidl-2-0"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "0.8.14-4"
+"url" -> "http://ftp.acc.umu.se/pub/gnome/sources/libIDL/"
+)

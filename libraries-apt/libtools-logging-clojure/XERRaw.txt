@@ -1,0 +1,7 @@
+(
+"target" -> "libtools-logging-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.2.3-6"
+"url" -> "https://github.com/clojure/tools.logging"
+)

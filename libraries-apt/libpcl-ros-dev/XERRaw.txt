@@ -1,0 +1,7 @@
+(
+"target" -> "libpcl-ros-dev"
+"deps" -> { "libdynamic-reconfigure-config-init-mutex-dev"; "libgeometry-msgs-dev"; "libmessage-filters-dev"; "libnodeletlib-dev"; "libnodelet-topic-tools-dev"; "libpcl-conversions-dev"; "librosbag-dev"; "libtf-dev"; "libtf2-eigen-dev"; "libpcl-ros-features0d"; "libpcl-ros-filter1d"; "libpcl-ros-filters0d"; "libpcl-ros-io0d"; "libpcl-ros-segmentation0d"; "libpcl-ros-surface0d"; "libpcl-ros-tf1d" }
+"mode" -> "apt"
+"version" -> "1.7.4-1"
+"url" -> "http://wiki.ros.org/perception_pcl"
+)

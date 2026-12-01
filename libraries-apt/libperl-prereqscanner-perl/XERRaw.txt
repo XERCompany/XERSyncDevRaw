@@ -1,0 +1,7 @@
+(
+"target" -> "libperl-prereqscanner-perl"
+"deps" -> { "libcpan-meta-requirements-perl"; "libgetopt-long-descriptive-perl"; "libmodule-path-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libparams-util-perl"; "libppi-perl"; "libscalar-list-utils-perl"; "libstring-rewriteprefix-perl" }
+"mode" -> "apt"
+"version" -> "1.024-1"
+"url" -> "https://metacpan.org/release/Perl-PrereqScanner"
+)

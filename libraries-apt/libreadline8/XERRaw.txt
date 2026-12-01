@@ -1,0 +1,6 @@
+(
+"target" -> "libreadline8"
+"deps" -> { "libc6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "8.1.2-1"
+)

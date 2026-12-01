@@ -1,0 +1,7 @@
+(
+"target" -> "libhttpclient-java"
+"deps" -> { "libcommons-codec-java"; "libcommons-logging-java"; "libhttpcore-java" }
+"mode" -> "apt"
+"version" -> "4.5.13-3"
+"url" -> "http://hc.apache.org/httpcomponents-client-ga/index.html"
+)

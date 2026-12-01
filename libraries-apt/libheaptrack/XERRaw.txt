@@ -1,0 +1,7 @@
+(
+"target" -> "libheaptrack"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libunwind8" }
+"mode" -> "apt"
+"version" -> "1.3.0-1ubuntu1"
+"url" -> "https://github.com/KDE/heaptrack"
+)

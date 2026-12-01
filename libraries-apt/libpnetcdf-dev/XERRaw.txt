@@ -1,0 +1,7 @@
+(
+"target" -> "libpnetcdf-dev"
+"deps" -> { "libpnetcdf0d" }
+"mode" -> "apt"
+"version" -> "1.12.2-1"
+"url" -> "https://trac.mcs.anl.gov/projects/parallel-netcdf"
+)

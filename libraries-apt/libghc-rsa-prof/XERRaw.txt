@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-rsa-prof"
+"deps" -> { "libghc-rsa-dev" }
+"mode" -> "apt"
+"version" -> "2.4.1-1build2"
+"url" -> "http://hackage.haskell.org/package/RSA"
+)

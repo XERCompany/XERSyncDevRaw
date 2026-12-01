@@ -1,0 +1,7 @@
+(
+"target" -> "liblingua-en-inflect-phrase-perl"
+"deps" -> { "liblingua-en-findnumber-perl"; "liblingua-en-inflect-number-perl"; "liblingua-en-inflect-perl"; "liblingua-en-number-isordinal-perl"; "liblingua-en-tagger-perl" }
+"mode" -> "apt"
+"version" -> "0.20-1"
+"url" -> "https://metacpan.org/release/Lingua-EN-Inflect-Phrase"
+)

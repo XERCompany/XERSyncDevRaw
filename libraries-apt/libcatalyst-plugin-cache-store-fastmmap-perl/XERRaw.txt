@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-cache-store-fastmmap-perl"
+"deps" -> { "libcache-fastmmap-perl"; "libcatalyst-perl"; "libcatalyst-plugin-cache-perl"; "libpath-class-perl" }
+"mode" -> "apt"
+"version" -> "0.02-4"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Cache-Store-FastMmap"
+)

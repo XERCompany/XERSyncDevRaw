@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-netcdf"
+"deps" -> { "mingw-w64-x86_64-curl"; "mingw-w64-x86_64-hdf5"; "mingw-w64-x86_64-libxml2"; "mingw-w64-x86_64-libzip" }
+"mode" -> "pacman"
+"version" -> "4.10.1-4"
+"url" -> "https://www.unidata.ucar.edu/software/netcdf/"
+)

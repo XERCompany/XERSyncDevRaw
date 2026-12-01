@@ -1,0 +1,7 @@
+(
+"target" -> "libprimesieve-dev-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "7.8+ds-1"
+"url" -> "https://github.com/kimwalisch/primesieve"
+)

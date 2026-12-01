@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-cidr-set-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.13-3"
+"url" -> "https://metacpan.org/release/Net-CIDR-Set"
+)

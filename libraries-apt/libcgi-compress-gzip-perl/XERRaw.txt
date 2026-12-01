@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-compress-gzip-perl"
+"deps" -> { "libcgi-pm-perl" }
+"mode" -> "apt"
+"version" -> "1.03-2.1"
+"url" -> "https://metacpan.org/release/CGI-Compress-Gzip"
+)

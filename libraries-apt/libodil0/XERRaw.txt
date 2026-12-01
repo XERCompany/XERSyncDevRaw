@@ -1,0 +1,7 @@
+(
+"target" -> "libodil0"
+"deps" -> { "libboost-filesystem1.74.0"; "libboost-log1.74.0"; "libc6"; "libdcmtk16"; "libgcc-s1"; "libicu70"; "libjsoncpp25"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.12.1-5build1"
+"url" -> "https://github.com/lamyj/odil"
+)

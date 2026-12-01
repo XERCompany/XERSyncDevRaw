@@ -1,0 +1,7 @@
+(
+"target" -> "libgeography-countries-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2009041301-2.1"
+"url" -> "http://search.cpan.org/dist/Geography-Countries/"
+)

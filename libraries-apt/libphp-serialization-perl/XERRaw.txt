@@ -1,0 +1,7 @@
+(
+"target" -> "libphp-serialization-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.34-2"
+"url" -> "https://metacpan.org/release/PHP-Serialization"
+)

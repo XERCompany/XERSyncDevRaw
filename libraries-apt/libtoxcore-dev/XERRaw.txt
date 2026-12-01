@@ -1,0 +1,7 @@
+(
+"target" -> "libtoxcore-dev"
+"deps" -> { "libtoxcore2"; "libsodium-dev"; "libopus-dev"; "libvpx-dev" }
+"mode" -> "apt"
+"version" -> "0.2.13-1"
+"url" -> "https://tox.chat"
+)

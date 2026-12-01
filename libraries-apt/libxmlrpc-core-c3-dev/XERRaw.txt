@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlrpc-core-c3-dev"
+"deps" -> { "libc6-dev"; "libxmlrpc-core-c3" }
+"mode" -> "apt"
+"version" -> "1.33.14-10"
+"url" -> "http://xmlrpc-c.sourceforge.net"
+)

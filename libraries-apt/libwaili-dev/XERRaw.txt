@@ -1,0 +1,7 @@
+(
+"target" -> "libwaili-dev"
+"deps" -> { "libwaili1c2"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "19990723-22.1build2"
+"url" -> "http://nalag.cs.kuleuven.be/research/software/wavelets/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-recorder-perl"
+"deps" -> { "libhtml-parser-perl"; "libhttp-proxy-perl"; "libhttp-request-params-perl"; "liburi-perl"; "libcgi-pm-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.07-2.1"
+"url" -> "http://www.bitmistress.org/"
+)

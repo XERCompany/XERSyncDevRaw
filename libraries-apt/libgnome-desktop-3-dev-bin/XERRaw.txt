@@ -1,0 +1,6 @@
+(
+"target" -> "libgnome-desktop-3-dev-bin"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "42.0-1ubuntu1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librados-dev"
+"deps" -> { "librados2"; "libboost-program-options1.74.0"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "17.2.9-0ubuntu0.22.04.4"
+"url" -> "http://ceph.com/"
+)

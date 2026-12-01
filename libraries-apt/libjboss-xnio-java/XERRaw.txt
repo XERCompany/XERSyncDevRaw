@@ -1,0 +1,7 @@
+(
+"target" -> "libjboss-xnio-java"
+"deps" -> { "libjboss-threads-java"; "libwildfly-client-config-java"; "libwildfly-common-java" }
+"mode" -> "apt"
+"version" -> "3.8.6-1"
+"url" -> "https://xnio.jboss.org/"
+)

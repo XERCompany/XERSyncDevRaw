@@ -1,0 +1,7 @@
+(
+"target" -> "libffi-platypus-perl"
+"deps" -> { "libc6"; "libffi8"; "libcapture-tiny-perl"; "libffi-checklib-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "1.56-1build1"
+"url" -> "https://metacpan.org/release/FFI-Platypus"
+)

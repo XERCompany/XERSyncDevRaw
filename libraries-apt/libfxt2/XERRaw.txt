@@ -1,0 +1,7 @@
+(
+"target" -> "libfxt2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.3.13-1"
+"url" -> "https://savannah.nongnu.org/p/fkt"
+)

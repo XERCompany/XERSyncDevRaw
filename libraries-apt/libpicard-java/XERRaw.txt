@@ -1,0 +1,7 @@
+(
+"target" -> "libpicard-java"
+"deps" -> { "libhtsjdk-java"; "libbarclay-java"; "libgkl-java"; "libcommons-lang3-java"; "libcommons-math3-java"; "libgatk-native-bindings-java" }
+"mode" -> "apt"
+"version" -> "2.26.10+dfsg-1"
+"url" -> "http://broadinstitute.github.io/picard/"
+)

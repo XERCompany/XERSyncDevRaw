@@ -1,0 +1,7 @@
+(
+"target" -> "libopm-grid-bin"
+"deps" -> { "libc6"; "libgcc-s1"; "libopenmpi3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2021.10-2build1"
+"url" -> "http://opm-project.org"
+)

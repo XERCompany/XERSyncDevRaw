@@ -1,0 +1,6 @@
+(
+"target" -> "libjavascript-rpc-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.10-2"
+)

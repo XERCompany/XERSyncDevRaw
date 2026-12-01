@@ -1,0 +1,7 @@
+(
+"target" -> "libzita-alsa-pcmi-dev"
+"deps" -> { "libfftw3-dev"; "libzita-alsa-pcmi0" }
+"mode" -> "apt"
+"version" -> "0.4.0-1"
+"url" -> "https://kokkinizita.linuxaudio.org/linuxaudio/downloads/index.html"
+)

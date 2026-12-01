@@ -1,0 +1,7 @@
+(
+"target" -> "libgit-objectstore-perl"
+"deps" -> { "libgit-raw-perl" }
+"mode" -> "apt"
+"version" -> "0.007-2"
+"url" -> "https://github.com/ssinyagin/p5-Git-ObjectStore"
+)

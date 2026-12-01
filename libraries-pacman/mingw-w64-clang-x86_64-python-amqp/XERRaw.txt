@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-amqp"
+"deps" -> { "mingw-w64-clang-x86_64-python-vine" }
+"mode" -> "pacman"
+"version" -> "5.4.2-1"
+"url" -> "https://amqp.readthedocs.io"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgit-repository-perl"
+"deps" -> { "libgit-version-compare-perl"; "libnamespace-clean-perl"; "libsystem-command-perl" }
+"mode" -> "apt"
+"version" -> "1.325-1"
+"url" -> "https://metacpan.org/release/Git-Repository"
+)

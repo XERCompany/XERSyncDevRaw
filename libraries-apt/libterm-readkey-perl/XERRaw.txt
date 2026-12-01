@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-readkey-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.38-1build4"
+"url" -> "https://metacpan.org/release/TermReadKey"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-type-errors-prof"
+"deps" -> { "libghc-type-errors-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0.0-3build3"
+"url" -> "https://github.com/isovector/type-errors"
+)

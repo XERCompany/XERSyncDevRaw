@@ -1,0 +1,6 @@
+(
+"target" -> "libio-dirent-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.05-1.1build1"
+)

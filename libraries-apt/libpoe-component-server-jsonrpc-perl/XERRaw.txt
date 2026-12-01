@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-server-jsonrpc-perl"
+"deps" -> { "libpoe-perl"; "libclass-accessor-perl"; "libjson-perl"; "libjson-maybexs-perl" }
+"mode" -> "apt"
+"version" -> "0.06-3"
+"url" -> "https://metacpan.org/release/POE-Component-Server-JSONRPC"
+)

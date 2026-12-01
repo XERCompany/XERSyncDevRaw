@@ -1,0 +1,7 @@
+(
+"target" -> "libxdffileio0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.3-4"
+"url" -> "https://cnbi.epfl.ch/software/xdffileio.html"
+)

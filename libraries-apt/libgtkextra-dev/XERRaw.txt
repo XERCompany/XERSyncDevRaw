@@ -1,0 +1,7 @@
+(
+"target" -> "libgtkextra-dev"
+"deps" -> { "libgtkextra-3.0" }
+"mode" -> "apt"
+"version" -> "3.3.4-6"
+"url" -> "http://gtkextra.sourceforge.net/cms/"
+)

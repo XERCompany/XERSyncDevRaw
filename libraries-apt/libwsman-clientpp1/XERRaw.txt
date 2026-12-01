@@ -1,0 +1,7 @@
+(
+"target" -> "libwsman-clientpp1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libwsman1" }
+"mode" -> "apt"
+"version" -> "2.6.5-0ubuntu6"
+"url" -> "http://openwsman.github.io/"
+)

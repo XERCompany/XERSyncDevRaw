@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libavro"
+"deps" -> { "mingw-w64-clang-x86_64-fmt"; "mingw-w64-clang-x86_64-boost-libs"; "mingw-w64-clang-x86_64-jansson"; "mingw-w64-clang-x86_64-snappy"; "mingw-w64-clang-x86_64-xz"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.12.0-4"
+"url" -> "https://avro.apache.org/"
+)

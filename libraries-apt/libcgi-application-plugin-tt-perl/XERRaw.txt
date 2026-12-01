@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-tt-perl"
+"deps" -> { "libcgi-application-perl"; "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "1.05+~cs1.2-1"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-TT"
+)

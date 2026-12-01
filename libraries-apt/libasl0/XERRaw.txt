@@ -1,0 +1,7 @@
+(
+"target" -> "libasl0"
+"deps" -> { "libboost-filesystem1.74.0"; "libboost-program-options1.74.0"; "libc6"; "libgcc-s1"; "libmatio11"; "libstdc++6"; "libvtk9.1" }
+"mode" -> "apt"
+"version" -> "0.1.7-4"
+"url" -> "http://asl.org.il"
+)

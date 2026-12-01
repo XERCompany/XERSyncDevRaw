@@ -1,0 +1,7 @@
+(
+"target" -> "libdolfinx-dev"
+"deps" -> { "libdolfinx-real-dev"; "libboost-chrono-dev"; "libboost-dev"; "libboost-filesystem-dev"; "libboost-iostreams-dev"; "libboost-math-dev"; "libboost-mpi-dev"; "libboost-program-options-dev"; "libboost-serialization-dev"; "libboost-thread-dev"; "libboost-timer-dev"; "libeigen3-dev"; "libhdf5-mpi-dev"; "libsuitesparse-dev"; "libscotch-dev"; "libxml2-dev"; "libxtensor-dev"; "libxsimd-dev" }
+"mode" -> "apt"
+"version" -> "1:0.3.0-13build1"
+"url" -> "http://fenicsproject.org"
+)

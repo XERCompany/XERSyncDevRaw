@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-failwarnings-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8-1"
+"url" -> "https://metacpan.org/release/Test-FailWarnings"
+)

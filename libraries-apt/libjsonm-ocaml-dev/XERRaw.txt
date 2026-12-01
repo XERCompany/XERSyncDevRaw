@@ -1,0 +1,7 @@
+(
+"target" -> "libjsonm-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.1-2.1build2"
+"url" -> "http://erratique.ch/software/jsonm"
+)

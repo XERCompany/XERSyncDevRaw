@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-memorygrowth-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.04-1"
+"url" -> "https://metacpan.org/release/Test-MemoryGrowth"
+)

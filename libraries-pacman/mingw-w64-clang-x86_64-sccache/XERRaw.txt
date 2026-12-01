@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sccache"
+"deps" -> { "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "0.20.1-1"
+"url" -> "https://github.com/mozilla/sccache"
+)

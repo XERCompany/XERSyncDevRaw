@@ -1,0 +1,7 @@
+(
+"target" -> "libtimblserver4"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libticcutils8"; "libtimbl4"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1.14-3"
+"url" -> "https://languagemachines.github.io/timbl/"
+)

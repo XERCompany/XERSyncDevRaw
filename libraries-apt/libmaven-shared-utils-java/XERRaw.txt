@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-shared-utils-java"
+"deps" -> { "libcommons-io-java" }
+"mode" -> "apt"
+"version" -> "3.3.0-1"
+"url" -> "http://maven.apache.org/shared/maven-shared-utils/"
+)

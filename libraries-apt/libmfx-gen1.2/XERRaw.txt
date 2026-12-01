@@ -1,0 +1,7 @@
+(
+"target" -> "libmfx-gen1.2"
+"deps" -> { "libc6"; "libdrm2"; "libgcc-s1"; "libstdc++6"; "libva-drm2"; "libva2" }
+"mode" -> "apt"
+"version" -> "22.3.2-1"
+"url" -> "https://github.com/oneapi-src/oneVPL-intel-gpu"
+)

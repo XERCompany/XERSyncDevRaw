@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-authorization-perl"
+"deps" -> { "libcgi-application-basic-plugin-bundle-perl"; "libcgi-application-perl"; "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "0.07+~cs0.1-1"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-Authorization"
+)

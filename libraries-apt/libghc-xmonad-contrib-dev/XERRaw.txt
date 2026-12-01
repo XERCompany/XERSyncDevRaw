@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-xmonad-contrib-dev"
+"deps" -> { "libx11-dev"; "libxinerama-dev"; "libc6"; "libgmp10"; "libx11-6"; "libxext6"; "libxft2"; "libxinerama1"; "libxrandr2"; "libxss1" }
+"mode" -> "apt"
+"version" -> "0.16-1build1"
+"url" -> "https://xmonad.org/"
+)

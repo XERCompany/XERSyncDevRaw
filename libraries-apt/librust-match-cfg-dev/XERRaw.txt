@@ -1,0 +1,7 @@
+(
+"target" -> "librust-match-cfg-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.0-4"
+"url" -> "https://github.com/gnzlbg/match_cfg"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libaa-bin"
+"deps" -> { "libaa1"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.4p5-50build1"
+"url" -> "http://aa-project.sourceforge.net/aalib/"
+)

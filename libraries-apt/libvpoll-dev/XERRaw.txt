@@ -1,0 +1,7 @@
+(
+"target" -> "libvpoll-dev"
+"deps" -> { "libvpoll0" }
+"mode" -> "apt"
+"version" -> "0.1-2"
+"url" -> "http://www.virtualsquare.org/"
+)

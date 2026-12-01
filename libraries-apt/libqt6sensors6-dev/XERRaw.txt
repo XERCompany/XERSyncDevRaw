@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6sensors6-dev"
+"deps" -> { "libqt6sensors6"; "libqt6sensorsquick6" }
+"mode" -> "apt"
+"version" -> "6.2.4-1"
+"url" -> "https://www.qt.io/developers/"
+)

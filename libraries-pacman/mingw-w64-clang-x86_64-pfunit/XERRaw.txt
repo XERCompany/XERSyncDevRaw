@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-pfunit"
+"deps" -> { "mingw-w64-clang-x86_64-fc-libs"; "mingw-w64-clang-x86_64-fargparse"; "mingw-w64-clang-x86_64-gftl"; "mingw-w64-clang-x86_64-gftl-shared"; "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "4.22.0-1"
+"url" -> "https://github.com/Goddard-Fortran-Ecosystem/pFUnit"
+)

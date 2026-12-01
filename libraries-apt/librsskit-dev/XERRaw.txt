@@ -1,0 +1,7 @@
+(
+"target" -> "librsskit-dev"
+"deps" -> { "librsskit0d"; "libgnustep-base-dev" }
+"mode" -> "apt"
+"version" -> "0.4-1build5"
+"url" -> "http://gap.nongnu.org/grr/"
+)

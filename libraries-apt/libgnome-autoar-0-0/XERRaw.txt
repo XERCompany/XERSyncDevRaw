@@ -1,0 +1,6 @@
+(
+"target" -> "libgnome-autoar-0-0"
+"deps" -> { "libarchive13"; "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "0.4.3-1"
+)

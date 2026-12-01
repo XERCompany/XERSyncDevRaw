@@ -1,0 +1,6 @@
+(
+"target" -> "librust-semver+serde-dev"
+"deps" -> { "librust-semver-dev" }
+"mode" -> "apt"
+"version" -> "1.0.4-1"
+)

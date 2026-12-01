@@ -1,0 +1,7 @@
+(
+"target" -> "librtklib-dev"
+"deps" -> { "librtklib1" }
+"mode" -> "apt"
+"version" -> "2.4.3.b34+dfsg-1"
+"url" -> "http://www.rtklib.com"
+)

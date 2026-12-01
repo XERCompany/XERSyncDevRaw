@@ -1,0 +1,7 @@
+(
+"target" -> "libtinyxml2.6.2v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.6.2-6"
+"url" -> "http://www.grinninglizard.com/tinyxml/"
+)

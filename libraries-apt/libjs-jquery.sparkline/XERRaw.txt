@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery.sparkline"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "2.1.2-3"
+"url" -> "https://omnipotent.net/jquery.sparkline"
+)

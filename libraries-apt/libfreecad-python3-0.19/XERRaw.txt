@@ -1,0 +1,7 @@
+(
+"target" -> "libfreecad-python3-0.19"
+"deps" -> { "libboost-filesystem1.74.0"; "libboost-program-options1.74.0"; "libboost-thread1.74.0"; "libc6"; "libcoin80c"; "libfreetype6"; "libgcc-s1"; "libgl1"; "libglu1-mesa"; "libmedc11"; "libocct-data-exchange-7.5"; "libocct-foundation-7.5"; "libocct-modeling-algorithms-7.5"; "libocct-modeling-data-7.5"; "libocct-ocaf-7.5"; "libocct-visualization-7.5"; "libopengl0"; "libpyside2-py3-5.15"; "libpython3.10"; "libqt5concurrent5"; "libqt5core5a"; "libqt5gui5"; "libqt5network5"; "libqt5opengl5"; "libqt5printsupport5"; "libqt5svg5"; "libqt5webkit5"; "libqt5widgets5"; "libqt5xml5"; "libqt5xmlpatterns5"; "libshiboken2-py3-5.15"; "libspnav0"; "libstdc++6"; "libvtk9.1"; "libxerces-c3.2"; "libzipios++0v5" }
+"mode" -> "apt"
+"version" -> "0.19.2+dfsg1-3ubuntu1"
+"url" -> "https://freecadweb.org/"
+)

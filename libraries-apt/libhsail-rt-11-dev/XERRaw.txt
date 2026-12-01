@@ -1,0 +1,7 @@
+(
+"target" -> "libhsail-rt-11-dev"
+"deps" -> { "libgcc-11-dev"; "libhsail-rt0" }
+"mode" -> "apt"
+"version" -> "11.2.0-19ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

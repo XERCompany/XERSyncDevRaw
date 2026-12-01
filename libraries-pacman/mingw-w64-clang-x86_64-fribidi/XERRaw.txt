@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-fribidi"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.0.18-1"
+"url" -> "https://github.com/fribidi/fribidi"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "lib32lsan0"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "12-20220319-1ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

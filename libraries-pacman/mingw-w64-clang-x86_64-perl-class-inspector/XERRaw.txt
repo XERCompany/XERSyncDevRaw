@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-class-inspector"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "1.36-4"
+"url" -> "https://metacpan.org/dist/Class-Inspector"
+)

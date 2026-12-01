@@ -1,0 +1,7 @@
+(
+"target" -> "libbson-perl"
+"deps" -> { "libboolean-perl"; "libcrypt-urandom-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libtie-ixhash-perl" }
+"mode" -> "apt"
+"version" -> "1.12.2-1"
+"url" -> "https://metacpan.org/release/BSON"
+)

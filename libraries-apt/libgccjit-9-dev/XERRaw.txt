@@ -1,0 +1,7 @@
+(
+"target" -> "libgccjit-9-dev"
+"deps" -> { "libgccjit0" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

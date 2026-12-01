@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-pseudopod-perl"
+"deps" -> { "libhtml-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.19-1"
+"url" -> "https://metacpan.org/release/Pod-PseudoPod"
+)

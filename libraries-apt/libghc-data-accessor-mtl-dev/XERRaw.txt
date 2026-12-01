@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-data-accessor-mtl-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.0.4-11build2"
+"url" -> "http://www.haskell.org/haskellwiki/Record_access"
+)

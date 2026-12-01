@@ -1,0 +1,7 @@
+(
+"target" -> "libretro-snes9x"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.53+git20160522-1build1"
+"url" -> "http://www.snes9x.com"
+)

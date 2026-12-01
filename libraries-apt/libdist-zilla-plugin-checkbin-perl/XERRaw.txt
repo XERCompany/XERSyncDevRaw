@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-checkbin-perl"
+"deps" -> { "libdevel-checkbin-perl"; "libdist-zilla-perl"; "libmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.008-1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-CheckBin"
+)

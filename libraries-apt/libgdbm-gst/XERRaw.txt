@@ -1,0 +1,7 @@
+(
+"target" -> "libgdbm-gst"
+"deps" -> { "libc6"; "libgdbm6" }
+"mode" -> "apt"
+"version" -> "3.2.5-1.3ubuntu1"
+"url" -> "http://smalltalk.gnu.org"
+)

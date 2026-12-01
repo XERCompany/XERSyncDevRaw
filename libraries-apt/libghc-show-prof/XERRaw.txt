@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-show-prof"
+"deps" -> { "libghc-show-dev" }
+"mode" -> "apt"
+"version" -> "0.6-10build2"
+"url" -> "http://hackage.haskell.org/package/show"
+)

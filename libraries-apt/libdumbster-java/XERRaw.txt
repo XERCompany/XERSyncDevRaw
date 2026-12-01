@@ -1,0 +1,7 @@
+(
+"target" -> "libdumbster-java"
+"deps" -> { "libmail-java" }
+"mode" -> "apt"
+"version" -> "1.6+debian-4"
+"url" -> "http://quintanasoft.com/dumbster/"
+)

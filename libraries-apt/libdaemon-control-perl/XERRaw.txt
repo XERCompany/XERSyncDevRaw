@@ -1,0 +1,7 @@
+(
+"target" -> "libdaemon-control-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.001010-1"
+"url" -> "https://metacpan.org/release/Daemon-Control"
+)

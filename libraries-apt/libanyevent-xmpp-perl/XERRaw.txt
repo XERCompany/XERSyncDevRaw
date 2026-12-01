@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-xmpp-perl"
+"deps" -> { "libanyevent-perl"; "libauthen-sasl-perl"; "libnet-libidn-perl"; "libnet-ssleay-perl"; "libobject-event-perl"; "libxml-parser-perl"; "libxml-writer-perl" }
+"mode" -> "apt"
+"version" -> "0.55-5"
+"url" -> "https://metacpan.org/release/AnyEvent-XMPP"
+)

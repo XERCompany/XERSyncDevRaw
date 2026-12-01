@@ -1,0 +1,7 @@
+(
+"target" -> "liblemonldap-ng-portal-perl"
+"deps" -> { "libclone-perl"; "liblemonldap-ng-handler-perl"; "libjs-bootstrap4"; "libjs-cryptojs"; "libjs-jquery"; "libjs-jquery-ui"; "libjs-jquery-cookie"; "libtext-unidecode-perl"; "libregexp-assemble-perl"; "libemail-date-format-perl" }
+"mode" -> "apt"
+"version" -> "2.0.13+ds-3ubuntu1"
+"url" -> "https://lemonldap-ng.org/"
+)

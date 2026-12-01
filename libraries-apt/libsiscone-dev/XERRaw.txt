@@ -1,0 +1,7 @@
+(
+"target" -> "libsiscone-dev"
+"deps" -> { "libsiscone0v5" }
+"mode" -> "apt"
+"version" -> "3.0.5-1"
+"url" -> "http://projects.hepforge.org/siscone/"
+)

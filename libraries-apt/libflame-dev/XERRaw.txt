@@ -1,0 +1,7 @@
+(
+"target" -> "libflame-dev"
+"deps" -> { "libflame1" }
+"mode" -> "apt"
+"version" -> "5.2.0-3ubuntu3"
+"url" -> "https://github.com/flame/libflame"
+)

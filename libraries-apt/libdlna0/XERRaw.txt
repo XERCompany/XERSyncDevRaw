@@ -1,0 +1,7 @@
+(
+"target" -> "libdlna0"
+"deps" -> { "libavformat58"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.2.4-0ubuntu7"
+"url" -> "http://libdlna.geexbox.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-validate-perl"
+"deps" -> { "liblog-trace-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "1.025-3"
+"url" -> "https://metacpan.org/release/XML-Validate"
+)

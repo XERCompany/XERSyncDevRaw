@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-view-mason-perl"
+"deps" -> { "libcatalyst-perl"; "libhtml-mason-perl"; "libmro-compat-perl" }
+"mode" -> "apt"
+"version" -> "0.19-1.1"
+"url" -> "https://metacpan.org/release/Catalyst-View-Mason"
+)

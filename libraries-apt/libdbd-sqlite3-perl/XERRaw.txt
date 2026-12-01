@@ -1,0 +1,7 @@
+(
+"target" -> "libdbd-sqlite3-perl"
+"deps" -> { "libc6"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "1.70-3build1"
+"url" -> "https://metacpan.org/release/DBD-SQLite"
+)

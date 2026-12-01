@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-box-perl"
+"deps" -> { "libdevel-globaldestruction-perl"; "libfile-remove-perl"; "libio-stringy-perl"; "libmail-message-perl"; "libmail-transport-perl"; "libobject-realize-later-perl" }
+"mode" -> "apt"
+"version" -> "3.009-1"
+"url" -> "http://perl.overmeer.net/mailbox/"
+)

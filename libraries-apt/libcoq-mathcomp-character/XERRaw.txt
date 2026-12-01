@@ -1,0 +1,7 @@
+(
+"target" -> "libcoq-mathcomp-character"
+"deps" -> { "libcoq-mathcomp-field" }
+"mode" -> "apt"
+"version" -> "1.14.0-7"
+"url" -> "https://math-comp.github.io/math-comp/"
+)

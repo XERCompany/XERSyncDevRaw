@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-datetime-locale"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-file-sharedir"; "mingw-w64-clang-x86_64-perl-file-sharedir-install"; "mingw-w64-clang-x86_64-perl-list-moreutils"; "mingw-w64-clang-x86_64-perl-params-validationcompiler" }
+"mode" -> "pacman"
+"version" -> "1.47-1"
+"url" -> "https://metacpan.org/dist/DateTime-Locale"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-void-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.7.3-2build2"
+"url" -> "http://github.com/ekmett/void"
+)

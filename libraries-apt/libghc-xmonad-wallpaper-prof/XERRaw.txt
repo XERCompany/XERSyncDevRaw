@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-xmonad-wallpaper-prof"
+"deps" -> { "libghc-xmonad-wallpaper-dev" }
+"mode" -> "apt"
+"version" -> "0.0.1.4-7build2"
+"url" -> "https://hackage.haskell.org/package/xmonad-wallpaper"
+)

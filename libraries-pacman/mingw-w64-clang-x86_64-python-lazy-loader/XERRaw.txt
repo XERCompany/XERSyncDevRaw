@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-lazy-loader"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-packaging" }
+"mode" -> "pacman"
+"version" -> "0.6-1"
+"url" -> "https://github.com/scientific-python/lazy_loader"
+)

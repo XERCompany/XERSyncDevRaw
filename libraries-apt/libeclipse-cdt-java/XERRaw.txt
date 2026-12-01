@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-cdt-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "9.9.0-5"
+"url" -> "http://www.eclipse.org/cdt/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hedis-prof"
+"deps" -> { "libghc-hedis-dev" }
+"mode" -> "apt"
+"version" -> "0.12.14-1build2"
+"url" -> "https://github.com/informatikr/hedis"
+)

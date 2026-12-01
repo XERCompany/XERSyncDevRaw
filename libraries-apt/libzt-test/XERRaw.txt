@@ -1,0 +1,7 @@
+(
+"target" -> "libzt-test"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.3.1-4"
+"url" -> "https://github.com/zyga/libzt"
+)

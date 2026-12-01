@@ -1,0 +1,7 @@
+(
+"target" -> "libjose0"
+"deps" -> { "libc6"; "libjansson4"; "libssl3" }
+"mode" -> "apt"
+"version" -> "11-2"
+"url" -> "https://github.com/latchset/jose"
+)

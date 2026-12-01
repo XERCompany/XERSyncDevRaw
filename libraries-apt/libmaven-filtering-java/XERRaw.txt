@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-filtering-java"
+"deps" -> { "libmaven-shared-utils-java"; "libmaven3-core-java"; "libplexus-build-api-java"; "libplexus-interpolation-java" }
+"mode" -> "apt"
+"version" -> "3.1.1-1"
+"url" -> "http://maven.apache.org/shared/maven-filtering/"
+)

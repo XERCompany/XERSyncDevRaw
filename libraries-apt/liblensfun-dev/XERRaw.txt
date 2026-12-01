@@ -1,0 +1,7 @@
+(
+"target" -> "liblensfun-dev"
+"deps" -> { "liblensfun1" }
+"mode" -> "apt"
+"version" -> "0.3.2-6"
+"url" -> "https://lensfun.github.io/"
+)

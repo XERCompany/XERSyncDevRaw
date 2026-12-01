@@ -1,0 +1,7 @@
+(
+"target" -> "libmrm4"
+"deps" -> { "libc6"; "libx11-6"; "libxm4"; "libxt6" }
+"mode" -> "apt"
+"version" -> "2.3.8-3"
+"url" -> "https://motif.ics.com/"
+)

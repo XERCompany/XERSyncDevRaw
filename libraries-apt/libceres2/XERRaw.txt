@@ -1,0 +1,7 @@
+(
+"target" -> "libceres2"
+"deps" -> { "libblas3"; "libc6"; "libcholmod3"; "libcxsparse3"; "libgcc-s1"; "libgoogle-glog0v5"; "liblapack3"; "libspqr2"; "libstdc++6"; "libunwind8" }
+"mode" -> "apt"
+"version" -> "2.0.0+dfsg1-5"
+"url" -> "http://ceres-solver.org"
+)

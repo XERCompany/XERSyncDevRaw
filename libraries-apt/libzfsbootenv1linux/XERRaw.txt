@@ -1,0 +1,7 @@
+(
+"target" -> "libzfsbootenv1linux"
+"deps" -> { "libc6"; "libnvpair3linux"; "libzfs4linux" }
+"mode" -> "apt"
+"version" -> "2.1.5-1ubuntu6~22.04.7"
+"url" -> "https://zfsonlinux.org/"
+)

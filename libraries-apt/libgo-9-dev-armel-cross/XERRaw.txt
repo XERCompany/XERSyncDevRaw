@@ -1,0 +1,7 @@
+(
+"target" -> "libgo-9-dev-armel-cross"
+"deps" -> { "libgcc-9-dev-armel-cross"; "libgo14-armel-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

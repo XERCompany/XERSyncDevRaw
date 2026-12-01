@@ -1,0 +1,7 @@
+(
+"target" -> "libmiroil1"
+"deps" -> { "libc6"; "libgcc-s1"; "libgles2"; "libmiral4"; "libmircommon8"; "libmircore1"; "libmirplatform23"; "libmirserver57"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.7.0-0ubuntu3"
+"url" -> "https://mir-server.io/"
+)

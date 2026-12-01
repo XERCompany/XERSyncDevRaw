@@ -1,0 +1,7 @@
+(
+"target" -> "libfko3-dev"
+"deps" -> { "libfko3" }
+"mode" -> "apt"
+"version" -> "2.6.10-13build1"
+"url" -> "https://www.cipherdyne.com/fwknop/"
+)

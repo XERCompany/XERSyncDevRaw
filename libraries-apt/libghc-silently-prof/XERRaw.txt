@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-silently-prof"
+"deps" -> { "libghc-silently-dev" }
+"mode" -> "apt"
+"version" -> "1.2.5.1-1build2"
+"url" -> "https://github.com/hspec/silently"
+)

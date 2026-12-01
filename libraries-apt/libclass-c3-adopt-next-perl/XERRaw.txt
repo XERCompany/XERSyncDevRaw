@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-c3-adopt-next-perl"
+"deps" -> { "libmro-compat-perl" }
+"mode" -> "apt"
+"version" -> "0.14-1"
+"url" -> "https://metacpan.org/release/Class-C3-Adopt-NEXT"
+)

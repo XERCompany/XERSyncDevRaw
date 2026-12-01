@@ -1,0 +1,7 @@
+(
+"target" -> "libtrilinos-globipack-13.2"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "13.2.0-1ubuntu1"
+"url" -> "https://trilinos.github.io/"
+)

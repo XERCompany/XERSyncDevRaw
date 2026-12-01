@@ -1,0 +1,6 @@
+(
+"target" -> "librust-tendril+encoding-dev"
+"deps" -> { "librust-tendril-dev" }
+"mode" -> "apt"
+"version" -> "0.4.0-1"
+)

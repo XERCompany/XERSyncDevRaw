@@ -1,0 +1,7 @@
+(
+"target" -> "libcdi-api-java"
+"deps" -> { "libatinject-jsr330-api-java"; "libgeronimo-interceptor-3.0-spec-java" }
+"mode" -> "apt"
+"version" -> "1.2-3"
+"url" -> "http://cdi-spec.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpath-class-file-stat-perl"
+"deps" -> { "libpath-class-perl" }
+"mode" -> "apt"
+"version" -> "0.05-1.1"
+"url" -> "https://metacpan.org/release/Path-Class-File-Stat/"
+)

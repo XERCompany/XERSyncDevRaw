@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-validaterm-perl"
+"deps" -> { "libcgi-application-perl"; "libhtml-fillinform-perl"; "libdata-formvalidator-perl" }
+"mode" -> "apt"
+"version" -> "2.5-3.1"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-ValidateRM"
+)

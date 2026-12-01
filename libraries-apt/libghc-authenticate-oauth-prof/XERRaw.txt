@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-authenticate-oauth-prof"
+"deps" -> { "libghc-authenticate-oauth-dev" }
+"mode" -> "apt"
+"version" -> "1.6.0.1-2build5"
+"url" -> "https://github.com/yesodweb/authenticate"
+)

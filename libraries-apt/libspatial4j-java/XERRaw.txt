@@ -1,0 +1,7 @@
+(
+"target" -> "libspatial4j-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8-1"
+"url" -> "https://github.com/locationtech/spatial4j"
+)

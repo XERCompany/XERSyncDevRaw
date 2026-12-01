@@ -1,0 +1,7 @@
+(
+"target" -> "libvala-0.56-dev"
+"deps" -> { "libvala-0.56-0"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.56.0-1"
+"url" -> "https://wiki.gnome.org/Projects/Vala/"
+)

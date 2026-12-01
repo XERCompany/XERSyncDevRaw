@@ -1,0 +1,7 @@
+(
+"target" -> "libjerasure-dev"
+"deps" -> { "libgf-complete-dev"; "libjerasure2" }
+"mode" -> "apt"
+"version" -> "2.0.0+2017.04.10.git.de1739cc84-2build2"
+"url" -> "http://jerasure.org/"
+)

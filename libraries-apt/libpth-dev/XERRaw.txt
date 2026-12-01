@@ -1,0 +1,7 @@
+(
+"target" -> "libpth-dev"
+"deps" -> { "libpth20" }
+"mode" -> "apt"
+"version" -> "2.0.7-22"
+"url" -> "https://www.gnu.org/software/pth/"
+)

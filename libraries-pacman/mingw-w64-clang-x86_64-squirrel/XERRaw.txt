@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-squirrel"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.2-3"
+"url" -> "http://www.squirrel-lang.org"
+)

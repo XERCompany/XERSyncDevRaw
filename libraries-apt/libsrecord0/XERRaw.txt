@@ -1,0 +1,7 @@
+(
+"target" -> "libsrecord0"
+"deps" -> { "libc6"; "libgcc-s1"; "libgcrypt20"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.64-3"
+"url" -> "http://srecord.sourceforge.net"
+)

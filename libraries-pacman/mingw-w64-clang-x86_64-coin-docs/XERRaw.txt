@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-coin-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.0.10-1"
+"url" -> "https://github.com/coin3d/coin"
+)

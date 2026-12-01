@@ -1,0 +1,7 @@
+(
+"target" -> "libsql-abstract-more-perl"
+"deps" -> { "libmro-compat-perl"; "libnamespace-clean-perl"; "libparams-validate-perl"; "libsql-abstract-perl" }
+"mode" -> "apt"
+"version" -> "1.37-1"
+"url" -> "https://metacpan.org/release/SQL-Abstract-More"
+)

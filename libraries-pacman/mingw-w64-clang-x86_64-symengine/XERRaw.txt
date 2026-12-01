@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-symengine"
+"deps" -> { "mingw-w64-clang-x86_64-flint"; "mingw-w64-clang-x86_64-gmp"; "mingw-w64-clang-x86_64-gmp-ecm"; "mingw-w64-clang-x86_64-llvm-libs"; "mingw-w64-clang-x86_64-mpc"; "mingw-w64-clang-x86_64-mpfr"; "mingw-w64-clang-x86_64-primesieve" }
+"mode" -> "pacman"
+"version" -> "0.15.0-2"
+"url" -> "https://symengine.org/"
+)

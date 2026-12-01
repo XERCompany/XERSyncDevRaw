@@ -1,0 +1,6 @@
+(
+"target" -> "libzephyr-dev"
+"deps" -> { "libzephyr4"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "3.1.2-1build3"
+)

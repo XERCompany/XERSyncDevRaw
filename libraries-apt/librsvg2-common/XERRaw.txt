@@ -1,0 +1,7 @@
+(
+"target" -> "librsvg2-common"
+"deps" -> { "librsvg2-2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "2.52.5+dfsg-3ubuntu0.2"
+"url" -> "https://wiki.gnome.org/Projects/LibRsvg"
+)

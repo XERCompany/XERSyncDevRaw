@@ -1,0 +1,7 @@
+(
+"target" -> "liboce-ocaf11"
+"deps" -> { "libc6"; "libgcc-s1"; "liboce-foundation11"; "liboce-modeling11"; "liboce-ocaf-lite11"; "liboce-visualization11"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.18.3-2"
+"url" -> "https://github.com/tpaviot/oce/wiki"
+)

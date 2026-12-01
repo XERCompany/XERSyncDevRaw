@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-jdt-junit4-runtime-java"
+"deps" -> { "libeclipse-jdt-junit-runtime-java" }
+"mode" -> "apt"
+"version" -> "1.2.0+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/jdt/ui/"
+)

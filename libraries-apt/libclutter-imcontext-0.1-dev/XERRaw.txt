@@ -1,0 +1,7 @@
+(
+"target" -> "libclutter-imcontext-0.1-dev"
+"deps" -> { "libclutter-imcontext-0.1-0"; "libclutter-1.0-dev"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.1.4-3.1"
+"url" -> "http://www.clutter-project.org/"
+)

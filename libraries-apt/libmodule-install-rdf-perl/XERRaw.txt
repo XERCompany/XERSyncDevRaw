@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-install-rdf-perl"
+"deps" -> { "libmodule-install-perl"; "libmodule-runtime-perl"; "libobject-id-perl"; "librdf-trine-perl"; "liburi-perl"; "librdf-trin3-perl" }
+"mode" -> "apt"
+"version" -> "0.009-1.1"
+"url" -> "https://metacpan.org/release/Module-Install-RDF"
+)

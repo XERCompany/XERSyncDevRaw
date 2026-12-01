@@ -1,0 +1,7 @@
+(
+"target" -> "liblingua-en-findnumber-perl"
+"deps" -> { "liblingua-en-words2nums-perl" }
+"mode" -> "apt"
+"version" -> "1.32-1"
+"url" -> "https://metacpan.org/release/Lingua-EN-FindNumber"
+)

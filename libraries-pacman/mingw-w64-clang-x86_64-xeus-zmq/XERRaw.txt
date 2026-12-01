@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-xeus-zmq"
+"deps" -> { "mingw-w64-clang-x86_64-nlohmann-json"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-xeus"; "mingw-w64-clang-x86_64-zeromq" }
+"mode" -> "pacman"
+"version" -> "4.0.1-2"
+"url" -> "https://xeus-zmq.readthedocs.io/"
+)

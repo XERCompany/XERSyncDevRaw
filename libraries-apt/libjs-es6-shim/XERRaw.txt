@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-es6-shim"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.35.6+ds-3"
+"url" -> "https://github.com/paulmillr/es6-shim/"
+)

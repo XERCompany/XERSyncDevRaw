@@ -1,0 +1,7 @@
+(
+"target" -> "libn32go-9-dev-mips64-cross"
+"deps" -> { "libn32gcc-9-dev-mips64-cross"; "libn32go14-mips64-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

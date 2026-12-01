@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5compactdisc-dev"
+"deps" -> { "libkf5compactdisc5"; "libkf5i18n-dev"; "libkf5solid-dev"; "libphonon4qt5-dev" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://invent.kde.org/multimedia/libkcompactdisc"
+)

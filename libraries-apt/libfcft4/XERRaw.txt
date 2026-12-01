@@ -1,0 +1,7 @@
+(
+"target" -> "libfcft4"
+"deps" -> { "libc6"; "libfontconfig1"; "libfreetype6"; "libharfbuzz0b"; "libpixman-1-0" }
+"mode" -> "apt"
+"version" -> "3.0.1-2"
+"url" -> "https://codeberg.org/dnkl/fcft/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmemcached-tools"
+"deps" -> { "libc6"; "libgcc-s1"; "libmemcached11"; "libmemcachedutil2"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.18-4.2ubuntu4"
+"url" -> "http://libmemcached.org/libMemcached.html"
+)

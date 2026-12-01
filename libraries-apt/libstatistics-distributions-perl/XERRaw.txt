@@ -1,0 +1,7 @@
+(
+"target" -> "libstatistics-distributions-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.02-1.1"
+"url" -> "http://search.cpan.org/dist/Statistics-Distributions/"
+)

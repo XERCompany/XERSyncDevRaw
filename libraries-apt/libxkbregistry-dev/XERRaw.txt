@@ -1,0 +1,7 @@
+(
+"target" -> "libxkbregistry-dev"
+"deps" -> { "libxkbcommon-dev"; "libxkbregistry0"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "1.4.0-1"
+"url" -> "http://www.xkbcommon.org/"
+)

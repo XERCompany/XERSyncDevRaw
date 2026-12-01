@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-doclayout-prof"
+"deps" -> { "libghc-doclayout-dev" }
+"mode" -> "apt"
+"version" -> "0.3-1build2"
+"url" -> "https://github.com/jgm/doclayout"
+)

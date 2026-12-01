@@ -1,0 +1,7 @@
+(
+"target" -> "librygel-renderer-gst-2.6-2"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgstreamer-plugins-base1.0-0"; "libgstreamer1.0-0"; "libgupnp-av-1.0-3"; "librygel-core-2.6-2"; "librygel-renderer-2.6-2" }
+"mode" -> "apt"
+"version" -> "0.40.3-1ubuntu2"
+"url" -> "https://wiki.gnome.org/Projects/Rygel"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-showtable-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.6-1.1"
+"url" -> "https://metacpan.org/release/Data-ShowTable/"
+)

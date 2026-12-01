@@ -1,0 +1,7 @@
+(
+"target" -> "libsigrokdecode-dev"
+"deps" -> { "libsigrokdecode4"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.5.3-2ubuntu1"
+"url" -> "http://sigrok.org/wiki/Libsigrokdecode"
+)

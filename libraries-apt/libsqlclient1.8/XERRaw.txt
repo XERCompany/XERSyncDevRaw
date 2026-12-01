@@ -1,0 +1,7 @@
+(
+"target" -> "libsqlclient1.8"
+"deps" -> { "libc6"; "libecpg6"; "libgcc-s1"; "libgnustep-base1.28"; "libmysqlclient21"; "libobjc4"; "libperformance0.5"; "libpq5"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "1.8.1-3build7"
+"url" -> "http://gnustep.org"
+)

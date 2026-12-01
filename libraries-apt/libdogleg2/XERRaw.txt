@@ -1,0 +1,7 @@
+(
+"target" -> "libdogleg2"
+"deps" -> { "libc6"; "libcholmod3"; "liblapack3"; "libsuitesparseconfig5" }
+"mode" -> "apt"
+"version" -> "0.15.4-2"
+"url" -> "https://github.com/dkogan/libdogleg"
+)

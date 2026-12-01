@@ -1,0 +1,7 @@
+(
+"target" -> "libcolpack0v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libgomp1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.10-6"
+"url" -> "https://cscapes.cs.purdue.edu/coloringpage/"
+)

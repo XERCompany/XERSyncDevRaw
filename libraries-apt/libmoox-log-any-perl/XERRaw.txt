@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-log-any-perl"
+"deps" -> { "liblog-any-perl"; "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.004004-1.1"
+"url" -> "https://github.com/cazador481/MooX-Log-Any"
+)

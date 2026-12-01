@@ -1,0 +1,7 @@
+(
+"target" -> "libassimp-dev"
+"deps" -> { "libassimp5"; "libdraco-dev"; "libminizip-dev" }
+"mode" -> "apt"
+"version" -> "5.2.2~ds0-1"
+"url" -> "https://assimp.org"
+)

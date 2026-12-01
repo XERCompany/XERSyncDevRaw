@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-svn"
+"deps" -> { "libsvn1"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.14.1-3build4"
+"url" -> "http://subversion.apache.org/"
+)

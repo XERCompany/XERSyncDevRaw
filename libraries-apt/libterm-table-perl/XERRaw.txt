@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-table-perl"
+"deps" -> { "libimporter-perl" }
+"mode" -> "apt"
+"version" -> "0.016-1"
+"url" -> "https://metacpan.org/release/Term-Table"
+)

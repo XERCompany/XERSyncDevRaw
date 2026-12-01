@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-velocity-java"
+"deps" -> { "libcommons-collections3-java"; "libplexus-container-default-java" }
+"mode" -> "apt"
+"version" -> "1.2-3.1"
+"url" -> "https://codehaus-plexus.github.io/plexus-velocity/"
+)

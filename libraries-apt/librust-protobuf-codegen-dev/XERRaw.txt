@@ -1,0 +1,7 @@
+(
+"target" -> "librust-protobuf-codegen-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.25.2-1"
+"url" -> "https://github.com/stepancheg/rust-protobuf/"
+)

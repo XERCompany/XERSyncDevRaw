@@ -1,0 +1,7 @@
+(
+"target" -> "libecore-wl2-1"
+"deps" -> { "libc6"; "libecore-input1"; "libecore1"; "libeina1a"; "libwayland-client0"; "libwayland-server0"; "libxkbcommon0" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "https://www.enlightenment.org"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libendless-dev"
+"deps" -> { "libendless-0-0" }
+"mode" -> "apt"
+"version" -> "0~git20180727+ds-1.1"
+)

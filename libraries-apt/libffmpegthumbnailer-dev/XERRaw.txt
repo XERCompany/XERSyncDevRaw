@@ -1,0 +1,7 @@
+(
+"target" -> "libffmpegthumbnailer-dev"
+"deps" -> { "libffmpegthumbnailer4v5" }
+"mode" -> "apt"
+"version" -> "2.2.2+dfsg-1"
+"url" -> "https://github.com/dirkvdb/ffmpegthumbnailer"
+)

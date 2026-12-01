@@ -1,0 +1,7 @@
+(
+"target" -> "libgnokii7"
+"deps" -> { "libbluetooth3"; "libc6"; "libglib2.0-0"; "libical3"; "libpcsclite1"; "libusb-0.1-4"; "libxpm4" }
+"mode" -> "apt"
+"version" -> "0.6.31+dfsg-2ubuntu10"
+"url" -> "http://gnokii.org"
+)

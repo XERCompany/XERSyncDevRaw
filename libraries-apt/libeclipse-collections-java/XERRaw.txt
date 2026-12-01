@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-collections-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "11.0.0.M3-2"
+"url" -> "https://www.eclipse.org/collections/"
+)

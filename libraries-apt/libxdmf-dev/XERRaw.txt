@@ -1,0 +1,7 @@
+(
+"target" -> "libxdmf-dev"
+"deps" -> { "libxdmf3"; "libgzstream-dev" }
+"mode" -> "apt"
+"version" -> "3.0+git20190531-10build1"
+"url" -> "http://www.xdmf.org/"
+)

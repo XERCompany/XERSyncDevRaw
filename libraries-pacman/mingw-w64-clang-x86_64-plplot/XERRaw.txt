@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-plplot"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-fc-libs"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-libgd"; "mingw-w64-clang-x86_64-libharu"; "mingw-w64-clang-x86_64-lua"; "mingw-w64-clang-x86_64-pango"; "mingw-w64-clang-x86_64-qt5-svg"; "mingw-w64-clang-x86_64-shapelib"; "mingw-w64-clang-x86_64-tk"; "mingw-w64-clang-x86_64-wxwidgets3.2-msw-libs"; "mingw-w64-clang-x86_64-qhull" }
+"mode" -> "pacman"
+"version" -> "5.15.0-28"
+"url" -> "https://plplot.sourceforge.io/"
+)

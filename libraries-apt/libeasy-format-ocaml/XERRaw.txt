@@ -1,0 +1,7 @@
+(
+"target" -> "libeasy-format-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.3.2-1build3"
+"url" -> "https://github.com/ocaml-community/easy-format"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libopenni2-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libjpeg8"; "libstdc++6"; "libudev1"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "2.2.0.33+dfsg-15"
+"url" -> "https://structure.io/openni"
+)

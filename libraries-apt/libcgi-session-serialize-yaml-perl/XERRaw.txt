@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-session-serialize-yaml-perl"
+"deps" -> { "libcgi-session-perl"; "libyaml-syck-perl" }
+"mode" -> "apt"
+"version" -> "4.26-3"
+"url" -> "https://metacpan.org/release/CGI-Session-Serialize-yaml"
+)

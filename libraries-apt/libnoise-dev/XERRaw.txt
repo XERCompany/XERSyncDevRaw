@@ -1,0 +1,7 @@
+(
+"target" -> "libnoise-dev"
+"deps" -> { "libnoise0" }
+"mode" -> "apt"
+"version" -> "1.0.0+repack-1build1"
+"url" -> "http://libnoise.sourceforge.net/"
+)

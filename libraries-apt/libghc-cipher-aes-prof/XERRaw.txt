@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cipher-aes-prof"
+"deps" -> { "libghc-cipher-aes-dev" }
+"mode" -> "apt"
+"version" -> "0.2.11-9build2"
+"url" -> "https://github.com/vincenthz/hs-cipher-aes"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgridtools-dev"
+"deps" -> { "libboost-dev" }
+"mode" -> "apt"
+"version" -> "2.0.0-3"
+"url" -> "https://gridtools.github.io/gridtools/latest/index.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-webrtc-audio-processing-1"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.3-5"
+"url" -> "https://freedesktop.org/software/pulseaudio/webrtc-audio-processing/"
+)

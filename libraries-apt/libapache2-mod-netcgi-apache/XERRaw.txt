@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-netcgi-apache"
+"deps" -> { "libocamlnet-ocaml-dev"; "libc6" }
+"mode" -> "apt"
+"version" -> "4.1.9-1build1"
+"url" -> "http://projects.camlcity.org/projects/ocamlnet.html"
+)

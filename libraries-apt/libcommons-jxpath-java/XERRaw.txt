@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-jxpath-java"
+"deps" -> { "libcommons-parent-java" }
+"mode" -> "apt"
+"version" -> "1.3-10"
+"url" -> "https://commons.apache.org/jxpath"
+)

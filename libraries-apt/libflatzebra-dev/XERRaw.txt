@@ -1,0 +1,7 @@
+(
+"target" -> "libflatzebra-dev"
+"deps" -> { "libflatzebra-0.1-2v5" }
+"mode" -> "apt"
+"version" -> "0.1.7-1build1"
+"url" -> "http://perso.b2b2c.ca/~sarrazip/dev/burgerspace.html"
+)

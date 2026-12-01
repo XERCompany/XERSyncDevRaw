@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-fake-httpd-perl"
+"deps" -> { "libhttp-daemon-perl"; "libplack-perl"; "libtest-tcp-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1"
+"url" -> "https://metacpan.org/release/Test-Fake-HTTPD"
+)

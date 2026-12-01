@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-yq"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.54.3-1"
+"url" -> "https://mikefarah.gitbook.io/yq/"
+)

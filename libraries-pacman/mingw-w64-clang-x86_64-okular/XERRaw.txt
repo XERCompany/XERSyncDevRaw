@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-okular"
+"deps" -> { "mingw-w64-clang-x86_64-breeze"; "mingw-w64-clang-x86_64-discount"; "mingw-w64-clang-x86_64-djvulibre"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-karchive"; "mingw-w64-clang-x86_64-kbookmarks"; "mingw-w64-clang-x86_64-kcolorscheme"; "mingw-w64-clang-x86_64-kcompletion"; "mingw-w64-clang-x86_64-kconfig"; "mingw-w64-clang-x86_64-kconfigwidgets"; "mingw-w64-clang-x86_64-kcoreaddons"; "mingw-w64-clang-x86_64-kcrash"; "mingw-w64-clang-x86_64-ki18n"; "mingw-w64-clang-x86_64-kio"; "mingw-w64-clang-x86_64-kitemviews"; "mingw-w64-clang-x86_64-kparts"; "mingw-w64-clang-x86_64-ktextwidgets"; "mingw-w64-clang-x86_64-kwidgetsaddons"; "mingw-w64-clang-x86_64-kwindowsystem"; "mingw-w64-clang-x86_64-kxmlgui"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libkexiv2"; "mingw-w64-clang-x86_64-libspectre"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-phonon"; "mingw-w64-clang-x86_64-poppler-qt6"; "mingw-w64-clang-x86_64-purpose"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-qt6-declarative"; "mingw-w64-clang-x86_64-qt6-speech"; "mingw-w64-clang-x86_64-qt6-svg"; "mingw-w64-clang-x86_64-threadweaver"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "26.08.3-1"
+"url" -> "https://apps.kde.org/okular/"
+)

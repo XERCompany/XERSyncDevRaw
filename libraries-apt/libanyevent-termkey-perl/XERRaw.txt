@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-termkey-perl"
+"deps" -> { "libanyevent-perl"; "libterm-termkey-perl" }
+"mode" -> "apt"
+"version" -> "0.02-3"
+"url" -> "https://metacpan.org/release/AnyEvent-TermKey"
+)

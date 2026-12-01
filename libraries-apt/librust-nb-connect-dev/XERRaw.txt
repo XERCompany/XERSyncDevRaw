@@ -1,0 +1,7 @@
+(
+"target" -> "librust-nb-connect-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.0-1"
+"url" -> "https://github.com/smol-rs/nb-connect"
+)

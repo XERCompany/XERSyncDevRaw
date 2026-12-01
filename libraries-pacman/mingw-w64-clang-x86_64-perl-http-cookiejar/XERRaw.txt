@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-http-cookiejar"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-http-date" }
+"mode" -> "pacman"
+"version" -> "0.014-2"
+"url" -> "https://metacpan.org/dist/HTTP-CookieJar"
+)

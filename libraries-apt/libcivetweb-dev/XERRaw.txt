@@ -1,0 +1,7 @@
+(
+"target" -> "libcivetweb-dev"
+"deps" -> { "libcivetweb1" }
+"mode" -> "apt"
+"version" -> "1.15+dfsg-3"
+"url" -> "https://github.com/civetweb/civetweb/"
+)

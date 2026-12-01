@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gsi-proxy-core-dev"
+"deps" -> { "libglobus-gsi-proxy-core0"; "libglobus-common-dev"; "libglobus-openssl-module-dev"; "libglobus-gsi-openssl-error-dev"; "libglobus-gsi-cert-utils-dev"; "libglobus-gsi-sysconfig-dev"; "libglobus-gsi-proxy-ssl-dev"; "libglobus-gsi-credential-dev"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "9.6-1build1"
+"url" -> "https://github.com/gridcf/gct/"
+)

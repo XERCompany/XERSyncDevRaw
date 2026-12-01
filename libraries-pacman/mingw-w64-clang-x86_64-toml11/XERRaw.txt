@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-toml11"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.4.0-1"
+"url" -> "https://toruniina.github.io/toml11/"
+)

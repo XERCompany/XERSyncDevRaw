@@ -1,0 +1,7 @@
+(
+"target" -> "liborc-0.4-dev-bin"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:0.4.32-2ubuntu0.1"
+"url" -> "https://cgit.freedesktop.org/gstreamer/orc"
+)

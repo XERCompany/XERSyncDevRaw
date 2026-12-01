@@ -1,0 +1,7 @@
+(
+"target" -> "libgaviotatb1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.4-2.1"
+"url" -> "https://sites.google.com/site/gaviotachessengine/"
+)

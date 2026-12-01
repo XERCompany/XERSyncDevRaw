@@ -1,0 +1,7 @@
+(
+"target" -> "libfm-qt-dev"
+"deps" -> { "libexif-dev"; "libfm-qt9"; "libmenu-cache-dev" }
+"mode" -> "apt"
+"version" -> "0.17.1-0ubuntu2"
+"url" -> "https://github.com/lxqt/libfm-qt"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-middleware-status-perl"
+"deps" -> { "libhttp-message-perl"; "libplack-perl" }
+"mode" -> "apt"
+"version" -> "1.101150-2.1"
+"url" -> "https://metacpan.org/release/Plack-Middleware-Status"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsord-0-0"
+"deps" -> { "libc6"; "libserd-0-0" }
+"mode" -> "apt"
+"version" -> "0.16.8-2"
+"url" -> "https://drobilla.net/software/sord/"
+)

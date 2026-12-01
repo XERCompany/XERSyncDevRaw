@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-email-java"
+"deps" -> { "libmail-java" }
+"mode" -> "apt"
+"version" -> "1.5-3"
+"url" -> "https://commons.apache.org/proper/commons-email/"
+)

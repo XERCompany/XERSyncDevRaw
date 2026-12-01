@@ -1,0 +1,7 @@
+(
+"target" -> "libuser1-dev"
+"deps" -> { "libglib2.0-dev"; "libuser1" }
+"mode" -> "apt"
+"version" -> "1:0.63~dfsg-4build1"
+"url" -> "https://pagure.io/libuser/"
+)

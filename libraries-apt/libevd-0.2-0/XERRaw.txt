@@ -1,0 +1,7 @@
+(
+"target" -> "libevd-0.2-0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgnutls30"; "libjson-glib-1.0-0"; "libsoup2.4-1"; "libuuid1" }
+"mode" -> "apt"
+"version" -> "0.2.0-1"
+"url" -> "https://github.com/elima/EventDance"
+)

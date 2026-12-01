@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-mbox-messageparser-perl"
+"deps" -> { "libfilehandle-unget-perl" }
+"mode" -> "apt"
+"version" -> "1.5111-2"
+"url" -> "https://metacpan.org/release/Mail-Mbox-MessageParser"
+)

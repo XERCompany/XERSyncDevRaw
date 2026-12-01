@@ -1,0 +1,7 @@
+(
+"target" -> "libfacter3.14.12"
+"deps" -> { "libblkid1"; "libboost-filesystem1.74.0"; "libboost-locale1.74.0"; "libboost-program-options1.74.0"; "libc6"; "libcpp-hocon0.3.0"; "libgcc-s1"; "libleatherman1.12.1"; "libssl3"; "libstdc++6"; "libyaml-cpp0.7" }
+"mode" -> "apt"
+"version" -> "3.14.12-1.1build2"
+"url" -> "https://github.com/puppetlabs/facter"
+)

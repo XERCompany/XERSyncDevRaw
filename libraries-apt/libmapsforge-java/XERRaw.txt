@@ -1,0 +1,7 @@
+(
+"target" -> "libmapsforge-java"
+"deps" -> { "libjaxb-java"; "libjts-java"; "libkxml2-java"; "libsvgsalamander-java"; "libtrove3-java" }
+"mode" -> "apt"
+"version" -> "0.17.0+dfsg.1-1"
+"url" -> "https://wiki.openstreetmap.org/wiki/Mapsforge"
+)

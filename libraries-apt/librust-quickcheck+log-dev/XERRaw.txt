@@ -1,0 +1,7 @@
+(
+"target" -> "librust-quickcheck+log-dev"
+"deps" -> { "librust-quickcheck-dev" }
+"mode" -> "apt"
+"version" -> "1.0.3-2"
+"url" -> "https://github.com/BurntSushi/quickcheck"
+)

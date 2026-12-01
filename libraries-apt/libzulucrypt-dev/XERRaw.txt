@@ -1,0 +1,7 @@
+(
+"target" -> "libzulucrypt-dev"
+"deps" -> { "libzulucrypt1.2.0" }
+"mode" -> "apt"
+"version" -> "5.7.1-2"
+"url" -> "http://mhogomchungu.github.io/zuluCrypt"
+)

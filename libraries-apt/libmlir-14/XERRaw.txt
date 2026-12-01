@@ -1,0 +1,7 @@
+(
+"target" -> "libmlir-14"
+"deps" -> { "libc6"; "libgcc-s1"; "libllvm14"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:14.0.0-1ubuntu1.1"
+"url" -> "https://www.llvm.org/"
+)

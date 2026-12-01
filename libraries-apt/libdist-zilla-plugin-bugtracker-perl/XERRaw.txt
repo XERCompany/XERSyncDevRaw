@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-bugtracker-perl"
+"deps" -> { "libdist-zilla-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "1.111080-1.1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-Bugtracker"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libaa1-dev"
+"deps" -> { "libaa1"; "libncurses5-dev"; "libslang2-dev"; "libx11-dev" }
+"mode" -> "apt"
+"version" -> "1.4p5-50build1"
+"url" -> "http://aa-project.sourceforge.net/aalib/"
+)

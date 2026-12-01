@@ -1,0 +1,7 @@
+(
+"target" -> "libjellyfish-perl"
+"deps" -> { "libc6"; "libgcc-s1" }
+"mode" -> "apt"
+"version" -> "2.3.0-12ubuntu2"
+"url" -> "https://github.com/gmarcais/Jellyfish"
+)

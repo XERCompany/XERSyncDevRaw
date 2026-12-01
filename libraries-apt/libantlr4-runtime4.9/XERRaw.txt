@@ -1,0 +1,7 @@
+(
+"target" -> "libantlr4-runtime4.9"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.9+dfsg-1.1"
+"url" -> "https://www.antlr.org"
+)

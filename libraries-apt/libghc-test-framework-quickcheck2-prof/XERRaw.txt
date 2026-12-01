@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-test-framework-quickcheck2-prof"
+"deps" -> { "libghc-test-framework-quickcheck2-dev" }
+"mode" -> "apt"
+"version" -> "0.3.0.5-3build6"
+"url" -> "https://haskell.github.io/test-framework/"
+)

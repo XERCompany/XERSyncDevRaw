@@ -1,0 +1,7 @@
+(
+"target" -> "libcryptgps-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.1-11build3"
+"url" -> "http://projects.camlcity.org/projects/cryptgps.html"
+)

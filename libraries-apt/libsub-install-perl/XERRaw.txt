@@ -1,0 +1,7 @@
+(
+"target" -> "libsub-install-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.928-1.1"
+"url" -> "https://github.com/rjbs/Sub-Install"
+)

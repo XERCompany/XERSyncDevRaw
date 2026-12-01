@@ -1,0 +1,7 @@
+(
+"target" -> "libxbean-reflect-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.5-8"
+"url" -> "http://geronimo.apache.org/xbean/"
+)

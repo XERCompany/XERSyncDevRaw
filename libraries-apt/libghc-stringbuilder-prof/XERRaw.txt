@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-stringbuilder-prof"
+"deps" -> { "libghc-stringbuilder-dev" }
+"mode" -> "apt"
+"version" -> "0.5.1-3build2"
+"url" -> "http://hackage.haskell.org/package/stringbuilder"
+)

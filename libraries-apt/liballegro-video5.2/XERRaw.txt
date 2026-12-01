@@ -1,0 +1,7 @@
+(
+"target" -> "liballegro-video5.2"
+"deps" -> { "liballegro-audio5.2"; "liballegro5.2"; "libc6"; "libogg0"; "libtheora0"; "libvorbis0a" }
+"mode" -> "apt"
+"version" -> "2:5.2.7.0-1build1"
+"url" -> "http://liballeg.org/"
+)

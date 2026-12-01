@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-hid-bootloader-cli"
+"deps" -> { "mingw-w64-clang-x86_64-libusb-compat" }
+"mode" -> "pacman"
+"version" -> "210130-2"
+"url" -> "https://github.com/abcminiuser/lufa"
+)

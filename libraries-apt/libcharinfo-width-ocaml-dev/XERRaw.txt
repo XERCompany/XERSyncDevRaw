@@ -1,0 +1,7 @@
+(
+"target" -> "libcharinfo-width-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1.0-2build3"
+"url" -> "https://bitbucket.org/zandoye/charinfo_width/"
+)

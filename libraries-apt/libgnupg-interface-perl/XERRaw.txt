@@ -1,0 +1,7 @@
+(
+"target" -> "libgnupg-interface-perl"
+"deps" -> { "libmath-bigint-perl"; "libmoo-perl"; "libmoox-handlesvia-perl"; "libmoox-late-perl" }
+"mode" -> "apt"
+"version" -> "1.02-1"
+"url" -> "https://metacpan.org/release/GnuPG-Interface"
+)

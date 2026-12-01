@@ -1,0 +1,7 @@
+(
+"target" -> "libatf-c-1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.21-6"
+"url" -> "https://github.com/jmmv/atf"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-debugscreen-perl"
+"deps" -> { "libcgi-application-perl"; "libcgi-application-plugin-viewcode-perl"; "libdevel-stacktrace-perl"; "libhtml-template-perl"; "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "1.00-2"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-DebugScreen"
+)

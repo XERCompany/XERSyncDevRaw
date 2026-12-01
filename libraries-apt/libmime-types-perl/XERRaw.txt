@@ -1,0 +1,7 @@
+(
+"target" -> "libmime-types-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.22-1"
+"url" -> "https://metacpan.org/release/MIME-Types"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pandoc-types-prof"
+"deps" -> { "libghc-pandoc-types-dev" }
+"mode" -> "apt"
+"version" -> "1.20-1build4"
+"url" -> "https://pandoc.org/"
+)

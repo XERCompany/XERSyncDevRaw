@@ -1,0 +1,7 @@
+(
+"target" -> "libswagger-core-java"
+"deps" -> { "libcommons-lang3-java"; "libgeronimo-validation-1.1-spec-java"; "libjackson2-annotations-java"; "libjackson2-dataformat-yaml"; "libjaxb-api-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.1.6+dfsg-2"
+"url" -> "https://github.com/swagger-api/swagger-core"
+)

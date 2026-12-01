@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-arm-none-eabi-binutils"
+"deps" -> { "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "2.47-2"
+"url" -> "https://www.gnu.org/software/binutils/binutils.html"
+)

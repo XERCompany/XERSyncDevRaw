@@ -1,0 +1,7 @@
+(
+"target" -> "libgccjit0"
+"deps" -> { "libgcc-12-dev"; "libc6"; "libgmp10"; "libisl23"; "libmpc3"; "libmpfr6"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "12-20220319-1ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

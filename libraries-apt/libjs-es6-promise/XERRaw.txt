@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-es6-promise"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.2.8-9"
+"url" -> "https://github.com/jakearchibald/es6-promise"
+)

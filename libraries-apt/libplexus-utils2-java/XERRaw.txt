@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-utils2-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.3.0-1"
+"url" -> "http://codehaus-plexus.github.io/plexus-utils/"
+)

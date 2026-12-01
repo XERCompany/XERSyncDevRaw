@@ -1,0 +1,7 @@
+(
+"target" -> "libaqbanking-dev"
+"deps" -> { "libaqbanking44"; "libgwenhywfar-core-dev"; "libktoblzcheck1-dev" }
+"mode" -> "apt"
+"version" -> "6.4.3beta-1"
+"url" -> "http://www.aquamaniac.de/aqbanking/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-text-encoding"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.0-4"
+"url" -> "https://github.com/inexorabletash/text-encoding"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-accessor-lvalue-perl"
+"deps" -> { "libclass-accessor-perl"; "libscalar-list-utils-perl"; "libwant-perl" }
+"mode" -> "apt"
+"version" -> "0.11-4.1"
+"url" -> "https://metacpan.org/release/Class-Accessor-Lvalue"
+)

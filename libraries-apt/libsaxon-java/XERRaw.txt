@@ -1,0 +1,7 @@
+(
+"target" -> "libsaxon-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:6.5.5-12"
+"url" -> "http://saxon.sourceforge.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-find-rule-vcs-perl"
+"deps" -> { "libfile-find-rule-perl"; "libtext-glob-perl" }
+"mode" -> "apt"
+"version" -> "1.08-2.1"
+"url" -> "https://metacpan.org/release/File-Find-Rule-VCS"
+)

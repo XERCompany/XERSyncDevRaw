@@ -1,0 +1,7 @@
+(
+"target" -> "liburing-dev"
+"deps" -> { "liburing2"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "2.1-2build1"
+"url" -> "https://github.com/axboe/liburing"
+)

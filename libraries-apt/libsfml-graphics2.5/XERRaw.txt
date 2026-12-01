@@ -1,0 +1,7 @@
+(
+"target" -> "libsfml-graphics2.5"
+"deps" -> { "libc6"; "libfreetype6"; "libgcc-s1"; "libgl1"; "libsfml-system2.5"; "libsfml-window2.5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.5.1+dfsg-2"
+"url" -> "https://www.sfml-dev.org/"
+)

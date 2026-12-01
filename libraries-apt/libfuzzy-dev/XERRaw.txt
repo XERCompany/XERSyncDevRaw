@@ -1,0 +1,7 @@
+(
+"target" -> "libfuzzy-dev"
+"deps" -> { "libfuzzy2" }
+"mode" -> "apt"
+"version" -> "2.14.1+git20180629.57fcfff-2"
+"url" -> "https://github.com/ssdeep-project/ssdeep"
+)

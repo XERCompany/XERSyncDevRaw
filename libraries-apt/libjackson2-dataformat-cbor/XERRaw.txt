@@ -1,0 +1,7 @@
+(
+"target" -> "libjackson2-dataformat-cbor"
+"deps" -> { "libjackson2-core-java" }
+"mode" -> "apt"
+"version" -> "2.7.8-5"
+"url" -> "https://github.com/FasterXML/jackson-dataformat-cbor"
+)

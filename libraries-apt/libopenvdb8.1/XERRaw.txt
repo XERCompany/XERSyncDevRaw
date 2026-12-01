@@ -1,0 +1,7 @@
+(
+"target" -> "libopenvdb8.1"
+"deps" -> { "libblosc1"; "libboost-iostreams1.74.0"; "libc6"; "libgcc-s1"; "libilmbase25"; "liblog4cplus-2.0.5"; "libstdc++6"; "libtbb2" }
+"mode" -> "apt"
+"version" -> "8.1.0-3build1"
+"url" -> "http://openvdb.org"
+)

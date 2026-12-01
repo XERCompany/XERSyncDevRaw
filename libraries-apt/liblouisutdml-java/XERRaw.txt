@@ -1,0 +1,7 @@
+(
+"target" -> "liblouisutdml-java"
+"deps" -> { "liblouisutdml9" }
+"mode" -> "apt"
+"version" -> "2.10.0-4"
+"url" -> "http://liblouis.org/"
+)

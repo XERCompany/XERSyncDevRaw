@@ -1,0 +1,7 @@
+(
+"target" -> "libcupt4-2-downloadmethod-wget"
+"deps" -> { "libc6"; "libcupt4-2"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.10.4+nmu1build1"
+"url" -> "https://wiki.debian.org/Cupt"
+)

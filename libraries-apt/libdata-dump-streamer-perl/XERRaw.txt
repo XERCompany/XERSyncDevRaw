@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-dump-streamer-perl"
+"deps" -> { "libc6"; "libpadwalker-perl"; "libb-utils-perl" }
+"mode" -> "apt"
+"version" -> "2.40-1build5"
+"url" -> "https://metacpan.org/release/Data-Dump-Streamer"
+)

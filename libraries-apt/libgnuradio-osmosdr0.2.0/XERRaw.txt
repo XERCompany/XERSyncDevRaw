@@ -1,0 +1,7 @@
+(
+"target" -> "libgnuradio-osmosdr0.2.0"
+"deps" -> { "libairspy0"; "libairspyhf1"; "libbladerf2"; "libboost-chrono1.74.0"; "libboost-thread1.74.0"; "libc6"; "libfreesrp0"; "libgcc-s1"; "libgnuradio-blocks3.10.1"; "libgnuradio-funcube1.0.0"; "libgnuradio-iqbalance3.9.0"; "libgnuradio-pmt3.10.1"; "libgnuradio-runtime3.10.1"; "libgnuradio-uhd3.10.1"; "libhackrf0"; "librtlsdr0"; "libsoapysdr0.8"; "libstdc++6"; "libuhd4.1.0"; "libvolk2.5" }
+"mode" -> "apt"
+"version" -> "0.2.3-5build2"
+"url" -> "http://sdr.osmocom.org/trac/wiki/GrOsmoSDR"
+)

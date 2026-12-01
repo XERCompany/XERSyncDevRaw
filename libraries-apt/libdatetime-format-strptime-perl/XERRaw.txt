@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-format-strptime-perl"
+"deps" -> { "libdatetime-locale-perl"; "libdatetime-perl"; "libdatetime-timezone-perl"; "libparams-validationcompiler-perl"; "libspecio-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.7900-1"
+"url" -> "http://datetime.perl.org/"
+)

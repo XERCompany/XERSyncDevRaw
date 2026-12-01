@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-tls-session-manager-prof"
+"deps" -> { "libghc-tls-session-manager-dev" }
+"mode" -> "apt"
+"version" -> "0.0.4-1build2"
+)

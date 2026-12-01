@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-scheduler-perl"
+"deps" -> { "libcatalyst-perl"; "libclass-accessor-perl"; "libclass-data-inheritable-perl"; "libdatetime-perl"; "libdatetime-event-cron-perl"; "libdatetime-timezone-perl"; "libmro-compat-perl"; "libset-scalar-perl"; "libyaml-syck-perl" }
+"mode" -> "apt"
+"version" -> "0.10-2"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Scheduler"
+)

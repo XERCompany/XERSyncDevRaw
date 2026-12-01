@@ -1,0 +1,7 @@
+(
+"target" -> "libdlmcontrol3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "4.1.1-1build1"
+"url" -> "https://pagure.io/dlm"
+)

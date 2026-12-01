@@ -1,0 +1,7 @@
+(
+"target" -> "libmyth"
+"deps" -> { "libasound2"; "libass9"; "libavahi-compat-libdnssd1"; "libavc1394-0"; "libbluray2"; "libbz2-1.0"; "libc6"; "libdrm2"; "libegl1"; "libexpat1"; "libfftw3-double3"; "libfftw3-single3"; "libfreetype6"; "libgcc-s1"; "libgl1"; "libgnutls30"; "libhdhomerun4"; "libiec61883-0"; "liblzma5"; "liblzo2-2"; "libmp3lame0"; "libpulse0"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libqt5network5"; "libqt5script5"; "libqt5sql5"; "libqt5webkit5"; "libqt5widgets5"; "libqt5xml5"; "libraw1394-11"; "libsamplerate0"; "libsdl2-2.0-0"; "libsndio7.0"; "libsoundtouch1"; "libssl3"; "libstdc++6"; "libsystemd0"; "libtag1v5"; "libudev1"; "libudfread0"; "libva-drm2"; "libva-glx2"; "libva-x11-2"; "libva2"; "libvdpau1"; "libvpx7"; "libx11-6"; "libx264-163"; "libxcb-shm0"; "libxcb1"; "libxext6"; "libxml2"; "libxrandr2"; "libxv1"; "libzip4"; "libqt5sql5-mysql" }
+"mode" -> "apt"
+"version" -> "2:32.0+fixes.20220325.f69ce764b7-0ubuntu1"
+"url" -> "http://www.mythtv.org"
+)

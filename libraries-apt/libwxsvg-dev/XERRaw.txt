@@ -1,0 +1,7 @@
+(
+"target" -> "libwxsvg-dev"
+"deps" -> { "libwxsvg3" }
+"mode" -> "apt"
+"version" -> "2:1.5.23+dfsg-1"
+"url" -> "http://wxsvg.sourceforge.net/"
+)

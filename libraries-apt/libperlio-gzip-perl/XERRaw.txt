@@ -1,0 +1,7 @@
+(
+"target" -> "libperlio-gzip-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.19-1build8"
+"url" -> "https://metacpan.org/release/PerlIO-gzip"
+)

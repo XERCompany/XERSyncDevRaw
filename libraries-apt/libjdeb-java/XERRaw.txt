@@ -1,0 +1,7 @@
+(
+"target" -> "libjdeb-java"
+"deps" -> { "libbcpg-java"; "libcommons-compress-java"; "libcommons-io-java"; "libmaven3-core-java"; "libxz-java" }
+"mode" -> "apt"
+"version" -> "1.9-1"
+"url" -> "https://github.com/tcurdt/jdeb"
+)

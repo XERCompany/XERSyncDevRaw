@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-nanovg"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "r416.f93799c-3"
+"url" -> "https://github.com/memononen/nanovg"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-leptonica"
+"deps" -> { "mingw-w64-x86_64-giflib"; "mingw-w64-x86_64-libjpeg-turbo"; "mingw-w64-x86_64-libpng"; "mingw-w64-x86_64-libtiff"; "mingw-w64-x86_64-libwebp"; "mingw-w64-x86_64-openjpeg2"; "mingw-w64-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.87.0-2"
+"url" -> "http://www.leptonica.org"
+)

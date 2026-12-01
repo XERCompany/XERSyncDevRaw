@@ -1,0 +1,7 @@
+(
+"target" -> "libigraph2"
+"deps" -> { "libarpack2"; "libblas3"; "libc6"; "libcxsparse3"; "libgcc-s1"; "libglpk40"; "libgmp10"; "libgomp1"; "liblapack3"; "libplfit0"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.9.6+ds-2ubuntu1"
+"url" -> "https://igraph.org/c/"
+)

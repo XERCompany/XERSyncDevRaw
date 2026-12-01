@@ -1,0 +1,7 @@
+(
+"target" -> "libgstreamerd-3-dev"
+"deps" -> { "libgstreamer-plugins-base1.0-dev"; "libgstreamer1.0-dev"; "libgstreamerd-3-0"; "libgtkd-3-dev" }
+"mode" -> "apt"
+"version" -> "3.10.0-1ubuntu1"
+"url" -> "https://gtkd.org/"
+)

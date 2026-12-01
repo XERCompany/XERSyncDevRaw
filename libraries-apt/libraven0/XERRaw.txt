@@ -1,0 +1,7 @@
+(
+"target" -> "libraven0"
+"deps" -> { "libbudgie-private0"; "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0" }
+"mode" -> "apt"
+"version" -> "10.6.1-1"
+"url" -> "https://github.com/buddiesofbudgie/budgie-desktop"
+)

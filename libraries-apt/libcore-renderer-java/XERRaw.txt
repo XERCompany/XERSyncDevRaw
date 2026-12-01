@@ -1,0 +1,7 @@
+(
+"target" -> "libcore-renderer-java"
+"deps" -> { "libitext-java" }
+"mode" -> "apt"
+"version" -> "0.0~R8+dfsg2-1.1"
+"url" -> "https://code.google.com/p/flying-saucer/"
+)

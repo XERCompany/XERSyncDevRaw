@@ -1,0 +1,7 @@
+(
+"target" -> "librosconsole-bridge0d"
+"deps" -> { "libc6"; "libconsole-bridge1.0"; "libgcc-s1"; "librosconsole3d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.5.4-4build1"
+"url" -> "https://wiki.ros.org/rosconsole_bridge"
+)

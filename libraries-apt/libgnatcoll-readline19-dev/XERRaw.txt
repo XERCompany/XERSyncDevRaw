@@ -1,0 +1,7 @@
+(
+"target" -> "libgnatcoll-readline19-dev"
+"deps" -> { "libgnatcoll19-dev"; "libreadline-dev"; "libgnatcoll-readline20" }
+"mode" -> "apt"
+"version" -> "21.0.0-4"
+"url" -> "https://github.com/AdaCore/gnatcoll-bindings"
+)

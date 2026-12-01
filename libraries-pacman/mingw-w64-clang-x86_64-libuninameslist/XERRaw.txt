@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libuninameslist"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "20260918-1"
+"url" -> "https://libuninameslist.sourceforge.io/"
+)

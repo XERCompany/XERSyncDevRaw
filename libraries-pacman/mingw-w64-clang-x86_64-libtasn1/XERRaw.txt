@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libtasn1"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.21.0-2"
+"url" -> "https://www.gnu.org/software/libtasn1/"
+)

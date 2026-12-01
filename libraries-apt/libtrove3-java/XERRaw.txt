@@ -1,0 +1,7 @@
+(
+"target" -> "libtrove3-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0.3-5"
+"url" -> "http://trove4j.sourceforge.net/"
+)

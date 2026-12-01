@@ -1,0 +1,6 @@
+(
+"target" -> "libgnome-autoar-0-dev"
+"deps" -> { "libglib2.0-dev"; "libarchive-dev" }
+"mode" -> "apt"
+"version" -> "0.4.3-1"
+)

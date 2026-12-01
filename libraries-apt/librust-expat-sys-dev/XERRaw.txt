@@ -1,0 +1,7 @@
+(
+"target" -> "librust-expat-sys-dev"
+"deps" -> { "libexpat1-dev" }
+"mode" -> "apt"
+"version" -> "2.1.6-3"
+"url" -> "http://www.libexpat.org/"
+)

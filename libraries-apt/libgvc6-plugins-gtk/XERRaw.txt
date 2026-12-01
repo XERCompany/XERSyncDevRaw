@@ -1,0 +1,7 @@
+(
+"target" -> "libgvc6-plugins-gtk"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk2.0-0"; "libgvc6"; "librsvg2-2" }
+"mode" -> "apt"
+"version" -> "2.42.2-6"
+"url" -> "https://www.graphviz.org/"
+)

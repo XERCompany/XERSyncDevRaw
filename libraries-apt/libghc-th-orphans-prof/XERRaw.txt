@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-th-orphans-prof"
+"deps" -> { "libghc-th-orphans-dev" }
+"mode" -> "apt"
+"version" -> "0.13.10-1build3"
+"url" -> "http://hackage.haskell.org/package/th-orphans"
+)

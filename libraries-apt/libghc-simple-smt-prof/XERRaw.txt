@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-simple-smt-prof"
+"deps" -> { "libghc-simple-smt-dev" }
+"mode" -> "apt"
+"version" -> "0.9.5-1build1"
+"url" -> "http://hackage.haskell.org/package/simple-smt"
+)

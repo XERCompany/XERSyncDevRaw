@@ -1,0 +1,7 @@
+(
+"target" -> "libgtksourceviewmm-3.0-dev"
+"deps" -> { "libgtksourceviewmm-3.0-0v5"; "libglibmm-2.4-dev"; "libgtkmm-3.0-dev"; "libgtksourceview-3.0-dev" }
+"mode" -> "apt"
+"version" -> "3.18.0-4build1"
+"url" -> "http://www.gtkmm.org/"
+)

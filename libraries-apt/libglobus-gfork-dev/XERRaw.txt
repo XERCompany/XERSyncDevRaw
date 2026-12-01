@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gfork-dev"
+"deps" -> { "libglobus-gfork0"; "libglobus-common-dev"; "libglobus-xio-dev" }
+"mode" -> "apt"
+"version" -> "5.0-3"
+"url" -> "https://github.com/gridcf/gct/"
+)

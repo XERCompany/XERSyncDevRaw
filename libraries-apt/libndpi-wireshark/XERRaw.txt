@@ -1,0 +1,7 @@
+(
+"target" -> "libndpi-wireshark"
+"deps" -> { "libndpi-bin" }
+"mode" -> "apt"
+"version" -> "4.2-2"
+"url" -> "http://www.ntop.org/products/ndpi/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "lib32readline8"
+"deps" -> { "lib32tinfo6"; "libc6-i386" }
+"mode" -> "apt"
+"version" -> "8.1.2-1"
+)

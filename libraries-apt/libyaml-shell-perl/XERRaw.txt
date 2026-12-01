@@ -1,0 +1,7 @@
+(
+"target" -> "libyaml-shell-perl"
+"deps" -> { "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.71-2.1"
+"url" -> "http://search.cpan.org/~ingy/"
+)

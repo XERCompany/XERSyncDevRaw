@@ -1,0 +1,6 @@
+(
+"target" -> "libtls-dev"
+"deps" -> { "libtls22" }
+"mode" -> "apt"
+"version" -> "3.4.1-2build1"
+)

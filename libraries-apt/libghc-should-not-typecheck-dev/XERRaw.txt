@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-should-not-typecheck-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.1.0-6build2"
+"url" -> "http://github.com/CRogers/should-not-typecheck"
+)

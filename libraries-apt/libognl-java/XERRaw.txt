@@ -1,0 +1,7 @@
+(
+"target" -> "libognl-java"
+"deps" -> { "libjavassist-java" }
+"mode" -> "apt"
+"version" -> "2.7.3-7"
+"url" -> "http://commons.apache.org/ognl/"
+)

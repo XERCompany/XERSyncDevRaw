@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-h5py"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-hdf5" }
+"mode" -> "pacman"
+"version" -> "3.16.0-3"
+"url" -> "https://www.h5py.org/"
+)

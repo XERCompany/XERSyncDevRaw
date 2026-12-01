@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-s3transfer"
+"deps" -> { "mingw-w64-clang-x86_64-python-botocore" }
+"mode" -> "pacman"
+"version" -> "0.19.3-1"
+"url" -> "https://github.com/boto/s3transfer"
+)

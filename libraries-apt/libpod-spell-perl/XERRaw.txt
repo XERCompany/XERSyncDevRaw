@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-spell-perl"
+"deps" -> { "libclass-tiny-perl"; "libfile-sharedir-perl"; "liblingua-en-inflect-perl"; "libpath-tiny-perl"; "libpod-parser-perl" }
+"mode" -> "apt"
+"version" -> "1.20-2"
+"url" -> "https://metacpan.org/release/Pod-Spell"
+)

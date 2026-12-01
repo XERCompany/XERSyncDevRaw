@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-xlrd"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "2.0.2-3"
+"url" -> "https://github.com/python-excel/xlrd"
+)

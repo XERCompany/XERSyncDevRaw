@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-liboauth"
+"deps" -> { "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-nss" }
+"mode" -> "pacman"
+"version" -> "1.0.3-7"
+"url" -> "https://liboauth.sourceforge.io/"
+)

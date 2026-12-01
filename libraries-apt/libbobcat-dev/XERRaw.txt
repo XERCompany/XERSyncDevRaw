@@ -1,0 +1,7 @@
+(
+"target" -> "libbobcat-dev"
+"deps" -> { "libbobcat5" }
+"mode" -> "apt"
+"version" -> "5.09.01-2build1"
+"url" -> "https://fbb-git.gitlab.io/bobcat/"
+)

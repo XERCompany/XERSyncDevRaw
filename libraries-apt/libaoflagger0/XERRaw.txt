@@ -1,0 +1,7 @@
+(
+"target" -> "libaoflagger0"
+"deps" -> { "libatkmm-1.6-1v5"; "libboost-filesystem1.74.0"; "libc6"; "libcairomm-1.0-1v5"; "libcasa-casa6"; "libcasa-measures6"; "libcasa-ms6"; "libcasa-tables6"; "libcfitsio9"; "libfftw3-double3"; "libgcc-s1"; "libglibmm-2.4-1v5"; "libgtkmm-3.0-1v5"; "liblapack3"; "liblua5.3-0"; "libpng16-16"; "libpython3.10"; "libsigc++-2.0-0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.1.0-2build3"
+"url" -> "https://sourceforge.net/projects/aoflagger/"
+)

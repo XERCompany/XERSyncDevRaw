@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-mediawikiformat-perl"
+"deps" -> { "libcgi-pm-perl"; "libhtml-parser-perl"; "libhtml-tagset-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "1.04-2.1"
+"url" -> "https://metacpan.org/release/Text-MediawikiFormat"
+)

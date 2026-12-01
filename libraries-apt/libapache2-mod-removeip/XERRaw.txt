@@ -1,0 +1,6 @@
+(
+"target" -> "libapache2-mod-removeip"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.0b-5.3"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnexus-jni"
+"deps" -> { "libnexus1"; "libc6" }
+"mode" -> "apt"
+"version" -> "4.4.3-5"
+"url" -> "http://www.nexusformat.org/"
+)

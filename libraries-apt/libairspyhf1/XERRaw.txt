@@ -1,0 +1,7 @@
+(
+"target" -> "libairspyhf1"
+"deps" -> { "libc6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.6.8-3"
+"url" -> "https://airspy.com/airspy-hf-plus"
+)

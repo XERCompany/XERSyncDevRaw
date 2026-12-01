@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bimap-prof"
+"deps" -> { "libghc-bimap-dev" }
+"mode" -> "apt"
+"version" -> "0.4.0-1build1"
+"url" -> "https://github.com/joelwilliamson/bimap"
+)

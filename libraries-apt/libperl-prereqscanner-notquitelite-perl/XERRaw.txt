@@ -1,0 +1,7 @@
+(
+"target" -> "libperl-prereqscanner-notquitelite-perl"
+"deps" -> { "libcpan-meta-requirements-perl"; "libdata-dump-perl"; "libmodule-corelist-perl"; "libmodule-cpanfile-perl"; "libmodule-find-perl"; "libregexp-trie-perl"; "liburi-cpan-perl" }
+"mode" -> "apt"
+"version" -> "0.9914-1"
+"url" -> "https://metacpan.org/release/Perl-PrereqScanner-NotQuiteLite"
+)

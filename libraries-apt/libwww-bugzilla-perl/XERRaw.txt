@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-bugzilla-perl"
+"deps" -> { "libwww-mechanize-perl"; "libclass-methodmaker-perl"; "libparams-validate-perl" }
+"mode" -> "apt"
+"version" -> "1.5-2.1"
+"url" -> "https://metacpan.org/release/WWW-Bugzilla"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libzip4j-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.9.1-1"
+"url" -> "http://www.lingala.net/zip4j"
+)

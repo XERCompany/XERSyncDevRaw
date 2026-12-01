@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5doctools5"
+"deps" -> { "libc6"; "libkf5archive5"; "libqt5core5a"; "libstdc++6"; "libxml2"; "libxslt1.1" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kdoctools"
+)

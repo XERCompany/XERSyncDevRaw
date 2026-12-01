@@ -1,0 +1,7 @@
+(
+"target" -> "libpeas-dev"
+"deps" -> { "libgirepository1.0-dev"; "libglib2.0-dev"; "libgtk-3-dev"; "libpeas-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.32.0-1"
+"url" -> "https://wiki.gnome.org/Projects/Libpeas"
+)

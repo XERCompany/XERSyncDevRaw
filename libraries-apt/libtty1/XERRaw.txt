@@ -1,0 +1,7 @@
+(
+"target" -> "libtty1"
+"deps" -> { "libbz2-1.0"; "libc6"; "libcurl3-gnutls"; "liblzma5"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "0.19-1"
+"url" -> "http://angband.pl/termrec.html"
+)

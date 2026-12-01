@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-tempdir-perl"
+"deps" -> { "libmoose-perl"; "libmoosex-types-path-class-perl"; "libnamespace-autoclean-perl"; "libpath-class-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.11-1"
+"url" -> "https://metacpan.org/release/Test-TempDir"
+)

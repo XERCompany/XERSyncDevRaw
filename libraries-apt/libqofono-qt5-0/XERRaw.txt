@@ -1,0 +1,7 @@
+(
+"target" -> "libqofono-qt5-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5dbus5"; "libqt5xmlpatterns5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.90+16.10.20160901-0ubuntu3"
+"url" -> "https://github.com/nemomobile/libqofono"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwiki-toolkit-plugin-rss-reader-perl"
+"deps" -> { "libwww-perl"; "libxml-rss-perl" }
+"mode" -> "apt"
+"version" -> "1.6-3.1"
+"url" -> "https://metacpan.org/release/Wiki-Toolkit-Plugin-RSS-Reader"
+)

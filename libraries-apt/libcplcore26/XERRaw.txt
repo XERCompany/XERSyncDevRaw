@@ -1,0 +1,7 @@
+(
+"target" -> "libcplcore26"
+"deps" -> { "libc6"; "libcext0"; "libcfitsio9"; "libfftw3-double3"; "libfftw3-single3"; "libgomp1" }
+"mode" -> "apt"
+"version" -> "7.1.4+ds-1"
+"url" -> "https://www.eso.org/sci/software/cpl/"
+)

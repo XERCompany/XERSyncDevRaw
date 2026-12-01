@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-galleriffic"
+"deps" -> { "libjs-jquery"; "libjs-jquery-opacityrollover"; "libjs-jquery-history" }
+"mode" -> "apt"
+"version" -> "12-3"
+"url" -> "http://www.twospy.com/galleriffic"
+)

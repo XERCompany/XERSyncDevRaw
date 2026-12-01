@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-file-upload"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "9.25.0-2"
+"url" -> "https://github.com/blueimp/jQuery-File-Upload"
+)

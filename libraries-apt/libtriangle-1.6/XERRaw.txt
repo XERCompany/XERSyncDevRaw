@@ -1,0 +1,7 @@
+(
+"target" -> "libtriangle-1.6"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.6-4"
+"url" -> "https://www.cs.cmu.edu/~quake/triangle.html"
+)

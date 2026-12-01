@@ -1,0 +1,7 @@
+(
+"target" -> "librcd-dev"
+"deps" -> { "librcd0" }
+"mode" -> "apt"
+"version" -> "0.1.14-1"
+"url" -> "http://rusxmms.sourceforge.net/"
+)

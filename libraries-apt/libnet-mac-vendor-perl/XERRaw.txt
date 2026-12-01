@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-mac-vendor-perl"
+"deps" -> { "libio-socket-ssl-perl"; "libmojolicious-perl"; "libnet-ssleay-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.268-1"
+"url" -> "https://metacpan.org/release/Net-MAC-Vendor"
+)

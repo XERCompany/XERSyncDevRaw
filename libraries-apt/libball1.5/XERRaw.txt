@@ -1,0 +1,7 @@
+(
+"target" -> "libball1.5"
+"deps" -> { "libboost-iostreams1.74.0"; "libboost-serialization1.74.0"; "libboost-thread1.74.0"; "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5network5"; "libqt5xml5"; "libstdc++6"; "libball1.5-data" }
+"mode" -> "apt"
+"version" -> "1.5.0+git20180813.37fc53c-10build1"
+"url" -> "http://www.ball-project.org/"
+)

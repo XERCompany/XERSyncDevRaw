@@ -1,0 +1,7 @@
+(
+"target" -> "libregexp-grammars-perl"
+"deps" -> { "libb-hooks-parser-perl" }
+"mode" -> "apt"
+"version" -> "1.057-1"
+"url" -> "https://metacpan.org/release/Regexp-Grammars"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbloom1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.6-6"
+"url" -> "https://github.com/jvirkki/libbloom"
+)

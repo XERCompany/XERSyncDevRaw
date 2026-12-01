@@ -1,0 +1,6 @@
+(
+"target" -> "librust-typenum-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.12.0-1"
+)

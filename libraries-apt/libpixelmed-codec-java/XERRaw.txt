@@ -1,0 +1,7 @@
+(
+"target" -> "libpixelmed-codec-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20200328-4"
+"url" -> "https://www.pixelmed.com/jpeg.html"
+)

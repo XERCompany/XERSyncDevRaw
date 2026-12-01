@@ -1,0 +1,6 @@
+(
+"target" -> "libmono-cecil-flowanalysis-cil-dev"
+"deps" -> { "libmono-cecil-flowanalysis-cil" }
+"mode" -> "apt"
+"version" -> "0.1~vcs20110809.r1.b34edf6-3.1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-grep+simd-accel-dev"
+"deps" -> { "librust-grep-dev" }
+"mode" -> "apt"
+"version" -> "0.2.8-2"
+"url" -> "https://github.com/BurntSushi/ripgrep/tree/master/crates/grep"
+)

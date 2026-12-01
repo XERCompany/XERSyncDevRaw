@@ -1,0 +1,7 @@
+(
+"target" -> "librust-tracing-core-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.20-1"
+"url" -> "https://tokio.rs"
+)

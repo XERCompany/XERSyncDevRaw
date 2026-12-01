@@ -1,0 +1,7 @@
+(
+"target" -> "libref-util-xs-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.117-1build5"
+"url" -> "https://metacpan.org/release/Ref-Util-XS"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-object+compression-dev"
+"deps" -> { "librust-object-dev" }
+"mode" -> "apt"
+"version" -> "0.12.0-4"
+)

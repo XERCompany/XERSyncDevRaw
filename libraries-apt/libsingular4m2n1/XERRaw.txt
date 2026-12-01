@@ -1,0 +1,7 @@
+(
+"target" -> "libsingular4m2n1"
+"deps" -> { "libc6"; "libflint-2.8.4"; "libgmp10"; "libmpfr6"; "libntl44"; "libreadline8"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:4.2.1-p3+ds-1"
+"url" -> "https://www.singular.uni-kl.de/"
+)

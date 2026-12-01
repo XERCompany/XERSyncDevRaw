@@ -1,0 +1,7 @@
+(
+"target" -> "libjsr305-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1~+svn49-11"
+"url" -> "https://code.google.com/archive/p/jsr-305/"
+)

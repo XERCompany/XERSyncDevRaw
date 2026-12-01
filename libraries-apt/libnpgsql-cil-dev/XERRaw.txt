@@ -1,0 +1,7 @@
+(
+"target" -> "libnpgsql-cil-dev"
+"deps" -> { "libnpgsql2.2-cil" }
+"mode" -> "apt"
+"version" -> "2.2.7+dfsg3-1"
+"url" -> "http://www.npgsql.org/"
+)

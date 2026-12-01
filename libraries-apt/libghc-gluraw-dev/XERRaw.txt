@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gluraw-dev"
+"deps" -> { "libglu1-mesa-dev"; "libc6"; "libgl1"; "libglu1-mesa"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.0.0.4-3build2"
+"url" -> "https://www.haskell.org/haskellwiki/Opengl"
+)

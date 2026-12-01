@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-statistics-prof"
+"deps" -> { "libghc-statistics-dev" }
+"mode" -> "apt"
+"version" -> "0.15.2.0-1build4"
+"url" -> "https://github.com/bos/statistics"
+)

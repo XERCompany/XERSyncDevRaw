@@ -1,0 +1,7 @@
+(
+"target" -> "libjackson2-databind-java"
+"deps" -> { "libjackson2-annotations-java"; "libjackson2-core-java" }
+"mode" -> "apt"
+"version" -> "2.13.0-2"
+"url" -> "http://wiki.fasterxml.com/JacksonHome"
+)

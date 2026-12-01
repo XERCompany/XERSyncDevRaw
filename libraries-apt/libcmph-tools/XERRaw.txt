@@ -1,0 +1,7 @@
+(
+"target" -> "libcmph-tools"
+"deps" -> { "libcmph0"; "libc6" }
+"mode" -> "apt"
+"version" -> "2.0.2-2"
+"url" -> "http://cmph.sourceforge.net"
+)

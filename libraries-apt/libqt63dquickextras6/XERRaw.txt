@@ -1,0 +1,7 @@
+(
+"target" -> "libqt63dquickextras6"
+"deps" -> { "libqt63dcore6"; "libc6"; "libqt63dextras6"; "libqt63dinput6"; "libqt63dlogic6"; "libqt63dquick6"; "libqt63drender6"; "libqt6core6"; "libqt6gui6"; "libqt6qml6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.2.4+dfsg-1"
+"url" -> "https://www.qt.io/developers/"
+)

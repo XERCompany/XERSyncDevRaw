@@ -1,0 +1,7 @@
+(
+"target" -> "libnginx-mod-stream-geoip"
+"deps" -> { "libc6"; "libgeoip1"; "libnginx-mod-stream" }
+"mode" -> "apt"
+"version" -> "1.18.0-6ubuntu14"
+"url" -> "https://nginx.net"
+)

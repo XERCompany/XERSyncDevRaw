@@ -1,0 +1,7 @@
+(
+"target" -> "libopencl-clang13"
+"deps" -> { "libc6"; "libclang-cpp13"; "libgcc-s1"; "libllvm13"; "libllvmspirvlib13"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "13.0.0-3"
+"url" -> "https://github.com/intel/opencl-clang"
+)

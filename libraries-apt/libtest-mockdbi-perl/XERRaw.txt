@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-mockdbi-perl"
+"deps" -> { "libclone-perl"; "libdbi-perl"; "libtest-differences-perl"; "libtest-mockobject-perl"; "libtest-warn-perl" }
+"mode" -> "apt"
+"version" -> "0.70-1.1"
+"url" -> "https://metacpan.org/release/Test-MockDBI"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libstylebook-java"
+"deps" -> { "libxerces2-java" }
+"mode" -> "apt"
+"version" -> "1.0~b3~svn20061109-7"
+)

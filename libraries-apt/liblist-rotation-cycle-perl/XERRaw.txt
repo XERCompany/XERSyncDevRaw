@@ -1,0 +1,7 @@
+(
+"target" -> "liblist-rotation-cycle-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.009-1.1"
+"url" -> "https://metacpan.org/release/List-Rotation-Cycle"
+)

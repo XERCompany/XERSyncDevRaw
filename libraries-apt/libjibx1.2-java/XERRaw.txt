@@ -1,0 +1,7 @@
+(
+"target" -> "libjibx1.2-java"
+"deps" -> { "libbcel-java"; "libxpp3-java" }
+"mode" -> "apt"
+"version" -> "1.2.6-2"
+"url" -> "http://jibx.sf.net"
+)

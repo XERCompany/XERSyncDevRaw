@@ -1,0 +1,6 @@
+(
+"target" -> "libpcrecpp0v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libpcre3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2:8.39-13ubuntu0.22.04.1"
+)

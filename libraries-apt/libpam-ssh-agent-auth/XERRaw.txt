@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-ssh-agent-auth"
+"deps" -> { "libc6"; "libpam0g"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.10.3-3.1ubuntu2"
+"url" -> "http://pamsshagentauth.sf.net/"
+)

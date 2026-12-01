@@ -1,0 +1,7 @@
+(
+"target" -> "libmarc-parser-raw-perl"
+"deps" -> { "libreadonly-perl" }
+"mode" -> "apt"
+"version" -> "0.06-1"
+"url" -> "https://github.com/jorol/MARC-Parser-RAW"
+)

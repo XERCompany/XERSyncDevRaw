@@ -1,0 +1,7 @@
+(
+"target" -> "libdiagnostics0"
+"deps" -> { "libace-7.0.6"; "libc6"; "libgcc-s1"; "libltdl7" }
+"mode" -> "apt"
+"version" -> "0.3.3-12.2build1"
+"url" -> "http://forsyte.at/software/diagnostics"
+)

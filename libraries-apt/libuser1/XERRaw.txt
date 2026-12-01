@@ -1,0 +1,7 @@
+(
+"target" -> "libuser1"
+"deps" -> { "libc6"; "libcrypt1"; "libglib2.0-0"; "libselinux1" }
+"mode" -> "apt"
+"version" -> "1:0.63~dfsg-4build1"
+"url" -> "https://pagure.io/libuser/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-kdeconnect"
+"deps" -> { "mingw-w64-clang-x86_64-kcmutils"; "mingw-w64-clang-x86_64-kcolorscheme"; "mingw-w64-clang-x86_64-kconfig"; "mingw-w64-clang-x86_64-kcoreaddons"; "mingw-w64-clang-x86_64-kcrash"; "mingw-w64-clang-x86_64-kdbusaddons"; "mingw-w64-clang-x86_64-kguiaddons"; "mingw-w64-clang-x86_64-ki18n"; "mingw-w64-clang-x86_64-kio"; "mingw-w64-clang-x86_64-kirigami"; "mingw-w64-clang-x86_64-kirigami-addons"; "mingw-w64-clang-x86_64-kitemmodels"; "mingw-w64-clang-x86_64-knotifications"; "mingw-w64-clang-x86_64-kpeople"; "mingw-w64-clang-x86_64-kservice"; "mingw-w64-clang-x86_64-kwidgetsaddons"; "mingw-w64-clang-x86_64-kwindowsystem"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-qqc2-desktop-style"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-qt6-connectivity"; "mingw-w64-clang-x86_64-qt6-declarative"; "mingw-w64-clang-x86_64-qt6-multimedia" }
+"mode" -> "pacman"
+"version" -> "26.08.3-2"
+"url" -> "https://kdeconnect.kde.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gss"
+"deps" -> { "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-shishi" }
+"mode" -> "pacman"
+"version" -> "1.0.4-2"
+"url" -> "https://www.gnu.org/software/gss/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librelp-dev"
+"deps" -> { "librelp0" }
+"mode" -> "apt"
+"version" -> "1.10.0-1ubuntu2"
+"url" -> "https://www.rsyslog.com/librelp/"
+)

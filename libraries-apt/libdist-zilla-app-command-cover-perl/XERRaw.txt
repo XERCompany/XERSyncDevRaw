@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-app-command-cover-perl"
+"deps" -> { "libdevel-cover-perl"; "libdist-zilla-perl"; "libfile-chdir-perl"; "libpath-class-perl" }
+"mode" -> "apt"
+"version" -> "1.101001-2.1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-App-Command-cover"
+)

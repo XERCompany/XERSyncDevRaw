@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-timer-perl"
+"deps" -> { "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "1.00-2.1"
+"url" -> "http://search.cpan.org/dist/Template-Timer/"
+)

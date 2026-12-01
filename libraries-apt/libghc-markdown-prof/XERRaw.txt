@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-markdown-prof"
+"deps" -> { "libghc-markdown-dev" }
+"mode" -> "apt"
+"version" -> "0.1.17.4-2build4"
+"url" -> "https://github.com/snoyberg/markdown"
+)

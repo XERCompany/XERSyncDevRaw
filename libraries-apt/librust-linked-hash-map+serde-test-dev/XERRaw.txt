@@ -1,0 +1,7 @@
+(
+"target" -> "librust-linked-hash-map+serde-test-dev"
+"deps" -> { "librust-linked-hash-map-dev" }
+"mode" -> "apt"
+"version" -> "0.5.4-1"
+"url" -> "https://github.com/contain-rs/linked-hash-map"
+)

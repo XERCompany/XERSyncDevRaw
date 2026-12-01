@@ -1,0 +1,7 @@
+(
+"target" -> "librust-ttrpc-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.2-2"
+"url" -> "https://github.com/containerd/ttrpc-rust"
+)

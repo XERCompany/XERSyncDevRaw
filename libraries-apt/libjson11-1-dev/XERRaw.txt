@@ -1,0 +1,7 @@
+(
+"target" -> "libjson11-1-dev"
+"deps" -> { "libjson11-1" }
+"mode" -> "apt"
+"version" -> "1.0.0-3"
+"url" -> "https://github.com/dropbox/json11"
+)

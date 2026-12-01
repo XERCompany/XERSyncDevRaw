@@ -1,0 +1,7 @@
+(
+"target" -> "libseccomp2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.5.3-2ubuntu3~22.04.1"
+"url" -> "https://github.com/seccomp/libseccomp"
+)

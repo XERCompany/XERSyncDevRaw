@@ -1,0 +1,7 @@
+(
+"target" -> "libgphobos-11-dev-x32-cross"
+"deps" -> { "libgphobos2-x32-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-16ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

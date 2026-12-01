@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-lightbox2"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "2.11.3+dfsg-2"
+"url" -> "https://lokeshdhakar.com/projects/lightbox2/"
+)

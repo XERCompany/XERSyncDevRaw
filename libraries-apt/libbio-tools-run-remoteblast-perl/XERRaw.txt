@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-tools-run-remoteblast-perl"
+"deps" -> { "libbio-perl-perl"; "libhttp-message-perl"; "libio-string-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.7.3-3"
+"url" -> "https://metacpan.org/release/Bio-Tools-Run-RemoteBlast"
+)

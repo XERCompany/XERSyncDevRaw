@@ -1,0 +1,7 @@
+(
+"target" -> "libsysadm-install-perl"
+"deps" -> { "libfile-which-perl"; "liblog-log4perl-perl"; "libterm-readkey-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.48-1"
+"url" -> "https://metacpan.org/release/Sysadm-Install"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtangence-perl"
+"deps" -> { "libfeature-compat-try-perl"; "libfuture-asyncawait-perl"; "libfuture-perl"; "libobject-pad-perl"; "libparser-mgc-perl"; "libscalar-list-utils-perl"; "libstruct-dumb-perl"; "libsyntax-keyword-dynamically-perl"; "libsyntax-keyword-match-perl" }
+"mode" -> "apt"
+"version" -> "0.28-1"
+"url" -> "https://metacpan.org/release/Tangence"
+)

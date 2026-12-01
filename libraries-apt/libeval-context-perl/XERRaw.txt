@@ -1,0 +1,7 @@
+(
+"target" -> "libeval-context-perl"
+"deps" -> { "libfile-slurp-perl"; "libreadonly-perl"; "libsub-install-perl" }
+"mode" -> "apt"
+"version" -> "0.09.11-3.1"
+"url" -> "https://metacpan.org/release/Eval-Context"
+)

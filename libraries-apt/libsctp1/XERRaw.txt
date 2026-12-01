@@ -1,0 +1,7 @@
+(
+"target" -> "libsctp1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.0.19+dfsg-1build1"
+"url" -> "http://lksctp.sf.net/"
+)

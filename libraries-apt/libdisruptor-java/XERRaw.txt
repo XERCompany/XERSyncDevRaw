@@ -1,0 +1,7 @@
+(
+"target" -> "libdisruptor-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.4.4-1"
+"url" -> "https://github.com/LMAX-Exchange/disruptor/wiki"
+)

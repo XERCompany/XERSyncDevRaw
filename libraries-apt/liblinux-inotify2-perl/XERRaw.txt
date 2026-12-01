@@ -1,0 +1,7 @@
+(
+"target" -> "liblinux-inotify2-perl"
+"deps" -> { "libcommon-sense-perl"; "libc6" }
+"mode" -> "apt"
+"version" -> "1:2.3-1build1"
+"url" -> "http://software.schmorp.de/pkg/Linux-Inotify2.html"
+)

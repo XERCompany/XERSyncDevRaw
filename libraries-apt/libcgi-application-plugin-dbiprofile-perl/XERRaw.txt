@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-dbiprofile-perl"
+"deps" -> { "libio-stringy-perl"; "libdata-javascript-perl"; "libdbi-perl"; "libcgi-application-perl"; "libhtml-template-perl" }
+"mode" -> "apt"
+"version" -> "0.07-2.1"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-DBIProfile"
+)

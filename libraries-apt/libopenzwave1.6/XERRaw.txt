@@ -1,0 +1,7 @@
+(
+"target" -> "libopenzwave1.6"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.6.1914+ds-1"
+"url" -> "http://www.openzwave.net/"
+)

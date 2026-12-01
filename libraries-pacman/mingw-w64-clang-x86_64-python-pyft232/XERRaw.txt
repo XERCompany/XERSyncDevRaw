@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pyft232"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-pyusb"; "mingw-w64-clang-x86_64-python-pyserial" }
+"mode" -> "pacman"
+"version" -> "0.12-3"
+"url" -> "https://github.com/lsgunth/pyft232"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libplplotqt2"
+"deps" -> { "libc6"; "libgcc-s1"; "libplplot17"; "libqt5core5a"; "libqt5gui5"; "libqt5printsupport5"; "libqt5svg5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.15.0+dfsg-24build2"
+"url" -> "http://www.plplot.org"
+)

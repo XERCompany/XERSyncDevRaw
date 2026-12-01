@@ -1,0 +1,7 @@
+(
+"target" -> "libbobcat5"
+"deps" -> { "libc6"; "libgcc-s1"; "libmilter1.0.1"; "libreadline8"; "libssl3"; "libstdc++6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "5.09.01-2build1"
+"url" -> "https://fbb-git.gitlab.io/bobcat/"
+)

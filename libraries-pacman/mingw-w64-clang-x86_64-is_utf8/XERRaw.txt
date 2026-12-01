@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-is_utf8"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.4.1-1"
+"url" -> "https://github.com/simdutf/is_utf8"
+)

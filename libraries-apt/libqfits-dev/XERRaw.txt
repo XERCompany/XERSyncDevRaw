@@ -1,0 +1,7 @@
+(
+"target" -> "libqfits-dev"
+"deps" -> { "libqfits0" }
+"mode" -> "apt"
+"version" -> "6.2.0-8ubuntu2"
+"url" -> "http://www.eso.org/sci/software/eclipse/qfits/"
+)

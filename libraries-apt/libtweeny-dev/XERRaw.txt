@@ -1,0 +1,7 @@
+(
+"target" -> "libtweeny-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3-2"
+"url" -> "https://github.com/mobius3/tweeny"
+)

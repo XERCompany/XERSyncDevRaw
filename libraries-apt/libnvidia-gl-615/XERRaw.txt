@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-gl-615"
+"deps" -> { "libnvidia-common-615"; "libc6"; "libdrm2"; "libgbm1"; "libgcc-s1"; "libnvidia-compute-615"; "libstdc++6"; "libwayland-client0"; "libx11-6"; "libx11-xcb1"; "libxcb-dri3-0"; "libxcb-present0"; "libxcb1"; "libxext6"; "libnvidia-egl-wayland1" }
+"mode" -> "apt"
+"version" -> "615.71.09-0ubuntu0.22.04.1"
+"url" -> "http://www.nvidia.com"
+)

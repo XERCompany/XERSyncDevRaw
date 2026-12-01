@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bmp-prof"
+"deps" -> { "libghc-bmp-dev" }
+"mode" -> "apt"
+"version" -> "1.2.6.3-5build2"
+"url" -> "https://github.com/benl23x5/bmp"
+)

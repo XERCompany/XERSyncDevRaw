@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-http-conduit-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.3.7.3-2build4"
+"url" -> "http://www.yesodweb.com/book/http-conduit"
+)

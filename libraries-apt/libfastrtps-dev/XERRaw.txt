@@ -1,0 +1,7 @@
+(
+"target" -> "libfastrtps-dev"
+"deps" -> { "libfastrtps2.5"; "libasio-dev"; "libfastcdr-dev"; "libfoonathan-memory-dev"; "libssl-dev"; "libtinyxml2-dev" }
+"mode" -> "apt"
+"version" -> "2.5.0+ds-3"
+"url" -> "https://github.com/eProsima/Fast-DDS"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libpopplerkit0"
+"deps" -> { "libc6"; "libfontconfig1"; "libgcc-s1"; "libgnustep-base1.28"; "libgnustep-gui0.29"; "libobjc4"; "libpoppler118"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.0.20051227svn-8.2"
+)

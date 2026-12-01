@@ -1,0 +1,6 @@
+(
+"target" -> "libmail-verify-perl"
+"deps" -> { "libnet-dns-perl" }
+"mode" -> "apt"
+"version" -> "0.02-5.1"
+)

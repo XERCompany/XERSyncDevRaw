@@ -1,0 +1,7 @@
+(
+"target" -> "libdose3-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "7.0.0-1build1"
+"url" -> "http://www.mancoosi.org/software/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-flow-perl"
+"deps" -> { "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.01-2.1"
+"url" -> "https://metacpan.org/release/Text-Flow"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpcre2-32-0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "10.39-3ubuntu0.2"
+"url" -> "https://pcre.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhangul-dev"
+"deps" -> { "libhangul1" }
+"mode" -> "apt"
+"version" -> "0.1.0+git20191003-2ubuntu3"
+"url" -> "https://github.com/choehwanjin/libhangul"
+)

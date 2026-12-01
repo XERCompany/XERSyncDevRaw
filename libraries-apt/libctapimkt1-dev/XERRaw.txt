@@ -1,0 +1,7 @@
+(
+"target" -> "libctapimkt1-dev"
+"deps" -> { "libctapimkt1" }
+"mode" -> "apt"
+"version" -> "1.0.5~rc1-9"
+"url" -> "http://sourceforge.net/projects/ctapi-mkt"
+)

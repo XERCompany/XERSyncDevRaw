@@ -1,0 +1,7 @@
+(
+"target" -> "libmousex-configfromfile-perl"
+"deps" -> { "libmouse-perl"; "libmousex-types-path-class-perl" }
+"mode" -> "apt"
+"version" -> "0.05-1.1"
+"url" -> "https://metacpan.org/release/MouseX-ConfigFromFile"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbin-prot-ocaml"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:0.14.0-1build5"
+"url" -> "https://github.com/janestreet/bin_prot"
+)

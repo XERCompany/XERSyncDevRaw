@@ -1,0 +1,7 @@
+(
+"target" -> "liblistserialsj1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.4.0-1"
+"url" -> "https://github.com/arduino/listSerialPortsC"
+)

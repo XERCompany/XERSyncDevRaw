@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-glslviewer"
+"deps" -> { "mingw-w64-clang-x86_64-glfw"; "mingw-w64-clang-x86_64-glew" }
+"mode" -> "pacman"
+"version" -> "1.6.1-2"
+"url" -> "https://github.com/patriciogonzalezvivo/glslViewer"
+)

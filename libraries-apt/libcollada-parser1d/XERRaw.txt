@@ -1,0 +1,7 @@
+(
+"target" -> "libcollada-parser1d"
+"deps" -> { "libc6"; "libclass-loader1d"; "libcollada-dom2.5-dp0"; "libconsole-bridge1.0"; "libgcc-s1"; "librosconsole3d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.12.13-7"
+"url" -> "https://wiki.ros.org/collada_urdf"
+)

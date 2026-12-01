@@ -1,0 +1,7 @@
+(
+"target" -> "libtime-olsontz-download-perl"
+"deps" -> { "libipc-filter-perl"; "libparams-classify-perl" }
+"mode" -> "apt"
+"version" -> "0.009-1"
+"url" -> "https://metacpan.org/release/Time-OlsonTZ-Download"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-irc-core-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.8-1build1"
+"url" -> "https://github.com/glguy/irc-core"
+)

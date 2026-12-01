@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlgraphics-commons-java"
+"deps" -> { "libcommons-io-java"; "libcommons-logging-java" }
+"mode" -> "apt"
+"version" -> "2.6-1"
+"url" -> "http://xmlgraphics.apache.org/commons/"
+)

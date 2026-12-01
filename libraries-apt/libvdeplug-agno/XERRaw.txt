@@ -1,0 +1,7 @@
+(
+"target" -> "libvdeplug-agno"
+"deps" -> { "libc6"; "libvdeplug2"; "libwolfssl32" }
+"mode" -> "apt"
+"version" -> "0.1.1-1build1"
+"url" -> "http://www.virtualsquare.org/"
+)

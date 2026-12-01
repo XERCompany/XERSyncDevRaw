@@ -1,0 +1,7 @@
+(
+"target" -> "libroscpp-core-dev"
+"deps" -> { "libcpp-common0d"; "libroscpp-serialization0d"; "librostime1d"; "libboost-dev"; "libconsole-bridge-dev" }
+"mode" -> "apt"
+"version" -> "0.7.2-8build1"
+"url" -> "https://wiki.ros.org/cpp_common"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libftp4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "4.0-1-4"
+"url" -> "http://nbpfaus.net/~pfau/ftplib/"
+)

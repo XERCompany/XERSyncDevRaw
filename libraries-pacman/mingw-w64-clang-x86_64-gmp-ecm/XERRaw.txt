@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gmp-ecm"
+"deps" -> { "mingw-w64-clang-x86_64-gmp"; "mingw-w64-clang-x86_64-primesieve" }
+"mode" -> "pacman"
+"version" -> "7.0.7-1"
+"url" -> "https://gitlab.inria.fr/zimmerma/ecm"
+)

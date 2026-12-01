@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-oce"
+"deps" -> { "mingw-w64-clang-x86_64-freetype" }
+"mode" -> "pacman"
+"version" -> "0.18.3-7"
+"url" -> "https://github.com/tpaviot/oce"
+)

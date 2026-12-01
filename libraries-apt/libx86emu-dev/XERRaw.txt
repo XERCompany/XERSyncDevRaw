@@ -1,0 +1,7 @@
+(
+"target" -> "libx86emu-dev"
+"deps" -> { "libx86emu3" }
+"mode" -> "apt"
+"version" -> "3.1-2"
+"url" -> "https://github.com/wfeldt/libx86emu"
+)

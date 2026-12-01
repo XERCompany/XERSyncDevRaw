@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-wikiconverter-usemod-perl"
+"deps" -> { "libhtml-wikiconverter-perl" }
+"mode" -> "apt"
+"version" -> "0.50-3"
+"url" -> "https://metacpan.org/release/HTML-WikiConverter-UseMod"
+)

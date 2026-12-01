@@ -1,0 +1,7 @@
+(
+"target" -> "libraqm-dev"
+"deps" -> { "libraqm0"; "libfreetype6-dev"; "libfribidi-dev"; "libharfbuzz-dev" }
+"mode" -> "apt"
+"version" -> "0.7.0-4ubuntu1"
+"url" -> "https://github.com/HOST-Oman/libraqm"
+)

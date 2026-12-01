@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-upload-progress"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.2-2"
+"url" -> "http://github.com/drogus/apache-upload-progress-module/"
+)

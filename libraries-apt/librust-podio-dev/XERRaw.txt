@@ -1,0 +1,6 @@
+(
+"target" -> "librust-podio-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.6-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkpimgapi-dev"
+"deps" -> { "libkf5calendarcore-dev"; "libkf5contacts-dev"; "libkf5coreaddons-dev"; "libkpimgapiblogger5abi1"; "libkpimgapicalendar5"; "libkpimgapicontacts5"; "libkpimgapicore5abi1"; "libkpimgapidrive5"; "libkpimgapilatitude5"; "libkpimgapimaps5"; "libkpimgapitasks5" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/libkgapi"
+)

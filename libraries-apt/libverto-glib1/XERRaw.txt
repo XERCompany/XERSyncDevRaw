@@ -1,0 +1,7 @@
+(
+"target" -> "libverto-glib1"
+"deps" -> { "libc6"; "libglib2.0-0"; "libverto1" }
+"mode" -> "apt"
+"version" -> "0.3.1-1ubuntu3"
+"url" -> "https://github.com/latchset/libverto/"
+)

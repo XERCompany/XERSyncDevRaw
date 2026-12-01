@@ -1,0 +1,7 @@
+(
+"target" -> "libmunge2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.5.14-6"
+"url" -> "https://dun.github.io/munge"
+)

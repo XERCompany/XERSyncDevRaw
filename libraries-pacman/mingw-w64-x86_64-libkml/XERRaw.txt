@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-libkml"
+"deps" -> { "mingw-w64-x86_64-expat"; "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-minizip"; "mingw-w64-x86_64-uriparser"; "mingw-w64-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.3.0-12"
+"url" -> "https://github.com/libkml/libkml/"
+)

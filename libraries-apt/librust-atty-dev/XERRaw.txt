@@ -1,0 +1,7 @@
+(
+"target" -> "librust-atty-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.14-2"
+"url" -> "https://github.com/softprops/atty"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-coverage-trustpod-perl"
+"deps" -> { "libpod-coverage-perl"; "libpod-eventual-perl"; "libpod-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.100005-2"
+"url" -> "https://metacpan.org/release/Pod-Coverage-TrustPod"
+)

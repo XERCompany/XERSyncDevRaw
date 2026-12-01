@@ -1,0 +1,7 @@
+(
+"target" -> "libzmq5"
+"deps" -> { "libbsd0"; "libc6"; "libgcc-s1"; "libgssapi-krb5-2"; "libnorm1"; "libpgm-5.3-0"; "libsodium23"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.3.4-2"
+"url" -> "https://www.zeromq.org/"
+)

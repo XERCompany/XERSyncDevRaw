@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-seexpr"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.11-5"
+"url" -> "https://hoene.github.io/seexpr/"
+)

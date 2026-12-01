@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-hsini-prof"
+"deps" -> { "libghc-hsini-dev" }
+"mode" -> "apt"
+"version" -> "0.5.1.2-6build2"
+)

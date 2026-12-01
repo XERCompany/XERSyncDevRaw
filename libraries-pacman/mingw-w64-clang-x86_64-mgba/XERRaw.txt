@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mgba"
+"deps" -> { "mingw-w64-clang-x86_64-ffmpeg"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libzip"; "mingw-w64-clang-x86_64-lua"; "mingw-w64-clang-x86_64-qt5-multimedia"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-libepoxy" }
+"mode" -> "pacman"
+"version" -> "0.10.5-6"
+"url" -> "https://mgba.io"
+)

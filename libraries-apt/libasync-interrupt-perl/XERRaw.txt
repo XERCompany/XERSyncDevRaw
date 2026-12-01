@@ -1,0 +1,7 @@
+(
+"target" -> "libasync-interrupt-perl"
+"deps" -> { "libc6"; "libcommon-sense-perl" }
+"mode" -> "apt"
+"version" -> "1.26-1build2"
+"url" -> "https://metacpan.org/release/Async-Interrupt"
+)

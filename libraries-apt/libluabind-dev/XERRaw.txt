@@ -1,0 +1,7 @@
+(
+"target" -> "libluabind-dev"
+"deps" -> { "libluabind0.9.1d1"; "liblua5.2-dev"; "libboost-dev" }
+"mode" -> "apt"
+"version" -> "0.9.1+git20150823+dfsg-3"
+"url" -> "https://github.com/ValyriaTear/luabind"
+)

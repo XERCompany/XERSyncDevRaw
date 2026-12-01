@@ -1,0 +1,7 @@
+(
+"target" -> "libroslz4-dev"
+"deps" -> { "libroslz4-1d"; "liblz4-dev"; "libroscpp-core-dev" }
+"mode" -> "apt"
+"version" -> "1.15.14+ds-2build2"
+"url" -> "https://wiki.ros.org/ros_comm"
+)

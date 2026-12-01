@@ -1,0 +1,7 @@
+(
+"target" -> "libqsastime0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "5.15.0+dfsg-24build2"
+"url" -> "http://www.plplot.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cryptonite-prof"
+"deps" -> { "libghc-cryptonite-dev" }
+"mode" -> "apt"
+"version" -> "0.26-1build3"
+"url" -> "https://github.com/vincenthz/cryptonite"
+)

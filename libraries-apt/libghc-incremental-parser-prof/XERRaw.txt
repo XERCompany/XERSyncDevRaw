@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-incremental-parser-prof"
+"deps" -> { "libghc-incremental-parser-dev" }
+"mode" -> "apt"
+"version" -> "0.4.0.2-1build4"
+"url" -> "http://patch-tag.com/r/blamario/incremental-parser/wiki/"
+)

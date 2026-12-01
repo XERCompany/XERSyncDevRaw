@@ -1,0 +1,7 @@
+(
+"target" -> "libcds-moc-java"
+"deps" -> { "libhealpix-java" }
+"mode" -> "apt"
+"version" -> "5.0-2"
+"url" -> "https://wiki.ivoa.net/twiki/bin/view/IVOA/MocInfo"
+)

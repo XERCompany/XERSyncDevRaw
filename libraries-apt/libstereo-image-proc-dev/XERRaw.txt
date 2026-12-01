@@ -1,0 +1,7 @@
+(
+"target" -> "libstereo-image-proc-dev"
+"deps" -> { "libcv-bridge-dev"; "libdynamic-reconfigure-config-init-mutex-dev"; "libimage-geometry-dev"; "libimage-proc-dev"; "libimage-transport-dev"; "libmessage-filters-dev"; "libnodelet-dev"; "libsensor-msgs-dev"; "libstereo-msgs-dev"; "libstereo-image-proc0d" }
+"mode" -> "apt"
+"version" -> "1.16.0-2"
+"url" -> "https://wiki.ros.org/image_pipeline"
+)

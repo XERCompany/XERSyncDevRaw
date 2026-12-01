@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-find-perl"
+"deps" -> { "libemail-valid-perl"; "libemail-address-perl" }
+"mode" -> "apt"
+"version" -> "0.10-dfsg-3.1"
+"url" -> "https://metacpan.org/module/Email::Find"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgts-dev"
+"deps" -> { "libglib2.0-dev"; "libgts-0.7-5" }
+"mode" -> "apt"
+"version" -> "0.7.6+darcs121130-5"
+"url" -> "http://gts.sourceforge.net/"
+)

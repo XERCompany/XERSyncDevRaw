@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-openssl-random-perl"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.15-2build4"
+"url" -> "http://perl-openssl.sourceforge.net/"
+)

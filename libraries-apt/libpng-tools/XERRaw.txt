@@ -1,0 +1,7 @@
+(
+"target" -> "libpng-tools"
+"deps" -> { "libc6"; "libpng16-16" }
+"mode" -> "apt"
+"version" -> "1.6.37-3ubuntu0.7"
+"url" -> "http://libpng.org/pub/png/libpng.html"
+)

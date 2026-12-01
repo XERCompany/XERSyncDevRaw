@@ -1,0 +1,7 @@
+(
+"target" -> "libatinject-jsr330-api-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0+ds1-5"
+"url" -> "http://javax-inject.github.io/javax-inject/"
+)

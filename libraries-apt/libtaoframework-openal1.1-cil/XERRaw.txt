@@ -1,0 +1,7 @@
+(
+"target" -> "libtaoframework-openal1.1-cil"
+"deps" -> { "libalut0"; "libmono-corlib4.5-cil"; "libopenal1" }
+"mode" -> "apt"
+"version" -> "2.1.svn20090801-15"
+"url" -> "http://sourceforge.net/projects/taoframework/"
+)

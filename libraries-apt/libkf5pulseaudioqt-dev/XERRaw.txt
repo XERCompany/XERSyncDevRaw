@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5pulseaudioqt-dev"
+"deps" -> { "libkf5pulseaudioqt3" }
+"mode" -> "apt"
+"version" -> "1.3-2"
+"url" -> "https://invent.kde.org/libraries/pulseaudio-qt"
+)

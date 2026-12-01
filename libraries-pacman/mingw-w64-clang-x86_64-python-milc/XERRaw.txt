@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-milc"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-argcomplete"; "mingw-w64-clang-x86_64-python-colorama"; "mingw-w64-clang-x86_64-python-halo"; "mingw-w64-clang-x86_64-python-platformdirs"; "mingw-w64-clang-x86_64-python-spinners"; "mingw-w64-clang-x86_64-python-typing_extensions" }
+"mode" -> "pacman"
+"version" -> "2.1.0-1"
+"url" -> "https://milc.clueboard.co"
+)

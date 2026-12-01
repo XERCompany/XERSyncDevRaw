@@ -1,0 +1,7 @@
+(
+"target" -> "libseriousproton-dev"
+"deps" -> { "libseriousproton0" }
+"mode" -> "apt"
+"version" -> "2020.01.15+dfsg-1build1"
+"url" -> "https://github.com/daid/SeriousProton"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cipher-des-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.0.6-10build2"
+"url" -> "http://github.com/vincenthz/hs-crypto-cipher"
+)

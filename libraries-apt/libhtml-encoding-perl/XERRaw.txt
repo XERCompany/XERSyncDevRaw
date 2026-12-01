@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-encoding-perl"
+"deps" -> { "libhtml-parser-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.61-2.1"
+"url" -> "https://metacpan.org/release/HTML-Encoding"
+)

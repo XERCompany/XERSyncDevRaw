@@ -1,0 +1,7 @@
+(
+"target" -> "lib64gcc-s1-x32-cross"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "12-20220302-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

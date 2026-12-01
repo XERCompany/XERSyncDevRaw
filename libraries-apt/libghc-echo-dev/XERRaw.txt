@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-echo-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.3-5build2"
+"url" -> "https://github.com/RyanGlScott/echo"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-meta-typeconstraint-forcecoercion-perl"
+"deps" -> { "libnamespace-autoclean-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.01-2.1"
+"url" -> "https://metacpan.org/release/MooseX-Meta-TypeConstraint-ForceCoercion"
+)

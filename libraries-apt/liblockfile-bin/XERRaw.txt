@@ -1,0 +1,7 @@
+(
+"target" -> "liblockfile-bin"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.17-1build2"
+"url" -> "https://github.com/miquels/liblockfile"
+)

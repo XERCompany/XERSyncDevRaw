@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-optipng"
+"deps" -> { "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "7.9.1-1"
+"url" -> "https://optipng.sourceforge.io/"
+)

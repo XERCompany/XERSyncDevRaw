@@ -1,0 +1,7 @@
+(
+"target" -> "libdcontainers-dev"
+"deps" -> { "libdcontainers0"; "libstdx-allocator-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0~alpha.16-1build6"
+"url" -> "https://github.com/dlang-community/containers"
+)

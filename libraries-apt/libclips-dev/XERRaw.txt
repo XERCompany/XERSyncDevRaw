@@ -1,0 +1,7 @@
+(
+"target" -> "libclips-dev"
+"deps" -> { "libclips"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "6.30-4.1"
+"url" -> "http://www.clipsrules.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsoundtouch-ocaml-dev"
+"deps" -> { "libsoundtouch-dev"; "libsoundtouch-ocaml" }
+"mode" -> "apt"
+"version" -> "0.1.9-1build1"
+"url" -> "https://github.com/savonet/ocaml-soundtouch"
+)

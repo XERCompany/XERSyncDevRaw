@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-u2f-perl"
+"deps" -> { "libcrypt-openssl-x509-perl"; "libcryptx-perl"; "libexporter-tiny-perl"; "libjson-perl"; "libmath-random-secure-perl"; "libnamespace-autoclean-perl"; "libtry-tiny-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.003-1.1"
+"url" -> "https://metacpan.org/release/Authen-U2F"
+)

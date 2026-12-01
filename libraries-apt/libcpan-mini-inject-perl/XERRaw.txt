@@ -1,0 +1,7 @@
+(
+"target" -> "libcpan-mini-inject-perl"
+"deps" -> { "libcpan-checksums-perl"; "libcpan-mini-perl"; "libdist-metadata-perl"; "libfile-slurp-perl"; "libhttp-server-simple-perl"; "libwww-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.35-1"
+"url" -> "https://metacpan.org/release/CPAN-Mini-Inject"
+)

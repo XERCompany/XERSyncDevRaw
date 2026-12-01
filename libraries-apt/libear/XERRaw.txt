@@ -1,0 +1,7 @@
+(
+"target" -> "libear"
+"deps" -> { "libc6"; "libfmt8"; "libgcc-s1"; "libgrpc++1"; "libprotobuf23"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.0.18-1"
+"url" -> "https://github.com/rizsotto/Bear"
+)

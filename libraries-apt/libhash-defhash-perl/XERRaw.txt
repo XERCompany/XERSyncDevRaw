@@ -1,0 +1,7 @@
+(
+"target" -> "libhash-defhash-perl"
+"deps" -> { "libscalar-list-utils-perl"; "libstring-trim-more-perl"; "libregexp-pattern-defhash-perl" }
+"mode" -> "apt"
+"version" -> "0.072-1"
+"url" -> "https://metacpan.org/release/Hash-DefHash"
+)

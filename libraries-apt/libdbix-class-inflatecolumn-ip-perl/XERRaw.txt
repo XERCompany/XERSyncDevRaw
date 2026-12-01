@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-class-inflatecolumn-ip-perl"
+"deps" -> { "libdbix-class-perl"; "libnetaddr-ip-perl" }
+"mode" -> "apt"
+"version" -> "0.02003-1.1"
+"url" -> "https://metacpan.org/release/DBIx-Class-InflateColumn-IP/"
+)

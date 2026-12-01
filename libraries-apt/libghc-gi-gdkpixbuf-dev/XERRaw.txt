@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gi-gdkpixbuf-dev"
+"deps" -> { "libc6"; "libgdk-pixbuf2.0-0"; "libgirepository-1.0-1"; "libglib2.0-0"; "libgmp10"; "libgdk-pixbuf2.0-dev" }
+"mode" -> "apt"
+"version" -> "2.0.24-1build1"
+"url" -> "https://github.com/haskell-gi/haskell-gi"
+)

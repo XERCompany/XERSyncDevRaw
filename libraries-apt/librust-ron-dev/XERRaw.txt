@@ -1,0 +1,7 @@
+(
+"target" -> "librust-ron-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.4-2"
+"url" -> "https://github.com/ron-rs/ron"
+)

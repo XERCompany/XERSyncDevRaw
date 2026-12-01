@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-angular-file-upload"
+"deps" -> { "libjs-angularjs" }
+"mode" -> "apt"
+"version" -> "12.2.13+dfsg-2"
+"url" -> "https://github.com/danialfarid/ng-file-upload"
+)

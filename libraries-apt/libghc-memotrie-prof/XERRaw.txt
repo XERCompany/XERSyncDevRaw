@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-memotrie-prof"
+"deps" -> { "libghc-memotrie-dev" }
+"mode" -> "apt"
+"version" -> "0.6.10-1build2"
+"url" -> "http://haskell.org/haskellwiki/MemoTrie"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgmp3-dev"
+"deps" -> { "libgmp-dev" }
+"mode" -> "apt"
+"version" -> "2:6.2.1+dfsg-3ubuntu1"
+"url" -> "https://gmplib.org/"
+)

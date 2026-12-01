@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-progressbar-perl"
+"deps" -> { "libclass-methodmaker-perl"; "libterm-readkey-perl" }
+"mode" -> "apt"
+"version" -> "2.22-1"
+"url" -> "https://metacpan.org/release/Term-ProgressBar"
+)

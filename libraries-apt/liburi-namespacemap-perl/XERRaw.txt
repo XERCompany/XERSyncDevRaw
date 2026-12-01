@@ -1,0 +1,7 @@
+(
+"target" -> "liburi-namespacemap-perl"
+"deps" -> { "libiri-perl"; "libmoo-perl"; "libnamespace-autoclean-perl"; "libsub-quote-perl"; "libtry-tiny-perl"; "libtypes-uri-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "1.10-1"
+"url" -> "https://metacpan.org/release/URI-NamespaceMap"
+)

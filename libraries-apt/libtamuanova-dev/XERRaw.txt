@@ -1,0 +1,7 @@
+(
+"target" -> "libtamuanova-dev"
+"deps" -> { "libtamuanova-0.2" }
+"mode" -> "apt"
+"version" -> "0.2-5build1"
+"url" -> "http://www.stat.tamu.edu/~aredd/tamuanova/"
+)

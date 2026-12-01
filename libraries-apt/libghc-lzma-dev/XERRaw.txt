@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-lzma-dev"
+"deps" -> { "libc6"; "libgmp10"; "liblzma5" }
+"mode" -> "apt"
+"version" -> "0.0.0.3-5build2"
+"url" -> "https://github.com/hvr/lzma"
+)

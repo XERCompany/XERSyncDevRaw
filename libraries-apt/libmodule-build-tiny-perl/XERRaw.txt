@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-build-tiny-perl"
+"deps" -> { "libextutils-config-perl"; "libextutils-helpers-perl"; "libextutils-installpaths-perl" }
+"mode" -> "apt"
+"version" -> "0.039-1.1"
+"url" -> "https://metacpan.org/release/Module-Build-Tiny"
+)

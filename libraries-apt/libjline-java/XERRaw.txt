@@ -1,0 +1,7 @@
+(
+"target" -> "libjline-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0-3"
+"url" -> "http://jline.sourceforge.net/"
+)

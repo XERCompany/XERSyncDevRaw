@@ -1,0 +1,7 @@
+(
+"target" -> "libbabl-0.1-0"
+"deps" -> { "libc6"; "liblcms2-2" }
+"mode" -> "apt"
+"version" -> "1:0.1.92-1"
+"url" -> "http://gegl.org/babl/"
+)

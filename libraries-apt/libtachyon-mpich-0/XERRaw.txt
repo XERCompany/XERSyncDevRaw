@@ -1,0 +1,7 @@
+(
+"target" -> "libtachyon-mpich-0"
+"deps" -> { "libc6"; "libgomp1"; "libjpeg8"; "libmpich12"; "libpng16-16" }
+"mode" -> "apt"
+"version" -> "0.99~b6+dsx-10"
+"url" -> "http://jedi.ks.uiuc.edu/~johns/raytracer/"
+)

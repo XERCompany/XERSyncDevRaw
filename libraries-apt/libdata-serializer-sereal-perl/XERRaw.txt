@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-serializer-sereal-perl"
+"deps" -> { "libdata-serializer-perl"; "libsereal-decoder-perl"; "libsereal-encoder-perl" }
+"mode" -> "apt"
+"version" -> "1.05-2"
+"url" -> "https://metacpan.org/release/Data-Serializer-Sereal"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libservice-wrapper-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.5.30-3"
+"url" -> "http://wrapper.tanukisoftware.com"
+)

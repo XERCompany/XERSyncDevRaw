@@ -1,0 +1,7 @@
+(
+"target" -> "libinotify-ocaml"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.3-2build5"
+"url" -> "https://github.com/whitequark/ocaml-inotify"
+)

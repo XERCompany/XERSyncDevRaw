@@ -1,0 +1,7 @@
+(
+"target" -> "libquantlib0-dev"
+"deps" -> { "libboost-test1.74.0"; "libc6"; "libgcc-s1"; "libgomp1"; "libquantlib0v5"; "libstdc++6"; "libc6-dev"; "libboost-test-dev" }
+"mode" -> "apt"
+"version" -> "1.25-1"
+"url" -> "https://www.quantlib.org"
+)

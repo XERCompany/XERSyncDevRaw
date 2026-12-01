@@ -1,0 +1,6 @@
+(
+"target" -> "libbmusb-dev"
+"deps" -> { "libbmusb6" }
+"mode" -> "apt"
+"version" -> "0.7.5-1"
+)

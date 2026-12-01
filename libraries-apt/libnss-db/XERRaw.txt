@@ -1,0 +1,7 @@
+(
+"target" -> "libnss-db"
+"deps" -> { "libc6"; "libdb5.3"; "libselinux1" }
+"mode" -> "apt"
+"version" -> "2.2.3pre1-6ubuntu3"
+"url" -> "http://www.gnu.org/software/libc/"
+)

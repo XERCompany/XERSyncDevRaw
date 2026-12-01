@@ -1,0 +1,7 @@
+(
+"target" -> "libflathashmap-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0+git20180715.2c46874-2"
+"url" -> "https://github.com/skarupke/flat_hash_map"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtie-shadowhash-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.00-1.1"
+"url" -> "http://search.cpan.org/dist/ShadowHash/"
+)

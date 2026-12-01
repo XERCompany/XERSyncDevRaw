@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-generic-data-prof"
+"deps" -> { "libghc-generic-data-dev" }
+"mode" -> "apt"
+"version" -> "0.8.3.0-1build1"
+"url" -> "https://github.com/Lysxia/generic-data#readme"
+)

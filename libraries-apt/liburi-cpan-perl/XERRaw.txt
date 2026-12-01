@@ -1,0 +1,7 @@
+(
+"target" -> "liburi-cpan-perl"
+"deps" -> { "libcpan-distnameinfo-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "1.008-1"
+"url" -> "https://metacpan.org/release/URI-cpan"
+)

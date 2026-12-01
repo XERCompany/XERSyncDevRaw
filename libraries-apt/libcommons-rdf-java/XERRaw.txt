@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-rdf-java"
+"deps" -> { "libcommons-parent-java"; "libjsonld-java" }
+"mode" -> "apt"
+"version" -> "0.5.0-2"
+"url" -> "https://commons.apache.org/proper/commons-rdf/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhdf5-mpich-103-1"
+"deps" -> { "libc6"; "libcurl4"; "libmpich12"; "libssl3"; "libsz2" }
+"mode" -> "apt"
+"version" -> "1.10.7+repack-4ubuntu2"
+"url" -> "http://hdfgroup.org/HDF5/"
+)

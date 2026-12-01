@@ -1,0 +1,7 @@
+(
+"target" -> "libpbcopper-dev"
+"deps" -> { "libpbcopper2.0.0" }
+"mode" -> "apt"
+"version" -> "2.0.0+dfsg-2"
+"url" -> "https://github.com/PacificBiosciences/pbcopper"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libopenrefine-vicino-java"
+"deps" -> { "libcommons-compress-java"; "libopenrefine-arithcode-java"; "libsecondstring-java" }
+"mode" -> "apt"
+"version" -> "1.2-3"
+"url" -> "https://github.com/OpenRefine/simile-vicino/"
+)

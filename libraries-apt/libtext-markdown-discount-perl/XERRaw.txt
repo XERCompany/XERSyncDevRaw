@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-markdown-discount-perl"
+"deps" -> { "libc6"; "libmarkdown2" }
+"mode" -> "apt"
+"version" -> "0.13-1build1"
+"url" -> "https://metacpan.org/release/Text-Markdown-Discount"
+)

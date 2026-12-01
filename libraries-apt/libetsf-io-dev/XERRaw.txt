@@ -1,0 +1,7 @@
+(
+"target" -> "libetsf-io-dev"
+"deps" -> { "libnetcdf-dev"; "libnetcdff-dev" }
+"mode" -> "apt"
+"version" -> "1.0.4-5"
+"url" -> "https://github.com/ElectronicStructureLibrary/libetsf_io"
+)

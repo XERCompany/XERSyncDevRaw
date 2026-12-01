@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-contravariant-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.5.2-2build2"
+"url" -> "http://github.com/ekmett/contravariant/"
+)

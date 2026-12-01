@@ -1,0 +1,7 @@
+(
+"target" -> "librocksdb-dev"
+"deps" -> { "librocksdb6.11" }
+"mode" -> "apt"
+"version" -> "6.11.4-3"
+"url" -> "https://rocksdb.org/"
+)

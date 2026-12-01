@@ -1,0 +1,6 @@
+(
+"target" -> "libktoblzcheck1-dev"
+"deps" -> { "libktoblzcheck1v5" }
+"mode" -> "apt"
+"version" -> "1.53-2build1"
+)

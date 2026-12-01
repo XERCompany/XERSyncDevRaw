@@ -1,0 +1,6 @@
+(
+"target" -> "libglu1-mesa"
+"deps" -> { "libc6"; "libgcc-s1"; "libopengl0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "9.0.2-1"
+)

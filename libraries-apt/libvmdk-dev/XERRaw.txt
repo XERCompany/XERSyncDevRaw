@@ -1,0 +1,7 @@
+(
+"target" -> "libvmdk-dev"
+"deps" -> { "libvmdk1" }
+"mode" -> "apt"
+"version" -> "20200926-2build1"
+"url" -> "https://github.com/libyal/libvmdk"
+)

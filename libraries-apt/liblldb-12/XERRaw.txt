@@ -1,0 +1,7 @@
+(
+"target" -> "liblldb-12"
+"deps" -> { "libc6"; "libclang-cpp12"; "libedit2"; "libgcc-s1"; "libllvm12"; "libncurses6"; "libpython3.10"; "libstdc++6"; "libtinfo6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1:12.0.1-19ubuntu3"
+"url" -> "https://www.llvm.org/"
+)

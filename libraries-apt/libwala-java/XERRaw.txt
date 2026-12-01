@@ -1,0 +1,7 @@
+(
+"target" -> "libwala-java"
+"deps" -> { "libcommons-cli-java"; "libcommons-io-java"; "libguava-java"; "liblogback-java"; "libslf4j-java"; "libsmali-java" }
+"mode" -> "apt"
+"version" -> "1.5.2-1"
+"url" -> "http://wala.sourceforge.net"
+)

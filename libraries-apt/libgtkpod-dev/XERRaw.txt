@@ -1,0 +1,7 @@
+(
+"target" -> "libgtkpod-dev"
+"deps" -> { "libgtkpod1" }
+"mode" -> "apt"
+"version" -> "2.1.5-9"
+"url" -> "http://www.gtkpod.org"
+)

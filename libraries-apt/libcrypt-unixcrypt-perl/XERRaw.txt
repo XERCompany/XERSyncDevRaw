@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-unixcrypt-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0-7.1"
+"url" -> "https://metacpan.org/release/Crypt-UnixCrypt"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libobrender32v5"
+"deps" -> { "libc6"; "libcairo2"; "libglib2.0-0"; "libimlib2"; "libobt2v5"; "libpango-1.0-0"; "libpangoxft-1.0-0"; "librsvg2-2"; "libx11-6"; "libxft2" }
+"mode" -> "apt"
+"version" -> "3.6.1-10"
+"url" -> "http://www.openbox.org"
+)

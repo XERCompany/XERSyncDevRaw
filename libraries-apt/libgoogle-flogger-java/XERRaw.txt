@@ -1,0 +1,7 @@
+(
+"target" -> "libgoogle-flogger-java"
+"deps" -> { "libchecker-framework-java"; "liberror-prone-java" }
+"mode" -> "apt"
+"version" -> "0.5.1-3"
+"url" -> "https://github.com/google/flogger"
+)

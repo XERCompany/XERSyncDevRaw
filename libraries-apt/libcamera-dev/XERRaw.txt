@@ -1,0 +1,7 @@
+(
+"target" -> "libcamera-dev"
+"deps" -> { "libc6"; "libcamera0"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0~git20200629+e7aa92a-9"
+"url" -> "https://libcamera.org/"
+)

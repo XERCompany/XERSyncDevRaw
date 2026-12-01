@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-fscrypt"
+"deps" -> { "libc6"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "0.3.3-1"
+"url" -> "https://github.com/google/fscrypt"
+)

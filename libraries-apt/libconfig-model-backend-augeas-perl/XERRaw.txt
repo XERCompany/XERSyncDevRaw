@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-model-backend-augeas-perl"
+"deps" -> { "libconfig-augeas-perl"; "libconfig-model-perl"; "libexception-class-perl"; "liblog-log4perl-perl"; "libmouse-perl" }
+"mode" -> "apt"
+"version" -> "0.126-1"
+"url" -> "https://metacpan.org/release/Config-Model-Backend-Augeas"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-unbound"
+"deps" -> { "mingw-w64-clang-x86_64-expat"; "mingw-w64-clang-x86_64-ldns"; "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "1.26.2-2"
+"url" -> "https://unbound.net/"
+)

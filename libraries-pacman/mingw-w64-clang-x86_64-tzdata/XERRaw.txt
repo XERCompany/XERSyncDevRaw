@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tzdata"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2026f-1"
+"url" -> "https://www.iana.org/time-zones"
+)

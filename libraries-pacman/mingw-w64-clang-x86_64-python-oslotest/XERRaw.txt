@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-oslotest"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-fixtures"; "mingw-w64-clang-x86_64-python-pbr"; "mingw-w64-clang-x86_64-python-subunit"; "mingw-w64-clang-x86_64-python-testtools" }
+"mode" -> "pacman"
+"version" -> "6.2.0-1"
+"url" -> "https://docs.openstack.org/oslotest/latest/"
+)

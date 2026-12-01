@@ -1,0 +1,7 @@
+(
+"target" -> "libskinlf-java"
+"deps" -> { "liblaf-plugin-java"; "libxalan2-java" }
+"mode" -> "apt"
+"version" -> "6.7+dfsg-1"
+"url" -> "https://tracker.debian.org/pkg/libskinlf-java"
+)

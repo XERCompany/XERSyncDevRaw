@@ -1,0 +1,7 @@
+(
+"target" -> "libmpv-dev"
+"deps" -> { "libmpv1" }
+"mode" -> "apt"
+"version" -> "0.34.1-1ubuntu3"
+"url" -> "https://mpv.io/"
+)

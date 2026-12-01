@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-report-optional-perl"
+"deps" -> { "libstring-print-perl" }
+"mode" -> "apt"
+"version" -> "1.07-1"
+"url" -> "https://metacpan.org/release/Log-Report-Optional"
+)

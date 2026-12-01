@@ -1,0 +1,7 @@
+(
+"target" -> "libmetrics-any-perl"
+"deps" -> { "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.07-1"
+"url" -> "https://metacpan.org/release/Metrics-Any"
+)

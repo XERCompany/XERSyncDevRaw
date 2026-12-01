@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-juicypixels-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "3.3.5-1build3"
+"url" -> "https://github.com/Twinside/Juicy.Pixels"
+)

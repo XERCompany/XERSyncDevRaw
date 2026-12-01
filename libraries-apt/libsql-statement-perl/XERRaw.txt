@@ -1,0 +1,7 @@
+(
+"target" -> "libsql-statement-perl"
+"deps" -> { "libclone-perl"; "libmodule-runtime-perl"; "libparams-util-perl" }
+"mode" -> "apt"
+"version" -> "1.414-1"
+"url" -> "https://metacpan.org/release/SQL-Statement"
+)

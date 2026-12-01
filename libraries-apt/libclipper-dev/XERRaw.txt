@@ -1,0 +1,7 @@
+(
+"target" -> "libclipper-dev"
+"deps" -> { "libccp4-dev"; "libclipper2"; "libmmdb2-dev" }
+"mode" -> "apt"
+"version" -> "2.1.20201109-1"
+"url" -> "http://www.ysbl.york.ac.uk/~cowtan/clipper/clipper.html"
+)

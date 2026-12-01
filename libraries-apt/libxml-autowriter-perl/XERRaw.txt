@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-autowriter-perl"
+"deps" -> { "libxml-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.40-4.1"
+"url" -> "https://metacpan.org/release/XML-AutoWriter"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfontawesomefx-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "9.1.2-2"
+"url" -> "https://www.jensd.de/wordpress/"
+)

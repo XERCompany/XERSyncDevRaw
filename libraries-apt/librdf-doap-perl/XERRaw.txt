@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-doap-perl"
+"deps" -> { "libexporter-tiny-perl"; "libjson-perl"; "libmatch-simple-perl"; "libmoose-perl"; "libmoosex-attributetags-perl"; "librdf-trine-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.104-2"
+"url" -> "https://metacpan.org/release/RDF-DOAP"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libglide3-dev"
+"deps" -> { "libglide3" }
+"mode" -> "apt"
+"version" -> "2002.04.10ds1-16"
+"url" -> "http://glide.sf.net/"
+)

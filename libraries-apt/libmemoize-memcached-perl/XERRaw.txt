@@ -1,0 +1,7 @@
+(
+"target" -> "libmemoize-memcached-perl"
+"deps" -> { "libcache-memcached-perl" }
+"mode" -> "apt"
+"version" -> "0.04-1"
+"url" -> "https://metacpan.org/release/Memoize-Memcached"
+)

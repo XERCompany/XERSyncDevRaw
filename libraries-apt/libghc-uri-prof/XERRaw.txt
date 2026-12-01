@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-uri-prof"
+"deps" -> { "libghc-uri-dev" }
+"mode" -> "apt"
+"version" -> "0.1.6.4-4build3"
+"url" -> "http://gitorious.org/uri"
+)

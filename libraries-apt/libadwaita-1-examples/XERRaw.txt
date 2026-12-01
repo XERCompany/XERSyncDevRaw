@@ -1,0 +1,7 @@
+(
+"target" -> "libadwaita-1-examples"
+"deps" -> { "libadwaita-1-0"; "libc6"; "libglib2.0-0"; "libgtk-4-1" }
+"mode" -> "apt"
+"version" -> "1.1.7-0ubuntu0.22.04.1"
+"url" -> "https://gitlab.gnome.org/GNOME/libadwaita"
+)

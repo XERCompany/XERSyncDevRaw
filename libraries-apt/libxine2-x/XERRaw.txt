@@ -1,0 +1,7 @@
+(
+"target" -> "libxine2-x"
+"deps" -> { "libxine2-bin"; "libc6"; "libdirectfb-1.7-7"; "libegl1"; "libgl1"; "libglu1-mesa"; "libsdl1.2debian"; "libva-glx2"; "libva-x11-2"; "libva2"; "libvdpau1"; "libwayland-egl1"; "libx11-6"; "libxcb-shape0"; "libxcb-shm0"; "libxcb-xv0"; "libxcb1"; "libxext6"; "libxv1"; "libxvmc1" }
+"mode" -> "apt"
+"version" -> "1.2.11-2"
+"url" -> "https://xine-project.org/"
+)

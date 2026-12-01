@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-xmlapplication-perl"
+"deps" -> { "libcgi-pm-perl"; "libxml-libxml-perl"; "libxml-libxslt-perl" }
+"mode" -> "apt"
+"version" -> "1.1.5-1"
+"url" -> "https://metacpan.org/release/CGI-XMLApplication"
+)

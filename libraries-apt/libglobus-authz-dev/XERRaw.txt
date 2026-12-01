@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-authz-dev"
+"deps" -> { "libglobus-authz0"; "libglobus-common-dev"; "libglobus-callout-dev"; "libglobus-gssapi-gsi-dev"; "libglobus-authz-callout-error-dev"; "libglobus-gsi-sysconfig-dev" }
+"mode" -> "apt"
+"version" -> "4.4-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

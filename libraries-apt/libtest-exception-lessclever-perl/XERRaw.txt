@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-exception-lessclever-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.009-1"
+"url" -> "https://metacpan.org/release/Test-Exception-LessClever"
+)

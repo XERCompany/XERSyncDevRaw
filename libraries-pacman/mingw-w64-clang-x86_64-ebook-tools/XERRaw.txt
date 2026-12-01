@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ebook-tools"
+"deps" -> { "mingw-w64-clang-x86_64-libzip"; "mingw-w64-clang-x86_64-libxml2" }
+"mode" -> "pacman"
+"version" -> "0.2.2-4"
+"url" -> "https://sourceforge.net/projects/ebook-tools/"
+)

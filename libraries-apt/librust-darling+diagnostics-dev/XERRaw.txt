@@ -1,0 +1,6 @@
+(
+"target" -> "librust-darling+diagnostics-dev"
+"deps" -> { "librust-darling-dev" }
+"mode" -> "apt"
+"version" -> "0.10.2-2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-htpasswd-perl"
+"deps" -> { "libclass-accessor-perl"; "libcrypt-passwdmd5-perl"; "libio-lockedfile-perl" }
+"mode" -> "apt"
+"version" -> "0.171-2"
+"url" -> "https://metacpan.org/release/Authen-Htpasswd"
+)

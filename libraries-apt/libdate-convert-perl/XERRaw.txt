@@ -1,0 +1,7 @@
+(
+"target" -> "libdate-convert-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.16-4.1"
+"url" -> "https://metacpan.org/release/DateConvert"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgv-perl"
+"deps" -> { "libc6"; "libcgraph6"; "libgvc6"; "libperl5.34"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.42.2-6"
+"url" -> "https://www.graphviz.org/"
+)

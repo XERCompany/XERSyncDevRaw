@@ -1,0 +1,7 @@
+(
+"target" -> "libgnt0"
+"deps" -> { "libglib2.0-0"; "libncursesw6"; "libxml2"; "libc6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "2.14.3-1"
+"url" -> "https://keep.imfreedom.org/libgnt/libgnt"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libyuv-dev"
+"deps" -> { "libyuv0" }
+"mode" -> "apt"
+"version" -> "0.0~git20220104.b91df1a-2"
+"url" -> "https://chromium.googlesource.com/libyuv/libyuv/"
+)

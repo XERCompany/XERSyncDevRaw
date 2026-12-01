@@ -1,0 +1,7 @@
+(
+"target" -> "libtcod-dev"
+"deps" -> { "libtcod1"; "libsdl2-dev" }
+"mode" -> "apt"
+"version" -> "1.18.1+dfsg-1"
+"url" -> "https://github.com/libtcod/libtcod"
+)

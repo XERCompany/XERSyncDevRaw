@@ -1,0 +1,7 @@
+(
+"target" -> "libgit-version-compare-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.004-1"
+"url" -> "https://metacpan.org/release/Git-Version-Compare"
+)

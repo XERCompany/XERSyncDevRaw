@@ -1,0 +1,6 @@
+(
+"target" -> "libgtkspell0"
+"deps" -> { "libc6"; "libenchant-2-2"; "libglib2.0-0"; "libgtk2.0-0" }
+"mode" -> "apt"
+"version" -> "2.0.16-1.3"
+)

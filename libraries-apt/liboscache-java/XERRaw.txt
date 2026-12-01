@@ -1,0 +1,7 @@
+(
+"target" -> "liboscache-java"
+"deps" -> { "libcommons-logging-java"; "libgeronimo-jms-1.1-spec-java" }
+"mode" -> "apt"
+"version" -> "2.4.1+ds1-7"
+"url" -> "http://www.opensymphony.com/oscache/"
+)

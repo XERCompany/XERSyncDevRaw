@@ -1,0 +1,7 @@
+(
+"target" -> "liblayout-manager-perl"
+"deps" -> { "libgeometry-primitive-perl"; "libgraphics-primitive-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.35-1.1"
+"url" -> "https://metacpan.org/release/Layout-Manager"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librosbag-storage4d"
+"deps" -> { "libboost-filesystem1.74.0"; "libbz2-1.0"; "libc6"; "libclass-loader1d"; "libconsole-bridge1.0"; "libcpp-common0d"; "libgcc-s1"; "libgpgme11"; "librosconsole3d"; "libroslib0d"; "libroslz4-1d"; "librostime1d"; "libssl3"; "libstdc++6"; "libtinyxml2-9" }
+"mode" -> "apt"
+"version" -> "1.15.14+ds-2build2"
+"url" -> "https://wiki.ros.org/ros_comm"
+)

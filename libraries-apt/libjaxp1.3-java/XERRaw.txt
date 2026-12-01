@@ -1,0 +1,7 @@
+(
+"target" -> "libjaxp1.3-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.3.05-6"
+"url" -> "http://java.sun.com/xml/jaxp/index.jsp"
+)

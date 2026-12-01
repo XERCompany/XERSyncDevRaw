@@ -1,0 +1,7 @@
+(
+"target" -> "libcppad-lib340.3"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2021.00.00.8-1"
+"url" -> "https://projects.coin-or.org/CppAD/"
+)

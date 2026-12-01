@@ -1,0 +1,7 @@
+(
+"target" -> "libao-dbg"
+"deps" -> { "libao4" }
+"mode" -> "apt"
+"version" -> "1.2.2+20180113-1.1ubuntu3"
+"url" -> "http://www.xiph.org/ao/"
+)

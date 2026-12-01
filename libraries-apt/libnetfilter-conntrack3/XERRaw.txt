@@ -1,0 +1,7 @@
+(
+"target" -> "libnetfilter-conntrack3"
+"deps" -> { "libc6"; "libmnl0"; "libnfnetlink0" }
+"mode" -> "apt"
+"version" -> "1.0.9-1"
+"url" -> "https://www.netfilter.org/projects/libnetfilter_conntrack/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmustache-java"
+"deps" -> { "libasm-java"; "libmaven-plugin-tools-java"; "libmaven3-core-java"; "libplexus-compiler-java" }
+"mode" -> "apt"
+"version" -> "0.9.1-1"
+"url" -> "http://github.com/spullara/mustache.java"
+)

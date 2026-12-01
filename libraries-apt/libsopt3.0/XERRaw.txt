@@ -1,0 +1,7 @@
+(
+"target" -> "libsopt3.0"
+"deps" -> { "libc6"; "libgcc-s1"; "libopenmpi3"; "libstdc++6"; "libtiff5" }
+"mode" -> "apt"
+"version" -> "3.0.1-11"
+"url" -> "https://astro-informatics.github.io/sopt/"
+)

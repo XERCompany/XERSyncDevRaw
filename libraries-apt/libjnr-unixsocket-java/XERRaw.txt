@@ -1,0 +1,7 @@
+(
+"target" -> "libjnr-unixsocket-java"
+"deps" -> { "libjnr-constants-java"; "libjnr-enxio-java"; "libjnr-ffi-java"; "libjnr-posix-java" }
+"mode" -> "apt"
+"version" -> "0.18-4"
+"url" -> "https://github.com/jnr/jnr-unixsocket"
+)

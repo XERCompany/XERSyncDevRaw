@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-configloader-perl"
+"deps" -> { "libcatalyst-perl"; "libconfig-any-perl"; "libdata-visitor-perl"; "libmro-compat-perl" }
+"mode" -> "apt"
+"version" -> "0.35-1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-ConfigLoader"
+)

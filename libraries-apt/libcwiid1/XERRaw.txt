@@ -1,0 +1,7 @@
+(
+"target" -> "libcwiid1"
+"deps" -> { "libbluetooth3"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.6.91-2ubuntu1"
+"url" -> "http://abstrakraft.org/cwiid/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmove-base-msgs-dev"
+"deps" -> { "libactionlib-msgs-dev"; "libgeometry-msgs-dev" }
+"mode" -> "apt"
+"version" -> "1.14.1-2"
+"url" -> "https://github.com/ros-planning/navigation_msgs"
+)

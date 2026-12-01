@@ -1,0 +1,7 @@
+(
+"target" -> "libjhdf4-jni"
+"deps" -> { "libc6"; "libhdf4-0" }
+"mode" -> "apt"
+"version" -> "2.11.0+dfsg-5"
+"url" -> "http://www.hdfgroup.org/hdf-java-html/"
+)

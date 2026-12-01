@@ -1,0 +1,7 @@
+(
+"target" -> "libgpiv3-dev"
+"deps" -> { "libgpiv-mpi3" }
+"mode" -> "apt"
+"version" -> "0.6.1-7.1build1"
+"url" -> "http://libgpiv.sourceforge.net/"
+)

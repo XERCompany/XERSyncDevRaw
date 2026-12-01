@@ -1,0 +1,7 @@
+(
+"target" -> "libmd4c0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.4.8-1"
+"url" -> "https://github.com/mity/md4c"
+)

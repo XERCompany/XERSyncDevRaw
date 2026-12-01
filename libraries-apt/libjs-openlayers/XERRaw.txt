@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-openlayers"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.13.1+ds2-8"
+"url" -> "http://openlayers.org/two/"
+)

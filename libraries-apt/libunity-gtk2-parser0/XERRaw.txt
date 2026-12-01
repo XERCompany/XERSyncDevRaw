@@ -1,0 +1,7 @@
+(
+"target" -> "libunity-gtk2-parser0"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "0.0.0+18.04.20171202-0ubuntu3"
+"url" -> "https://code.launchpad.net/unity-gtk-module"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbytesize1"
+"deps" -> { "libc6"; "libgmp10"; "libmpfr6"; "libpcre2-8-0"; "libbytesize-common" }
+"mode" -> "apt"
+"version" -> "2.6-1"
+"url" -> "https://github.com/storaged-project/libbytesize"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmcpp-dev"
+"deps" -> { "libmcpp0" }
+"mode" -> "apt"
+"version" -> "2.7.2-5"
+"url" -> "http://mcpp.sourceforge.net/"
+)

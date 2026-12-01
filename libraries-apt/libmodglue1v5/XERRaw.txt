@@ -1,0 +1,7 @@
+(
+"target" -> "libmodglue1v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libsigc++-2.0-0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.19-0ubuntu8"
+"url" -> "http://www.aei.mpg.de/~peekas/modglue/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-object-pluggable-perl"
+"deps" -> { "libclass-load-perl"; "libmodule-pluggable-perl"; "libmodule-runtime-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.0014-1"
+"url" -> "https://metacpan.org/release/MooseX-Object-Pluggable"
+)

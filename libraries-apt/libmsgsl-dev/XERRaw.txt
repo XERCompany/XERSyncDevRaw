@@ -1,0 +1,7 @@
+(
+"target" -> "libmsgsl-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.0.0-2"
+"url" -> "https://github.com/Microsoft/GSL"
+)

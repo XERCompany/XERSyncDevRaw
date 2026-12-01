@@ -1,0 +1,7 @@
+(
+"target" -> "libopenscenegraph-dev"
+"deps" -> { "libopenthreads-dev"; "libgl1-mesa-dev"; "libgles2-mesa-dev"; "libopenscenegraph161" }
+"mode" -> "apt"
+"version" -> "3.6.5+dfsg1-7build3"
+"url" -> "http://www.openscenegraph.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjack-jackd2-0"
+"deps" -> { "libc6"; "libdb5.3"; "libgcc-s1"; "libsamplerate0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.9.20~dfsg-1"
+"url" -> "https://jackaudio.org/"
+)

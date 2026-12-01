@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-reform-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.20-3"
+"url" -> "https://metacpan.org/release/Text-Reform"
+)

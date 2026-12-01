@@ -1,0 +1,7 @@
+(
+"target" -> "libghmm1"
+"deps" -> { "libc6"; "liblapack3"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.9~rc3-4"
+"url" -> "https://sourceforge.net/p/ghmm/wiki/Home/"
+)

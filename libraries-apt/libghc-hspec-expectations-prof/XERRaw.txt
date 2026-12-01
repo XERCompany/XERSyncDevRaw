@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hspec-expectations-prof"
+"deps" -> { "libghc-hspec-expectations-dev" }
+"mode" -> "apt"
+"version" -> "0.8.2-4build2"
+"url" -> "https://github.com/hspec/hspec-expectations#readme"
+)

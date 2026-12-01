@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-core-databinding-property-java"
+"deps" -> { "libeclipse-core-databinding-observable-java" }
+"mode" -> "apt"
+"version" -> "1.9.0+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/eclipse/platform-ui/"
+)

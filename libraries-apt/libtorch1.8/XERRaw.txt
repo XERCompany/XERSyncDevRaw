@@ -1,0 +1,7 @@
+(
+"target" -> "libtorch1.8"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libblas3"; "libc6"; "libcpuinfo0"; "libdnnl2"; "libfmt8"; "libgcc-s1"; "libgflags2.2"; "libgloo0"; "libgomp1"; "libgoogle-glog0v5"; "liblapack3"; "libleveldb1d"; "liblmdb0"; "libnuma1"; "libonnx1"; "libopencv-calib3d4.5d"; "libopencv-contrib4.5d"; "libopencv-core4.5d"; "libopencv-dnn4.5d"; "libopencv-features2d4.5d"; "libopencv-flann4.5d"; "libopencv-highgui4.5d"; "libopencv-imgcodecs4.5d"; "libopencv-imgproc4.5d"; "libopencv-video4.5d"; "libopencv-videoio4.5d"; "libprotobuf23"; "libpthreadpool0"; "libsleef3"; "libsnappy1v5"; "libstdc++6"; "libswresample3"; "libswscale5"; "libtensorpipe0"; "libunwind8"; "libxnnpack0"; "libzmq5"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "1.8.1-4"
+"url" -> "https://pytorch.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-uuid+slog-dev"
+"deps" -> { "librust-uuid-dev" }
+"mode" -> "apt"
+"version" -> "0.8.1-4"
+"url" -> "https://github.com/uuid-rs/uuid"
+)

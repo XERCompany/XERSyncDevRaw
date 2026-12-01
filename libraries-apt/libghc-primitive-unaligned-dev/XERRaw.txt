@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-primitive-unaligned-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.1.1-3build1"
+"url" -> "https://github.com/haskell-primitive/primitive-unaligned"
+)

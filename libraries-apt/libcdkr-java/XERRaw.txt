@@ -1,0 +1,7 @@
+(
+"target" -> "libcdkr-java"
+"deps" -> { "libcdk-java"; "libguava-java" }
+"mode" -> "apt"
+"version" -> "3.6.0+dfsg-2"
+"url" -> "https://github.com/CDK-R/cdkr"
+)

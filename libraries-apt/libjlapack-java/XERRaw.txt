@@ -1,0 +1,7 @@
+(
+"target" -> "libjlapack-java"
+"deps" -> { "libf2j-java" }
+"mode" -> "apt"
+"version" -> "0.8~dfsg-5"
+"url" -> "http://icl.cs.utk.edu/f2j"
+)

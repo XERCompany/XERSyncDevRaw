@@ -1,0 +1,7 @@
+(
+"target" -> "libsndfile1-dev"
+"deps" -> { "libc6"; "libgcc-s1"; "libsndfile1"; "libstdc++6"; "libflac-dev"; "libopus-dev"; "libvorbis-dev" }
+"mode" -> "apt"
+"version" -> "1.0.31-2ubuntu0.3"
+"url" -> "http://www.mega-nerd.com/libsndfile/"
+)

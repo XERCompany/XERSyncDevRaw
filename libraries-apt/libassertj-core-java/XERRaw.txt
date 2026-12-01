@@ -1,0 +1,7 @@
+(
+"target" -> "libassertj-core-java"
+"deps" -> { "libmockito-java" }
+"mode" -> "apt"
+"version" -> "2.3.0-4"
+"url" -> "https://github.com/joel-costigliola/assertj-core"
+)

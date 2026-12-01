@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-ar-dev"
+"deps" -> { "libvisp-core-dev"; "libvisp-io-dev"; "libvisp-ar3.5"; "libcoin-dev"; "libogre-1.9-dev"; "libois-dev" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

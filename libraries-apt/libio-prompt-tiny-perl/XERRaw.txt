@@ -1,0 +1,7 @@
+(
+"target" -> "libio-prompt-tiny-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.003-1"
+"url" -> "https://metacpan.org/release/IO-Prompt-Tiny"
+)

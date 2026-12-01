@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bytes-prof"
+"deps" -> { "libghc-bytes-dev" }
+"mode" -> "apt"
+"version" -> "0.17-1build2"
+"url" -> "https://github.com/ekmett/bytes"
+)

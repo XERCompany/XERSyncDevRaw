@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-fmt"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "12.2.1-1"
+"url" -> "https://fmt.dev"
+)

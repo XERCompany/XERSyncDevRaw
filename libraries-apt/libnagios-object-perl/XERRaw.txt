@@ -1,0 +1,7 @@
+(
+"target" -> "libnagios-object-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.21.20-2.1"
+"url" -> "https://metacpan.org/release/Nagios-Object"
+)

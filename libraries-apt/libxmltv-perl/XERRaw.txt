@@ -1,0 +1,7 @@
+(
+"target" -> "libxmltv-perl"
+"deps" -> { "libdate-manip-perl"; "libfile-slurp-perl"; "libperlio-gzip-perl"; "libwww-perl"; "libxml-parser-perl"; "libxml-twig-perl"; "libxml-writer-perl" }
+"mode" -> "apt"
+"version" -> "1.1.1-1"
+"url" -> "http://xmltv.org/"
+)

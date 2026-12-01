@@ -1,0 +1,6 @@
+(
+"target" -> "librust-dirs-next-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.0-1"
+)

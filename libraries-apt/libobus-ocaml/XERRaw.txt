@@ -1,0 +1,7 @@
+(
+"target" -> "libobus-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.3-1build8"
+"url" -> "https://github.com/ocaml-community/obus"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-timezone-systemv-perl"
+"deps" -> { "libdate-iso8601-perl"; "libparams-classify-perl" }
+"mode" -> "apt"
+"version" -> "0.010-1"
+"url" -> "https://metacpan.org/release/DateTime-TimeZone-SystemV"
+)

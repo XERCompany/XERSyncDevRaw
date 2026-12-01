@@ -1,0 +1,7 @@
+(
+"target" -> "libgensio0"
+"deps" -> { "libavahi-client3"; "libavahi-common3"; "libc6"; "libgcc-s1"; "libopenipmi0"; "libpython3.10"; "libsctp1"; "libssl3"; "libstdc++6"; "libwrap0" }
+"mode" -> "apt"
+"version" -> "2.3.5-1build2"
+"url" -> "https://github.com/cminyard/gensio"
+)

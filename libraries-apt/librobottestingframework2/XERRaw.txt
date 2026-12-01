@@ -1,0 +1,7 @@
+(
+"target" -> "librobottestingframework2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.0.1+ds1-2build1"
+"url" -> "https://robotology.github.io/robot-testing-framework/"
+)

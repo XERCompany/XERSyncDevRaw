@@ -1,0 +1,7 @@
+(
+"target" -> "libdrm-tests"
+"deps" -> { "libdrm2"; "libc6"; "libdrm-amdgpu1" }
+"mode" -> "apt"
+"version" -> "2.4.110-1ubuntu1"
+"url" -> "https://cgit.freedesktop.org/mesa/drm/"
+)

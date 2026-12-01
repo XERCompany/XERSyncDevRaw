@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-ldap-filterbuilder-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.200002-1"
+"url" -> "https://metacpan.org/release/Net-LDAP-FilterBuilder/"
+)

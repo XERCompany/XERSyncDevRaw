@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-bare-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.53-1build8"
+"url" -> "https://metacpan.org/release/XML-Bare/"
+)

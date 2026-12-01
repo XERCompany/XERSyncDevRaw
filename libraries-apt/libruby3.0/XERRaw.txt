@@ -1,0 +1,7 @@
+(
+"target" -> "libruby3.0"
+"deps" -> { "libc6"; "libcrypt1"; "libedit2"; "libffi8"; "libgdbm-compat4"; "libgdbm6"; "libgmp10"; "libssl3"; "libyaml-0-2" }
+"mode" -> "apt"
+"version" -> "3.0.2-7ubuntu2.14"
+"url" -> "https://www.ruby-lang.org/"
+)

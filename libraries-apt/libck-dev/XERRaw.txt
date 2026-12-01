@@ -1,0 +1,7 @@
+(
+"target" -> "libck-dev"
+"deps" -> { "libck0" }
+"mode" -> "apt"
+"version" -> "0.7.1-6ubuntu2"
+"url" -> "http://concurrencykit.org"
+)

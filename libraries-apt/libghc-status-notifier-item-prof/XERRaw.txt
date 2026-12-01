@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-status-notifier-item-prof"
+"deps" -> { "libghc-status-notifier-item-dev" }
+"mode" -> "apt"
+"version" -> "0.3.0.5-1build5.1"
+"url" -> "https://github.com/IvanMalison/status-notifier-item#readme"
+)

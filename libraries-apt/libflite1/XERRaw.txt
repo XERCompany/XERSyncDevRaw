@@ -1,0 +1,7 @@
+(
+"target" -> "libflite1"
+"deps" -> { "libasound2"; "libc6" }
+"mode" -> "apt"
+"version" -> "2.2-3"
+"url" -> "http://www.speech.cs.cmu.edu/flite"
+)

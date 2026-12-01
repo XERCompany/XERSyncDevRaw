@@ -1,0 +1,7 @@
+(
+"target" -> "libtpms-dev"
+"deps" -> { "libtpms0" }
+"mode" -> "apt"
+"version" -> "0.9.3-0ubuntu1.22.04.2"
+"url" -> "https://github.com/stefanberger/libtpms"
+)

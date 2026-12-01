@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-flot"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "4.2.1+dfsg-5"
+"url" -> "https://www.flotcharts.org/"
+)

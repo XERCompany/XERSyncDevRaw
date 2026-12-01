@@ -1,0 +1,7 @@
+(
+"target" -> "libatteanx-store-dbi-perl"
+"deps" -> { "libattean-perl"; "libcache-lru-perl"; "libdbi-perl"; "libdbix-multistatementdo-perl"; "libfile-sharedir-perl"; "libfile-slurp-perl"; "liblist-moreutils-perl"; "libmoo-perl"; "libmoox-log-any-perl"; "libnamespace-clean-perl"; "libtry-tiny-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.002-2"
+"url" -> "https://metacpan.org/release/AtteanX-Store-DBI"
+)

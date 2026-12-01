@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-retry-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.8.1.2-2build2"
+"url" -> "https://github.com/Soostone/retry"
+)

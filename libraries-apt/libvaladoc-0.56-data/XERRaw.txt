@@ -1,0 +1,7 @@
+(
+"target" -> "libvaladoc-0.56-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.56.0-1"
+"url" -> "https://wiki.gnome.org/Projects/Vala/"
+)

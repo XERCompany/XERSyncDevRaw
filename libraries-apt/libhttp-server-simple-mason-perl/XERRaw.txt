@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-server-simple-mason-perl"
+"deps" -> { "libhook-lexwrap-perl"; "libhtml-mason-perl"; "libhttp-server-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.14-2.1"
+"url" -> "https://metacpan.org/release/HTTP-Server-Simple-Mason"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgweather-3-16"
+"deps" -> { "libc6"; "libgeocode-glib0"; "libglib2.0-0"; "libgtk-3-0"; "libsoup2.4-1"; "libxml2"; "libgweather-common" }
+"mode" -> "apt"
+"version" -> "40.0-5build1"
+"url" -> "https://wiki.gnome.org/Projects/LibGWeather"
+)

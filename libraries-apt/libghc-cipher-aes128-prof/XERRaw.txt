@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cipher-aes128-prof"
+"deps" -> { "libghc-cipher-aes128-dev" }
+"mode" -> "apt"
+"version" -> "0.7.0.5-1build2"
+"url" -> "https://github.com/TomMD/cipher-aes128"
+)

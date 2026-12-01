@@ -1,0 +1,7 @@
+(
+"target" -> "libgadu-dev"
+"deps" -> { "libgadu3"; "libgnutls28-dev" }
+"mode" -> "apt"
+"version" -> "1:1.12.2-6"
+"url" -> "http://toxygen.net/libgadu/"
+)

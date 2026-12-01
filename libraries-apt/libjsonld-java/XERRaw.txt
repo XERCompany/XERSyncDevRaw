@@ -1,0 +1,7 @@
+(
+"target" -> "libjsonld-java"
+"deps" -> { "libcommons-io-java"; "libguava-java"; "libhttpclient-java"; "libjackson2-core-java"; "libjackson2-databind-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "0.13.4-1"
+"url" -> "https://github.com/jsonld-java/jsonld-java"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pandoc-dev"
+"deps" -> { "libc6"; "libcmark-gfm-extensions0.29.0.gfm.3"; "libcmark-gfm0.29.0.gfm.3"; "libgmp10"; "libpcre3" }
+"mode" -> "apt"
+"version" -> "2.9.2.1-3ubuntu2"
+"url" -> "https://pandoc.org/"
+)

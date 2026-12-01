@@ -1,0 +1,6 @@
+(
+"target" -> "libcdb-dev"
+"deps" -> { "libcdb1" }
+"mode" -> "apt"
+"version" -> "0.78build3"
+)

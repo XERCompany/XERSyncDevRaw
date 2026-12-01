@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-store-mongodb-perl"
+"deps" -> { "libcatmandu-perl"; "libcpanel-json-xs-perl"; "libcql-parser-perl"; "libmongodb-perl"; "libmoo-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "0.0806-1"
+"url" -> "https://github.com/LibreCat/Catmandu-Store-MongoDB"
+)

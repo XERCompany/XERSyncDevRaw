@@ -1,0 +1,7 @@
+(
+"target" -> "libtabixpp-dev"
+"deps" -> { "libtabixpp0"; "libhts-dev" }
+"mode" -> "apt"
+"version" -> "1.1.0-6"
+"url" -> "https://github.com/ekg/tabixpp"
+)

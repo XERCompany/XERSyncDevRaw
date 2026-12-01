@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-cocktail"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.7-3.1"
+"url" -> "https://github.com/onsi/cocktail"
+)

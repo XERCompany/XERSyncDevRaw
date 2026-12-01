@@ -1,0 +1,7 @@
+(
+"target" -> "libdolfinx-real-dev"
+"deps" -> { "libdolfinx-real0.3"; "libpetsc-real3.15-dev"; "libslepc-real3.15-dev" }
+"mode" -> "apt"
+"version" -> "1:0.3.0-13build1"
+"url" -> "http://fenicsproject.org"
+)

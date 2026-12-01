@@ -1,0 +1,7 @@
+(
+"target" -> "libfwnt-dev"
+"deps" -> { "libfwnt1" }
+"mode" -> "apt"
+"version" -> "20181227-1.1build2"
+"url" -> "https://github.com/libyal/libfwnt"
+)

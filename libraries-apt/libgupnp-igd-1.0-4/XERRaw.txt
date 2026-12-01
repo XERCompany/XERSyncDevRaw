@@ -1,0 +1,7 @@
+(
+"target" -> "libgupnp-igd-1.0-4"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgssdp-1.2-0"; "libgupnp-1.2-1" }
+"mode" -> "apt"
+"version" -> "1.2.0-1build1"
+"url" -> "https://wiki.gnome.org/Projects/GUPnP"
+)

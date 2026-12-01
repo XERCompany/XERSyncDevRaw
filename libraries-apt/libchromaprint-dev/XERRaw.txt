@@ -1,0 +1,7 @@
+(
+"target" -> "libchromaprint-dev"
+"deps" -> { "libchromaprint1" }
+"mode" -> "apt"
+"version" -> "1.5.1-2"
+"url" -> "https://acoustid.org/chromaprint"
+)

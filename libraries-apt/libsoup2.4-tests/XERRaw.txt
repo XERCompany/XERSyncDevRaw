@@ -1,0 +1,7 @@
+(
+"target" -> "libsoup2.4-tests"
+"deps" -> { "libapache2-mod-php"; "libnss-myhostname"; "libc6"; "libglib2.0-0"; "libsoup2.4-1" }
+"mode" -> "apt"
+"version" -> "2.74.2-3"
+"url" -> "https://wiki.gnome.org/Projects/libsoup"
+)

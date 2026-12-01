@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-iconv-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.7-7build3"
+"url" -> "https://metacpan.org/release/Text-Iconv"
+)

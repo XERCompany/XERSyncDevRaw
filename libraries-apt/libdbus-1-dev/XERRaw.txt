@@ -1,0 +1,7 @@
+(
+"target" -> "libdbus-1-dev"
+"deps" -> { "libdbus-1-3" }
+"mode" -> "apt"
+"version" -> "1.12.20-2ubuntu4.1"
+"url" -> "https://dbus.freedesktop.org/"
+)

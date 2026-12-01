@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-shield"
+"deps" -> { "libc6"; "libgdbm6"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "0.9.6-1.3build2"
+"url" -> "http://github.com/jtniehof/pam_shield"
+)

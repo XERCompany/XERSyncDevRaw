@@ -1,0 +1,7 @@
+(
+"target" -> "libcharon-extauth-plugins"
+"deps" -> { "libstrongswan"; "libc6" }
+"mode" -> "apt"
+"version" -> "5.9.5-2ubuntu2.8"
+"url" -> "http://www.strongswan.org"
+)

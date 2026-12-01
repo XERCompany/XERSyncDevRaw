@@ -1,0 +1,7 @@
+(
+"target" -> "libcuda1-384"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "390.157-0ubuntu0.22.04.2"
+"url" -> "http://www.nvidia.com"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libperinci-sub-normalize-perl"
+"deps" -> { "libdata-sah-normalize-perl"; "librinci-perl"; "libsah-schemas-rinci-perl" }
+"mode" -> "apt"
+"version" -> "0.202-1"
+"url" -> "https://metacpan.org/release/Perinci-Sub-Normalize"
+)

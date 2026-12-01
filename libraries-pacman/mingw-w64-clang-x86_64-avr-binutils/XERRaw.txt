@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-avr-binutils"
+"deps" -> { "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "2.47-1"
+"url" -> "https://www.gnu.org/software/binutils/binutils.html"
+)

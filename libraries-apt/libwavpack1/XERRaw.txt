@@ -1,0 +1,7 @@
+(
+"target" -> "libwavpack1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "5.4.0-1build2"
+"url" -> "http://www.wavpack.com"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libalt-base-perl"
+"deps" -> { "libalt-perl" }
+"mode" -> "apt"
+"version" -> "0.2-3.1"
+"url" -> "https://metacpan.org/release/Alt-Base"
+)

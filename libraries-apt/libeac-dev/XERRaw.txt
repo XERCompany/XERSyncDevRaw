@@ -1,0 +1,7 @@
+(
+"target" -> "libeac-dev"
+"deps" -> { "libeac3" }
+"mode" -> "apt"
+"version" -> "1.1.0+ds-1ubuntu1"
+"url" -> "https://frankmorgner.github.io/openpace/"
+)

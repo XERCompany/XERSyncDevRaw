@@ -1,0 +1,7 @@
+(
+"target" -> "libtfbs-perl"
+"deps" -> { "libc6"; "libwww-perl"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "0.7.1+ds-2build1"
+"url" -> "http://tfbs.genereg.net"
+)

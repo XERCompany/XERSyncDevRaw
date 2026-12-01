@@ -1,0 +1,7 @@
+(
+"target" -> "libusb3380-0"
+"deps" -> { "libc6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.0.1+git20190125.c83d1e9-2"
+"url" -> "https://github.com/xtrx-sdr/libusb3380"
+)

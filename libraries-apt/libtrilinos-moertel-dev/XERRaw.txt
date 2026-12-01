@@ -1,0 +1,7 @@
+(
+"target" -> "libtrilinos-moertel-dev"
+"deps" -> { "libtrilinos-moertel-13.2" }
+"mode" -> "apt"
+"version" -> "13.2.0-1ubuntu1"
+"url" -> "https://trilinos.github.io/"
+)

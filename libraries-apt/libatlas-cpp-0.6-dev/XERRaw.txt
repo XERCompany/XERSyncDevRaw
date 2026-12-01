@@ -1,0 +1,7 @@
+(
+"target" -> "libatlas-cpp-0.6-dev"
+"deps" -> { "libatlas-cpp-0.6-3"; "libatlas-cpp-0.6-tools" }
+"mode" -> "apt"
+"version" -> "0.6.4-3"
+"url" -> "https://www.worldforge.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libeigen3-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.4.0-2ubuntu2"
+"url" -> "http://eigen.tuxfamily.org"
+)

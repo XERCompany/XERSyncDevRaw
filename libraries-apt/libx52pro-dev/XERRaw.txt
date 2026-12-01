@@ -1,0 +1,7 @@
+(
+"target" -> "libx52pro-dev"
+"deps" -> { "libx52pro0" }
+"mode" -> "apt"
+"version" -> "0.1.1-2.3build1"
+"url" -> "http://plasma.hasenleithner.at/x52pro/"
+)

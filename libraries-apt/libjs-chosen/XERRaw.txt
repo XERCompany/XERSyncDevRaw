@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-chosen"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.8.7+dfsg-2"
+"url" -> "https://harvesthq.github.io/chosen/"
+)

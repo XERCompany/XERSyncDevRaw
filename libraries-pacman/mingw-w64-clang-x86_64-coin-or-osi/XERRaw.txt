@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-coin-or-osi"
+"deps" -> { "mingw-w64-clang-x86_64-coin-or-coinutils" }
+"mode" -> "pacman"
+"version" -> "0.108.12-1"
+"url" -> "https://github.com/coin-or/Osi"
+)

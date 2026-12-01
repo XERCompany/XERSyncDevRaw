@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-aeson-qq-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.8.3-1build5"
+"url" -> "https://github.com/sol/aeson-qq#readme"
+)

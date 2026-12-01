@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-list-allutils"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-list-moreutils"; "mingw-w64-clang-x86_64-perl-list-someutils"; "mingw-w64-clang-x86_64-perl-list-utilsby"; "mingw-w64-clang-x86_64-perl-scalar-list-utils" }
+"mode" -> "pacman"
+"version" -> "0.19-2"
+"url" -> "https://metacpan.org/dist/List-AllUtils"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libradsec-dev"
+"deps" -> { "libradsec0" }
+"mode" -> "apt"
+"version" -> "0.0.5-5build2"
+)

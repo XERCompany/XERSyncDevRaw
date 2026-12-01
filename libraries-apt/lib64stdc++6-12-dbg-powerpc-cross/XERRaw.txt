@@ -1,0 +1,7 @@
+(
+"target" -> "lib64stdc++6-12-dbg-powerpc-cross"
+"deps" -> { "lib64stdc++6-powerpc-cross"; "libstdc++-12-dev-powerpc-cross"; "lib64gcc-s1-powerpc-cross"; "libc6-ppc64-powerpc-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

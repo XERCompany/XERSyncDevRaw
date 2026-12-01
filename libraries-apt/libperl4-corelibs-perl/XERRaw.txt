@@ -1,0 +1,7 @@
+(
+"target" -> "libperl4-corelibs-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.004-2"
+"url" -> "https://metacpan.org/release/Perl4-CoreLibs"
+)

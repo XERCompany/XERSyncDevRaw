@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-json-perl"
+"deps" -> { "libtest-differences-perl"; "libjson-any-perl" }
+"mode" -> "apt"
+"version" -> "0.11-2.1"
+"url" -> "https://metacpan.org/release/Test-JSON"
+)

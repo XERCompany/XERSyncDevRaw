@@ -1,0 +1,7 @@
+(
+"target" -> "libusbredirhost1"
+"deps" -> { "libc6"; "libusb-1.0-0"; "libusbredirparser1" }
+"mode" -> "apt"
+"version" -> "0.11.0-2build1"
+"url" -> "http://www.spice-space.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgtkdatabox1"
+"deps" -> { "libc6"; "libcairo2"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0"; "libpangocairo-1.0-0" }
+"mode" -> "apt"
+"version" -> "1:1.0.0-1"
+"url" -> "http://sourceforge.net/projects/gtkdatabox"
+)

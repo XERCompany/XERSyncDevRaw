@@ -1,0 +1,6 @@
+(
+"target" -> "libxft-dev"
+"deps" -> { "libxft2"; "libc6-dev"; "libfontconfig1-dev"; "libfreetype6-dev"; "libx11-dev"; "libxrender-dev" }
+"mode" -> "apt"
+"version" -> "2.3.4-1"
+)

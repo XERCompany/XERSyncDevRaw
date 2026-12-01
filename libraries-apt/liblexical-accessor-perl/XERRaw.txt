@@ -1,0 +1,7 @@
+(
+"target" -> "liblexical-accessor-perl"
+"deps" -> { "libexporter-tiny-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.013-2"
+"url" -> "https://metacpan.org/release/Lexical-Accessor"
+)

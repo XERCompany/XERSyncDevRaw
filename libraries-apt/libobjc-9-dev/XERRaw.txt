@@ -1,0 +1,7 @@
+(
+"target" -> "libobjc-9-dev"
+"deps" -> { "libgcc-9-dev"; "libobjc4" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

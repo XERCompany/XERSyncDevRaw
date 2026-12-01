@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-types-uri-perl"
+"deps" -> { "libmoose-perl"; "libmoosex-types-perl"; "libnamespace-autoclean-perl"; "liburi-fromhash-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1"
+"url" -> "https://metacpan.org/release/MooseX-Types-URI"
+)

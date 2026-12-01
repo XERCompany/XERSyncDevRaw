@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-source-map"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.0++dfsg2+really.0.6.1-9"
+"url" -> "https://github.com/mozilla/source-map"
+)

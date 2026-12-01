@@ -1,0 +1,7 @@
+(
+"target" -> "libgoogle-auto-service-java"
+"deps" -> { "libgoogle-auto-common-java"; "libguava-java" }
+"mode" -> "apt"
+"version" -> "1.0~rc7-2"
+"url" -> "https://github.com/google/auto/"
+)

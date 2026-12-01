@@ -1,0 +1,7 @@
+(
+"target" -> "libgegl-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:0.4.34-1build1"
+"url" -> "https://gegl.org/"
+)

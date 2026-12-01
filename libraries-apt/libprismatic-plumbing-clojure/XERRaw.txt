@@ -1,0 +1,7 @@
+(
+"target" -> "libprismatic-plumbing-clojure"
+"deps" -> { "libclojure-java"; "libcore-async-clojure"; "liblazymap-clojure"; "libprismatic-schema-clojure" }
+"mode" -> "apt"
+"version" -> "0.5.5-2"
+"url" -> "https://github.com/plumatic/plumbing"
+)

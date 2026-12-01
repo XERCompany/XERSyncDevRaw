@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-message-simple-perl"
+"deps" -> { "liblog-message-perl" }
+"mode" -> "apt"
+"version" -> "0.10-3"
+"url" -> "https://metacpan.org/release/Log-Message-Simple"
+)

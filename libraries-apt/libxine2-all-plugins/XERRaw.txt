@@ -1,0 +1,7 @@
+(
+"target" -> "libxine2-all-plugins"
+"deps" -> { "libxine2"; "libxine2-ffmpeg"; "libxine2-gnome"; "libxine2-misc-plugins" }
+"mode" -> "apt"
+"version" -> "1.2.11-2"
+"url" -> "https://xine-project.org/"
+)

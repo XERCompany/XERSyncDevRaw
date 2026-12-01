@@ -1,0 +1,7 @@
+(
+"target" -> "libqtdbustest1"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5dbus5"; "libqt5test5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.2+bzr42+repack1-11"
+"url" -> "https://launchpad.net/libqtdbustest"
+)

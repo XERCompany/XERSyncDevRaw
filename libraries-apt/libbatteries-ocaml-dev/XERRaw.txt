@@ -1,0 +1,7 @@
+(
+"target" -> "libbatteries-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.4.0-1build1"
+"url" -> "https://github.com/ocaml-batteries-team/batteries-included"
+)

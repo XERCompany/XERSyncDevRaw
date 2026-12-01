@@ -1,0 +1,7 @@
+(
+"target" -> "libsyntax-keyword-gather-perl"
+"deps" -> { "libsub-exporter-progressive-perl" }
+"mode" -> "apt"
+"version" -> "1.003002-1"
+"url" -> "https://metacpan.org/release/Syntax-Keyword-Gather"
+)

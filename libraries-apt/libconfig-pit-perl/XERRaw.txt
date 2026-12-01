@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-pit-perl"
+"deps" -> { "libfile-homedir-perl"; "liblist-moreutils-perl"; "libpath-class-perl"; "libyaml-syck-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2.1"
+"url" -> "https://metacpan.org/release/Config-Pit"
+)

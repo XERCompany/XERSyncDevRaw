@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-data-inttrie-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.4-3build2"
+"url" -> "https://github.com/luqui/data-inttrie"
+)

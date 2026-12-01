@@ -1,0 +1,7 @@
+(
+"target" -> "libgdk-pixbuf2.0-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.42.8+dfsg-1ubuntu0.5"
+"url" -> "https://www.gtk.org/"
+)

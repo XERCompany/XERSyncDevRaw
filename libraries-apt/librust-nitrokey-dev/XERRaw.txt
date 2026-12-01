@@ -1,0 +1,7 @@
+(
+"target" -> "librust-nitrokey-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.4-3"
+"url" -> "https://code.ireas.org/nitrokey-rs/"
+)

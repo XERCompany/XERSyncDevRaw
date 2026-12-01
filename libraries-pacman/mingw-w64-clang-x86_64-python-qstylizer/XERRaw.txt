@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-qstylizer"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-inflection"; "mingw-w64-clang-x86_64-python-tinycss2" }
+"mode" -> "pacman"
+"version" -> "0.2.4-4"
+"url" -> "https://github.com/blambright/qstylizer"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvorbis-ocaml"
+"deps" -> { "libc6"; "libvorbis0a"; "libvorbisenc2"; "libvorbisfile3" }
+"mode" -> "apt"
+"version" -> "0.8.0-1build1"
+"url" -> "http://savonet.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfrog-dev"
+"deps" -> { "libfrog2" }
+"mode" -> "apt"
+"version" -> "0.20-2build2"
+"url" -> "https://languagemachines.github.io/frog/"
+)

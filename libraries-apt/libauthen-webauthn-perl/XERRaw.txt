@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-webauthn-perl"
+"deps" -> { "libcbor-xs-perl"; "libcrypt-openssl-x509-perl"; "libcryptx-perl"; "libdigest-sha-perl"; "libhash-merge-simple-perl"; "libjson-perl"; "libmouse-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.001-2"
+"url" -> "https://metacpan.org/release/Authen-WebAuthn"
+)

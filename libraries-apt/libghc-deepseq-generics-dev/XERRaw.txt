@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-deepseq-generics-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.0.0-6build2"
+"url" -> "https://github.com/hvr/deepseq-generics"
+)

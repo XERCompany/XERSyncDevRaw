@@ -1,0 +1,7 @@
+(
+"target" -> "libjoda-convert-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.9.2-1"
+"url" -> "http://www.joda.org/joda-convert/"
+)

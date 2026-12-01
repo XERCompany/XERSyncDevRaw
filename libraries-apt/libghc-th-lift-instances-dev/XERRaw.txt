@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-th-lift-instances-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.17-1build1"
+"url" -> "https://github.com/bennofs/th-lift-instances/"
+)

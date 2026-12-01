@@ -1,0 +1,7 @@
+(
+"target" -> "libyazpp-dev"
+"deps" -> { "libyaz-dev"; "libyazpp6" }
+"mode" -> "apt"
+"version" -> "1.6.5-0ubuntu3"
+"url" -> "http://www.indexdata.dk/yazplusplus/"
+)

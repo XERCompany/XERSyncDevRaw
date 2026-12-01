@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ansifilter"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.24-1"
+"url" -> "https://gitlab.com/saalen/ansifilter"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-interpolate-prof"
+"deps" -> { "libghc-interpolate-dev" }
+"mode" -> "apt"
+"version" -> "0.2.1-1build2"
+"url" -> "https://github.com/sol/interpolate#readme"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libxxf86vm-dev"
+"deps" -> { "libxxf86vm1"; "libx11-dev" }
+"mode" -> "apt"
+"version" -> "1:1.1.4-1build3"
+)

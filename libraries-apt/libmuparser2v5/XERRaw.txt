@@ -1,0 +1,7 @@
+(
+"target" -> "libmuparser2v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.2.6.1+dfsg-1build1"
+"url" -> "http://muparser.sourceforge.net"
+)

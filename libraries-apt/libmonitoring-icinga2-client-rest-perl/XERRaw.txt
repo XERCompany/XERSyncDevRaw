@@ -1,0 +1,7 @@
+(
+"target" -> "libmonitoring-icinga2-client-rest-perl"
+"deps" -> { "libhttp-message-perl"; "libjson-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "2.0.4-1"
+"url" -> "https://metacpan.org/release/Monitoring-Icinga2-Client-REST"
+)

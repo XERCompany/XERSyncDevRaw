@@ -1,0 +1,7 @@
+(
+"target" -> "libfaust2"
+"deps" -> { "libc6"; "libgcc-s1"; "libllvm13"; "libmicrohttpd12"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.37.3~ds0-1"
+"url" -> "https://faust.grame.fr/"
+)

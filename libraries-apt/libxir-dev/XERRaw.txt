@@ -1,0 +1,7 @@
+(
+"target" -> "libxir-dev"
+"deps" -> { "libxir1" }
+"mode" -> "apt"
+"version" -> "1.4-2ubuntu1"
+"url" -> "https://github.com/Xilinx/Vitis-AI"
+)

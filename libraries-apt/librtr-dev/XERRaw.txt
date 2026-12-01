@@ -1,0 +1,7 @@
+(
+"target" -> "librtr-dev"
+"deps" -> { "librtr0"; "libssh-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0-1"
+"url" -> "https://rtrlib.realmv6.org/"
+)

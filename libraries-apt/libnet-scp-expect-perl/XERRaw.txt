@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-scp-expect-perl"
+"deps" -> { "libterm-readpassword-perl"; "libexpect-perl"; "libnet-ipv6addr-perl" }
+"mode" -> "apt"
+"version" -> "0.16-2.1"
+"url" -> "https://metacpan.org/release/Net-SCP-Expect"
+)

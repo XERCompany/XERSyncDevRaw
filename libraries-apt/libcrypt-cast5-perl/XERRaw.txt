@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-cast5-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.05-2build4"
+"url" -> "https://metacpan.org/release/Crypt-CAST5"
+)

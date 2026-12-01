@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pandoc-prof"
+"deps" -> { "libghc-pandoc-dev" }
+"mode" -> "apt"
+"version" -> "2.9.2.1-3ubuntu2"
+"url" -> "https://pandoc.org/"
+)

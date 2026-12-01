@@ -1,0 +1,7 @@
+(
+"target" -> "libmopac7-1gf"
+"deps" -> { "libc6"; "libgcc-s1"; "libgfortran5" }
+"mode" -> "apt"
+"version" -> "1.15-6ubuntu4"
+"url" -> "http://sourceforge.net/projects/mopac7"
+)

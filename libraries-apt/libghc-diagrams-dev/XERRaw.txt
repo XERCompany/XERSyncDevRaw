@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-diagrams-dev"
+"deps" -> { "libghc-diagrams-cairo-dev"; "libghc-diagrams-core-dev"; "libghc-diagrams-lib-dev"; "libghc-diagrams-svg-dev" }
+"mode" -> "apt"
+"version" -> "1.4-5"
+"url" -> "http://projects.haskell.org/diagrams"
+)

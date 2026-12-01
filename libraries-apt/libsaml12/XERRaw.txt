@@ -1,0 +1,7 @@
+(
+"target" -> "libsaml12"
+"deps" -> { "libc6"; "libgcc-s1"; "liblog4shib2"; "libstdc++6"; "libxerces-c3.2"; "libxml-security-c20"; "libxmltooling10" }
+"mode" -> "apt"
+"version" -> "3.2.1-1"
+"url" -> "https://wiki.shibboleth.net/confluence/display/OpenSAML/Home"
+)

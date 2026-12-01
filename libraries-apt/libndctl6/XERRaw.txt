@@ -1,0 +1,7 @@
+(
+"target" -> "libndctl6"
+"deps" -> { "libc6"; "libdaxctl1"; "libkmod2"; "libudev1"; "libuuid1" }
+"mode" -> "apt"
+"version" -> "72.1-1"
+"url" -> "https://github.com/pmem/ndctl"
+)

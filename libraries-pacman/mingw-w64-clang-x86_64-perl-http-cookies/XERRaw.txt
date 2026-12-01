@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-http-cookies"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-http-date"; "mingw-w64-clang-x86_64-perl-http-message" }
+"mode" -> "pacman"
+"version" -> "6.12-2"
+"url" -> "https://metacpan.org/dist/HTTP-Cookies"
+)

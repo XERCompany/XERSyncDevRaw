@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-boost-libs"
+"deps" -> { "mingw-w64-x86_64-bzip2"; "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-icu"; "mingw-w64-x86_64-libiconv"; "mingw-w64-x86_64-libquadmath"; "mingw-w64-x86_64-xz"; "mingw-w64-x86_64-zlib"; "mingw-w64-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "1.92.0-4"
+"url" -> "https://www.boost.org/"
+)

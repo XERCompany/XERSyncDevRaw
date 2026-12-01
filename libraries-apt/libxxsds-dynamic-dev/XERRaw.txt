@@ -1,0 +1,7 @@
+(
+"target" -> "libxxsds-dynamic-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0~alpha.1+git20210426.548c6f7-1"
+"url" -> "https://github.com/xxsds/DYNAMIC"
+)

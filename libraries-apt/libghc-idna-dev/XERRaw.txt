@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-idna-dev"
+"deps" -> { "libc6"; "libgmp10"; "libicu70" }
+"mode" -> "apt"
+"version" -> "0.3.0-11build5"
+"url" -> "https://hackage.haskell.org/package/idna"
+)

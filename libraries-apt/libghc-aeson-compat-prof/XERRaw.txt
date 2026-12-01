@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-aeson-compat-prof"
+"deps" -> { "libghc-aeson-compat-dev" }
+"mode" -> "apt"
+"version" -> "0.3.9-3build3"
+"url" -> "https://github.com/phadej/aeson-compat#readme"
+)

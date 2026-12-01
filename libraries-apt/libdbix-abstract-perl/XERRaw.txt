@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-abstract-perl"
+"deps" -> { "libcheck-isa-perl"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "1.040-2"
+"url" -> "https://metacpan.org/release/DBIx-Abstract"
+)

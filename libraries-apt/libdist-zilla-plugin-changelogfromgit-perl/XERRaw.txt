@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-changelogfromgit-perl"
+"deps" -> { "libdatetime-perl"; "libdist-zilla-perl"; "libgit-repository-plugin-log-perl"; "libmoose-autobox-perl"; "libmoose-perl"; "libsoftware-release-perl" }
+"mode" -> "apt"
+"version" -> "0.017-1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-ChangelogFromGit"
+)

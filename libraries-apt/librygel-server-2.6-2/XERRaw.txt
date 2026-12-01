@@ -1,0 +1,7 @@
+(
+"target" -> "librygel-server-2.6-2"
+"deps" -> { "libc6"; "libgee-0.8-2"; "libglib2.0-0"; "libgssdp-1.2-0"; "libgupnp-1.2-1"; "libgupnp-av-1.0-3"; "libmediaart-2.0-0"; "librygel-core-2.6-2"; "libsoup2.4-1"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.40.3-1ubuntu2"
+"url" -> "https://wiki.gnome.org/Projects/Rygel"
+)

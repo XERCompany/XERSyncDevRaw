@@ -1,0 +1,7 @@
+(
+"target" -> "libsbt-template-resolver-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1+repack-1"
+"url" -> "https://github.com/sbt/template-resolver"
+)

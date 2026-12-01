@@ -1,0 +1,7 @@
+(
+"target" -> "libpalm-pdb-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.400-1.1"
+"url" -> "https://metacpan.org/release/Palm-PDB"
+)

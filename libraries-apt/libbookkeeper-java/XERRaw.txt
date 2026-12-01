@@ -1,0 +1,7 @@
+(
+"target" -> "libbookkeeper-java"
+"deps" -> { "libcommons-configuration-java"; "libguava-java"; "libprotobuf-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "4.4.0-1"
+"url" -> "http://bookkeeper.apache.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libterralib3"
+"deps" -> { "libc6"; "libdxflib3"; "libgcc-s1"; "libgeotiff5"; "libjpeg8"; "libmysqlclient21"; "libpq5"; "libstdc++6"; "libtiff5" }
+"mode" -> "apt"
+"version" -> "4.3.0+dfsg.2-12.1build2"
+"url" -> "http://www.terralib.org/"
+)

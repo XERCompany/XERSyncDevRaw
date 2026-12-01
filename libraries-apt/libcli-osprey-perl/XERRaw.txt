@@ -1,0 +1,7 @@
+(
+"target" -> "libcli-osprey-perl"
+"deps" -> { "libgetopt-long-descriptive-perl"; "libmodule-runtime-perl"; "libmoo-perl"; "libpath-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.08-2"
+"url" -> "https://metacpan.org/release/CLI-Osprey"
+)

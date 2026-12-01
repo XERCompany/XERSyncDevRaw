@@ -1,0 +1,7 @@
+(
+"target" -> "liblxqt-globalkeys-ui0-dev"
+"deps" -> { "liblxqt-globalkeys-ui0" }
+"mode" -> "apt"
+"version" -> "0.17.0-0ubuntu1"
+"url" -> "https://github.com/lxqt/lxqt-globalkeys"
+)

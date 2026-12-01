@@ -1,0 +1,7 @@
+(
+"target" -> "libscitokens-dev"
+"deps" -> { "libscitokens0" }
+"mode" -> "apt"
+"version" -> "0.7.0-2"
+"url" -> "https://github.com/scitokens/scitokens-cpp"
+)

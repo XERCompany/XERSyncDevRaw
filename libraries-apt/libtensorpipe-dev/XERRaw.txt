@@ -1,0 +1,7 @@
+(
+"target" -> "libtensorpipe-dev"
+"deps" -> { "libtensorpipe0"; "libnop-dev" }
+"mode" -> "apt"
+"version" -> "0.0~git20210304.369e855-2.1"
+"url" -> "https://github.com/pytorch/tensorpipe"
+)

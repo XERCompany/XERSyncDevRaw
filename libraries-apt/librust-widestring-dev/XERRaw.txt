@@ -1,0 +1,6 @@
+(
+"target" -> "librust-widestring-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.0-2"
+)

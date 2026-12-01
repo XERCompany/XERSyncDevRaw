@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-qhttpengine"
+"deps" -> { "mingw-w64-clang-x86_64-qt5-base" }
+"mode" -> "pacman"
+"version" -> "1.0.1-3"
+"url" -> "https://github.com/nitroshare/qhttpengine"
+)

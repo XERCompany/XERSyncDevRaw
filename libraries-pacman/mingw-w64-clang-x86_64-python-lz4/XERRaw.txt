@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-lz4"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "4.4.5-3"
+"url" -> "https://github.com/python-lz4/python-lz4"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gnuplot"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gnutls"; "mingw-w64-clang-x86_64-libcaca"; "mingw-w64-clang-x86_64-libcerf"; "mingw-w64-clang-x86_64-libgd"; "mingw-w64-clang-x86_64-libwebp"; "mingw-w64-clang-x86_64-lua"; "mingw-w64-clang-x86_64-pango"; "mingw-w64-clang-x86_64-qt6-5compat"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-qt6-svg"; "mingw-w64-clang-x86_64-wxwidgets3.2-msw-libs" }
+"mode" -> "pacman"
+"version" -> "6.0.6-1"
+"url" -> "http://www.gnuplot.info/"
+)

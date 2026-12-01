@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-core-dev"
+"deps" -> { "libvisp-core3.5"; "libeigen3-dev"; "libgsl-dev"; "liblapack-dev"; "libopencv-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

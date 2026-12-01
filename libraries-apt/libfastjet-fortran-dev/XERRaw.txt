@@ -1,0 +1,7 @@
+(
+"target" -> "libfastjet-fortran-dev"
+"deps" -> { "libfastjet-fortran0" }
+"mode" -> "apt"
+"version" -> "3.4.0-1"
+"url" -> "http://fastjet.fr/"
+)

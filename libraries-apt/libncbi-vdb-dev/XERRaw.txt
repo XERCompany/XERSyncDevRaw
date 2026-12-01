@@ -1,0 +1,7 @@
+(
+"target" -> "libncbi-vdb-dev"
+"deps" -> { "libncbi-vdb2"; "libkdf5-dev"; "libncbi-wvdb-dev"; "libaec-dev"; "libbz2-dev"; "libzstd-dev" }
+"mode" -> "apt"
+"version" -> "2.11.2+dfsg-4build2"
+"url" -> "https://github.com/ncbi/ncbi-vdb"
+)

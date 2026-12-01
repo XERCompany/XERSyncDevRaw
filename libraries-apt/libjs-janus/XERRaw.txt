@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-janus"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.11.8-3"
+"url" -> "https://janus.conf.meetecho.com"
+)

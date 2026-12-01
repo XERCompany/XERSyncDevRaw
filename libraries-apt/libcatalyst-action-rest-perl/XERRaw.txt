@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-action-rest-perl"
+"deps" -> { "libcatalyst-perl"; "libclass-inspector-perl"; "libjson-maybexs-perl"; "libmodule-pluggable-perl"; "libmoose-perl"; "libmro-compat-perl"; "libnamespace-autoclean-perl"; "libparams-validate-perl"; "liburi-find-perl" }
+"mode" -> "apt"
+"version" -> "1.21-1"
+"url" -> "https://metacpan.org/release/Catalyst-Action-REST"
+)

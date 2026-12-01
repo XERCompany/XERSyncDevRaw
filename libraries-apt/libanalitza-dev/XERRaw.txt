@@ -1,0 +1,7 @@
+(
+"target" -> "libanalitza-dev"
+"deps" -> { "libanalitza8"; "libanalitzagui8"; "libanalitzaplot8"; "libanalitzawidgets8" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu2"
+"url" -> "https://api.kde.org/stable/kdeedu-apidocs/analitza/html/"
+)

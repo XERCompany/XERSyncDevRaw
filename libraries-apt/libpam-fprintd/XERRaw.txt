@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-fprintd"
+"deps" -> { "libpam-runtime"; "libc6"; "libpam0g"; "libsystemd0" }
+"mode" -> "apt"
+"version" -> "1.94.2-1ubuntu0.22.04.1"
+"url" -> "https://www.freedesktop.org/wiki/Software/fprint/fprintd"
+)

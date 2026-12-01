@@ -1,0 +1,7 @@
+(
+"target" -> "libdrm-dev"
+"deps" -> { "libdrm2"; "libdrm-intel1"; "libdrm-radeon1"; "libdrm-nouveau2"; "libdrm-amdgpu1"; "libpciaccess-dev" }
+"mode" -> "apt"
+"version" -> "2.4.113-2~ubuntu0.22.04.1"
+"url" -> "https://cgit.freedesktop.org/mesa/drm/"
+)

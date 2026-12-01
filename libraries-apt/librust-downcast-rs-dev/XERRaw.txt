@@ -1,0 +1,6 @@
+(
+"target" -> "librust-downcast-rs-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.0-1"
+)

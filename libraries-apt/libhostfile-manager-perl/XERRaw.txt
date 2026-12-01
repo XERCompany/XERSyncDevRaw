@@ -1,0 +1,7 @@
+(
+"target" -> "libhostfile-manager-perl"
+"deps" -> { "libfile-slurp-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.09-2"
+"url" -> "https://metacpan.org/release/Hostfile-Manager"
+)

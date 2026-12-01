@@ -1,0 +1,7 @@
+(
+"target" -> "librust-tar+default-dev"
+"deps" -> { "librust-tar-dev" }
+"mode" -> "apt"
+"version" -> "0.4.37-3"
+"url" -> "https://github.com/alexcrichton/tar-rs"
+)

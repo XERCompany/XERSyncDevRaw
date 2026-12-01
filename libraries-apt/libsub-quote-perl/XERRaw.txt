@@ -1,0 +1,7 @@
+(
+"target" -> "libsub-quote-perl"
+"deps" -> { "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "2.006006-1"
+"url" -> "https://metacpan.org/release/Sub-Quote"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-port-scanner"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.3-8"
+"url" -> "https://www.secpoint.com/multi-threaded-tcp-port-scanner.html"
+)

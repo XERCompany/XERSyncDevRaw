@@ -1,0 +1,7 @@
+(
+"target" -> "libcolor-library-perl"
+"deps" -> { "libclass-accessor-perl"; "libclass-data-inheritable-perl"; "libmodule-pluggable-perl" }
+"mode" -> "apt"
+"version" -> "0.021-3"
+"url" -> "https://metacpan.org/release/Color-Library/"
+)

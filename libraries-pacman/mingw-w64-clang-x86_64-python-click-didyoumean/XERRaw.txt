@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-click-didyoumean"
+"deps" -> { "mingw-w64-clang-x86_64-python-click" }
+"mode" -> "pacman"
+"version" -> "0.3.1-4"
+"url" -> "https://github.com/click-contrib/click-didyoumean"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sdcv"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-readline"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "0.5.5-1"
+"url" -> "https://dushistov.github.io/sdcv/"
+)

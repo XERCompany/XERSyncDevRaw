@@ -1,0 +1,7 @@
+(
+"target" -> "libkdecorations2-5v5"
+"deps" -> { "libc6"; "libkdecorations2private9"; "libkf5i18n5"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:5.24.4-0ubuntu1"
+"url" -> "https://invent.kde.org/plasma/kdecoration"
+)

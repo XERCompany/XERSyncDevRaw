@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-edit-area"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.2-2"
+"url" -> "http://www.cdolivet.com/index.php?page=editArea"
+)

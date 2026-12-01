@@ -1,0 +1,7 @@
+(
+"target" -> "libfst-dev"
+"deps" -> { "libfst8" }
+"mode" -> "apt"
+"version" -> "1.6.3-2ubuntu1"
+"url" -> "http://www.openfst.org/"
+)

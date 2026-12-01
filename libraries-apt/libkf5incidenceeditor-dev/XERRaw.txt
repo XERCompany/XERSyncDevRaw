@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5incidenceeditor-dev"
+"deps" -> { "libkf5akonadi-dev"; "libkf5akonadicalendar-dev"; "libkf5calendarcore-dev"; "libkf5identitymanagement-dev"; "libkf5incidenceeditor5abi2"; "libkf5mailtransport-dev"; "libkf5mime-dev"; "libkgantt-dev" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

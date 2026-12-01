@@ -1,0 +1,7 @@
+(
+"target" -> "libmarco-private2"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo2"; "libcanberra-gtk3-0"; "libcanberra0"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libgtop-2.0-11"; "libice6"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libsm6"; "libstartup-notification0"; "libx11-6"; "libxcomposite1"; "libxcursor1"; "libxdamage1"; "libxext6"; "libxfixes3"; "libxinerama1"; "libxpresent1"; "libxrandr2"; "libxrender1" }
+"mode" -> "apt"
+"version" -> "1.26.0-3ubuntu1"
+"url" -> "http://www.mate-desktop.org/"
+)

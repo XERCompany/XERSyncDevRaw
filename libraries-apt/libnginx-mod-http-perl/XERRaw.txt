@@ -1,0 +1,7 @@
+(
+"target" -> "libnginx-mod-http-perl"
+"deps" -> { "libc6"; "libperl5.34" }
+"mode" -> "apt"
+"version" -> "1.18.0-6ubuntu14"
+"url" -> "https://nginx.net"
+)

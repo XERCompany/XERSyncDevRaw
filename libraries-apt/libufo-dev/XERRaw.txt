@@ -1,0 +1,7 @@
+(
+"target" -> "libufo-dev"
+"deps" -> { "libglib2.0-dev"; "libjson-glib-dev"; "libpython3-dev"; "libufo1"; "libzmq3-dev" }
+"mode" -> "apt"
+"version" -> "0.16.0.52.gbd831ab-1build2"
+"url" -> "http://ufo.kit.edu/"
+)

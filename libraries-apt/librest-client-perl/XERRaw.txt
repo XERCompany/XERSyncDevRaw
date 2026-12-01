@@ -1,0 +1,7 @@
+(
+"target" -> "librest-client-perl"
+"deps" -> { "liblwp-protocol-https-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "281-1"
+"url" -> "https://metacpan.org/release/REST-Client"
+)

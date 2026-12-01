@@ -1,0 +1,7 @@
+(
+"target" -> "libslingshot-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.12.2-3"
+"url" -> "https://github.com/scgilardi/slingshot/"
+)

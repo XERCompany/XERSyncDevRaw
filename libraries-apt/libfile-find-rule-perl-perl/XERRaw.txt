@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-find-rule-perl-perl"
+"deps" -> { "libfile-find-rule-perl"; "libparams-util-perl" }
+"mode" -> "apt"
+"version" -> "1.15-2"
+"url" -> "https://metacpan.org/release/File-Find-Rule-Perl"
+)

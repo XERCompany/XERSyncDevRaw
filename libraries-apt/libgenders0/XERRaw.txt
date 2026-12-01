@@ -1,0 +1,7 @@
+(
+"target" -> "libgenders0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.22-1build4"
+"url" -> "https://computing.llnl.gov/linux/genders.html"
+)

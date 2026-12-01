@@ -1,0 +1,7 @@
+(
+"target" -> "libgnatcoll-lzma2-dev"
+"deps" -> { "libgnatcoll19-dev"; "liblzma-dev"; "libgnatcoll-lzma2" }
+"mode" -> "apt"
+"version" -> "21.0.0-4"
+"url" -> "https://github.com/AdaCore/gnatcoll-bindings"
+)

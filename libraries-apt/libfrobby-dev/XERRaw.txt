@@ -1,0 +1,7 @@
+(
+"target" -> "libfrobby-dev"
+"deps" -> { "libfrobby0"; "libgmp-dev" }
+"mode" -> "apt"
+"version" -> "0.9.5-4"
+"url" -> "https://github.com/Macaulay2/frobby"
+)

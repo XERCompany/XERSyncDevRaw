@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-isa-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.36-6"
+"url" -> "https://metacpan.org/release/Class-ISA"
+)

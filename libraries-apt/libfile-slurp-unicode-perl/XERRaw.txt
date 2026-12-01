@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-slurp-unicode-perl"
+"deps" -> { "libfile-slurp-perl" }
+"mode" -> "apt"
+"version" -> "0.7.1-2.1"
+"url" -> "http://backpan.perl.org/authors/id/D/DA/DAVID/"
+)

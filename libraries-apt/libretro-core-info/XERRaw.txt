@@ -1,0 +1,7 @@
+(
+"target" -> "libretro-core-info"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.1+git20170210-1"
+"url" -> "http://www.libretro.com"
+)

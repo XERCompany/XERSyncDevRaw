@@ -1,0 +1,7 @@
+(
+"target" -> "libexadrums1"
+"deps" -> { "libasound2"; "libc6"; "libgcc-s1"; "libminizip1"; "libstdc++6"; "libtinyxml2-9" }
+"mode" -> "apt"
+"version" -> "0.6.0-1build1"
+"url" -> "https://exadrums.com"
+)

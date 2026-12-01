@@ -1,0 +1,7 @@
+(
+"target" -> "libcurl3-gnutls"
+"deps" -> { "libbrotli1"; "libc6"; "libgnutls30"; "libgssapi-krb5-2"; "libidn2-0"; "libldap-2.5-0"; "libnettle8"; "libnghttp2-14"; "libpsl5"; "librtmp1"; "libssh-4"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "7.81.0-1ubuntu1.30"
+"url" -> "https://curl.haxx.se"
+)

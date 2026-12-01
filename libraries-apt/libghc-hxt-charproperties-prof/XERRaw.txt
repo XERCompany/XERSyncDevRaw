@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hxt-charproperties-prof"
+"deps" -> { "libghc-hxt-charproperties-dev" }
+"mode" -> "apt"
+"version" -> "9.4.0.0-1build2"
+"url" -> "https://github.com/UweSchmidt/hxt"
+)

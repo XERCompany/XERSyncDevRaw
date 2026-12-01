@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-soap-prof"
+"deps" -> { "libghc-soap-dev" }
+"mode" -> "apt"
+"version" -> "0.2.3.6-4build4"
+"url" -> "https://bitbucket.org/dpwiz/haskell-soap"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-xcb-dev"
+"deps" -> { "libxcb1-dev"; "libxcb-dpms0-dev"; "libxcb-dri2-0-dev"; "libxcb-dri3-dev"; "libxcb-glx0-dev"; "libxcb-randr0-dev"; "libxcb-record0-dev"; "libxcb-render0-dev"; "libxcb-res0-dev"; "libxcb-screensaver0-dev"; "libxcb-shape0-dev"; "libxcb-shm0-dev"; "libxcb-xf86dri0-dev"; "libxcb-xinerama0-dev"; "libxcb-xkb-dev"; "libxcb-xtest0-dev"; "libxcb-xv0-dev"; "libxcb-xvmc0-dev" }
+"mode" -> "apt"
+"version" -> "0.9.0-2"
+)

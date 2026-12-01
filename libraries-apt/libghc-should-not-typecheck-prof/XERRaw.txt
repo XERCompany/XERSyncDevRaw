@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-should-not-typecheck-prof"
+"deps" -> { "libghc-should-not-typecheck-dev" }
+"mode" -> "apt"
+"version" -> "2.1.0-6build2"
+"url" -> "http://github.com/CRogers/should-not-typecheck"
+)

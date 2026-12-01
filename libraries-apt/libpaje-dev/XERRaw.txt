@@ -1,0 +1,7 @@
+(
+"target" -> "libpaje-dev"
+"deps" -> { "libpaje2" }
+"mode" -> "apt"
+"version" -> "1.3.6-3"
+"url" -> "https://github.com/schnorr/pajeng"
+)

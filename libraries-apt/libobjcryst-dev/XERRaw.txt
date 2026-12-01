@@ -1,0 +1,7 @@
+(
+"target" -> "libobjcryst-dev"
+"deps" -> { "libobjcryst0" }
+"mode" -> "apt"
+"version" -> "2021.1.2+ds1-3"
+"url" -> "https://github.com/diffpy/libobjcryst"
+)

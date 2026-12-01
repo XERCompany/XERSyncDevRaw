@@ -1,0 +1,7 @@
+(
+"target" -> "libinih-dev"
+"deps" -> { "libinih1"; "libinireader0" }
+"mode" -> "apt"
+"version" -> "53-1ubuntu3"
+"url" -> "https://github.com/benhoyt/inih"
+)

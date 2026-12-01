@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-triton"
+"deps" -> { "mingw-w64-clang-x86_64-capstone"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-z3" }
+"mode" -> "pacman"
+"version" -> "0.9.r4320.34e1de35-7"
+"url" -> "https://github.com/JonathanSalwan/Triton/"
+)

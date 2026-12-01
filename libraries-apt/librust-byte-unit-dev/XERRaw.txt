@@ -1,0 +1,7 @@
+(
+"target" -> "librust-byte-unit-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.0.13-1"
+"url" -> "https://magiclen.org/byte-unit"
+)

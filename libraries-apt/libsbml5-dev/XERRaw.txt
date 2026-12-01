@@ -1,0 +1,7 @@
+(
+"target" -> "libsbml5-dev"
+"deps" -> { "libsbml5" }
+"mode" -> "apt"
+"version" -> "5.19.0+dfsg-1ubuntu2"
+"url" -> "http://www.sbml.org/"
+)

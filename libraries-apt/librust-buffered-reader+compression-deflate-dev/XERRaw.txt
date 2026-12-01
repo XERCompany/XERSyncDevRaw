@@ -1,0 +1,7 @@
+(
+"target" -> "librust-buffered-reader+compression-deflate-dev"
+"deps" -> { "librust-buffered-reader-dev" }
+"mode" -> "apt"
+"version" -> "1.1.2-1"
+"url" -> "https://sequoia-pgp.org/"
+)

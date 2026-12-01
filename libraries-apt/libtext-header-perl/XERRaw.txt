@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-header-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.03+pristine-1.1"
+"url" -> "https://metacpan.org/release/Text-Header"
+)

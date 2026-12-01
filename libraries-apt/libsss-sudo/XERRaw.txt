@@ -1,0 +1,7 @@
+(
+"target" -> "libsss-sudo"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.6.3-1ubuntu3"
+"url" -> "https://github.com/SSSD/sssd"
+)

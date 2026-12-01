@@ -1,0 +1,7 @@
+(
+"target" -> "libjboss-logmanager-java"
+"deps" -> { "libwildfly-common-java" }
+"mode" -> "apt"
+"version" -> "2.1.18-1"
+"url" -> "https://github.com/jboss-logging/jboss-logmanager"
+)

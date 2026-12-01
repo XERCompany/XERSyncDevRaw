@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-gcrypt-perl"
+"deps" -> { "libc6"; "libgcrypt20" }
+"mode" -> "apt"
+"version" -> "1.26-5build6"
+"url" -> "https://metacpan.org/release/Crypt-GCrypt"
+)

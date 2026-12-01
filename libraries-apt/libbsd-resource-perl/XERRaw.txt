@@ -1,0 +1,7 @@
+(
+"target" -> "libbsd-resource-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.2911-1build7"
+"url" -> "https://metacpan.org/release/BSD-Resource"
+)

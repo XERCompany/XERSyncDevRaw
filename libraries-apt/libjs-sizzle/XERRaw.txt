@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-sizzle"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.6+ds+~2.3.3-1"
+"url" -> "https://github.com/jquery/sizzle"
+)

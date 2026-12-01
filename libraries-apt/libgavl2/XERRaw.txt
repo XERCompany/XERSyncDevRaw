@@ -1,0 +1,7 @@
+(
+"target" -> "libgavl2"
+"deps" -> { "libc6"; "libegl1"; "libgl1"; "libgnutls30"; "libva-x11-2"; "libva2"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "2.0.0~svn6298-1"
+"url" -> "http://gmerlin.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhipi-perl"
+"deps" -> { "libc6"; "libbit-vector-perl"; "libdevice-serialport-perl"; "libdigest-sha-perl"; "libfile-copy-recursive-perl"; "libfile-slurp-perl"; "libimage-imlib2-perl"; "libjson-perl"; "libtry-tiny-perl"; "libuniversal-require-perl"; "libwww-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.86-3build1"
+"url" -> "https://metacpan.org/release/HiPi"
+)

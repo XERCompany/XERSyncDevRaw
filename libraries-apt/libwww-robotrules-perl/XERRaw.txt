@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-robotrules-perl"
+"deps" -> { "liburi-perl" }
+"mode" -> "apt"
+"version" -> "6.02-1"
+"url" -> "https://metacpan.org/release/WWW-RobotRules"
+)

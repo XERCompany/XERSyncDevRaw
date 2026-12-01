@@ -1,0 +1,7 @@
+(
+"target" -> "libnfc-examples"
+"deps" -> { "libc6"; "libnfc6" }
+"mode" -> "apt"
+"version" -> "1.8.0-2"
+"url" -> "http://www.nfc-tools.org/"
+)

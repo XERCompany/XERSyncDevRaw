@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-newtype-prof"
+"deps" -> { "libghc-newtype-dev" }
+"mode" -> "apt"
+"version" -> "0.2.2.0-1build2"
+"url" -> "https://hackage.haskell.org/package/newtype"
+)

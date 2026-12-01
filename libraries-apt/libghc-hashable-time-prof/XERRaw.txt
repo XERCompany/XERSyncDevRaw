@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-hashable-time-prof"
+"deps" -> { "libghc-hashable-time-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0.2-2build2"
+)

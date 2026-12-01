@@ -1,0 +1,7 @@
+(
+"target" -> "libc-icap-mod-contentfiltering"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:0.5.5-1"
+"url" -> "http://c-icap.sourceforge.net/"
+)

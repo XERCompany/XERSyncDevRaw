@@ -1,0 +1,7 @@
+(
+"target" -> "libplf-colony-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6.33-1"
+"url" -> "https://www.plflib.org/colony.htm"
+)

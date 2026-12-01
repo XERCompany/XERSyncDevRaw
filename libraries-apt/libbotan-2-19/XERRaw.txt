@@ -1,0 +1,7 @@
+(
+"target" -> "libbotan-2-19"
+"deps" -> { "libbz2-1.0"; "libc6"; "libgcc-s1"; "liblzma5"; "libsqlite3-0"; "libstdc++6"; "libtspi1" }
+"mode" -> "apt"
+"version" -> "2.19.1+dfsg-2ubuntu1"
+"url" -> "https://botan.randombit.net/"
+)

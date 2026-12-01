@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-tableextract-perl"
+"deps" -> { "libhtml-parser-perl" }
+"mode" -> "apt"
+"version" -> "2.15-1.1"
+"url" -> "https://metacpan.org/release/HTML-TableExtract"
+)

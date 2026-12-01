@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-poetry"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-poetry-core"; "mingw-w64-x86_64-python-build"; "mingw-w64-x86_64-python-cachecontrol"; "mingw-w64-x86_64-python-cleo"; "mingw-w64-x86_64-python-dulwich"; "mingw-w64-x86_64-python-fastjsonschema"; "mingw-w64-x86_64-python-findpython"; "mingw-w64-x86_64-python-installer"; "mingw-w64-x86_64-python-keyring"; "mingw-w64-x86_64-python-packaging"; "mingw-w64-x86_64-python-pbs-installer"; "mingw-w64-x86_64-python-pkginfo"; "mingw-w64-x86_64-python-platformdirs"; "mingw-w64-x86_64-python-pyproject-hooks"; "mingw-w64-x86_64-python-requests"; "mingw-w64-x86_64-python-requests-toolbelt"; "mingw-w64-x86_64-python-shellingham"; "mingw-w64-x86_64-python-tomlkit"; "mingw-w64-x86_64-python-trove-classifiers"; "mingw-w64-x86_64-python-virtualenv" }
+"mode" -> "pacman"
+"version" -> "2.5.2-1"
+"url" -> "https://python-poetry.org/"
+)

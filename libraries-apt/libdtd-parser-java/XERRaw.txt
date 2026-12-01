@@ -1,0 +1,7 @@
+(
+"target" -> "libdtd-parser-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2-1"
+"url" -> "https://github.com/javaee/jaxb-dtd-parser"
+)

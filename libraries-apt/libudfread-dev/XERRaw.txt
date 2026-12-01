@@ -1,0 +1,7 @@
+(
+"target" -> "libudfread-dev"
+"deps" -> { "libudfread0" }
+"mode" -> "apt"
+"version" -> "1.1.2-1"
+"url" -> "https://www.videolan.org/developers/libudfread.html"
+)

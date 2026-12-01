@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-xml-libxml-simple"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-file-slurp-tiny"; "mingw-w64-clang-x86_64-perl-xml-libxml" }
+"mode" -> "pacman"
+"version" -> "1.01-2"
+"url" -> "https://metacpan.org/dist/XML-LibXML-Simple"
+)

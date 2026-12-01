@@ -1,0 +1,7 @@
+(
+"target" -> "libace-foxreactor-7.0.6"
+"deps" -> { "libace-7.0.6"; "libc6"; "libfox-1.6-0"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "7.0.6+dfsg-2"
+"url" -> "https://www.dre.vanderbilt.edu/~schmidt/ACE.html"
+)

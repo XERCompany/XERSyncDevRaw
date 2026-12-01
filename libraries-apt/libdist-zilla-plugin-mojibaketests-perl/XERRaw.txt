@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-mojibaketests-perl"
+"deps" -> { "libdist-zilla-perl"; "libmoose-perl"; "libtest-mojibake-perl" }
+"mode" -> "apt"
+"version" -> "0.8-1.1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-MojibakeTests"
+)

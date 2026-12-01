@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gemini-cli"
+"deps" -> { "mingw-w64-clang-x86_64-nodejs" }
+"mode" -> "pacman"
+"version" -> "0.71.1-1"
+"url" -> "https://github.com/google-gemini/gemini-cli"
+)

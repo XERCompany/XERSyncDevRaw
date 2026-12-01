@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-whatthepatch"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "1.0.7-3"
+"url" -> "https://github.com/cscorley/whatthepatch"
+)

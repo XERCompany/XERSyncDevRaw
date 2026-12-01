@@ -1,0 +1,6 @@
+(
+"target" -> "libmm-dev"
+"deps" -> { "libmm14" }
+"mode" -> "apt"
+"version" -> "1.4.2-6"
+)

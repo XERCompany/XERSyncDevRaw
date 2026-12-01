@@ -1,0 +1,7 @@
+(
+"target" -> "libberkeleydb-perl"
+"deps" -> { "libc6"; "libdb5.3" }
+"mode" -> "apt"
+"version" -> "0.64-1build3"
+"url" -> "https://github.com/pmqs/BerkeleyDB"
+)

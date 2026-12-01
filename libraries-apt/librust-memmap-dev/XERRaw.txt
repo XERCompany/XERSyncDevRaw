@@ -1,0 +1,6 @@
+(
+"target" -> "librust-memmap-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.0-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-meta-perl"
+"deps" -> { "libclass-isa-perl"; "libdata-types-perl" }
+"mode" -> "apt"
+"version" -> "0.66-2.1"
+"url" -> "https://metacpan.org/release/Class-Meta"
+)

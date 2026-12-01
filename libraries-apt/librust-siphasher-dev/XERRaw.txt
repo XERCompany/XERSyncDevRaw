@@ -1,0 +1,7 @@
+(
+"target" -> "librust-siphasher-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.1-1"
+"url" -> "https://docs.rs/siphasher"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libclutter-gtk-1.0-0"
+"deps" -> { "libc6"; "libcairo2"; "libclutter-1.0-0"; "libcogl20"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libwayland-client0" }
+"mode" -> "apt"
+"version" -> "1.8.4-4build2"
+"url" -> "http://www.clutter-project.org/"
+)

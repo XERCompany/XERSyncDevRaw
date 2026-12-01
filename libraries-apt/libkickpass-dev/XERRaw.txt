@@ -1,0 +1,7 @@
+(
+"target" -> "libkickpass-dev"
+"deps" -> { "libkickpass0" }
+"mode" -> "apt"
+"version" -> "0.2.0-4"
+"url" -> "https://github.com/kickpass/kickpass"
+)

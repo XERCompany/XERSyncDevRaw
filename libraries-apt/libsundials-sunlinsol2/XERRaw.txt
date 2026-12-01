@@ -1,0 +1,7 @@
+(
+"target" -> "libsundials-sunlinsol2"
+"deps" -> { "libc6"; "libklu1"; "libpetsc-real3.15"; "libsundials-nvecparallel-petsc4"; "libsundials-nvecserial4"; "libsundials-sunmatrix2" }
+"mode" -> "apt"
+"version" -> "5.8.0+dfsg-1build1"
+"url" -> "https://www.llnl.gov/CASC/sundials/"
+)

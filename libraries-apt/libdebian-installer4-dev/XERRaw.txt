@@ -1,0 +1,6 @@
+(
+"target" -> "libdebian-installer4-dev"
+"deps" -> { "libdebian-installer4"; "libdebian-installer-extra4" }
+"mode" -> "apt"
+"version" -> "0.122ubuntu3"
+)

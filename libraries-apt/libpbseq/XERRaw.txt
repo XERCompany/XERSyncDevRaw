@@ -1,0 +1,7 @@
+(
+"target" -> "libpbseq"
+"deps" -> { "libblasr5.3.5" }
+"mode" -> "apt"
+"version" -> "5.3.5+dfsg-4build1"
+"url" -> "https://github.com/PacificBiosciences/blasr_libcpp"
+)

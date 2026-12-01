@@ -1,0 +1,7 @@
+(
+"target" -> "libnss-docker"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.02-1"
+"url" -> "https://github.com/dex4er/nss-docker"
+)

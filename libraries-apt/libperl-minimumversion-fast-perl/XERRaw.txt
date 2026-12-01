@@ -1,0 +1,7 @@
+(
+"target" -> "libperl-minimumversion-fast-perl"
+"deps" -> { "libcompiler-lexer-perl" }
+"mode" -> "apt"
+"version" -> "0.18-2"
+"url" -> "https://metacpan.org/release/Perl-MinimumVersion-Fast"
+)

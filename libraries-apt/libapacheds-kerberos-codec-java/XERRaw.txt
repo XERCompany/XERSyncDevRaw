@@ -1,0 +1,7 @@
+(
+"target" -> "libapacheds-kerberos-codec-java"
+"deps" -> { "libapacheds-i18n-java"; "libehcache-java" }
+"mode" -> "apt"
+"version" -> "2.0.0~M24-4"
+"url" -> "http://directory.apache.org"
+)

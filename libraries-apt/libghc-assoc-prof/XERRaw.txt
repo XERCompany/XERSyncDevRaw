@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-assoc-prof"
+"deps" -> { "libghc-assoc-dev" }
+"mode" -> "apt"
+"version" -> "1.0.2-1build1"
+)

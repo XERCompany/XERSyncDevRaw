@@ -1,0 +1,7 @@
+(
+"target" -> "libecasoundc1v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.9.3-4"
+"url" -> "https://www.eca.cx/ecasound/"
+)

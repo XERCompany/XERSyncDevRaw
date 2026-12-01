@@ -1,0 +1,6 @@
+(
+"target" -> "librust-serial-test-derive-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.1-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-wasi-libc++"
+"deps" -> { "mingw-w64-clang-x86_64-wasi-compiler-rt"; "mingw-w64-clang-x86_64-wasi-libc" }
+"mode" -> "pacman"
+"version" -> "23.1.5-3"
+"url" -> "https://libcxx.llvm.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmedialibrary0"
+"deps" -> { "libc6"; "libgcc-s1"; "libsqlite3-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.6.0-1ubuntu1"
+"url" -> "https://code.videolan.org/videolan/medialibrary"
+)

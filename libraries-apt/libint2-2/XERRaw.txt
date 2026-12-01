@@ -1,0 +1,7 @@
+(
+"target" -> "libint2-2"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.7.1-2"
+"url" -> "https://github.com/evaleev/libint"
+)

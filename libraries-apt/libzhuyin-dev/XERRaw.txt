@@ -1,0 +1,7 @@
+(
+"target" -> "libzhuyin-dev"
+"deps" -> { "libglib2.0-dev"; "libpinyin-common-dev"; "libzhuyin13" }
+"mode" -> "apt"
+"version" -> "2.6.1-1build1"
+"url" -> "https://github.com/libpinyin/libpinyin"
+)

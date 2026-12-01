@@ -1,0 +1,7 @@
+(
+"target" -> "liblib-relative-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.000-2"
+"url" -> "https://metacpan.org/release/lib-relative"
+)

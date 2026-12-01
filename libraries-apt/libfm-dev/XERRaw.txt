@@ -1,0 +1,7 @@
+(
+"target" -> "libfm-dev"
+"deps" -> { "libfm4"; "libfm-extra-dev" }
+"mode" -> "apt"
+"version" -> "1.3.2-1"
+"url" -> "http://pcmanfm.sourceforge.net/"
+)

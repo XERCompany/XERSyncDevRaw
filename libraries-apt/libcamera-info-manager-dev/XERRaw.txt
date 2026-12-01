@@ -1,0 +1,7 @@
+(
+"target" -> "libcamera-info-manager-dev"
+"deps" -> { "libcamera-info-manager0d"; "libroscpp-dev"; "libsensor-msgs-dev"; "libcamera-calibration-parsers-dev"; "libimage-transport-dev"; "libroslib-dev" }
+"mode" -> "apt"
+"version" -> "1.12.0-9build4"
+"url" -> "https://wiki.ros.org/image_common"
+)

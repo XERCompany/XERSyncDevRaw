@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-colorbox"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.6.4-1.1"
+"url" -> "http://www.jacklmoore.com/colorbox"
+)

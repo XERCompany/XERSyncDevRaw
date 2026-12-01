@@ -1,0 +1,7 @@
+(
+"target" -> "libcairo2-dev"
+"deps" -> { "libcairo2"; "libcairo-gobject2"; "libcairo-script-interpreter2"; "libfontconfig1-dev"; "libfreetype6-dev"; "libx11-dev"; "libxrender-dev"; "libxext-dev"; "libpng-dev"; "libsm-dev"; "libpixman-1-dev"; "libxcb1-dev"; "libxcb-render0-dev"; "libxcb-shm0-dev"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "1.16.0-5ubuntu2.1"
+"url" -> "https://cairographics.org/"
+)

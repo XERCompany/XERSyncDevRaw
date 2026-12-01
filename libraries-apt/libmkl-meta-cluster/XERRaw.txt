@@ -1,0 +1,7 @@
+(
+"target" -> "libmkl-meta-cluster"
+"deps" -> { "libmkl-scalapack-lp64"; "libmkl-scalapack-ilp64"; "libmkl-cdft-core"; "libmkl-blacs-intelmpi-lp64"; "libmkl-blacs-intelmpi-ilp64"; "libmkl-blacs-openmpi-lp64"; "libmkl-blacs-openmpi-ilp64"; "libmkl-blacs-sgimpt-lp64"; "libmkl-blacs-sgimpt-ilp64"; "libmkl-meta-interface"; "libmkl-meta-threading"; "libmkl-meta-computational" }
+"mode" -> "apt"
+"version" -> "2020.4.304-2ubuntu3"
+"url" -> "https://software.intel.com/en-us/mkl"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpulse-ocaml-dev"
+"deps" -> { "libpulse-dev"; "libpulse-ocaml" }
+"mode" -> "apt"
+"version" -> "0.1.4-1build1"
+"url" -> "https://github.com/savonet/ocaml-pulseaudio"
+)

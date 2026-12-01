@@ -1,0 +1,7 @@
+(
+"target" -> "libtalloc-dev"
+"deps" -> { "libtalloc2" }
+"mode" -> "apt"
+"version" -> "2.3.3-2build1"
+"url" -> "https://talloc.samba.org/"
+)

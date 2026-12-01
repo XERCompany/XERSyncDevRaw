@@ -1,0 +1,7 @@
+(
+"target" -> "libtrycatch-perl"
+"deps" -> { "libc6"; "libdevel-declare-perl"; "libmoose-perl"; "libmoosex-types-perl"; "libparse-method-signatures-perl"; "libscope-upper-perl"; "libsub-exporter-perl"; "libvariable-magic-perl"; "libb-hooks-endofscope-perl"; "libb-hooks-op-check-perl"; "libb-hooks-op-ppaddr-perl"; "libextutils-depends-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "1.003002-2build7"
+"url" -> "http://search.cpan.org/dist/TryCatch/"
+)

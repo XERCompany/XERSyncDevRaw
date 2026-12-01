@@ -1,0 +1,7 @@
+(
+"target" -> "libdv4-dev"
+"deps" -> { "libdv4"; "libpopt-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0-14build1"
+"url" -> "http://libdv.sourceforge.net/"
+)

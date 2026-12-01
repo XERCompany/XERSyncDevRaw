@@ -1,0 +1,7 @@
+(
+"target" -> "libgcc-12-dev-powerpc-cross"
+"deps" -> { "libgcc-s1-powerpc-cross"; "libgomp1-powerpc-cross"; "libatomic1-powerpc-cross"; "libasan8-powerpc-cross"; "libubsan1-powerpc-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

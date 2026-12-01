@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-block-perl"
+"deps" -> { "libtest-exception-perl" }
+"mode" -> "apt"
+"version" -> "0.13-3"
+"url" -> "https://metacpan.org/release/Test-Block"
+)

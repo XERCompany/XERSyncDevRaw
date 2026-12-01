@@ -1,0 +1,7 @@
+(
+"target" -> "libsilo-bin"
+"deps" -> { "libsiloh5-0"; "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libreadline8"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.11-2build1"
+"url" -> "https://wci.llnl.gov/simulation/computer-codes/silo/"
+)

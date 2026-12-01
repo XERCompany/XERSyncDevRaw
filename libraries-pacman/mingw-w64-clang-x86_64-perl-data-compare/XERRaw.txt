@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-data-compare"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-clone"; "mingw-w64-clang-x86_64-perl-file-find-rule" }
+"mode" -> "pacman"
+"version" -> "1.29-2"
+"url" -> "https://metacpan.org/dist/Data-Compare"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ekg-core-prof"
+"deps" -> { "libghc-ekg-core-dev" }
+"mode" -> "apt"
+"version" -> "0.1.1.7-1build3"
+"url" -> "https://github.com/tibbe/ekg-core"
+)

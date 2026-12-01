@@ -1,0 +1,7 @@
+(
+"target" -> "libnanoflann-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.2+ds-1"
+"url" -> "https://github.com/jlblancoc/nanoflann"
+)

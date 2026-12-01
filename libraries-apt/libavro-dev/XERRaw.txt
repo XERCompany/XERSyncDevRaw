@@ -1,0 +1,7 @@
+(
+"target" -> "libavro-dev"
+"deps" -> { "libavro23" }
+"mode" -> "apt"
+"version" -> "1.9.0-1"
+"url" -> "https://avro.apache.org"
+)

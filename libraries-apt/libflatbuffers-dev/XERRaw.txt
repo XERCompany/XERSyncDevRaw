@@ -1,0 +1,7 @@
+(
+"target" -> "libflatbuffers-dev"
+"deps" -> { "libflatbuffers1" }
+"mode" -> "apt"
+"version" -> "1.12.1~git20200711.33e2d80+dfsg1-0.6"
+"url" -> "http://google.github.io/flatbuffers/"
+)

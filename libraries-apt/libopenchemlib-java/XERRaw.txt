@@ -1,0 +1,7 @@
+(
+"target" -> "libopenchemlib-java"
+"deps" -> { "libopenjfx-java"; "libtablelayout-java" }
+"mode" -> "apt"
+"version" -> "2022.2.1+dfsg-1"
+"url" -> "https://github.com/Actelion/openchemlib"
+)

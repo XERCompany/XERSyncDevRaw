@@ -1,0 +1,7 @@
+(
+"target" -> "libalsaplayer-dev"
+"deps" -> { "libalsaplayer0" }
+"mode" -> "apt"
+"version" -> "0.99.81-2build3"
+"url" -> "http://alsaplayer.sourceforge.net/"
+)

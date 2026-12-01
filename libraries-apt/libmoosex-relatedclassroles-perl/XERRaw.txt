@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-relatedclassroles-perl"
+"deps" -> { "libmoose-perl"; "libmoosex-role-parameterized-perl" }
+"mode" -> "apt"
+"version" -> "0.004-1.1"
+"url" -> "http://search.cpan.org/dist/MooseX-RelatedClassRoles/"
+)

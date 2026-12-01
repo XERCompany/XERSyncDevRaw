@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-system-posix-redirect-prof"
+"deps" -> { "libghc-system-posix-redirect-dev" }
+"mode" -> "apt"
+"version" -> "1.1.0.1-2build2"
+)

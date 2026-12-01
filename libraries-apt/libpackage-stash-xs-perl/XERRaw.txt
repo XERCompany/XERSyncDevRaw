@@ -1,0 +1,7 @@
+(
+"target" -> "libpackage-stash-xs-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.29-1build5"
+"url" -> "https://metacpan.org/release/Package-Stash-XS"
+)

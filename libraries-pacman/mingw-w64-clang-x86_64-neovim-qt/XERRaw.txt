@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-neovim-qt"
+"deps" -> { "mingw-w64-clang-x86_64-qt6-svg"; "mingw-w64-clang-x86_64-neovim"; "mingw-w64-clang-x86_64-msgpack-c" }
+"mode" -> "pacman"
+"version" -> "0.2.20-1"
+"url" -> "https://github.com/equalsraf/neovim-qt"
+)

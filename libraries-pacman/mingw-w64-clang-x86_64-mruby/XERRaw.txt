@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mruby"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.4.0-1"
+"url" -> "https://github.com/mruby/mruby"
+)

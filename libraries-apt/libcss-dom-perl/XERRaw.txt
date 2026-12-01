@@ -1,0 +1,7 @@
+(
+"target" -> "libcss-dom-perl"
+"deps" -> { "libclone-perl" }
+"mode" -> "apt"
+"version" -> "0.17-1"
+"url" -> "https://metacpan.org/release/CSS-DOM"
+)

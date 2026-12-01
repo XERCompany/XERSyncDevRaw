@@ -1,0 +1,7 @@
+(
+"target" -> "libharminv-dev"
+"deps" -> { "libharminv3" }
+"mode" -> "apt"
+"version" -> "1.4.1-3"
+"url" -> "https://github.com/stevengj/harminv/"
+)

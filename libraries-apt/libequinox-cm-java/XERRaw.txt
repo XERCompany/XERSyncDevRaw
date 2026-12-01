@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-cm-java"
+"deps" -> { "libeclipse-osgi-services-java" }
+"mode" -> "apt"
+"version" -> "1.5.0+eclipse4.19-1"
+"url" -> "http://www.eclipse.org/equinox/bundles/"
+)

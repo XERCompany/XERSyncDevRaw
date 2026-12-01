@@ -1,0 +1,7 @@
+(
+"target" -> "libpetal-utils-perl"
+"deps" -> { "libpetal-perl"; "libtimedate-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.06-4"
+"url" -> "https://metacpan.org/release/Petal-Utils"
+)

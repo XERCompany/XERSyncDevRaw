@@ -1,0 +1,7 @@
+(
+"target" -> "libtinygltf1d"
+"deps" -> { "libc6"; "libgcc-s1"; "libstb0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.5.0+dfsg-4"
+"url" -> "https://github.com/syoyo/tinygltf"
+)

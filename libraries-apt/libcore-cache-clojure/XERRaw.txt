@@ -1,0 +1,7 @@
+(
+"target" -> "libcore-cache-clojure"
+"deps" -> { "libclojure-java"; "libdata-priority-map-clojure" }
+"mode" -> "apt"
+"version" -> "1.0.207-1"
+"url" -> "https://github.com/clojure/core.cache"
+)

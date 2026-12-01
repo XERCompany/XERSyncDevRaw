@@ -1,0 +1,7 @@
+(
+"target" -> "libflexdock-java-demo"
+"deps" -> { "libflexdock-java"; "libskinlf-java"; "libjgoodies-looks-java" }
+"mode" -> "apt"
+"version" -> "1.2.4-2"
+"url" -> "http://forge.scilab.org/index.php/p/flexdock/"
+)

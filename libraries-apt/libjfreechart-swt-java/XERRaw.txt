@@ -1,0 +1,7 @@
+(
+"target" -> "libjfreechart-swt-java"
+"deps" -> { "libjfreechart-java"; "libswt-gtk-4-java" }
+"mode" -> "apt"
+"version" -> "1.0.19-3"
+"url" -> "http://www.jfree.org/jfreechart/"
+)

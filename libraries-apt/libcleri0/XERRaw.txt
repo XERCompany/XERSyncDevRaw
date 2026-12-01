@@ -1,0 +1,7 @@
+(
+"target" -> "libcleri0"
+"deps" -> { "libc6"; "libpcre2-8-0" }
+"mode" -> "apt"
+"version" -> "0.12.2-1"
+"url" -> "https://siridb.net/"
+)

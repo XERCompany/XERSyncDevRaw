@@ -1,0 +1,7 @@
+(
+"target" -> "libsvn-class-perl"
+"deps" -> { "libdata-dump-perl"; "libipc-run-perl"; "libpath-class-file-stat-perl"; "libpath-class-perl"; "librose-object-perl"; "librose-uri-perl" }
+"mode" -> "apt"
+"version" -> "0.18-2"
+"url" -> "https://metacpan.org/release/SVN-Class"
+)

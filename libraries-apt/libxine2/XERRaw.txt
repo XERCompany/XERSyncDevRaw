@@ -1,0 +1,7 @@
+(
+"target" -> "libxine2"
+"deps" -> { "libxine2-bin"; "libxine2-plugins" }
+"mode" -> "apt"
+"version" -> "1.2.11-2"
+"url" -> "https://xine-project.org/"
+)

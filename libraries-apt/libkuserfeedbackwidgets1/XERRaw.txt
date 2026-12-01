@@ -1,0 +1,7 @@
+(
+"target" -> "libkuserfeedbackwidgets1"
+"deps" -> { "libc6"; "libkuserfeedbackcore1"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.2.0-2"
+"url" -> "https://invent.kde.org/libraries/kuserfeedback"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-env-logger+atty-dev"
+"deps" -> { "librust-env-logger-dev" }
+"mode" -> "apt"
+"version" -> "0.9.0-1"
+)

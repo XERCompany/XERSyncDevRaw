@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice"
+"deps" -> { "libreoffice-base"; "libreoffice-calc"; "libreoffice-core"; "libreoffice-draw"; "libreoffice-impress"; "libreoffice-math"; "libreoffice-report-builder-bin"; "libreoffice-writer" }
+"mode" -> "apt"
+"version" -> "1:7.3.2-0ubuntu2"
+"url" -> "http://www.libreoffice.org"
+)

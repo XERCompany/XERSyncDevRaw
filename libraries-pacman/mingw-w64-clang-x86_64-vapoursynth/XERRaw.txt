@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-vapoursynth"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-zimg" }
+"mode" -> "pacman"
+"version" -> "65-8"
+"url" -> "https://www.vapoursynth.com/"
+)

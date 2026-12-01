@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-email-perl"
+"deps" -> { "libmime-tools-perl" }
+"mode" -> "apt"
+"version" -> "0.07-2"
+"url" -> "https://metacpan.org/release/Test-Email"
+)

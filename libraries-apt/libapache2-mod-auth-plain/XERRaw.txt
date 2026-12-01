@@ -1,0 +1,6 @@
+(
+"target" -> "libapache2-mod-auth-plain"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.0.52build1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-prototype-perl"
+"deps" -> { "libclass-accessor-perl"; "libhtml-tree-perl"; "libjs-prototype"; "libjs-scriptaculous" }
+"mode" -> "apt"
+"version" -> "1.48-5.1"
+"url" -> "https://metacpan.org/release/HTML-Prototype"
+)

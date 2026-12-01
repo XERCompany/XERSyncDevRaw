@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-compile-tester-perl"
+"deps" -> { "liblog-report-perl"; "libtest-deep-perl" }
+"mode" -> "apt"
+"version" -> "0.91-1"
+"url" -> "https://metacpan.org/release/XML-Compile-Tester"
+)

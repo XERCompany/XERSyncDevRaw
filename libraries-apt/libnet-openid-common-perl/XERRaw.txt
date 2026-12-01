@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-openid-common-perl"
+"deps" -> { "libcrypt-dh-gmp-perl"; "libhtml-parser-perl"; "libhttp-message-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "1.20-1"
+"url" -> "https://metacpan.org/release/Net-OpenID-Common"
+)

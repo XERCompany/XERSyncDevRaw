@@ -1,0 +1,7 @@
+(
+"target" -> "libwx-perl"
+"deps" -> { "libc6"; "libgcc-s1"; "libwxbase3.0-0v5"; "libwxgtk-media3.0-gtk3-0v5"; "libwxgtk3.0-gtk3-0v5"; "libalien-wxwidgets-perl" }
+"mode" -> "apt"
+"version" -> "1:0.9932-6build1"
+"url" -> "http://wxperl.sourceforge.net/"
+)

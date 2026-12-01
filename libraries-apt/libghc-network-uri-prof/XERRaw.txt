@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-network-uri-prof"
+"deps" -> { "libghc-network-uri-dev" }
+"mode" -> "apt"
+"version" -> "2.6.3.0-1build2"
+"url" -> "https://github.com/haskell/network-uri"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libaxc-dev"
+"deps" -> { "libaxc0"; "libsignal-protocol-c-dev" }
+"mode" -> "apt"
+"version" -> "0.3.7-1"
+"url" -> "https://github.com/gkdr/axc"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-view-gd-perl"
+"deps" -> { "libcatalyst-perl" }
+"mode" -> "apt"
+"version" -> "0.1-1.2"
+"url" -> "http://search.cpan.org/dist/Catalyst-View-GD/"
+)

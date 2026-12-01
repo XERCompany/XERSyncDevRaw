@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-base-perl"
+"deps" -> { "libalgorithm-diff-perl"; "libspiffy-perl"; "libtext-diff-perl" }
+"mode" -> "apt"
+"version" -> "0.89-1"
+"url" -> "https://metacpan.org/release/Test-Base"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libstreambuffer-java"
+"deps" -> { "libstax-ex-java" }
+"mode" -> "apt"
+"version" -> "1.5.4-1.1"
+"url" -> "http://xmlstreambuffer.java.net"
+)

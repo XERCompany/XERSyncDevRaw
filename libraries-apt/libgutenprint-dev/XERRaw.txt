@@ -1,0 +1,7 @@
+(
+"target" -> "libgutenprint-dev"
+"deps" -> { "libgutenprint9" }
+"mode" -> "apt"
+"version" -> "5.3.3-9"
+"url" -> "http://gimp-print.sourceforge.net/"
+)

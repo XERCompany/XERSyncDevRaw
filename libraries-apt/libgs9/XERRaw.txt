@@ -1,0 +1,7 @@
+(
+"target" -> "libgs9"
+"deps" -> { "libgs9-common"; "libc6"; "libcups2"; "libfontconfig1"; "libfreetype6"; "libgcc-s1"; "libidn12"; "libijs-0.35"; "libjbig2dec0"; "libjpeg8"; "libopenjp2-7"; "libpaper1"; "libpng16-16"; "libstdc++6"; "libtiff5" }
+"mode" -> "apt"
+"version" -> "9.55.0~dfsg1-0ubuntu5.15"
+"url" -> "https://www.ghostscript.com/"
+)

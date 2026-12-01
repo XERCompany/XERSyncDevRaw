@@ -1,0 +1,7 @@
+(
+"target" -> "libjazzy-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.2-1.1"
+"url" -> "http://jazzy.sourceforge.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-openshadinglanguage"
+"deps" -> { "mingw-w64-clang-x86_64-clang-libs"; "mingw-w64-clang-x86_64-llvm-libs"; "mingw-w64-clang-x86_64-openimageio"; "mingw-w64-clang-x86_64-partio"; "mingw-w64-clang-x86_64-pugixml"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "1.15.7.0-2"
+"url" -> "https://github.com/AcademySoftwareFoundation/OpenShadingLanguage/"
+)

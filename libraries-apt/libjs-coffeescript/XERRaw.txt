@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-coffeescript"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.12.8~dfsg-5"
+"url" -> "https://coffeescript.org/"
+)

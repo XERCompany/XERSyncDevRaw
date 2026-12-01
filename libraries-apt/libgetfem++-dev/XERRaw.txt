@@ -1,0 +1,7 @@
+(
+"target" -> "libgetfem++-dev"
+"deps" -> { "libboost-system-dev"; "libboost-thread-dev"; "libgetfem5++"; "libgmm++-dev"; "libsuperlu-dev" }
+"mode" -> "apt"
+"version" -> "5.3+dfsg1-4ubuntu1"
+"url" -> "http://getfem.org/"
+)

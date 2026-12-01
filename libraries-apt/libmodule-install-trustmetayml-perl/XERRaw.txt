@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-install-trustmetayml-perl"
+"deps" -> { "libyaml-tiny-perl"; "libmodule-install-perl" }
+"mode" -> "apt"
+"version" -> "0.003-3"
+"url" -> "https://metacpan.org/release/Module-Install-TrustMetaYml"
+)

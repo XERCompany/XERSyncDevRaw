@@ -1,0 +1,6 @@
+(
+"target" -> "librust-syntect-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.6.0-1"
+)

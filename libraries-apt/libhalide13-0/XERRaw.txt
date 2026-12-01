@@ -1,0 +1,7 @@
+(
+"target" -> "libhalide13-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libllvm13"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "13.0.4-1ubuntu2"
+"url" -> "https://halide-lang.org/"
+)

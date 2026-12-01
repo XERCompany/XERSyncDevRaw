@@ -1,0 +1,6 @@
+(
+"target" -> "libxext6"
+"deps" -> { "libc6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "2:1.3.4-1build1"
+)

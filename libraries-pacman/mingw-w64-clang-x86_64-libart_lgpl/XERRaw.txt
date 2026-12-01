@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libart_lgpl"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.3.21-4"
+"url" -> "https://www.levien.com/libart"
+)

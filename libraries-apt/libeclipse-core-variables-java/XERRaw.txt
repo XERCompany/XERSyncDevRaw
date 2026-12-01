@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-core-variables-java"
+"deps" -> { "libeclipse-core-runtime-java"; "libeclipse-osgi-java"; "libequinox-common-java"; "libequinox-preferences-java"; "libequinox-registry-java" }
+"mode" -> "apt"
+"version" -> "3.5.100+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/eclipse/debug/"
+)

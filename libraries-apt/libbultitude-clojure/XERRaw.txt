@@ -1,0 +1,7 @@
+(
+"target" -> "libbultitude-clojure"
+"deps" -> { "libclojure-java"; "libdynapath-clojure" }
+"mode" -> "apt"
+"version" -> "0.3.0-2"
+"url" -> "https://github.com/TimoFreiberg/bultitude"
+)

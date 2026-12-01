@@ -1,0 +1,7 @@
+(
+"target" -> "libxsltc-java"
+"deps" -> { "libxalan2-java"; "libregexp-java"; "libbcel-java" }
+"mode" -> "apt"
+"version" -> "2.7.2-4"
+"url" -> "http://xalan.apache.org/xalan-j/"
+)

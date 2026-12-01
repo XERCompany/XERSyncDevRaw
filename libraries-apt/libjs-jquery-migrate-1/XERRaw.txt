@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-migrate-1"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.4.1-2"
+"url" -> "https://code.jquery.com/"
+)

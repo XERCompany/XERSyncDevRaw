@@ -1,0 +1,7 @@
+(
+"target" -> "libnextcloudsync-dev"
+"deps" -> { "libnextcloudsync0" }
+"mode" -> "apt"
+"version" -> "3.4.2-1ubuntu1"
+"url" -> "https://nextcloud.com/install/#install-clients"
+)

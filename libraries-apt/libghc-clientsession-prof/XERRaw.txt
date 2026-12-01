@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-clientsession-prof"
+"deps" -> { "libghc-clientsession-dev" }
+"mode" -> "apt"
+"version" -> "0.9.1.2-6build2"
+"url" -> "https://github.com/yesodweb/clientsession/tree/master"
+)

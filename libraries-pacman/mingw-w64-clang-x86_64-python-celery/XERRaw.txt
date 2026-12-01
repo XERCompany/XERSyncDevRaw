@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-celery"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-billiard"; "mingw-w64-clang-x86_64-python-click-didyoumean"; "mingw-w64-clang-x86_64-python-click-plugins"; "mingw-w64-clang-x86_64-python-click-repl"; "mingw-w64-clang-x86_64-python-dateutil"; "mingw-w64-clang-x86_64-python-kombu"; "mingw-w64-clang-x86_64-python-pytz"; "mingw-w64-clang-x86_64-python-tzdata"; "mingw-w64-clang-x86_64-python-tzlocal"; "mingw-w64-clang-x86_64-python-vine" }
+"mode" -> "pacman"
+"version" -> "5.7.0-1"
+"url" -> "https://docs.celeryq.dev/"
+)

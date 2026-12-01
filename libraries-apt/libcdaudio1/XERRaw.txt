@@ -1,0 +1,7 @@
+(
+"target" -> "libcdaudio1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.99.12p2-15"
+"url" -> "http://libcdaudio.sourceforge.net/"
+)

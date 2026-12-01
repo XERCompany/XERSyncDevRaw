@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-asn1-encoding-prof"
+"deps" -> { "libghc-asn1-encoding-dev" }
+"mode" -> "apt"
+"version" -> "0.9.6-1build2"
+"url" -> "https://github.com/vincenthz/hs-asn1"
+)

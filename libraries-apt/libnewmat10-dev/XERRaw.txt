@@ -1,0 +1,7 @@
+(
+"target" -> "libnewmat10-dev"
+"deps" -> { "libnewmat10ldbl" }
+"mode" -> "apt"
+"version" -> "1.10.4-8build1"
+"url" -> "http://www.robertnz.net/nm_intro.htm"
+)

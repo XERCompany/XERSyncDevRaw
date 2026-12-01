@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-regex-pcre-dev"
+"deps" -> { "libpcre3-dev"; "libc6"; "libgmp10"; "libpcre3" }
+"mode" -> "apt"
+"version" -> "0.95.0.0-2build2"
+"url" -> "https://hackage.haskell.org/package/regex-pcre"
+)

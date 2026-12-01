@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-handle-udp-perl"
+"deps" -> { "libanyevent-perl"; "libsub-name-perl" }
+"mode" -> "apt"
+"version" -> "0.050-1"
+"url" -> "https://metacpan.org/release/AnyEvent-Handle-UDP"
+)

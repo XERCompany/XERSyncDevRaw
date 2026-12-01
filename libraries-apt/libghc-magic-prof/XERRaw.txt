@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-magic-prof"
+"deps" -> { "libghc-magic-dev" }
+"mode" -> "apt"
+"version" -> "1.1-9build2"
+"url" -> "http://hackage.haskell.org/package/magic"
+)

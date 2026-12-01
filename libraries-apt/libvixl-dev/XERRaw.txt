@@ -1,0 +1,7 @@
+(
+"target" -> "libvixl-dev"
+"deps" -> { "libvixl5" }
+"mode" -> "apt"
+"version" -> "5.1.0-3"
+"url" -> "https://github.com/Linaro/vixl"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libmail-sender-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.16-2"
+)

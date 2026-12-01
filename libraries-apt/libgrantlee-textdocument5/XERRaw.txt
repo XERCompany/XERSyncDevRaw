@@ -1,0 +1,7 @@
+(
+"target" -> "libgrantlee-textdocument5"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.2.0-3"
+"url" -> "http://www.grantlee.org/"
+)

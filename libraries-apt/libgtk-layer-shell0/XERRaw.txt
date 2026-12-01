@@ -1,0 +1,7 @@
+(
+"target" -> "libgtk-layer-shell0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgtk-3-0"; "libwayland-client0" }
+"mode" -> "apt"
+"version" -> "0.7.0-1"
+"url" -> "https://github.com/wmww/gtk-layer-shell"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libept1.6.0"
+"deps" -> { "libapt-pkg6.0"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.2.1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libconvert-asn1-perl"
+"deps" -> { "libmath-bigint-perl" }
+"mode" -> "apt"
+"version" -> "0.33-1"
+"url" -> "https://metacpan.org/release/Convert-ASN1"
+)

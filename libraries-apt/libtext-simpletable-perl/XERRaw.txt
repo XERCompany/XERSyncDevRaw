@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-simpletable-perl"
+"deps" -> { "libunicode-linebreak-perl" }
+"mode" -> "apt"
+"version" -> "2.07-1"
+"url" -> "https://metacpan.org/release/Text-SimpleTable"
+)

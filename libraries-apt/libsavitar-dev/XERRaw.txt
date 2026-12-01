@@ -1,0 +1,7 @@
+(
+"target" -> "libsavitar-dev"
+"deps" -> { "libpugixml-dev"; "libsavitar0" }
+"mode" -> "apt"
+"version" -> "4.13.0-2build1"
+"url" -> "https://github.com/Ultimaker/libSavitar"
+)

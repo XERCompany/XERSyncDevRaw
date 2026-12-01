@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-protobuf-prof"
+"deps" -> { "libghc-protobuf-dev" }
+"mode" -> "apt"
+"version" -> "0.2.1.3-2build2"
+"url" -> "https://github.com/alphaHeavy/protobuf"
+)

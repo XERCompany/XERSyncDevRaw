@@ -1,0 +1,7 @@
+(
+"target" -> "libtrio-dev"
+"deps" -> { "libtrio2" }
+"mode" -> "apt"
+"version" -> "1.16+dfsg1-3ubuntu1"
+"url" -> "http://daniel.haxx.se/projects/trio/"
+)

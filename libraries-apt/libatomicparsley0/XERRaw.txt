@@ -1,0 +1,7 @@
+(
+"target" -> "libatomicparsley0"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgpod4"; "libgtkpod1" }
+"mode" -> "apt"
+"version" -> "2.1.5-9"
+"url" -> "http://www.gtkpod.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libx11-protocol-other-perl"
+"deps" -> { "libx11-protocol-perl" }
+"mode" -> "apt"
+"version" -> "31-1"
+"url" -> "https://user42.tuxfamily.org/x11-protocol-other/index.html"
+)

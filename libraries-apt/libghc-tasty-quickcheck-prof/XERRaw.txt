@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tasty-quickcheck-prof"
+"deps" -> { "libghc-tasty-quickcheck-dev" }
+"mode" -> "apt"
+"version" -> "0.10.1.1-1build6"
+"url" -> "https://github.com/feuerbach/tasty"
+)

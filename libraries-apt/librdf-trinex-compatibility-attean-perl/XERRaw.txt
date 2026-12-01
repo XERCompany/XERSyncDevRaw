@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-trinex-compatibility-attean-perl"
+"deps" -> { "librdf-trine-perl" }
+"mode" -> "apt"
+"version" -> "0.100-1.1"
+"url" -> "https://metacpan.org/release/RDF-TrineX-Compatibility-Attean"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5dav-dev"
+"deps" -> { "libkf5dav5"; "libkf5i18n-dev"; "libqt5xmlpatterns5-dev" }
+"mode" -> "apt"
+"version" -> "1:5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kdav"
+)

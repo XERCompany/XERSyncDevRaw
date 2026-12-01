@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5attica5"
+"deps" -> { "libc6"; "libqt5core5a"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/attica"
+)

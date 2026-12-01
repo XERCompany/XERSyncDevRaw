@@ -1,0 +1,7 @@
+(
+"target" -> "libjsap-java"
+"deps" -> { "libxstream-java" }
+"mode" -> "apt"
+"version" -> "2.1-5"
+"url" -> "http://www.martiansoftware.com/jsap/"
+)

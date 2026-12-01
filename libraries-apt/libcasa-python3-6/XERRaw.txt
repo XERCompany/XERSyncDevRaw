@@ -1,0 +1,7 @@
+(
+"target" -> "libcasa-python3-6"
+"deps" -> { "libboost-python1.74.0"; "libc6"; "libcasa-casa6"; "libgcc-s1"; "libpython3.10"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.4.0-2build1"
+"url" -> "https://casacore.github.io/casacore"
+)

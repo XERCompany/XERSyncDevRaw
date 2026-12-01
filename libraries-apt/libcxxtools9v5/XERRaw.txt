@@ -1,0 +1,7 @@
+(
+"target" -> "libcxxtools9v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.2.1-4"
+"url" -> "http://www.tntnet.org/cxxtools.html"
+)

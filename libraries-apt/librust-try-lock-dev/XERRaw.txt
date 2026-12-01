@@ -1,0 +1,7 @@
+(
+"target" -> "librust-try-lock-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.2-2"
+"url" -> "https://github.com/seanmonstar/try-lock"
+)

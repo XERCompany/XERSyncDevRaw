@@ -1,0 +1,7 @@
+(
+"target" -> "libgeographic-dev"
+"deps" -> { "libgeographic19" }
+"mode" -> "apt"
+"version" -> "1.52-1"
+"url" -> "https://geographiclib.sourceforge.io/"
+)

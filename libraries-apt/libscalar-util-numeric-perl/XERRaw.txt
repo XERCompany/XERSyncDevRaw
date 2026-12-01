@@ -1,0 +1,7 @@
+(
+"target" -> "libscalar-util-numeric-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.40-1build7"
+"url" -> "https://metacpan.org/release/Scalar-Util-Numeric"
+)

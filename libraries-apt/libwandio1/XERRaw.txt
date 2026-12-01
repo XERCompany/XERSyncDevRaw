@@ -1,0 +1,7 @@
+(
+"target" -> "libwandio1"
+"deps" -> { "libbz2-1.0"; "libc6"; "liblzma5" }
+"mode" -> "apt"
+"version" -> "3.0.21-1ubuntu5"
+"url" -> "http://research.wand.net.nz/software/libtrace.php"
+)

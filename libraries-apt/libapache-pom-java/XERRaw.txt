@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-pom-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "18-1"
+"url" -> "http://maven.apache.org/pom/asf/"
+)

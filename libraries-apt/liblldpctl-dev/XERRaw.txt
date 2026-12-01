@@ -1,0 +1,7 @@
+(
+"target" -> "liblldpctl-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.13-1"
+"url" -> "https://lldpd.github.io"
+)

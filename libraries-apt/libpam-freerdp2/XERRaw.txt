@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-freerdp2"
+"deps" -> { "libc6"; "libfreerdp2-2"; "libpam0g"; "libwinpr2-2" }
+"mode" -> "apt"
+"version" -> "2.0.0-3"
+"url" -> "https://github.com/ArcticaProject/libpam-freerdp2"
+)

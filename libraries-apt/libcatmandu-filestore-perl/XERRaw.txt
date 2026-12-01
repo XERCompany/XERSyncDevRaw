@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-filestore-perl"
+"deps" -> { "libcatmandu-perl"; "libclone-perl"; "libhash-merge-simple-perl"; "libio-string-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libpackage-stash-perl"; "libpath-iterator-rule-perl"; "libpath-tiny-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "1.16-1"
+"url" -> "http://librecat.org/Catmandu/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpresage1v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libsqlite3-0"; "libstdc++6"; "libtinyxml2.6.2v5"; "libpresage-data" }
+"mode" -> "apt"
+"version" -> "0.9.1-2.2ubuntu1"
+"url" -> "http://presage.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnunit-framework2.6.3-cil"
+"deps" -> { "libmono-corlib4.5-cil"; "libmono-system-xml4.0-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "2.6.4+dfsg-1.1"
+"url" -> "http://www.nunit.org/"
+)

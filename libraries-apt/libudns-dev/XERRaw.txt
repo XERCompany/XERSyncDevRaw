@@ -1,0 +1,6 @@
+(
+"target" -> "libudns-dev"
+"deps" -> { "libudns0" }
+"mode" -> "apt"
+"version" -> "0.4-1build1"
+)

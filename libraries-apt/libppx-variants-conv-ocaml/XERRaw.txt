@@ -1,0 +1,7 @@
+(
+"target" -> "libppx-variants-conv-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14.2-1build1"
+"url" -> "https://github.com/janestreet/ppx_variants_conv"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-http-streams-prof"
+"deps" -> { "libghc-http-streams-dev" }
+"mode" -> "apt"
+"version" -> "0.8.7.2-1build3"
+"url" -> "https://github.com/afcowie/http-streams/"
+)

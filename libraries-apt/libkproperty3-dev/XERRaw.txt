@@ -1,0 +1,7 @@
+(
+"target" -> "libkproperty3-dev"
+"deps" -> { "libkpropertycore3-4"; "libkpropertywidgets3-4"; "libkf5widgetsaddons-dev" }
+"mode" -> "apt"
+"version" -> "3.2.0-2"
+"url" -> "https://community.kde.org/KProperty"
+)

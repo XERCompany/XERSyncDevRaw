@@ -1,0 +1,7 @@
+(
+"target" -> "libencode-jis2k-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.03-1build7"
+"url" -> "https://metacpan.org/release/Encode-JIS2K"
+)

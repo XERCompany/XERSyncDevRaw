@@ -1,0 +1,7 @@
+(
+"target" -> "libopendmarc2"
+"deps" -> { "libbsd0"; "libc6"; "libspf2-2" }
+"mode" -> "apt"
+"version" -> "1.4.2-1"
+"url" -> "http://www.trusteddomain.org/opendmarc"
+)

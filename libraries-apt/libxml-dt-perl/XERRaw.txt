@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-dt-perl"
+"deps" -> { "libhttp-tiny-perl"; "libxml-dtdparser-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.69-1"
+"url" -> "https://metacpan.org/release/XML-DT"
+)

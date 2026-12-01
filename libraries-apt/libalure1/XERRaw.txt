@@ -1,0 +1,7 @@
+(
+"target" -> "libalure1"
+"deps" -> { "libc6"; "libdumb1"; "libflac8"; "libgcc-s1"; "libmodplug1"; "libmpg123-0"; "libopenal1"; "libsndfile1"; "libstdc++6"; "libvorbisfile3" }
+"mode" -> "apt"
+"version" -> "1.2-9"
+"url" -> "https://kcat.tomasu.net/alure.html"
+)

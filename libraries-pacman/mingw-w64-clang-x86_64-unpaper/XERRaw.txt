@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-unpaper"
+"deps" -> { "mingw-w64-clang-x86_64-ffmpeg" }
+"mode" -> "pacman"
+"version" -> "7.0.0-3"
+"url" -> "https://github.com/unpaper/unpaper"
+)

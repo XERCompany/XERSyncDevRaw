@@ -1,0 +1,7 @@
+(
+"target" -> "liblwp-protocol-socks-perl"
+"deps" -> { "libio-socket-socks-perl"; "libio-socket-ssl-perl"; "liburi-perl"; "libwww-perl"; "liblwp-protocol-https-perl" }
+"mode" -> "apt"
+"version" -> "1.7-1.1"
+"url" -> "https://metacpan.org/release/LWP-Protocol-socks"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libostyle-dev"
+"deps" -> { "libostyle1c2" }
+"mode" -> "apt"
+"version" -> "1.4devel1-22"
+"url" -> "http://openjade.sourceforge.net/"
+)

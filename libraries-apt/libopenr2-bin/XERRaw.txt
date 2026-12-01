@@ -1,0 +1,7 @@
+(
+"target" -> "libopenr2-bin"
+"deps" -> { "libopenr2-3"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.3.3-2"
+"url" -> "https://www.libopenr2.org"
+)

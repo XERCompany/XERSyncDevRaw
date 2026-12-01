@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tasty-th-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.7-4build6"
+"url" -> "https://github.com/bennofs/tasty-th"
+)

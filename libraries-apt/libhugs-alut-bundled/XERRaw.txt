@@ -1,0 +1,7 @@
+(
+"target" -> "libhugs-alut-bundled"
+"deps" -> { "libalut0" }
+"mode" -> "apt"
+"version" -> "98.200609.21-6"
+"url" -> "https://www.haskell.org/hugs/"
+)

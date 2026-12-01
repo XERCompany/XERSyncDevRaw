@@ -1,0 +1,6 @@
+(
+"target" -> "libsciplot-dev"
+"deps" -> { "libsciplot1" }
+"mode" -> "apt"
+"version" -> "1.36-18"
+)

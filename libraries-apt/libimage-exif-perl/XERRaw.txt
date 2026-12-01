@@ -1,0 +1,7 @@
+(
+"target" -> "libimage-exif-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.01-1build9"
+"url" -> "http://search.cpan.org/dist/Image-EXIF/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtypes-datetime-perl"
+"deps" -> { "libdatetime-perl"; "libdatetime-timezone-perl"; "libmodule-runtime-perl"; "libtype-tiny-perl"; "libdatetime-locale-perl" }
+"mode" -> "apt"
+"version" -> "0.002-1"
+"url" -> "https://metacpan.org/release/Types-DateTime"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-scotty-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.11.6+dfsg-1build1"
+"url" -> "https://github.com/scotty-web/scotty"
+)

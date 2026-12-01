@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-ssh"
+"deps" -> { "libc6"; "libpam0g"; "libssl3"; "libpam-runtime" }
+"mode" -> "apt"
+"version" -> "2.3+ds-6"
+"url" -> "http://pam-ssh.sourceforge.net"
+)

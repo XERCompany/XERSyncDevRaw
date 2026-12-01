@@ -1,0 +1,7 @@
+(
+"target" -> "liblwjgl-java-jni"
+"deps" -> { "libc6"; "libx11-6"; "libxcursor1"; "libxrandr2"; "libxxf86vm1" }
+"mode" -> "apt"
+"version" -> "2.9.3+dfsg-5"
+"url" -> "https://www.lwjgl.org"
+)

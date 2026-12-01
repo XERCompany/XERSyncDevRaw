@@ -1,0 +1,7 @@
+(
+"target" -> "libmemtailor0"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0~git20211001-1"
+"url" -> "https://github.com/Macaulay2/memtailor"
+)

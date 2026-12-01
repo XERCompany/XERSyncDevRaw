@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5mailtransport5abi2"
+"deps" -> { "libkf5mailtransport-data"; "libc6"; "libkf5completion5"; "libkf5configcore5"; "libkf5configgui5"; "libkf5configwidgets5"; "libkf5coreaddons5"; "libkf5i18n5"; "libkf5kiocore5"; "libkf5kiowidgets5"; "libkf5wallet-bin"; "libkf5wallet5"; "libkf5widgetsaddons5"; "libkpimgapicore5abi1"; "libkpimsmtp5abi1"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libqt5keychain1"; "libqt5network5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/kmailtransport"
+)

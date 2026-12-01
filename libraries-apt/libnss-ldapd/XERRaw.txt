@@ -1,0 +1,7 @@
+(
+"target" -> "libnss-ldapd"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.9.12-2"
+"url" -> "https://arthurdejong.org/nss-pam-ldapd/"
+)

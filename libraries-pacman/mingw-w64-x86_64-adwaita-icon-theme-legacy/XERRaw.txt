@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-adwaita-icon-theme-legacy"
+"deps" -> { "mingw-w64-x86_64-hicolor-icon-theme"; "mingw-w64-x86_64-gtk-update-icon-cache" }
+"mode" -> "pacman"
+"version" -> "46.2-1"
+"url" -> "https://gitlab.gnome.org/GNOME/adwaita-icon-theme-legacy"
+)

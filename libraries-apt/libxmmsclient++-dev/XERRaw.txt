@@ -1,0 +1,7 @@
+(
+"target" -> "libxmmsclient++-dev"
+"deps" -> { "libboost-dev"; "libxmmsclient++4v5"; "libxmmsclient-dev" }
+"mode" -> "apt"
+"version" -> "0.8+dfsg-22build3"
+"url" -> "http://xmms2.org/"
+)

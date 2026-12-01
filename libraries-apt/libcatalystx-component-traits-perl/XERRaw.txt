@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalystx-component-traits-perl"
+"deps" -> { "libcatalyst-perl"; "libclass-load-perl"; "liblist-moreutils-perl"; "libmoose-perl"; "libmoosex-traits-pluggable-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.19-2.1"
+"url" -> "https://metacpan.org/release/CatalystX-Component-Traits"
+)

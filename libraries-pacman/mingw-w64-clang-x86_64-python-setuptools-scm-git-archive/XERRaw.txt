@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-setuptools-scm-git-archive"
+"deps" -> { "mingw-w64-clang-x86_64-python-setuptools-scm" }
+"mode" -> "pacman"
+"version" -> "1.4.1-4"
+"url" -> "https://github.com/Changaco/setuptools_scm_git_archive"
+)

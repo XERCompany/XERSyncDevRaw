@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-synopsis-expectation-perl"
+"deps" -> { "libppi-perl" }
+"mode" -> "apt"
+"version" -> "0.12-2"
+"url" -> "https://metacpan.org/pod/Test::Synopsis::Expectation"
+)

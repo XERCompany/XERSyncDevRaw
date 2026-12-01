@@ -1,0 +1,7 @@
+(
+"target" -> "libwaei-dev"
+"deps" -> { "libwaei2" }
+"mode" -> "apt"
+"version" -> "3.6.2-9build1"
+"url" -> "http://www.zacharydovel.com/software/gwaei"
+)

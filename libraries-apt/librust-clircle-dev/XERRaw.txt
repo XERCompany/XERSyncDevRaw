@@ -1,0 +1,7 @@
+(
+"target" -> "librust-clircle-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.0-1"
+"url" -> "https://github.com/niklasmohrin/clircle"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pyspnego"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-cryptography"; "mingw-w64-clang-x86_64-python-sspilib" }
+"mode" -> "pacman"
+"version" -> "0.12.4-1"
+"url" -> "https://github.com/jborean93/pyspnego"
+)

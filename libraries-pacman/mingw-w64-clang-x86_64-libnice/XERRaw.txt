@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libnice"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gnutls" }
+"mode" -> "pacman"
+"version" -> "0.1.24-1"
+"url" -> "https://libnice.freedesktop.org/"
+)

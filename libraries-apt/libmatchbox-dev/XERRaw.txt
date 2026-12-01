@@ -1,0 +1,7 @@
+(
+"target" -> "libmatchbox-dev"
+"deps" -> { "libmatchbox1"; "libglib2.0-dev"; "libjpeg-dev"; "libpango1.0-dev"; "libpng-dev"; "libx11-dev"; "libxext-dev" }
+"mode" -> "apt"
+"version" -> "1.12+git20170224-2"
+"url" -> "https://www.yoctoproject.org/software-item/matchbox/"
+)

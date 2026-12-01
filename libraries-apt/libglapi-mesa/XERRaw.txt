@@ -1,0 +1,7 @@
+(
+"target" -> "libglapi-mesa"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "23.2.1-1ubuntu3.1~22.04.4"
+"url" -> "https://mesa3d.org/"
+)

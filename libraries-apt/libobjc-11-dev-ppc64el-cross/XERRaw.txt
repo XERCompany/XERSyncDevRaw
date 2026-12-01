@@ -1,0 +1,7 @@
+(
+"target" -> "libobjc-11-dev-ppc64el-cross"
+"deps" -> { "libgcc-11-dev-ppc64el-cross"; "libobjc4-ppc64el-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-17ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblist-moreutils-perl"
+"deps" -> { "libexporter-tiny-perl"; "liblist-moreutils-xs-perl" }
+"mode" -> "apt"
+"version" -> "0.430-2"
+"url" -> "https://metacpan.org/release/List-MoreUtils"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libplucene-perl"
+"deps" -> { "libclass-virtual-perl"; "liblingua-stem-perl"; "libtie-array-sorted-perl"; "libclass-accessor-perl"; "libbit-vector-minimal-perl"; "libio-stringy-perl"; "libfile-slurp-perl" }
+"mode" -> "apt"
+"version" -> "1.25-4"
+"url" -> "https://metacpan.org/release/Plucene/"
+)

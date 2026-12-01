@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5core5a"
+"deps" -> { "libc6"; "libdouble-conversion3"; "libgcc-s1"; "libglib2.0-0"; "libicu70"; "libpcre2-16-0"; "libstdc++6"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "5.15.3+dfsg-2"
+"url" -> "https://www.qt.io/developers/"
+)

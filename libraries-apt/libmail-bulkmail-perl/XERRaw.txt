@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-bulkmail-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.12-5.1"
+"url" -> "https://metacpan.org/release/Mail-Bulkmail"
+)

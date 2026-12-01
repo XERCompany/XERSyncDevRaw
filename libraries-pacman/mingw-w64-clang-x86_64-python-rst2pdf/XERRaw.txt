@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-rst2pdf"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-docutils"; "mingw-w64-clang-x86_64-python-importlib-metadata"; "mingw-w64-clang-x86_64-python-jinja"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-pygments"; "mingw-w64-clang-x86_64-python-reportlab"; "mingw-w64-clang-x86_64-python-smartypants"; "mingw-w64-clang-x86_64-python-yaml" }
+"mode" -> "pacman"
+"version" -> "0.105-1"
+"url" -> "https://rst2pdf.org"
+)

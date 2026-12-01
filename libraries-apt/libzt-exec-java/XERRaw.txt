@@ -1,0 +1,7 @@
+(
+"target" -> "libzt-exec-java"
+"deps" -> { "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "1.12+dfsg-1"
+"url" -> "https://github.com/zeroturnaround/zt-exec"
+)

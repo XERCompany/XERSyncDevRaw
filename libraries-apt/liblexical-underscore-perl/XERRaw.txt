@@ -1,0 +1,7 @@
+(
+"target" -> "liblexical-underscore-perl"
+"deps" -> { "libpadwalker-perl" }
+"mode" -> "apt"
+"version" -> "0.004-1.1"
+"url" -> "http://search.cpan.org/dist/lexical-underscore/"
+)

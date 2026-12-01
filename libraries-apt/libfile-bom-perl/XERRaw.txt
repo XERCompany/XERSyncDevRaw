@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-bom-perl"
+"deps" -> { "libreadonly-perl" }
+"mode" -> "apt"
+"version" -> "0.18-1"
+"url" -> "https://metacpan.org/release/File-BOM"
+)

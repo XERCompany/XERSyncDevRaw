@@ -1,0 +1,7 @@
+(
+"target" -> "liblept5"
+"deps" -> { "libc6"; "libgif7"; "libjpeg8"; "libopenjp2-7"; "libpng16-16"; "libtiff5"; "libwebp7"; "libwebpmux3" }
+"mode" -> "apt"
+"version" -> "1.82.0-3build1"
+"url" -> "http://www.leptonica.org"
+)

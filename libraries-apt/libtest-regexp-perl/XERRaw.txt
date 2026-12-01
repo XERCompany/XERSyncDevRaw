@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-regexp-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2017040101-1"
+"url" -> "https://metacpan.org/release/Test-Regexp"
+)

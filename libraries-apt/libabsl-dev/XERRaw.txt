@@ -1,0 +1,7 @@
+(
+"target" -> "libabsl-dev"
+"deps" -> { "libabsl20210324" }
+"mode" -> "apt"
+"version" -> "0~20210324.2-2ubuntu0.3"
+"url" -> "https://abseil.io/"
+)

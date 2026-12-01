@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-pom-view-restructured-perl"
+"deps" -> { "libpod-pom-perl" }
+"mode" -> "apt"
+"version" -> "1.000003-1"
+"url" -> "https://metacpan.org/release/Pod-POM-View-Restructured"
+)

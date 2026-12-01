@@ -1,0 +1,7 @@
+(
+"target" -> "libblockdev-dev"
+"deps" -> { "libblockdev2" }
+"mode" -> "apt"
+"version" -> "2.26-1ubuntu0.1"
+"url" -> "https://github.com/storaged-project/libblockdev"
+)

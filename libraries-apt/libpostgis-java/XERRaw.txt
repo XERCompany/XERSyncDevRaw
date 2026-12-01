@@ -1,0 +1,7 @@
+(
+"target" -> "libpostgis-java"
+"deps" -> { "libpostgresql-jdbc-java" }
+"mode" -> "apt"
+"version" -> "1:2.4.0-2"
+"url" -> "https://github.com/postgis/postgis-java"
+)

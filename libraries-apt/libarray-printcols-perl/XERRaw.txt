@@ -1,0 +1,7 @@
+(
+"target" -> "libarray-printcols-perl"
+"deps" -> { "libfile-sharedir-perl" }
+"mode" -> "apt"
+"version" -> "2.6-2.1"
+"url" -> "https://metacpan.org/release/Array-PrintCols"
+)

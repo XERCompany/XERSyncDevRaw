@@ -1,0 +1,7 @@
+(
+"target" -> "libx32go19"
+"deps" -> { "libc6-x32"; "libx32gcc-s1" }
+"mode" -> "apt"
+"version" -> "11.4.0-1ubuntu1~22.04.3"
+"url" -> "http://gcc.gnu.org/"
+)

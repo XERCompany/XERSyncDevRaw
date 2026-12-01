@@ -1,0 +1,7 @@
+(
+"target" -> "librtf-writer-perl"
+"deps" -> { "libimage-size-perl" }
+"mode" -> "apt"
+"version" -> "1.11-3"
+"url" -> "https://metacpan.org/release/RTF-Writer"
+)

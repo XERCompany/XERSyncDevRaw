@@ -1,0 +1,7 @@
+(
+"target" -> "liblitehtml-dev"
+"deps" -> { "liblitehtml0" }
+"mode" -> "apt"
+"version" -> "0.5-3"
+"url" -> "https://github.com/litehtml/litehtml"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgda-5.0-common"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "5.2.10-2"
+"url" -> "http://www.gnome-db.org/"
+)

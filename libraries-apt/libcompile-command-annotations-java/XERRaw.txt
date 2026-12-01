@@ -1,0 +1,7 @@
+(
+"target" -> "libcompile-command-annotations-java"
+"deps" -> { "libbuild-helper-maven-plugin-java"; "libmaven-compiler-plugin-java"; "libmaven-invoker-plugin-java" }
+"mode" -> "apt"
+"version" -> "1.2.3-1"
+"url" -> "http://compile-command-annotations.nicoulaj.net"
+)

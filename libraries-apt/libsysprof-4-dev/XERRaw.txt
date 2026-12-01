@@ -1,0 +1,7 @@
+(
+"target" -> "libsysprof-4-dev"
+"deps" -> { "libsysprof-4"; "libsysprof-ui-4"; "libdazzle-1.0-dev"; "libglib2.0-dev"; "libgtk-3-dev"; "libjson-glib-dev"; "libpolkit-gobject-1-dev" }
+"mode" -> "apt"
+"version" -> "3.44.0-1"
+"url" -> "https://wiki.gnome.org/Apps/Sysprof"
+)

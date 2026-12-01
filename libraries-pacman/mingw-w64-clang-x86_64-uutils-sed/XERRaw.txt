@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-uutils-sed"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.3.0-2"
+"url" -> "https://github.com/uutils/sed"
+)

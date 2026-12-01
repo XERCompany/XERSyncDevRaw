@@ -1,0 +1,6 @@
+(
+"target" -> "libjs-protoaculous"
+"deps" -> { "libjs-scriptaculous"; "libjs-prototype" }
+"mode" -> "apt"
+"version" -> "5+nmu1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-netifaces"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.11.0-8"
+"url" -> "https://alastairs-place.net/netifaces/"
+)

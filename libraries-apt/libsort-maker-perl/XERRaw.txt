@@ -1,0 +1,7 @@
+(
+"target" -> "libsort-maker-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.06-2"
+"url" -> "https://metacpan.org/release/Sort-Maker"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgcc-10-dev-riscv64-cross"
+"deps" -> { "libgcc-s1-riscv64-cross"; "libgomp1-riscv64-cross"; "libatomic1-riscv64-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-8ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

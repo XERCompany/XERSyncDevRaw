@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-spiffy-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.15-3.1"
+"url" -> "http://search.cpan.org/dist/Class-Spiffy/"
+)

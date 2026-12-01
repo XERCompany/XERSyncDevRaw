@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-ssllookup-perl"
+"deps" -> { "libc6"; "libapache2-mod-perl2" }
+"mode" -> "apt"
+"version" -> "2.00-04-3build2"
+"url" -> "https://metacpan.org/release/GEOFF/Apache-SSLLookup-2.00_04"
+)

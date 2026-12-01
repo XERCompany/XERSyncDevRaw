@@ -1,0 +1,7 @@
+(
+"target" -> "libairspyhf-dev"
+"deps" -> { "libairspyhf1" }
+"mode" -> "apt"
+"version" -> "1.6.8-3"
+"url" -> "https://airspy.com/airspy-hf-plus"
+)

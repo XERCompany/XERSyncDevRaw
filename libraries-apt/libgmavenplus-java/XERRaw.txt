@@ -1,0 +1,7 @@
+(
+"target" -> "libgmavenplus-java"
+"deps" -> { "libjansi-java"; "libjline2-java"; "libmaven-archiver-java"; "libmaven-file-management-java"; "libmaven3-core-java"; "libplexus-classworlds-java" }
+"mode" -> "apt"
+"version" -> "1.8.1-1"
+"url" -> "http://groovy.github.io/GMavenPlus/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libblis-serial-dev"
+"deps" -> { "libblis3-serial" }
+"mode" -> "apt"
+"version" -> "0.8.1-2"
+"url" -> "https://github.com/flame/blis"
+)

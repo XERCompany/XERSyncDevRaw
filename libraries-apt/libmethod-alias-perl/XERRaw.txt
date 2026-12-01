@@ -1,0 +1,7 @@
+(
+"target" -> "libmethod-alias-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.03-2"
+"url" -> "https://metacpan.org/release/Method-Alias"
+)

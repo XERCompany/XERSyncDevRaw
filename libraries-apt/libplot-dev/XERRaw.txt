@@ -1,0 +1,7 @@
+(
+"target" -> "libplot-dev"
+"deps" -> { "libice-dev"; "libplot2c2"; "libpng-dev"; "libsm-dev"; "libx11-dev"; "libxaw7-dev"; "libxext-dev"; "libxmu-dev"; "libxt-dev" }
+"mode" -> "apt"
+"version" -> "2.6-11"
+"url" -> "https://www.gnu.org/software/plotutils/"
+)

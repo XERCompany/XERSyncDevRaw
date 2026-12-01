@@ -1,0 +1,7 @@
+(
+"target" -> "libf2j-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.1+dfsg-5"
+"url" -> "http://sourceforge.net/projects/f2j/"
+)

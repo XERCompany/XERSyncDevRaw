@@ -1,0 +1,7 @@
+(
+"target" -> "libfaad-ocaml"
+"deps" -> { "libc6"; "libfaad2" }
+"mode" -> "apt"
+"version" -> "0.5.0-1build1"
+"url" -> "http://savonet.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libarb"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.0.6-5"
+"url" -> "http://www.arb-home.de/"
+)

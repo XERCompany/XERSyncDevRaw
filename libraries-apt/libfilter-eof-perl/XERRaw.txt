@@ -1,0 +1,7 @@
+(
+"target" -> "libfilter-eof-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.04-3"
+"url" -> "https://metacpan.org/release/Filter-EOF"
+)

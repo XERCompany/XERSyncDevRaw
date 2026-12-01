@@ -1,0 +1,7 @@
+(
+"target" -> "libapriltag3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.2.0-1"
+"url" -> "https://april.eecs.umich.edu/software/apriltag.html"
+)

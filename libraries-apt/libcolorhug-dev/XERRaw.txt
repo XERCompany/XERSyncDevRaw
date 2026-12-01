@@ -1,0 +1,7 @@
+(
+"target" -> "libcolorhug-dev"
+"deps" -> { "libcolord-dev"; "libcolorhug2"; "libglib2.0-dev"; "libgusb-dev" }
+"mode" -> "apt"
+"version" -> "1.4.6-1"
+"url" -> "http://www.freedesktop.org/software/colord/"
+)

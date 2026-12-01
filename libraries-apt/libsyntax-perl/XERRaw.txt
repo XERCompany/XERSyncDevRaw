@@ -1,0 +1,7 @@
+(
+"target" -> "libsyntax-perl"
+"deps" -> { "libdata-optlist-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "0.004-1.1"
+"url" -> "http://search.cpan.org/dist/syntax/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-meld3"
+"deps" -> { "mingw-w64-clang-x86_64-adwaita-icon-theme"; "mingw-w64-clang-x86_64-gsettings-desktop-schemas"; "mingw-w64-clang-x86_64-gtk-update-icon-cache"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-gtksourceview4"; "mingw-w64-clang-x86_64-python-cairo"; "mingw-w64-clang-x86_64-python-gobject" }
+"mode" -> "pacman"
+"version" -> "3.24.1-2"
+"url" -> "https://meldmerge.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnotmuch5"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libgmime-3.0-0"; "libsexp1"; "libstdc++6"; "libtalloc2"; "libxapian30" }
+"mode" -> "apt"
+"version" -> "0.35-2ubuntu1"
+"url" -> "https://notmuchmail.org/"
+)

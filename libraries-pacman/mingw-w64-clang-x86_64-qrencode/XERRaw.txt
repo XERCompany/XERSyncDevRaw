@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-qrencode"
+"deps" -> { "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "4.1.1-5"
+"url" -> "https://fukuchi.org/works/qrencode/index.en.html"
+)

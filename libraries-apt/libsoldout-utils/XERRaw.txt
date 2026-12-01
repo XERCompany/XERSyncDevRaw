@@ -1,0 +1,7 @@
+(
+"target" -> "libsoldout-utils"
+"deps" -> { "libc6"; "libsoldout1" }
+"mode" -> "apt"
+"version" -> "1.4-5"
+"url" -> "http://fossil.instinctive.eu/"
+)

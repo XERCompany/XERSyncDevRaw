@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-stacktrace-withlexicals-perl"
+"deps" -> { "libdevel-stacktrace-perl"; "libpadwalker-perl" }
+"mode" -> "apt"
+"version" -> "2.01-2"
+"url" -> "https://metacpan.org/release/Devel-StackTrace-WithLexicals"
+)

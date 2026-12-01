@@ -1,0 +1,7 @@
+(
+"target" -> "libktorrent-dev"
+"deps" -> { "libboost-dev"; "libgcrypt20-dev"; "libgmp-dev"; "libkf5torrent6abi1"; "libkf5archive-dev"; "libkf5config-dev"; "libkf5kio-dev" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://www.kde.org/applications/internet/ktorrent/"
+)

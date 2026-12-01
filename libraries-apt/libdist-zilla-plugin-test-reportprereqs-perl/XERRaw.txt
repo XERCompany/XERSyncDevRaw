@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-test-reportprereqs-perl"
+"deps" -> { "libdata-section-perl"; "libdist-zilla-perl"; "libmoose-perl"; "libsub-exporter-formethods-perl" }
+"mode" -> "apt"
+"version" -> "0.028-1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-Test-ReportPrereqs"
+)

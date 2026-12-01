@@ -1,0 +1,7 @@
+(
+"target" -> "libappindicator-dev"
+"deps" -> { "libdbusmenu-glib-dev"; "libdbus-glib-1-dev"; "libgtk2.0-dev"; "libappindicator1" }
+"mode" -> "apt"
+"version" -> "12.10.1+20.10.20200706.1-0ubuntu1"
+"url" -> "https://launchpad.net/libappindicator"
+)

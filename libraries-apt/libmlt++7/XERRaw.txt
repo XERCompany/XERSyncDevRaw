@@ -1,0 +1,7 @@
+(
+"target" -> "libmlt++7"
+"deps" -> { "libc6"; "libgcc-s1"; "libmlt7"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "7.4.0-1build1"
+"url" -> "https://www.mltframework.org"
+)

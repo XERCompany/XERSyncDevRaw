@@ -1,0 +1,7 @@
+(
+"target" -> "libtokyocabinet-dev"
+"deps" -> { "libtokyocabinet9" }
+"mode" -> "apt"
+"version" -> "1.4.48-14build1"
+"url" -> "https://fallabs.com/tokyocabinet/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-authentication-credential-authen-simple-perl"
+"deps" -> { "libauthen-simple-perl"; "libcatalyst-perl"; "libcatalyst-plugin-authentication-perl" }
+"mode" -> "apt"
+"version" -> "0.09-3.1"
+"url" -> "https://metacpan.org/release/Catalyst-Authentication-Credential-Authen-Simple"
+)

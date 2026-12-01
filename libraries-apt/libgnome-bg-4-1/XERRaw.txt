@@ -1,0 +1,6 @@
+(
+"target" -> "libgnome-bg-4-1"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgnome-desktop-4-1"; "libgtk-4-1" }
+"mode" -> "apt"
+"version" -> "42.9-0ubuntu1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libburner-media3-1"
+"deps" -> { "libburn4"; "libc6"; "libcairo2"; "libcanberra-gtk3-0"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgstreamer-plugins-base1.0-0"; "libgstreamer1.0-0"; "libgtk-3-0"; "libisofs6"; "libnotify4"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libtotem-plparser18"; "libxml2" }
+"mode" -> "apt"
+"version" -> "3.0.10-1.1"
+"url" -> "https://www.ukui.org"
+)

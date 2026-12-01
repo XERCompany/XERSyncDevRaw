@@ -1,0 +1,7 @@
+(
+"target" -> "libodoc-parser-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-1build1"
+"url" -> "https://github.com/ocaml-doc/odoc-parser"
+)

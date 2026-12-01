@@ -1,0 +1,7 @@
+(
+"target" -> "libscgi-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6-2"
+"url" -> "https://metacpan.org/release/SCGI"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcppdb-odbc0"
+"deps" -> { "libc6"; "libcppdb0"; "libgcc-s1"; "libodbc1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.3.1+dfsg-8ubuntu2"
+"url" -> "http://cppcms.com/wikipp/en/page/sql_connectivity"
+)

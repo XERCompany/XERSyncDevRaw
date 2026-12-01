@@ -1,0 +1,7 @@
+(
+"target" -> "liba52-0.7.4-dev"
+"deps" -> { "liba52-0.7.4"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.7.4-20"
+"url" -> "http://liba52.sourceforge.net/"
+)

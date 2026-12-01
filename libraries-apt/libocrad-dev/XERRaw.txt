@@ -1,0 +1,7 @@
+(
+"target" -> "libocrad-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.27-2build1"
+"url" -> "http://www.gnu.org/software/ocrad/ocrad.html"
+)

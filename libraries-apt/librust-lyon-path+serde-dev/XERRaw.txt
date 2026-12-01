@@ -1,0 +1,6 @@
+(
+"target" -> "librust-lyon-path+serde-dev"
+"deps" -> { "librust-lyon-path-dev" }
+"mode" -> "apt"
+"version" -> "0.15.1-1"
+)

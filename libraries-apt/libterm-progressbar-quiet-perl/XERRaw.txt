@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-progressbar-quiet-perl"
+"deps" -> { "libio-interactive-perl"; "libterm-progressbar-perl"; "libtest-mockobject-perl" }
+"mode" -> "apt"
+"version" -> "0.31-1.1"
+"url" -> "https://metacpan.org/release/Term-ProgressBar-Quiet"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvte-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:0.28.2-6build3"
+"url" -> "https://wiki.gnome.org/Apps/Terminal/VTE"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liboasis-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.11-2build4"
+"url" -> "http://oasis.forge.ocamlcore.org/"
+)

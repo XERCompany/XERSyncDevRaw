@@ -1,0 +1,6 @@
+(
+"target" -> "librust-fwdansi-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1.0-1"
+)

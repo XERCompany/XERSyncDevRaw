@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-byteorder-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.0.4-10build2"
+"url" -> "http://community.haskell.org/~aslatter/code/byteorder"
+)

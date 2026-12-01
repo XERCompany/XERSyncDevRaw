@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlbeans-java"
+"deps" -> { "libsaxonhe-java"; "libxml-commons-resolver1.1-java" }
+"mode" -> "apt"
+"version" -> "3.0.2-1"
+"url" -> "http://xmlbeans.apache.org"
+)

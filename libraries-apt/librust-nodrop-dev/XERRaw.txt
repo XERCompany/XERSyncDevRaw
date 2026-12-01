@@ -1,0 +1,6 @@
+(
+"target" -> "librust-nodrop-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.13-1"
+)

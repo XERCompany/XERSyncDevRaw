@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-telnet-cisco-perl"
+"deps" -> { "libnet-telnet-perl"; "libterm-readkey-perl" }
+"mode" -> "apt"
+"version" -> "1.10-5.3"
+"url" -> "http://nettelnetcisco.sourceforge.net/"
+)

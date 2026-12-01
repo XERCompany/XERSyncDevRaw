@@ -1,0 +1,7 @@
+(
+"target" -> "libgm2-0-x32-cross"
+"deps" -> { "libc6-x32-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

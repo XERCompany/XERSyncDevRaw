@@ -1,0 +1,7 @@
+(
+"target" -> "libbiosig3"
+"deps" -> { "libc6"; "libdcmtk16"; "libstdc++6"; "libtinyxml2.6.2v5" }
+"mode" -> "apt"
+"version" -> "2.3.3-1build2"
+"url" -> "https://biosig.sourceforge.io/"
+)

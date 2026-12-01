@@ -1,0 +1,7 @@
+(
+"target" -> "libnss-gw-name"
+"deps" -> { "libc6"; "libnl-3-200"; "libnl-route-3-200" }
+"mode" -> "apt"
+"version" -> "0.3-2build1"
+"url" -> "http://www.joachim-breitner.de/projects#libnss-gw-name"
+)

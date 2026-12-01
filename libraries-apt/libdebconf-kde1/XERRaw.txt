@@ -1,0 +1,7 @@
+(
+"target" -> "libdebconf-kde1"
+"deps" -> { "libc6"; "libkf5coreaddons5"; "libkf5i18n5"; "libkf5iconthemes5"; "libkf5textwidgets5"; "libkf5widgetsaddons5"; "libqt5core5a"; "libqt5gui5"; "libqt5network5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.1.0-1"
+"url" -> "https://projects.kde.org/projects/extragear/sysadmin/libdebconf-kde"
+)

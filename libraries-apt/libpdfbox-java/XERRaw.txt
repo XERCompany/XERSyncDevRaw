@@ -1,0 +1,7 @@
+(
+"target" -> "libpdfbox-java"
+"deps" -> { "libfontbox-java" }
+"mode" -> "apt"
+"version" -> "1:1.8.16-2"
+"url" -> "https://pdfbox.apache.org"
+)

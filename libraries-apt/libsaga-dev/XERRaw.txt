@@ -1,0 +1,7 @@
+(
+"target" -> "libsaga-dev"
+"deps" -> { "libsaga-api-7.3.0"; "libsaga-gdi-7.3.0" }
+"mode" -> "apt"
+"version" -> "7.3.0+dfsg-7"
+"url" -> "http://www.saga-gis.org/"
+)

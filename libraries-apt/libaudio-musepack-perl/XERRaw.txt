@@ -1,0 +1,7 @@
+(
+"target" -> "libaudio-musepack-perl"
+"deps" -> { "libaudio-scan-perl" }
+"mode" -> "apt"
+"version" -> "1.0.1-2.1"
+"url" -> "https://metacpan.org/release/Audio-Musepack"
+)

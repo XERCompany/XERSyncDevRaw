@@ -1,0 +1,7 @@
+(
+"target" -> "libviennacl-dev"
+"deps" -> { "libboost-dev" }
+"mode" -> "apt"
+"version" -> "1.7.1+dfsg1-6"
+"url" -> "http://viennacl.sourceforge.net"
+)

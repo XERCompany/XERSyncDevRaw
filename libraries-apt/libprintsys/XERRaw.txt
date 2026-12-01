@@ -1,0 +1,6 @@
+(
+"target" -> "libprintsys"
+"deps" -> { "libc6"; "libglib2.0-0"; "libtdb1" }
+"mode" -> "apt"
+"version" -> "0.6-13ubuntu2"
+)

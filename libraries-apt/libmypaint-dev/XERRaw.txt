@@ -1,0 +1,7 @@
+(
+"target" -> "libmypaint-dev"
+"deps" -> { "libglib2.0-dev"; "libjson-c-dev"; "libmypaint-1.5-1" }
+"mode" -> "apt"
+"version" -> "1.6.0-2"
+"url" -> "https://github.com/mypaint/libmypaint"
+)

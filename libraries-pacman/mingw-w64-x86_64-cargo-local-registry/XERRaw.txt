@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-cargo-local-registry"
+"deps" -> { "mingw-w64-x86_64-rust"; "mingw-w64-x86_64-zlib"; "mingw-w64-x86_64-libssh2" }
+"mode" -> "pacman"
+"version" -> "0.2.12-1"
+"url" -> "https://github.com/dhovart/cargo-local-registry"
+)

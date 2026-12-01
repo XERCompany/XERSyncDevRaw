@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-deep-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.130-1"
+"url" -> "https://metacpan.org/release/Test-Deep"
+)

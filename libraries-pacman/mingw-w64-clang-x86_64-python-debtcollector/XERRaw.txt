@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-debtcollector"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-wrapt" }
+"mode" -> "pacman"
+"version" -> "3.2.0-1"
+"url" -> "https://docs.openstack.org/debtcollector/latest/"
+)

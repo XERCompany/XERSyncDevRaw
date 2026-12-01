@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-mono"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.8-3"
+"url" -> "http://www.mono-project.com/Mod_mono"
+)

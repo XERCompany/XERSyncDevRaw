@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-unsafe-prof"
+"deps" -> { "libghc-unsafe-dev" }
+"mode" -> "apt"
+"version" -> "0.0-2build2"
+"url" -> "http://code.haskell.org/~thielema/unsafe/"
+)

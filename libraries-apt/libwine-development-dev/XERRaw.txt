@@ -1,0 +1,7 @@
+(
+"target" -> "libwine-development-dev"
+"deps" -> { "libwine-development"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "6.0+repack-1ubuntu1"
+"url" -> "https://www.winehq.org"
+)

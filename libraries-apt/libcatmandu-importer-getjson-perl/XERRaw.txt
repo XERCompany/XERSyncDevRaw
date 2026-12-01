@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-importer-getjson-perl"
+"deps" -> { "libcatmandu-perl"; "libfurl-perl"; "libjson-perl"; "libmoo-perl"; "liburi-template-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.52-1"
+"url" -> "https://metacpan.org/release/Catmandu-Importer-getJSON"
+)

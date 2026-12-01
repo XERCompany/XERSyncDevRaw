@@ -1,0 +1,7 @@
+(
+"target" -> "libhash-merge-perl"
+"deps" -> { "libclone-choose-perl" }
+"mode" -> "apt"
+"version" -> "0.302-1"
+"url" -> "https://metacpan.org/release/Hash-Merge"
+)

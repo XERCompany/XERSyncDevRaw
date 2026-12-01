@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-sensors-lidar-dev"
+"deps" -> { "libignition-cmake-dev"; "libignition-common-dev"; "libignition-math-dev"; "libignition-msgs-dev"; "libignition-transport-dev"; "libignition-sensors-core-dev"; "libsdformat-dev"; "libignition-sensors6-lidar6" }
+"mode" -> "apt"
+"version" -> "6.1.0+ds-0ubuntu1"
+"url" -> "https://ignitionrobotics.org/libs/sensors"
+)

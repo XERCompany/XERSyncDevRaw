@@ -1,0 +1,6 @@
+(
+"target" -> "librust-enum-map+serde-dev"
+"deps" -> { "librust-enum-map-dev" }
+"mode" -> "apt"
+"version" -> "0.6.2-2"
+)

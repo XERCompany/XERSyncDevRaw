@@ -1,0 +1,7 @@
+(
+"target" -> "libezmorph-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.6-4"
+"url" -> "http://ezmorph.sourceforge.net"
+)

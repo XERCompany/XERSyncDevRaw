@@ -1,0 +1,7 @@
+(
+"target" -> "libgen-test-rinci-funcresult-perl"
+"deps" -> { "libdata-dump-oneline-perl" }
+"mode" -> "apt"
+"version" -> "0.05-1.1"
+"url" -> "https://metacpan.org/release/Gen-Test-Rinci-FuncResult"
+)

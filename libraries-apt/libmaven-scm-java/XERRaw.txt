@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-scm-java"
+"deps" -> { "libplexus-container-default1.5-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "1.12.0-1"
+"url" -> "http://maven.apache.org/scm/"
+)

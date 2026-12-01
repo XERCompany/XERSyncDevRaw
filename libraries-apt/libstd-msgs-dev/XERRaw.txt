@@ -1,0 +1,7 @@
+(
+"target" -> "libstd-msgs-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.13-2"
+"url" -> "https://wiki.ros.org/std_msgs"
+)

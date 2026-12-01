@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-list-moreutils-xs"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "0.430-3"
+"url" -> "https://metacpan.org/dist/List-MoreUtils-XS"
+)

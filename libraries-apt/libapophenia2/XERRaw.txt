@@ -1,0 +1,7 @@
+(
+"target" -> "libapophenia2"
+"deps" -> { "libc6"; "libgomp1"; "libgsl27"; "libgslcblas0"; "libmysqlclient21"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "1.0+ds-8build2"
+"url" -> "http://apophenia.info/"
+)

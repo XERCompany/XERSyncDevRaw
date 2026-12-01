@@ -1,0 +1,7 @@
+(
+"target" -> "librust-polling-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.2.0-1"
+"url" -> "https://github.com/smol-rs/polling"
+)

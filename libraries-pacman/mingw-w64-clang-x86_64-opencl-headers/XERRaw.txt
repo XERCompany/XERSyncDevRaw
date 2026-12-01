@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-opencl-headers"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2~2026.05.29-1"
+"url" -> "https://registry.khronos.org/OpenCL/"
+)

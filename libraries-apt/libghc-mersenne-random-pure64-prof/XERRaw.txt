@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-mersenne-random-pure64-prof"
+"deps" -> { "libghc-mersenne-random-pure64-dev" }
+"mode" -> "apt"
+"version" -> "0.2.2.0-4build2"
+"url" -> "http://code.haskell.org/~dons/code/mersenne-random-pure64/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcglm0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.8.4-3"
+"url" -> "https://github.com/recp/cglm"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-trac-perl"
+"deps" -> { "libclass-accessor-perl"; "libclass-data-inheritable-perl"; "libhtml-parser-perl"; "liblist-moreutils-perl"; "libpath-tiny-perl"; "libtie-ixhash-perl"; "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "0.24-1"
+"url" -> "https://metacpan.org/release/Text-Trac"
+)

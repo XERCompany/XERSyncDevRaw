@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-dispatch-perl-perl"
+"deps" -> { "liblog-dispatch-perl" }
+"mode" -> "apt"
+"version" -> "0.05-1"
+"url" -> "https://metacpan.org/release/Log-Dispatch-Perl"
+)

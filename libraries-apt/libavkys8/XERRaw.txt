@@ -1,0 +1,7 @@
+(
+"target" -> "libavkys8"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5qml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "8.8.0+dfsg-1"
+"url" -> "https://webcamoid.github.io/"
+)

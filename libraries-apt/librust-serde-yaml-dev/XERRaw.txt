@@ -1,0 +1,6 @@
+(
+"target" -> "librust-serde-yaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.11-2"
+)

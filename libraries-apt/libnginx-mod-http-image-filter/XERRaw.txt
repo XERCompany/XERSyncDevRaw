@@ -1,0 +1,7 @@
+(
+"target" -> "libnginx-mod-http-image-filter"
+"deps" -> { "libc6"; "libgd3" }
+"mode" -> "apt"
+"version" -> "1.18.0-6ubuntu14.24"
+"url" -> "https://nginx.net"
+)

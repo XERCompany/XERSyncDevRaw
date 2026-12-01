@@ -1,0 +1,7 @@
+(
+"target" -> "libjorbis-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.17-3"
+"url" -> "http://www.jcraft.com/jorbis/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-auth-cas"
+"deps" -> { "libc6"; "libcurl4"; "libpcre3" }
+"mode" -> "apt"
+"version" -> "1.2-1"
+"url" -> "https://wiki.jasig.org/display/casc/mod_auth_cas"
+)

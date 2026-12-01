@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-natural-transformation-prof"
+"deps" -> { "libghc-natural-transformation-dev" }
+"mode" -> "apt"
+"version" -> "0.4-6build2"
+"url" -> "https://github.com/ku-fpg/natural-transformation"
+)

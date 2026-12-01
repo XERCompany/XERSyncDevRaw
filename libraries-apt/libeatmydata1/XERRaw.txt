@@ -1,0 +1,7 @@
+(
+"target" -> "libeatmydata1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "130-2build1"
+"url" -> "https://www.flamingspork.com/projects/libeatmydata/"
+)

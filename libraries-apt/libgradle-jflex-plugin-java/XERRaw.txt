@@ -1,0 +1,7 @@
+(
+"target" -> "libgradle-jflex-plugin-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.2-5"
+"url" -> "https://github.com/thomaslee/gradle-jflex-plugin"
+)

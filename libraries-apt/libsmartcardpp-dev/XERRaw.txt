@@ -1,0 +1,7 @@
+(
+"target" -> "libsmartcardpp-dev"
+"deps" -> { "libsmartcardpp1"; "libpcsclite-dev"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.3.0-0ubuntu9"
+"url" -> "http://code.google.com/p/esteid/"
+)

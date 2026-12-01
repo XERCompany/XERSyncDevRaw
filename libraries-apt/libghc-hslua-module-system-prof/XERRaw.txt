@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hslua-module-system-prof"
+"deps" -> { "libghc-hslua-module-system-dev" }
+"mode" -> "apt"
+"version" -> "0.2.1-2build1"
+"url" -> "https://github.com/hslua/hslua-module-system"
+)

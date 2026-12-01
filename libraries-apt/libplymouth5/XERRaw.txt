@@ -1,0 +1,7 @@
+(
+"target" -> "libplymouth5"
+"deps" -> { "libc6"; "libpng16-16"; "libudev1" }
+"mode" -> "apt"
+"version" -> "0.9.5+git20211018-1ubuntu3"
+"url" -> "http://www.freedesktop.org/wiki/Software/Plymouth"
+)

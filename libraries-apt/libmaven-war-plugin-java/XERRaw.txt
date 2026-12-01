@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-war-plugin-java"
+"deps" -> { "libcommons-io-java"; "libmaven-archiver-java"; "libmaven-filtering-java"; "libmaven-mapping-java"; "libmaven3-core-java"; "libplexus-archiver-java"; "libplexus-interpolation-java"; "libxstream-java" }
+"mode" -> "apt"
+"version" -> "3.2.0-1"
+"url" -> "http://maven.apache.org/plugins/maven-war-plugin/"
+)

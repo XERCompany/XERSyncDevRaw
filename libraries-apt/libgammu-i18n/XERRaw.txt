@@ -1,0 +1,7 @@
+(
+"target" -> "libgammu-i18n"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.42.0-5"
+"url" -> "https://wammu.eu/gammu/"
+)

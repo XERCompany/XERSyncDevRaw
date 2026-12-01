@@ -1,0 +1,7 @@
+(
+"target" -> "libasis2019.1"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnat-10"; "libgnat-util10" }
+"mode" -> "apt"
+"version" -> "2019-5"
+"url" -> "https://www.adacore.com/community"
+)

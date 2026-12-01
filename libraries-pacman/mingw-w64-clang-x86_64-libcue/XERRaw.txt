@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libcue"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.4.4-1"
+"url" -> "https://github.com/lipnitsk/libcue/"
+)

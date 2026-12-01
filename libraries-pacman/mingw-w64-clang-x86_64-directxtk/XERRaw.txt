@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-directxtk"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.9.0-2"
+"url" -> "http://go.microsoft.com/fwlink/?LinkId=248929"
+)

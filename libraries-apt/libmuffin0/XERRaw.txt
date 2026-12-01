@@ -1,0 +1,7 @@
+(
+"target" -> "libmuffin0"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo-gobject2"; "libcairo2"; "libcanberra-gtk3-0"; "libcanberra0"; "libegl1"; "libfontconfig1"; "libgdk-pixbuf-2.0-0"; "libgirepository-1.0-1"; "libgl1"; "libglib2.0-0"; "libgtk-3-0"; "libice6"; "libjson-glib-1.0-0"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpangoft2-1.0-0"; "libsm6"; "libstartup-notification0"; "libwacom9"; "libx11-6"; "libx11-xcb1"; "libxcb-res0"; "libxcomposite1"; "libxcursor1"; "libxdamage1"; "libxext6"; "libxfixes3"; "libxi6"; "libxinerama1"; "libxrandr2"; "libxrender1"; "libxtst6" }
+"mode" -> "apt"
+"version" -> "5.2.1-1"
+"url" -> "http://cinnamon.linuxmint.com/"
+)

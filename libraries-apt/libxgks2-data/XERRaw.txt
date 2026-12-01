@@ -1,0 +1,7 @@
+(
+"target" -> "libxgks2-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.6.1+dfsg.2-12"
+"url" -> "http://xgks.sourceforge.net"
+)

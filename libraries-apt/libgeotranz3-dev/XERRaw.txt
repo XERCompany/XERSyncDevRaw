@@ -1,0 +1,7 @@
+(
+"target" -> "libgeotranz3-dev"
+"deps" -> { "libgeotranz3.7" }
+"mode" -> "apt"
+"version" -> "3.7-1.1build1"
+"url" -> "http://earth-info.nga.mil/GandG/geotrans/"
+)

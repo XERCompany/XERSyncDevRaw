@@ -1,0 +1,6 @@
+(
+"target" -> "libmythes-dev"
+"deps" -> { "libmythes-1.2-0" }
+"mode" -> "apt"
+"version" -> "2:1.2.4-4build1"
+)

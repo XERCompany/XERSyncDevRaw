@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-infer-license-prof"
+"deps" -> { "libghc-infer-license-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0-3build2"
+)

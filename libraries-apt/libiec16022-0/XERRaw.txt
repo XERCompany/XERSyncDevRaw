@@ -1,0 +1,7 @@
+(
+"target" -> "libiec16022-0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.2.4-1.3"
+"url" -> "https://github.com/rdoeffinger/iec16022"
+)

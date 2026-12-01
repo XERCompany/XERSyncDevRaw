@@ -1,0 +1,7 @@
+(
+"target" -> "libtiledb-dev"
+"deps" -> { "libtiledb2.6" }
+"mode" -> "apt"
+"version" -> "2.6.2-2"
+"url" -> "https://tiledb.com/"
+)

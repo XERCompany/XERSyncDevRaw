@@ -1,0 +1,7 @@
+(
+"target" -> "libblis64-3-pthread"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.8.1-2"
+"url" -> "https://github.com/flame/blis"
+)

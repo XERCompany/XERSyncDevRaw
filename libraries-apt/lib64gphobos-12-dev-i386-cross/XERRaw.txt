@@ -1,0 +1,7 @@
+(
+"target" -> "lib64gphobos-12-dev-i386-cross"
+"deps" -> { "lib64gphobos3-i386-cross"; "lib64gcc-12-dev-i386-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

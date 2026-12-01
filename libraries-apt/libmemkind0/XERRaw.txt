@@ -1,0 +1,7 @@
+(
+"target" -> "libmemkind0"
+"deps" -> { "libc6"; "libdaxctl1"; "libhwloc15"; "libnuma1" }
+"mode" -> "apt"
+"version" -> "1.13.0-1"
+"url" -> "https://github.com/memkind/memkind"
+)

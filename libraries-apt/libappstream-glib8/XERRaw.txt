@@ -1,0 +1,7 @@
+(
+"target" -> "libappstream-glib8"
+"deps" -> { "libarchive13"; "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libsoup2.4-1"; "libstemmer0d"; "libuuid1"; "libyaml-0-2" }
+"mode" -> "apt"
+"version" -> "0.7.18-2"
+"url" -> "https://github.com/hughsie/appstream-glib"
+)

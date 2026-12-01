@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-cmd-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.09-1"
+"url" -> "https://metacpan.org/release/Test-Cmd"
+)

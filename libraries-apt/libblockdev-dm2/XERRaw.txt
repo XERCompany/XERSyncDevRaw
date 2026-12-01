@@ -1,0 +1,7 @@
+(
+"target" -> "libblockdev-dm2"
+"deps" -> { "libblockdev-utils2"; "libc6"; "libdevmapper1.02.1"; "libdmraid1.0.0.rc16"; "libglib2.0-0"; "libudev1" }
+"mode" -> "apt"
+"version" -> "2.26-1ubuntu0.1"
+"url" -> "https://github.com/storaged-project/libblockdev"
+)

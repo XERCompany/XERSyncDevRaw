@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-modern-perl"
+"deps" -> { "libexporter-tiny-perl"; "libimport-into-perl"; "libtest-api-perl"; "libtest-fatal-perl"; "libtest-warnings-perl"; "libtry-tiny-perl"; "libmodule-runtime-perl"; "libtest-deep-perl"; "libtest-longstring-perl" }
+"mode" -> "apt"
+"version" -> "0.013-2.1"
+"url" -> "https://metacpan.org/release/Test-Modern"
+)

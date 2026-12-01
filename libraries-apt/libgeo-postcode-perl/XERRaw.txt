@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-postcode-perl"
+"deps" -> { "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "0.17+dfsg1-1.1"
+"url" -> "http://search.cpan.org/dist/Geo-Postcode/"
+)

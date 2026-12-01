@@ -1,0 +1,7 @@
+(
+"target" -> "libstatistics-basic-perl"
+"deps" -> { "libnumber-format-perl" }
+"mode" -> "apt"
+"version" -> "1.6611-1.1"
+"url" -> "https://metacpan.org/release/Statistics-Basic"
+)

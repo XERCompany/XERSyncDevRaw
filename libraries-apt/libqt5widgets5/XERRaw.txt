@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5widgets5"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.15.3+dfsg-2"
+"url" -> "https://www.qt.io/developers/"
+)

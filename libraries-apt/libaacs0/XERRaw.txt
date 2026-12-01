@@ -1,0 +1,7 @@
+(
+"target" -> "libaacs0"
+"deps" -> { "libc6"; "libgcrypt20"; "libgpg-error0" }
+"mode" -> "apt"
+"version" -> "0.11.1-1"
+"url" -> "https://www.videolan.org/developers/libaacs.html"
+)

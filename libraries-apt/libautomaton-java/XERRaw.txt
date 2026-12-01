@@ -1,0 +1,7 @@
+(
+"target" -> "libautomaton-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.11-8+dfsg1-1.1"
+"url" -> "http://www.brics.dk/automaton/index.html"
+)

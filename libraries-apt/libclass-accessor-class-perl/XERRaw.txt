@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-accessor-class-perl"
+"deps" -> { "libclass-accessor-perl" }
+"mode" -> "apt"
+"version" -> "0.504-1"
+"url" -> "https://github.com/rjbs/class-accessor-class"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-query-client-perl"
+"deps" -> { "libhttp-message-perl"; "libnamespace-clean-perl"; "librdf-trine-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.114-2"
+"url" -> "https://metacpan.org/release/RDF-Query-Client"
+)

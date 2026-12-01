@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-script"
+"deps" -> { "libc6"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "1.1.9-5"
+"url" -> "https://github.com/jeroennijhof/pam_script"
+)

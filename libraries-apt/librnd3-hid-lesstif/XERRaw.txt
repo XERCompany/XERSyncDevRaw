@@ -1,0 +1,7 @@
+(
+"target" -> "librnd3-hid-lesstif"
+"deps" -> { "libc6"; "libfungw1"; "libx11-6"; "libxinerama1"; "libxm4"; "libxrender1"; "libxt6"; "librnd3"; "librnd3-lib-gui" }
+"mode" -> "apt"
+"version" -> "3.1.0-3"
+"url" -> "http://repo.hu/projects/librnd"
+)

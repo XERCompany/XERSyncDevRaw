@@ -1,0 +1,7 @@
+(
+"target" -> "libtopic-tools2d"
+"deps" -> { "libc6"; "libgcc-s1"; "librosconsole3d"; "libroscpp4d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.15.14+ds-2build2"
+"url" -> "https://wiki.ros.org/ros_comm"
+)

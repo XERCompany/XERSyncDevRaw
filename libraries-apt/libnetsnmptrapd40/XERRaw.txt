@@ -1,0 +1,7 @@
+(
+"target" -> "libnetsnmptrapd40"
+"deps" -> { "libc6"; "libmysqlclient21"; "libsnmp40"; "libsnmp-base" }
+"mode" -> "apt"
+"version" -> "5.9.1+dfsg-1ubuntu2"
+"url" -> "http://net-snmp.sourceforge.net/"
+)

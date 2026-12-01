@@ -1,0 +1,7 @@
+(
+"target" -> "libmaxmind-db-common-perl"
+"deps" -> { "libdata-dumper-concise-perl"; "libdatetime-perl"; "liblist-allutils-perl"; "libmoo-perl"; "libmoox-strictconstructor-perl"; "libnamespace-autoclean-perl"; "libsub-quote-perl" }
+"mode" -> "apt"
+"version" -> "0.040001-1.1"
+"url" -> "https://metacpan.org/release/MaxMind-DB-Common"
+)

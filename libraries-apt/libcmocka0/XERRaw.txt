@@ -1,0 +1,7 @@
+(
+"target" -> "libcmocka0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.1.5-2"
+"url" -> "https://cmocka.org/"
+)

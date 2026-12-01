@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5ksieve5"
+"deps" -> { "libkf5ksieve-data"; "libc6"; "libkf5i18n5"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

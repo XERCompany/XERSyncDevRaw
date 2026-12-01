@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-sah-normalize-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.051-1"
+"url" -> "https://metacpan.org/release/Data-Sah-Normalize"
+)

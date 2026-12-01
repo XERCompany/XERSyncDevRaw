@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-bundle-plugin-java"
+"deps" -> { "libmaven-deploy-plugin-java"; "libmaven-install-plugin-java"; "libdoxia-core-java"; "libdoxia-sitetools-java"; "libfelix-bundlerepository-java"; "libfelix-utils-java"; "libjdom1-java"; "libmaven-archiver-java"; "libmaven-dependency-tree-java"; "libmaven-reporting-api-java"; "libmaven3-core-java"; "libosgi-core-java"; "libplexus-build-api-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "3.5.1-2"
+"url" -> "http://felix.apache.org/site/apache-felix-maven-bundle-plugin-bnd.html"
+)

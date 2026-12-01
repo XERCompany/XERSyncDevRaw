@@ -1,0 +1,7 @@
+(
+"target" -> "libperlio-via-timeout-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.32-1"
+"url" -> "https://metacpan.org/release/PerlIO-via-Timeout"
+)

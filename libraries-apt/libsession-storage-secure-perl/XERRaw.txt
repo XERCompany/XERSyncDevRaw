@@ -1,0 +1,7 @@
+(
+"target" -> "libsession-storage-secure-perl"
+"deps" -> { "libcrypt-cbc-perl"; "libcrypt-rijndael-perl"; "libcrypt-urandom-perl"; "libmath-random-isaac-xs-perl"; "libmoo-perl"; "libmoox-types-mooselike-perl"; "libnamespace-clean-perl"; "libsereal-decoder-perl"; "libsereal-encoder-perl"; "libstring-compare-constanttime-perl" }
+"mode" -> "apt"
+"version" -> "1.000-1"
+"url" -> "https://metacpan.org/release/Session-Storage-Secure"
+)

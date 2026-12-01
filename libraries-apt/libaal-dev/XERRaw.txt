@@ -1,0 +1,7 @@
+(
+"target" -> "libaal-dev"
+"deps" -> { "libc6-dev" }
+"mode" -> "apt"
+"version" -> "1.0.7-1build2"
+"url" -> "http://sourceforge.net/projects/reiser4/"
+)

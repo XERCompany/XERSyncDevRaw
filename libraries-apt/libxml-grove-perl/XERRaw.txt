@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-grove-perl"
+"deps" -> { "libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.46alpha-13.1"
+"url" -> "https://metacpan.org/release/XML-Grove"
+)

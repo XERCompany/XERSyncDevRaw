@@ -1,0 +1,7 @@
+(
+"target" -> "libtcl8.6"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "8.6.12+dfsg-1build1"
+"url" -> "http://www.tcl.tk/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-monad-loops-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.4.3-8build2"
+"url" -> "https://github.com/mokus0/monad-loops"
+)

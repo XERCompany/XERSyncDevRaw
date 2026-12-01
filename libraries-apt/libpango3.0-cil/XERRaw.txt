@@ -1,0 +1,7 @@
+(
+"target" -> "libpango3.0-cil"
+"deps" -> { "libcairo1.10-cil"; "libglib2.0-0"; "libglib3.0-cil"; "libmono-corlib4.5-cil"; "libpango-1.0-0"; "libpangocairo-1.0-0" }
+"mode" -> "apt"
+"version" -> "2.99.3-4build1"
+"url" -> "http://www.mono-project.com/GtkSharp"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libzbar-dev"
+"deps" -> { "libmagick++-dev"; "libx11-dev"; "libzbar0" }
+"mode" -> "apt"
+"version" -> "0.23.92-4build2"
+"url" -> "https://github.com/mchehab/zbar"
+)

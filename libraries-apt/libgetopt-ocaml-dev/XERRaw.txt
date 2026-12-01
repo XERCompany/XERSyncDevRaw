@@ -1,0 +1,7 @@
+(
+"target" -> "libgetopt-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.20040811-10build12"
+"url" -> "http://alain.frisch.fr/soft.html#Getopt"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libunirest-java-java"
+"deps" -> { "libandroid-json-java"; "libhttpasyncclient-java"; "libhttpclient-java"; "libhttpmime-java" }
+"mode" -> "apt"
+"version" -> "1.4.8-3"
+"url" -> "http://unirest.io/"
+)

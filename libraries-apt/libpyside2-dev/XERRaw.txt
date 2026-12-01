@@ -1,0 +1,7 @@
+(
+"target" -> "libpyside2-dev"
+"deps" -> { "libpyside2-py3-5.15" }
+"mode" -> "apt"
+"version" -> "5.15.2-2build2"
+"url" -> "https://wiki.qt.io/Qt_for_Python"
+)

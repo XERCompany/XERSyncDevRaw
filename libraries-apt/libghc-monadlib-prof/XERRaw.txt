@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-monadlib-prof"
+"deps" -> { "libghc-monadlib-dev" }
+"mode" -> "apt"
+"version" -> "3.10-1build2"
+"url" -> "http://wiki.github.com/yav/monadlib"
+)

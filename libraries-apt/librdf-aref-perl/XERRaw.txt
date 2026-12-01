@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-aref-perl"
+"deps" -> { "librdf-ns-perl" }
+"mode" -> "apt"
+"version" -> "0.28-1"
+"url" -> "https://github.com/nichtich/RDF-aREF"
+)

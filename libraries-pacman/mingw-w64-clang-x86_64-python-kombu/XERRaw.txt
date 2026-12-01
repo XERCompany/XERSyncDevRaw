@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-kombu"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-amqp"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-tzdata"; "mingw-w64-clang-x86_64-python-vine" }
+"mode" -> "pacman"
+"version" -> "5.7.0-1"
+"url" -> "https://kombu.readthedocs.io"
+)

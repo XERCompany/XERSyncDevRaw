@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libmsym"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.2.3-5"
+"url" -> "https://github.com/mcodev31/libmsym"
+)

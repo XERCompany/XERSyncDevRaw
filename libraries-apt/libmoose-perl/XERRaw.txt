@@ -1,0 +1,7 @@
+(
+"target" -> "libmoose-perl"
+"deps" -> { "libc6"; "libclass-load-perl"; "libclass-load-xs-perl"; "libdata-optlist-perl"; "libdevel-globaldestruction-perl"; "libdevel-overloadinfo-perl"; "libdevel-stacktrace-perl"; "libeval-closure-perl"; "libmodule-runtime-conflicts-perl"; "libmodule-runtime-perl"; "libmro-compat-perl"; "libpackage-deprecationmanager-perl"; "libpackage-stash-perl"; "libpackage-stash-xs-perl"; "libparams-util-perl"; "libscalar-list-utils-perl"; "libsub-exporter-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "2.2200-1build1"
+"url" -> "https://metacpan.org/release/Moose"
+)

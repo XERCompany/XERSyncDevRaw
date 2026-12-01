@@ -1,0 +1,7 @@
+(
+"target" -> "libgambit4-dev"
+"deps" -> { "libgambit4" }
+"mode" -> "apt"
+"version" -> "4.9.3-1.2"
+"url" -> "http://gambitscheme.org"
+)

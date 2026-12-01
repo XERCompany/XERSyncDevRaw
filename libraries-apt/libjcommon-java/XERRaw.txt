@@ -1,0 +1,7 @@
+(
+"target" -> "libjcommon-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.23-2"
+"url" -> "http://www.jfree.org/jcommon/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblzf1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.6-3"
+"url" -> "http://software.schmorp.de/pkg/liblzf.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-www-mechanize-psgi-perl"
+"deps" -> { "libplack-perl"; "libtest-www-mechanize-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.39-1"
+"url" -> "https://metacpan.org/release/Test-WWW-Mechanize-PSGI"
+)

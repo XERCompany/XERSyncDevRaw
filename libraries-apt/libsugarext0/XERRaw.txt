@@ -1,0 +1,7 @@
+(
+"target" -> "libsugarext0"
+"deps" -> { "libasound2"; "libc6"; "libglib2.0-0"; "libgtk-3-0"; "libice6"; "libsm6"; "libx11-6"; "libxfixes3"; "libxi6" }
+"mode" -> "apt"
+"version" -> "0.118-3"
+"url" -> "http://wiki.sugarlabs.org/go/Sugar"
+)

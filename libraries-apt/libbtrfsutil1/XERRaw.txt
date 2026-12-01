@@ -1,0 +1,7 @@
+(
+"target" -> "libbtrfsutil1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "5.16.2-1"
+"url" -> "http://btrfs.wiki.kernel.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-type-enum-perl"
+"deps" -> { "libclass-method-modifiers-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.014-2"
+"url" -> "https://metacpan.org/release/Class-Type-Enum"
+)

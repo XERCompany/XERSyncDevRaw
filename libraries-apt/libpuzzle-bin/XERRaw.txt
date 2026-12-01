@@ -1,0 +1,7 @@
+(
+"target" -> "libpuzzle-bin"
+"deps" -> { "libc6"; "libpuzzle1" }
+"mode" -> "apt"
+"version" -> "0.11-3"
+"url" -> "https://github.com/jedisct1/libpuzzle"
+)

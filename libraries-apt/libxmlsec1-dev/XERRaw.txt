@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlsec1-dev"
+"deps" -> { "libc6-dev"; "libgcrypt20-dev"; "libgnutls28-dev"; "libnss3-dev"; "libssl-dev"; "libxml2-dev"; "libxmlsec1"; "libxmlsec1-gcrypt"; "libxmlsec1-gnutls"; "libxmlsec1-nss"; "libxmlsec1-openssl"; "libxslt1-dev" }
+"mode" -> "apt"
+"version" -> "1.2.33-1build2"
+"url" -> "https://www.aleksey.com/xmlsec/"
+)

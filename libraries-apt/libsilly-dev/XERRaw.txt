@@ -1,0 +1,7 @@
+(
+"target" -> "libsilly-dev"
+"deps" -> { "libsilly" }
+"mode" -> "apt"
+"version" -> "0.1.0-8.1"
+"url" -> "http://www.cegui.org.uk"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-patchperl-perl"
+"deps" -> { "libfile-pushd-perl"; "libmodule-pluggable-perl" }
+"mode" -> "apt"
+"version" -> "2.08-1"
+"url" -> "https://metacpan.org/release/Devel-PatchPerl"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsoqt520"
+"deps" -> { "libc6"; "libcoin80c"; "libgcc-s1"; "libopengl0"; "libqt5core5a"; "libqt5gui5"; "libqt5opengl5"; "libqt5widgets5"; "libstdc++6"; "libx11-6"; "libxi6" }
+"mode" -> "apt"
+"version" -> "1.6.0+ds1-3"
+"url" -> "https://github.com/coin3d/soqt"
+)

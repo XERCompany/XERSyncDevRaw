@@ -1,0 +1,7 @@
+(
+"target" -> "libcubature-dev"
+"deps" -> { "libcubature0" }
+"mode" -> "apt"
+"version" -> "1.0.4+ds-1"
+"url" -> "https://github.com/stevengj/cubature"
+)

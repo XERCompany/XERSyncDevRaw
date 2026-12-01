@@ -1,0 +1,7 @@
+(
+"target" -> "libmatch-simple-perl"
+"deps" -> { "libexporter-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.010-1.1"
+"url" -> "https://metacpan.org/release/match-simple"
+)

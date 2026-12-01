@@ -1,0 +1,7 @@
+(
+"target" -> "librhvoice-audio2"
+"deps" -> { "libao4"; "libc6"; "libgcc-s1"; "libportaudio2"; "libpulse0"; "librhvoice-core4"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.2.3+dfsg-3"
+"url" -> "https://github.com/Olga-Yakovleva/RHVoice"
+)

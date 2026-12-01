@@ -1,0 +1,6 @@
+(
+"target" -> "libimage-metadata-jpeg-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.153-1.3"
+)

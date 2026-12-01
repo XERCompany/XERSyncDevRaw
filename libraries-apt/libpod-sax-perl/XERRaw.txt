@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-sax-perl"
+"deps" -> { "libpod-parser-perl"; "libxml-sax-perl"; "libxml-sax-writer-perl" }
+"mode" -> "apt"
+"version" -> "0.14-7"
+"url" -> "https://metacpan.org/release/Pod-SAX"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-lib-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.002-2"
+"url" -> "https://metacpan.org/release/Test-Lib"
+)

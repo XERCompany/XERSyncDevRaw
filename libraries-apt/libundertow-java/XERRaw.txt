@@ -1,0 +1,7 @@
+(
+"target" -> "libundertow-java"
+"deps" -> { "libgeronimo-annotation-1.3-spec-java"; "libjboss-classfilewriter-java"; "libjboss-logging-java"; "libjboss-threads-java"; "libjboss-xnio-java"; "libservlet-api-java"; "libwebsocket-api-java" }
+"mode" -> "apt"
+"version" -> "2.2.16-1"
+"url" -> "http://undertow.io/"
+)

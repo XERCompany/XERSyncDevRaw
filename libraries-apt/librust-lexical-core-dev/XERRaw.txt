@@ -1,0 +1,6 @@
+(
+"target" -> "librust-lexical-core-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.8-5"
+)

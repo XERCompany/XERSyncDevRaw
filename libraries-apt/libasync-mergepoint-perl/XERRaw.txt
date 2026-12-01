@@ -1,0 +1,7 @@
+(
+"target" -> "libasync-mergepoint-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.04-2.1"
+"url" -> "https://metacpan.org/release/Async-MergePoint"
+)

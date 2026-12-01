@@ -1,0 +1,7 @@
+(
+"target" -> "libappstream4"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libglib2.0-0"; "libstemmer0d"; "libxml2"; "libxmlb2"; "libyaml-0-2" }
+"mode" -> "apt"
+"version" -> "0.15.2-2"
+"url" -> "https://www.freedesktop.org/wiki/Distributions/AppStream/"
+)

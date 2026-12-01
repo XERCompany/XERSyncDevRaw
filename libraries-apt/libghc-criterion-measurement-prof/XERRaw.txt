@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-criterion-measurement-prof"
+"deps" -> { "libghc-criterion-measurement-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2.0-1build3"
+"url" -> "https://github.com/bos/criterion"
+)

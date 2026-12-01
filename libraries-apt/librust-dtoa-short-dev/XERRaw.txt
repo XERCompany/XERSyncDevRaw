@@ -1,0 +1,6 @@
+(
+"target" -> "librust-dtoa-short-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.2-1"
+)

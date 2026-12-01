@@ -1,0 +1,7 @@
+(
+"target" -> "libaxtls-dev"
+"deps" -> { "libaxtls1" }
+"mode" -> "apt"
+"version" -> "2.1.5+ds-1build2"
+"url" -> "http://axtls.sourceforge.net/"
+)

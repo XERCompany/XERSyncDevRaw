@@ -1,0 +1,7 @@
+(
+"target" -> "libiconloader-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0+git20170615+dfsg1-2"
+"url" -> "https://github.com/bulenkov/iconloader"
+)

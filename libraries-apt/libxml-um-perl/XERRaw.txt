@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-um-perl"
+"deps" -> { "libxml-encoding-perl" }
+"mode" -> "apt"
+"version" -> "0.01-9.1"
+"url" -> "https://metacpan.org/release/XML-UM"
+)

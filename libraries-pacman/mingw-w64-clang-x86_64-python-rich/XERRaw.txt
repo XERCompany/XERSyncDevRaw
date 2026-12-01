@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-rich"
+"deps" -> { "mingw-w64-clang-x86_64-python-markdown-it-py"; "mingw-w64-clang-x86_64-python-pygments" }
+"mode" -> "pacman"
+"version" -> "15.0.0-1"
+"url" -> "https://github.com/Textualize/rich"
+)

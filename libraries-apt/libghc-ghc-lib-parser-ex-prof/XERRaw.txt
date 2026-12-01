@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ghc-lib-parser-ex-prof"
+"deps" -> { "libghc-ghc-lib-parser-ex-dev" }
+"mode" -> "apt"
+"version" -> "8.10.0.16-1build2"
+"url" -> "https://github.com/shayne-fletcher/ghc-lib-parser-ex#readme"
+)

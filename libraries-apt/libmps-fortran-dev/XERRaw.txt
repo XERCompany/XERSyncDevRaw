@@ -1,0 +1,7 @@
+(
+"target" -> "libmps-fortran-dev"
+"deps" -> { "libmps-fortran0" }
+"mode" -> "apt"
+"version" -> "3.2.1-5"
+"url" -> "https://numpi.dm.unipi.it/software/mpsolve"
+)

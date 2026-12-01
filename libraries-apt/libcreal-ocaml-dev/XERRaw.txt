@@ -1,0 +1,6 @@
+(
+"target" -> "libcreal-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7-6build12"
+)

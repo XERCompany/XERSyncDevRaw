@@ -1,0 +1,7 @@
+(
+"target" -> "libboost-iostreams1.74.0"
+"deps" -> { "libbz2-1.0"; "libc6"; "libgcc-s1"; "liblzma5"; "libstdc++6"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "1.74.0-14ubuntu3"
+"url" -> "http://www.boost.org/libs/iostreams/"
+)

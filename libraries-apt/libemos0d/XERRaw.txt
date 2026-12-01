@@ -1,0 +1,7 @@
+(
+"target" -> "libemos0d"
+"deps" -> { "libc6"; "libeccodes0"; "libgcc-s1"; "libgfortran5"; "libemos-data" }
+"mode" -> "apt"
+"version" -> "2:4.5.9-7"
+"url" -> "https://software.ecmwf.int/wiki/display/EMOS/Emoslib"
+)

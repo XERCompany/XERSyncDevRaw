@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-business-issn"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "1.008-2"
+"url" -> "https://metacpan.org/dist/Business-ISSN"
+)

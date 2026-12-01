@@ -1,0 +1,7 @@
+(
+"target" -> "libprotobuf-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.12.4-1ubuntu7"
+"url" -> "https://github.com/google/protobuf/"
+)

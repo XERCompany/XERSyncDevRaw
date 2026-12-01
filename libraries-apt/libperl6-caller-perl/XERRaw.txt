@@ -1,0 +1,7 @@
+(
+"target" -> "libperl6-caller-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.100-3.1"
+"url" -> "https://metacpan.org/release/Perl6-Caller"
+)

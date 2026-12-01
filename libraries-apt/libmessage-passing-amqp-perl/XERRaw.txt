@@ -1,0 +1,7 @@
+(
+"target" -> "libmessage-passing-amqp-perl"
+"deps" -> { "libanyevent-perl"; "libanyevent-rabbitmq-perl"; "libjson-perl"; "libjson-xs-perl"; "libmessage-passing-perl"; "libmoo-perl"; "libnamespace-autoclean-perl"; "libtask-weaken-perl"; "libtry-tiny-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.008-1"
+"url" -> "https://metacpan.org/release/Message-Passing-AMQP"
+)

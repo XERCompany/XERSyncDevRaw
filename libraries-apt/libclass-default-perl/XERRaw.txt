@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-default-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.51-3"
+"url" -> "https://metacpan.org/release/Class-Default"
+)

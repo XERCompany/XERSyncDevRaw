@@ -1,0 +1,7 @@
+(
+"target" -> "libcob4"
+"deps" -> { "libc6"; "libdb5.3"; "libgmp10"; "libncursesw6"; "libtinfo6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "3.1.2-5"
+"url" -> "https://www.gnu.org/software/gnucobol/"
+)

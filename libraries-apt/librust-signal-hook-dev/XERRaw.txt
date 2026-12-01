@@ -1,0 +1,6 @@
+(
+"target" -> "librust-signal-hook-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.13-2"
+)

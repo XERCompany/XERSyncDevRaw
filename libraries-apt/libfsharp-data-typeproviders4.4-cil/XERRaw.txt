@@ -1,0 +1,7 @@
+(
+"target" -> "libfsharp-data-typeproviders4.4-cil"
+"deps" -> { "libfsharp-core4.3-cil"; "libmono-corlib4.5-cil"; "libmono-system-configuration4.0-cil"; "libmono-system-data4.0-cil"; "libmono-system-servicemodel4.0a-cil"; "libmono-system-xml-linq4.0-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "4.0.0.4+dfsg2-2"
+"url" -> "http://fsharp.org"
+)

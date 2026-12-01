@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-remove-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.60-1"
+"url" -> "https://metacpan.org/release/File-Remove"
+)

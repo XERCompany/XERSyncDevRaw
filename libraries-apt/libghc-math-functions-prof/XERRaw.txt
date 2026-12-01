@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-math-functions-prof"
+"deps" -> { "libghc-math-functions-dev" }
+"mode" -> "apt"
+"version" -> "0.3.4.0-1build1"
+"url" -> "https://github.com/bos/math-functions"
+)

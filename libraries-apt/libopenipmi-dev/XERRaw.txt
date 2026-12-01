@@ -1,0 +1,7 @@
+(
+"target" -> "libopenipmi-dev"
+"deps" -> { "libopenipmi0"; "libgdbm-dev" }
+"mode" -> "apt"
+"version" -> "2.0.29-0.1ubuntu6"
+"url" -> "http://openipmi.sourceforge.net/"
+)

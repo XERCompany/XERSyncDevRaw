@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-bsh-factory-java"
+"deps" -> { "libplexus-container-default1.5-java"; "libbsh-java" }
+"mode" -> "apt"
+"version" -> "1.0~alpha7-4.1"
+"url" -> "http://plexus.codehaus.org/"
+)

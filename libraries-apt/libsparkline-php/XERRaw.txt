@@ -1,0 +1,7 @@
+(
+"target" -> "libsparkline-php"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2-7"
+"url" -> "http://sparkline.org/"
+)

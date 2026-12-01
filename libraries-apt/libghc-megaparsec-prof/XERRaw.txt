@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-megaparsec-prof"
+"deps" -> { "libghc-megaparsec-dev" }
+"mode" -> "apt"
+"version" -> "8.0.0-3build2"
+"url" -> "https://github.com/mrkkrp/megaparsec"
+)

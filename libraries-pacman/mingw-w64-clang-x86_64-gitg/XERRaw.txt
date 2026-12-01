@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gitg"
+"deps" -> { "mingw-w64-clang-x86_64-adwaita-icon-theme"; "mingw-w64-clang-x86_64-enchant"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-gpgme"; "mingw-w64-clang-x86_64-gsettings-desktop-schemas"; "mingw-w64-clang-x86_64-gspell"; "mingw-w64-clang-x86_64-gtk-update-icon-cache"; "mingw-w64-clang-x86_64-gtksourceview4"; "mingw-w64-clang-x86_64-iso-codes"; "mingw-w64-clang-x86_64-libdazzle"; "mingw-w64-clang-x86_64-libgee"; "mingw-w64-clang-x86_64-libgit2-glib"; "mingw-w64-clang-x86_64-libhandy"; "mingw-w64-clang-x86_64-libpeas"; "mingw-w64-clang-x86_64-libsecret"; "mingw-w64-clang-x86_64-python-gobject" }
+"mode" -> "pacman"
+"version" -> "50-3"
+"url" -> "https://wiki.gnome.org/Apps/Gitg"
+)

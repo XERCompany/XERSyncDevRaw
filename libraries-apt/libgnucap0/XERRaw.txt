@@ -1,0 +1,7 @@
+(
+"target" -> "libgnucap0"
+"deps" -> { "libc6"; "libgcc-s1"; "libreadline8"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:0.36~20171003-1.1"
+"url" -> "http://gnucap.org"
+)

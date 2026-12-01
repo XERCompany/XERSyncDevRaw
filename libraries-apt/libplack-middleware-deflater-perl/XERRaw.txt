@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-middleware-deflater-perl"
+"deps" -> { "libplack-perl" }
+"mode" -> "apt"
+"version" -> "0.12-2"
+"url" -> "https://metacpan.org/release/Plack-Middleware-Deflater"
+)

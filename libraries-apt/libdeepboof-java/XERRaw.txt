@@ -1,0 +1,7 @@
+(
+"target" -> "libdeepboof-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4+ds-2"
+"url" -> "https://github.com/lessthanoptimal/DeepBoof"
+)

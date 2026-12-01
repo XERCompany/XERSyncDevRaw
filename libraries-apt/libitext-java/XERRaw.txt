@@ -1,0 +1,7 @@
+(
+"target" -> "libitext-java"
+"deps" -> { "libbcprov-java"; "libbcmail-java"; "libbcpkix-java" }
+"mode" -> "apt"
+"version" -> "2.1.7-12"
+"url" -> "http://www.lowagie.com/iText/"
+)

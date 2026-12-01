@@ -1,0 +1,7 @@
+(
+"target" -> "libjava-gnome-java"
+"deps" -> { "libjava-gnome-jni" }
+"mode" -> "apt"
+"version" -> "4.1.3-10build1"
+"url" -> "http://java-gnome.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-bsdfprocessor"
+"deps" -> { "mingw-w64-clang-x86_64-OpenSceneGraph"; "mingw-w64-clang-x86_64-osgQt" }
+"mode" -> "pacman"
+"version" -> "1.3.0-2"
+"url" -> "https://github.com/KimuraRyo/BSDFProcessor"
+)

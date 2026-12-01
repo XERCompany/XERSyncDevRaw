@@ -1,0 +1,7 @@
+(
+"target" -> "libbpp-seq-dev"
+"deps" -> { "libbpp-seq12"; "libbpp-core-dev" }
+"mode" -> "apt"
+"version" -> "2.4.1-7"
+"url" -> "http://biopp.univ-montp2.fr/wiki/index.php/Main_Page"
+)

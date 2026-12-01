@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-64tass"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.60.3243-1"
+"url" -> "https://tass64.sourceforge.net/"
+)

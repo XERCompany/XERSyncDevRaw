@@ -1,0 +1,7 @@
+(
+"target" -> "libset-intspan-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.19-2"
+"url" -> "https://metacpan.org/release/Set-IntSpan"
+)

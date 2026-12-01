@@ -1,0 +1,7 @@
+(
+"target" -> "libspatialindex-dev"
+"deps" -> { "libspatialindex6"; "libspatialindex-c6" }
+"mode" -> "apt"
+"version" -> "1.9.3-2"
+"url" -> "https://libspatialindex.org/"
+)

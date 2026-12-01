@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-crypto++"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "8.9.0-2"
+"url" -> "https://github.com/weidai11/cryptopp"
+)

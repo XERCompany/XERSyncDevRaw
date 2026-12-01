@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hsx-jmacro-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "7.3.8.1-4build4"
+"url" -> "http://www.happstack.com/"
+)

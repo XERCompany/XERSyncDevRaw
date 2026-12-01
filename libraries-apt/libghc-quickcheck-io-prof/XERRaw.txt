@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-quickcheck-io-prof"
+"deps" -> { "libghc-quickcheck-io-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0-4build4"
+"url" -> "https://hackage.haskell.org/package/quickcheck-io"
+)

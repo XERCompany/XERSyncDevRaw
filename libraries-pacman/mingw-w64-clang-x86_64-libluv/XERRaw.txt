@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libluv"
+"deps" -> { "mingw-w64-clang-x86_64-libuv"; "mingw-w64-clang-x86_64-luajit" }
+"mode" -> "pacman"
+"version" -> "1.53.0.1-1"
+"url" -> "https://github.com/luvit/luv"
+)

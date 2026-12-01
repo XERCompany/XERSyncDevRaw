@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-frame-perl"
+"deps" -> { "libbit-vector-perl"; "libclass-gomor-perl"; "libnet-ipv6addr-perl"; "libsocket-perl" }
+"mode" -> "apt"
+"version" -> "1.21-1"
+"url" -> "https://metacpan.org/release/Net-Frame"
+)

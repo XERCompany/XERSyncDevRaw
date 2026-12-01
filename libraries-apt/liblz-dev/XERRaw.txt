@@ -1,0 +1,7 @@
+(
+"target" -> "liblz-dev"
+"deps" -> { "liblz1" }
+"mode" -> "apt"
+"version" -> "1.13-1"
+"url" -> "http://www.nongnu.org/lzip/lzlib.html"
+)

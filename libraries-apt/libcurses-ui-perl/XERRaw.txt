@@ -1,0 +1,7 @@
+(
+"target" -> "libcurses-ui-perl"
+"deps" -> { "libcurses-perl"; "libterm-readkey-perl" }
+"mode" -> "apt"
+"version" -> "0.9609-1.1"
+"url" -> "http://search.cpan.org/dist/Curses-UI/"
+)

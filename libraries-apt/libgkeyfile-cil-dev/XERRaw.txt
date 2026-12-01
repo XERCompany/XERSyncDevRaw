@@ -1,0 +1,7 @@
+(
+"target" -> "libgkeyfile-cil-dev"
+"deps" -> { "libgkeyfile1.0-cil" }
+"mode" -> "apt"
+"version" -> "0.1-5.1"
+"url" -> "https://www.launchpad.net/gkeyfile-sharp"
+)

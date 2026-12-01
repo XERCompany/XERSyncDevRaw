@@ -1,0 +1,7 @@
+(
+"target" -> "liblv-perl"
+"deps" -> { "libsub-name-perl" }
+"mode" -> "apt"
+"version" -> "0.006-3"
+"url" -> "https://metacpan.org/release/LV"
+)

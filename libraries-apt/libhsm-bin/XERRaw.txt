@@ -1,0 +1,7 @@
+(
+"target" -> "libhsm-bin"
+"deps" -> { "libc6"; "libldns3"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1:2.1.10-1build1"
+"url" -> "https://www.opendnssec.org/"
+)

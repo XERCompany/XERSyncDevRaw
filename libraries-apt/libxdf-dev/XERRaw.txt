@@ -1,0 +1,7 @@
+(
+"target" -> "libxdf-dev"
+"deps" -> { "libxdf0" }
+"mode" -> "apt"
+"version" -> "0.99.8+dfsg-1"
+"url" -> "https://github.com/Yida-Lin/libxdf"
+)

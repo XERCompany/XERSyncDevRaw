@@ -1,0 +1,6 @@
+(
+"target" -> "librust-nibble-vec-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.4-2"
+)

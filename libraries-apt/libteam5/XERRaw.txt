@@ -1,0 +1,7 @@
+(
+"target" -> "libteam5"
+"deps" -> { "libc6"; "libnl-3-200"; "libnl-cli-3-200"; "libnl-genl-3-200"; "libnl-route-3-200" }
+"mode" -> "apt"
+"version" -> "1.31-1build2"
+"url" -> "http://libteam.org"
+)

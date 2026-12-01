@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-debug-core-java"
+"deps" -> { "libeclipse-core-variables-java"; "libeclipse-core-expressions-java"; "libeclipse-core-filesystem-java"; "libeclipse-core-jobs-java"; "libeclipse-core-resources-java"; "libeclipse-core-runtime-java"; "libequinox-common-java"; "libequinox-preferences-java"; "libequinox-registry-java"; "libicu4j-java" }
+"mode" -> "apt"
+"version" -> "3.18.200+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/eclipse/debug/"
+)

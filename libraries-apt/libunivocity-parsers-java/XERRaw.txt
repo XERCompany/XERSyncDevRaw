@@ -1,0 +1,7 @@
+(
+"target" -> "libunivocity-parsers-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.8.3-2"
+"url" -> "https://www.univocity.com/pages/about-parsers"
+)

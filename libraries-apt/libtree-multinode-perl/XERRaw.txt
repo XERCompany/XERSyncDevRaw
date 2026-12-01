@@ -1,0 +1,7 @@
+(
+"target" -> "libtree-multinode-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.10-2.2"
+"url" -> "http://search.cpan.org/~krburton/"
+)

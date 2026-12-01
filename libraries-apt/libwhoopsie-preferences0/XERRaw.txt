@@ -1,0 +1,7 @@
+(
+"target" -> "libwhoopsie-preferences0"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "23"
+"url" -> "http://launchpad.net/whoopsie-preferences"
+)

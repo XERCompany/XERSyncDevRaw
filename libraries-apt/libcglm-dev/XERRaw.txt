@@ -1,0 +1,7 @@
+(
+"target" -> "libcglm-dev"
+"deps" -> { "libcglm0" }
+"mode" -> "apt"
+"version" -> "0.8.4-3"
+"url" -> "https://github.com/recp/cglm"
+)

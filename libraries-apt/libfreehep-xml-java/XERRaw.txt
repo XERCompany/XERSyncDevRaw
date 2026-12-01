@@ -1,0 +1,7 @@
+(
+"target" -> "libfreehep-xml-java"
+"deps" -> { "libfreehep-io-java"; "libfreehep-swing-java"; "libfreehep-util-java"; "libjdom1-java" }
+"mode" -> "apt"
+"version" -> "2.1.2+dfsg1-5"
+"url" -> "http://java.freehep.org/"
+)

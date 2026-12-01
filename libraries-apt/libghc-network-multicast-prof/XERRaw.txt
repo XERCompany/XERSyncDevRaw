@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-network-multicast-prof"
+"deps" -> { "libghc-network-multicast-dev" }
+"mode" -> "apt"
+"version" -> "0.3.2-1build2"
+"url" -> "https://hackage.haskell.org/package/network-multicast"
+)

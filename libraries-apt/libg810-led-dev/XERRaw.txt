@@ -1,0 +1,7 @@
+(
+"target" -> "libg810-led-dev"
+"deps" -> { "libg810-led0" }
+"mode" -> "apt"
+"version" -> "0.4.2-1"
+"url" -> "https://github.com/MatMoul/g810-led"
+)

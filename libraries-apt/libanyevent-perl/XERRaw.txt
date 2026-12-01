@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "7.170-2build2"
+"url" -> "https://metacpan.org/release/AnyEvent"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjargs-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-5"
+"url" -> "http://jargs.sourceforge.net/"
+)

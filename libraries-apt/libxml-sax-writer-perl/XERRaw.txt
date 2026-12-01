@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-sax-writer-perl"
+"deps" -> { "libxml-filter-buffertext-perl"; "libxml-namespacesupport-perl"; "libxml-sax-perl" }
+"mode" -> "apt"
+"version" -> "0.57-1.1"
+"url" -> "https://metacpan.org/release/XML-SAX-Writer"
+)

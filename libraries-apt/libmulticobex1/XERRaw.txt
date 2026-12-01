@@ -1,0 +1,7 @@
+(
+"target" -> "libmulticobex1"
+"deps" -> { "libbfb0"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.24-6build5"
+"url" -> "http://triq.net/obex"
+)

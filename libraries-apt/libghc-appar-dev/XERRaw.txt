@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-appar-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.8-2build2"
+"url" -> "https://hackage.haskell.org/package/appar"
+)

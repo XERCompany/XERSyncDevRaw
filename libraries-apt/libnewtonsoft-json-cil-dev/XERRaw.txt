@@ -1,0 +1,7 @@
+(
+"target" -> "libnewtonsoft-json-cil-dev"
+"deps" -> { "libnewtonsoft-json5.0-cil" }
+"mode" -> "apt"
+"version" -> "6.0.8+dfsg-1.1"
+"url" -> "http://json.codeplex.com"
+)

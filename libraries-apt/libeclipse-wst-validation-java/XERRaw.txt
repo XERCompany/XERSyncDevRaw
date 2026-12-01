@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-wst-validation-java"
+"deps" -> { "libeclipse-wst-common-project-facet-core-java"; "libeclipse-wst-common-frameworks-java" }
+"mode" -> "apt"
+"version" -> "1.2.800+eclipse3.18-5"
+"url" -> "https://www.eclipse.org/webtools/"
+)

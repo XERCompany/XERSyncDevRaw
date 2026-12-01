@@ -1,0 +1,7 @@
+(
+"target" -> "librust-utf8-width-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.5-1"
+"url" -> "https://magiclen.org/utf8-width"
+)

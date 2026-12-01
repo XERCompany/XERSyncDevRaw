@@ -1,0 +1,7 @@
+(
+"target" -> "libmythtv-perl"
+"deps" -> { "libdbi-perl"; "libdbd-mysql-perl"; "libnet-upnp-perl"; "libio-socket-inet6-perl" }
+"mode" -> "apt"
+"version" -> "2:32.0+fixes.20220325.f69ce764b7-0ubuntu1"
+"url" -> "http://www.mythtv.org"
+)

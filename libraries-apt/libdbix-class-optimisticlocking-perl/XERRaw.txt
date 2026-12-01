@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-class-optimisticlocking-perl"
+"deps" -> { "libdbix-class-perl" }
+"mode" -> "apt"
+"version" -> "0.02-5"
+"url" -> "https://metacpan.org/release/DBIx-Class-OptimisticLocking"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblutok-dev"
+"deps" -> { "liblutok3"; "liblua5.2-dev" }
+"mode" -> "apt"
+"version" -> "0.4+dfsg-4build1"
+"url" -> "https://github.com/jmmv/lutok/"
+)

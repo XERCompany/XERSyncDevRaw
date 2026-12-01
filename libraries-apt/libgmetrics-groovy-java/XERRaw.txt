@@ -1,0 +1,7 @@
+(
+"target" -> "libgmetrics-groovy-java"
+"deps" -> { "liblog4j1.2-java" }
+"mode" -> "apt"
+"version" -> "0.7-4.1"
+"url" -> "http://gmetrics.sourceforge.net/"
+)

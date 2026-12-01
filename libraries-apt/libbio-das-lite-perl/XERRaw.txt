@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-das-lite-perl"
+"deps" -> { "libio-stringy-perl"; "libreadonly-perl"; "libwww-curl-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "2.11-8"
+"url" -> "http://biodas.org/"
+)

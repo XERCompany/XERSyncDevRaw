@@ -1,0 +1,6 @@
+(
+"target" -> "librust-hidapi-sys-dev"
+"deps" -> { "libhidapi-dev" }
+"mode" -> "apt"
+"version" -> "0.1.4-1"
+)

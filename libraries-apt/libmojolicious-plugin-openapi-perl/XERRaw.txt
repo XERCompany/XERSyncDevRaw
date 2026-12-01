@@ -1,0 +1,7 @@
+(
+"target" -> "libmojolicious-plugin-openapi-perl"
+"deps" -> { "libdata-validate-domain-perl"; "libdata-validate-ip-perl"; "libjson-validator-perl"; "libmojolicious-perl"; "libtext-markdown-perl" }
+"mode" -> "apt"
+"version" -> "5.02-1"
+"url" -> "https://metacpan.org/release/Mojolicious-Plugin-OpenAPI"
+)

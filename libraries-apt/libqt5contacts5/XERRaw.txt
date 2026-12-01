@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5contacts5"
+"deps" -> { "libc6"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.0~git20190618.8fec622c+dfsg1-10build1"
+"url" -> "https://www.qt.io/developers"
+)

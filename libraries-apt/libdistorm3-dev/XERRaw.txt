@@ -1,0 +1,7 @@
+(
+"target" -> "libdistorm3-dev"
+"deps" -> { "libdistorm3-3" }
+"mode" -> "apt"
+"version" -> "3.4.1-5"
+"url" -> "https://github.com/gdabah/distorm"
+)

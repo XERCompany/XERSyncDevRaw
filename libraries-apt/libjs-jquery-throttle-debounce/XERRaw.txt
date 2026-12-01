@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-throttle-debounce"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1+dfsg.1-2"
+"url" -> "http://benalman.com/projects/jquery-throttle-debounce-plugin/"
+)

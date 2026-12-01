@@ -1,0 +1,7 @@
+(
+"target" -> "libtaglib-ocaml"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libtag1v5" }
+"mode" -> "apt"
+"version" -> "0.3.7-1build1"
+"url" -> "https://github.com/savonet/ocaml-taglib"
+)

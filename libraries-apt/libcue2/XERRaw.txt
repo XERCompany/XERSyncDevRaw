@@ -1,0 +1,7 @@
+(
+"target" -> "libcue2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.2.1-3ubuntu0.1"
+"url" -> "https://github.com/lipnitsk/libcue"
+)

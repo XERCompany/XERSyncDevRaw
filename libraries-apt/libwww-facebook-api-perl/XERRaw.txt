@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-facebook-api-perl"
+"deps" -> { "libwww-perl"; "libcrypt-ssleay-perl"; "libjson-any-perl"; "libjson-xs-perl"; "libcgi-pm-perl"; "libreadonly-perl" }
+"mode" -> "apt"
+"version" -> "0.4.18-2.1"
+"url" -> "https://metacpan.org/release/WWW-Facebook-API"
+)

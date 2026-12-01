@@ -1,0 +1,7 @@
+(
+"target" -> "libgdk-pixbuf2.0-bin"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "2.42.8+dfsg-1ubuntu0.5"
+"url" -> "https://www.gtk.org/"
+)

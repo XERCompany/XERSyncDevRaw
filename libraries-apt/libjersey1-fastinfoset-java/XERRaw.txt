@@ -1,0 +1,7 @@
+(
+"target" -> "libjersey1-fastinfoset-java"
+"deps" -> { "libjersey1-core-java"; "libfastinfoset-java" }
+"mode" -> "apt"
+"version" -> "1.19.3-7"
+"url" -> "https://jersey.java.net"
+)

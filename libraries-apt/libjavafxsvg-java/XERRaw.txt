@@ -1,0 +1,7 @@
+(
+"target" -> "libjavafxsvg-java"
+"deps" -> { "libbatik-java"; "libopenjfx-java"; "libxmlgraphics-commons-java" }
+"mode" -> "apt"
+"version" -> "1.2.1-2"
+"url" -> "https://github.com/codecentric/javafxsvg"
+)

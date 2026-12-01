@@ -1,0 +1,7 @@
+(
+"target" -> "libcacard-dev"
+"deps" -> { "libcacard0"; "libnss3-dev"; "libglib2.0-dev"; "libpcsclite-dev" }
+"mode" -> "apt"
+"version" -> "1:2.8.0-3build2"
+"url" -> "https://cgit.freedesktop.org/spice/libcacard/"
+)

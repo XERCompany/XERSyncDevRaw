@@ -1,0 +1,7 @@
+(
+"target" -> "libgtkextra-3.0"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk2.0-0"; "libpango-1.0-0"; "libpangocairo-1.0-0" }
+"mode" -> "apt"
+"version" -> "3.3.4-6"
+"url" -> "http://gtkextra.sourceforge.net/cms/"
+)

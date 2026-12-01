@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-evince"
+"deps" -> { "mingw-w64-clang-x86_64-appstream-glib"; "mingw-w64-clang-x86_64-atk"; "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-djvulibre"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gsettings-desktop-schemas"; "mingw-w64-clang-x86_64-gspell"; "mingw-w64-clang-x86_64-gst-plugins-base"; "mingw-w64-clang-x86_64-gstreamer"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-hicolor-icon-theme"; "mingw-w64-clang-x86_64-libarchive"; "mingw-w64-clang-x86_64-libgxps"; "mingw-w64-clang-x86_64-libhandy"; "mingw-w64-clang-x86_64-libspectre"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-nss"; "mingw-w64-clang-x86_64-pango"; "mingw-w64-clang-x86_64-poppler"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "48.1-5"
+"url" -> "https://wiki.gnome.org/Apps/Evince"
+)

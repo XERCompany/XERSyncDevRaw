@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-middleware-fixmissingbodyinredirect-perl"
+"deps" -> { "libhtml-parser-perl"; "libplack-perl" }
+"mode" -> "apt"
+"version" -> "0.11-1.1"
+"url" -> "https://metacpan.org/release/Plack-Middleware-FixMissingBodyInRedirect"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-dojo-dijit"
+"deps" -> { "libjs-dojo-core" }
+"mode" -> "apt"
+"version" -> "1.15.4+dfsg1-1"
+"url" -> "https://dojotoolkit.org"
+)

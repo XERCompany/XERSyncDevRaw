@@ -1,0 +1,7 @@
+(
+"target" -> "libphutil"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0~git20200925-1"
+"url" -> "http://phabricator.org/"
+)

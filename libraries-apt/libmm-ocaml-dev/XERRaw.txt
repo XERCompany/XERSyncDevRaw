@@ -1,0 +1,7 @@
+(
+"target" -> "libmm-ocaml-dev"
+"deps" -> { "libalsa-ocaml-dev"; "libao-ocaml-dev"; "libgstreamer-ocaml-dev"; "libmad-ocaml-dev"; "libmm-ocaml"; "libogg-ocaml-dev"; "libpulse-ocaml-dev"; "libsdl-ocaml-dev"; "libtheora-ocaml-dev"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.7.3-1build1"
+"url" -> "https://github.com/savonet/ocaml-mm"
+)

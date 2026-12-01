@@ -1,0 +1,7 @@
+(
+"target" -> "libola1"
+"deps" -> { "libavahi-client3"; "libavahi-common3"; "libc6"; "libftdi1-2"; "libgcc-s1"; "liblo7"; "libmicrohttpd12"; "libprotobuf23"; "libstdc++6"; "libusb-1.0-0"; "libuuid1" }
+"mode" -> "apt"
+"version" -> "0.10.8.nojsmin-2"
+"url" -> "https://www.openlighting.org/"
+)

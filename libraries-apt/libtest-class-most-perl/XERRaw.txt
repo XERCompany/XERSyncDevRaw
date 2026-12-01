@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-class-most-perl"
+"deps" -> { "libtest-class-perl"; "libtest-most-perl" }
+"mode" -> "apt"
+"version" -> "0.08-1.1"
+"url" -> "https://metacpan.org/release/Test-Class-Most"
+)

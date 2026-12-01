@@ -1,0 +1,7 @@
+(
+"target" -> "libdiagnostic-updater0d"
+"deps" -> { "libc6"; "libgcc-s1"; "librosconsole3d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.11.0+ds-1build1"
+"url" -> "https://wiki.ros.org/diagnostics"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libencode-hanextra-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.23-5build4"
+"url" -> "https://metacpan.org/release/Encode-HanExtra"
+)

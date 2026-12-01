@@ -1,0 +1,7 @@
+(
+"target" -> "libglib3.0-cil-dev"
+"deps" -> { "libglib3.0-cil" }
+"mode" -> "apt"
+"version" -> "2.99.3-4build1"
+"url" -> "http://www.mono-project.com/GtkSharp"
+)

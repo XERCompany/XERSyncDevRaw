@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-websockets"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "17.4-1"
+"url" -> "https://websockets.readthedocs.io/"
+)

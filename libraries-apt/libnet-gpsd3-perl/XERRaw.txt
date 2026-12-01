@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-gpsd3-perl"
+"deps" -> { "libdatetime-format-w3cdtf-perl"; "libdatetime-perl"; "libgps-point-perl"; "libio-socket-inet6-perl"; "libjson-xs-perl" }
+"mode" -> "apt"
+"version" -> "0.19-1.1"
+"url" -> "https://metacpan.org/release/Net-GPSD3/"
+)

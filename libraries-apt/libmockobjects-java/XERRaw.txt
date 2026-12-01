@@ -1,0 +1,7 @@
+(
+"target" -> "libmockobjects-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.09-6"
+"url" -> "http://www.mockobjects.com"
+)

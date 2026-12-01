@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gnuradio"
+"deps" -> { "mingw-w64-clang-x86_64-codec2"; "mingw-w64-clang-x86_64-boost-libs"; "mingw-w64-clang-x86_64-gmp"; "mingw-w64-clang-x86_64-gsl"; "mingw-w64-clang-x86_64-gsm"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-libad9361-iio"; "mingw-w64-clang-x86_64-libiio"; "mingw-w64-clang-x86_64-libuhd"; "mingw-w64-clang-x86_64-libunwind"; "mingw-w64-clang-x86_64-fftw"; "mingw-w64-clang-x86_64-mathjax2"; "mingw-w64-clang-x86_64-volk"; "mingw-w64-clang-x86_64-python-click"; "mingw-w64-clang-x86_64-python-click-plugins"; "mingw-w64-clang-x86_64-python-gobject"; "mingw-w64-clang-x86_64-python-cairo"; "mingw-w64-clang-x86_64-python-jsonschema"; "mingw-w64-clang-x86_64-python-mako"; "mingw-w64-clang-x86_64-python-matplotlib"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-pygccxml"; "mingw-w64-clang-x86_64-python-pyaml"; "mingw-w64-clang-x86_64-python-pyzmq"; "mingw-w64-clang-x86_64-python-scipy"; "mingw-w64-clang-x86_64-python-qtpy"; "mingw-w64-clang-x86_64-python-pyqt5"; "mingw-w64-clang-x86_64-python-pyqtgraph"; "mingw-w64-clang-x86_64-python-lxml"; "mingw-w64-clang-x86_64-python-pyopengl"; "mingw-w64-clang-x86_64-qt5-base"; "mingw-w64-clang-x86_64-angleproject"; "mingw-w64-clang-x86_64-qwt-qt5"; "mingw-w64-clang-x86_64-soapysdr"; "mingw-w64-clang-x86_64-portaudio"; "mingw-w64-clang-x86_64-libsndfile"; "mingw-w64-clang-x86_64-spdlog"; "mingw-w64-clang-x86_64-fmt"; "mingw-w64-clang-x86_64-zeromq" }
+"mode" -> "pacman"
+"version" -> "3.10.12.0-13"
+"url" -> "https://gnuradio.org/"
+)

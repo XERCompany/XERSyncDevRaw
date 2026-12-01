@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ruby-dbus"
+"deps" -> { "mingw-w64-clang-x86_64-ruby" }
+"mode" -> "pacman"
+"version" -> "0.25.0-2"
+"url" -> "https://github.com/mvidner/ruby-dbus"
+)

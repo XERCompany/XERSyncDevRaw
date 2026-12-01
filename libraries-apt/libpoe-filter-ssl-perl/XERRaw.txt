@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-filter-ssl-perl"
+"deps" -> { "libc6"; "libssl3"; "libhttp-message-perl"; "libnet-ssleay-perl"; "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "0.41-1build5"
+"url" -> "https://metacpan.org/release/POE-Filter-SSL"
+)

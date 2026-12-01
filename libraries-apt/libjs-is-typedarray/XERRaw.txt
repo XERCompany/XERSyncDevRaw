@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-is-typedarray"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-4"
+"url" -> "https://github.com/hughsk/is-typedarray"
+)

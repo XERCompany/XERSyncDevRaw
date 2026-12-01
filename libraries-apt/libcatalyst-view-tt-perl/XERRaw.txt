@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-view-tt-perl"
+"deps" -> { "libcatalyst-perl"; "libclass-accessor-perl"; "libdata-dump-perl"; "libmro-compat-perl"; "libpath-class-perl"; "libtemplate-perl"; "libtemplate-timer-perl" }
+"mode" -> "apt"
+"version" -> "0.45-1"
+"url" -> "https://metacpan.org/release/Catalyst-View-TT"
+)

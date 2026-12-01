@@ -1,0 +1,7 @@
+(
+"target" -> "libgnatcoll19-dev"
+"deps" -> { "libgnatprj8-dev"; "libgnatcoll19" }
+"mode" -> "apt"
+"version" -> "21.0.0-4"
+"url" -> "https://github.com/AdaCore/gnatcoll-core"
+)

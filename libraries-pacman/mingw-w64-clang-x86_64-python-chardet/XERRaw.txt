@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-chardet"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "7.7.0-1"
+"url" -> "https://github.com/chardet/chardet"
+)

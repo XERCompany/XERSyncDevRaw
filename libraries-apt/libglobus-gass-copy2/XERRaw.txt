@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gass-copy2"
+"deps" -> { "libc6"; "libglobus-common0"; "libglobus-ftp-client2"; "libglobus-gass-transfer2"; "libglobus-io3"; "libssl3" }
+"mode" -> "apt"
+"version" -> "10.10-1build1"
+"url" -> "https://github.com/gridcf/gct/"
+)

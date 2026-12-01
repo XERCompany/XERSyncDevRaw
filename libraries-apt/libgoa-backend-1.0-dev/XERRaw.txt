@@ -1,0 +1,7 @@
+(
+"target" -> "libgoa-backend-1.0-dev"
+"deps" -> { "libgoa-1.0-dev"; "libgoa-backend-1.0-1"; "libglib2.0-dev"; "libgtk-3-dev" }
+"mode" -> "apt"
+"version" -> "3.44.0-1ubuntu1"
+"url" -> "https://wiki.gnome.org/Projects/GnomeOnlineAccounts"
+)

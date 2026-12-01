@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-lwp-protocol-https"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-io-socket-ssl"; "mingw-w64-clang-x86_64-perl-libwww"; "mingw-w64-clang-x86_64-perl-net-http"; "mingw-w64-clang-x86_64-ca-certificates" }
+"mode" -> "pacman"
+"version" -> "6.17-2"
+"url" -> "https://metacpan.org/dist/LWP-Protocol-https"
+)

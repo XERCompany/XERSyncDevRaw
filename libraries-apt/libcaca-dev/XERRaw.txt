@@ -1,0 +1,7 @@
+(
+"target" -> "libcaca-dev"
+"deps" -> { "libcaca0"; "libslang2-dev" }
+"mode" -> "apt"
+"version" -> "0.99.beta19-2.2ubuntu4.2"
+"url" -> "http://caca.zoy.org/wiki/libcaca"
+)

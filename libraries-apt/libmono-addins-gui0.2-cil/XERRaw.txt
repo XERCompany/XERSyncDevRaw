@@ -1,0 +1,7 @@
+(
+"target" -> "libmono-addins-gui0.2-cil"
+"deps" -> { "libglib2.0-cil"; "libgtk2.0-cil"; "libmono-addins0.2-cil"; "libmono-cairo4.0-cil"; "libmono-corlib4.5-cil"; "libmono-posix4.0-cil"; "libmono-system-core4.0-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "1.0+git20130406.adcd75b-4"
+"url" -> "http://www.mono-project.com/Mono.Addins"
+)

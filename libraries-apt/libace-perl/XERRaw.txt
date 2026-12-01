@@ -1,0 +1,7 @@
+(
+"target" -> "libace-perl"
+"deps" -> { "libc6"; "libcache-cache-perl" }
+"mode" -> "apt"
+"version" -> "1.92-11build1"
+"url" -> "https://metacpan.org/release/AcePerl"
+)

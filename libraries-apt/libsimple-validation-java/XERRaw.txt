@@ -1,0 +1,7 @@
+(
+"target" -> "libsimple-validation-java"
+"deps" -> { "libnb-org-openide-util-java"; "libnb-org-openide-util-lookup-java" }
+"mode" -> "apt"
+"version" -> "0.9-3"
+"url" -> "http://kenai.com/projects/simplevalidation/pages/Home"
+)

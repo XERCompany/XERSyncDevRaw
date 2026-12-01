@@ -1,0 +1,7 @@
+(
+"target" -> "libeqaf-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8-2build1"
+"url" -> "https://github.com/mirage/eqaf"
+)

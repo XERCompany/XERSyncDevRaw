@@ -1,0 +1,7 @@
+(
+"target" -> "libjackson2-dataformat-smile"
+"deps" -> { "libjackson2-core-java" }
+"mode" -> "apt"
+"version" -> "2.7.8-5"
+"url" -> "http://wiki.fasterxml.com/JacksonHome"
+)

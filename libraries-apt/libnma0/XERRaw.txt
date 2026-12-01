@@ -1,0 +1,7 @@
+(
+"target" -> "libnma0"
+"deps" -> { "libc6"; "libcairo2"; "libgck-1-0"; "libgcr-base-3-1"; "libglib2.0-0"; "libgtk-3-0"; "libnm0"; "libnma-common" }
+"mode" -> "apt"
+"version" -> "1.8.34-1ubuntu1"
+"url" -> "https://www.gnome.org/projects/NetworkManager/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-xforward"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.6-1"
+"url" -> "https://github.com/openSUSE/apache2-mod_xforward"
+)

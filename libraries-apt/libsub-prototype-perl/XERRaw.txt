@@ -1,0 +1,7 @@
+(
+"target" -> "libsub-prototype-perl"
+"deps" -> { "libc6"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.03-1build2"
+"url" -> "https://metacpan.org/release/Sub-Prototype"
+)

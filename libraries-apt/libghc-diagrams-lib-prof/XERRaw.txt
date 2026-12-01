@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-diagrams-lib-prof"
+"deps" -> { "libghc-diagrams-lib-dev" }
+"mode" -> "apt"
+"version" -> "1.4.3-1build5"
+"url" -> "https://diagrams.github.io"
+)

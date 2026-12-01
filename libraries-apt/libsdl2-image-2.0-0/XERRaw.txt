@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl2-image-2.0-0"
+"deps" -> { "libc6"; "libjpeg8"; "libpng16-16"; "libsdl2-2.0-0"; "libtiff5"; "libwebp7" }
+"mode" -> "apt"
+"version" -> "2.0.5+dfsg1-3build1"
+"url" -> "https://www.libsdl.org/projects/SDL_image/"
+)

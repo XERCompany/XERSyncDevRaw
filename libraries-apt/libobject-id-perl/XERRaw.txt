@@ -1,0 +1,7 @@
+(
+"target" -> "libobject-id-perl"
+"deps" -> { "libhash-fieldhash-perl"; "libsub-name-perl" }
+"mode" -> "apt"
+"version" -> "0.1.2-2.1ubuntu1"
+"url" -> "https://metacpan.org/release/Object-ID"
+)

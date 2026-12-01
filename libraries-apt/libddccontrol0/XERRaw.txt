@@ -1,0 +1,7 @@
+(
+"target" -> "libddccontrol0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libpci3"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.6.0-8"
+"url" -> "https://github.com/ddccontrol/ddccontrol"
+)

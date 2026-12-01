@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-uriencode-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.11-2"
+"url" -> "https://metacpan.org/release/Data-URIEncode"
+)

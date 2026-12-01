@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-onnx"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-protobuf"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-ml_dtypes"; "mingw-w64-clang-x86_64-python-typing_extensions"; "mingw-w64-clang-x86_64-onnx"; "mingw-w64-clang-x86_64-protobuf" }
+"mode" -> "pacman"
+"version" -> "1.21.0-6"
+"url" -> "https://www.onnx.ai"
+)

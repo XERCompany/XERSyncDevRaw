@@ -1,0 +1,7 @@
+(
+"target" -> "libdico2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.10-1build2"
+"url" -> "https://puszcza.gnu.org.ua/software/dico/"
+)

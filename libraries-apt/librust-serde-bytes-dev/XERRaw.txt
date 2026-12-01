@@ -1,0 +1,6 @@
+(
+"target" -> "librust-serde-bytes-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.11.5-1"
+)

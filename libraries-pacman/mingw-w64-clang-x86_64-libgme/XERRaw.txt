@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libgme"
+"deps" -> { "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "0.6.6-1"
+"url" -> "https://github.com/libgme/game-music-emu"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5krossui5"
+"deps" -> { "libc6"; "libkf5completion5"; "libkf5i18n5"; "libkf5iconthemes5"; "libkf5kiowidgets5"; "libkf5krosscore5"; "libkf5parts5"; "libkf5widgetsaddons5"; "libkf5xmlgui5"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libqt5xml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kross"
+)

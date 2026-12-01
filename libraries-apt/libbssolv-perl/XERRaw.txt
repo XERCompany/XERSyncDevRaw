@@ -1,0 +1,7 @@
+(
+"target" -> "libbssolv-perl"
+"deps" -> { "libc6"; "libsolv1"; "libsolvext1" }
+"mode" -> "apt"
+"version" -> "0.17-3build1"
+"url" -> "https://github.com/openSUSE/perl-BSSolv"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtpl-dev"
+"deps" -> { "libtpl0" }
+"mode" -> "apt"
+"version" -> "1.6.1-1.1"
+"url" -> "http://troydhanson.github.io/tpl/"
+)

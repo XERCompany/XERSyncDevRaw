@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-link-parser-perl"
+"deps" -> { "libhttp-message-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.200-1.1"
+"url" -> "http://search.cpan.org/dist/HTTP-Link-Parser/"
+)

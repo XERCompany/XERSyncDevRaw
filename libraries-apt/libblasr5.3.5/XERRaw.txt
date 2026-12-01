@@ -1,0 +1,7 @@
+(
+"target" -> "libblasr5.3.5"
+"deps" -> { "libc6"; "libgcc-s1"; "libhdf5-103-1"; "libhdf5-cpp-103-1"; "libpbbam2.0.0"; "libpbcopper2.0.0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.3.5+dfsg-4build1"
+"url" -> "https://github.com/PacificBiosciences/blasr_libcpp"
+)

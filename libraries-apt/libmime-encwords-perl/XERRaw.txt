@@ -1,0 +1,7 @@
+(
+"target" -> "libmime-encwords-perl"
+"deps" -> { "libmime-charset-perl" }
+"mode" -> "apt"
+"version" -> "1.014.3-2"
+"url" -> "https://metacpan.org/release/MIME-EncWords"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librg-blast-parser-perl"
+"deps" -> { "libc6"; "libgcc-s1"; "librostlab-blast0v5" }
+"mode" -> "apt"
+"version" -> "0.03-8build1"
+"url" -> "https://rostlab.org/"
+)

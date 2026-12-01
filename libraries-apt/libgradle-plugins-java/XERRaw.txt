@@ -1,0 +1,7 @@
+(
+"target" -> "libgradle-plugins-java"
+"deps" -> { "libantlr-java"; "libatinject-jsr330-api-java"; "libbcpg-java"; "libbsh-java"; "libcommons-cli-java"; "libdd-plist-java"; "libdom4j-java"; "libfindbugs-java"; "libgoogle-gson-java"; "libgradle-core-java"; "libguice-java"; "libjatl-java"; "libjaxen-java"; "libjcifs-java"; "libjgit-java"; "libjs-jquery"; "libmaven-resolver-java"; "libmaven3-core-java"; "libobjenesis-java"; "libplexus-component-annotations-java"; "libplexus-container-default-java"; "libplexus-interpolation-java"; "libpolyglot-maven-java"; "librhino-java"; "libsimple-http-java"; "libwagon-file-java"; "libwagon-http-java"; "libxerces2-java" }
+"mode" -> "apt"
+"version" -> "4.4.1-13"
+"url" -> "https://gradle.org"
+)

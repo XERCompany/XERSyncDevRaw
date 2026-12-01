@@ -1,0 +1,7 @@
+(
+"target" -> "libglib2.0-dev-bin"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "2.72.4-0ubuntu2.11"
+"url" -> "https://wiki.gnome.org/Projects/GLib"
+)

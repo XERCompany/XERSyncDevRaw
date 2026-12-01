@@ -1,0 +1,7 @@
+(
+"target" -> "libpfqueue-dev"
+"deps" -> { "libpfqueue0"; "libncurses5-dev" }
+"mode" -> "apt"
+"version" -> "0.5.6-9.1"
+"url" -> "http://pfqueue.sourceforge.net/"
+)

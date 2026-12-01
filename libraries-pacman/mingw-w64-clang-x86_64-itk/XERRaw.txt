@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-itk"
+"deps" -> { "mingw-w64-clang-x86_64-dcmtk"; "mingw-w64-clang-x86_64-double-conversion"; "mingw-w64-clang-x86_64-expat"; "mingw-w64-clang-x86_64-fftw"; "mingw-w64-clang-x86_64-gdcm"; "mingw-w64-clang-x86_64-hdf5"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "5.4.8-1"
+"url" -> "https://www.itk.org/"
+)

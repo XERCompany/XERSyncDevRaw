@@ -1,0 +1,7 @@
+(
+"target" -> "libpreludedb7-mysql"
+"deps" -> { "libc6"; "libmysqlclient21"; "libprelude28"; "libpreludedb7" }
+"mode" -> "apt"
+"version" -> "5.2.0-2build1"
+"url" -> "https://www.prelude-siem.org/"
+)

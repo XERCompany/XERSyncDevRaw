@@ -1,0 +1,7 @@
+(
+"target" -> "libmediawiki-bot-perl"
+"deps" -> { "libconstant-generate-perl"; "libhtml-parser-perl"; "liblwp-protocol-https-perl"; "libmediawiki-api-perl"; "libmodule-pluggable-perl" }
+"mode" -> "apt"
+"version" -> "5.007000-1"
+"url" -> "https://metacpan.org/release/MediaWiki-Bot"
+)

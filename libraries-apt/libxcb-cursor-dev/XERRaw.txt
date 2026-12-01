@@ -1,0 +1,7 @@
+(
+"target" -> "libxcb-cursor-dev"
+"deps" -> { "libxcb-cursor0"; "libxcb-render-util0-dev"; "libxcb-image0-dev"; "libxcb-render0-dev"; "libxcb1-dev" }
+"mode" -> "apt"
+"version" -> "0.1.1-4ubuntu1"
+"url" -> "http://xcb.freedesktop.org/"
+)

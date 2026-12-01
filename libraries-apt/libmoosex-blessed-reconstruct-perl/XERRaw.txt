@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-blessed-reconstruct-perl"
+"deps" -> { "libdata-visitor-perl"; "libmodule-runtime-perl"; "libmoose-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "1.01-1"
+"url" -> "https://metacpan.org/release/MooseX-Blessed-Reconstruct"
+)

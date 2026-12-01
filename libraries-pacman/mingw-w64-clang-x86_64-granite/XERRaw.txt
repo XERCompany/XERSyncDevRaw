@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-granite"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-libgee"; "mingw-w64-clang-x86_64-pango" }
+"mode" -> "pacman"
+"version" -> "6.2.0-4"
+"url" -> "https://github.com/elementary/granite"
+)

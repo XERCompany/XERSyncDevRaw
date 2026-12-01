@@ -1,0 +1,7 @@
+(
+"target" -> "libguichan-0.8.1-1v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.8.2-20"
+"url" -> "http://guichan.sourceforge.net/"
+)

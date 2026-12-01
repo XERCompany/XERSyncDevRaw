@@ -1,0 +1,7 @@
+(
+"target" -> "libcpl-dev"
+"deps" -> { "libcext-dev"; "libcfitsio-dev"; "libcplcore26"; "libcpldfs26"; "libcpldrs26"; "libcplui26" }
+"mode" -> "apt"
+"version" -> "7.1.4+ds-1"
+"url" -> "https://www.eso.org/sci/software/cpl/"
+)

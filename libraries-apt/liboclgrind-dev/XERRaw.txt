@@ -1,0 +1,7 @@
+(
+"target" -> "liboclgrind-dev"
+"deps" -> { "liboclgrind-21.10" }
+"mode" -> "apt"
+"version" -> "21.10-1"
+"url" -> "https://github.com/jrprice/Oclgrind"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gst-plugins-ugly"
+"deps" -> { "mingw-w64-clang-x86_64-a52dec"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gst-plugins-base"; "mingw-w64-clang-x86_64-gstreamer"; "mingw-w64-clang-x86_64-libcdio"; "mingw-w64-clang-x86_64-libdvdread"; "mingw-w64-clang-x86_64-libmpeg2"; "mingw-w64-clang-x86_64-libx264" }
+"mode" -> "pacman"
+"version" -> "1.28.9-1"
+"url" -> "https://gstreamer.freedesktop.org/"
+)

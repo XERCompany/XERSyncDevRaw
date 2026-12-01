@@ -1,0 +1,7 @@
+(
+"target" -> "libcoin-runtime"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.0.0+ds-2"
+"url" -> "https://github.com/coin3d"
+)

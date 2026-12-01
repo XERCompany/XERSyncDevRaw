@@ -1,0 +1,7 @@
+(
+"target" -> "libsombok-dev"
+"deps" -> { "libc6-dev"; "libsombok3"; "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "2.4.0-2"
+"url" -> "https://github.com/hatukanezumi/sombok"
+)

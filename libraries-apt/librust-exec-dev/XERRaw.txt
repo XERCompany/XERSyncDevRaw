@@ -1,0 +1,6 @@
+(
+"target" -> "librust-exec-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.1-2"
+)

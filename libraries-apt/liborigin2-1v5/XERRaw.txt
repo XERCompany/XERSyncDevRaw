@@ -1,0 +1,7 @@
+(
+"target" -> "liborigin2-1v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2:20110117-6"
+"url" -> "https://web.archive.org/web/20120522220251/http://soft.proindependent.com/liborigin2/"
+)

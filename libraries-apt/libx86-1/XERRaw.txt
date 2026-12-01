@@ -1,0 +1,7 @@
+(
+"target" -> "libx86-1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.1+ds1-12"
+"url" -> "https://www.codon.org.uk/~mjg59/libx86/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsixel-dev"
+"deps" -> { "libsixel1" }
+"mode" -> "apt"
+"version" -> "1.10.3-3"
+"url" -> "https://github.com/libsixel/libsixel"
+)

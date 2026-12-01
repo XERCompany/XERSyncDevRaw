@@ -1,0 +1,7 @@
+(
+"target" -> "libgit2-1.1"
+"deps" -> { "libc6"; "libgssapi-krb5-2"; "libhttp-parser2.9"; "libmbedcrypto7"; "libmbedtls14"; "libmbedx509-1"; "libpcre3"; "libssh2-1" }
+"mode" -> "apt"
+"version" -> "1.1.0+dfsg.1-4.1build1"
+"url" -> "https://libgit2.github.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-tools-run-alignment-clustalw-perl"
+"deps" -> { "libbio-perl-perl"; "libbio-perl-run-perl" }
+"mode" -> "apt"
+"version" -> "1.7.4-2"
+"url" -> "https://metacpan.org/release/Bio-Tools-Run-Alignment-Clustalw"
+)

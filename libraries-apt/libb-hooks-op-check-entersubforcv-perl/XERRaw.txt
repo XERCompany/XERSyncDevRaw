@@ -1,0 +1,7 @@
+(
+"target" -> "libb-hooks-op-check-entersubforcv-perl"
+"deps" -> { "libc6"; "libb-hooks-op-check-perl"; "libb-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.10-1build5"
+"url" -> "https://metacpan.org/release/B-Hooks-OP-Check-EntersubForCV"
+)

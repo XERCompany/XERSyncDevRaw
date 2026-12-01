@@ -1,0 +1,7 @@
+(
+"target" -> "libeolian-bin"
+"deps" -> { "libc6"; "libeina1a"; "libeolian1" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "https://www.enlightenment.org"
+)

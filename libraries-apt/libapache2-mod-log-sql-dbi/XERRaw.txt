@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-log-sql-dbi"
+"deps" -> { "libapache2-mod-log-sql"; "libc6"; "libdbi1" }
+"mode" -> "apt"
+"version" -> "1.100-16.3build2"
+"url" -> "http://www.outoforder.cc/projects/apache/mod_log_sql/"
+)

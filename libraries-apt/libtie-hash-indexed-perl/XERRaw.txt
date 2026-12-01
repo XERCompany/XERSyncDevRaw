@@ -1,0 +1,7 @@
+(
+"target" -> "libtie-hash-indexed-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.08+ds1-1build1"
+"url" -> "https://metacpan.org/release/Tie-Hash-Indexed"
+)

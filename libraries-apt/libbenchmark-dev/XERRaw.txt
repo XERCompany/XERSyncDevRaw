@@ -1,0 +1,7 @@
+(
+"target" -> "libbenchmark-dev"
+"deps" -> { "libbenchmark1" }
+"mode" -> "apt"
+"version" -> "1.6.1-1"
+"url" -> "https://github.com/google/benchmark"
+)

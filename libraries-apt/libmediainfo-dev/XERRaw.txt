@@ -1,0 +1,7 @@
+(
+"target" -> "libmediainfo-dev"
+"deps" -> { "libzen-dev"; "libcurl4-gnutls-dev"; "libmediainfo0v5" }
+"mode" -> "apt"
+"version" -> "21.09+dfsg-4"
+"url" -> "http://MediaArea.net/MediaInfo"
+)

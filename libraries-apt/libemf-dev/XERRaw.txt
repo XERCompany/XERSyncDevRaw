@@ -1,0 +1,7 @@
+(
+"target" -> "libemf-dev"
+"deps" -> { "libemf1" }
+"mode" -> "apt"
+"version" -> "1.0.13-3"
+"url" -> "http://libemf.sourceforge.net/"
+)

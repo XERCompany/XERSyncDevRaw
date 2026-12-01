@@ -1,0 +1,7 @@
+(
+"target" -> "libchi-perl"
+"deps" -> { "libcache-cache-perl"; "libcache-fastmmap-perl"; "libcarp-assert-perl"; "libclass-load-perl"; "libdata-serializer-perl"; "libdigest-jhash-perl"; "libhash-moreutils-perl"; "libjson-maybexs-perl"; "liblist-moreutils-perl"; "liblog-any-perl"; "libmoo-perl"; "libmoox-types-mooselike-numeric-perl"; "libmoox-types-mooselike-perl"; "libossp-uuid-perl"; "libstring-rewriteprefix-perl"; "libtask-weaken-perl"; "libtime-duration-parse-perl"; "libtime-duration-perl"; "libtimedate-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.61-1"
+"url" -> "https://metacpan.org/release/CHI"
+)

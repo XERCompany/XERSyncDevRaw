@@ -1,0 +1,7 @@
+(
+"target" -> "libjava-xmlbuilder-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4-2.1"
+"url" -> "http://code.google.com/p/java-xmlbuilder/"
+)

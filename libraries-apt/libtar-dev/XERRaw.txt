@@ -1,0 +1,7 @@
+(
+"target" -> "libtar-dev"
+"deps" -> { "libtar0" }
+"mode" -> "apt"
+"version" -> "1.2.20-8"
+"url" -> "http://repo.or.cz/w/libtar.git"
+)

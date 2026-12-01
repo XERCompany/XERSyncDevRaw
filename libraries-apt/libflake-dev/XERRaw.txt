@@ -1,0 +1,7 @@
+(
+"target" -> "libflake-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.11-4"
+"url" -> "http://flake-enc.sourceforge.net/"
+)

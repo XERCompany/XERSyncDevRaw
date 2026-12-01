@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-perl-win32-console"
+"deps" -> { "mingw-w64-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "0.10-11"
+"url" -> "https://metacpan.org/release/Win32-Console"
+)

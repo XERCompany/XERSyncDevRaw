@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-validate-struct-perl"
+"deps" -> { "libdata-validate-ip-perl"; "libdata-validate-perl"; "libregexp-common-perl" }
+"mode" -> "apt"
+"version" -> "0.1-1.1"
+"url" -> "https://metacpan.org/release/Data-Validate-Struct"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwhoopsie-dev"
+"deps" -> { "libwhoopsie0"; "libgcrypt20-dev" }
+"mode" -> "apt"
+"version" -> "0.2.77"
+"url" -> "http://wiki.ubuntu.com/ErrorTracker"
+)

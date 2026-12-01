@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-reflection-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.1.6-1build1"
+"url" -> "http://github.com/ekmett/reflection"
+)

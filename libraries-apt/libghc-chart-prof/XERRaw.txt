@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-chart-prof"
+"deps" -> { "libghc-chart-dev" }
+"mode" -> "apt"
+"version" -> "1.9.3-1build3"
+"url" -> "https://github.com/timbod7/haskell-chart/wiki"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-dns-prof"
+"deps" -> { "libghc-dns-dev" }
+"mode" -> "apt"
+"version" -> "4.0.1-1build3"
+"url" -> "https://hackage.haskell.org/package/dns"
+)

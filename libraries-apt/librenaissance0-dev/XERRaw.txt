@@ -1,0 +1,7 @@
+(
+"target" -> "librenaissance0-dev"
+"deps" -> { "librenaissance0"; "libgnustep-gui-dev"; "libc6"; "libgnustep-base1.28"; "libgnustep-gui0.29"; "libobjc4" }
+"mode" -> "apt"
+"version" -> "0.9.0-4.1build1"
+"url" -> "http://gnustep.it/Renaissance"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsaml-dev"
+"deps" -> { "libsaml12"; "libxmltooling-dev" }
+"mode" -> "apt"
+"version" -> "3.2.1-1"
+"url" -> "https://wiki.shibboleth.net/confluence/display/OpenSAML/Home"
+)

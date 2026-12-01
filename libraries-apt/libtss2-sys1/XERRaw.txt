@@ -1,0 +1,7 @@
+(
+"target" -> "libtss2-sys1"
+"deps" -> { "libc6"; "libtss2-mu0" }
+"mode" -> "apt"
+"version" -> "3.2.0-1ubuntu1.1"
+"url" -> "https://github.com/tpm2-software/tpm2-tss"
+)

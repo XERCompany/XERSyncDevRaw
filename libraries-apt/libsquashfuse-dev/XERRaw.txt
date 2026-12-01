@@ -1,0 +1,7 @@
+(
+"target" -> "libsquashfuse-dev"
+"deps" -> { "libsquashfuse0" }
+"mode" -> "apt"
+"version" -> "0.1.103-3"
+"url" -> "https://github.com/vasi/squashfuse"
+)

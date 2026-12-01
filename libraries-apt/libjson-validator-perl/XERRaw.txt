@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-validator-perl"
+"deps" -> { "libmojolicious-perl"; "libyaml-libyaml-perl" }
+"mode" -> "apt"
+"version" -> "5.05+dfsg-1"
+"url" -> "https://metacpan.org/release/JSON-Validator"
+)

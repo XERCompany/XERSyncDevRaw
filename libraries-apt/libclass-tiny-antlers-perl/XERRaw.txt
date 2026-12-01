@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-tiny-antlers-perl"
+"deps" -> { "libclass-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.024-2"
+"url" -> "https://metacpan.org/release/Class-Tiny-Antlers"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-readargs-prof"
+"deps" -> { "libghc-readargs-dev" }
+"mode" -> "apt"
+"version" -> "1.2.3-5build2"
+"url" -> "http://github.com/rampion/ReadArgs"
+)

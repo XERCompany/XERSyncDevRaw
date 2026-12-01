@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-stateref-prof"
+"deps" -> { "libghc-stateref-dev" }
+"mode" -> "apt"
+"version" -> "0.3-9build2"
+"url" -> "https://hackage.haskell.org/package/stateref"
+)

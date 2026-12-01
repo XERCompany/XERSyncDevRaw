@@ -1,0 +1,7 @@
+(
+"target" -> "libtecla1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.6.3-3"
+"url" -> "https://www.astro.caltech.edu/~mcs/tecla/"
+)

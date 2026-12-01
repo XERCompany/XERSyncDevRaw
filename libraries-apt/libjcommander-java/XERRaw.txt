@@ -1,0 +1,7 @@
+(
+"target" -> "libjcommander-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.71-3"
+"url" -> "http://jcommander.org"
+)

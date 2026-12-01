@@ -1,0 +1,7 @@
+(
+"target" -> "libosinfo-1.0-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libsoup2.4-1"; "libxml2"; "libxslt1.1" }
+"mode" -> "apt"
+"version" -> "1.8.0-1"
+"url" -> "https://libosinfo.org/"
+)

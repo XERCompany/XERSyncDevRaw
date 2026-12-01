@@ -1,0 +1,7 @@
+(
+"target" -> "libilmbase-dev"
+"deps" -> { "libilmbase25" }
+"mode" -> "apt"
+"version" -> "2.5.7-2"
+"url" -> "http://www.openexr.com"
+)

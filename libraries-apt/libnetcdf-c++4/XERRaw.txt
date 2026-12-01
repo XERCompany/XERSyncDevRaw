@@ -1,0 +1,7 @@
+(
+"target" -> "libnetcdf-c++4"
+"deps" -> { "libc6"; "libgcc-s1"; "libnetcdf19"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.2-12build1"
+"url" -> "http://www.unidata.ucar.edu/software/netcdf/"
+)

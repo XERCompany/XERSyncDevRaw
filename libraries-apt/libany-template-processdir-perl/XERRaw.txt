@@ -1,0 +1,7 @@
+(
+"target" -> "libany-template-processdir-perl"
+"deps" -> { "libfile-find-wanted-perl"; "libfile-slurp-perl"; "libmoose-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.08-3"
+"url" -> "https://metacpan.org/release/Any-Template-ProcessDir"
+)

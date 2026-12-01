@@ -1,0 +1,7 @@
+(
+"target" -> "libbg-dev"
+"deps" -> { "libbg2"; "libc6" }
+"mode" -> "apt"
+"version" -> "2.04+dfsg-2.1"
+"url" -> "http://untroubled.org/bglibs/"
+)

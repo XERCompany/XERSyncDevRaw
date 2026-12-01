@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-sendmail-perl"
+"deps" -> { "libsys-hostname-long-perl" }
+"mode" -> "apt"
+"version" -> "0.80-1.1"
+"url" -> "https://metacpan.org/release/Mail-Sendmail"
+)

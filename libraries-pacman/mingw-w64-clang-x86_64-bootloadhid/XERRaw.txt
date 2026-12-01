@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-bootloadhid"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "20121208-2"
+"url" -> "https://www.obdev.at/products/vusb/bootloadhid.html"
+)

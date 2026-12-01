@@ -1,0 +1,7 @@
+(
+"target" -> "libgcab-tests"
+"deps" -> { "libc6"; "libgcab-1.0-0"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "1.4-3build2"
+"url" -> "https://wiki.gnome.org/msitools"
+)

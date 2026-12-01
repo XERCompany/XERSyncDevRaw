@@ -1,0 +1,7 @@
+(
+"target" -> "libopencv-video4.5d"
+"deps" -> { "libc6"; "libgcc-s1"; "libopencv-calib3d4.5d"; "libopencv-core4.5d"; "libopencv-dnn4.5d"; "libopencv-imgproc4.5d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.5.4+dfsg-9ubuntu4"
+"url" -> "https://opencv.org"
+)

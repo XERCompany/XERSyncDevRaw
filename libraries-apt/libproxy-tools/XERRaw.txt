@@ -1,0 +1,7 @@
+(
+"target" -> "libproxy-tools"
+"deps" -> { "libc6"; "libproxy1v5" }
+"mode" -> "apt"
+"version" -> "0.4.17-2"
+"url" -> "https://libproxy.github.io/libproxy/"
+)

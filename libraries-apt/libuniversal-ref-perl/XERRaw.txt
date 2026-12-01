@@ -1,0 +1,7 @@
+(
+"target" -> "libuniversal-ref-perl"
+"deps" -> { "libb-utils-perl"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.14-4build5"
+"url" -> "https://metacpan.org/release/UNIVERSAL-ref"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-xpath-perl"
+"deps" -> { "libxml-parser-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "1.44-1"
+"url" -> "https://metacpan.org/release/XML-XPath"
+)

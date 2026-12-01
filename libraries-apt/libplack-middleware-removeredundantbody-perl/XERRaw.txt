@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-middleware-removeredundantbody-perl"
+"deps" -> { "libplack-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1"
+"url" -> "https://metacpan.org/release/Plack-Middleware-RemoveRedundantBody"
+)

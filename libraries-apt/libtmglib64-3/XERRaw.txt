@@ -1,0 +1,7 @@
+(
+"target" -> "libtmglib64-3"
+"deps" -> { "libblas64-3"; "libc6"; "libgcc-s1"; "libgfortran5"; "liblapack64-3" }
+"mode" -> "apt"
+"version" -> "3.10.0-2ubuntu1"
+"url" -> "https://www.netlib.org/lapack/"
+)

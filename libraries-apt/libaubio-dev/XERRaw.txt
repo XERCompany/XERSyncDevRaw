@@ -1,0 +1,7 @@
+(
+"target" -> "libaubio-dev"
+"deps" -> { "libaubio5" }
+"mode" -> "apt"
+"version" -> "0.4.9-4.1build2"
+"url" -> "https://aubio.org"
+)

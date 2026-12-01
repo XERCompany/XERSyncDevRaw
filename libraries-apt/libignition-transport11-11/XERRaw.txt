@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-transport11-11"
+"deps" -> { "libc6"; "libgcc-s1"; "libprotobuf23"; "libsqlite3-0"; "libstdc++6"; "libuuid1"; "libzmq5" }
+"mode" -> "apt"
+"version" -> "11.0.0+ds-3"
+"url" -> "https://ignitionrobotics.org/libs/transport"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-librest"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gi-docgen"; "mingw-w64-clang-x86_64-json-glib"; "mingw-w64-clang-x86_64-libsoup3"; "mingw-w64-clang-x86_64-libxml2" }
+"mode" -> "pacman"
+"version" -> "0.9.1-4"
+"url" -> "https://gitlab.gnome.org/GNOME/librest"
+)

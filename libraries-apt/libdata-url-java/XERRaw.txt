@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-url-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.1-2"
+"url" -> "https://robtimus.github.io/data-url/"
+)

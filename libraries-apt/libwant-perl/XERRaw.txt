@@ -1,0 +1,7 @@
+(
+"target" -> "libwant-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.29-1build7"
+"url" -> "https://metacpan.org/release/Want"
+)

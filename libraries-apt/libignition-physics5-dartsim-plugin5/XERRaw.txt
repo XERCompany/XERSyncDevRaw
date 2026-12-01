@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-physics5-dartsim-plugin5"
+"deps" -> { "libassimp5"; "libbullet3.06"; "libc6"; "libdart-collision-bullet6.12"; "libdart-collision-ode6.12"; "libdart6.12"; "libgcc-s1"; "libignition-common4-4"; "libignition-common4-graphics4"; "libignition-common4-profiler4"; "libignition-math6-6"; "libignition-physics5-5"; "libsdformat12-12"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.1.0+ds1-4ubuntu1"
+"url" -> "http://ignitionrobotics.org/libs/physics"
+)

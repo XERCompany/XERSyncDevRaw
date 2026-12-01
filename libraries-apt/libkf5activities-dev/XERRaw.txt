@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5activities-dev"
+"deps" -> { "libkf5activities5" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kactivities"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgmap-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.0-1build1"
+"url" -> "https://github.com/hannesm/gmap"
+)

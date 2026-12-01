@@ -1,0 +1,7 @@
+(
+"target" -> "libhidapi-dev"
+"deps" -> { "libhidapi-libusb0"; "libhidapi-hidraw0" }
+"mode" -> "apt"
+"version" -> "0.11.2-1"
+"url" -> "https://github.com/libusb/hidapi"
+)

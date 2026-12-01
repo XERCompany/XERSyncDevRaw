@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gegl"
+"deps" -> { "mingw-w64-clang-x86_64-babl"; "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-ffmpeg"; "mingw-w64-clang-x86_64-gexiv2"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-jasper"; "mingw-w64-clang-x86_64-json-glib"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libraw"; "mingw-w64-clang-x86_64-librsvg"; "mingw-w64-clang-x86_64-libspiro"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-libwebp"; "mingw-w64-clang-x86_64-lcms2"; "mingw-w64-clang-x86_64-lensfun"; "mingw-w64-clang-x86_64-maxflow"; "mingw-w64-clang-x86_64-openexr"; "mingw-w64-clang-x86_64-pango"; "mingw-w64-clang-x86_64-poppler"; "mingw-w64-clang-x86_64-sdl3"; "mingw-w64-clang-x86_64-suitesparse" }
+"mode" -> "pacman"
+"version" -> "0.4.72-3"
+"url" -> "https://gegl.org/"
+)

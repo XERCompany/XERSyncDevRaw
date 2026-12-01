@@ -1,0 +1,7 @@
+(
+"target" -> "liblttng-ust-common1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.13.1-1ubuntu1"
+"url" -> "https://lttng.org/"
+)

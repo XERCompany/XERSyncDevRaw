@@ -1,0 +1,7 @@
+(
+"target" -> "libunicode-utf8-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.62-1build4"
+"url" -> "https://metacpan.org/release/Unicode-UTF8"
+)

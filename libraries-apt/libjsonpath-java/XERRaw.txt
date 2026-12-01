@@ -1,0 +1,7 @@
+(
+"target" -> "libjsonpath-java"
+"deps" -> { "libhamcrest-java"; "libjson-smart-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.0.0-5"
+"url" -> "https://github.com/jayway/JsonPath"
+)

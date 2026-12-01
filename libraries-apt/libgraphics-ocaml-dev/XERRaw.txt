@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphics-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.1.2-1build1"
+"url" -> "https://github.com/ocaml/graphics"
+)

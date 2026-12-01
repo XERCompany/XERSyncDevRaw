@@ -1,0 +1,6 @@
+(
+"target" -> "librust-getrandom+core-dev"
+"deps" -> { "librust-getrandom-dev" }
+"mode" -> "apt"
+"version" -> "0.2.4-2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnice10"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgnutls30"; "libgupnp-igd-1.0-4" }
+"mode" -> "apt"
+"version" -> "0.1.18-2"
+"url" -> "https://nice.freedesktop.org/"
+)

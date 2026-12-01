@@ -1,0 +1,7 @@
+(
+"target" -> "libjaxb-java"
+"deps" -> { "libcodemodel-java"; "librngom-java"; "libtxw2-java"; "libxml-commons-resolver1.1-java"; "libargs4j-java"; "libdtd-parser-java"; "libfastinfoset-java"; "libistack-commons-java"; "libjaxb-api-java"; "librelaxng-datatype-java"; "libstax-ex-java" }
+"mode" -> "apt"
+"version" -> "2.3.0.1-10"
+"url" -> "https://javaee.github.io/jaxb-v2/"
+)

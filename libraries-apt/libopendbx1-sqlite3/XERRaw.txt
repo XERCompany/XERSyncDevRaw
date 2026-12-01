@@ -1,0 +1,7 @@
+(
+"target" -> "libopendbx1-sqlite3"
+"deps" -> { "libopendbx1"; "libc6"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "1.4.6-16"
+"url" -> "http://www.linuxnetworks.de/doc/index.php/OpenDBX"
+)

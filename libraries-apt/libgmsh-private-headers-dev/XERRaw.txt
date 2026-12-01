@@ -1,0 +1,7 @@
+(
+"target" -> "libgmsh-private-headers-dev"
+"deps" -> { "libgmsh4.8"; "libgmsh-dev" }
+"mode" -> "apt"
+"version" -> "4.8.4+ds2-2build1"
+"url" -> "https://gmsh.info"
+)

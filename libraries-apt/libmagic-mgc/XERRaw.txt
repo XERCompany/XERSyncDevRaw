@@ -1,0 +1,7 @@
+(
+"target" -> "libmagic-mgc"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:5.41-3ubuntu0.1"
+"url" -> "https://www.darwinsys.com/file/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libatrilview3"
+"deps" -> { "libatrildocument3"; "libatk1.0-0"; "libc6"; "libcairo2"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0"; "libwebkit2gtk-4.0-37" }
+"mode" -> "apt"
+"version" -> "1.26.0-1ubuntu1"
+"url" -> "https://mate-desktop.org/"
+)

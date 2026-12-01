@@ -1,0 +1,7 @@
+(
+"target" -> "libsparskit-dev"
+"deps" -> { "libsparskit2.0" }
+"mode" -> "apt"
+"version" -> "2.0.0-4"
+"url" -> "https://www-users.cs.umn.edu/~saad/software/SPARSKIT/"
+)

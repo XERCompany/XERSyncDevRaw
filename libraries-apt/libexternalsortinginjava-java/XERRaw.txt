@@ -1,0 +1,6 @@
+(
+"target" -> "libexternalsortinginjava-java"
+"deps" -> { "libcommons-csv-java" }
+"mode" -> "apt"
+"version" -> "0.6.1-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcollada-dom2.5-dp0"
+"deps" -> { "libboost-filesystem1.74.0"; "libc6"; "libgcc-s1"; "libminizip1"; "libstdc++6"; "liburiparser1"; "libxml2" }
+"mode" -> "apt"
+"version" -> "2.5.0+ds1-3"
+"url" -> "https://github.com/rdiankov/collada-dom"
+)

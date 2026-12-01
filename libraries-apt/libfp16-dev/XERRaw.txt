@@ -1,0 +1,7 @@
+(
+"target" -> "libfp16-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0~git20200514.4dfe081-3"
+"url" -> "https://github.com/Maratyszcza/FP16"
+)

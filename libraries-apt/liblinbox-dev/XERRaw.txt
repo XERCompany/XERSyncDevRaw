@@ -1,0 +1,7 @@
+(
+"target" -> "liblinbox-dev"
+"deps" -> { "libfplll-dev"; "libgivaro-dev"; "liblapack-dev"; "liblinbox-1.7.0-0" }
+"mode" -> "apt"
+"version" -> "1.7.0-2"
+"url" -> "http://www.linalg.org/"
+)

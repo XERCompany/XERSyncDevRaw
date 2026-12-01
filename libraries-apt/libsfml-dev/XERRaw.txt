@@ -1,0 +1,7 @@
+(
+"target" -> "libsfml-dev"
+"deps" -> { "libgl1-mesa-dev"; "libsfml-audio2.5"; "libsfml-graphics2.5"; "libsfml-network2.5"; "libsfml-system2.5"; "libsfml-window2.5" }
+"mode" -> "apt"
+"version" -> "2.5.1+dfsg-2"
+"url" -> "https://www.sfml-dev.org/"
+)

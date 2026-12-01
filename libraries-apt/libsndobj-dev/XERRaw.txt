@@ -1,0 +1,7 @@
+(
+"target" -> "libsndobj-dev"
+"deps" -> { "libsndobj2v5" }
+"mode" -> "apt"
+"version" -> "2.6.7+ds1-3"
+"url" -> "http://sndobj.sourceforge.net/"
+)

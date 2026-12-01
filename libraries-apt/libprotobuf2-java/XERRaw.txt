@@ -1,0 +1,7 @@
+(
+"target" -> "libprotobuf2-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.6.1-4"
+"url" -> "https://github.com/google/protobuf/"
+)

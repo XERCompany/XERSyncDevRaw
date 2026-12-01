@@ -1,0 +1,7 @@
+(
+"target" -> "libgmenuharness-dev"
+"deps" -> { "libgmenuharness0.1" }
+"mode" -> "apt"
+"version" -> "0.1.4-2"
+"url" -> "https://gitlab.com/ubports/core/gmenuharness"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-scrcpy"
+"deps" -> { "mingw-w64-clang-x86_64-android-tools"; "mingw-w64-clang-x86_64-ffmpeg"; "mingw-w64-clang-x86_64-sdl3"; "mingw-w64-clang-x86_64-libusb" }
+"mode" -> "pacman"
+"version" -> "5.0.1-1"
+"url" -> "https://github.com/Genymobile/scrcpy"
+)

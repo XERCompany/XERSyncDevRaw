@@ -1,0 +1,7 @@
+(
+"target" -> "libgpaste13"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libx11-6"; "libxi6" }
+"mode" -> "apt"
+"version" -> "3.42.6-1"
+"url" -> "https://github.com/Keruspe/GPaste"
+)

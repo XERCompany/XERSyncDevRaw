@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-binary-parsers-prof"
+"deps" -> { "libghc-binary-parsers-dev" }
+"mode" -> "apt"
+"version" -> "0.2.4.0-3build2"
+"url" -> "https://github.com/winterland1989/binary-parsers"
+)

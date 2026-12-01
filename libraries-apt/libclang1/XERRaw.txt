@@ -1,0 +1,6 @@
+(
+"target" -> "libclang1"
+"deps" -> { "libclang1-14" }
+"mode" -> "apt"
+"version" -> "1:14.0-55~exp2"
+)

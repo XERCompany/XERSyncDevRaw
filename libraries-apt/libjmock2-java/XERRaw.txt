@@ -1,0 +1,7 @@
+(
+"target" -> "libjmock2-java"
+"deps" -> { "libasm-java"; "libbsh-java"; "libbyte-buddy-java"; "libcglib-java"; "libfindbugs-annotations-java"; "libhamcrest-java"; "libobjenesis-java" }
+"mode" -> "apt"
+"version" -> "2.12.0-1"
+"url" -> "http://www.jmock.org/"
+)

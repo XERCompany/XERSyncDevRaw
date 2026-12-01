@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-mbt-dev"
+"deps" -> { "libvisp-vision-dev"; "libvisp-me-dev"; "libvisp-klt-dev"; "libvisp-ar-dev"; "libvisp-gui-dev"; "libvisp-mbt3.5"; "libcoin-dev"; "libopencv-dev" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

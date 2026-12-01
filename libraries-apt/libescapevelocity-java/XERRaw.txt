@@ -1,0 +1,7 @@
+(
+"target" -> "libescapevelocity-java"
+"deps" -> { "libguava-java" }
+"mode" -> "apt"
+"version" -> "0.9.1-2"
+"url" -> "https://github.com/google/escapevelocity"
+)

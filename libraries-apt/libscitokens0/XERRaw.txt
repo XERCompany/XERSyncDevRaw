@@ -1,0 +1,7 @@
+(
+"target" -> "libscitokens0"
+"deps" -> { "libc6"; "libcurl4"; "libgcc-s1"; "libsqlite3-0"; "libssl3"; "libstdc++6"; "libuuid1" }
+"mode" -> "apt"
+"version" -> "0.7.0-2"
+"url" -> "https://github.com/scitokens/scitokens-cpp"
+)

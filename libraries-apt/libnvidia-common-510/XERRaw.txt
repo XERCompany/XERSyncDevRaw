@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-common-510"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "510.60.02-0ubuntu1"
+"url" -> "http://www.nvidia.com"
+)

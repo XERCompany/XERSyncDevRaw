@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-dftbplus"
+"deps" -> { "mingw-w64-clang-x86_64-fc-libs"; "mingw-w64-clang-x86_64-arpack"; "mingw-w64-clang-x86_64-dftd4"; "mingw-w64-clang-x86_64-libmbd"; "mingw-w64-clang-x86_64-libnegf"; "mingw-w64-clang-x86_64-mctc-lib"; "mingw-w64-clang-x86_64-openblas"; "mingw-w64-clang-x86_64-s-dftd3" }
+"mode" -> "pacman"
+"version" -> "26.1-1"
+"url" -> "https://www.dftbplus.org"
+)

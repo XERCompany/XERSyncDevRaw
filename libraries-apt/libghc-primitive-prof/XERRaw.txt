@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-primitive-prof"
+"deps" -> { "libghc-primitive-dev" }
+"mode" -> "apt"
+"version" -> "0.7.0.1-1build2"
+"url" -> "https://github.com/haskell/primitive"
+)

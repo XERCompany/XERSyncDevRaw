@@ -1,0 +1,6 @@
+(
+"target" -> "librust-addr2line+cpp-demangle-dev"
+"deps" -> { "librust-addr2line-dev" }
+"mode" -> "apt"
+"version" -> "0.10.0-3"
+)

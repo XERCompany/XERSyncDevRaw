@@ -1,0 +1,7 @@
+(
+"target" -> "libopenvr-dev"
+"deps" -> { "libopenvr-api1" }
+"mode" -> "apt"
+"version" -> "1.12.5~ds1-1build2"
+"url" -> "https://github.com/ValveSoftware/openvr"
+)

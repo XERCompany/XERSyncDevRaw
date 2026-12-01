@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-prelude-extras-prof"
+"deps" -> { "libghc-prelude-extras-dev" }
+"mode" -> "apt"
+"version" -> "0.4.0.3-6build2"
+"url" -> "https://github.com/ekmett/prelude-extras"
+)

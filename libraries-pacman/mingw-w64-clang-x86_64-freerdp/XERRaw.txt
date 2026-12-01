@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-freerdp"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-cjson"; "mingw-w64-clang-x86_64-ffmpeg"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libusb"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-sdl3-ttf"; "mingw-w64-clang-x86_64-uriparser" }
+"mode" -> "pacman"
+"version" -> "3.33.1-2"
+"url" -> "https://www.freerdp.com/"
+)

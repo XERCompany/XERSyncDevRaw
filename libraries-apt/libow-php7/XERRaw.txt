@@ -1,0 +1,7 @@
+(
+"target" -> "libow-php7"
+"deps" -> { "libc6"; "libow-3.2-4" }
+"mode" -> "apt"
+"version" -> "3.2p4+dfsg1-4build5"
+"url" -> "http://owfs.org/"
+)

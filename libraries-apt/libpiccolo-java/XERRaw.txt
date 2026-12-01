@@ -1,0 +1,7 @@
+(
+"target" -> "libpiccolo-java"
+"deps" -> { "libswt-gtk-4-java" }
+"mode" -> "apt"
+"version" -> "1.2-1.1"
+"url" -> "http://www.cs.umd.edu/hcil/jazz/index.shtml"
+)

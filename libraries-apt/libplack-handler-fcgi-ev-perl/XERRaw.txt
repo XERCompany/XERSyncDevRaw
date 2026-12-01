@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-handler-fcgi-ev-perl"
+"deps" -> { "libanyevent-perl"; "libev-perl"; "libfcgi-ev-perl"; "libplack-perl" }
+"mode" -> "apt"
+"version" -> "0.01-1.1"
+"url" -> "https://metacpan.org/release/Plack-Handler-FCGI-EV"
+)

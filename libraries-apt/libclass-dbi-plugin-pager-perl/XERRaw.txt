@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-dbi-plugin-pager-perl"
+"deps" -> { "libclass-data-inheritable-perl"; "libclass-dbi-perl"; "libclass-dbi-plugin-abstractcount-perl"; "libdata-page-perl"; "libsql-abstract-perl"; "libuniversal-exports-perl"; "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "0.566-2.1"
+"url" -> "https://metacpan.org/release/Class-DBI-Plugin-Pager"
+)

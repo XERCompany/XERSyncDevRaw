@@ -1,0 +1,7 @@
+(
+"target" -> "libbrahe-dev"
+"deps" -> { "libbrahe-1.3-3"; "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.3.2-9"
+"url" -> "http://coyotegulch.scottrobertladd.net/products/brahe/index.html"
+)

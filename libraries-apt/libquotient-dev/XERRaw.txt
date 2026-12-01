@@ -1,0 +1,7 @@
+(
+"target" -> "libquotient-dev"
+"deps" -> { "libquotient0.6" }
+"mode" -> "apt"
+"version" -> "0.6.11-1"
+"url" -> "https://github.com/quotient-im/libQuotient"
+)

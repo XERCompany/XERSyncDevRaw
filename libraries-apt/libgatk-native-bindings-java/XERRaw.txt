@@ -1,0 +1,7 @@
+(
+"target" -> "libgatk-native-bindings-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-2.1"
+"url" -> "http://broadinstitute.github.io/broadinstitute/gatk-native-bindings"
+)

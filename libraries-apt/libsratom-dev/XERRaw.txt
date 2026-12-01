@@ -1,0 +1,7 @@
+(
+"target" -> "libsratom-dev"
+"deps" -> { "libserd-dev"; "libsord-dev"; "libsratom-0-0" }
+"mode" -> "apt"
+"version" -> "0.6.8-1"
+"url" -> "https://drobilla.net/software/sratom/"
+)

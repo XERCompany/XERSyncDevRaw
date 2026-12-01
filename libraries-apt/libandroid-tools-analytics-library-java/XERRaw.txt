@@ -1,0 +1,7 @@
+(
+"target" -> "libandroid-tools-analytics-library-java"
+"deps" -> { "libandroid-tools-annotations-java"; "libandroid-tools-common-java"; "libguava-java"; "libprotobuf-java" }
+"mode" -> "apt"
+"version" -> "2.2.2-3"
+"url" -> "https://android.googlesource.com/platform/tools/analytics-library"
+)

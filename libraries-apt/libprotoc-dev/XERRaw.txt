@@ -1,0 +1,7 @@
+(
+"target" -> "libprotoc-dev"
+"deps" -> { "libprotoc23"; "libprotobuf-dev" }
+"mode" -> "apt"
+"version" -> "3.12.4-1ubuntu7.22.04.6"
+"url" -> "https://github.com/google/protobuf/"
+)

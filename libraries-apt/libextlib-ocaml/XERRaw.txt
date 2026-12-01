@@ -1,0 +1,7 @@
+(
+"target" -> "libextlib-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.7.8-2"
+"url" -> "https://github.com/ygrek/ocaml-extlib"
+)

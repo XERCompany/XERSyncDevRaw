@@ -1,0 +1,7 @@
+(
+"target" -> "libyuv0"
+"deps" -> { "libc6"; "libgcc-s1"; "libjpeg8"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.0~git20220104.b91df1a-2"
+"url" -> "https://chromium.googlesource.com/libyuv/libyuv/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-readline-dev"
+"deps" -> { "libncurses5-dev"; "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.0.3.0-11build2"
+"url" -> "https://hackage.haskell.org/package/readline"
+)

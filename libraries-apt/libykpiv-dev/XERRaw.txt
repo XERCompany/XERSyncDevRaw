@@ -1,0 +1,7 @@
+(
+"target" -> "libykpiv-dev"
+"deps" -> { "libykpiv2" }
+"mode" -> "apt"
+"version" -> "2.2.0-1ubuntu1"
+"url" -> "https://developers.yubico.com/yubico-piv-tool/"
+)

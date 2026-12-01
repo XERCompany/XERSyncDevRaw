@@ -1,0 +1,7 @@
+(
+"target" -> "libpdl-netcdf-perl"
+"deps" -> { "libc6"; "libnetcdf19" }
+"mode" -> "apt"
+"version" -> "4.23-2build1"
+"url" -> "https://metacpan.org/release/PDL-NetCDF"
+)

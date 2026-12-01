@@ -1,0 +1,7 @@
+(
+"target" -> "libgecode-dev"
+"deps" -> { "libgecode49"; "libgecodegist49"; "libgecodeflatzinc49"; "libmpfr-dev"; "libboost-dev" }
+"mode" -> "apt"
+"version" -> "6.2.0-5"
+"url" -> "http://www.gecode.org/"
+)

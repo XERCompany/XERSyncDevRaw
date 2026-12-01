@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-libyuv"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-libjpeg-turbo" }
+"mode" -> "pacman"
+"version" -> "1924.r2921.644251f25-2"
+"url" -> "https://chromium.googlesource.com/libyuv/libyuv"
+)

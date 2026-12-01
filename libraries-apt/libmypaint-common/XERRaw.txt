@@ -1,0 +1,7 @@
+(
+"target" -> "libmypaint-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6.0-2"
+"url" -> "https://github.com/mypaint/libmypaint"
+)

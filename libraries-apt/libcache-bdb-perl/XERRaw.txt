@@ -1,0 +1,7 @@
+(
+"target" -> "libcache-bdb-perl"
+"deps" -> { "libberkeleydb-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2"
+"url" -> "https://metacpan.org/release/Cache-BDB"
+)

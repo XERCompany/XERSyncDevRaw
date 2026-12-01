@@ -1,0 +1,7 @@
+(
+"target" -> "libshairport-dev"
+"deps" -> { "libao-dev"; "libshairport2" }
+"mode" -> "apt"
+"version" -> "1.2.1~git20120510.cbed0c1-3build2"
+"url" -> "http://mirrors.xbmc.org/build-deps/darwin-libs/"
+)

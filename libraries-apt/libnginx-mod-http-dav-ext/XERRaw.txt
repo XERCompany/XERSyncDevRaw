@@ -1,0 +1,7 @@
+(
+"target" -> "libnginx-mod-http-dav-ext"
+"deps" -> { "libc6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1.18.0-6ubuntu14"
+"url" -> "https://nginx.net"
+)

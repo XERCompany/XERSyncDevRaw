@@ -1,0 +1,7 @@
+(
+"target" -> "libxine2-ffmpeg"
+"deps" -> { "libxine2-bin"; "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libfaad2"; "libmad0"; "libpostproc55" }
+"mode" -> "apt"
+"version" -> "1.2.11-2"
+"url" -> "https://xine-project.org/"
+)

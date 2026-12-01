@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6multimedia6"
+"deps" -> { "libc6"; "libegl1"; "libgcc-s1"; "libgl1"; "libglib2.0-0"; "libgstreamer-gl1.0-0"; "libgstreamer-plugins-base1.0-0"; "libgstreamer1.0-0"; "libqt6core6"; "libqt6gui6"; "libqt6network6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.2.4-1"
+"url" -> "https://www.qt.io/developers/"
+)

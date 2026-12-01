@@ -1,0 +1,6 @@
+(
+"target" -> "libxmlezout8-dev"
+"deps" -> { "libxmlezout7" }
+"mode" -> "apt"
+"version" -> "1.06.2-4"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cryptohash-cryptoapi-prof"
+"deps" -> { "libghc-cryptohash-cryptoapi-dev" }
+"mode" -> "apt"
+"version" -> "0.1.4-6build3"
+"url" -> "https://github.com/vincenthz/hs-cryptohash-cryptoapi"
+)

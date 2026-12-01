@@ -1,0 +1,7 @@
+(
+"target" -> "libhamcrest1.2-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2-0ubuntu1"
+"url" -> "http://code.google.com/p/hamcrest/"
+)

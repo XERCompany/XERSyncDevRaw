@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-xml-perl"
+"deps" -> { "libxml-parser-perl"; "libxml-semanticdiff-perl" }
+"mode" -> "apt"
+"version" -> "0.08-3.1"
+"url" -> "http://search.cpan.org/dist/Test-XML/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-gtk"
+"deps" -> { "libreoffice-gtk2" }
+"mode" -> "apt"
+"version" -> "1:7.3.2-0ubuntu2"
+"url" -> "http://www.libreoffice.org"
+)

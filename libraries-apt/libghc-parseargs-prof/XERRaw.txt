@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-parseargs-prof"
+"deps" -> { "libghc-parseargs-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0.9-2build2"
+"url" -> "http://github.com/BartMassey/parseargs"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsejda-java"
+"deps" -> { "libbcmail-java"; "libbcprov-java"; "libcommons-io-java"; "libcommons-lang3-java"; "libgeronimo-validation-1.1-spec-java"; "libmetadata-extractor-java"; "libsejda-commons-java"; "libsejda-io-java"; "libslf4j-java"; "libthumbnailator-java"; "libtwelvemonkeys-java" }
+"mode" -> "apt"
+"version" -> "4.2.13-1"
+"url" -> "http://sejda.org/"
+)

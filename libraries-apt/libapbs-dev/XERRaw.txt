@@ -1,0 +1,7 @@
+(
+"target" -> "libapbs-dev"
+"deps" -> { "libapbs3" }
+"mode" -> "apt"
+"version" -> "3.0.0+dfsg1-3build2"
+"url" -> "http://www.poissonboltzmann.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgeometric-shapes-dev"
+"deps" -> { "libgeometric-shapes5d"; "libeigen3-dev"; "libshape-msgs-dev"; "librandom-numbers-dev"; "libeigen-stl-containers-dev"; "libvisualization-msgs-dev"; "libboost-filesystem-dev"; "libassimp-dev"; "liboctomap-dev"; "libresource-retriever-dev"; "librosconsole-bridge-dev"; "libqhull-dev" }
+"mode" -> "apt"
+"version" -> "0.7.3-5build1"
+"url" -> "https://wiki.ros.org/geometric_shapes"
+)

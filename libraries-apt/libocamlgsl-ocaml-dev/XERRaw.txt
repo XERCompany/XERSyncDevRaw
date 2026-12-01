@@ -1,0 +1,7 @@
+(
+"target" -> "libocamlgsl-ocaml-dev"
+"deps" -> { "libgsl-dev" }
+"mode" -> "apt"
+"version" -> "1.24.3-1build3"
+"url" -> "https://github.com/mmottl/gsl-ocaml"
+)

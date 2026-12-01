@@ -1,0 +1,6 @@
+(
+"target" -> "libbpf-dev"
+"deps" -> { "libbpf0"; "libelf-dev" }
+"mode" -> "apt"
+"version" -> "1:0.5.0-1ubuntu22.04.1"
+)

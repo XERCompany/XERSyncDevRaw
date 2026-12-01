@@ -1,0 +1,7 @@
+(
+"target" -> "libapp-termcast-perl"
+"deps" -> { "libjson-perl"; "libmoose-perl"; "libmoosex-getopt-perl"; "libterm-filter-perl"; "libterm-readkey-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.13-3"
+"url" -> "https://metacpan.org/release/App-Termcast"
+)

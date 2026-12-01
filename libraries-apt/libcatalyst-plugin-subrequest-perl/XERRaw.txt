@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-subrequest-perl"
+"deps" -> { "libcatalyst-perl" }
+"mode" -> "apt"
+"version" -> "0.21-1.1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-SubRequest"
+)

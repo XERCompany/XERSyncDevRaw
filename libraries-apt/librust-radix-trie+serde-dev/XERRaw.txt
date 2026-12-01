@@ -1,0 +1,6 @@
+(
+"target" -> "librust-radix-trie+serde-dev"
+"deps" -> { "librust-radix-trie-dev" }
+"mode" -> "apt"
+"version" -> "0.1.5-2"
+)

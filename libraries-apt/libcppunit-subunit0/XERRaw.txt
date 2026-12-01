@@ -1,0 +1,7 @@
+(
+"target" -> "libcppunit-subunit0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.4.0-3"
+"url" -> "https://code.launchpad.net/subunit"
+)

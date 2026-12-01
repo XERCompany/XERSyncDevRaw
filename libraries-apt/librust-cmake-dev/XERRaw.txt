@@ -1,0 +1,7 @@
+(
+"target" -> "librust-cmake-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.45-1"
+"url" -> "https://github.com/alexcrichton/cmake-rs"
+)

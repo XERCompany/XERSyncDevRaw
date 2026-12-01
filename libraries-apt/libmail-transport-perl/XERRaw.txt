@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-transport-perl"
+"deps" -> { "libmail-message-perl" }
+"mode" -> "apt"
+"version" -> "3.005-1"
+"url" -> "https://metacpan.org/release/Mail-Transport"
+)

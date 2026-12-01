@@ -1,0 +1,6 @@
+(
+"target" -> "librust-curl-sys+openssl-sys-dev"
+"deps" -> { "librust-curl-sys-dev" }
+"mode" -> "apt"
+"version" -> "0.4.49-1"
+)

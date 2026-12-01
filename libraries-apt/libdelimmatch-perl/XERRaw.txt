@@ -1,0 +1,7 @@
+(
+"target" -> "libdelimmatch-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.06a-6"
+"url" -> "https://metacpan.org/pod/Text::DelimMatch"
+)

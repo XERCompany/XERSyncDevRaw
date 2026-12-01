@@ -1,0 +1,7 @@
+(
+"target" -> "libc-client2007e-dev"
+"deps" -> { "libpam0g-dev"; "libssl-dev"; "libc-client2007e" }
+"mode" -> "apt"
+"version" -> "8:2007f~dfsg-7build1"
+"url" -> "http://www.washington.edu/imap/"
+)

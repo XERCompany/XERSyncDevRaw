@@ -1,0 +1,7 @@
+(
+"target" -> "libdbd-odbc-perl"
+"deps" -> { "libc6"; "libodbc2"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "1.61-2build1"
+"url" -> "https://metacpan.org/release/DBD-ODBC"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hcwiid-prof"
+"deps" -> { "libghc-hcwiid-dev" }
+"mode" -> "apt"
+"version" -> "0.0.6.1-4build2"
+"url" -> "https://github.com/ivanperez-keera/hcwiid"
+)

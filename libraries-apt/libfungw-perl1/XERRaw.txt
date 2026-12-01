@@ -1,0 +1,7 @@
+(
+"target" -> "libfungw-perl1"
+"deps" -> { "libc6"; "libperl5.34"; "libfungw1" }
+"mode" -> "apt"
+"version" -> "1.2.0-4build1"
+"url" -> "http://repo.hu/projects/fungw"
+)

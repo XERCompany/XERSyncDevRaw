@@ -1,0 +1,7 @@
+(
+"target" -> "libt4k-common0-dev"
+"deps" -> { "libt4k-common0"; "librsvg2-dev"; "libsdl-pango-dev"; "libsdl-image1.2-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "0.1.1-10"
+"url" -> "https://github.com/tux4kids/"
+)

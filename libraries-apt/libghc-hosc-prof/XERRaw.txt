@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hosc-prof"
+"deps" -> { "libghc-hosc-dev" }
+"mode" -> "apt"
+"version" -> "0.17-2build2"
+"url" -> "http://rohandrape.net/t/hosc"
+)

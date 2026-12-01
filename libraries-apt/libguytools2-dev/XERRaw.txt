@@ -1,0 +1,7 @@
+(
+"target" -> "libguytools2-dev"
+"deps" -> { "libguytools2" }
+"mode" -> "apt"
+"version" -> "2.1.0-1"
+"url" -> "https://sourceforge.net/projects/libguytools/"
+)

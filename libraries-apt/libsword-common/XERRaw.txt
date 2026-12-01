@@ -1,0 +1,7 @@
+(
+"target" -> "libsword-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.9.0+dfsg-4build3"
+"url" -> "https://www.crosswire.org/sword/"
+)

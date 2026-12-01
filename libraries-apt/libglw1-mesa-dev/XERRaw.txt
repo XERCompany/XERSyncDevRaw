@@ -1,0 +1,7 @@
+(
+"target" -> "libglw1-mesa-dev"
+"deps" -> { "libglw1-mesa"; "libx11-dev"; "libxt-dev"; "libmotif-dev" }
+"mode" -> "apt"
+"version" -> "8.0.0-1.1build1"
+"url" -> "http://mesa3d.sourceforge.net/"
+)

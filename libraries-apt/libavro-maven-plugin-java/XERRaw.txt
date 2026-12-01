@@ -1,0 +1,7 @@
+(
+"target" -> "libavro-maven-plugin-java"
+"deps" -> { "libavro-compiler-java"; "libmaven-file-management-java" }
+"mode" -> "apt"
+"version" -> "1.8.2-1"
+"url" -> "http://avro.apache.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-rainbow"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.7+ds-1"
+"url" -> "https://craig.is/making/rainbows"
+)

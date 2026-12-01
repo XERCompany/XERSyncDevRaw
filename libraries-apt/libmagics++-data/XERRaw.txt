@@ -1,0 +1,7 @@
+(
+"target" -> "libmagics++-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.10.1-1"
+"url" -> "https://software.ecmwf.int/wiki/display/MAGP/Magics"
+)

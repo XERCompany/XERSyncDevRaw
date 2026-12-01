@@ -1,0 +1,6 @@
+(
+"target" -> "librust-untrusted-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.0-1"
+)

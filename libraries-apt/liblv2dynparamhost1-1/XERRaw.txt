@@ -1,0 +1,7 @@
+(
+"target" -> "liblv2dynparamhost1-1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2-6.1"
+"url" -> "http://download.gna.org/lv2dynparam/"
+)

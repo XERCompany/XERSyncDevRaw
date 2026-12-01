@@ -1,0 +1,7 @@
+(
+"target" -> "libswtcalendar-java"
+"deps" -> { "libswt-gtk-4-java" }
+"mode" -> "apt"
+"version" -> "0.5-3"
+"url" -> "http://swtcalendar.sourceforge.net"
+)

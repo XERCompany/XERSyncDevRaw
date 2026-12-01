@@ -1,0 +1,7 @@
+(
+"target" -> "libcamomile-ocaml-dev"
+"deps" -> { "libcamomile-ocaml-data" }
+"mode" -> "apt"
+"version" -> "1.0.2+2-1build1"
+"url" -> "https://github.com/yoriyuki/Camomile"
+)

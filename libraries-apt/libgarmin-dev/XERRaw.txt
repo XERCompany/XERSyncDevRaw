@@ -1,0 +1,7 @@
+(
+"target" -> "libgarmin-dev"
+"deps" -> { "libgarmin0" }
+"mode" -> "apt"
+"version" -> "0~svn320-6"
+"url" -> "http://libgarmin.sourceforge.net/"
+)

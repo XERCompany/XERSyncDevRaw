@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-ruby"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.17.1+dfsg-1.4build3"
+"url" -> "http://librdf.org/"
+)

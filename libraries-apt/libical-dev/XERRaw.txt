@@ -1,0 +1,7 @@
+(
+"target" -> "libical-dev"
+"deps" -> { "libical3"; "libicu-dev"; "libdb-dev" }
+"mode" -> "apt"
+"version" -> "3.0.14-1build1"
+"url" -> "https://github.com/libical/libical"
+)

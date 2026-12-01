@@ -1,0 +1,6 @@
+(
+"target" -> "librust-fomat-macros-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.1-1"
+)

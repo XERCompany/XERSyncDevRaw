@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-sockjs"
+"deps" -> { "libjs-json" }
+"mode" -> "apt"
+"version" -> "0.3.4+dfsg-2"
+"url" -> "https://github.com/sockjs/sockjs-client"
+)

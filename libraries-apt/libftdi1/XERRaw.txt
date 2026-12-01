@@ -1,0 +1,7 @@
+(
+"target" -> "libftdi1"
+"deps" -> { "libc6"; "libusb-0.1-4" }
+"mode" -> "apt"
+"version" -> "0.20-4ubuntu1"
+"url" -> "http://www.intra2net.com/en/developer/libftdi/"
+)

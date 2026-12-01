@@ -1,0 +1,7 @@
+(
+"target" -> "libhdf5-mpi-dev"
+"deps" -> { "libhdf5-openmpi-dev" }
+"mode" -> "apt"
+"version" -> "1.10.7+repack-4ubuntu2"
+"url" -> "http://hdfgroup.org/HDF5/"
+)

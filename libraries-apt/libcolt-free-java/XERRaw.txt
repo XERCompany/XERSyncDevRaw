@@ -1,0 +1,7 @@
+(
+"target" -> "libcolt-free-java"
+"deps" -> { "libconcurrent-java" }
+"mode" -> "apt"
+"version" -> "1.2.0+dfsg-7"
+"url" -> "http://dst.lbl.gov/ACSSoftware/colt/"
+)

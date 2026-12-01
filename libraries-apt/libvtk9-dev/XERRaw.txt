@@ -1,0 +1,7 @@
+(
+"target" -> "libvtk9-dev"
+"deps" -> { "libavcodec-dev"; "libavformat-dev"; "libavutil-dev"; "libc6-dev"; "libdouble-conversion-dev"; "libeigen3-dev"; "libfreetype6-dev"; "libgdal-dev"; "libgl1-mesa-dev"; "libgl2ps-dev"; "libglew-dev"; "libglu1-mesa-dev"; "libhdf5-mpi-dev"; "libjpeg-dev"; "libjsoncpp-dev"; "liblz4-dev"; "libnetcdf-cxx-legacy-dev"; "libnetcdf-dev"; "libpng-dev"; "libpq-dev"; "libproj-dev"; "libpython3-dev"; "libswscale-dev"; "libtbb-dev"; "libtheora-dev"; "libtiff-dev"; "libutfcpp-dev"; "libvtk9.1"; "libvtk9-java"; "libx11-dev"; "libxft-dev"; "libxml2-dev"; "libxss-dev"; "libxt-dev" }
+"mode" -> "apt"
+"version" -> "9.1.0+really9.1.0+dfsg2-3build1"
+"url" -> "https://www.vtk.org/"
+)

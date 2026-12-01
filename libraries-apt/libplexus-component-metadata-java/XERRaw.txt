@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-component-metadata-java"
+"deps" -> { "libasm-java"; "libcommons-cli-java"; "libjdom2-java"; "libmaven3-core-java"; "libplexus-cli-java"; "libplexus-component-annotations-java"; "libplexus-container-default-java"; "libqdox2-java" }
+"mode" -> "apt"
+"version" -> "2.1.0-1"
+"url" -> "https://github.com/codehaus-plexus/plexus-containers"
+)

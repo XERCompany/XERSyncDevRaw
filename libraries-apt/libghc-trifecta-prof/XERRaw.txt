@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-trifecta-prof"
+"deps" -> { "libghc-trifecta-dev" }
+"mode" -> "apt"
+"version" -> "2.1-1build5"
+"url" -> "https://github.com/ekmett/trifecta/"
+)

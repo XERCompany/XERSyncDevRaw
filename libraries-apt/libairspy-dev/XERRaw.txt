@@ -1,0 +1,7 @@
+(
+"target" -> "libairspy-dev"
+"deps" -> { "libairspy0" }
+"mode" -> "apt"
+"version" -> "1.0.10-2"
+"url" -> "http://airspy.com"
+)

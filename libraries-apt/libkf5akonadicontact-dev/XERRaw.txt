@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5akonadicontact-dev"
+"deps" -> { "libkf5akonadi-dev"; "libkf5akonadicontact5abi1"; "libkf5calendarcore-dev"; "libkf5contacteditor-dev"; "libkf5contacts-dev"; "libkf5grantleetheme-dev" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

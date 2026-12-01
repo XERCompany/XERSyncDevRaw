@@ -1,0 +1,7 @@
+(
+"target" -> "libsoup-3.0-0"
+"deps" -> { "libsoup-3.0-common"; "libbrotli1"; "libc6"; "libglib2.0-0"; "libgssapi-krb5-2"; "libnghttp2-14"; "libpsl5"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "3.0.5-1"
+"url" -> "https://wiki.gnome.org/Projects/libsoup"
+)

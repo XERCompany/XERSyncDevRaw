@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-multistatementdo-perl"
+"deps" -> { "libmoose-perl"; "libsql-splitstatement-perl" }
+"mode" -> "apt"
+"version" -> "1.00009-2"
+"url" -> "https://metacpan.org/release/DBIx-MultiStatementDo"
+)

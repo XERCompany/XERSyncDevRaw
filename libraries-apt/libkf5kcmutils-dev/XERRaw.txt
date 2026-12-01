@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5kcmutils-dev"
+"deps" -> { "libkf5configwidgets-dev"; "libkf5itemviews-dev"; "libkf5kcmutils5"; "libkf5service-dev"; "libkf5xmlgui-dev" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kcmutils"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbulletml0v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.0.6-7build1"
+"url" -> "http://www.asahi-net.or.jp/~cs8k-cyu/bulletml/index_e.html"
+)

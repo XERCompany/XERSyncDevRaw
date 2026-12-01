@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-autouse-perl"
+"deps" -> { "libprefork-perl" }
+"mode" -> "apt"
+"version" -> "2.01-1.1"
+"url" -> "http://search.cpan.org/dist/Class-Autouse/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-websocket-client-perl"
+"deps" -> { "libanyevent-connector-perl"; "libanyevent-perl"; "libmoo-perl"; "libperlx-maybe-perl"; "libprotocol-websocket-perl"; "liburi-perl"; "liburi-ws-perl" }
+"mode" -> "apt"
+"version" -> "0.54-1"
+"url" -> "https://metacpan.org/release/AnyEvent-WebSocket-Client"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-defusedxml"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.7.1-8"
+"url" -> "https://github.com/tiran/defusedxml"
+)

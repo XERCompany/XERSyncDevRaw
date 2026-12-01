@@ -1,0 +1,7 @@
+(
+"target" -> "libperlio-utf8-strict-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.009-1build1"
+"url" -> "https://metacpan.org/release/PerlIO-utf8_strict"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmyth-dev"
+"deps" -> { "libmyth" }
+"mode" -> "apt"
+"version" -> "2:32.0+fixes.20220325.f69ce764b7-0ubuntu1"
+"url" -> "http://www.mythtv.org"
+)

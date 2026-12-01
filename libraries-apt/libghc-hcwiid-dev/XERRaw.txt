@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hcwiid-dev"
+"deps" -> { "libbluetooth3"; "libc6"; "libcwiid1"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.0.6.1-4build2"
+"url" -> "https://github.com/ivanperez-keera/hcwiid"
+)

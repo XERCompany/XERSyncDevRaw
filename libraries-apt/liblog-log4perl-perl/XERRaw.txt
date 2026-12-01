@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-log4perl-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.54-1"
+"url" -> "https://metacpan.org/release/Log-Log4perl"
+)

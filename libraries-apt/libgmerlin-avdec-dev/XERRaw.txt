@@ -1,0 +1,7 @@
+(
+"target" -> "libgmerlin-avdec-dev"
+"deps" -> { "libgavl-dev"; "libgmerlin-avdec2" }
+"mode" -> "apt"
+"version" -> "2.0.0~svn6298~dfsg0-1build1"
+"url" -> "http://gmerlin.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-harp-prof"
+"deps" -> { "libghc-harp-dev" }
+"mode" -> "apt"
+"version" -> "0.4.3.4-1build2"
+"url" -> "https://github.com/seereason/harp"
+)

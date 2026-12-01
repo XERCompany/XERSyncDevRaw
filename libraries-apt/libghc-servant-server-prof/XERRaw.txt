@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-servant-server-prof"
+"deps" -> { "libghc-servant-server-dev" }
+"mode" -> "apt"
+"version" -> "0.16.2-2build5"
+"url" -> "https://docs.servant.dev/"
+)

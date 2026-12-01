@@ -1,0 +1,7 @@
+(
+"target" -> "libperinci-sub-util-perl"
+"deps" -> { "libfunction-fallback-coreorpp-perl" }
+"mode" -> "apt"
+"version" -> "0.470-1"
+"url" -> "https://metacpan.org/release/Perinci-Sub-Util"
+)

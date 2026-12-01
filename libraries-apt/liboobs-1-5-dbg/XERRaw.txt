@@ -1,0 +1,7 @@
+(
+"target" -> "liboobs-1-5-dbg"
+"deps" -> { "liboobs-1-5" }
+"mode" -> "apt"
+"version" -> "3.0.0-4"
+"url" -> "https://developer.gnome.org/liboobs"
+)

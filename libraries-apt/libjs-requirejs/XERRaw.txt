@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-requirejs"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.6+ds-1"
+"url" -> "https://github.com/jrburke/r.js"
+)

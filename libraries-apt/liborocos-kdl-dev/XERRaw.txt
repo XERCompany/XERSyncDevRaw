@@ -1,0 +1,7 @@
+(
+"target" -> "liborocos-kdl-dev"
+"deps" -> { "liborocos-kdl1.5"; "libeigen3-dev" }
+"mode" -> "apt"
+"version" -> "1.5.1-2build1"
+"url" -> "http://www.orocos.org/kdl"
+)

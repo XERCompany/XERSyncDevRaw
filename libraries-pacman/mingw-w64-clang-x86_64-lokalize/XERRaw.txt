@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-lokalize"
+"deps" -> { "mingw-w64-clang-x86_64-hunspell"; "mingw-w64-clang-x86_64-kcolorscheme"; "mingw-w64-clang-x86_64-kcompletion"; "mingw-w64-clang-x86_64-kconfig"; "mingw-w64-clang-x86_64-kconfigwidgets"; "mingw-w64-clang-x86_64-kcoreaddons"; "mingw-w64-clang-x86_64-kcrash"; "mingw-w64-clang-x86_64-kdbusaddons"; "mingw-w64-clang-x86_64-ki18n"; "mingw-w64-clang-x86_64-kio"; "mingw-w64-clang-x86_64-kitemviews"; "mingw-w64-clang-x86_64-knotifications"; "mingw-w64-clang-x86_64-ktextwidgets"; "mingw-w64-clang-x86_64-kwidgetsaddons"; "mingw-w64-clang-x86_64-kxmlgui"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-sonnet" }
+"mode" -> "pacman"
+"version" -> "26.08.3-1"
+"url" -> "https://apps.kde.org/lokalize/"
+)

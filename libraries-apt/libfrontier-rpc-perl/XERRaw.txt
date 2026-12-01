@@ -1,0 +1,7 @@
+(
+"target" -> "libfrontier-rpc-perl"
+"deps" -> { "libhttp-daemon-perl"; "libwww-perl"; "libxml-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.07b4-7.1"
+"url" -> "https://metacpan.org/release/Frontier-RPC"
+)

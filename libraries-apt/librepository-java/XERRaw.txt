@@ -1,0 +1,7 @@
+(
+"target" -> "librepository-java"
+"deps" -> { "libjcommon-java" }
+"mode" -> "apt"
+"version" -> "1.1.6-4"
+"url" -> "https://github.com/pentaho/pentaho-reporting"
+)

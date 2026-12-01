@@ -1,0 +1,7 @@
+(
+"target" -> "libnbcompat-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20180822-5"
+"url" -> "http://cdn.netbsd.org/pub/pkgsrc/current/pkgsrc/pkgtools/libnbcompat/README.html"
+)

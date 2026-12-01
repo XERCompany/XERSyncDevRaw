@@ -1,0 +1,7 @@
+(
+"target" -> "librust-libmount-dev"
+"deps" -> { "libmount-dev" }
+"mode" -> "apt"
+"version" -> "0.1.15-3"
+"url" -> "http://github.com/tailhook/libmount"
+)

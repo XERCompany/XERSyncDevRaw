@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-qpdf"
+"deps" -> { "mingw-w64-clang-x86_64-gnutls"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "12.4.2-1"
+"url" -> "https://qpdf.sourceforge.io/"
+)

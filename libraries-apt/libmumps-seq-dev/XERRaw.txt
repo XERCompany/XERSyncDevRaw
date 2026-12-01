@@ -1,0 +1,7 @@
+(
+"target" -> "libmumps-seq-dev"
+"deps" -> { "libmumps-dev"; "libmumps-headers-dev"; "libmumps-seq-5.4" }
+"mode" -> "apt"
+"version" -> "5.4.1-2"
+"url" -> "http://mumps-solver.org/"
+)

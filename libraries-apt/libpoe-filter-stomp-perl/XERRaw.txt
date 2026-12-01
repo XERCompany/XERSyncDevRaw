@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-filter-stomp-perl"
+"deps" -> { "libnet-stomp-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2"
+"url" -> "https://metacpan.org/release/POE-Filter-Stomp"
+)

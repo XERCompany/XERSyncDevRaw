@@ -1,0 +1,7 @@
+(
+"target" -> "libopkele-dev"
+"deps" -> { "libcurl4-gnutls-dev"; "libexpat1-dev"; "libopkele3v5"; "libpcre3-dev"; "libsqlite3-dev"; "libssl-dev"; "libtidy-dev" }
+"mode" -> "apt"
+"version" -> "2.0.4+git20140305.9651b55-5build1"
+"url" -> "http://kin.klever.net/libopkele/"
+)

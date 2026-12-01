@@ -1,0 +1,7 @@
+(
+"target" -> "libsort-versions-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.62-1"
+"url" -> "https://metacpan.org/release/Sort-Versions"
+)

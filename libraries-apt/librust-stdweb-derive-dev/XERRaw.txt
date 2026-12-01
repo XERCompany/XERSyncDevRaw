@@ -1,0 +1,7 @@
+(
+"target" -> "librust-stdweb-derive-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.3-1"
+"url" -> "https://github.com/koute/stdweb"
+)

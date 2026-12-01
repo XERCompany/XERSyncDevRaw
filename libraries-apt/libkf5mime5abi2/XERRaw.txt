@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5mime5abi2"
+"deps" -> { "libkf5mime-data"; "libc6"; "libgcc-s1"; "libkf5codecs5"; "libkf5i18n5"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/kmime"
+)

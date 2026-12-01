@@ -1,0 +1,7 @@
+(
+"target" -> "libio-async-perl"
+"deps" -> { "libfuture-perl"; "libsocket-perl"; "libstruct-dumb-perl"; "libtest-metrics-any-perl" }
+"mode" -> "apt"
+"version" -> "0.801-2"
+"url" -> "https://metacpan.org/release/IO-Async"
+)

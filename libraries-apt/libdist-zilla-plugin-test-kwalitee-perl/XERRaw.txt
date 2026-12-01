@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-test-kwalitee-perl"
+"deps" -> { "libdata-section-perl"; "libdist-zilla-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libsub-exporter-formethods-perl" }
+"mode" -> "apt"
+"version" -> "2.12-1.1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-Test-Kwalitee"
+)

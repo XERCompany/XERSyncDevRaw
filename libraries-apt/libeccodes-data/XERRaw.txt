@@ -1,0 +1,7 @@
+(
+"target" -> "libeccodes-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.24.2-1"
+"url" -> "https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home"
+)

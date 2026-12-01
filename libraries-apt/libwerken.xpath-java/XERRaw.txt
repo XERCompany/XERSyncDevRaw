@@ -1,0 +1,7 @@
+(
+"target" -> "libwerken.xpath-java"
+"deps" -> { "libantlr-java"; "libjdom1-java" }
+"mode" -> "apt"
+"version" -> "0.9.4-16"
+"url" -> "http://werken-xpath.sourceforge.net"
+)

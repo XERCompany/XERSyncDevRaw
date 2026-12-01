@@ -1,0 +1,7 @@
+(
+"target" -> "libmateweather-dev"
+"deps" -> { "libglib2.0-dev"; "libgtk-3-dev"; "libmateweather1"; "libsoup-gnome2.4-dev"; "libsoup2.4-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "1.26.0-1"
+"url" -> "http://www.mate-desktop.org/"
+)

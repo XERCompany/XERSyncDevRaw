@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-compress-perl"
+"deps" -> { "libcatalyst-perl"; "libmro-compat-perl" }
+"mode" -> "apt"
+"version" -> "0.5-1.1"
+"url" -> "http://search.cpan.org/dist/Catalyst-Plugin-Compress/"
+)

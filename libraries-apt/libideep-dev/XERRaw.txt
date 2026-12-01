@@ -1,0 +1,7 @@
+(
+"target" -> "libideep-dev"
+"deps" -> { "libdnnl-dev" }
+"mode" -> "apt"
+"version" -> "0.0~git20210319.8307da3-2"
+"url" -> "https://github.com/intel/ideep/tree/pytorch_dnnl"
+)

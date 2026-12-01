@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-breeze"
+"deps" -> { "mingw-w64-clang-x86_64-breeze-icons"; "mingw-w64-clang-x86_64-hicolor-icon-theme"; "mingw-w64-clang-x86_64-kcolorscheme"; "mingw-w64-clang-x86_64-kconfig"; "mingw-w64-clang-x86_64-kcoreaddons"; "mingw-w64-clang-x86_64-kguiaddons"; "mingw-w64-clang-x86_64-ki18n"; "mingw-w64-clang-x86_64-kiconthemes"; "mingw-w64-clang-x86_64-kirigami"; "mingw-w64-clang-x86_64-kwindowsystem"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-qt6-declarative" }
+"mode" -> "pacman"
+"version" -> "6.8.3-1"
+"url" -> "https://kde.org/plasma-desktop/"
+)

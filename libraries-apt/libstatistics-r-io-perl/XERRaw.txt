@@ -1,0 +1,7 @@
+(
+"target" -> "libstatistics-r-io-perl"
+"deps" -> { "libclass-method-modifiers-perl"; "libclass-tiny-antlers-perl"; "libclass-tiny-perl"; "libnamespace-clean-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "1.0002-2"
+"url" -> "https://metacpan.org/release/Statistics-R-IO"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgzstream0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.5+git20171107.9a20658-1"
+"url" -> "https://www.cs.unc.edu/Research/compgeom/gzstream/"
+)

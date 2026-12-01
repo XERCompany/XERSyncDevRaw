@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++-10-dev"
+"deps" -> { "libgcc-10-dev"; "libstdc++6"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "10.3.0-15ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

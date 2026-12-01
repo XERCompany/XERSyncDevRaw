@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-dbi-loader-relationship-perl"
+"deps" -> { "libclass-dbi-loader-perl"; "liblingua-en-inflect-number-perl" }
+"mode" -> "apt"
+"version" -> "1:1.2-5.1"
+"url" -> "https://metacpan.org/release/Class-DBI-Loader-Relationship"
+)

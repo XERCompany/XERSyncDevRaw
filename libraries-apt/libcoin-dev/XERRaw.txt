@@ -1,0 +1,7 @@
+(
+"target" -> "libcoin-dev"
+"deps" -> { "libcoin80c"; "libgl-dev"; "libopengl-dev"; "libglew-dev"; "libx11-dev"; "libxext-dev"; "libxi-dev"; "libxmu-dev"; "libxpm-dev"; "libxt-dev" }
+"mode" -> "apt"
+"version" -> "4.0.0+ds-2"
+"url" -> "https://github.com/coin3d"
+)

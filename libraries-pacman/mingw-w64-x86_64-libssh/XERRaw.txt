@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-libssh"
+"deps" -> { "mingw-w64-x86_64-openssl"; "mingw-w64-x86_64-zlib"; "mingw-w64-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "0.12.2-2"
+"url" -> "https://www.libssh.org/"
+)

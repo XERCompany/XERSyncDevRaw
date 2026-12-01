@@ -1,0 +1,6 @@
+(
+"target" -> "librust-object+default-dev"
+"deps" -> { "librust-object-dev"; "librust-object+std-dev"; "librust-object+compression-dev"; "librust-object+wasm-dev" }
+"mode" -> "apt"
+"version" -> "0.12.0-4"
+)

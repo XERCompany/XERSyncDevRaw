@@ -1,0 +1,7 @@
+(
+"target" -> "libbrailleutils-java"
+"deps" -> { "libsaxonb-java"; "libstax-java"; "libjing-java"; "libxerces2-java"; "libjaxp1.3-java"; "libisorelax-java" }
+"mode" -> "apt"
+"version" -> "1.2.3-7"
+"url" -> "https://github.com/joeha480/brailleutils"
+)

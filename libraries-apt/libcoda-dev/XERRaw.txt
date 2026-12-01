@@ -1,0 +1,7 @@
+(
+"target" -> "libcoda-dev"
+"deps" -> { "libcoda15"; "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "2.23.1-1"
+"url" -> "https://github.com/stcorp/coda"
+)

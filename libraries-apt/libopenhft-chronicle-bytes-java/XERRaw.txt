@@ -1,0 +1,7 @@
+(
+"target" -> "libopenhft-chronicle-bytes-java"
+"deps" -> { "libintellij-annotations-java"; "libopenhft-chronicle-core-java"; "libslf4j-java"; "libsnappy-java" }
+"mode" -> "apt"
+"version" -> "1.1.15-2"
+"url" -> "https://github.com/OpenHFT/Chronicle-Bytes"
+)

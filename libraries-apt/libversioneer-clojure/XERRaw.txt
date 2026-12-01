@@ -1,0 +1,7 @@
+(
+"target" -> "libversioneer-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.2.0-1"
+"url" -> "https://github.com/trptcolin/versioneer/"
+)

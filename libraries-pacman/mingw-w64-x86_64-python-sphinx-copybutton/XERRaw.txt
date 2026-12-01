@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-sphinx-copybutton"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-sphinx" }
+"mode" -> "pacman"
+"version" -> "0.5.2-6"
+"url" -> "https://sphinx-copybutton.readthedocs.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-xmlextras"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20060529-2"
+"url" -> "https://web.archive.org/web/20200202155754/http://webfx.eae.net/dhtml/xmlextras/xmlextras.html"
+)

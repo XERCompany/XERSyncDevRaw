@@ -1,0 +1,7 @@
+(
+"target" -> "librcs-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.05-5.1"
+"url" -> "https://metacpan.org/release/Rcs"
+)

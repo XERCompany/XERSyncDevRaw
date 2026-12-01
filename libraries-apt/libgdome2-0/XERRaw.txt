@@ -1,0 +1,7 @@
+(
+"target" -> "libgdome2-0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.8.1+debian-7"
+"url" -> "http://gdome2.cs.unibo.it/"
+)

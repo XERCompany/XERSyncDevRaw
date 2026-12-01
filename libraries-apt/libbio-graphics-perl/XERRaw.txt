@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-graphics-perl"
+"deps" -> { "libbio-db-seqfeature-perl" }
+"mode" -> "apt"
+"version" -> "2.40-6"
+"url" -> "https://metacpan.org/release/Bio-Graphics"
+)

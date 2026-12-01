@@ -1,0 +1,7 @@
+(
+"target" -> "libsystem-command-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.121-1"
+"url" -> "https://metacpan.org/release/System-Command"
+)

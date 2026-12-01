@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-indent"
+"deps" -> { "mingw-w64-clang-x86_64-gettext-runtime" }
+"mode" -> "pacman"
+"version" -> "2.2.13-1"
+"url" -> "https://www.gnu.org/software/indent/"
+)

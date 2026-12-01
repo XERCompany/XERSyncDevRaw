@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5mediaplayer-dev"
+"deps" -> { "libkf5mediaplayer5"; "libkf5parts-dev" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kmediaplayer"
+)

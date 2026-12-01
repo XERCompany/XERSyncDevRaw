@@ -1,0 +1,7 @@
+(
+"target" -> "libxmhtml1.1"
+"deps" -> { "libc6"; "libfontconfig1"; "libjpeg8"; "libpng16-16"; "libx11-6"; "libxext6"; "libxft2"; "libxm4"; "libxpm4"; "libxt6" }
+"mode" -> "apt"
+"version" -> "1.1.10-4"
+"url" -> "https://sourceforge.net/projects/xmhtml/"
+)

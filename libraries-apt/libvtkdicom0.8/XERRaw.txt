@@ -1,0 +1,7 @@
+(
+"target" -> "libvtkdicom0.8"
+"deps" -> { "libc6"; "libgcc-s1"; "libgdcm3.0"; "libstdc++6"; "libvtk7.1p" }
+"mode" -> "apt"
+"version" -> "0.8.12-4build1"
+"url" -> "http://github.com/dgobbi/vtk-dicom/"
+)

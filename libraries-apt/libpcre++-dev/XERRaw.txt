@@ -1,0 +1,7 @@
+(
+"target" -> "libpcre++-dev"
+"deps" -> { "libpcre++0v5"; "libpcre3-dev" }
+"mode" -> "apt"
+"version" -> "0.9.5-7"
+"url" -> "http://www.daemon.de/PCRE"
+)

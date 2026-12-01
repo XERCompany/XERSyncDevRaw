@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-oo-perl"
+"deps" -> { "libclass-data-inheritable-perl"; "libdbi-perl"; "libsql-abstract-perl" }
+"mode" -> "apt"
+"version" -> "0.0.9-5"
+"url" -> "https://metacpan.org/release/DBIx-OO"
+)

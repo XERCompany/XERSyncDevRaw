@@ -1,0 +1,7 @@
+(
+"target" -> "libcreaterepo-c0"
+"deps" -> { "libbz2-1.0"; "libc6"; "libcurl4"; "libdrpm0"; "libglib2.0-0"; "liblzma5"; "libmagic1"; "libmodulemd2"; "librpm9"; "librpmio9"; "libsqlite3-0"; "libssl3"; "libxml2"; "libzck1" }
+"mode" -> "apt"
+"version" -> "0.17.0-1build2"
+"url" -> "https://github.com/rpm-software-management/createrepo_c/"
+)

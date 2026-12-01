@@ -1,0 +1,7 @@
+(
+"target" -> "libmkdoc-xml-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.75-4"
+"url" -> "https://metacpan.org/release/MKDoc-XML"
+)

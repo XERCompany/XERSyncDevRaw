@@ -1,0 +1,7 @@
+(
+"target" -> "libjimfs-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1-6"
+"url" -> "https://github.com/google/jimfs"
+)

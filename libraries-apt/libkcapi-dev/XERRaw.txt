@@ -1,0 +1,7 @@
+(
+"target" -> "libkcapi-dev"
+"deps" -> { "libkcapi1" }
+"mode" -> "apt"
+"version" -> "1.4.0-1"
+"url" -> "http://www.chronox.de/libkcapi.html"
+)

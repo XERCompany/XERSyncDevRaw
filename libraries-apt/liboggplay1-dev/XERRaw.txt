@@ -1,0 +1,6 @@
+(
+"target" -> "liboggplay1-dev"
+"deps" -> { "liboggplay1" }
+"mode" -> "apt"
+"version" -> "0.2.1~git20091227-5"
+)

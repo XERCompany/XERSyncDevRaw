@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-qca-qt6"
+"deps" -> { "mingw-w64-clang-x86_64-ca-certificates"; "mingw-w64-clang-x86_64-cyrus-sasl"; "mingw-w64-clang-x86_64-gnupg"; "mingw-w64-clang-x86_64-libgcrypt"; "mingw-w64-clang-x86_64-nss"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-qt6-5compat" }
+"mode" -> "pacman"
+"version" -> "2.3.12-2"
+"url" -> "https://userbase.kde.org/QCA"
+)

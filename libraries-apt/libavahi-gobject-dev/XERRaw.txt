@@ -1,0 +1,7 @@
+(
+"target" -> "libavahi-gobject-dev"
+"deps" -> { "libavahi-gobject0"; "libglib2.0-dev"; "libavahi-client-dev"; "libavahi-glib-dev" }
+"mode" -> "apt"
+"version" -> "0.8-5ubuntu5.5"
+"url" -> "http://avahi.org/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-cborg-prof"
+"deps" -> { "libghc-cborg-dev" }
+"mode" -> "apt"
+"version" -> "0.2.4.0-1build1"
+)

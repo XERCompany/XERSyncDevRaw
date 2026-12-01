@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-dpap-client-perl"
+"deps" -> { "libcarp-assert-perl"; "libwww-perl"; "liburi-perl"; "libnet-daap-dmap-perl"; "libclass-accessor-perl" }
+"mode" -> "apt"
+"version" -> "0.26-3.1"
+"url" -> "https://metacpan.org/release/Net-DPAP-Client"
+)

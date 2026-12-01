@@ -1,0 +1,6 @@
+(
+"target" -> "librust-extprim+serde-dev"
+"deps" -> { "librust-extprim-dev" }
+"mode" -> "apt"
+"version" -> "1.7.1-1"
+)

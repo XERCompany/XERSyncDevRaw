@@ -1,0 +1,7 @@
+(
+"target" -> "libjtharness-java"
+"deps" -> { "libasm-java"; "librxtx-java"; "libservlet-api-java" }
+"mode" -> "apt"
+"version" -> "6.0-b17-1"
+"url" -> "https://wiki.openjdk.java.net/display/CodeTools/JT+Harness"
+)

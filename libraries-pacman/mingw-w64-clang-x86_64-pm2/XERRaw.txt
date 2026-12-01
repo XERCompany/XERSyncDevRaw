@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-pm2"
+"deps" -> { "mingw-w64-clang-x86_64-nodejs" }
+"mode" -> "pacman"
+"version" -> "7.1.2-1"
+"url" -> "https://pm2.keymetrics.io"
+)

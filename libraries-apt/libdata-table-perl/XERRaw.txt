@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-table-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.78-1"
+"url" -> "https://metacpan.org/release/Data-Table"
+)

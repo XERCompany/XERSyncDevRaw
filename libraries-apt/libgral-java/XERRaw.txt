@@ -1,0 +1,7 @@
+(
+"target" -> "libgral-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.11-2"
+"url" -> "https://github.com/eseifert/gral"
+)

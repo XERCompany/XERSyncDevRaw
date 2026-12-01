@@ -1,0 +1,7 @@
+(
+"target" -> "libnetapp-perl"
+"deps" -> { "libclass-std-perl"; "libclone-perl"; "libnet-telnet-perl"; "libparams-validate-perl"; "libregexp-common-perl" }
+"mode" -> "apt"
+"version" -> "500.002-2"
+"url" -> "https://metacpan.org/release/NetApp"
+)

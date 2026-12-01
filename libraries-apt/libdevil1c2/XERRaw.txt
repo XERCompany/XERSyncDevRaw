@@ -1,0 +1,7 @@
+(
+"target" -> "libdevil1c2"
+"deps" -> { "liballegro4.4"; "libc6"; "libgcc-s1"; "libgl1"; "libglu1-mesa"; "libjpeg8"; "liblcms2-2"; "libmng2"; "libpng16-16"; "libsdl1.2debian"; "libstdc++6"; "libtiff5"; "libx11-6"; "libxext6" }
+"mode" -> "apt"
+"version" -> "1.7.8-10build2"
+"url" -> "http://openil.sourceforge.net/"
+)

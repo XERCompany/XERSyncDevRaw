@@ -1,0 +1,7 @@
+(
+"target" -> "libpaperclips-java"
+"deps" -> { "libswt-gtk-4-java" }
+"mode" -> "apt"
+"version" -> "1.0.4-3"
+"url" -> "http://code.google.com/p/swt-paperclips/"
+)

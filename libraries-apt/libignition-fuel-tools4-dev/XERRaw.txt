@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-fuel-tools4-dev"
+"deps" -> { "libignition-common3-core-dev"; "libignition-cmake-dev"; "libtinyxml2-dev"; "libcurl4-openssl-dev"; "libyaml-dev"; "libzip-dev"; "libignition-msgs5-dev"; "libjsoncpp-dev"; "libignition-fuel-tools4-4" }
+"mode" -> "apt"
+"version" -> "4.4.0+ds-3build1"
+"url" -> "https://ignitionrobotics.org/libs/fuel_tools"
+)

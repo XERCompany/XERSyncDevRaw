@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-formatting-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "6.3.7-2build2"
+)

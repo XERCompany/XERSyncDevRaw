@@ -1,0 +1,7 @@
+(
+"target" -> "libvorbisenc2"
+"deps" -> { "libc6"; "libvorbis0a" }
+"mode" -> "apt"
+"version" -> "1.3.7-1build2"
+"url" -> "https://www.xiph.org/vorbis/"
+)

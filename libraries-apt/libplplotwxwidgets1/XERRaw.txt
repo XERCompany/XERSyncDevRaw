@@ -1,0 +1,7 @@
+(
+"target" -> "libplplotwxwidgets1"
+"deps" -> { "libc6"; "libgcc-s1"; "libplplot17"; "libplplotcxx15"; "libstdc++6"; "libwxbase3.0-0v5"; "libwxgtk3.0-gtk3-0v5" }
+"mode" -> "apt"
+"version" -> "5.15.0+dfsg-24build2"
+"url" -> "http://www.plplot.org"
+)

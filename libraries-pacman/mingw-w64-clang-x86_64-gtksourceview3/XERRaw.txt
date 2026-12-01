@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gtksourceview3"
+"deps" -> { "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-libxml2" }
+"mode" -> "pacman"
+"version" -> "3.24.11-7"
+"url" -> "https://www.gnome.org"
+)

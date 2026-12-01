@@ -1,0 +1,7 @@
+(
+"target" -> "libyelp0"
+"deps" -> { "libbz2-1.0"; "libc6"; "libglib2.0-0"; "libgtk-3-0"; "liblzma5"; "libsqlite3-0"; "libwebkit2gtk-4.0-37"; "libxml2"; "libxslt1.1" }
+"mode" -> "apt"
+"version" -> "42.1-1ubuntu0.2"
+"url" -> "https://wiki.gnome.org/Apps/Yelp"
+)

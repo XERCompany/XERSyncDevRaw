@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-wgsl-analyzer"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "20261102-1"
+"url" -> "https://wgsl-analyzer.github.io/"
+)

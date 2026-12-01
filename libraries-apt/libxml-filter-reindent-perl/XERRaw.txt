@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-filter-reindent-perl"
+"deps" -> { "libxml-filter-detectws-perl" }
+"mode" -> "apt"
+"version" -> "0.03-8.1"
+"url" -> "https://metacpan.org/release/XML-Filter-Reindent"
+)

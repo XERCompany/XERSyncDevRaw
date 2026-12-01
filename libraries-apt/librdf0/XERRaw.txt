@@ -1,0 +1,7 @@
+(
+"target" -> "librdf0"
+"deps" -> { "libc6"; "libdb5.3"; "libltdl7"; "libraptor2-0"; "librasqal3" }
+"mode" -> "apt"
+"version" -> "1.0.17-1.1ubuntu3"
+"url" -> "http://librdf.org/"
+)

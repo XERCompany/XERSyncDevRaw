@@ -1,0 +1,7 @@
+(
+"target" -> "libcamera-calibration-parsers0d"
+"deps" -> { "libboost-filesystem1.74.0"; "libc6"; "libgcc-s1"; "librosconsole3d"; "libstdc++6"; "libyaml-cpp0.7" }
+"mode" -> "apt"
+"version" -> "1.12.0-9build4"
+"url" -> "https://wiki.ros.org/image_common"
+)

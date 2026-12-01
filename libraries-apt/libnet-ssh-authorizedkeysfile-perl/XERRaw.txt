@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-ssh-authorizedkeysfile-perl"
+"deps" -> { "liblog-log4perl-perl" }
+"mode" -> "apt"
+"version" -> "0.18-3"
+"url" -> "https://metacpan.org/release/Net-SSH-AuthorizedKeysFile"
+)

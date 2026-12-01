@@ -1,0 +1,6 @@
+(
+"target" -> "librust-xkbcommon-sys-dev"
+"deps" -> { "libxkbcommon-dev"; "libxkbcommon-x11-dev" }
+"mode" -> "apt"
+"version" -> "0.7.5-1"
+)

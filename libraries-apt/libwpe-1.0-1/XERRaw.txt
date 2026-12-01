@@ -1,0 +1,7 @@
+(
+"target" -> "libwpe-1.0-1"
+"deps" -> { "libc6"; "libstdc++6"; "libxkbcommon0" }
+"mode" -> "apt"
+"version" -> "1.14.0-0ubuntu0.22.04.1"
+"url" -> "https://wpewebkit.org/"
+)

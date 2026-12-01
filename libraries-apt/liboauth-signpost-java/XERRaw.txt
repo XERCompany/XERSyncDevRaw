@@ -1,0 +1,7 @@
+(
+"target" -> "liboauth-signpost-java"
+"deps" -> { "libcommons-codec-java" }
+"mode" -> "apt"
+"version" -> "1.2.1.2-3"
+"url" -> "https://github.com/mttkay/signpost"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-perl"
+"deps" -> { "libc6"; "librdf0" }
+"mode" -> "apt"
+"version" -> "1.0.17.1+dfsg-1.4build3"
+"url" -> "http://librdf.org/docs/perl.html"
+)

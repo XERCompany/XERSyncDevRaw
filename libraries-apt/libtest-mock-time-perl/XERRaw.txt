@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-mock-time-perl"
+"deps" -> { "libexport-attrs-perl"; "libtest-mockmodule-perl" }
+"mode" -> "apt"
+"version" -> "0.1.7-3"
+"url" -> "https://metacpan.org/release/Test-Mock-Time"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqxp-tools"
+"deps" -> { "libc6"; "libgcc-s1"; "libqxp-0.0-0"; "librevenge-0.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.0.2-1build4"
+"url" -> "https://wiki.documentfoundation.org/DLP/Libraries/libqxp"
+)

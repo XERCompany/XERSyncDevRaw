@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-agent-rotate-perl"
+"deps" -> { "libgetargs-long-perl"; "liblockfile-simple-perl"; "liblog-agent-perl" }
+"mode" -> "apt"
+"version" -> "1.201-1"
+"url" -> "https://metacpan.org/release/Log-Agent-Rotate"
+)

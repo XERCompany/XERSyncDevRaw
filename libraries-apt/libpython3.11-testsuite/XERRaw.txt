@@ -1,0 +1,6 @@
+(
+"target" -> "libpython3.11-testsuite"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.11.0~rc1-1~22.04.1"
+)

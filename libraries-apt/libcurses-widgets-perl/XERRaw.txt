@@ -1,0 +1,7 @@
+(
+"target" -> "libcurses-widgets-perl"
+"deps" -> { "libcurses-perl" }
+"mode" -> "apt"
+"version" -> "1.997-7"
+"url" -> "https://metacpan.org/release/CursesWidgets"
+)

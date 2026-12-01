@@ -1,0 +1,7 @@
+(
+"target" -> "libboinc7"
+"deps" -> { "libc6"; "libgcc-s1"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "7.18.1+dfsg-4"
+"url" -> "https://boinc.berkeley.edu/"
+)

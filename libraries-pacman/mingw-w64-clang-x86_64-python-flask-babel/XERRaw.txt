@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-flask-babel"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-babel"; "mingw-w64-clang-x86_64-python-flask"; "mingw-w64-clang-x86_64-python-jinja"; "mingw-w64-clang-x86_64-python-pytz" }
+"mode" -> "pacman"
+"version" -> "4.0.0-4"
+"url" -> "https://python-babel.github.io/flask-babel/"
+)

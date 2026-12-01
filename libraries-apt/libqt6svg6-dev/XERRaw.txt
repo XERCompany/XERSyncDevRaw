@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6svg6-dev"
+"deps" -> { "libqt6svg6"; "libqt6svgwidgets6" }
+"mode" -> "apt"
+"version" -> "6.2.4-1ubuntu1"
+"url" -> "https://www.qt.io/developers/"
+)

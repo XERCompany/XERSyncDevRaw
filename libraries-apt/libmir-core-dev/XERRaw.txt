@@ -1,0 +1,7 @@
+(
+"target" -> "libmir-core-dev"
+"deps" -> { "libmir-core0" }
+"mode" -> "apt"
+"version" -> "1.0.2-1build3"
+"url" -> "https://github.com/libmir/mir-core"
+)

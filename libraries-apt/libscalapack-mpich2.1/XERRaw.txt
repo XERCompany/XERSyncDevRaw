@@ -1,0 +1,7 @@
+(
+"target" -> "libscalapack-mpich2.1"
+"deps" -> { "libblas3"; "libc6"; "libgcc-s1"; "libgfortran5"; "liblapack3"; "libmpich12" }
+"mode" -> "apt"
+"version" -> "2.1.0-4"
+"url" -> "http://www.netlib.org/scalapack/"
+)

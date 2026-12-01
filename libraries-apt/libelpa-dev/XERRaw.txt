@@ -1,0 +1,7 @@
+(
+"target" -> "libelpa-dev"
+"deps" -> { "libelpa17" }
+"mode" -> "apt"
+"version" -> "2021.11.001-1"
+"url" -> "http://elpa.mpcdf.mpg.de/"
+)

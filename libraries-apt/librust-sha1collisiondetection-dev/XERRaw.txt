@@ -1,0 +1,6 @@
+(
+"target" -> "librust-sha1collisiondetection-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.5-2"
+)

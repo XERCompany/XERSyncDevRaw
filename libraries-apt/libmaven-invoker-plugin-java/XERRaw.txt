@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-invoker-plugin-java"
+"deps" -> { "libbsh-java"; "libcommons-io-java"; "libdoxia-core-java"; "libdoxia-sitetools-java"; "libmaven-artifact-transfer-java"; "libmaven-invoker-java"; "libmaven-reporting-api-java"; "libmaven-reporting-impl-java"; "libmaven-script-interpreter-java"; "libmaven-shared-utils-java"; "libmaven3-core-java"; "libplexus-i18n-java"; "libplexus-interpolation-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "3.0.1-2"
+"url" -> "http://maven.apache.org/plugins/maven-invoker-plugin/"
+)

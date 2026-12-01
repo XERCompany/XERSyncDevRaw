@@ -1,0 +1,7 @@
+(
+"target" -> "libjersey1-json-java"
+"deps" -> { "libjersey1-core-java"; "libjettison-java"; "libjackson-json-java"; "libjaxb-java" }
+"mode" -> "apt"
+"version" -> "1.19.3-7"
+"url" -> "https://jersey.java.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-take-mut-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.2-1"
+"url" -> "https://github.com/Sgeo/take_mut"
+)

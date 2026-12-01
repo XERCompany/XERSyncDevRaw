@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libbacktrace"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "r115.1db8564-2"
+"url" -> "https://github.com/ianlancetaylor/libbacktrace"
+)

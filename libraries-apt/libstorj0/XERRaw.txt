@@ -1,0 +1,7 @@
+(
+"target" -> "libstorj0"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libjson-c5"; "libnettle8"; "libuv1" }
+"mode" -> "apt"
+"version" -> "1.0.3-1.2"
+"url" -> "https://github.com/Storj/libstorj"
+)

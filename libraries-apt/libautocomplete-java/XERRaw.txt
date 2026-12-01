@@ -1,0 +1,7 @@
+(
+"target" -> "libautocomplete-java"
+"deps" -> { "librsyntaxtextarea-java" }
+"mode" -> "apt"
+"version" -> "2.5.3-1"
+"url" -> "https://github.com/bobbylight/AutoComplete"
+)

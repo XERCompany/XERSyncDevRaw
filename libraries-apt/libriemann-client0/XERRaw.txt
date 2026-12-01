@@ -1,0 +1,7 @@
+(
+"target" -> "libriemann-client0"
+"deps" -> { "libc6"; "libgnutls30"; "libprotobuf-c1" }
+"mode" -> "apt"
+"version" -> "1.10.4-2build2"
+"url" -> "https://git.madhouse-project.org/algernon/riemann-c-client"
+)

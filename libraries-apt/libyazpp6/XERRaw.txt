@@ -1,0 +1,7 @@
+(
+"target" -> "libyazpp6"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libyaz5" }
+"mode" -> "apt"
+"version" -> "1.6.5-0ubuntu3"
+"url" -> "http://www.indexdata.dk/yazplusplus/"
+)

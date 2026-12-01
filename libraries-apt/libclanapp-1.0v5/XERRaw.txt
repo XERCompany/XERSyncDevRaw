@@ -1,0 +1,7 @@
+(
+"target" -> "libclanapp-1.0v5"
+"deps" -> { "libasound2"; "libc6"; "libgcc-s1"; "libgl1"; "libglu1-mesa"; "libjpeg8"; "libmikmod3"; "libogg0"; "libpng16-16"; "libstdc++6"; "libvorbis0a"; "libx11-6"; "libxi6"; "libxxf86vm1" }
+"mode" -> "apt"
+"version" -> "1.0~svn3827-8"
+"url" -> "https://github.com/sphair/ClanLib"
+)

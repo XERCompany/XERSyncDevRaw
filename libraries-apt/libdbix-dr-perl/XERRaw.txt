@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-dr-perl"
+"deps" -> { "libdbi-perl"; "libmouse-perl" }
+"mode" -> "apt"
+"version" -> "0.32-1.1"
+"url" -> "http://search.cpan.org/dist/DBIx-DR/"
+)

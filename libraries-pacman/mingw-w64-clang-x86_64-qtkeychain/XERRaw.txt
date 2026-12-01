@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-qtkeychain"
+"deps" -> { "mingw-w64-clang-x86_64-qt6-base" }
+"mode" -> "pacman"
+"version" -> "0.18.0-1"
+"url" -> "https://github.com/frankosterfeld/qtkeychain"
+)

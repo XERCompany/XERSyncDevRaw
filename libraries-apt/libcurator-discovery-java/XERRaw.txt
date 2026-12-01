@@ -1,0 +1,7 @@
+(
+"target" -> "libcurator-discovery-java"
+"deps" -> { "libcurator-recipes-java"; "libjackson-json-java" }
+"mode" -> "apt"
+"version" -> "2.7.1-3"
+"url" -> "http://curator.apache.org"
+)

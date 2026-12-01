@@ -1,0 +1,7 @@
+(
+"target" -> "libbuild-helper-maven-plugin-java"
+"deps" -> { "libbsh-java"; "libmaven-file-management-java"; "libmaven3-core-java" }
+"mode" -> "apt"
+"version" -> "3.0.0-1"
+"url" -> "http://www.mojohaus.org/build-helper-maven-plugin/"
+)

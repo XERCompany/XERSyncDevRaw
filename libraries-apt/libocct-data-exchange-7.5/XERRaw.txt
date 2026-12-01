@@ -1,0 +1,7 @@
+(
+"target" -> "libocct-data-exchange-7.5"
+"deps" -> { "libc6"; "libgcc-s1"; "libocct-foundation-7.5"; "libocct-modeling-algorithms-7.5"; "libocct-modeling-data-7.5"; "libocct-ocaf-7.5"; "libocct-visualization-7.5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "7.5.1+dfsg1-2ubuntu1"
+"url" -> "https://www.opencascade.com/"
+)

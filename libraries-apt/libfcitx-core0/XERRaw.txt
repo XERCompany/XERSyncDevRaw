@@ -1,0 +1,7 @@
+(
+"target" -> "libfcitx-core0"
+"deps" -> { "libc6"; "libfcitx-config4"; "libfcitx-utils0" }
+"mode" -> "apt"
+"version" -> "1:4.2.9.8-5"
+"url" -> "https://github.com/fcitx/fcitx"
+)

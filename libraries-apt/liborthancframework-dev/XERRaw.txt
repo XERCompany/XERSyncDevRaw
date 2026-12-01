@@ -1,0 +1,7 @@
+(
+"target" -> "liborthancframework-dev"
+"deps" -> { "liborthancframework1"; "libboost-all-dev"; "libcivetweb-dev"; "libdcmtk-dev"; "libjsoncpp-dev"; "liblua5.3-dev"; "libpugixml-dev"; "libsqlite3-dev" }
+"mode" -> "apt"
+"version" -> "1.10.0+dfsg-1"
+"url" -> "http://www.orthanc-server.com/"
+)

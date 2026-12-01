@@ -1,0 +1,7 @@
+(
+"target" -> "libcurl-ocaml-dev"
+"deps" -> { "libcurl4-gnutls-dev" }
+"mode" -> "apt"
+"version" -> "0.9.2-1build1"
+"url" -> "https://github.com/ygrek/ocurl"
+)

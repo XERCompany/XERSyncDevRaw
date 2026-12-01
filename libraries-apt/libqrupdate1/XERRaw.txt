@@ -1,0 +1,7 @@
+(
+"target" -> "libqrupdate1"
+"deps" -> { "libblas3"; "libc6"; "libgfortran5"; "liblapack3" }
+"mode" -> "apt"
+"version" -> "1.1.2-4"
+"url" -> "https://qrupdate.sourceforge.io/"
+)

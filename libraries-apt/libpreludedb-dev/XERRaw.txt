@@ -1,0 +1,7 @@
+(
+"target" -> "libpreludedb-dev"
+"deps" -> { "libpreludedb7"; "libpreludedbcpp2"; "libprelude-dev" }
+"mode" -> "apt"
+"version" -> "5.2.0-2build1"
+"url" -> "https://www.prelude-siem.org/"
+)

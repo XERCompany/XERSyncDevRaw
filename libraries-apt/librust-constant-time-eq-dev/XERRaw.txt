@@ -1,0 +1,6 @@
+(
+"target" -> "librust-constant-time-eq-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.5-1"
+)

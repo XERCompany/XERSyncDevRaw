@@ -1,0 +1,7 @@
+(
+"target" -> "libkarma-cil-dev"
+"deps" -> { "libkarma-cil" }
+"mode" -> "apt"
+"version" -> "0.1.2-6"
+"url" -> "https://www.freakysoft.de/libkarma/"
+)

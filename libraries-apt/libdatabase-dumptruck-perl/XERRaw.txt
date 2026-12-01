@@ -1,0 +1,7 @@
+(
+"target" -> "libdatabase-dumptruck-perl"
+"deps" -> { "libdbd-sqlite3-perl"; "libdbi-perl"; "libjson-perl" }
+"mode" -> "apt"
+"version" -> "1.2-3"
+"url" -> "https://metacpan.org/release/Database-DumpTruck"
+)

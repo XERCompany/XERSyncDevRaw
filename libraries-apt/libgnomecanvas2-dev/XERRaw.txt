@@ -1,0 +1,6 @@
+(
+"target" -> "libgnomecanvas2-dev"
+"deps" -> { "libart-2.0-dev"; "libgail-dev"; "libgnomecanvas2-0"; "libgtk2.0-dev" }
+"mode" -> "apt"
+"version" -> "2.30.3-4build1"
+)

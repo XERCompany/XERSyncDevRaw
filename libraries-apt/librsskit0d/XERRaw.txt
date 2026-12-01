@@ -1,0 +1,7 @@
+(
+"target" -> "librsskit0d"
+"deps" -> { "libc6"; "libgnustep-base1.28"; "libobjc4" }
+"mode" -> "apt"
+"version" -> "0.4-1build5"
+"url" -> "http://gap.nongnu.org/grr/"
+)

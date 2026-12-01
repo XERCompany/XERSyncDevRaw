@@ -1,0 +1,7 @@
+(
+"target" -> "libclang-perl"
+"deps" -> { "libc6"; "libclang1-13" }
+"mode" -> "apt"
+"version" -> "0.09-5build1"
+"url" -> "https://metacpan.org/release/Clang"
+)

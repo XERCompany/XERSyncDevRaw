@@ -1,0 +1,7 @@
+(
+"target" -> "libnetcdf-cxx-legacy-dev"
+"deps" -> { "libnetcdf-c++4"; "libnetcdf-dev" }
+"mode" -> "apt"
+"version" -> "4.2-12build1"
+"url" -> "http://www.unidata.ucar.edu/software/netcdf/"
+)

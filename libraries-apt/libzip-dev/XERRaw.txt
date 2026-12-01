@@ -1,0 +1,7 @@
+(
+"target" -> "libzip-dev"
+"deps" -> { "libzip4" }
+"mode" -> "apt"
+"version" -> "1.7.3-1ubuntu2"
+"url" -> "https://libzip.org"
+)

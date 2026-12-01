@@ -1,0 +1,7 @@
+(
+"target" -> "libyang2"
+"deps" -> { "libc6"; "libpcre2-8-0" }
+"mode" -> "apt"
+"version" -> "2.0.112-6ubuntu2"
+"url" -> "https://github.com/CESNET/libyang/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-functional-red-black-tree"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.1+20181105-5"
+"url" -> "https://github.com/mikolalysenko/functional-red-black-tree"
+)

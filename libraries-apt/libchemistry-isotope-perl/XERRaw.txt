@@ -1,0 +1,7 @@
+(
+"target" -> "libchemistry-isotope-perl"
+"deps" -> { "libtest-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.11-2"
+"url" -> "https://metacpan.org/release/Chemistry-Isotope"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libaugeas0"
+"deps" -> { "libc6"; "libselinux1"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1.13.0-1"
+"url" -> "http://augeas.net/"
+)

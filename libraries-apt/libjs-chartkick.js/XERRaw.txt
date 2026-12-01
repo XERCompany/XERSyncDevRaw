@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-chartkick.js"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.1.0-1"
+"url" -> "https://github.com/ankane/chartkick.js"
+)

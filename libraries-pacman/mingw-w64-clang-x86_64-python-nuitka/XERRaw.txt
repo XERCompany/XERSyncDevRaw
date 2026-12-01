@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-nuitka"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-ordered-set"; "mingw-w64-clang-x86_64-python-zstandard" }
+"mode" -> "pacman"
+"version" -> "4.4-1"
+"url" -> "https://www.nuitka.net/"
+)

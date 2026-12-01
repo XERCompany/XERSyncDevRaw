@@ -1,0 +1,7 @@
+(
+"target" -> "libpolyml-dev"
+"deps" -> { "libpolyml9" }
+"mode" -> "apt"
+"version" -> "5.7.1-4ubuntu1"
+"url" -> "http://www.polyml.org"
+)

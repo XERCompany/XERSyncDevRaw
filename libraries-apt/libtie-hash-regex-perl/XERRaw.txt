@@ -1,0 +1,7 @@
+(
+"target" -> "libtie-hash-regex-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.14-1"
+"url" -> "https://metacpan.org/release/Tie-Hash-Regex"
+)

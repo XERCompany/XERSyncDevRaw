@@ -1,0 +1,6 @@
+(
+"target" -> "libdebconfclient0-dev"
+"deps" -> { "libdebconfclient0" }
+"mode" -> "apt"
+"version" -> "0.261ubuntu1"
+)

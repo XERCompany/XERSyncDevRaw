@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-latex-perl"
+"deps" -> { "liblatex-driver-perl"; "liblatex-encode-perl"; "liblatex-table-perl"; "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "3.12-1"
+"url" -> "https://metacpan.org/release/Template-Plugin-Latex"
+)

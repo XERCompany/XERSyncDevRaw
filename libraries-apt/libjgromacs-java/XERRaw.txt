@@ -1,0 +1,7 @@
+(
+"target" -> "libjgromacs-java"
+"deps" -> { "libjama-java" }
+"mode" -> "apt"
+"version" -> "1.0-1.1"
+"url" -> "http://nanomed.bioch.ox.ac.uk/jgromacs/"
+)

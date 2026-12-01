@@ -1,0 +1,7 @@
+(
+"target" -> "libafflib-dev"
+"deps" -> { "libafflib0v5" }
+"mode" -> "apt"
+"version" -> "3.7.19-2build1"
+"url" -> "https://github.com/sshock/AFFLIBv3"
+)

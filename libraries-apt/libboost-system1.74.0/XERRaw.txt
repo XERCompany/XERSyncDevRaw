@@ -1,0 +1,7 @@
+(
+"target" -> "libboost-system1.74.0"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.74.0-14ubuntu3"
+"url" -> "http://www.boost.org/libs/system/"
+)

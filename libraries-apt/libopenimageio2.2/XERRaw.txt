@@ -1,0 +1,7 @@
+(
+"target" -> "libopenimageio2.2"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libboost-filesystem1.74.0"; "libboost-thread1.74.0"; "libc6"; "libdcmtk16"; "libfreetype6"; "libgcc-s1"; "libgif7"; "libheif1"; "libilmbase25"; "libjpeg8"; "libopencolorio1v5"; "libopencv-core4.5d"; "libopencv-imgproc4.5d"; "libopencv-videoio4.5d"; "libopenexr25"; "libopenjp2-7"; "libopenvdb8.1"; "libpng16-16"; "libraw20"; "libsquish0"; "libstdc++6"; "libswscale5"; "libtiff5"; "libwebp7"; "libwebpdemux2" }
+"mode" -> "apt"
+"version" -> "2.2.18.0+dfsg-1ubuntu2"
+"url" -> "http://www.openimageio.org/"
+)

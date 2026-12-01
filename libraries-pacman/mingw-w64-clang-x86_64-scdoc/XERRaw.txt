@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-scdoc"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.11.5-1"
+"url" -> "https://git.sr.ht/~sircmpwn/scdoc"
+)

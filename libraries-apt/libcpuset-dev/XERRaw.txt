@@ -1,0 +1,7 @@
+(
+"target" -> "libcpuset-dev"
+"deps" -> { "libbitmask-dev"; "libcpuset1" }
+"mode" -> "apt"
+"version" -> "1.0-6"
+"url" -> "http://oss.sgi.com/projects/cpusets/"
+)

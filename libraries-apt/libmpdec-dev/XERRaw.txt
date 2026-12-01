@@ -1,0 +1,7 @@
+(
+"target" -> "libmpdec-dev"
+"deps" -> { "libmpdec3" }
+"mode" -> "apt"
+"version" -> "2.5.1-2build2"
+"url" -> "https://www.bytereef.org/mpdecimal/index.html"
+)

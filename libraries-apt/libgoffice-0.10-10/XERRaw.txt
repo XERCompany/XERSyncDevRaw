@@ -1,0 +1,7 @@
+(
+"target" -> "libgoffice-0.10-10"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgsf-1-114"; "libgtk-3-0"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "librsvg2-2"; "libxml2"; "libxslt1.1"; "libgoffice-0.10-10-common" }
+"mode" -> "apt"
+"version" -> "0.10.51-1"
+"url" -> "https://wiki.gnome.org/Attic/GnomeOffice"
+)

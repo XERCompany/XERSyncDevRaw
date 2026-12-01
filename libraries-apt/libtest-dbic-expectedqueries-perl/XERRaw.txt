@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-dbic-expectedqueries-perl"
+"deps" -> { "libautobox-core-perl"; "libautobox-transform-perl"; "libdbix-class-perl"; "libdevel-stacktrace-perl"; "libexporter-tiny-perl"; "libmoo-perl"; "libtest-simple-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "2.002-2"
+"url" -> "https://metacpan.org/release/Test-DBIC-ExpectedQueries"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvalidation-class-perl"
+"deps" -> { "libclone-perl"; "libhash-flatten-perl"; "libhash-merge-perl"; "liblist-moreutils-perl"; "libmodule-find-perl"; "libmodule-runtime-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "7.900057-2"
+"url" -> "https://metacpan.org/release/Validation-Class"
+)

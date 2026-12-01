@@ -1,0 +1,7 @@
+(
+"target" -> "libcamel-1.2-63"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgssapi-krb5-2"; "libicu70"; "libnspr4"; "libnss3"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "3.44.4-0ubuntu1.2"
+"url" -> "https://wiki.gnome.org/Apps/Evolution"
+)

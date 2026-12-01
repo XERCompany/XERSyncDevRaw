@@ -1,0 +1,7 @@
+(
+"target" -> "libxapian-jni"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libxapian30" }
+"mode" -> "apt"
+"version" -> "1.4.18-2build3"
+"url" -> "https://xapian.org/"
+)

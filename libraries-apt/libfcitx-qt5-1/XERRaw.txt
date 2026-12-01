@@ -1,0 +1,7 @@
+(
+"target" -> "libfcitx-qt5-1"
+"deps" -> { "libfcitx-qt5-data"; "libc6"; "libfcitx-config4"; "libfcitx-utils0"; "libgcc-s1"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.2.7-1.2build1"
+"url" -> "https://www.fcitx-im.org"
+)

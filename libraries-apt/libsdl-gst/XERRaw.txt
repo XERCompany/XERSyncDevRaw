@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl-gst"
+"deps" -> { "libc6"; "libsdl1.2debian"; "libgtk2-gst"; "libgl-gst" }
+"mode" -> "apt"
+"version" -> "3.2.5-1.3ubuntu1"
+"url" -> "http://smalltalk.gnu.org"
+)

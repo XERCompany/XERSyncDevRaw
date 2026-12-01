@@ -1,0 +1,7 @@
+(
+"target" -> "libcvc0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libpulse-mainloop-glib0"; "libpulse0" }
+"mode" -> "apt"
+"version" -> "5.2.1-1"
+"url" -> "http://cinnamon.linuxmint.com/"
+)

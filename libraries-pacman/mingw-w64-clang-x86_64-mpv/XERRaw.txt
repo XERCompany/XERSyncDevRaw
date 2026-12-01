@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mpv"
+"deps" -> { "mingw-w64-clang-x86_64-ffmpeg"; "mingw-w64-clang-x86_64-lcms2"; "mingw-w64-clang-x86_64-libarchive"; "mingw-w64-clang-x86_64-libass"; "mingw-w64-clang-x86_64-libbluray"; "mingw-w64-clang-x86_64-libcaca"; "mingw-w64-clang-x86_64-libcdio-paranoia"; "mingw-w64-clang-x86_64-libcdio"; "mingw-w64-clang-x86_64-libdvdnav"; "mingw-w64-clang-x86_64-libdvdread"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libplacebo"; "mingw-w64-clang-x86_64-libsixel"; "mingw-w64-clang-x86_64-lua51"; "mingw-w64-clang-x86_64-mujs"; "mingw-w64-clang-x86_64-rubberband"; "mingw-w64-clang-x86_64-shaderc"; "mingw-w64-clang-x86_64-spirv-cross"; "mingw-w64-clang-x86_64-uchardet"; "mingw-w64-clang-x86_64-vapoursynth" }
+"mode" -> "pacman"
+"version" -> "0.42.0-2"
+"url" -> "https://mpv.io/"
+)

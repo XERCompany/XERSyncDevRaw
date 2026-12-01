@@ -1,0 +1,7 @@
+(
+"target" -> "libbase-ocaml"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.14.2-1build1"
+"url" -> "https://github.com/janestreet/base"
+)

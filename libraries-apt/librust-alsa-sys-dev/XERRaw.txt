@@ -1,0 +1,6 @@
+(
+"target" -> "librust-alsa-sys-dev"
+"deps" -> { "libasound2-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0-2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmpfr6"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "4.1.0-3build3"
+"url" -> "https://www.mpfr.org/"
+)

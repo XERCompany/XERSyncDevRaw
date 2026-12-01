@@ -1,0 +1,7 @@
+(
+"target" -> "libopenfoam"
+"deps" -> { "libboost-system1.74.0"; "libc6"; "libfftw3-double3"; "libgcc-s1"; "libopenmpi3"; "libptscotch-6.1"; "libscotch-6.1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1912.200626-1"
+"url" -> "http://openfoam.com"
+)

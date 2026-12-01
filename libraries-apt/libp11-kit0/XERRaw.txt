@@ -1,0 +1,7 @@
+(
+"target" -> "libp11-kit0"
+"deps" -> { "libc6"; "libffi8" }
+"mode" -> "apt"
+"version" -> "0.24.0-6ubuntu0.1"
+"url" -> "https://p11-glue.github.io/p11-glue/p11-kit.html"
+)

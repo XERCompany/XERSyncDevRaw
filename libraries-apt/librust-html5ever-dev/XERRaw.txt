@@ -1,0 +1,6 @@
+(
+"target" -> "librust-html5ever-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.25.1-1build1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfgetdata6"
+"deps" -> { "libgetdata8"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.11.0-3ubuntu1"
+"url" -> "https://getdata.sourceforge.net/"
+)

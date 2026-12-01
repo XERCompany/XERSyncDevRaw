@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-requiressl-perl"
+"deps" -> { "libcgi-application-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2.1"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-RequireSSL"
+)

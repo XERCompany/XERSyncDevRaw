@@ -1,0 +1,7 @@
+(
+"target" -> "libcolorpicker-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-3"
+"url" -> "https://github.com/dheid/colorpicker"
+)

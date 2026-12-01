@@ -1,0 +1,7 @@
+(
+"target" -> "libperl6-say-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.16-1"
+"url" -> "https://metacpan.org/release/Perl6-Say"
+)

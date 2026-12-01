@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gass-transfer-dev"
+"deps" -> { "libglobus-gass-transfer2"; "libglobus-common-dev"; "libglobus-gssapi-gsi-dev"; "libglobus-gss-assist-dev"; "libglobus-io-dev" }
+"mode" -> "apt"
+"version" -> "9.3-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

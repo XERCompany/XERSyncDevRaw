@@ -1,0 +1,7 @@
+(
+"target" -> "libscalar-properties-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.100860-1"
+"url" -> "https://metacpan.org/release/Scalar-Properties"
+)

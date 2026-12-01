@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-codemirror"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.65.0+~cs5.83.9-1"
+"url" -> "https://codemirror.net/"
+)

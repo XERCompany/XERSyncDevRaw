@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-impress"
+"deps" -> { "libreoffice-common"; "libreoffice-core"; "libreoffice-draw"; "libc6"; "libepoxy0"; "libetonyek-0.1-1"; "libgcc-s1"; "libmwaw-0.3-3"; "libodfgen-0.1-1"; "librevenge-0.0-0"; "libstdc++6"; "libuno-cppu3"; "libuno-cppuhelpergcc3-3"; "libuno-sal3"; "libuno-salhelpergcc3-3" }
+"mode" -> "apt"
+"version" -> "1:7.3.7-0ubuntu0.22.04.13"
+"url" -> "http://www.libreoffice.org"
+)

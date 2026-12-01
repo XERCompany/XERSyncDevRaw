@@ -1,0 +1,7 @@
+(
+"target" -> "libopencv-videoio-dev"
+"deps" -> { "libswresample-dev"; "libgphoto2-dev"; "libopencv-imgcodecs-dev"; "libopencv-videoio4.5d" }
+"mode" -> "apt"
+"version" -> "4.5.4+dfsg-9ubuntu4"
+"url" -> "https://opencv.org"
+)

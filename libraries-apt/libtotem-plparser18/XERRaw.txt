@@ -1,0 +1,6 @@
+(
+"target" -> "libtotem-plparser18"
+"deps" -> { "libarchive13"; "libc6"; "libgcrypt20"; "libglib2.0-0"; "libxml2"; "libtotem-plparser-common" }
+"mode" -> "apt"
+"version" -> "3.26.6-1build1"
+)

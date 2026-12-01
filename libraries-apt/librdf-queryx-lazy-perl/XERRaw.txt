@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-queryx-lazy-perl"
+"deps" -> { "librdf-query-perl"; "libcommon-sense-perl" }
+"mode" -> "apt"
+"version" -> "0.003-1.1"
+"url" -> "https://metacpan.org/release/RDF-QueryX-Lazy"
+)

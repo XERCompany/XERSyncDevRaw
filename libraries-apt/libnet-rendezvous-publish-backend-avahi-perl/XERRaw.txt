@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-rendezvous-publish-backend-avahi-perl"
+"deps" -> { "libnet-dbus-perl"; "libnet-rendezvous-publish-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2.1"
+"url" -> "https://metacpan.org/release/Net-Rendezvous-Publish-Backend-Avahi"
+)

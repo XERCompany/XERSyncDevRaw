@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-lrdragndrop"
+"deps" -> { "libjs-angularjs" }
+"mode" -> "apt"
+"version" -> "1.0.2-2.1"
+"url" -> "https://github.com/lorenzofox3/lrDragNDrop"
+)

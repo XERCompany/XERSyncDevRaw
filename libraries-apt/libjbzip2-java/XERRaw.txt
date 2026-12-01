@@ -1,0 +1,7 @@
+(
+"target" -> "libjbzip2-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.1-7"
+"url" -> "https://github.com/routeKIT/jbzip2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmstch-dev"
+"deps" -> { "libboost-dev" }
+"mode" -> "apt"
+"version" -> "1.0.2-3"
+"url" -> "https://github.com/no1msd/mstch"
+)

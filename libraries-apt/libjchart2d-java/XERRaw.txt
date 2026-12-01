@@ -1,0 +1,7 @@
+(
+"target" -> "libjchart2d-java"
+"deps" -> { "libjide-oss-java"; "libxmlgraphics-commons-java" }
+"mode" -> "apt"
+"version" -> "3.2.2+dfsg2-3"
+"url" -> "http://jchart2d.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdart-optimizer-ipopt-dev"
+"deps" -> { "libdart-dev"; "libdart-optimizer-ipopt6.12" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

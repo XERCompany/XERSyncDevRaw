@@ -1,0 +1,6 @@
+(
+"target" -> "libc6-dbg-sparc64-cross"
+"deps" -> { "libc6-sparc64-cross" }
+"mode" -> "apt"
+"version" -> "2.35-0ubuntu3cross4"
+)

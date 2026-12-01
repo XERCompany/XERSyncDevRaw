@@ -1,0 +1,7 @@
+(
+"target" -> "libsms-send-aql-perl"
+"deps" -> { "libsms-aql-perl"; "libsms-send-perl" }
+"mode" -> "apt"
+"version" -> "0.03-1.1"
+"url" -> "https://metacpan.org/release/SMS-Send-AQL"
+)

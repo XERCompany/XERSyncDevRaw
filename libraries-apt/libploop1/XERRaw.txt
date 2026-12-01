@@ -1,0 +1,7 @@
+(
+"target" -> "libploop1"
+"deps" -> { "libc6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1.15-9"
+"url" -> "https://wiki.openvz.org/Ploop"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libenchant-2-2"
+"deps" -> { "libaspell15"; "libc6"; "libgcc-s1"; "libglib2.0-0"; "libhunspell-1.7-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.3.2-1ubuntu2"
+"url" -> "https://abiword.github.io/enchant/"
+)

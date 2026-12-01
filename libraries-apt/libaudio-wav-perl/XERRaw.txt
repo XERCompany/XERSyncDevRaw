@@ -1,0 +1,7 @@
+(
+"target" -> "libaudio-wav-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14-2.1"
+"url" -> "https://metacpan.org/release/Audio-Wav"
+)

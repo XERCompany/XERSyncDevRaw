@@ -1,0 +1,7 @@
+(
+"target" -> "libisoburn-dev"
+"deps" -> { "libisoburn1"; "libisofs-dev"; "libburn-dev" }
+"mode" -> "apt"
+"version" -> "1.5.4-2"
+"url" -> "http://libburnia-project.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libscrypt0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.21-3"
+"url" -> "http://www.lolware.net/libscrypt.html"
+)

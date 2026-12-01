@@ -1,0 +1,7 @@
+(
+"target" -> "libregexp-pattern-defhash-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.001-2"
+"url" -> "https://metacpan.org/release/Regexp-Pattern-DefHash"
+)

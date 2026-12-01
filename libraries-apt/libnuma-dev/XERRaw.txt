@@ -1,0 +1,7 @@
+(
+"target" -> "libnuma-dev"
+"deps" -> { "libnuma1"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "2.0.14-3ubuntu2"
+"url" -> "https://github.com/numactl/numactl"
+)

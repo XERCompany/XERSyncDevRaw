@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-formbuilder-source-yaml-perl"
+"deps" -> { "libcgi-formbuilder-perl"; "libcgi-pm-perl"; "libyaml-syck-perl" }
+"mode" -> "apt"
+"version" -> "1.0.8-4.1"
+"url" -> "https://metacpan.org/release/CGI-FormBuilder-Source-YAML"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-uuid-libuuid-perl"
+"deps" -> { "libc6"; "libuuid1"; "libasa-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.05-3build5"
+"url" -> "https://metacpan.org/release/Data-UUID-LibUUID"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-flask-sqlalchemy-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.1.1-4"
+"url" -> "https://github.com/pallets-eco/flask-sqlalchemy"
+)

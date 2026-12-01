@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-glibmm-2.68"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-libsigc++-3.0" }
+"mode" -> "pacman"
+"version" -> "2.90.0-1"
+"url" -> "https://gnome.pages.gitlab.gnome.org/glibmm/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libreadonly-tiny-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4-2"
+"url" -> "https://metacpan.org/release/Readonly-Tiny"
+)

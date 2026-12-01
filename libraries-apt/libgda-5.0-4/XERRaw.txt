@@ -1,0 +1,7 @@
+(
+"target" -> "libgda-5.0-4"
+"deps" -> { "libgda-5.0-common"; "libc6"; "libglib2.0-0"; "libsoup2.4-1"; "libxml2"; "libxslt1.1" }
+"mode" -> "apt"
+"version" -> "5.2.10-2"
+"url" -> "http://www.gnome-db.org/"
+)

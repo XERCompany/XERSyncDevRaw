@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gplugin"
+"deps" -> { "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gtk3" }
+"mode" -> "pacman"
+"version" -> "0.29.0-6"
+"url" -> "https://keep.imfreedom.org/gplugin/gplugin"
+)

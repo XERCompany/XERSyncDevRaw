@@ -1,0 +1,7 @@
+(
+"target" -> "libgdome2-ocaml-dev"
+"deps" -> { "libgdome2-dev"; "libgdome2-ocaml" }
+"mode" -> "apt"
+"version" -> "0.2.6-7build5"
+"url" -> "http://gmetadom.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcompress-raw-lzma-perl"
+"deps" -> { "libc6"; "liblzma5" }
+"mode" -> "apt"
+"version" -> "2.101-1build1"
+"url" -> "https://metacpan.org/release/Compress-Raw-Lzma"
+)

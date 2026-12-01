@@ -1,0 +1,7 @@
+(
+"target" -> "libsweble-wikitext-java"
+"deps" -> { "libcommons-io-java"; "libcommons-lang3-java"; "libsweble-common-java"; "libxtc-rats-java" }
+"mode" -> "apt"
+"version" -> "3.1.9-2"
+"url" -> "https://oss.cs.fau.de/research/research-resources/sweble-wikitext/"
+)

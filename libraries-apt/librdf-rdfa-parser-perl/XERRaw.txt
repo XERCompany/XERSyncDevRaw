@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-rdfa-parser-perl"
+"deps" -> { "libcommon-sense-perl"; "libfile-sharedir-perl"; "libhtml-html5-parser-perl"; "libhtml-html5-sanity-perl"; "libossp-uuid-perl"; "librdf-trine-perl"; "liburi-perl"; "libwww-perl"; "libxml-libxml-perl"; "libxml-regexp-perl" }
+"mode" -> "apt"
+"version" -> "1.097-2"
+"url" -> "https://metacpan.org/release/RDF-RDFa-Parser"
+)

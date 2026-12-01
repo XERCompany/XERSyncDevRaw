@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-bcrypt"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "5.0.0-3"
+"url" -> "https://github.com/pyca/bcrypt/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtss2-tctildr0"
+"deps" -> { "libtss2-tcti-cmd0"; "libtss2-tcti-device0"; "libtss2-tcti-mssim0"; "libtss2-tcti-swtpm0"; "libc6" }
+"mode" -> "apt"
+"version" -> "3.2.0-1ubuntu1.1"
+"url" -> "https://github.com/tpm2-software/tpm2-tss"
+)

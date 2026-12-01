@@ -1,0 +1,7 @@
+(
+"target" -> "libdockapp-dev"
+"deps" -> { "libdockapp3"; "libx11-dev"; "libxext-dev"; "libxpm-dev" }
+"mode" -> "apt"
+"version" -> "1:0.7.3-2"
+"url" -> "https://www.dockapps.net/libdockapp"
+)

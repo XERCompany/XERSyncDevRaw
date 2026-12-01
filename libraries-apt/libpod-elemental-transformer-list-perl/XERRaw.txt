@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-elemental-transformer-list-perl"
+"deps" -> { "libmoose-perl"; "libnamespace-autoclean-perl"; "libpod-elemental-perl" }
+"mode" -> "apt"
+"version" -> "0.102000-1.1"
+"url" -> "https://metacpan.org/release/Pod-Elemental-Transformer-List"
+)

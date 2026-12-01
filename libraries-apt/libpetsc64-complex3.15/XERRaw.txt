@@ -1,0 +1,7 @@
+(
+"target" -> "libpetsc64-complex3.15"
+"deps" -> { "libamd2"; "libblas3"; "libc6"; "libcholmod3"; "libfftw3-double3"; "libfftw3-mpi3"; "libgcc-s1"; "libgfortran5"; "libhdf5-openmpi-103-1"; "libklu1"; "liblapack3"; "libmumps-64pord-5.4"; "libopenmpi3"; "libptscotch-6.1"; "libscalapack-openmpi2.1"; "libumfpack5"; "libx11-6"; "libyaml-0-2" }
+"mode" -> "apt"
+"version" -> "3.15.5+dfsg1-1build2"
+"url" -> "http://www.mcs.anl.gov/petsc"
+)

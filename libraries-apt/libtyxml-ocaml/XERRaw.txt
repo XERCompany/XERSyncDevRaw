@@ -1,0 +1,7 @@
+(
+"target" -> "libtyxml-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.5.0-1build2"
+"url" -> "https://ocsigen.org/tyxml"
+)

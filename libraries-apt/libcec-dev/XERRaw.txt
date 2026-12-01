@@ -1,0 +1,7 @@
+(
+"target" -> "libcec-dev"
+"deps" -> { "libcec6" }
+"mode" -> "apt"
+"version" -> "6.0.2-1ubuntu2"
+"url" -> "http://libcec.pulse-eight.com/"
+)

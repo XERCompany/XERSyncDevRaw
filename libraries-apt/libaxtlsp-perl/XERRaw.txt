@@ -1,0 +1,7 @@
+(
+"target" -> "libaxtlsp-perl"
+"deps" -> { "libaxtls1"; "libc6"; "libperl5.34" }
+"mode" -> "apt"
+"version" -> "2.1.5+ds-1build2"
+"url" -> "http://axtls.sourceforge.net/"
+)

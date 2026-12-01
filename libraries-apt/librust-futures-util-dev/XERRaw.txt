@@ -1,0 +1,7 @@
+(
+"target" -> "librust-futures-util-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.17-3"
+"url" -> "https://rust-lang.github.io/futures-rs"
+)

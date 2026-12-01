@@ -1,0 +1,6 @@
+(
+"target" -> "libjs-jquery-metadata"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "12-3"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-ml-dev"
+"deps" -> { "libnvidia-compute-495" }
+"mode" -> "apt"
+"version" -> "11.5.50~11.5.1-1ubuntu1"
+"url" -> "https://developer.nvidia.com/nvidia-management-library-NVML"
+)

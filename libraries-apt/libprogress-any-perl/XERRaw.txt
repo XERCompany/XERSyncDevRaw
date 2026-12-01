@@ -1,0 +1,7 @@
+(
+"target" -> "libprogress-any-perl"
+"deps" -> { "libtime-duration-perl" }
+"mode" -> "apt"
+"version" -> "0.219-1"
+"url" -> "https://metacpan.org/release/Progress-Any"
+)

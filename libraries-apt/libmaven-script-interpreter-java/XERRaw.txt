@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-script-interpreter-java"
+"deps" -> { "libbsh-java"; "libmaven-shared-utils-java"; "libmaven3-core-java"; "libplexus-component-annotations-java" }
+"mode" -> "apt"
+"version" -> "1.2-1"
+"url" -> "https://maven.apache.org/shared/maven-script-interpreter/"
+)

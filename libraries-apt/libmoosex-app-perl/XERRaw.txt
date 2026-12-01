@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-app-perl"
+"deps" -> { "libmodule-pluggable-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libpod-elemental-perl" }
+"mode" -> "apt"
+"version" -> "1.42-1"
+"url" -> "https://metacpan.org/release/MooseX-App"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgdm-dev"
+"deps" -> { "libgdm1"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "42.0-1ubuntu7.22.04.4"
+"url" -> "https://wiki.gnome.org/Projects/GDM/"
+)

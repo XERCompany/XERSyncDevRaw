@@ -1,0 +1,7 @@
+(
+"target" -> "libaria2-0-dev"
+"deps" -> { "libaria2-0" }
+"mode" -> "apt"
+"version" -> "1.36.0-1"
+"url" -> "https://aria2.github.io/"
+)

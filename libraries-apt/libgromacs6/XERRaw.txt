@@ -1,0 +1,7 @@
+(
+"target" -> "libgromacs6"
+"deps" -> { "libblas3"; "libc6"; "libfftw3-double3"; "libfftw3-single3"; "libgcc-s1"; "libgomp1"; "libhwloc15"; "liblapack3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2021.4-2"
+"url" -> "https://www.gromacs.org/"
+)

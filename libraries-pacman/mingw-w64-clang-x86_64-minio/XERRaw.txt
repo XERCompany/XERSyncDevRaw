@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-minio"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2025.10.15-2"
+"url" -> "https://minio.io"
+)

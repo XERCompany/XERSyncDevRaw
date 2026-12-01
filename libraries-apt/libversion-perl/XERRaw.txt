@@ -1,0 +1,7 @@
+(
+"target" -> "libversion-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:0.9929-1build1"
+"url" -> "https://metacpan.org/release/version"
+)

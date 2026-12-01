@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-templates"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.20120814-0ubuntu3"
+"url" -> "https://www.libreoffice.org/"
+)

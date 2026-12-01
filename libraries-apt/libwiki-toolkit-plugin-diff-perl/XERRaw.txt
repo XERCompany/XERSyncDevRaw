@@ -1,0 +1,7 @@
+(
+"target" -> "libwiki-toolkit-plugin-diff-perl"
+"deps" -> { "libwiki-toolkit-perl"; "libvcs-lite-perl"; "libparams-validate-perl" }
+"mode" -> "apt"
+"version" -> "0.12-4"
+"url" -> "https://metacpan.org/release/Wiki-Toolkit-Plugin-Diff/"
+)

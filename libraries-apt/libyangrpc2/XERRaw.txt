@@ -1,0 +1,7 @@
+(
+"target" -> "libyangrpc2"
+"deps" -> { "libc6"; "libreadline8"; "libyuma2"; "libyuma-base" }
+"mode" -> "apt"
+"version" -> "2.12-1build1"
+"url" -> "https://yuma123.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsanlock-client1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.8.4-1build2"
+"url" -> "https://www.pagure.io/sanlock/"
+)

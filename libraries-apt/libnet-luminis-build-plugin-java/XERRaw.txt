@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-luminis-build-plugin-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.0-3.1"
+"url" -> "https://opensource.luminis.net/wiki/display/SITE/OSGi+Bundle+Ant+Task"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-late-perl"
+"deps" -> { "libmoo-perl"; "libsub-handlesvia-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.100-1"
+"url" -> "https://metacpan.org/release/MooX-late"
+)

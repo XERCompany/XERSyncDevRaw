@@ -1,0 +1,7 @@
+(
+"target" -> "libfreehep-graphicsio-java-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.4+dfsg-3"
+"url" -> "https://freehep.github.com/freehep-vectorgraphics/"
+)

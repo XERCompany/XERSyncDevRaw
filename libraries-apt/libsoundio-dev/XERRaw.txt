@@ -1,0 +1,7 @@
+(
+"target" -> "libsoundio-dev"
+"deps" -> { "libsoundio2" }
+"mode" -> "apt"
+"version" -> "2.0.0-2"
+"url" -> "http://libsound.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtins4.0"
+"deps" -> { "libc6"; "libgcc-s1"; "libpcap0.8"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.0-1build2"
+"url" -> "https://libtins.github.io/"
+)

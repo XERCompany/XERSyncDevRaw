@@ -1,0 +1,7 @@
+(
+"target" -> "libxrdesktop-0.15-0"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgraphene-1.0-0"; "libgtk-3-0"; "libgulkan-0.15-0"; "libgxr-0.15-0"; "libvulkan1" }
+"mode" -> "apt"
+"version" -> "0.15.1-5"
+"url" -> "https://gitlab.freedesktop.org/xrdesktop/xrdesktop/"
+)

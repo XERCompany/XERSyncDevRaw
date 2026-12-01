@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-folly"
+"deps" -> { "mingw-w64-clang-x86_64-bzip2"; "mingw-w64-clang-x86_64-fast_float"; "mingw-w64-clang-x86_64-fmt"; "mingw-w64-clang-x86_64-ng-log"; "mingw-w64-clang-x86_64-jemalloc"; "mingw-w64-clang-x86_64-libunwind"; "mingw-w64-clang-x86_64-libevent"; "mingw-w64-clang-x86_64-libsodium"; "mingw-w64-clang-x86_64-lz4"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-snappy"; "mingw-w64-clang-x86_64-xz"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "2026.11.23.00-1"
+"url" -> "https://github.com/facebook/folly"
+)

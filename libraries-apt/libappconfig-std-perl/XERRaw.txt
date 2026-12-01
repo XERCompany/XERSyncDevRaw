@@ -1,0 +1,7 @@
+(
+"target" -> "libappconfig-std-perl"
+"deps" -> { "libappconfig-perl" }
+"mode" -> "apt"
+"version" -> "1.10-1"
+"url" -> "https://metacpan.org/release/AppConfig-Std"
+)

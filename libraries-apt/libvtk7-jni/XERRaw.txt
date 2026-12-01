@@ -1,0 +1,7 @@
+(
+"target" -> "libvtk7-jni"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libvtk7.1p" }
+"mode" -> "apt"
+"version" -> "7.1.1+dfsg2-10.1build1"
+"url" -> "http://www.vtk.org/"
+)

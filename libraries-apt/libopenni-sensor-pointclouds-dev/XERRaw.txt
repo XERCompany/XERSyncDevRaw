@@ -1,0 +1,6 @@
+(
+"target" -> "libopenni-sensor-pointclouds-dev"
+"deps" -> { "libopenni-sensor-pointclouds0" }
+"mode" -> "apt"
+"version" -> "5.1.0.41.9-4"
+)

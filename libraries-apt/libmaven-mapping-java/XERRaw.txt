@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-mapping-java"
+"deps" -> { "libmaven3-core-java"; "libplexus-interpolation-java" }
+"mode" -> "apt"
+"version" -> "3.0.0-1.1"
+"url" -> "http://maven.apache.org/shared/maven-mapping/"
+)

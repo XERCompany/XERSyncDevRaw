@@ -1,0 +1,7 @@
+(
+"target" -> "libfontconfig1-dev"
+"deps" -> { "libfontconfig-dev" }
+"mode" -> "apt"
+"version" -> "2.13.1-4.2ubuntu5"
+"url" -> "https://www.freedesktop.org/wiki/Software/fontconfig/"
+)

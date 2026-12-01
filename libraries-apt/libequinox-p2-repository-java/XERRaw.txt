@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-p2-repository-java"
+"deps" -> { "libequinox-p2-core-java"; "libequinox-p2-metadata-java"; "libequinox-common-java"; "libequinox-preferences-java"; "libequinox-registry-java"; "libequinox-security-java" }
+"mode" -> "apt"
+"version" -> "2.5.200+eclipse4.21-1"
+"url" -> "http://www.eclipse.org/equinox/p2/"
+)

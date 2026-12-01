@@ -1,0 +1,7 @@
+(
+"target" -> "libhttpasyncclient-java"
+"deps" -> { "libcommons-logging-java"; "libhttpclient-java"; "libhttpcore-java" }
+"mode" -> "apt"
+"version" -> "4.1.4-1"
+"url" -> "http://hc.apache.org/httpcomponents-asyncclient-dev"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpocketsphinx-dev"
+"deps" -> { "libpocketsphinx3"; "libjs-jquery"; "libsphinxbase-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0+real5prealpha+1-14ubuntu1"
+"url" -> "http://cmusphinx.sourceforge.net/"
+)

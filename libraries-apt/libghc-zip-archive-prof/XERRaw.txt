@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-zip-archive-prof"
+"deps" -> { "libghc-zip-archive-dev" }
+"mode" -> "apt"
+"version" -> "0.4.1-2build3"
+"url" -> "https://github.com/jgm/zip-archive"
+)

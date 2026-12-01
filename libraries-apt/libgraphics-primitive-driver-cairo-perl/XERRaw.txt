@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphics-primitive-driver-cairo-perl"
+"deps" -> { "libcairo-perl"; "libmoose-perl"; "libgraphics-primitive-perl"; "libgeometry-primitive-perl"; "libtext-flow-perl" }
+"mode" -> "apt"
+"version" -> "0.47-1"
+"url" -> "https://metacpan.org/release/Graphics-Primitive-Driver-Cairo"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-auth-openid"
+"deps" -> { "libapr1"; "libaprutil1"; "libc6"; "libcurl3-gnutls"; "libgcc-s1"; "libopkele3v5"; "libpcre3"; "libsqlite3-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.8-6"
+"url" -> "http://findingscience.com/mod_auth_openid/"
+)

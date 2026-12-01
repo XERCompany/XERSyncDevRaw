@@ -1,0 +1,7 @@
+(
+"target" -> "libsambox-java"
+"deps" -> { "libfontbox2-java"; "libsejda-commons-java"; "libsejda-io-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.3.4-1"
+"url" -> "https://github.com/torakiki/sambox"
+)

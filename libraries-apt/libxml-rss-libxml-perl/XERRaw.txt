@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-rss-libxml-perl"
+"deps" -> { "libclass-accessor-perl"; "libdatetime-format-mail-perl"; "libdatetime-format-w3cdtf-perl"; "libuniversal-require-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.3105+dfsg-2.1"
+"url" -> "https://metacpan.org/release/XML-RSS-LibXML"
+)

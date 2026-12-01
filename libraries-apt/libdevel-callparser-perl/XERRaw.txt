@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-callparser-perl"
+"deps" -> { "libdevel-callchecker-perl"; "libdynaloader-functions-perl"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.002-4build5"
+"url" -> "https://metacpan.org/release/Devel-CallParser"
+)

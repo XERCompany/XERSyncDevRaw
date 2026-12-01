@@ -1,0 +1,7 @@
+(
+"target" -> "libaudio-scrobbler-perl"
+"deps" -> { "libconfig-inifiles-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.01-2.4"
+"url" -> "http://search.cpan.org/~roam/Audio-Scrobbler-0.01/lib/Audio/Scrobbler.pm"
+)

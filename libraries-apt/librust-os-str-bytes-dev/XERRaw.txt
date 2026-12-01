@@ -1,0 +1,6 @@
+(
+"target" -> "librust-os-str-bytes-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6.0.0-1"
+)

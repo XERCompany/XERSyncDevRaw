@@ -1,0 +1,7 @@
+(
+"target" -> "libgeomview-dev"
+"deps" -> { "libgeomview-1.9.5" }
+"mode" -> "apt"
+"version" -> "1.9.5-3build1"
+"url" -> "http://www.geomview.org/"
+)

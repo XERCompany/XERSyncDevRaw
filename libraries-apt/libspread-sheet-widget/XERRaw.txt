@@ -1,0 +1,7 @@
+(
+"target" -> "libspread-sheet-widget"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.6-3"
+"url" -> "https://www.gnu.org/software/ssw/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libca-certs-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.2-2build2"
+"url" -> "https://github.com/mirage/ca-certs"
+)

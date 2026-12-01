@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-ifstools"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-lxml"; "mingw-w64-clang-x86_64-python-kbinxml"; "mingw-w64-clang-x86_64-python-pillow"; "mingw-w64-clang-x86_64-python-tqdm" }
+"mode" -> "pacman"
+"version" -> "3.2-1"
+"url" -> "https://github.com/mon/ifstools"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdate-tiny-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.07-2"
+"url" -> "https://metacpan.org/release/Date-Tiny"
+)

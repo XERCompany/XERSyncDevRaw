@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sqlitebrowser"
+"deps" -> { "mingw-w64-clang-x86_64-qt5-base"; "mingw-w64-clang-x86_64-sqlcipher" }
+"mode" -> "pacman"
+"version" -> "3.13.1-3"
+"url" -> "https://sqlitebrowser.org/"
+)

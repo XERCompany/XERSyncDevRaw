@@ -1,0 +1,7 @@
+(
+"target" -> "libwagon-ftp-java"
+"deps" -> { "libcommons-io-java"; "libcommons-net-java"; "libslf4j-java"; "libwagon-provider-api-java" }
+"mode" -> "apt"
+"version" -> "3.3.4-1"
+"url" -> "http://maven.apache.org/wagon/"
+)

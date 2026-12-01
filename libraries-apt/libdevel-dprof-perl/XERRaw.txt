@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-dprof-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "20110802.00-3build8"
+"url" -> "https://metacpan.org/release/Devel-DProf"
+)

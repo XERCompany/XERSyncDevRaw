@@ -1,0 +1,7 @@
+(
+"target" -> "libsfcgal1"
+"deps" -> { "libboost-serialization1.74.0"; "libc6"; "libgcc-s1"; "libgmp10"; "libgmpxx4ldbl"; "libmpfr6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.4.1-1"
+"url" -> "http://www.sfcgal.org/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-spool-prof"
+"deps" -> { "libghc-spool-dev" }
+"mode" -> "apt"
+"version" -> "0.1-2build2"
+)

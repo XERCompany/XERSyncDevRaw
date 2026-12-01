@@ -1,0 +1,7 @@
+(
+"target" -> "libsigc++-2.0-dev"
+"deps" -> { "libsigc++-2.0-0v5" }
+"mode" -> "apt"
+"version" -> "2.10.4-2ubuntu3"
+"url" -> "https://libsigcplusplus.github.io/libsigcplusplus/"
+)

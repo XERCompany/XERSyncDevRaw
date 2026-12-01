@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-deep-unorderedpairs-perl"
+"deps" -> { "libtest-deep-perl" }
+"mode" -> "apt"
+"version" -> "0.006-1"
+"url" -> "https://metacpan.org/release/Test-Deep-UnorderedPairs"
+)

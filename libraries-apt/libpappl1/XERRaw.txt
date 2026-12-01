@@ -1,0 +1,7 @@
+(
+"target" -> "libpappl1"
+"deps" -> { "libavahi-client3"; "libavahi-common3"; "libc6"; "libcups2"; "libgnutls30"; "libjpeg8"; "libpam0g"; "libpng16-16"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.0.3-2"
+"url" -> "https://www.msweet.org/pappl/"
+)

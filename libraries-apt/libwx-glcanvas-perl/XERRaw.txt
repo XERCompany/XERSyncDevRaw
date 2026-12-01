@@ -1,0 +1,7 @@
+(
+"target" -> "libwx-glcanvas-perl"
+"deps" -> { "libc6"; "libgcc-s1"; "libwxbase3.0-0v5"; "libwxgtk3.0-gtk3-0v5"; "libwx-perl" }
+"mode" -> "apt"
+"version" -> "0.09-6build1"
+"url" -> "https://metacpan.org/release/Wx-GLCanvas"
+)

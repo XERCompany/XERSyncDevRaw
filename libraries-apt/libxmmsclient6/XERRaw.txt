@@ -1,0 +1,7 @@
+(
+"target" -> "libxmmsclient6"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.8+dfsg-22build3"
+"url" -> "http://xmms2.org/"
+)

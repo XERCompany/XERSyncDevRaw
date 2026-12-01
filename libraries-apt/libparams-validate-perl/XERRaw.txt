@@ -1,0 +1,7 @@
+(
+"target" -> "libparams-validate-perl"
+"deps" -> { "libc6"; "libmodule-implementation-perl" }
+"mode" -> "apt"
+"version" -> "1.30-1build3"
+"url" -> "https://metacpan.org/release/Params-Validate"
+)

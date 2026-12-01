@@ -1,0 +1,6 @@
+(
+"target" -> "librust-tree-sitter-config-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.19.0-1"
+)

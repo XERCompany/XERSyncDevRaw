@@ -1,0 +1,7 @@
+(
+"target" -> "libhat-trie-dev"
+"deps" -> { "libhat-trie0" }
+"mode" -> "apt"
+"version" -> "0.1.2-2"
+"url" -> "https://github.com/dcjones/hat-trie"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libxmlezout7"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnat-10" }
+"mode" -> "apt"
+"version" -> "1.06.2-4"
+)

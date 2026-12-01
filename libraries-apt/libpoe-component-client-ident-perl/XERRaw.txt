@@ -1,0 +1,6 @@
+(
+"target" -> "libpoe-component-client-ident-perl"
+"deps" -> { "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "1.16-1"
+)

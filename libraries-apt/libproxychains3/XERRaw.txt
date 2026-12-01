@@ -1,0 +1,7 @@
+(
+"target" -> "libproxychains3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.1-9"
+"url" -> "http://proxychains.sourceforge.net"
+)

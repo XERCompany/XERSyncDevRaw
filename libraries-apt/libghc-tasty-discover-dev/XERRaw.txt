@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tasty-discover-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "4.2.1-2build4.1"
+"url" -> "http://git.coop/lwm/tasty-discover"
+)

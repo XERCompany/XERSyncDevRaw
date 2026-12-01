@@ -1,0 +1,7 @@
+(
+"target" -> "libparallel-runner-perl"
+"deps" -> { "libchild-perl" }
+"mode" -> "apt"
+"version" -> "0.013-2.1"
+"url" -> "https://metacpan.org/release/Parallel-Runner"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libboost-numpy-dev"
+"deps" -> { "libboost-numpy1.74-dev" }
+"mode" -> "apt"
+"version" -> "1.74.0.3ubuntu7"
+"url" -> "http://www.boost.org/libs/python/"
+)

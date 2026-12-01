@@ -1,0 +1,7 @@
+(
+"target" -> "libm4api0.3"
+"deps" -> { "libc6"; "libusb-0.1-4" }
+"mode" -> "apt"
+"version" -> "0.3~0.9646fd-2"
+"url" -> "https://github.com/ktossell/m4api"
+)

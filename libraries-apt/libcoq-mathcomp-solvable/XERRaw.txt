@@ -1,0 +1,7 @@
+(
+"target" -> "libcoq-mathcomp-solvable"
+"deps" -> { "libcoq-mathcomp-algebra" }
+"mode" -> "apt"
+"version" -> "1.14.0-7"
+"url" -> "https://math-comp.github.io/math-comp/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-sassc"
+"deps" -> { "mingw-w64-x86_64-libsass" }
+"mode" -> "pacman"
+"version" -> "3.6.2-2"
+"url" -> "https://sass-lang.com/libsass#sassc"
+)

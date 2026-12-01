@@ -1,0 +1,7 @@
+(
+"target" -> "libvncserver1"
+"deps" -> { "libc6"; "libgcrypt20"; "libgnutls30"; "libjpeg8"; "liblzo2-2" }
+"mode" -> "apt"
+"version" -> "0.9.13+dfsg-3ubuntu0.2"
+"url" -> "http://libvnc.github.io"
+)

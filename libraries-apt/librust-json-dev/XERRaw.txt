@@ -1,0 +1,6 @@
+(
+"target" -> "librust-json-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.12.0-2"
+)

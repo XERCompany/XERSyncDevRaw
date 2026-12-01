@@ -1,0 +1,7 @@
+(
+"target" -> "libadolc2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.7.2-5"
+"url" -> "https://projects.coin-or.org/ADOL-C"
+)

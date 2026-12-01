@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-imap-perl"
+"deps" -> { "libdigest-hmac-perl" }
+"mode" -> "apt"
+"version" -> "0.02-9.1"
+"url" -> "https://metacpan.org/release/NetxAP"
+)

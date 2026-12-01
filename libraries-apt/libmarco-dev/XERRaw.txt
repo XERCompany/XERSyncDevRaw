@@ -1,0 +1,7 @@
+(
+"target" -> "libmarco-dev"
+"deps" -> { "libmarco-private2" }
+"mode" -> "apt"
+"version" -> "1.26.0-3ubuntu1"
+"url" -> "http://www.mate-desktop.org/"
+)

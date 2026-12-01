@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-extract-use-perl"
+"deps" -> { "libppi-perl" }
+"mode" -> "apt"
+"version" -> "1.051-1"
+"url" -> "https://metacpan.org/release/Module-Extract-Use"
+)

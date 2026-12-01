@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-jmacro-prof"
+"deps" -> { "libghc-jmacro-dev" }
+"mode" -> "apt"
+"version" -> "0.6.17-1build6.1"
+"url" -> "https://hackage.haskell.org/package/jmacro"
+)

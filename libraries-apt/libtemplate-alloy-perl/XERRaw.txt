@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-alloy-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.020-1.1"
+"url" -> "https://metacpan.org/release/Template-Alloy"
+)

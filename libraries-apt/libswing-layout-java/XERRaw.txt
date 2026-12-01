@@ -1,0 +1,7 @@
+(
+"target" -> "libswing-layout-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.4-4.1"
+"url" -> "http://java.net/projects/swing-layout/"
+)

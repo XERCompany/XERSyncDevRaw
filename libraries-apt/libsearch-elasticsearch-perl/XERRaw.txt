@@ -1,0 +1,7 @@
+(
+"target" -> "libsearch-elasticsearch-perl"
+"deps" -> { "libany-uri-escape-perl"; "libdevel-globaldestruction-perl"; "libhttp-message-perl"; "libhttp-tiny-perl"; "libjson-maybexs-perl"; "liblog-any-perl"; "libmodule-runtime-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libnet-ip-perl"; "libpackage-stash-perl"; "libsub-exporter-perl"; "libtry-tiny-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "7.715-1"
+"url" -> "https://metacpan.org/release/Search-Elasticsearch"
+)

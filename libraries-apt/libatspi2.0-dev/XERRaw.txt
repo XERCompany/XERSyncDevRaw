@@ -1,0 +1,7 @@
+(
+"target" -> "libatspi2.0-dev"
+"deps" -> { "libatspi2.0-0"; "libglib2.0-dev"; "libdbus-1-dev"; "libxtst-dev" }
+"mode" -> "apt"
+"version" -> "2.44.0-3"
+"url" -> "https://wiki.gnome.org/Accessibility"
+)

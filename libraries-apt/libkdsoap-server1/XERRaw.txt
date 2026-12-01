@@ -1,0 +1,7 @@
+(
+"target" -> "libkdsoap-server1"
+"deps" -> { "libc6"; "libgcc-s1"; "libkdsoap1"; "libqt5core5a"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.9.1+dfsg-5ubuntu1"
+"url" -> "https://www.kdab.com/development-resources/qt-tools/kd-soap/"
+)

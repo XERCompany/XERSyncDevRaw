@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-dbi-loader-perl"
+"deps" -> { "libclass-dbi-perl"; "libdbi-perl"; "liblingua-en-inflect-perl" }
+"mode" -> "apt"
+"version" -> "0.34-3.1"
+"url" -> "https://metacpan.org/release/Class-DBI-Loader"
+)

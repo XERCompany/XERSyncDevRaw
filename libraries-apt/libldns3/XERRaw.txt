@@ -1,0 +1,7 @@
+(
+"target" -> "libldns3"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1.7.1-2ubuntu4"
+"url" -> "https://www.nlnetlabs.nl/projects/ldns/about/"
+)

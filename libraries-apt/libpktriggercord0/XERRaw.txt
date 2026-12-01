@@ -1,0 +1,7 @@
+(
+"target" -> "libpktriggercord0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.85.1-2"
+"url" -> "https://github.com/indilib/indi-3rdparty"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libaccessors-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.01-2.1"
+"url" -> "https://metacpan.org/release/accessors"
+)

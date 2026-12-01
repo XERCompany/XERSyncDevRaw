@@ -1,0 +1,6 @@
+(
+"target" -> "libc6-dev-mipsr6el-cross"
+"deps" -> { "libc6-mipsr6el-cross" }
+"mode" -> "apt"
+"version" -> "2.35-0ubuntu1cross1"
+)

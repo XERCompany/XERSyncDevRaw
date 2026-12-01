@@ -1,0 +1,7 @@
+(
+"target" -> "libmagplus3v5"
+"deps" -> { "libmagics++-data"; "libc6"; "libcairo2"; "libeccodes0"; "libeckit0d"; "libexpat1"; "libgcc-s1"; "libgeotiff5"; "libglib2.0-0"; "libnetcdf19"; "libodc-0d"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libproj22"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6"; "libterralib3" }
+"mode" -> "apt"
+"version" -> "4.10.1-1"
+"url" -> "https://software.ecmwf.int/wiki/display/MAGP/Magics"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libactionlib-dev"
+"deps" -> { "libactionlib1d"; "libboost-thread-dev"; "libactionlib-msgs-dev"; "libstd-msgs-dev" }
+"mode" -> "apt"
+"version" -> "1.13.2-10"
+"url" -> "https://wiki.ros.org/actionlib"
+)

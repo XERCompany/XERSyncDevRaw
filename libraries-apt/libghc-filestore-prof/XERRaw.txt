@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-filestore-prof"
+"deps" -> { "libghc-filestore-dev" }
+"mode" -> "apt"
+"version" -> "0.6.4-2build2"
+"url" -> "http://hackage.haskell.org/package/filestore"
+)

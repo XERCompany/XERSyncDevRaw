@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-z3950-simpleserver-perl"
+"deps" -> { "libc6"; "libyaz5" }
+"mode" -> "apt"
+"version" -> "1.21-2build2"
+"url" -> "https://metacpan.org/release/Net-Z3950-SimpleServer"
+)

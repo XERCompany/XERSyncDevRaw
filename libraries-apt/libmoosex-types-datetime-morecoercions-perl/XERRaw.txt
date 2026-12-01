@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-types-datetime-morecoercions-perl"
+"deps" -> { "libdatetime-perl"; "libdatetimex-easy-perl"; "libmoose-perl"; "libmoosex-types-datetime-perl"; "libmoosex-types-perl"; "libnamespace-clean-perl"; "libtime-duration-parse-perl" }
+"mode" -> "apt"
+"version" -> "0.15-2"
+"url" -> "https://metacpan.org/release/MooseX-Types-DateTime-MoreCoercions"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnumber-phone-perl"
+"deps" -> { "libdbm-deep-perl"; "libfile-sharedir-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "3.8002-1"
+"url" -> "https://metacpan.org/release/Number-Phone"
+)

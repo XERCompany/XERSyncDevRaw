@@ -1,0 +1,7 @@
+(
+"target" -> "libservlet3.1-java"
+"deps" -> { "libservlet-api-java"; "libjsp-api-java"; "libel-api-java"; "libwebsocket-api-java" }
+"mode" -> "apt"
+"version" -> "1:4.0.1-2"
+"url" -> "https://javaee.github.io/servlet-spec/"
+)

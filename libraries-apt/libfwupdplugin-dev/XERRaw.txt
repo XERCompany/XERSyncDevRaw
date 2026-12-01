@@ -1,0 +1,7 @@
+(
+"target" -> "libfwupdplugin-dev"
+"deps" -> { "libfwupdplugin5"; "libarchive-dev"; "libcurl4-gnutls-dev"; "libfwupd-dev"; "libgcab-dev"; "libglib2.0-dev"; "libgudev-1.0-dev"; "libgusb-dev"; "libjcat-dev"; "libjson-glib-dev"; "libxmlb-dev" }
+"mode" -> "apt"
+"version" -> "1.7.9-1~22.04.3"
+"url" -> "https://github.com/fwupd/fwupd"
+)

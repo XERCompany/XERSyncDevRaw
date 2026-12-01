@@ -1,0 +1,7 @@
+(
+"target" -> "libmfsio1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.0.116-1ubuntu2"
+"url" -> "http://moosefs.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbs2b0"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.1.0+dfsg-2.2build1"
+"url" -> "http://bs2b.sourceforge.net/"
+)

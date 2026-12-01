@@ -1,0 +1,7 @@
+(
+"target" -> "libam7xxx0.1-bin"
+"deps" -> { "libam7xxx0.1"; "libavcodec58"; "libavdevice58"; "libavformat58"; "libavutil56"; "libc6"; "libswscale5"; "libusb-1.0-0"; "libxcb1" }
+"mode" -> "apt"
+"version" -> "0.1.7-1build1"
+"url" -> "https://git.ao2.it/libam7xxx.git"
+)

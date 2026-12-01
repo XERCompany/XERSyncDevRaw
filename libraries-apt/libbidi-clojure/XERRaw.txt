@@ -1,0 +1,7 @@
+(
+"target" -> "libbidi-clojure"
+"deps" -> { "libclojure-java"; "libprismatic-schema-clojure"; "libring-core-clojure" }
+"mode" -> "apt"
+"version" -> "2.1.6-1"
+"url" -> "https://github.com/juxt/bidi"
+)

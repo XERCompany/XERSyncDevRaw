@@ -1,0 +1,6 @@
+(
+"target" -> "libendless-bin"
+"deps" -> { "libendless-dev"; "libc6"; "libglib2.0-0"; "libjson-glib-1.0-0" }
+"mode" -> "apt"
+"version" -> "0~git20180727+ds-1.1"
+)

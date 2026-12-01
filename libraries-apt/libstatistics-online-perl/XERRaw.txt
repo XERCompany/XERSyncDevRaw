@@ -1,0 +1,7 @@
+(
+"target" -> "libstatistics-online-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.02-2.1"
+"url" -> "https://metacpan.org/release/Statistics-OnLine"
+)

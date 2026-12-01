@@ -1,0 +1,7 @@
+(
+"target" -> "libmia-2.4-dev"
+"deps" -> { "libmia-2.4-4"; "libitpp-dev"; "libgsl-dev"; "libboost-test-dev"; "libfftw3-dev"; "libblas-dev" }
+"mode" -> "apt"
+"version" -> "2.4.7-8ubuntu1"
+"url" -> "http://mia.sourceforge.net"
+)

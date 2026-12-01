@@ -1,0 +1,7 @@
+(
+"target" -> "libindi-plugins"
+"deps" -> { "libc6"; "libcfitsio9"; "libfftw3-double3"; "libgcc-s1"; "libindidriver1"; "libjpeg8"; "libnova-0.16-0"; "libogg0"; "libstdc++6"; "libtheora0"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.9.4+dfsg-1"
+"url" -> "https://www.indilib.org/"
+)

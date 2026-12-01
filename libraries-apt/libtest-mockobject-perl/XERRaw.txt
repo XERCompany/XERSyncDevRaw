@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-mockobject-perl"
+"deps" -> { "libuniversal-can-perl"; "libuniversal-isa-perl" }
+"mode" -> "apt"
+"version" -> "1.20200122-1"
+"url" -> "https://metacpan.org/release/Test-MockObject"
+)

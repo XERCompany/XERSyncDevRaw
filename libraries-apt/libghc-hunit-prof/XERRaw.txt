@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hunit-prof"
+"deps" -> { "libghc-hunit-dev" }
+"mode" -> "apt"
+"version" -> "1.6.0.0-3build2"
+"url" -> "https://github.com/hspec/HUnit#readme"
+)

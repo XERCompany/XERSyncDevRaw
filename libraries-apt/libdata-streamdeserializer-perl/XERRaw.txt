@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-streamdeserializer-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.06-1.1build7"
+"url" -> "http://search.cpan.org/~unera/Data-StreamDeserializer/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cmdargs-prof"
+"deps" -> { "libghc-cmdargs-dev" }
+"mode" -> "apt"
+"version" -> "0.10.20-3build2"
+"url" -> "https://github.com/ndmitchell/cmdargs#readme"
+)

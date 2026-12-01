@@ -1,0 +1,7 @@
+(
+"target" -> "libsfcutil0-dev"
+"deps" -> { "libsfcutil0" }
+"mode" -> "apt"
+"version" -> "1.0.1-0ubuntu4"
+"url" -> "http://sblim.git.sourceforge.net/git/gitweb.cgi?p=sblim/sfcCommon;a=summary"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-isin-perl"
+"deps" -> { "liblocale-codes-perl" }
+"mode" -> "apt"
+"version" -> "0.20-2"
+"url" -> "https://metacpan.org/release/Business-ISIN"
+)

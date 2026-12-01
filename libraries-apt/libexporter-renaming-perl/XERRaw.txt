@@ -1,0 +1,7 @@
+(
+"target" -> "libexporter-renaming-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.19-2.1"
+"url" -> "https://metacpan.org/release/Exporter-Renaming"
+)

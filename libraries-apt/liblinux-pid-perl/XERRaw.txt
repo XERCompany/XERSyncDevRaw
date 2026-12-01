@@ -1,0 +1,7 @@
+(
+"target" -> "liblinux-pid-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.04-1build8"
+"url" -> "https://metacpan.org/release/Linux-Pid"
+)

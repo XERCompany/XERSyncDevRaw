@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5gui5"
+"deps" -> { "libc6"; "libdrm2"; "libegl1"; "libfontconfig1"; "libfreetype6"; "libgbm1"; "libgcc-s1"; "libgl1"; "libglib2.0-0"; "libharfbuzz0b"; "libice6"; "libinput10"; "libjpeg8"; "libmd4c0"; "libmtdev1"; "libpng16-16"; "libqt5core5a"; "libqt5dbus5"; "libqt5network5"; "libsm6"; "libstdc++6"; "libudev1"; "libx11-6"; "libx11-xcb1"; "libxcb-glx0"; "libxcb-icccm4"; "libxcb-image0"; "libxcb-keysyms1"; "libxcb-randr0"; "libxcb-render-util0"; "libxcb-render0"; "libxcb-shape0"; "libxcb-shm0"; "libxcb-sync1"; "libxcb-xfixes0"; "libxcb-xinerama0"; "libxcb-xinput0"; "libxcb-xkb1"; "libxcb1"; "libxkbcommon-x11-0"; "libxkbcommon0"; "libxrender1" }
+"mode" -> "apt"
+"version" -> "5.15.3+dfsg-2"
+"url" -> "https://www.qt.io/developers/"
+)

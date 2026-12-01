@@ -1,0 +1,7 @@
+(
+"target" -> "librplay3-dev"
+"deps" -> { "libc6-dev"; "librplay3" }
+"mode" -> "apt"
+"version" -> "3.3.2-18"
+"url" -> "http://rplay.doit.org/"
+)

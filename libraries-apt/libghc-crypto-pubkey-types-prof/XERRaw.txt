@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-crypto-pubkey-types-prof"
+"deps" -> { "libghc-crypto-pubkey-types-dev" }
+"mode" -> "apt"
+"version" -> "0.4.3-10build2"
+"url" -> "https://github.com/vincenthz/hs-crypto-pubkey-types"
+)

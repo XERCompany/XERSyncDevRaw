@@ -1,0 +1,6 @@
+(
+"target" -> "libwww-mediawiki-client-perl"
+"deps" -> { "libvcs-lite-perl"; "libwww-perl"; "libexception-class-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.31-2.2"
+)

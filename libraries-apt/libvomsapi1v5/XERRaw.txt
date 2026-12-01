@@ -1,0 +1,7 @@
+(
+"target" -> "libvomsapi1v5"
+"deps" -> { "libc6"; "libexpat1"; "libgcc-s1"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.1.0~rc2-2"
+"url" -> "https://italiangrid.github.io/voms/"
+)

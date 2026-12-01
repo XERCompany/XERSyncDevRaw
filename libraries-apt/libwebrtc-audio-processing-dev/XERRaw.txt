@@ -1,0 +1,7 @@
+(
+"target" -> "libwebrtc-audio-processing-dev"
+"deps" -> { "libwebrtc-audio-processing1" }
+"mode" -> "apt"
+"version" -> "0.3.1-0ubuntu5"
+"url" -> "http://freedesktop.org/software/pulseaudio/webrtc-audio-processing/"
+)

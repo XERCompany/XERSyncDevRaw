@@ -1,0 +1,7 @@
+(
+"target" -> "libsdformat9-dev"
+"deps" -> { "libtinyxml-dev"; "libignition-math-dev"; "libsdformat9-9" }
+"mode" -> "apt"
+"version" -> "9.7.0+ds-1"
+"url" -> "http://sdformat.org"
+)

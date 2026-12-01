@@ -1,0 +1,7 @@
+(
+"target" -> "libjformatstring-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.10~20131207-2.1"
+"url" -> "http://code.google.com/p/j-format-string/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-ghc-exactprint-prof"
+"deps" -> { "libghc-ghc-exactprint-dev" }
+"mode" -> "apt"
+"version" -> "0.6.2-2build3"
+)

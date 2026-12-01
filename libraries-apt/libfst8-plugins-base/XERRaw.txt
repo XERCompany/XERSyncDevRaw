@@ -1,0 +1,7 @@
+(
+"target" -> "libfst8-plugins-base"
+"deps" -> { "libfst8"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.6.3-2ubuntu1"
+"url" -> "http://www.openfst.org/"
+)

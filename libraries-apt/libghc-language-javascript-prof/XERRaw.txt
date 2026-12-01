@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-language-javascript-prof"
+"deps" -> { "libghc-language-javascript-dev" }
+"mode" -> "apt"
+"version" -> "0.7.1.0-1build2"
+"url" -> "https://github.com/erikd/language-javascript"
+)

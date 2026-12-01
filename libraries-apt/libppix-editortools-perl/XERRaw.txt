@@ -1,0 +1,7 @@
+(
+"target" -> "libppix-editortools-perl"
+"deps" -> { "libclass-xsaccessor-perl"; "libppi-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.21-1"
+"url" -> "https://metacpan.org/release/PPIx-EditorTools"
+)

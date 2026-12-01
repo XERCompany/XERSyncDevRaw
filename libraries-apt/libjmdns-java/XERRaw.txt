@@ -1,0 +1,7 @@
+(
+"target" -> "libjmdns-java"
+"deps" -> { "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "3.5.5-1"
+"url" -> "https://github.com/jmdns/jmdns"
+)

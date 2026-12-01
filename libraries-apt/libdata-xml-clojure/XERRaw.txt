@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-xml-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.0.8-4"
+"url" -> "https://github.com/clojure/data.xml"
+)

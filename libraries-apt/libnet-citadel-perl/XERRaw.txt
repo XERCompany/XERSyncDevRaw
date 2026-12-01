@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-citadel-perl"
+"deps" -> { "libreadonly-perl" }
+"mode" -> "apt"
+"version" -> "0.25-1"
+"url" -> "https://metacpan.org/release/Net-Citadel"
+)

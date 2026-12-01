@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5calendarutils-bin"
+"deps" -> { "libc6"; "libgcc-s1"; "libgrantlee-templates5"; "libkf5calendarutils5abi1"; "libkf5iconthemes5"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/kcalutils"
+)

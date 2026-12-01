@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-async-prof"
+"deps" -> { "libghc-async-dev" }
+"mode" -> "apt"
+"version" -> "2.2.2-2build2"
+"url" -> "https://github.com/simonmar/async"
+)

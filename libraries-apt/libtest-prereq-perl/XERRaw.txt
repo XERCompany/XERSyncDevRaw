@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-prereq-perl"
+"deps" -> { "libmodule-build-perl"; "libmodule-extract-use-perl" }
+"mode" -> "apt"
+"version" -> "2.003-1"
+"url" -> "https://metacpan.org/release/Test-Prereq"
+)

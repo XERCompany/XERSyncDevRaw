@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-meson-python"
+"deps" -> { "mingw-w64-x86_64-meson"; "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-packaging"; "mingw-w64-x86_64-python-pyproject-metadata" }
+"mode" -> "pacman"
+"version" -> "0.22.1-1"
+"url" -> "https://mesonbuild.com/meson-python/"
+)

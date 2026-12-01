@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-commons-resolver1.1-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2-11"
+"url" -> "http://xml.apache.org/commons/"
+)

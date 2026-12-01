@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++-11-pic-hppa-cross"
+"deps" -> { "libstdc++6-hppa-cross"; "libstdc++-11-dev-hppa-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-16ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

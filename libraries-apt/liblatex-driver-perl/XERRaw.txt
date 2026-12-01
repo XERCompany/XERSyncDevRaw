@@ -1,0 +1,7 @@
+(
+"target" -> "liblatex-driver-perl"
+"deps" -> { "libcapture-tiny-perl"; "libclass-accessor-perl"; "libexception-class-perl"; "libfile-pushd-perl"; "libfile-slurp-perl"; "liblog-any-perl"; "libreadonly-perl"; "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "1.2.0-1"
+"url" -> "https://metacpan.org/release/LaTeX-Driver"
+)

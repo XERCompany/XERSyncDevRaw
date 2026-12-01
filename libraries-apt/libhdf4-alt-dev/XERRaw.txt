@@ -1,0 +1,7 @@
+(
+"target" -> "libhdf4-alt-dev"
+"deps" -> { "libhdf4-0-alt"; "libjpeg-dev"; "libnetcdf-dev" }
+"mode" -> "apt"
+"version" -> "4.2.15-4"
+"url" -> "http://www.hdfgroup.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-crossbeam+crossbeam-deque-dev"
+"deps" -> { "librust-crossbeam-dev" }
+"mode" -> "apt"
+"version" -> "0.7.2-3"
+"url" -> "https://github.com/crossbeam-rs/crossbeam"
+)

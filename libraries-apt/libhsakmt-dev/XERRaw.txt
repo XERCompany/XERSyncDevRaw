@@ -1,0 +1,7 @@
+(
+"target" -> "libhsakmt-dev"
+"deps" -> { "libhsakmt1" }
+"mode" -> "apt"
+"version" -> "5.0.0+dfsg-1"
+"url" -> "https://github.com/RadeonOpenCompute/ROCT-Thunk-Interface"
+)

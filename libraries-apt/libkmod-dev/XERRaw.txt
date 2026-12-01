@@ -1,0 +1,6 @@
+(
+"target" -> "libkmod-dev"
+"deps" -> { "libkmod2" }
+"mode" -> "apt"
+"version" -> "29-1ubuntu1.1"
+)

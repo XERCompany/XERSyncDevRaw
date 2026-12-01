@@ -1,0 +1,7 @@
+(
+"target" -> "lib3mf1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libuuid1"; "libzip4" }
+"mode" -> "apt"
+"version" -> "1.8.1+ds-4"
+"url" -> "https://github.com/3MFConsortium/lib3mf"
+)

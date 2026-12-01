@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-lsprotocol"
+"deps" -> { "mingw-w64-clang-x86_64-python-cattrs" }
+"mode" -> "pacman"
+"version" -> "2025.0.0-3"
+"url" -> "https://github.com/microsoft/lsprotocol/"
+)

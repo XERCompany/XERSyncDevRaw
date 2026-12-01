@@ -1,0 +1,7 @@
+(
+"target" -> "libcpp-httplib0"
+"deps" -> { "libbrotli1"; "libc6"; "libgcc-s1"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.10.3+ds-1"
+"url" -> "https://github.com/yhirose/cpp-httplib"
+)

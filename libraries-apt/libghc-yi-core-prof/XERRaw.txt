@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-yi-core-prof"
+"deps" -> { "libghc-yi-core-dev" }
+"mode" -> "apt"
+"version" -> "0.19.2-1"
+"url" -> "https://github.com/yi-editor/yi#readme"
+)

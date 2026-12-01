@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-module-implementation"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-module-runtime"; "mingw-w64-clang-x86_64-perl-try-tiny" }
+"mode" -> "pacman"
+"version" -> "0.09-3"
+"url" -> "https://metacpan.org/dist/Module-Implementation"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwv-dev"
+"deps" -> { "libwv-1.2-4"; "libglib2.0-dev"; "libgsf-1-dev"; "libpng-dev"; "libxml2-dev"; "libwmf-dev" }
+"mode" -> "apt"
+"version" -> "1.2.9-4.2build1"
+"url" -> "http://www.abisource.com/projects/"
+)

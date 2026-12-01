@@ -1,0 +1,7 @@
+(
+"target" -> "libqwtplot3d-qt5-dev"
+"deps" -> { "libqwtplot3d-qt5-0" }
+"mode" -> "apt"
+"version" -> "0.2.7+svn191+gcc7-3build1"
+"url" -> "http://qwtplot3d.sourceforge.net"
+)

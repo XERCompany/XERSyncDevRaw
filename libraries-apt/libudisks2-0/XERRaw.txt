@@ -1,0 +1,7 @@
+(
+"target" -> "libudisks2-0"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "2.9.4-1ubuntu2.3"
+"url" -> "https://www.freedesktop.org/wiki/Software/udisks"
+)

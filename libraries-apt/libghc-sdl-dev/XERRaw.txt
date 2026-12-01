@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-sdl-dev"
+"deps" -> { "libgl1-mesa-dev"; "libglu1-mesa-dev"; "libsdl1.2-dev"; "libx11-dev"; "libc6"; "libgmp10"; "libsdl1.2debian" }
+"mode" -> "apt"
+"version" -> "0.6.7.0-2build3"
+"url" -> "http://hackage.haskell.org/package/SDL"
+)

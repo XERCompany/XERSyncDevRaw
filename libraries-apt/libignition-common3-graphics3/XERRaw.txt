@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-common3-graphics3"
+"deps" -> { "libc6"; "libfreeimage3"; "libgcc-s1"; "libglib2.0-0"; "libgts-0.7-5"; "libignition-common3-3"; "libignition-math6-6"; "libstdc++6"; "libtinyobjloader1"; "libtinyxml2-9" }
+"mode" -> "apt"
+"version" -> "3.14.0+dfsg-5"
+"url" -> "https://ignitionrobotics.org/libs/common"
+)

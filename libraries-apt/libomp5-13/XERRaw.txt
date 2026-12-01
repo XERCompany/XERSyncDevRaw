@@ -1,0 +1,7 @@
+(
+"target" -> "libomp5-13"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:13.0.1-2ubuntu2"
+"url" -> "https://www.llvm.org/"
+)

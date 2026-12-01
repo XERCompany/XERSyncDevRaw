@@ -1,0 +1,7 @@
+(
+"target" -> "libdbd-pg-perl"
+"deps" -> { "libc6"; "libpq5"; "libdbi-perl"; "libversion-perl" }
+"mode" -> "apt"
+"version" -> "3.15.1-1"
+"url" -> "https://metacpan.org/release/DBD-Pg"
+)

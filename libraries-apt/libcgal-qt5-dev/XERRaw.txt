@@ -1,0 +1,7 @@
+(
+"target" -> "libcgal-qt5-dev"
+"deps" -> { "libcgal-dev"; "libqt5opengl5-dev"; "libqt5svg5-dev" }
+"mode" -> "apt"
+"version" -> "5.4-1"
+"url" -> "http://www.cgal.org/"
+)

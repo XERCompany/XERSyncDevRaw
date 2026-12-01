@@ -1,0 +1,6 @@
+(
+"target" -> "librust-wayland-sys-dev"
+"deps" -> { "libwayland-dev" }
+"mode" -> "apt"
+"version" -> "0.29.1-1"
+)

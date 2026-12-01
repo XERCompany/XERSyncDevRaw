@@ -1,0 +1,7 @@
+(
+"target" -> "libhawtbuf-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.11-2"
+"url" -> "https://github.com/fusesource/hawtbuf/"
+)

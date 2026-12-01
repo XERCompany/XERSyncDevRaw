@@ -1,0 +1,7 @@
+(
+"target" -> "libtag1v5"
+"deps" -> { "libtag1v5-vanilla" }
+"mode" -> "apt"
+"version" -> "1.11.1+dfsg.1-3ubuntu3"
+"url" -> "http://taglib.github.io/"
+)

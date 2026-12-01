@@ -1,0 +1,7 @@
+(
+"target" -> "libleatherman-dev"
+"deps" -> { "libleatherman1.12.1"; "libboost-dev"; "libboost-log-dev"; "libboost-locale-dev"; "libboost-nowide-dev"; "libboost-thread-dev"; "libboost-date-time-dev"; "libboost-filesystem-dev"; "libboost-system-dev"; "libboost-chrono-dev"; "libboost-regex-dev"; "libcurl4-openssl-dev" }
+"mode" -> "apt"
+"version" -> "1.12.1+dfsg-1.2build1"
+"url" -> "https://github.com/puppetlabs/leatherman"
+)

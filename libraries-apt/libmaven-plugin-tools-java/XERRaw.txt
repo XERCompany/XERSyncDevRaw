@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-plugin-tools-java"
+"deps" -> { "libasm-java"; "libbsh-java"; "libdoxia-core-java"; "libdoxia-sitetools-java"; "libjtidy-java"; "libmaven-reporting-api-java"; "libmaven-reporting-impl-java"; "libmaven3-core-java"; "libplexus-ant-factory-java"; "libplexus-archiver-java"; "libplexus-bsh-factory-java"; "libplexus-component-annotations-java"; "libplexus-utils2-java"; "libplexus-velocity-java"; "libqdox2-java"; "libsurefire-java" }
+"mode" -> "apt"
+"version" -> "3.6.0-1"
+"url" -> "http://maven.apache.org/plugin-tools/"
+)

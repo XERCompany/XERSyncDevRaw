@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-simple-perl"
+"deps" -> { "libclass-accessor-perl"; "libclass-data-inheritable-perl"; "libcrypt-passwdmd5-perl"; "libparams-validate-perl" }
+"mode" -> "apt"
+"version" -> "0.5-1.1"
+"url" -> "http://search.cpan.org/dist/Authen-Simple/"
+)

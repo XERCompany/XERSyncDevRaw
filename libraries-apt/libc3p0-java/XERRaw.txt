@@ -1,0 +1,7 @@
+(
+"target" -> "libc3p0-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.1.2-10ubuntu1"
+"url" -> "http://sourceforge.net/projects/c3p0"
+)

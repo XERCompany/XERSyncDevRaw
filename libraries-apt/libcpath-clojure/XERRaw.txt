@@ -1,0 +1,7 @@
+(
+"target" -> "libcpath-clojure"
+"deps" -> { "libclojure-java"; "libjava-classpath-clojure" }
+"mode" -> "apt"
+"version" -> "0.1.2-2"
+"url" -> "https://github.com/xsc/cpath-clj"
+)

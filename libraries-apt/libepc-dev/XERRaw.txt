@@ -1,0 +1,7 @@
+(
+"target" -> "libepc-dev"
+"deps" -> { "libepc-1.0-3"; "libavahi-client-dev"; "libavahi-glib-dev"; "libsoup2.4-dev"; "libgnutls28-dev" }
+"mode" -> "apt"
+"version" -> "0.4.6-2"
+"url" -> "https://wiki.gnome.org/Projects/libepc"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcarrotsearch-hppc-java"
+"deps" -> { "libguava-java"; "libmaven3-core-java" }
+"mode" -> "apt"
+"version" -> "0.7.2-2"
+"url" -> "http://labs.carrotsearch.com/hppc.html"
+)

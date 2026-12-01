@@ -1,0 +1,7 @@
+(
+"target" -> "libbox2d2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.4.1-2ubuntu1"
+"url" -> "http://www.box2d.org/"
+)

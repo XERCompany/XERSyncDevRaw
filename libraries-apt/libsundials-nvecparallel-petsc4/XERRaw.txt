@@ -1,0 +1,7 @@
+(
+"target" -> "libsundials-nvecparallel-petsc4"
+"deps" -> { "libc6"; "libopenmpi3"; "libpetsc-real3.15" }
+"mode" -> "apt"
+"version" -> "5.8.0+dfsg-1build1"
+"url" -> "https://www.llnl.gov/CASC/sundials/"
+)

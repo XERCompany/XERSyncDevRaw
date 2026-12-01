@@ -1,0 +1,7 @@
+(
+"target" -> "liblldb-14"
+"deps" -> { "libc6"; "libclang-cpp14"; "libedit2"; "libgcc-s1"; "libllvm14"; "libncurses6"; "libpython3.10"; "libstdc++6"; "libtinfo6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1:14.0.0-1ubuntu1"
+"url" -> "https://www.llvm.org/"
+)

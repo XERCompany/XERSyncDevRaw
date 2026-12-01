@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mpdecimal"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.0.1-3"
+"url" -> "https://www.bytereef.org/mpdecimal/index.html"
+)

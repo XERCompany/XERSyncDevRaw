@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl-mixer1.2-dev"
+"deps" -> { "libsdl-mixer1.2"; "libflac-dev"; "libmad0-dev"; "libmikmod-dev"; "libogg-dev"; "libsdl1.2-dev"; "libvorbis-dev" }
+"mode" -> "apt"
+"version" -> "1.2.12-17build1"
+"url" -> "https://www.libsdl.org/projects/SDL_mixer/"
+)

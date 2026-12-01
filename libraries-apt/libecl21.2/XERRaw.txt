@@ -1,0 +1,7 @@
+(
+"target" -> "libecl21.2"
+"deps" -> { "libc6"; "libffi8"; "libgc1"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "21.2.1+ds-4"
+"url" -> "https://common-lisp.net/project/ecl/"
+)

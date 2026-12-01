@@ -1,0 +1,7 @@
+(
+"target" -> "libllvmspirvlib12"
+"deps" -> { "libc6"; "libllvm12"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "12.0.0-3"
+"url" -> "https://github.com/KhronosGroup/SPIRV-LLVM-Translator"
+)

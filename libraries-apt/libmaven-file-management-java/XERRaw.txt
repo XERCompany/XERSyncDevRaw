@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-file-management-java"
+"deps" -> { "libmaven-shared-io-java"; "libmaven-shared-utils-java"; "libmaven3-core-java" }
+"mode" -> "apt"
+"version" -> "3.0.0-1"
+"url" -> "http://maven.apache.org/shared/file-management/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libneatvnc-dev"
+"deps" -> { "libaml-dev"; "libneatvnc0"; "libpixman-1-dev"; "libturbojpeg0-dev" }
+"mode" -> "apt"
+"version" -> "0.4.0+dfsg-2"
+"url" -> "https://github.com/any1/neatvnc/"
+)

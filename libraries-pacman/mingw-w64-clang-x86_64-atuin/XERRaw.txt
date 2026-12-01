@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-atuin"
+"deps" -> { "mingw-w64-clang-x86_64-sqlite" }
+"mode" -> "pacman"
+"version" -> "18.25.1-1"
+"url" -> "https://atuin.sh"
+)

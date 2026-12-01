@@ -1,0 +1,7 @@
+(
+"target" -> "libp8-platform-dev"
+"deps" -> { "libp8-platform2"; "libfstrcmp-dev" }
+"mode" -> "apt"
+"version" -> "2.1.0.1+dfsg1-3build1"
+"url" -> "https://github.com/Pulse-Eight/platform"
+)

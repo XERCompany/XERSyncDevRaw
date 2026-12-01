@@ -1,0 +1,7 @@
+(
+"target" -> "libiitii-dev"
+"deps" -> { "libips4o-dev"; "libargs-dev"; "libmmap-allocator-dev" }
+"mode" -> "apt"
+"version" -> "0.0+git20191030.85209e0-2"
+"url" -> "https://github.com/ekg/iitii"
+)

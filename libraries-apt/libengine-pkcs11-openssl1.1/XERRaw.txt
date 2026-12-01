@@ -1,0 +1,7 @@
+(
+"target" -> "libengine-pkcs11-openssl1.1"
+"deps" -> { "libengine-pkcs11-openssl" }
+"mode" -> "apt"
+"version" -> "0.4.11-1build3"
+"url" -> "https://github.com/OpenSC/libp11"
+)

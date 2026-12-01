@@ -1,0 +1,7 @@
+(
+"target" -> "libevhtp-dev"
+"deps" -> { "libevhtp0"; "libonig-dev" }
+"mode" -> "apt"
+"version" -> "1.2.18-1build1"
+"url" -> "https://github.com/criticalstack/libevhtp"
+)

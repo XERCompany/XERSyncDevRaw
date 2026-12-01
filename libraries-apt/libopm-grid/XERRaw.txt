@@ -1,0 +1,7 @@
+(
+"target" -> "libopm-grid"
+"deps" -> { "libatlas3-base"; "libc6"; "libgcc-s1"; "libgomp1"; "liblapack3"; "libopenmpi3"; "libscotch-6.1"; "libstdc++6"; "libtrilinos-zoltan-13.2" }
+"mode" -> "apt"
+"version" -> "2021.10-2build1"
+"url" -> "http://opm-project.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtorrent-rasterbar2.0"
+"deps" -> { "libc6"; "libgcc-s1"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.0.5-5"
+"url" -> "https://libtorrent.org/"
+)

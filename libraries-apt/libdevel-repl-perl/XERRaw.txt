@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-repl-perl"
+"deps" -> { "libapp-nopaste-perl"; "libb-keywords-perl"; "libdata-dumper-concise-perl"; "libdata-dump-streamer-perl"; "libfile-homedir-perl"; "libfile-next-perl"; "liblexical-persistence-perl"; "libmodule-refresh-perl"; "libmodule-runtime-perl"; "libmoose-perl"; "libmoosex-getopt-perl"; "libmoosex-object-pluggable-perl"; "libnamespace-autoclean-perl"; "libppi-perl"; "libscope-guard-perl"; "libsys-sigaction-perl"; "libtask-weaken-perl" }
+"mode" -> "apt"
+"version" -> "1.003028-1"
+"url" -> "https://metacpan.org/release/Devel-REPL"
+)

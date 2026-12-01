@@ -1,0 +1,7 @@
+(
+"target" -> "libphonenumber8-java"
+"deps" -> { "libprotobuf-java"; "libservlet-api-java" }
+"mode" -> "apt"
+"version" -> "8.12.44-1"
+"url" -> "https://github.com/googlei18n/libphonenumber/"
+)

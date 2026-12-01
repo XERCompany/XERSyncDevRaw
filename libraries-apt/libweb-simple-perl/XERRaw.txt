@@ -1,0 +1,7 @@
+(
+"target" -> "libweb-simple-perl"
+"deps" -> { "libhttp-body-perl"; "libmoo-perl"; "libplack-perl"; "libstrictures-perl"; "libsyntax-keyword-gather-perl"; "libwarnings-illegalproto-perl" }
+"mode" -> "apt"
+"version" -> "0.033-1"
+"url" -> "https://metacpan.org/release/Web-Simple"
+)

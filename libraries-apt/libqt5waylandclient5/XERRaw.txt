@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5waylandclient5"
+"deps" -> { "libc6"; "libfontconfig1"; "libfreetype6"; "libglib2.0-0"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libstdc++6"; "libwayland-client0"; "libwayland-cursor0"; "libxkbcommon0" }
+"mode" -> "apt"
+"version" -> "5.15.3-1"
+"url" -> "http://qt-project.org/"
+)

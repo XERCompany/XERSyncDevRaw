@@ -1,0 +1,7 @@
+(
+"target" -> "libsort-key-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.33-2build5"
+"url" -> "https://metacpan.org/release/Sort-Key"
+)

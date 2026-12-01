@@ -1,0 +1,6 @@
+(
+"target" -> "libnetclasses0"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnustep-base1.28"; "libobjc4" }
+"mode" -> "apt"
+"version" -> "1.06.dfsg-7build5"
+)

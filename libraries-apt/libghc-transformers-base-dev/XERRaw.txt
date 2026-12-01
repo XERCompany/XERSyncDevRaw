@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-transformers-base-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.4.5.2-3build2"
+"url" -> "https://github.com/mvv/transformers-base"
+)

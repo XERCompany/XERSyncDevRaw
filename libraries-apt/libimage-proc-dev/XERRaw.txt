@@ -1,0 +1,7 @@
+(
+"target" -> "libimage-proc-dev"
+"deps" -> { "libcv-bridge-dev"; "libimage-proc0d"; "libdynamic-reconfigure-config-init-mutex-dev"; "libimage-geometry-dev"; "libimage-transport-dev"; "libnodelet-dev"; "libnodelet-topic-tools-dev"; "libsensor-msgs-dev" }
+"mode" -> "apt"
+"version" -> "1.16.0-2"
+"url" -> "https://wiki.ros.org/image_pipeline"
+)

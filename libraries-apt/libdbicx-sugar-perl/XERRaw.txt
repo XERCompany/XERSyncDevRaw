@@ -1,0 +1,7 @@
+(
+"target" -> "libdbicx-sugar-perl"
+"deps" -> { "libdbi-perl"; "libdbix-class-perl"; "libsql-translator-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.0200-2"
+"url" -> "https://metacpan.org/release/DBICx-Sugar"
+)

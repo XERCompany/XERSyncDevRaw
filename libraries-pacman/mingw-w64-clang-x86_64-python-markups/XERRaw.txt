@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-markups"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-markdown-math" }
+"mode" -> "pacman"
+"version" -> "4.1.1-3"
+"url" -> "https://pymarkups.readthedocs.io/"
+)

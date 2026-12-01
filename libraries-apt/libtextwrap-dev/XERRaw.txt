@@ -1,0 +1,7 @@
+(
+"target" -> "libtextwrap-dev"
+"deps" -> { "libtextwrap1"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.1-15build1"
+"url" -> "http://libtextwrap.sourceforge.net/"
+)

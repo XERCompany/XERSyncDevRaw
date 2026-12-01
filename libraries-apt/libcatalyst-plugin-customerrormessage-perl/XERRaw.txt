@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-customerrormessage-perl"
+"deps" -> { "libhtml-parser-perl"; "libmro-compat-perl"; "liburi-perl"; "libcatalyst-perl" }
+"mode" -> "apt"
+"version" -> "0.6-2.2"
+"url" -> "http://search.cpan.org/dist/Catalyst-Plugin-CustomErrorMessage/"
+)

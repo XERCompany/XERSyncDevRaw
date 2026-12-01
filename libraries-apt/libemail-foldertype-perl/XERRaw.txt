@@ -1,0 +1,6 @@
+(
+"target" -> "libemail-foldertype-perl"
+"deps" -> { "libmodule-pluggable-perl" }
+"mode" -> "apt"
+"version" -> "0.813-1.4"
+)

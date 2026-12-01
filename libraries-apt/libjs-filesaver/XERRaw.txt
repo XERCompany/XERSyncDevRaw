@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-filesaver"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.2+dfsg-3"
+"url" -> "https://github.com/eligrey/FileSaver.js"
+)

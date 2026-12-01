@@ -1,0 +1,7 @@
+(
+"target" -> "libchealpix-dev"
+"deps" -> { "libchealpix0" }
+"mode" -> "apt"
+"version" -> "3.30.0-9"
+"url" -> "http://healpix.sourceforge.net"
+)

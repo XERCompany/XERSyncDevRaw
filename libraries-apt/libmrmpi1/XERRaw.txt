@@ -1,0 +1,7 @@
+(
+"target" -> "libmrmpi1"
+"deps" -> { "libc6"; "libgcc-s1"; "libopenmpi3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0~20140404-3build1"
+"url" -> "http://mapreduce.sandia.gov/"
+)

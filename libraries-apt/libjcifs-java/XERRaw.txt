@@ -1,0 +1,7 @@
+(
+"target" -> "libjcifs-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.3.19-2"
+"url" -> "http://jcifs.samba.org"
+)

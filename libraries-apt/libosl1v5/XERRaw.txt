@@ -1,0 +1,7 @@
+(
+"target" -> "libosl1v5"
+"deps" -> { "libboost-filesystem1.74.0"; "libboost-iostreams1.74.0"; "libboost-serialization1.74.0"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.8.0-4ubuntu1"
+"url" -> "https://gps.tanaka.ecc.u-tokyo.ac.jp/gpsshogi/pukiwiki.php"
+)

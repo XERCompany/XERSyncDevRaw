@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-tamuanova-perl"
+"deps" -> { "libblas3"; "libc6"; "libtamuanova-0.2" }
+"mode" -> "apt"
+"version" -> "1.0.2-2ubuntu10"
+"url" -> "http://search.cpan.org/dist/Math-TamuAnova/"
+)

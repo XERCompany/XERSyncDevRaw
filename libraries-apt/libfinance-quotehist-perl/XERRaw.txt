@@ -1,0 +1,7 @@
+(
+"target" -> "libfinance-quotehist-perl"
+"deps" -> { "libdate-manip-perl"; "libhtml-tableextract-perl"; "libjson-perl"; "libregexp-common-perl"; "libtext-csv-xs-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.32-1"
+"url" -> "https://metacpan.org/release/Finance-QuoteHist"
+)

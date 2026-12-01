@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-image-gd-perl"
+"deps" -> { "libgd-perl" }
+"mode" -> "apt"
+"version" -> "0.03-4"
+"url" -> "https://metacpan.org/release/Test-Image-GD"
+)

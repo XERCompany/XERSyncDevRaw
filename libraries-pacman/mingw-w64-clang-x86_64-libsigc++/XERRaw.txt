@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libsigc++"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.12.2-1"
+"url" -> "https://libsigcplusplus.github.io/libsigcplusplus/"
+)

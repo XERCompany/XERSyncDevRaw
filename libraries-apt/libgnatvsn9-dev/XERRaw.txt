@@ -1,0 +1,7 @@
+(
+"target" -> "libgnatvsn9-dev"
+"deps" -> { "libgnatvsn9" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

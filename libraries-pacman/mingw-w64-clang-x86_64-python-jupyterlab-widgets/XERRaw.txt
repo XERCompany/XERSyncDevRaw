@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-jupyterlab-widgets"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-ipywidgets"; "mingw-w64-clang-x86_64-python-jupyterlab" }
+"mode" -> "pacman"
+"version" -> "3.0.17-1"
+"url" -> "https://github.com/jupyter-widgets/ipywidgets"
+)

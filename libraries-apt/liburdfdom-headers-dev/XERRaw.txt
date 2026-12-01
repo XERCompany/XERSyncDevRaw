@@ -1,0 +1,7 @@
+(
+"target" -> "liburdfdom-headers-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.5-3"
+"url" -> "https://github.com/ros/urdfdom_headers"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-simple-templates-prof"
+"deps" -> { "libghc-simple-templates-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0-1build3"
+"url" -> "http://simple.cx"
+)

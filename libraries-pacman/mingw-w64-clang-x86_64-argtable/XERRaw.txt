@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-argtable"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.13-3"
+"url" -> "https://argtable.sourceforge.io"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libosmium2-dev"
+"deps" -> { "libboost-dev"; "libbz2-dev"; "libexpat1-dev"; "liblz4-dev"; "libprotozero-dev" }
+"mode" -> "apt"
+"version" -> "2.18.0-1"
+"url" -> "https://osmcode.org/libosmium/"
+)

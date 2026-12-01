@@ -1,0 +1,7 @@
+(
+"target" -> "libio-aio-perl"
+"deps" -> { "libc6"; "libcommon-sense-perl" }
+"mode" -> "apt"
+"version" -> "4.76-1build1"
+"url" -> "https://metacpan.org/release/IO-AIO"
+)

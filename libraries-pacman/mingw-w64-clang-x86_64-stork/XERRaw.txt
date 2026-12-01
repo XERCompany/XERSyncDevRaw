@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-stork"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.6.0-3"
+"url" -> "https://github.com/jameslittle230/stork"
+)

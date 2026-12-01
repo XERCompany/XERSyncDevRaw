@@ -1,0 +1,7 @@
+(
+"target" -> "libqalculate20-data"
+"deps" -> { "libqalculate-data" }
+"mode" -> "apt"
+"version" -> "3.22.0-3build1"
+"url" -> "https://qalculate.github.io/"
+)

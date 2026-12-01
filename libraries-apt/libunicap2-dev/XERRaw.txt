@@ -1,0 +1,7 @@
+(
+"target" -> "libunicap2-dev"
+"deps" -> { "libunicap2" }
+"mode" -> "apt"
+"version" -> "0.9.12+repack20150328.0.git2c600ae-3"
+"url" -> "http://unicap-imaging.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-type-equality-prof"
+"deps" -> { "libghc-type-equality-dev" }
+"mode" -> "apt"
+"version" -> "1-2build2"
+"url" -> "https://github.com/hesselink/type-equality"
+)

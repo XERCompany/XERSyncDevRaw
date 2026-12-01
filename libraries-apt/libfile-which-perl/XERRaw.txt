@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-which-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.23-1"
+"url" -> "https://metacpan.org/release/File-Which"
+)

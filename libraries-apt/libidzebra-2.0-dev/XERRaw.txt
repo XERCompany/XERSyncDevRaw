@@ -1,0 +1,7 @@
+(
+"target" -> "libidzebra-2.0-dev"
+"deps" -> { "libidzebra-2.0-0"; "libexpat1-dev"; "libicu-dev"; "libxslt1-dev"; "libyaz-dev" }
+"mode" -> "apt"
+"version" -> "2.2.3-1"
+"url" -> "https://www.indexdata.com/resources/software/zebra/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblingua-preferred-perl"
+"deps" -> { "liblog-tracemessages-perl" }
+"mode" -> "apt"
+"version" -> "0.2.4-4.1"
+"url" -> "https://metacpan.org/release/Lingua-Preferred"
+)

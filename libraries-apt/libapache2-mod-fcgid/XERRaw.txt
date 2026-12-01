@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-fcgid"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:2.3.9-4"
+"url" -> "https://httpd.apache.org/mod_fcgid/"
+)

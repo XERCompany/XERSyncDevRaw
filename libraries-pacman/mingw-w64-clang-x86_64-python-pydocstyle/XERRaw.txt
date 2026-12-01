@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pydocstyle"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-snowballstemmer" }
+"mode" -> "pacman"
+"version" -> "6.3.0-7"
+"url" -> "https://github.com/PyCQA/pydocstyle"
+)

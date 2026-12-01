@@ -1,0 +1,7 @@
+(
+"target" -> "libasound2-plugin-equal"
+"deps" -> { "libasound2"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.6-8"
+"url" -> "http://www.thedigitalmachine.net/alsaequal.html"
+)

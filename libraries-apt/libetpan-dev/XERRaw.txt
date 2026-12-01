@@ -1,0 +1,7 @@
+(
+"target" -> "libetpan-dev"
+"deps" -> { "libetpan20"; "libgnutls28-dev"; "liblockfile-dev"; "libsasl2-dev"; "libexpat1-dev"; "libcurl4-gnutls-dev" }
+"mode" -> "apt"
+"version" -> "1.9.4-3"
+"url" -> "https://www.etpan.org/libetpan.html"
+)

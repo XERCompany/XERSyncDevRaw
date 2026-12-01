@@ -1,0 +1,7 @@
+(
+"target" -> "libavifile-0.7-dev"
+"deps" -> { "libavifile-0.7c2" }
+"mode" -> "apt"
+"version" -> "1:0.7.48~20090503.ds-21"
+"url" -> "http://avifile.sf.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librttopo1"
+"deps" -> { "libc6"; "libgeos-c1v5" }
+"mode" -> "apt"
+"version" -> "1.1.0-2"
+"url" -> "https://git.osgeo.org/gitea/rttopo/librttopo"
+)

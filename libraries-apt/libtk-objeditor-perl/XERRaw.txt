@@ -1,0 +1,7 @@
+(
+"target" -> "libtk-objeditor-perl"
+"deps" -> { "libtk-objscanner-perl" }
+"mode" -> "apt"
+"version" -> "2.009-1"
+"url" -> "https://metacpan.org/release/Tk-ObjEditor"
+)

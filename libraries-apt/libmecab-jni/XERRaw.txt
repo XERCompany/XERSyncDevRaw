@@ -1,0 +1,7 @@
+(
+"target" -> "libmecab-jni"
+"deps" -> { "libc6"; "libgcc-s1"; "libmecab2"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.996-14build9"
+"url" -> "https://taku910.github.io/mecab/"
+)

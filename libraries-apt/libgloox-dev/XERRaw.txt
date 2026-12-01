@@ -1,0 +1,7 @@
+(
+"target" -> "libgloox-dev"
+"deps" -> { "libgloox18"; "libgnutls28-dev"; "libidn11-dev" }
+"mode" -> "apt"
+"version" -> "1.0.24-2build1"
+"url" -> "https://camaya.net/gloox/"
+)

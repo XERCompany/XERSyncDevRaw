@@ -1,0 +1,7 @@
+(
+"target" -> "libblockdev-plugins-all"
+"deps" -> { "libblockdev2"; "libblockdev-btrfs2"; "libblockdev-crypto2"; "libblockdev-dm2"; "libblockdev-fs2"; "libblockdev-kbd2"; "libblockdev-loop2"; "libblockdev-lvm2"; "libblockdev-lvm-dbus2"; "libblockdev-mdraid2"; "libblockdev-nvdimm2"; "libblockdev-mpath2"; "libblockdev-part2"; "libblockdev-part-err2"; "libblockdev-swap2"; "libblockdev-utils2" }
+"mode" -> "apt"
+"version" -> "2.26-1"
+"url" -> "https://github.com/storaged-project/libblockdev"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-pushd-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.016-1"
+"url" -> "https://metacpan.org/release/File-pushd"
+)

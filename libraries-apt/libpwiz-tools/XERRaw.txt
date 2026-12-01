@@ -1,0 +1,7 @@
+(
+"target" -> "libpwiz-tools"
+"deps" -> { "libboost-filesystem1.74.0"; "libboost-program-options1.74.0"; "libc6"; "libgcc-s1"; "libpwiz3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.0.18342-4build1"
+"url" -> "http://proteowizard.sourceforge.net/downloads.shtml"
+)

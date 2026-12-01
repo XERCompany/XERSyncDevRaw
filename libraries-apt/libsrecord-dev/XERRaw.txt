@@ -1,0 +1,7 @@
+(
+"target" -> "libsrecord-dev"
+"deps" -> { "libsrecord0" }
+"mode" -> "apt"
+"version" -> "1.64-3"
+"url" -> "http://srecord.sourceforge.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsss-certmap0"
+"deps" -> { "libc6"; "libssl3"; "libtalloc2" }
+"mode" -> "apt"
+"version" -> "2.6.3-1ubuntu3.9"
+"url" -> "https://github.com/SSSD/sssd"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libthumbnailator-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.17-1"
+"url" -> "https://github.com/coobird/thumbnailator"
+)

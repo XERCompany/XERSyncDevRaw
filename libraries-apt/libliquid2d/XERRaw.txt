@@ -1,0 +1,7 @@
+(
+"target" -> "libliquid2d"
+"deps" -> { "libc6"; "libfftw3-single3" }
+"mode" -> "apt"
+"version" -> "1.3.2-3"
+"url" -> "https://liquidsdr.org/"
+)

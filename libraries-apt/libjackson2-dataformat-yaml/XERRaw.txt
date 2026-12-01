@@ -1,0 +1,7 @@
+(
+"target" -> "libjackson2-dataformat-yaml"
+"deps" -> { "libjackson2-core-java"; "libyaml-snake-java" }
+"mode" -> "apt"
+"version" -> "2.8.11-3"
+"url" -> "https://github.com/FasterXML/jackson-dataformat-yaml"
+)

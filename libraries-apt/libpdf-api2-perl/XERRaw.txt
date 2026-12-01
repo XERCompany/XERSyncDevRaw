@@ -1,0 +1,7 @@
+(
+"target" -> "libpdf-api2-perl"
+"deps" -> { "libfont-ttf-perl" }
+"mode" -> "apt"
+"version" -> "2.043-1"
+"url" -> "http://pdfapi2.sourceforge.net/"
+)

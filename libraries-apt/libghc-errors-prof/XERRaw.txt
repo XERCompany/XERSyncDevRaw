@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-errors-prof"
+"deps" -> { "libghc-errors-dev" }
+"mode" -> "apt"
+"version" -> "2.3.0-3build3"
+"url" -> "https://hackage.haskell.org/package/errors"
+)

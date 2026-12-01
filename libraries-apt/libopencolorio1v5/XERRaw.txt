@@ -1,0 +1,7 @@
+(
+"target" -> "libopencolorio1v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libtinyxml2.6.2v5"; "libyaml-cpp0.7" }
+"mode" -> "apt"
+"version" -> "1.1.1~dfsg0-7.1build1"
+"url" -> "http://opencolorio.org"
+)

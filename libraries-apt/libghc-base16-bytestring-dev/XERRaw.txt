@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-base16-bytestring-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.1.7-1build1"
+"url" -> "https://github.com/haskell/base16-bytestring"
+)

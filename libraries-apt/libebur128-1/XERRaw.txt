@@ -1,0 +1,7 @@
+(
+"target" -> "libebur128-1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.2.6-1"
+"url" -> "https://github.com/jiixyj/libebur128"
+)

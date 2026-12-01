@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-types-common-perl"
+"deps" -> { "libmoose-perl"; "libmoosex-types-perl" }
+"mode" -> "apt"
+"version" -> "0.001014-1"
+"url" -> "https://metacpan.org/release/MooseX-Types-Common"
+)

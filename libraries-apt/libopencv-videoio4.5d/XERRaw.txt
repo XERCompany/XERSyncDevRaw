@@ -1,0 +1,7 @@
+(
+"target" -> "libopencv-videoio4.5d"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libdc1394-25"; "libgcc-s1"; "libglib2.0-0"; "libgphoto2-6"; "libgphoto2-port12"; "libgstreamer-plugins-base1.0-0"; "libgstreamer1.0-0"; "libopencv-core4.5d"; "libopencv-imgcodecs4.5d"; "libopencv-imgproc4.5d"; "libstdc++6"; "libswscale5" }
+"mode" -> "apt"
+"version" -> "4.5.4+dfsg-9ubuntu4"
+"url" -> "https://opencv.org"
+)

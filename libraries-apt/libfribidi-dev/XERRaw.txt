@@ -1,0 +1,7 @@
+(
+"target" -> "libfribidi-dev"
+"deps" -> { "libfribidi0" }
+"mode" -> "apt"
+"version" -> "1.0.8-2ubuntu3.1"
+"url" -> "http://www.fribidi.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxkbcommon-tools"
+"deps" -> { "libc6"; "libwayland-client0"; "libxcb-xkb1"; "libxcb1"; "libxkbcommon-x11-0"; "libxkbcommon0"; "libxkbregistry0" }
+"mode" -> "apt"
+"version" -> "1.4.0-1"
+"url" -> "http://www.xkbcommon.org/"
+)

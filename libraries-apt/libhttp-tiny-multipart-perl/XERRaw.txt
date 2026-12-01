@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-tiny-multipart-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.08-1.1"
+"url" -> "https://metacpan.org/release/HTTP-Tiny-Multipart"
+)

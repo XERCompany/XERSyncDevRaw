@@ -1,0 +1,7 @@
+(
+"target" -> "libtreelayout-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.3-2"
+"url" -> "http://treelayout.sourceforge.net"
+)

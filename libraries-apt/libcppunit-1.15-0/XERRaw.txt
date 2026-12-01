@@ -1,0 +1,7 @@
+(
+"target" -> "libcppunit-1.15-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.15.1-4"
+"url" -> "https://www.freedesktop.org/wiki/Software/cppunit"
+)

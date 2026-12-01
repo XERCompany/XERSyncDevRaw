@@ -1,0 +1,7 @@
+(
+"target" -> "libitext1-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4-7"
+"url" -> "https://itextpdf.com/"
+)

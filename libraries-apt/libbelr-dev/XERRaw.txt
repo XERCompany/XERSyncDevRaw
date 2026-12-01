@@ -1,0 +1,7 @@
+(
+"target" -> "libbelr-dev"
+"deps" -> { "libbelr1" }
+"mode" -> "apt"
+"version" -> "4.4.13-2"
+"url" -> "https://www.linphone.org"
+)

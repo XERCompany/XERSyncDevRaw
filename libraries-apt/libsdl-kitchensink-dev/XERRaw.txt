@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl-kitchensink-dev"
+"deps" -> { "libsdl-kitchensink1"; "libsdl2-dev" }
+"mode" -> "apt"
+"version" -> "1.0.9-3"
+"url" -> "https://github.com/katajakasa/SDL_kitchensink"
+)

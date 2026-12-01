@@ -1,0 +1,7 @@
+(
+"target" -> "libsimple-xml-java"
+"deps" -> { "libxpp3-java" }
+"mode" -> "apt"
+"version" -> "2.7.1-3"
+"url" -> "http://simple.sourceforge.net/"
+)

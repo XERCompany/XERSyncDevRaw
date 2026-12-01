@@ -1,0 +1,7 @@
+(
+"target" -> "libcurses-ocaml"
+"deps" -> { "libc6"; "libncursesw6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "1.0.10-1build1"
+"url" -> "https://github.com/mbacarella/curses"
+)

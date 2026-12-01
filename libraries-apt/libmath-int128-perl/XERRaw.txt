@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-int128-perl"
+"deps" -> { "libc6"; "libmath-int64-perl" }
+"mode" -> "apt"
+"version" -> "0.22-2build3"
+"url" -> "https://metacpan.org/release/Math-Int128"
+)

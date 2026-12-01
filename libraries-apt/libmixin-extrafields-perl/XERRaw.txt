@@ -1,0 +1,7 @@
+(
+"target" -> "libmixin-extrafields-perl"
+"deps" -> { "libsub-install-perl"; "libsub-exporter-perl"; "libstring-rewriteprefix-perl" }
+"mode" -> "apt"
+"version" -> "0.140001-1.1"
+"url" -> "https://metacpan.org/release/Mixin-ExtraFields/"
+)

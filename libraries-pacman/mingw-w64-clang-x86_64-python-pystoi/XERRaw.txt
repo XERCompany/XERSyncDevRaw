@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pystoi"
+"deps" -> { "mingw-w64-clang-x86_64-python-scipy" }
+"mode" -> "pacman"
+"version" -> "0.4.1-4"
+"url" -> "https://github.com/mpariente/pystoi"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgtextutils-dev"
+"deps" -> { "libgtextutils0v5" }
+"mode" -> "apt"
+"version" -> "0.7-7"
+"url" -> "http://hannonlab.cshl.edu/fastx_toolkit/"
+)

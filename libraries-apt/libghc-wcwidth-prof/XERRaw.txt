@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-wcwidth-prof"
+"deps" -> { "libghc-wcwidth-dev" }
+"mode" -> "apt"
+"version" -> "0.0.2-2build2"
+"url" -> "https://github.com/solidsnack/wcwidth/"
+)

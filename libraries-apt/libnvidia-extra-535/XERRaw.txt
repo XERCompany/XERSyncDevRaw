@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-extra-535"
+"deps" -> { "libnvidia-extra-580" }
+"mode" -> "apt"
+"version" -> "535.309.01-0ubuntu0.22.04.2"
+"url" -> "http://www.nvidia.com"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbioparser-dev"
+"deps" -> { "libbiosoup-dev" }
+"mode" -> "apt"
+"version" -> "3.0.15-2"
+"url" -> "https://github.com/rvaser/bioparser/"
+)

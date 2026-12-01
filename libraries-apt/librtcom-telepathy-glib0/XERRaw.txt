@@ -1,0 +1,6 @@
+(
+"target" -> "librtcom-telepathy-glib0"
+"deps" -> { "libc6"; "libdbus-glib-1-2"; "libglib2.0-0"; "libtelepathy-glib0" }
+"mode" -> "apt"
+"version" -> "0.1.38~git.1.e4dae27b-0ubuntu5"
+)

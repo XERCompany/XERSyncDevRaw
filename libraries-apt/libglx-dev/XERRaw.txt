@@ -1,0 +1,7 @@
+(
+"target" -> "libglx-dev"
+"deps" -> { "libglx0"; "libx11-dev" }
+"mode" -> "apt"
+"version" -> "1.4.0-1"
+"url" -> "https://gitlab.freedesktop.org/glvnd/libglvnd"
+)

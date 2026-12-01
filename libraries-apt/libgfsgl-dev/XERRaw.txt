@@ -1,0 +1,7 @@
+(
+"target" -> "libgfsgl-dev"
+"deps" -> { "libgfsgl0" }
+"mode" -> "apt"
+"version" -> "20121130+dfsg-7"
+"url" -> "http://gfs.sourceforge.net/"
+)

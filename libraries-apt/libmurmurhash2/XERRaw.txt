@@ -1,0 +1,7 @@
+(
+"target" -> "libmurmurhash2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.5-3"
+"url" -> "https://github.com/kloetzl/libmurmurhash"
+)

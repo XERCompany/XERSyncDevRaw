@@ -1,0 +1,7 @@
+(
+"target" -> "libsharp-dev"
+"deps" -> { "libsharp0" }
+"mode" -> "apt"
+"version" -> "1.0.0-2"
+"url" -> "https://healpix.sourceforge.net"
+)

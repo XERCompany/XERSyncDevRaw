@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-fold-debounce-prof"
+"deps" -> { "libghc-fold-debounce-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0.9-2build2"
+"url" -> "https://github.com/debug-ito/fold-debounce"
+)

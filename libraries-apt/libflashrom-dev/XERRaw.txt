@@ -1,0 +1,7 @@
+(
+"target" -> "libflashrom-dev"
+"deps" -> { "libflashrom1" }
+"mode" -> "apt"
+"version" -> "1.2-5build1"
+"url" -> "http://www.flashrom.org"
+)

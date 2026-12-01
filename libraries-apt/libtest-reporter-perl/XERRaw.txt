@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-reporter-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.62-1.1"
+"url" -> "https://metacpan.org/release/Test-Reporter"
+)

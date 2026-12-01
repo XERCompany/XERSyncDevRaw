@@ -1,0 +1,7 @@
+(
+"target" -> "libcssparser-java"
+"deps" -> { "libsac-java" }
+"mode" -> "apt"
+"version" -> "0.9.5-2"
+"url" -> "http://cssparser.sourceforge.net/"
+)

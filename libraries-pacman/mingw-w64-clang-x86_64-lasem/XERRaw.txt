@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-lasem"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-pango" }
+"mode" -> "pacman"
+"version" -> "0.6.0-7"
+"url" -> "https://github.com/LasemProject/lasem"
+)

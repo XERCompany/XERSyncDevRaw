@@ -1,0 +1,7 @@
+(
+"target" -> "libminimap-dev"
+"deps" -> { "libminimap0" }
+"mode" -> "apt"
+"version" -> "0.2-6"
+"url" -> "https://github.com/lh3/minimap"
+)

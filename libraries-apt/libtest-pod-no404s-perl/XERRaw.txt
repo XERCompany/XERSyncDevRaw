@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-pod-no404s-perl"
+"deps" -> { "libtest-pod-perl"; "liburi-find-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.02-1.1"
+"url" -> "https://metacpan.org/release/Test-Pod-No404s"
+)

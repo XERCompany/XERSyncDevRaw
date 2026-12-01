@@ -1,0 +1,7 @@
+(
+"target" -> "libegl-amber0"
+"deps" -> { "libc6"; "libdrm2"; "libexpat1"; "libgcc-s1"; "libglapi-mesa"; "libwayland-client0"; "libwayland-server0"; "libx11-xcb1"; "libxcb-dri2-0"; "libxcb-xfixes0"; "libxcb1" }
+"mode" -> "apt"
+"version" -> "21.3.7-0ubuntu1"
+"url" -> "https://mesa3d.org/"
+)

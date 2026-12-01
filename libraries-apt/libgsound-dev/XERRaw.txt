@@ -1,0 +1,7 @@
+(
+"target" -> "libgsound-dev"
+"deps" -> { "libcanberra-dev"; "libglib2.0-dev"; "libgsound0" }
+"mode" -> "apt"
+"version" -> "1.0.3-2build1"
+"url" -> "https://wiki.gnome.org/Projects/GSound"
+)

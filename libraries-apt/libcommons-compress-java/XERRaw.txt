@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-compress-java"
+"deps" -> { "libcommons-parent-java" }
+"mode" -> "apt"
+"version" -> "1.21-1"
+"url" -> "https://commons.apache.org/proper/commons-compress/"
+)

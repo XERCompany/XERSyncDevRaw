@@ -1,0 +1,6 @@
+(
+"target" -> "libcmpicppimpl0-dev"
+"deps" -> { "libcmpicppimpl0" }
+"mode" -> "apt"
+"version" -> "2.0.3-0ubuntu3"
+)

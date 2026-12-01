@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-exec-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.3-2"
+"url" -> "https://commons.apache.org/exec/"
+)

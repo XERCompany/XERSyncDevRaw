@@ -1,0 +1,7 @@
+(
+"target" -> "libmuroard3"
+"deps" -> { "libao4"; "libc6"; "libvorbisfile3" }
+"mode" -> "apt"
+"version" -> "0.1.14-8"
+"url" -> "http://roaraudio.keep-cool.org/"
+)

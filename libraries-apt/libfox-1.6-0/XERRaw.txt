@@ -1,0 +1,7 @@
+(
+"target" -> "libfox-1.6-0"
+"deps" -> { "libc6"; "libfontconfig1"; "libfreetype6"; "libgcc-s1"; "libgl1"; "libglu1-mesa"; "libjpeg8"; "libpng16-16"; "libstdc++6"; "libtiff5"; "libx11-6"; "libxcursor1"; "libxext6"; "libxft2" }
+"mode" -> "apt"
+"version" -> "1.6.57-1build1"
+"url" -> "http://www.fox-toolkit.org/"
+)

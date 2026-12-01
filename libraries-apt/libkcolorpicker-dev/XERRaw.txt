@@ -1,0 +1,7 @@
+(
+"target" -> "libkcolorpicker-dev"
+"deps" -> { "libkcolorpicker0" }
+"mode" -> "apt"
+"version" -> "0.1.6-2"
+"url" -> "https://github.com/ksnip/kcolorpicker"
+)

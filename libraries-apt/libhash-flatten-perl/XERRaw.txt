@@ -1,0 +1,7 @@
+(
+"target" -> "libhash-flatten-perl"
+"deps" -> { "libtest-assertions-perl" }
+"mode" -> "apt"
+"version" -> "1.19-2"
+"url" -> "https://metacpan.org/release/Hash-Flatten"
+)

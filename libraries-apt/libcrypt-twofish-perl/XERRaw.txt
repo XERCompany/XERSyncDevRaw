@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-twofish-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.18-1build1"
+"url" -> "https://metacpan.org/release/Crypt-Twofish"
+)

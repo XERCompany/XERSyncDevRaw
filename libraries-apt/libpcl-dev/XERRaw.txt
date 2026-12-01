@@ -1,0 +1,7 @@
+(
+"target" -> "libpcl-dev"
+"deps" -> { "libboost-all-dev"; "libeigen3-dev"; "libflann-dev"; "libvtk9-dev"; "libqhull-dev"; "libvtk9-qt-dev"; "libusb-1.0-0-dev"; "libopenni-dev"; "libopenni2-dev"; "libpcl-apps1.12"; "libpcl-common1.12"; "libpcl-features1.12"; "libpcl-filters1.12"; "libpcl-io1.12"; "libpcl-kdtree1.12"; "libpcl-keypoints1.12"; "libpcl-ml1.12"; "libpcl-octree1.12"; "libpcl-outofcore1.12"; "libpcl-people1.12"; "libpcl-recognition1.12"; "libpcl-registration1.12"; "libpcl-sample-consensus1.12"; "libpcl-search1.12"; "libpcl-segmentation1.12"; "libpcl-stereo1.12"; "libpcl-surface1.12"; "libpcl-tracking1.12"; "libpcl-visualization1.12" }
+"mode" -> "apt"
+"version" -> "1.12.1+dfsg-3build1"
+"url" -> "http://www.pointclouds.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5kdcraw5"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libraw20"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://invent.kde.org/"
+)

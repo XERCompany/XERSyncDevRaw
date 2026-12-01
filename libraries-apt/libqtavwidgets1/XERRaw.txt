@@ -1,0 +1,7 @@
+(
+"target" -> "libqtavwidgets1"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5opengl5"; "libqt5widgets5"; "libqtav1"; "libstdc++6"; "libx11-6"; "libxext6"; "libxv1" }
+"mode" -> "apt"
+"version" -> "1.13.0+ds-4build1"
+"url" -> "http://qtav.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsuil-0-0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.10.10-1"
+"url" -> "https://drobilla.net/software/suil/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libc6-dbg-s390x-cross"
+"deps" -> { "libc6-s390x-cross" }
+"mode" -> "apt"
+"version" -> "2.35-0ubuntu1cross3"
+)

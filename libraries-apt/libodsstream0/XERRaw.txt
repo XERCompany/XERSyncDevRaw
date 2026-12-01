@@ -1,0 +1,7 @@
+(
+"target" -> "libodsstream0"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5xml5"; "libquazip5-1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.7.11-1"
+"url" -> "http://pappso.inrae.fr/bioinfo"
+)

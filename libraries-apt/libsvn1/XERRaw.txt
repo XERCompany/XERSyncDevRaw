@@ -1,0 +1,7 @@
+(
+"target" -> "libsvn1"
+"deps" -> { "libsqlite3-0"; "libapr1"; "libaprutil1"; "libc6"; "libdb5.3"; "libexpat1"; "liblz4-1"; "libsasl2-2"; "libserf-1-1"; "libutf8proc2" }
+"mode" -> "apt"
+"version" -> "1.14.1-3build4"
+"url" -> "http://subversion.apache.org/"
+)

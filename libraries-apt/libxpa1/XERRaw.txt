@@ -1,0 +1,7 @@
+(
+"target" -> "libxpa1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.1.20-1"
+"url" -> "https://hea-www.harvard.edu/RD/xpa/"
+)

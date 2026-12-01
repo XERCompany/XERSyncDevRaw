@@ -1,0 +1,7 @@
+(
+"target" -> "liblbfgs0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.10-7"
+"url" -> "http://www.chokkan.org/software/liblbfgs/index.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjgraphx-java"
+"deps" -> { "libxerces2-java" }
+"mode" -> "apt"
+"version" -> "2.1.0.7-2"
+"url" -> "http://www.jgraph.com/jgraphx.html"
+)

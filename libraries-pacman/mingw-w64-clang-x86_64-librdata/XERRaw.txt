@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-librdata"
+"deps" -> { "mingw-w64-clang-x86_64-bzip2"; "mingw-w64-clang-x86_64-libiconv"; "mingw-w64-clang-x86_64-xz"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "0.r134.g321fd18-1"
+"url" -> "https://github.com/WizardMac/librdata"
+)

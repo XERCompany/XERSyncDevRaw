@@ -1,0 +1,7 @@
+(
+"target" -> "libbitstring-ocaml"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "4.1.0-1build1"
+"url" -> "https://bitstring.software/"
+)

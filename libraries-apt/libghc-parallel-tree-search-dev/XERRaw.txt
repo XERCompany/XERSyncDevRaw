@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-parallel-tree-search-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.4.2-1"
+"url" -> "https://github.com/nbun/parallel-tree-search/"
+)

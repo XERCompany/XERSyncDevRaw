@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ieee754-prof"
+"deps" -> { "libghc-ieee754-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0-4build2"
+"url" -> "http://github.com/patperry/hs-ieee754"
+)

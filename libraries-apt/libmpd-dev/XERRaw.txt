@@ -1,0 +1,7 @@
+(
+"target" -> "libmpd-dev"
+"deps" -> { "libmpd1"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.20.0-3"
+"url" -> "http://gmpc.wikia.com/"
+)

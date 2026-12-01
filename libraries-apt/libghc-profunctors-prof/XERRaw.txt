@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-profunctors-prof"
+"deps" -> { "libghc-profunctors-dev" }
+"mode" -> "apt"
+"version" -> "5.5.2-1build2"
+"url" -> "https://github.com/ekmett/profunctors/"
+)

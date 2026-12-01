@@ -1,0 +1,7 @@
+(
+"target" -> "librm0"
+"deps" -> { "libc6"; "libcapi20-3"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgssdp-1.2-0"; "libgstreamer-plugins-base1.0-0"; "libgstreamer1.0-0"; "libgupnp-1.2-1"; "libjson-glib-1.0-0"; "libsecret-1-0"; "libsndfile1"; "libsoup2.4-1"; "libspandsp2"; "libspeex1"; "libtiff5"; "libxml2" }
+"mode" -> "apt"
+"version" -> "2.2.2+really2.1.4-0.1build1"
+"url" -> "https://gitlab.com/tabos/librm"
+)

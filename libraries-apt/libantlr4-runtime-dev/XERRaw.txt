@@ -1,0 +1,7 @@
+(
+"target" -> "libantlr4-runtime-dev"
+"deps" -> { "libantlr4-runtime4.9" }
+"mode" -> "apt"
+"version" -> "4.9+dfsg-1.1"
+"url" -> "https://www.antlr.org"
+)

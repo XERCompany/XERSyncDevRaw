@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-headers-fast-perl"
+"deps" -> { "libhttp-date-perl" }
+"mode" -> "apt"
+"version" -> "0.22-1"
+"url" -> "https://metacpan.org/release/HTTP-Headers-Fast"
+)

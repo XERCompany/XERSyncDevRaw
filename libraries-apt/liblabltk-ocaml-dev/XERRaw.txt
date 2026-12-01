@@ -1,0 +1,7 @@
+(
+"target" -> "liblabltk-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "8.06.11-1build1"
+"url" -> "https://github.com/garrigue/labltk"
+)

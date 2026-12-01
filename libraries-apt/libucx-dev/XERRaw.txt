@@ -1,0 +1,7 @@
+(
+"target" -> "libucx-dev"
+"deps" -> { "libucx0" }
+"mode" -> "apt"
+"version" -> "1.12.1~rc2-1"
+"url" -> "https://www.openucx.org"
+)

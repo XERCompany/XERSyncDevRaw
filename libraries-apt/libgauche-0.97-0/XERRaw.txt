@@ -1,0 +1,7 @@
+(
+"target" -> "libgauche-0.97-0"
+"deps" -> { "libc6"; "libcrypt1" }
+"mode" -> "apt"
+"version" -> "0.9.10-3build1"
+"url" -> "http://practical-scheme.net/gauche/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libreoffice-lightproof-ru-ru"
+"deps" -> { "libreoffice-core" }
+"mode" -> "apt"
+"version" -> "0.3.4+1.6-2"
+)

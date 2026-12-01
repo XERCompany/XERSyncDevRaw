@@ -1,0 +1,7 @@
+(
+"target" -> "libbsh-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0b4-20"
+"url" -> "http://www.beanshell.org"
+)

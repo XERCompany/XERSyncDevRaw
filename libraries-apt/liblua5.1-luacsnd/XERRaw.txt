@@ -1,0 +1,7 @@
+(
+"target" -> "liblua5.1-luacsnd"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:6.17.0~dfsg-3ubuntu1"
+"url" -> "https://csound.github.io/"
+)

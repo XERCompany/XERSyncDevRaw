@@ -1,0 +1,7 @@
+(
+"target" -> "libmodhmm0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.0+dfsg-5"
+"url" -> "https://www.psort.org/"
+)

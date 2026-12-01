@@ -1,0 +1,7 @@
+(
+"target" -> "libosmo-netif-dev"
+"deps" -> { "libosmocore-dev"; "libosmonetif8" }
+"mode" -> "apt"
+"version" -> "1.0.0-4build2"
+"url" -> "http://git.osmocom.org/libosmo-netif/"
+)

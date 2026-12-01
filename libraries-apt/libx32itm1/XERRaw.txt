@@ -1,0 +1,7 @@
+(
+"target" -> "libx32itm1"
+"deps" -> { "libc6-x32" }
+"mode" -> "apt"
+"version" -> "12.3.0-1ubuntu1~22.04.3"
+"url" -> "http://gcc.gnu.org/"
+)

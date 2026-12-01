@@ -1,0 +1,7 @@
+(
+"target" -> "libregexp-common-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2017060201-1"
+"url" -> "https://metacpan.org/release/Regexp-Common"
+)

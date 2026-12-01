@@ -1,0 +1,7 @@
+(
+"target" -> "libgnome-bluetooth13"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcanberra-gtk3-0"; "libcanberra0"; "libglib2.0-0"; "libgtk-3-0"; "libnotify4"; "libudev1" }
+"mode" -> "apt"
+"version" -> "3.34.5-8"
+"url" -> "https://wiki.gnome.org/Projects/GnomeBluetooth"
+)

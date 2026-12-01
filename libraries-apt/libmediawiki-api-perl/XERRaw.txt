@@ -1,0 +1,7 @@
+(
+"target" -> "libmediawiki-api-perl"
+"deps" -> { "libjson-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.52-1"
+"url" -> "https://metacpan.org/release/MediaWiki-API"
+)

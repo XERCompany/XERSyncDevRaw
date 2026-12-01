@@ -1,0 +1,7 @@
+(
+"target" -> "libqoauth2"
+"deps" -> { "libqca-qt5-2-plugins"; "libc6"; "libgcc-s1"; "libqca-qt5-2"; "libqt5core5a"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.0.1~1-3build1"
+"url" -> "http://wiki.github.com/ayoy/qoauth/"
+)

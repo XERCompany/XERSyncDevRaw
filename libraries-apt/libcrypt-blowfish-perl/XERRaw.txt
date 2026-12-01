@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-blowfish-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.14-1build8"
+"url" -> "https://metacpan.org/release/Crypt-Blowfish/"
+)

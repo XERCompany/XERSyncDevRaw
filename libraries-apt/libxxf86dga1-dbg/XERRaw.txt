@@ -1,0 +1,6 @@
+(
+"target" -> "libxxf86dga1-dbg"
+"deps" -> { "libxxf86dga1" }
+"mode" -> "apt"
+"version" -> "2:1.1.5-0ubuntu3"
+)

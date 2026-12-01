@@ -1,0 +1,6 @@
+(
+"target" -> "librust-ring+default-dev"
+"deps" -> { "librust-ring-dev"; "librust-ring+dev-urandom-fallback-dev" }
+"mode" -> "apt"
+"version" -> "0.16.9-4"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6waylandeglclienthwintegration6"
+"deps" -> { "libqt6waylandclient6"; "libc6"; "libegl1"; "libopengl0"; "libqt6core6"; "libqt6gui6"; "libqt6opengl6"; "libstdc++6"; "libwayland-client0"; "libwayland-egl1" }
+"mode" -> "apt"
+"version" -> "6.2.4-1"
+"url" -> "https://www.qt.io/developers/"
+)

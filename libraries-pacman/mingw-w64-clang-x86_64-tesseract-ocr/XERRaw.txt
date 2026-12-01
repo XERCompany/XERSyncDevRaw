@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tesseract-ocr"
+"deps" -> { "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-icu"; "mingw-w64-clang-x86_64-leptonica"; "mingw-w64-clang-x86_64-libarchive" }
+"mode" -> "pacman"
+"version" -> "5.5.5-1"
+"url" -> "https://github.com/tesseract-ocr/tesseract"
+)

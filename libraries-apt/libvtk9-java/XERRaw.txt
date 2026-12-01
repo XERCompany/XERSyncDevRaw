@@ -1,0 +1,7 @@
+(
+"target" -> "libvtk9-java"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libtbb12"; "libvtk9.1"; "libvtk9.1-qt" }
+"mode" -> "apt"
+"version" -> "9.1.0+really9.1.0+dfsg2-3build1"
+"url" -> "https://www.vtk.org/"
+)

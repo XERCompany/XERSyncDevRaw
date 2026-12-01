@@ -1,0 +1,7 @@
+(
+"target" -> "libdbi-test-perl"
+"deps" -> { "libmodule-pluggable-perl" }
+"mode" -> "apt"
+"version" -> "0.001-1.1"
+"url" -> "https://metacpan.org/release/DBI-Test"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxwiimote2"
+"deps" -> { "libc6"; "libudev1" }
+"mode" -> "apt"
+"version" -> "2-4"
+"url" -> "https://github.com/dvdhrm/xwiimote"
+)

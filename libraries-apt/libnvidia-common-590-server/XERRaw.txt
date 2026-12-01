@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-common-590-server"
+"deps" -> { "libnvidia-common-595-server" }
+"mode" -> "apt"
+"version" -> "590.48.01-0ubuntu0.22.04.4"
+"url" -> "http://www.nvidia.com"
+)

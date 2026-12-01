@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-spf-perl"
+"deps" -> { "liberror-perl"; "libnet-dns-perl"; "libnetaddr-ip-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "2.9.0-5"
+"url" -> "https://metacpan.org/release/Mail-SPF"
+)

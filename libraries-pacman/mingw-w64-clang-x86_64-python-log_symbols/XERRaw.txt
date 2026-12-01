@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-log_symbols"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-colorama" }
+"mode" -> "pacman"
+"version" -> "0.0.14-7"
+"url" -> "https://github.com/manrajgrover/py-log-symbols"
+)

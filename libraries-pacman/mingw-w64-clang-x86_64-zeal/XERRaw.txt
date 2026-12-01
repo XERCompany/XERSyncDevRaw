@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-zeal"
+"deps" -> { "mingw-w64-clang-x86_64-libarchive"; "mingw-w64-clang-x86_64-qt5-base"; "mingw-w64-clang-x86_64-qtwebkit" }
+"mode" -> "pacman"
+"version" -> "0.6.1-5"
+"url" -> "https://zealdocs.org"
+)

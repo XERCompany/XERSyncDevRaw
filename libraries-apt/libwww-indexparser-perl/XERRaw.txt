@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-indexparser-perl"
+"deps" -> { "libdatetime-locale-perl"; "libhtml-parser-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.91-2"
+"url" -> "https://metacpan.org/pod/WWW::IndexParser"
+)

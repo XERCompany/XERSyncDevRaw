@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-vs-dev"
+"deps" -> { "libvisp-visual-features-dev"; "libvisp-robot-dev"; "libvisp-vs3.5" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

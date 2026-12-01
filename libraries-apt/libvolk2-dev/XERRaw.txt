@@ -1,0 +1,7 @@
+(
+"target" -> "libvolk2-dev"
+"deps" -> { "libvolk2.5" }
+"mode" -> "apt"
+"version" -> "2.5.1-1"
+"url" -> "https://libvolk.org"
+)

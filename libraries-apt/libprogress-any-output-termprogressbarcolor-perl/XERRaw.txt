@@ -1,0 +1,7 @@
+(
+"target" -> "libprogress-any-output-termprogressbarcolor-perl"
+"deps" -> { "libcolor-ansi-util-perl"; "libmonkey-patch-action-perl"; "libprogress-any-perl"; "libstring-elide-parts-perl"; "libtext-ansi-util-perl" }
+"mode" -> "apt"
+"version" -> "0.249-1"
+"url" -> "https://metacpan.org/release/Progress-Any-Output-TermProgressBarColor"
+)

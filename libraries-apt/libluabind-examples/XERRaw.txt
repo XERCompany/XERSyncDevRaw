@@ -1,0 +1,7 @@
+(
+"target" -> "libluabind-examples"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.1+git20150823+dfsg-3"
+"url" -> "https://github.com/ValyriaTear/luabind"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libdeps-perl"
+"deps" -> { "libset-object-perl" }
+"mode" -> "apt"
+"version" -> "0.13-4.1"
+)

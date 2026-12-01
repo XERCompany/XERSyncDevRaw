@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-odt2txt"
+"deps" -> { "mingw-w64-clang-x86_64-libiconv"; "mingw-w64-clang-x86_64-libzip"; "mingw-w64-clang-x86_64-pcre2" }
+"mode" -> "pacman"
+"version" -> "0.5-4"
+"url" -> "https://github.com/dstosberg/odt2txt/"
+)

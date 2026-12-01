@@ -1,0 +1,6 @@
+(
+"target" -> "librust-ryu+no-panic-dev"
+"deps" -> { "librust-ryu-dev" }
+"mode" -> "apt"
+"version" -> "1.0.2-1"
+)

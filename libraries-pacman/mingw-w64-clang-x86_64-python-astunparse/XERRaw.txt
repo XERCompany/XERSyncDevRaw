@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-astunparse"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-six"; "mingw-w64-clang-x86_64-python-wheel" }
+"mode" -> "pacman"
+"version" -> "1.6.3-8"
+"url" -> "https://github.com/simonpercivall/astunparse"
+)

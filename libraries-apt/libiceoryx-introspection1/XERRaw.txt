@@ -1,0 +1,7 @@
+(
+"target" -> "libiceoryx-introspection1"
+"deps" -> { "libc6"; "libgcc-s1"; "libiceoryx-posh1"; "libncurses6"; "libstdc++6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "1.0.1+dfsg-6"
+"url" -> "https://projects.eclipse.org/proposals/eclipse-iceoryx"
+)

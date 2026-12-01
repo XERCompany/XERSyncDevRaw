@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-rdf-perl"
+"deps" -> { "librdf-trine-perl" }
+"mode" -> "apt"
+"version" -> "1.22-1.1"
+"url" -> "http://search.cpan.org/dist/Test-RDF/"
+)

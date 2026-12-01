@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-wsgi-py3"
+"deps" -> { "libc6"; "libpython3.10" }
+"mode" -> "apt"
+"version" -> "4.9.0-1ubuntu0.1"
+"url" -> "http://www.modwsgi.org/"
+)

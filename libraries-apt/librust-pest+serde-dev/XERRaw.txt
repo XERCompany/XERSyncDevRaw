@@ -1,0 +1,7 @@
+(
+"target" -> "librust-pest+serde-dev"
+"deps" -> { "librust-pest-dev" }
+"mode" -> "apt"
+"version" -> "2.1.2-1"
+"url" -> "https://pest-parser.github.io/"
+)

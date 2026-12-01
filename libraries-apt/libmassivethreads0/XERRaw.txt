@@ -1,0 +1,7 @@
+(
+"target" -> "libmassivethreads0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.00-1"
+"url" -> "https://github.com/massivethreads/massivethreads"
+)

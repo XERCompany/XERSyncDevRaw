@@ -1,0 +1,7 @@
+(
+"target" -> "libtango9"
+"deps" -> { "libc6"; "libcos4-2"; "libgcc-s1"; "liblog4tango5v5"; "libomniorb4-2"; "libomnithread4"; "libstdc++6"; "libzmq5" }
+"mode" -> "apt"
+"version" -> "9.2.5a+dfsg1-2ubuntu1"
+"url" -> "http://www.tango-controls.org"
+)

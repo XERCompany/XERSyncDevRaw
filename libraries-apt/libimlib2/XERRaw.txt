@@ -1,0 +1,7 @@
+(
+"target" -> "libimlib2"
+"deps" -> { "libbz2-1.0"; "libc6"; "libfreetype6"; "libgif7"; "libid3tag0"; "libjpeg8"; "libpng16-16"; "libtiff5"; "libwebp7"; "libx11-6"; "libx11-xcb1"; "libxcb-shm0"; "libxcb1"; "libxext6" }
+"mode" -> "apt"
+"version" -> "1.7.4-1build1"
+"url" -> "https://docs.enlightenment.org/api/imlib2/html/index.html"
+)

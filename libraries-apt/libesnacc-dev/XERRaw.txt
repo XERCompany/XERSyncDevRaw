@@ -1,0 +1,7 @@
+(
+"target" -> "libesnacc-dev"
+"deps" -> { "libesnacc180" }
+"mode" -> "apt"
+"version" -> "1.8.1-2"
+"url" -> "https://esnacc.org"
+)

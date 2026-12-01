@@ -1,0 +1,7 @@
+(
+"target" -> "libopensmtpd0"
+"deps" -> { "libc6"; "libevent-2.1-7" }
+"mode" -> "apt"
+"version" -> "0.7-1"
+"url" -> "https://imperialat.at/dev/libopensmtpd/"
+)

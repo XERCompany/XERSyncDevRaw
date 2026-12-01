@@ -1,0 +1,7 @@
+(
+"target" -> "libsqlite3-gst"
+"deps" -> { "libc6"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "3.2.5-1.3ubuntu1"
+"url" -> "http://smalltalk.gnu.org"
+)

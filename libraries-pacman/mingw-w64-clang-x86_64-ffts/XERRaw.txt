@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ffts"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.0.0.r818.g2c8da48-1"
+"url" -> "https://github.com/ValveSoftware/ffts"
+)

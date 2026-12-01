@@ -1,0 +1,6 @@
+(
+"target" -> "libcogl-pango20"
+"deps" -> { "libc6"; "libcairo2"; "libcogl20"; "libglib2.0-0"; "libpango-1.0-0"; "libpangocairo-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.22.8-3build1"
+)

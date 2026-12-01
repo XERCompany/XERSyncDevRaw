@@ -1,0 +1,7 @@
+(
+"target" -> "libgnuradio-fec3.10.1"
+"deps" -> { "libc6"; "libfmt8"; "libgcc-s1"; "libgnuradio-blocks3.10.1"; "libgnuradio-pmt3.10.1"; "libgnuradio-runtime3.10.1"; "libgsl27"; "libstdc++6"; "libvolk2.5" }
+"mode" -> "apt"
+"version" -> "3.10.1.1-2"
+"url" -> "https://www.gnuradio.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libginac-dev"
+"deps" -> { "libginac11"; "libcln-dev" }
+"mode" -> "apt"
+"version" -> "1.8.2-3"
+"url" -> "http://www.ginac.de/"
+)

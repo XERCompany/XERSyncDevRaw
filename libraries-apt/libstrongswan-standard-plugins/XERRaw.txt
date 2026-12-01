@@ -1,0 +1,7 @@
+(
+"target" -> "libstrongswan-standard-plugins"
+"deps" -> { "libstrongswan"; "libc6"; "libip4tc2"; "libssl3" }
+"mode" -> "apt"
+"version" -> "5.9.5-2ubuntu2.8"
+"url" -> "http://www.strongswan.org"
+)

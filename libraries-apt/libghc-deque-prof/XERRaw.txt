@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-deque-prof"
+"deps" -> { "libghc-deque-dev" }
+"mode" -> "apt"
+"version" -> "0.4.3-1build2"
+"url" -> "https://github.com/nikita-volkov/deque"
+)

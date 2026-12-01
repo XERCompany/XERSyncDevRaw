@@ -1,0 +1,6 @@
+(
+"target" -> "libgnomecanvas2-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.30.3-4build1"
+)

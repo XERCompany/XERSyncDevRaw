@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-fingertree-prof"
+"deps" -> { "libghc-fingertree-dev" }
+"mode" -> "apt"
+"version" -> "0.1.4.2-2build2"
+"url" -> "http://hackage.haskell.org/package/fingertree"
+)

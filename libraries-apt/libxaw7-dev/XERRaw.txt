@@ -1,0 +1,6 @@
+(
+"target" -> "libxaw7-dev"
+"deps" -> { "libxaw7"; "libx11-dev"; "libxmu-dev"; "libxpm-dev" }
+"mode" -> "apt"
+"version" -> "2:1.0.14-1"
+)

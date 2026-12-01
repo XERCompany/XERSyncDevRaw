@@ -1,0 +1,6 @@
+(
+"target" -> "libxcrypt-source"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:4.4.27-1"
+)

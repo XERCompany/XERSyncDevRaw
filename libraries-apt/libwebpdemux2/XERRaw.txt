@@ -1,0 +1,7 @@
+(
+"target" -> "libwebpdemux2"
+"deps" -> { "libc6"; "libwebp7" }
+"mode" -> "apt"
+"version" -> "1.2.2-2ubuntu0.22.04.2"
+"url" -> "https://developers.google.com/speed/webp/"
+)

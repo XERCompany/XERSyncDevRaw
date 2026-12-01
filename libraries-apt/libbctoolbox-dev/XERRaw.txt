@@ -1,0 +1,7 @@
+(
+"target" -> "libbctoolbox-dev"
+"deps" -> { "libbctoolbox1" }
+"mode" -> "apt"
+"version" -> "4.4.13-3build1"
+"url" -> "https://gitlab.linphone.org/BC/public/bctoolbox"
+)

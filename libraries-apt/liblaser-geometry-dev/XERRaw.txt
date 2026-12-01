@@ -1,0 +1,7 @@
+(
+"target" -> "liblaser-geometry-dev"
+"deps" -> { "liblaser-geometry0d"; "libangles-dev"; "libroscpp-dev"; "libsensor-msgs-dev"; "libtf-dev"; "libtf2-dev"; "libboost-system-dev"; "libboost-thread-dev"; "libeigen3-dev" }
+"mode" -> "apt"
+"version" -> "1.6.7-3"
+"url" -> "https://wiki.ros.org/laser_geometry"
+)

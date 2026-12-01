@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gst-plugins-bad-libs"
+"deps" -> { "mingw-w64-clang-x86_64-gst-plugins-base"; "mingw-w64-clang-x86_64-vulkan-loader"; "mingw-w64-clang-x86_64-directx-headers"; "mingw-w64-clang-x86_64-directxmath"; "mingw-w64-clang-x86_64-libnice"; "mingw-w64-clang-x86_64-libva" }
+"mode" -> "pacman"
+"version" -> "1.28.9-2"
+"url" -> "https://gstreamer.freedesktop.org/"
+)

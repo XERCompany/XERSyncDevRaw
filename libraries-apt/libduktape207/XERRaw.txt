@@ -1,0 +1,7 @@
+(
+"target" -> "libduktape207"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.7.0-1"
+"url" -> "https://duktape.org"
+)

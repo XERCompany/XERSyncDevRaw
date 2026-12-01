@@ -1,0 +1,7 @@
+(
+"target" -> "libavif13"
+"deps" -> { "libaom3"; "libc6"; "libdav1d5"; "libgav1-0"; "libyuv0" }
+"mode" -> "apt"
+"version" -> "0.9.3-3"
+"url" -> "https://github.com/AOMediaCodec/libavif"
+)

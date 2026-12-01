@@ -1,0 +1,7 @@
+(
+"target" -> "libopm-upscaling-dev"
+"deps" -> { "libopm-grid-dev"; "libopm-material-dev"; "libboost-date-time-dev" }
+"mode" -> "apt"
+"version" -> "2021.10-4"
+"url" -> "http://opm-project.org"
+)

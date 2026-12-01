@@ -1,0 +1,7 @@
+(
+"target" -> "libroaring0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.2.66+ds-2"
+"url" -> "https://github.com/RoaringBitmap/CRoaring"
+)

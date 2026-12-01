@@ -1,0 +1,7 @@
+(
+"target" -> "libpdf-builder-perl"
+"deps" -> { "libfont-ttf-perl"; "libio-compress-perl" }
+"mode" -> "apt"
+"version" -> "3.023-1"
+"url" -> "https://metacpan.org/release/PDF-Builder"
+)

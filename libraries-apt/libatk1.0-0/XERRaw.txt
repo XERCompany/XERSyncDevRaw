@@ -1,0 +1,7 @@
+(
+"target" -> "libatk1.0-0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libatk1.0-data" }
+"mode" -> "apt"
+"version" -> "2.36.0-3build1"
+"url" -> "https://wiki.gnome.org/Accessibility"
+)

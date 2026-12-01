@@ -1,0 +1,7 @@
+(
+"target" -> "libacexml-dev"
+"deps" -> { "libacexml-7.0.6"; "libace-dev" }
+"mode" -> "apt"
+"version" -> "7.0.6+dfsg-2"
+"url" -> "https://www.dre.vanderbilt.edu/~schmidt/ACE.html"
+)

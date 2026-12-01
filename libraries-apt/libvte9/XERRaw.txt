@@ -1,0 +1,7 @@
+(
+"target" -> "libvte9"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk2.0-0"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libtinfo6"; "libx11-6"; "libvte-common" }
+"mode" -> "apt"
+"version" -> "1:0.28.2-6build3"
+"url" -> "https://wiki.gnome.org/Apps/Terminal/VTE"
+)

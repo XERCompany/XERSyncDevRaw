@@ -1,0 +1,7 @@
+(
+"target" -> "libdime-tools-perl"
+"deps" -> { "libio-stringy-perl"; "libossp-uuid-perl" }
+"mode" -> "apt"
+"version" -> "0.05-1"
+"url" -> "https://metacpan.org/release/DIME-Tools"
+)

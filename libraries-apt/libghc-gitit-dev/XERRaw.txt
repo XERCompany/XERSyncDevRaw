@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gitit-dev"
+"deps" -> { "libghc-gitit-data"; "libc6"; "libcmark-gfm-extensions0.29.0.gfm.3"; "libcmark-gfm0.29.0.gfm.3"; "libgmp10"; "libpcre3" }
+"mode" -> "apt"
+"version" -> "0.13.0.0+dfsg-2build5"
+"url" -> "https://hackage.haskell.org/package/gitit"
+)

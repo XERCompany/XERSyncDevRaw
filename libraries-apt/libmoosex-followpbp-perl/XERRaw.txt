@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-followpbp-perl"
+"deps" -> { "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.05-2.1"
+"url" -> "https://metacpan.org/release/MooseX-FollowPBP"
+)

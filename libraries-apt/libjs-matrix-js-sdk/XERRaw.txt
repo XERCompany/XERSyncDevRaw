@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-matrix-js-sdk"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "9.11.0+~cs9.9.16-1"
+"url" -> "https://github.com/matrix-org/matrix-js-sdk/"
+)

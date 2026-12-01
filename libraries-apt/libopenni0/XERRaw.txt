@@ -1,0 +1,6 @@
+(
+"target" -> "libopenni0"
+"deps" -> { "libc6"; "libgcc-s1"; "libjpeg8"; "libstdc++6"; "libtinyxml2.6.2v5"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.5.4.0+dfsg-5"
+)

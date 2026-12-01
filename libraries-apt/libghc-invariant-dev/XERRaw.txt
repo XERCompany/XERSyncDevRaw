@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-invariant-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.5.3-2build2"
+"url" -> "https://github.com/nfrisby/invariant-functors"
+)

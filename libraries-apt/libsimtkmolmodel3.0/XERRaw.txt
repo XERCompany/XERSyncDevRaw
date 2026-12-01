@@ -1,0 +1,7 @@
+(
+"target" -> "libsimtkmolmodel3.0"
+"deps" -> { "libc6"; "libgcc-s1"; "libsimbody3.6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.0.113.gd05a5b6-1"
+"url" -> "https://simtk.org/projects/molmodel"
+)

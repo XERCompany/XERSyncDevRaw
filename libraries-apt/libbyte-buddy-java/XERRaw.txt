@@ -1,0 +1,7 @@
+(
+"target" -> "libbyte-buddy-java"
+"deps" -> { "libasm-java"; "libmaven3-core-java" }
+"mode" -> "apt"
+"version" -> "1.8.2-2"
+"url" -> "http://bytebuddy.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsnmp40"
+"deps" -> { "libc6"; "libpci3"; "libperl5.34"; "libsensors5"; "libssl3"; "libwrap0"; "libsnmp-base" }
+"mode" -> "apt"
+"version" -> "5.9.1+dfsg-1ubuntu2.10"
+"url" -> "http://net-snmp.sourceforge.net/"
+)

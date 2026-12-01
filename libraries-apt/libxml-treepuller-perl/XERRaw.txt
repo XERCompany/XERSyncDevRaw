@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-treepuller-perl"
+"deps" -> { "libtree-xpathengine-perl"; "libxml-compacttree-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.1.2-1.1"
+"url" -> "https://metacpan.org/release/XML-TreePuller"
+)

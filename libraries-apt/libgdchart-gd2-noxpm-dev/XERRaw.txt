@@ -1,0 +1,7 @@
+(
+"target" -> "libgdchart-gd2-noxpm-dev"
+"deps" -> { "libgd-dev"; "libgdchart-gd2-noxpm" }
+"mode" -> "apt"
+"version" -> "0.11.5-10"
+"url" -> "http://www.fred.net/brv/chart/"
+)

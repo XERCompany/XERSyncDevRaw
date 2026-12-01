@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-openfa"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "20231011.0.2-2"
+"url" -> "https://gitlab.obspm.fr/imcce_openfa/openfa"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjodd-java"
+"deps" -> { "libhttpmime-java"; "liblog4j2-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "3.8.6-1.1"
+"url" -> "http://jodd.org"
+)

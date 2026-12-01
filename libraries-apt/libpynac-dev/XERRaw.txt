@@ -1,0 +1,7 @@
+(
+"target" -> "libpynac-dev"
+"deps" -> { "libpynac18py3" }
+"mode" -> "apt"
+"version" -> "0.7.29-2"
+"url" -> "http://pynac.org"
+)

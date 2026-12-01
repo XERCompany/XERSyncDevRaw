@@ -1,0 +1,7 @@
+(
+"target" -> "libjavascript-minifier-xs-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.15-1build1"
+"url" -> "https://metacpan.org/release/JavaScript-Minifier-XS"
+)

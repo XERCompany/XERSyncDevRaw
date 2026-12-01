@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-irc-prof"
+"deps" -> { "libghc-irc-dev" }
+"mode" -> "apt"
+"version" -> "0.6.1.0-10build2"
+"url" -> "http://hackage.haskell.org/package/irc"
+)

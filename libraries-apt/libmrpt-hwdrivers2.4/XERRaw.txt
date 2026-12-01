@@ -1,0 +1,7 @@
+(
+"target" -> "libmrpt-hwdrivers2.4"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libdc1394-25"; "libfreenect0.5"; "libgcc-s1"; "libmrpt-comms2.4"; "libmrpt-config2.4"; "libmrpt-core2.4"; "libmrpt-gui2.4"; "libmrpt-img2.4"; "libmrpt-io2.4"; "libmrpt-maps2.4"; "libmrpt-math2.4"; "libmrpt-obs2.4"; "libmrpt-opengl2.4"; "libmrpt-poses2.4"; "libmrpt-rtti2.4"; "libmrpt-serialization2.4"; "libmrpt-system2.4"; "libopencv-core4.5d"; "libopencv-imgproc4.5d"; "libopencv-videoio4.5d"; "libopenni2-0"; "libpcap0.8"; "libstdc++6"; "libswscale5"; "libwxbase3.0-0v5"; "libwxgtk3.0-gtk3-0v5" }
+"mode" -> "apt"
+"version" -> "1:2.4.2+ds-2"
+"url" -> "https://www.mrpt.org/"
+)

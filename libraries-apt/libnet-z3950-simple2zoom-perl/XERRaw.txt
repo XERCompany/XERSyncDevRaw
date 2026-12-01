@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-z3950-simple2zoom-perl"
+"deps" -> { "libmarc-record-perl"; "libmarc-xml-perl"; "libnet-z3950-simpleserver-perl"; "libnet-z3950-zoom-perl"; "liburi-perl"; "libwww-perl"; "libxml-libxml-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "1.04-1.1"
+"url" -> "http://search.cpan.org/dist/Net-Z3950-Simple2ZOOM/"
+)

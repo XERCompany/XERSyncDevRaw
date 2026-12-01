@@ -1,0 +1,7 @@
+(
+"target" -> "libtomcrypt-dev"
+"deps" -> { "libtomcrypt1" }
+"mode" -> "apt"
+"version" -> "1.18.2-5"
+"url" -> "https://www.libtom.net/LibTomCrypt/"
+)

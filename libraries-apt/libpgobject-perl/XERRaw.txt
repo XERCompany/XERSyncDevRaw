@@ -1,0 +1,7 @@
+(
+"target" -> "libpgobject-perl"
+"deps" -> { "libcarp-clan-perl"; "libdbd-pg-perl"; "liblist-moreutils-perl"; "liblog-any-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "2.3.2-1"
+"url" -> "https://metacpan.org/release/PGObject/"
+)

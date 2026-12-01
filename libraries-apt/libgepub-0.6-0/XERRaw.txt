@@ -1,0 +1,6 @@
+(
+"target" -> "libgepub-0.6-0"
+"deps" -> { "libarchive13"; "libc6"; "libglib2.0-0"; "libgtk-3-0"; "libjavascriptcoregtk-4.0-18"; "libsoup2.4-1"; "libwebkit2gtk-4.0-37"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.6.0-2"
+)

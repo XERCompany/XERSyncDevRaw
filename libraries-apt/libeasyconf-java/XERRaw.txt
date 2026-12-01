@@ -1,0 +1,7 @@
+(
+"target" -> "libeasyconf-java"
+"deps" -> { "libcommons-beanutils-java"; "libcommons-collections3-java"; "libcommons-configuration-java"; "libcommons-digester-java"; "libcommons-lang-java"; "libcommons-logging-java" }
+"mode" -> "apt"
+"version" -> "0.9.5-6"
+"url" -> "http://easyconf.sourceforge.net"
+)

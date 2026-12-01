@@ -1,0 +1,7 @@
+(
+"target" -> "libmkl-gf-lp64"
+"deps" -> { "libc6"; "libmkl-locale" }
+"mode" -> "apt"
+"version" -> "2020.4.304-2ubuntu3"
+"url" -> "https://software.intel.com/en-us/mkl"
+)

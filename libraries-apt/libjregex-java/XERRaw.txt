@@ -1,0 +1,7 @@
+(
+"target" -> "libjregex-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.01-2"
+"url" -> "http://jregex.sourceforge.net"
+)

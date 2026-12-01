@@ -1,0 +1,6 @@
+(
+"target" -> "librust-data-encoding-macro-internal-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.10-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libspice-server-dev"
+"deps" -> { "libspice-protocol-dev"; "libspice-server1" }
+"mode" -> "apt"
+"version" -> "0.15.0-2ubuntu4"
+"url" -> "https://www.spice-space.org"
+)

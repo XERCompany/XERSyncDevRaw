@@ -1,0 +1,7 @@
+(
+"target" -> "libjsonrpccpp-dev"
+"deps" -> { "libcurl4-openssl-dev"; "libjsoncpp-dev"; "libjsonrpccpp-client0"; "libjsonrpccpp-common0"; "libjsonrpccpp-server0"; "libjsonrpccpp-stub0"; "libmicrohttpd-dev" }
+"mode" -> "apt"
+"version" -> "0.7.0-1.1build2"
+"url" -> "https://github.com/cinemast/libjson-rpc-cpp"
+)

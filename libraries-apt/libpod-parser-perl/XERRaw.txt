@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-parser-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.63-2"
+"url" -> "https://metacpan.org/release/Pod-Parser"
+)

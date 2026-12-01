@@ -1,0 +1,7 @@
+(
+"target" -> "libevent-core-2.1-7"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.1.12-stable-1ubuntu0.3"
+"url" -> "https://libevent.org/"
+)

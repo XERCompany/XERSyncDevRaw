@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-eventemitter2"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6.4.5-1"
+"url" -> "https://github.com/hij1nx/EventEmitter2"
+)

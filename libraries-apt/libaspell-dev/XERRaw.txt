@@ -1,0 +1,7 @@
+(
+"target" -> "libaspell-dev"
+"deps" -> { "libaspell15" }
+"mode" -> "apt"
+"version" -> "0.60.8-4build1"
+"url" -> "http://aspell.net/"
+)

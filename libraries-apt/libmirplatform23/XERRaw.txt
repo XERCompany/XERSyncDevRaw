@@ -1,0 +1,7 @@
+(
+"target" -> "libmirplatform23"
+"deps" -> { "libboost-program-options1.74.0"; "libc6"; "libegl1"; "libgcc-s1"; "libgles2"; "libmircommon8"; "libmircore1"; "libmirwayland3"; "libstdc++6"; "libudev1"; "libwayland-server0" }
+"mode" -> "apt"
+"version" -> "2.7.0-0ubuntu3"
+"url" -> "https://mir-server.io/"
+)

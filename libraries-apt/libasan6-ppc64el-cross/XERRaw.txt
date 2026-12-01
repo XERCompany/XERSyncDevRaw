@@ -1,0 +1,7 @@
+(
+"target" -> "libasan6-ppc64el-cross"
+"deps" -> { "libc6-ppc64el-cross"; "libgcc-s1-ppc64el-cross" }
+"mode" -> "apt"
+"version" -> "11.4.0-1ubuntu1~22.04.3cross1"
+"url" -> "http://gcc.gnu.org/"
+)

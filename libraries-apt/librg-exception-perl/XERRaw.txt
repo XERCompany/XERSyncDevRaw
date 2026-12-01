@@ -1,0 +1,7 @@
+(
+"target" -> "librg-exception-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.3-5"
+"url" -> "https://rostlab.org/"
+)

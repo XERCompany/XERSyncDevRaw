@@ -1,0 +1,7 @@
+(
+"target" -> "libjloda-java"
+"deps" -> { "libbatik-java"; "libcontrolsfx-java"; "libopenjfx-java"; "libvectorgraphics2d-java" }
+"mode" -> "apt"
+"version" -> "2.1-1"
+"url" -> "https://github.com/danielhuson/jloda"
+)

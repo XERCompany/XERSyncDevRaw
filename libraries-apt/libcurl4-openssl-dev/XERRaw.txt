@@ -1,0 +1,7 @@
+(
+"target" -> "libcurl4-openssl-dev"
+"deps" -> { "libcurl4" }
+"mode" -> "apt"
+"version" -> "7.81.0-1ubuntu1.30"
+"url" -> "https://curl.haxx.se"
+)

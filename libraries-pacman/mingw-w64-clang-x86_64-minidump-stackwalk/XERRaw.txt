@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-minidump-stackwalk"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.27.0-1"
+"url" -> "https://github.com/rust-minidump/rust-minidump"
+)

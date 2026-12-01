@@ -1,0 +1,7 @@
+(
+"target" -> "libobexftp0"
+"deps" -> { "libbluetooth3"; "libc6"; "libmulticobex1"; "libopenobex2" }
+"mode" -> "apt"
+"version" -> "0.24-6build5"
+"url" -> "http://triq.net/obex"
+)

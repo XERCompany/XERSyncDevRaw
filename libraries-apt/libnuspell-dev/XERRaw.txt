@@ -1,0 +1,7 @@
+(
+"target" -> "libnuspell-dev"
+"deps" -> { "libnuspell5"; "libicu-dev" }
+"mode" -> "apt"
+"version" -> "5.0.0-2build1"
+"url" -> "http://nuspell.github.io/"
+)

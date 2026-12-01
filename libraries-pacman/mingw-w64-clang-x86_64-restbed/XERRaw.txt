@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-restbed"
+"deps" -> { "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "4.8-8"
+"url" -> "https://github.com/Corvusoft/restbed"
+)

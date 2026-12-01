@@ -1,0 +1,7 @@
+(
+"target" -> "libcanl-java"
+"deps" -> { "libbcpkix-java"; "libbcprov-java"; "libcommons-io-java" }
+"mode" -> "apt"
+"version" -> "2.7.0-3"
+"url" -> "https://github.com/eu-emi/canl-java/"
+)

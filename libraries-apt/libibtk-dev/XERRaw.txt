@@ -1,0 +1,6 @@
+(
+"target" -> "libibtk-dev"
+"deps" -> { "libibtk0"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "0.0.14-12.1build1"
+)

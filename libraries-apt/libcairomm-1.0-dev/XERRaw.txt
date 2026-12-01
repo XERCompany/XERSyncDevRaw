@@ -1,0 +1,7 @@
+(
+"target" -> "libcairomm-1.0-dev"
+"deps" -> { "libcairomm-1.0-1v5"; "libcairo2-dev"; "libsigc++-2.0-dev" }
+"mode" -> "apt"
+"version" -> "1.12.2-4build3"
+"url" -> "http://cairographics.org/cairomm/"
+)

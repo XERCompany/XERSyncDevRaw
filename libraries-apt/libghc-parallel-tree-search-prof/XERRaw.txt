@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-parallel-tree-search-prof"
+"deps" -> { "libghc-parallel-tree-search-dev" }
+"mode" -> "apt"
+"version" -> "0.4.2-1"
+"url" -> "https://github.com/nbun/parallel-tree-search/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdune-grid-dev"
+"deps" -> { "libc6"; "libgcc-s1"; "libopenmpi3"; "libstdc++6"; "libdune-common-dev"; "libdune-geometry-dev"; "libdune-uggrid-dev"; "libalberta-dev" }
+"mode" -> "apt"
+"version" -> "2.8.0-2"
+"url" -> "https://www.dune-project.org/"
+)

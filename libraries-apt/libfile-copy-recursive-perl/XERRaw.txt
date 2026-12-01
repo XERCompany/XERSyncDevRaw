@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-copy-recursive-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.45-1"
+"url" -> "https://metacpan.org/release/File-Copy-Recursive"
+)

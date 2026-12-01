@@ -1,0 +1,7 @@
+(
+"target" -> "libjiconfont-swing-java"
+"deps" -> { "libjiconfont-java" }
+"mode" -> "apt"
+"version" -> "1.0.1-2"
+"url" -> "https://github.com/jIconFont/jiconfont-swing"
+)

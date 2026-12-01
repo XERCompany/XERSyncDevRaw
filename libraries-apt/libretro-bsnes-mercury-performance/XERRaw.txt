@@ -1,0 +1,7 @@
+(
+"target" -> "libretro-bsnes-mercury-performance"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "094+git20160126-3build1"
+"url" -> "https://github.com/libretro/bsnes-mercury"
+)

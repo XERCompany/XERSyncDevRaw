@@ -1,0 +1,7 @@
+(
+"target" -> "libqsopt-ex2"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.5.10.3-2"
+"url" -> "http://www.dii.uchile.cl/~daespino/ESolver_doc/main.html"
+)

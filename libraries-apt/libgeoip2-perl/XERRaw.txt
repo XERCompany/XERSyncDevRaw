@@ -1,0 +1,7 @@
+(
+"target" -> "libgeoip2-perl"
+"deps" -> { "libdata-validate-ip-perl"; "libhttp-message-perl"; "libjson-maybexs-perl"; "liblist-someutils-perl"; "liblwp-protocol-https-perl"; "libmaxmind-db-reader-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libparams-validate-perl"; "libsub-quote-perl"; "libthrowable-perl"; "libtry-tiny-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "2.006002-1"
+"url" -> "https://metacpan.org/release/GeoIP2"
+)

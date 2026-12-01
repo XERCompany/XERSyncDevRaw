@@ -1,0 +1,7 @@
+(
+"target" -> "libaudio-mpd-perl"
+"deps" -> { "libaudio-mpd-common-perl"; "libgetopt-euclid-perl"; "liblist-allutils-perl"; "liblist-moreutils-perl"; "libmoose-perl"; "libmoosex-has-sugar-perl"; "libmoosex-semiaffordanceaccessor-perl"; "libproc-daemon-perl" }
+"mode" -> "apt"
+"version" -> "2.004-2"
+"url" -> "https://metacpan.org/release/Audio-MPD"
+)

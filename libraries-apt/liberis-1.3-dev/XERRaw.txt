@@ -1,0 +1,7 @@
+(
+"target" -> "liberis-1.3-dev"
+"deps" -> { "libatlas-cpp-0.6-dev"; "liberis-1.3-21"; "libglib2.0-dev"; "libsigc++-2.0-dev"; "libskstream-0.3-dev"; "libwfmath-1.0-dev" }
+"mode" -> "apt"
+"version" -> "1.3.23-8"
+"url" -> "https://www.worldforge.org/"
+)

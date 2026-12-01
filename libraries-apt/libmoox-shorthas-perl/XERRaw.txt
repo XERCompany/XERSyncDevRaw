@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-shorthas-perl"
+"deps" -> { "libmoo-perl"; "libstrictures-perl" }
+"mode" -> "apt"
+"version" -> "1.202040-1"
+"url" -> "https://metacpan.org/release/MooX-ShortHas"
+)

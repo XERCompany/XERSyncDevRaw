@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cpphs-prof"
+"deps" -> { "libghc-cpphs-dev" }
+"mode" -> "apt"
+"version" -> "1.20.9.1-1build4.1"
+"url" -> "http://projects.haskell.org/cpphs/"
+)

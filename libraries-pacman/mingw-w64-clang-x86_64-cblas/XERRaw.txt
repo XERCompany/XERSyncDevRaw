@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-cblas"
+"deps" -> { "mingw-w64-clang-x86_64-blas" }
+"mode" -> "pacman"
+"version" -> "3.12.1-2"
+"url" -> "https://www.netlib.org/lapack"
+)

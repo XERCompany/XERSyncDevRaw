@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-strip-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.100-1"
+"url" -> "https://metacpan.org/release/Pod-Strip"
+)

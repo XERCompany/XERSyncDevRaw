@@ -1,0 +1,7 @@
+(
+"target" -> "libflickcurl0"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1.26-7"
+"url" -> "http://librdf.org/flickcurl/"
+)

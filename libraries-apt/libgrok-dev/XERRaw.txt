@@ -1,0 +1,7 @@
+(
+"target" -> "libgrok-dev"
+"deps" -> { "libgrok1"; "libtokyocabinet-dev" }
+"mode" -> "apt"
+"version" -> "1.20110708.1-7"
+"url" -> "https://github.com/jordansissel/grok"
+)

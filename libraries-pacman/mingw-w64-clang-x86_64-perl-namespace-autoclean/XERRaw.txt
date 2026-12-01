@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-namespace-autoclean"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-b-hooks-endofscope"; "mingw-w64-clang-x86_64-perl-namespace-clean" }
+"mode" -> "pacman"
+"version" -> "0.31-2"
+"url" -> "https://metacpan.org/dist/namespace-autoclean"
+)

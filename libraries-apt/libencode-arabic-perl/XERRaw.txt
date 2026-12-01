@@ -1,0 +1,7 @@
+(
+"target" -> "libencode-arabic-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "14.2-2"
+"url" -> "https://metacpan.org/release/Encode-Arabic"
+)

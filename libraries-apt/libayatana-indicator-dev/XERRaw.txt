@@ -1,0 +1,7 @@
+(
+"target" -> "libayatana-indicator-dev"
+"deps" -> { "libgtk2.0-dev"; "libayatana-indicator7" }
+"mode" -> "apt"
+"version" -> "0.9.1-1"
+"url" -> "https://github.com/AyatanaIndicators/libayatana-indicator"
+)

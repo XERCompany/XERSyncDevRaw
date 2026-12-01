@@ -1,0 +1,7 @@
+(
+"target" -> "libg3d-plugin-gdkpixbuf"
+"deps" -> { "libg3d0"; "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk2.0-0" }
+"mode" -> "apt"
+"version" -> "0.0.8-31build1"
+"url" -> "http://automagically.de/g3dviewer/"
+)

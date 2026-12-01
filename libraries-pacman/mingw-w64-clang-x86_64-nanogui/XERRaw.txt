@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-nanogui"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.2.0.r7.g6452dd6-5"
+"url" -> "https://github.com/mitsuba-renderer/nanogui"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-cleannamespaces-perl"
+"deps" -> { "libmodule-runtime-perl"; "libpackage-stash-perl"; "libsub-exporter-progressive-perl"; "libsub-identify-perl" }
+"mode" -> "apt"
+"version" -> "0.24-1"
+"url" -> "https://metacpan.org/release/Test-CleanNamespaces"
+)

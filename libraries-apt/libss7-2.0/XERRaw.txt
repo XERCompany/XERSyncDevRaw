@@ -1,0 +1,7 @@
+(
+"target" -> "libss7-2.0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.0.0-3"
+"url" -> "http://downloads.asterisk.org/pub/telephony/libss7/"
+)

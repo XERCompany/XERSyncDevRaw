@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-levenshtein-damerau-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.41-1.1"
+"url" -> "https://metacpan.org/release/Text-Levenshtein-Damerau"
+)

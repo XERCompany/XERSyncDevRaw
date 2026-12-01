@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-th-reify-many-prof"
+"deps" -> { "libghc-th-reify-many-dev" }
+"mode" -> "apt"
+"version" -> "0.1.9-2build3"
+"url" -> "https://github.com/mgsloan/th-reify-many"
+)

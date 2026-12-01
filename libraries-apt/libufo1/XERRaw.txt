@@ -1,0 +1,7 @@
+(
+"target" -> "libufo1"
+"deps" -> { "libufo-data"; "libc6"; "libglib2.0-0"; "libjson-glib-1.0-0"; "libpython3.10" }
+"mode" -> "apt"
+"version" -> "0.16.0.52.gbd831ab-1build2"
+"url" -> "http://ufo.kit.edu/"
+)

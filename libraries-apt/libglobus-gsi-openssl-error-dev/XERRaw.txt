@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gsi-openssl-error-dev"
+"deps" -> { "libglobus-gsi-openssl-error0"; "libglobus-common-dev"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "4.3-2build1"
+"url" -> "https://github.com/gridcf/gct/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-dynamic-state-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.3.1-3build3"
+"url" -> "http://hackage.haskell.org/package/dynamic-state"
+)

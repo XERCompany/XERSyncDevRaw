@@ -1,0 +1,6 @@
+(
+"target" -> "librust-crypto-hash-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.4-1"
+)

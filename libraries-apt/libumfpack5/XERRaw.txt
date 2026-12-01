@@ -1,0 +1,7 @@
+(
+"target" -> "libumfpack5"
+"deps" -> { "libamd2"; "libblas3"; "libc6"; "libcholmod3"; "libsuitesparseconfig5" }
+"mode" -> "apt"
+"version" -> "1:5.10.1+dfsg-4build1"
+"url" -> "http://suitesparse.com"
+)

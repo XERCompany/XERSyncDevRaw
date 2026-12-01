@@ -1,0 +1,7 @@
+(
+"target" -> "libgoffice-0.10-10-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.10.51-1"
+"url" -> "https://wiki.gnome.org/Attic/GnomeOffice"
+)

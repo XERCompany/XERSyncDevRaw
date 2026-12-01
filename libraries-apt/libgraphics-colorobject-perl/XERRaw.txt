@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphics-colorobject-perl"
+"deps" -> { "libgraphics-colornames-perl" }
+"mode" -> "apt"
+"version" -> "0.5.0-10"
+"url" -> "http://search.cpan.org/~aizvorski/Graphics-ColorObject-0.5.0/ColorObject.pm"
+)

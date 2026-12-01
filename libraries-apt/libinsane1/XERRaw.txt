@@ -1,0 +1,7 @@
+(
+"target" -> "libinsane1"
+"deps" -> { "libc6"; "libglib2.0-0"; "libsane1" }
+"mode" -> "apt"
+"version" -> "1.0.9-2"
+"url" -> "https://gitlab.gnome.org/World/OpenPaperwork/libinsane"
+)

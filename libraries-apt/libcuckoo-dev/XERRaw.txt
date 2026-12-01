@@ -1,0 +1,7 @@
+(
+"target" -> "libcuckoo-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0~git20210805-3"
+"url" -> "https://github.com/efficient/libcuckoo"
+)

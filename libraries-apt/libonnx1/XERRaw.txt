@@ -1,0 +1,7 @@
+(
+"target" -> "libonnx1"
+"deps" -> { "libc6"; "libgcc-s1"; "libprotobuf23"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.7.0+dfsg-3ubuntu2"
+"url" -> "https://onnx.ai"
+)

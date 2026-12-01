@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-model-approx-perl"
+"deps" -> { "libconfig-model-perl"; "liblog-log4perl-perl"; "libmouse-perl" }
+"mode" -> "apt"
+"version" -> "1.012-1"
+"url" -> "https://metacpan.org/release/Config-Model-Approx"
+)

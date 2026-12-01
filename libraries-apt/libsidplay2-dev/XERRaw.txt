@@ -1,0 +1,6 @@
+(
+"target" -> "libsidplay2-dev"
+"deps" -> { "libsidplay2" }
+"mode" -> "apt"
+"version" -> "2.1.1-15ubuntu2"
+)

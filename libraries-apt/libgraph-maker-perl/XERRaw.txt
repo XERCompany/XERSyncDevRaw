@@ -1,0 +1,7 @@
+(
+"target" -> "libgraph-maker-perl"
+"deps" -> { "libclass-factory-perl"; "libgraph-perl"; "libmath-random-free-perl" }
+"mode" -> "apt"
+"version" -> "0.02-2"
+"url" -> "https://metacpan.org/release/Graph-Maker"
+)

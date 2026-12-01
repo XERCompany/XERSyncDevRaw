@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-rdf-perl"
+"deps" -> { "libcatmandu-perl"; "libiri-perl"; "librdf-aref-perl"; "librdf-ldf-perl"; "librdf-ns-perl"; "librdf-query-perl"; "librdf-trine-perl" }
+"mode" -> "apt"
+"version" -> "0.32-2"
+"url" -> "https://github.com/LibreCat/Catmandu-RDF"
+)

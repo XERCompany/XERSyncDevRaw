@@ -1,0 +1,7 @@
+(
+"target" -> "libsml1"
+"deps" -> { "libc6"; "libuuid1" }
+"mode" -> "apt"
+"version" -> "0.1.1+git20180125-1.1build1"
+"url" -> "https://github.com/dailab/libsml"
+)

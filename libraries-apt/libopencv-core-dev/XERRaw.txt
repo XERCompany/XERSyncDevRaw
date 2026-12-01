@@ -1,0 +1,7 @@
+(
+"target" -> "libopencv-core-dev"
+"deps" -> { "libopencv-core4.5d"; "libtbb-dev" }
+"mode" -> "apt"
+"version" -> "4.5.4+dfsg-9ubuntu4"
+"url" -> "https://opencv.org"
+)

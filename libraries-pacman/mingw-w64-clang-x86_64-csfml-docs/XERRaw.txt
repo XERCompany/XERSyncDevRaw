@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-csfml-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.0.0.rc3-2"
+"url" -> "https://github.com/SFML/CSFML"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bitarray-prof"
+"deps" -> { "libghc-bitarray-dev" }
+"mode" -> "apt"
+"version" -> "0.0.1.1-6build2"
+"url" -> "http://code.haskell.org/~bkomuves/"
+)

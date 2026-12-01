@@ -1,0 +1,6 @@
+(
+"target" -> "libc6.1-dev-alpha-cross"
+"deps" -> { "libc6.1-alpha-cross" }
+"mode" -> "apt"
+"version" -> "2.35-0ubuntu3cross4"
+)

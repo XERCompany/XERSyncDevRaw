@@ -1,0 +1,7 @@
+(
+"target" -> "libparams-util-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.102-1build3"
+"url" -> "https://metacpan.org/release/Params-Util"
+)

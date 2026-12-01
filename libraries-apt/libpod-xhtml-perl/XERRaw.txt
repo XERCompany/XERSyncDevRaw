@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-xhtml-perl"
+"deps" -> { "libpod-parser-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "1.61-3"
+"url" -> "https://metacpan.org/release/Pod-Xhtml"
+)

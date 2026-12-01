@@ -1,0 +1,6 @@
+(
+"target" -> "librust-rustc-workspace-hack-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-1"
+)

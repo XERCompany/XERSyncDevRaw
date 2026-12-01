@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-antlr4-runtime-cpp"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.13.2-2"
+"url" -> "https://www.antlr.org/"
+)

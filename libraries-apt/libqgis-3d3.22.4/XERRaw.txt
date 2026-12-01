@@ -1,0 +1,7 @@
+(
+"target" -> "libqgis-3d3.22.4"
+"deps" -> { "libc6"; "libgcc-s1"; "libgdal30"; "libqgis-core3.22.4"; "libqt53dcore5"; "libqt53dextras5"; "libqt53dinput5"; "libqt53dlogic5"; "libqt53drender5"; "libqt5core5a"; "libqt5gui5"; "libqt5webkit5"; "libqt5widgets5"; "libqt5xml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.22.4+dfsg-3build1"
+"url" -> "https://qgis.org/"
+)

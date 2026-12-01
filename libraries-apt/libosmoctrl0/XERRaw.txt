@@ -1,0 +1,7 @@
+(
+"target" -> "libosmoctrl0"
+"deps" -> { "libc6"; "libosmocore18"; "libosmogsm17"; "libosmovty9"; "libtalloc2" }
+"mode" -> "apt"
+"version" -> "1.6.0-3build1"
+"url" -> "http://bb.osmocom.org/trac/wiki/libosmocore"
+)

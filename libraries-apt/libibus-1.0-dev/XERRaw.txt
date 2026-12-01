@@ -1,0 +1,7 @@
+(
+"target" -> "libibus-1.0-dev"
+"deps" -> { "libdbus-1-dev"; "libglib2.0-dev"; "libibus-1.0-5" }
+"mode" -> "apt"
+"version" -> "1.5.26-4"
+"url" -> "https://github.com/ibus/ibus"
+)

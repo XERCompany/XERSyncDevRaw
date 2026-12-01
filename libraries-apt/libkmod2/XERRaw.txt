@@ -1,0 +1,6 @@
+(
+"target" -> "libkmod2"
+"deps" -> { "libc6"; "liblzma5"; "libssl3"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "29-1ubuntu1.1"
+)

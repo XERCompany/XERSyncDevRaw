@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-gdbm"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-gettext-runtime"; "mingw-w64-x86_64-libwinpthread"; "mingw-w64-x86_64-readline" }
+"mode" -> "pacman"
+"version" -> "1.26-2"
+"url" -> "https://www.gnu.org/software/gdbm/gdbm.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-multiprocess"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-dill" }
+"mode" -> "pacman"
+"version" -> "0.70.19-2"
+"url" -> "https://multiprocess.readthedocs.io/"
+)

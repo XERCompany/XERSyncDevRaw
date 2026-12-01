@@ -1,0 +1,7 @@
+(
+"target" -> "libavc1394-tools"
+"deps" -> { "libavc1394-0"; "libc6"; "libraw1394-11" }
+"mode" -> "apt"
+"version" -> "0.5.4-5build2"
+"url" -> "http://sourceforge.net/projects/libavc1394/"
+)

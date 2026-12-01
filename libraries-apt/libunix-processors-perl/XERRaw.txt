@@ -1,0 +1,7 @@
+(
+"target" -> "libunix-processors-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.046-2build2"
+"url" -> "https://metacpan.org/release/Unix-Processors"
+)

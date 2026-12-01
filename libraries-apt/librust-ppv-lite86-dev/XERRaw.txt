@@ -1,0 +1,6 @@
+(
+"target" -> "librust-ppv-lite86-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.16-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libapr1-dev"
+"deps" -> { "libapr1"; "libsctp-dev" }
+"mode" -> "apt"
+"version" -> "1.7.0-8ubuntu0.22.04.2"
+"url" -> "https://apr.apache.org/"
+)

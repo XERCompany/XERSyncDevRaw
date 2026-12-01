@@ -1,0 +1,7 @@
+(
+"target" -> "libcupsimage2-dev"
+"deps" -> { "libcups2-dev"; "libcupsimage2"; "libjpeg-dev"; "libpng-dev"; "libtiff-dev" }
+"mode" -> "apt"
+"version" -> "2.4.1op1-1ubuntu4.21"
+"url" -> "https://github.com/OpenPrinting/cups/"
+)

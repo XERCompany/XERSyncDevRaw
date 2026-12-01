@@ -1,0 +1,7 @@
+(
+"target" -> "libgnat-11-riscv64-cross"
+"deps" -> { "libc6-riscv64-cross"; "libgcc-s1-riscv64-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-16ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

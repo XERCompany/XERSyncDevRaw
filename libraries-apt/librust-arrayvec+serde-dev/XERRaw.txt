@@ -1,0 +1,6 @@
+(
+"target" -> "librust-arrayvec+serde-dev"
+"deps" -> { "librust-arrayvec-dev" }
+"mode" -> "apt"
+"version" -> "0.7.2-1"
+)

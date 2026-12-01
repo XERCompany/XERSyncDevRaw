@@ -1,0 +1,7 @@
+(
+"target" -> "libeccodes-dev"
+"deps" -> { "libeccodes0"; "libaec-dev"; "libpng-dev"; "libjpeg-dev" }
+"mode" -> "apt"
+"version" -> "2.24.2-1"
+"url" -> "https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home"
+)

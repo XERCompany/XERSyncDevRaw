@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-kan-extensions-prof"
+"deps" -> { "libghc-kan-extensions-dev" }
+"mode" -> "apt"
+"version" -> "5.2-3build2"
+"url" -> "https://github.com/ekmett/kan-extensions/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tesseract-data-bel"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.1.0-3"
+"url" -> "https://github.com/tesseract-ocr/tessdata_fast"
+)

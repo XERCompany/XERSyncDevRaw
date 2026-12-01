@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-terminal-progress-bar-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.4.1-3build2"
+"url" -> "https://github.com/roelvandijk/terminal-progress-bar"
+)

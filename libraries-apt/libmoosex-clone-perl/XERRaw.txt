@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-clone-perl"
+"deps" -> { "libdata-visitor-perl"; "libmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.06-2"
+"url" -> "https://metacpan.org/release/MooseX-Clone"
+)

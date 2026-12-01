@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-reducers-prof"
+"deps" -> { "libghc-reducers-dev" }
+"mode" -> "apt"
+"version" -> "3.12.3-3build2"
+"url" -> "https://github.com/ekmett/reducers/"
+)

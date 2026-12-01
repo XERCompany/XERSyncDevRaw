@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5libkdepim-plugins"
+"deps" -> { "libkf5libkdepim-data"; "libc6"; "libkf5libkdepim5abi2"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

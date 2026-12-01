@@ -1,0 +1,7 @@
+(
+"target" -> "libpluto-jpl-eph-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0~git20180228-1.1build1"
+"url" -> "https://github.com/bill-gray/jpl_eph"
+)

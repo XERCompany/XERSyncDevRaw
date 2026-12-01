@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hopenpgp-prof"
+"deps" -> { "libghc-hopenpgp-dev" }
+"mode" -> "apt"
+"version" -> "2.9.5-1"
+"url" -> "https://salsa.debian.org/clint/hOpenPGP"
+)

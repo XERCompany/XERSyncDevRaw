@@ -1,0 +1,7 @@
+(
+"target" -> "libpuppetlabs-i18n-clojure"
+"deps" -> { "libclojure-java"; "libcpath-clojure"; "libkitchensink-clojure" }
+"mode" -> "apt"
+"version" -> "0.9.0-2"
+"url" -> "https://github.com/puppetlabs/i18n"
+)

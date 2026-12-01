@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-log-log4perl-perl"
+"deps" -> { "libio-stringy-perl"; "liblog-log4perl-perl"; "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.47-1"
+"url" -> "https://metacpan.org/release/MooseX-Log-Log4perl"
+)

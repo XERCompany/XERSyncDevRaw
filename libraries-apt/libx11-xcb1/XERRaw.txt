@@ -1,0 +1,6 @@
+(
+"target" -> "libx11-xcb1"
+"deps" -> { "libx11-6" }
+"mode" -> "apt"
+"version" -> "2:1.7.5-1ubuntu0.4"
+)

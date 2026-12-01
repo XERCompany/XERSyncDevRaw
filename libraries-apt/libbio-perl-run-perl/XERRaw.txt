@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-perl-run-perl"
+"deps" -> { "libbio-perl-perl"; "libipc-run-perl"; "libfile-sort-perl" }
+"mode" -> "apt"
+"version" -> "1.7.3-8"
+"url" -> "https://metacpan.org/release/BioPerl-Run"
+)

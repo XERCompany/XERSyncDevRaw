@@ -1,0 +1,7 @@
+(
+"target" -> "libjss-java"
+"deps" -> { "libc6"; "libnspr4"; "libnss3"; "libcommons-lang3-java" }
+"mode" -> "apt"
+"version" -> "5.0.0-1"
+"url" -> "https://github.com/dogtagpki/jss"
+)

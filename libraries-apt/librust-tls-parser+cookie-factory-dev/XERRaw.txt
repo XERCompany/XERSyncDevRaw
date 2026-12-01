@@ -1,0 +1,7 @@
+(
+"target" -> "librust-tls-parser+cookie-factory-dev"
+"deps" -> { "librust-tls-parser-dev" }
+"mode" -> "apt"
+"version" -> "0.9.2-3"
+"url" -> "https://github.com/rusticata/tls-parser"
+)

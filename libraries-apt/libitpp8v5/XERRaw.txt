@@ -1,0 +1,7 @@
+(
+"target" -> "libitpp8v5"
+"deps" -> { "libblas3"; "libc6"; "libfftw3-double3"; "libgcc-s1"; "libgomp1"; "liblapack3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.3.1-10"
+"url" -> "http://itpp.sourceforge.net"
+)

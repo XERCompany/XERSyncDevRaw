@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-geometry-voronoi-perl"
+"deps" -> { "libc6"; "libclass-accessor-perl"; "libparams-validate-perl" }
+"mode" -> "apt"
+"version" -> "1.3-3build4"
+"url" -> "http://search.cpan.org/dist/Math-Geometry-Voronoi/"
+)

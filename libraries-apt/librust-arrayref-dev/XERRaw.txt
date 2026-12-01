@@ -1,0 +1,6 @@
+(
+"target" -> "librust-arrayref-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.6-1"
+)

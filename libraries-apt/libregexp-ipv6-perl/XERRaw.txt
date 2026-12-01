@@ -1,0 +1,7 @@
+(
+"target" -> "libregexp-ipv6-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.03-3"
+"url" -> "https://metacpan.org/release/Regexp-IPv6/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmetview0d"
+"deps" -> { "libatlas-ecmwf-0"; "libc6"; "libcurl3-gnutls"; "libeccodes0"; "libeckit0d"; "libemos0d"; "libgcc-s1"; "libnetcdf19"; "libpng16-16"; "libstdc++6"; "libtirpc3" }
+"mode" -> "apt"
+"version" -> "5.14.1-1"
+"url" -> "https://software.ecmwf.int/wiki/display/METV/Metview"
+)

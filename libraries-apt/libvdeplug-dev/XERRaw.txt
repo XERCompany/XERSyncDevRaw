@@ -1,0 +1,7 @@
+(
+"target" -> "libvdeplug-dev"
+"deps" -> { "libvdeplug2" }
+"mode" -> "apt"
+"version" -> "4.0.1-3"
+"url" -> "http://wiki.virtualsquare.org/"
+)

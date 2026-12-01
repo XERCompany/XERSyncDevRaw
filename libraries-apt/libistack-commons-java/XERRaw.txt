@@ -1,0 +1,7 @@
+(
+"target" -> "libistack-commons-java"
+"deps" -> { "libactivation-java"; "libargs4j-java"; "libcodemodel-java"; "libdom4j-java"; "libmaven-file-management-java"; "libmaven-resolver-java"; "libmaven3-core-java"; "libplexus-archiver-java"; "libplexus-io-java"; "libplexus-utils2-java"; "libwagon-http-java" }
+"mode" -> "apt"
+"version" -> "3.0.6-5"
+"url" -> "https://javaee.github.io/jaxb-istack-commons/"
+)

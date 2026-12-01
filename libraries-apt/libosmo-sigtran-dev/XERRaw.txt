@@ -1,0 +1,7 @@
+(
+"target" -> "libosmo-sigtran-dev"
+"deps" -> { "libosmo-sigtran5"; "libosmocore-dev"; "libosmo-netif-dev" }
+"mode" -> "apt"
+"version" -> "1.3.0+dfsg1-3build2"
+"url" -> "http://cgit.osmocom.org/libosmo-sccp/"
+)

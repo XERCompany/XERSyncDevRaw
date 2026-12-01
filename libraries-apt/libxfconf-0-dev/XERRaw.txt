@@ -1,0 +1,7 @@
+(
+"target" -> "libxfconf-0-dev"
+"deps" -> { "libglib2.0-dev"; "libxfconf-0-3" }
+"mode" -> "apt"
+"version" -> "4.16.0-2"
+"url" -> "https://docs.xfce.org/xfce/xfconf/start"
+)

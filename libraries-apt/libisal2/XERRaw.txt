@@ -1,0 +1,7 @@
+(
+"target" -> "libisal2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.30.0-4"
+"url" -> "https://github.com/01org/isa-l"
+)

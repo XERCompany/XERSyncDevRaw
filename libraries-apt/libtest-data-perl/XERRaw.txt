@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-data-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.243-1"
+"url" -> "https://metacpan.org/release/Test-Data"
+)

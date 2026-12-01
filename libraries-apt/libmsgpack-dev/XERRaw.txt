@@ -1,0 +1,7 @@
+(
+"target" -> "libmsgpack-dev"
+"deps" -> { "libboost-dev"; "libmsgpackc2" }
+"mode" -> "apt"
+"version" -> "3.3.0-4"
+"url" -> "https://github.com/msgpack/msgpack-c/"
+)

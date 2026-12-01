@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-requests-toolbelt"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-requests" }
+"mode" -> "pacman"
+"version" -> "1.0.0-5"
+"url" -> "https://toolbelt.readthedocs.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libweasel-driverrole-perl"
+"deps" -> { "libmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2"
+"url" -> "https://metacpan.org/release/Weasel-DriverRole"
+)

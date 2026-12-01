@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-irc-perl"
+"deps" -> { "libanyevent-perl"; "libcommon-sense-perl"; "libobject-event-perl" }
+"mode" -> "apt"
+"version" -> "0.97-2"
+"url" -> "https://metacpan.org/release/AnyEvent-IRC"
+)

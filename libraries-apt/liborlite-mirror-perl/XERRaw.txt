@@ -1,0 +1,7 @@
+(
+"target" -> "liborlite-mirror-perl"
+"deps" -> { "libfile-homedir-perl"; "libfile-remove-perl"; "libfile-sharedir-perl"; "liblwp-online-perl"; "liborlite-perl"; "libparams-util-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.24-1.1"
+"url" -> "https://metacpan.org/release/ORLite-Mirror/"
+)

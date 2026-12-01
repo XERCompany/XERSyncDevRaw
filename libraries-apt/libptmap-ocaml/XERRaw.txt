@@ -1,0 +1,7 @@
+(
+"target" -> "libptmap-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.5-1build2"
+"url" -> "https://github.com/backtracking/ptmap"
+)

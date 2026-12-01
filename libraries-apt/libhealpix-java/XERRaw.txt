@@ -1,0 +1,7 @@
+(
+"target" -> "libhealpix-java"
+"deps" -> { "libfits-java" }
+"mode" -> "apt"
+"version" -> "3.60+ds-4"
+"url" -> "http://healpix.sourceforge.net"
+)

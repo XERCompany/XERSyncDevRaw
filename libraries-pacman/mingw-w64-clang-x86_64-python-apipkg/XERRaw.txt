@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-apipkg"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "3.0.2-4"
+"url" -> "https://github.com/pytest-dev/apipkg"
+)

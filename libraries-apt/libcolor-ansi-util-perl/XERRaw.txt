@@ -1,0 +1,7 @@
+(
+"target" -> "libcolor-ansi-util-perl"
+"deps" -> { "libcolor-rgb-util-perl" }
+"mode" -> "apt"
+"version" -> "0.164-1"
+"url" -> "https://metacpan.org/release/Color-ANSI-Util"
+)

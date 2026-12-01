@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-highlight-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.20-7.1"
+"url" -> "https://metacpan.org/release/HTML-Highlight"
+)

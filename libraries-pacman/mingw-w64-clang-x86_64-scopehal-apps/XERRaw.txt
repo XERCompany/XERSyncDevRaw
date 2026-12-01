@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-scopehal-apps"
+"deps" -> { "mingw-w64-clang-x86_64-ffts"; "mingw-w64-clang-x86_64-glew"; "mingw-w64-clang-x86_64-glfw"; "mingw-w64-clang-x86_64-glm"; "mingw-w64-clang-x86_64-gtkmm3"; "mingw-w64-clang-x86_64-hidapi"; "mingw-w64-clang-x86_64-libsigc++"; "mingw-w64-clang-x86_64-vulkan-loader"; "mingw-w64-clang-x86_64-yaml-cpp" }
+"mode" -> "pacman"
+"version" -> "0.1.1.r4016.gaf69fd83-2"
+"url" -> "https://www.ngscopeclient.org/"
+)

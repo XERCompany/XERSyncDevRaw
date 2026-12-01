@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5calendarsupport5abi1"
+"deps" -> { "libkf5calendarsupport-data"; "libc6"; "libgcc-s1"; "libkf5akonadicalendar5abi2"; "libkf5akonadicore-bin"; "libkf5akonadicore5abi2"; "libkf5akonadinotes5"; "libkf5akonadiwidgets5abi1"; "libkf5calendarcore5abi2"; "libkf5calendarutils-bin"; "libkf5calendarutils5abi1"; "libkf5codecs5"; "libkf5configcore5"; "libkf5configgui5"; "libkf5coreaddons5"; "libkf5guiaddons-bin"; "libkf5guiaddons5"; "libkf5holidays5"; "libkf5i18n5"; "libkf5identitymanagement5abi1"; "libkf5jobwidgets5"; "libkf5kiocore5"; "libkf5kiogui5"; "libkf5kiowidgets5"; "libkf5mime5abi2"; "libkf5pimcommon-plugins"; "libkf5pimcommon5abi3"; "libkf5pimtextedit5abi3"; "libkf5service-bin"; "libkf5service5"; "libkf5widgetsaddons5"; "libqt5core5a"; "libqt5gui5"; "libqt5printsupport5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

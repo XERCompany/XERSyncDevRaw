@@ -1,0 +1,7 @@
+(
+"target" -> "libraw1394-dev"
+"deps" -> { "libraw1394-11" }
+"mode" -> "apt"
+"version" -> "2.1.2-2build2"
+"url" -> "https://ieee1394.wiki.kernel.org/"
+)

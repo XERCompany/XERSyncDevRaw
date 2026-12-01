@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-flot-axislabels"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.1+git20141122-3"
+"url" -> "https://github.com/markrcote/flot-axislabels"
+)

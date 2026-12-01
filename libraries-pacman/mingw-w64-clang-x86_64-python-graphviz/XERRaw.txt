@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-graphviz"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-graphviz" }
+"mode" -> "pacman"
+"version" -> "0.21-3"
+"url" -> "https://github.com/xflr6/graphviz"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libncursesada6.2.3"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnat-10"; "libncurses6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "6.2.20200212-4"
+"url" -> "https://invisible-island.net/adacurses/"
+)

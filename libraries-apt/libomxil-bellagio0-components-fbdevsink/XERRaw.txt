@@ -1,0 +1,7 @@
+(
+"target" -> "libomxil-bellagio0-components-fbdevsink"
+"deps" -> { "libc6"; "libomxil-bellagio0" }
+"mode" -> "apt"
+"version" -> "0.1-3"
+"url" -> "http://omxil.sourceforge.net/"
+)

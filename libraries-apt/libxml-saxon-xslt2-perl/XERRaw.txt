@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-saxon-xslt2-perl"
+"deps" -> { "libinline-java-perl"; "libsaxonhe-java"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.010-4"
+"url" -> "https://metacpan.org/release/XML-Saxon-XSLT2"
+)

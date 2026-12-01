@@ -1,0 +1,7 @@
+(
+"target" -> "libqes-dev"
+"deps" -> { "libqes0" }
+"mode" -> "apt"
+"version" -> "0.2.8+ds-1"
+"url" -> "https://github.com/kdmurray91/libqes"
+)

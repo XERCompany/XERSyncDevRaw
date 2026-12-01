@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-livequery"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "12-3"
+"url" -> "http://plugins.jquery.com/project/livequery"
+)

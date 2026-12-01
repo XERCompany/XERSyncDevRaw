@@ -1,0 +1,7 @@
+(
+"target" -> "libsoqt520-dev"
+"deps" -> { "libcoin-dev"; "libqt5opengl5-dev"; "libsoqt520" }
+"mode" -> "apt"
+"version" -> "1.6.0+ds1-3"
+"url" -> "https://github.com/coin3d/soqt"
+)

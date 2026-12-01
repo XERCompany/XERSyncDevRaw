@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-controller-actionrole-perl"
+"deps" -> { "libcatalyst-perl"; "libclass-load-perl"; "libmoose-perl"; "libmoosex-types-perl"; "libnamespace-autoclean-perl"; "libstring-rewriteprefix-perl" }
+"mode" -> "apt"
+"version" -> "0.17-2"
+"url" -> "https://metacpan.org/release/Catalyst-Controller-ActionRole"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnss-myhostname"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "249.11-0ubuntu3"
+"url" -> "https://www.freedesktop.org/wiki/Software/systemd"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-jaxb2-plugin-java"
+"deps" -> { "libactivation-java"; "libcodemodel-java"; "libcommons-lang3-java"; "libdtd-parser-java"; "libfastinfoset-java"; "libistack-commons-java"; "libjaxb-api-java"; "libjaxb-java"; "libmaven-plugin-tools-java"; "libmaven3-core-java"; "libplexus-build-api-java"; "libplexus-utils2-java"; "librngom-java"; "libslf4j-java"; "libstax-ex-java"; "libtxw2-java"; "libxml-commons-resolver1.1-java"; "libxsom-java" }
+"mode" -> "apt"
+"version" -> "0.14.0-2"
+"url" -> "https://github.com/highsource/maven-jaxb2-plugin"
+)

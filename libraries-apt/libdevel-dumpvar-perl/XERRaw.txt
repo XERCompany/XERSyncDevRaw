@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-dumpvar-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.06-1.1"
+"url" -> "http://search.cpan.org/dist/Devel-Dumpvar/"
+)

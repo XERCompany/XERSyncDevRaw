@@ -1,0 +1,7 @@
+(
+"target" -> "libarcus-dev"
+"deps" -> { "libarcus3" }
+"mode" -> "apt"
+"version" -> "4.13.0-2build1"
+"url" -> "https://github.com/Ultimaker/libArcus"
+)

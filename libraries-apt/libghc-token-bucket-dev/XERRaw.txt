@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-token-bucket-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.0.1-11build1"
+"url" -> "https://github.com/hvr/token-bucket"
+)

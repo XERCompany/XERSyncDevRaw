@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-callchecker-perl"
+"deps" -> { "libb-hooks-op-check-perl"; "libdynaloader-functions-perl" }
+"mode" -> "apt"
+"version" -> "0.008-1ubuntu4"
+"url" -> "https://metacpan.org/release/Devel-CallChecker"
+)

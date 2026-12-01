@@ -1,0 +1,7 @@
+(
+"target" -> "libgsecuredelete-dev"
+"deps" -> { "libc6-dev"; "libglib2.0-dev"; "libgsecuredelete0" }
+"mode" -> "apt"
+"version" -> "0.3-3"
+"url" -> "https://wipetools.tuxfamily.org/libgsecuredelete.html"
+)

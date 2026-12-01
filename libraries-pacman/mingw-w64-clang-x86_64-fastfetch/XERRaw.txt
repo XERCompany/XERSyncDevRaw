@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-fastfetch"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.72.0-1"
+"url" -> "https://github.com/fastfetch-cli/fastfetch"
+)

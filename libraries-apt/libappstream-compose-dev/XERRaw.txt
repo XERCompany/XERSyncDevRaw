@@ -1,0 +1,7 @@
+(
+"target" -> "libappstream-compose-dev"
+"deps" -> { "libappstream-compose0"; "libappstream-dev"; "libgdk-pixbuf2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.15.2-2"
+"url" -> "https://www.freedesktop.org/wiki/Distributions/AppStream/"
+)

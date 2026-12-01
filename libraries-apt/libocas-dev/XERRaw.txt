@@ -1,0 +1,7 @@
+(
+"target" -> "libocas-dev"
+"deps" -> { "libocas0" }
+"mode" -> "apt"
+"version" -> "0.97+dfsg-6"
+"url" -> "http://cmp.felk.cvut.cz/~xfrancv/ocas/html/"
+)

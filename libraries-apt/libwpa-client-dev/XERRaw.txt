@@ -1,0 +1,7 @@
+(
+"target" -> "libwpa-client-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2:2.10-6ubuntu2.4"
+"url" -> "https://w1.fi/wpa_supplicant/"
+)

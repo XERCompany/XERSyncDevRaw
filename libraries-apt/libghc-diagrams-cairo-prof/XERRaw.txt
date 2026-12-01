@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-diagrams-cairo-prof"
+"deps" -> { "libghc-diagrams-cairo-dev" }
+"mode" -> "apt"
+"version" -> "1.4.1.1-1build5"
+"url" -> "http://projects.haskell.org/diagrams"
+)

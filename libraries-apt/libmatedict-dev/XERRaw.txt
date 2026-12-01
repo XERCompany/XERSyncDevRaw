@@ -1,0 +1,7 @@
+(
+"target" -> "libmatedict-dev"
+"deps" -> { "libmatedict6" }
+"mode" -> "apt"
+"version" -> "1.26.0-0ubuntu1"
+"url" -> "http://www.mate-desktop.org/"
+)

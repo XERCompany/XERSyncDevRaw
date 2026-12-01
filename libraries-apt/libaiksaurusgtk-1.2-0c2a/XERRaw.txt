@@ -1,0 +1,6 @@
+(
+"target" -> "libaiksaurusgtk-1.2-0c2a"
+"deps" -> { "libaiksaurus-1.2-0c2a"; "libc6"; "libgcc-s1"; "libglib2.0-0"; "libgtk2.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.2.1+dev-0.12-7"
+)

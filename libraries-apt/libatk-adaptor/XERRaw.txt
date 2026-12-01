@@ -1,0 +1,7 @@
+(
+"target" -> "libatk-adaptor"
+"deps" -> { "libatk-bridge2.0-0"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "2.38.0-3"
+"url" -> "https://wiki.gnome.org/Accessibility"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libyaramod-dev"
+"deps" -> { "libyaramod0"; "libpog-dev" }
+"mode" -> "apt"
+"version" -> "3.6.0-1build3"
+"url" -> "https://github.com/avast/yaramod"
+)

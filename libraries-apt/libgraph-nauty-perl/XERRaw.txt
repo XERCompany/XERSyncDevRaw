@@ -1,0 +1,7 @@
+(
+"target" -> "libgraph-nauty-perl"
+"deps" -> { "libgraph-perl"; "libc6"; "libnauty2" }
+"mode" -> "apt"
+"version" -> "0.3.7-1build1"
+"url" -> "https://metacpan.org/release/Graph-Nauty"
+)

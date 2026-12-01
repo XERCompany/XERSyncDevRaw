@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-casa-client-prof"
+"deps" -> { "libghc-casa-client-dev" }
+"mode" -> "apt"
+"version" -> "0.0.1-2build3"
+"url" -> "https://hackage.haskell.org/package/casa-client"
+)

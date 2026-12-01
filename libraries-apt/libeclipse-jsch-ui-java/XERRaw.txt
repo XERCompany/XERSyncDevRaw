@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-jsch-ui-java"
+"deps" -> { "libeclipse-jsch-core-java"; "libequinox-registry-java"; "libeclipse-core-runtime-java"; "libequinox-common-java"; "libeclipse-jface-java"; "libeclipse-ui-workbench-java"; "libjsch-java"; "libswt-gtk-4-java"; "libeclipse-core-commands-java" }
+"mode" -> "apt"
+"version" -> "1.4.100+eclipse4.22-1"
+"url" -> "https://www.eclipse.org/eclipse/platform-team/"
+)

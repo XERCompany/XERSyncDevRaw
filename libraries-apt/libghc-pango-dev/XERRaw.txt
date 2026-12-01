@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pango-dev"
+"deps" -> { "libpango1.0-dev"; "libc6"; "libcairo2"; "libglib2.0-0"; "libgmp10"; "libharfbuzz0b"; "libpango-1.0-0"; "libpangocairo-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.13.8.1-1build1"
+"url" -> "http://projects.haskell.org/gtk2hs/"
+)

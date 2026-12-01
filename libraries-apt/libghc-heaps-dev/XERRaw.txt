@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-heaps-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.3.6.1-3build2"
+"url" -> "https://github.com/ekmett/heaps/"
+)

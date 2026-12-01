@@ -1,0 +1,7 @@
+(
+"target" -> "libmina2-java"
+"deps" -> { "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.1.5-1"
+"url" -> "https://mina.apache.org"
+)

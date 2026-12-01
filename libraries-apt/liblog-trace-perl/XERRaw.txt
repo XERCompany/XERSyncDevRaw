@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-trace-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.070-3"
+"url" -> "https://metacpan.org/release/Log-Trace"
+)

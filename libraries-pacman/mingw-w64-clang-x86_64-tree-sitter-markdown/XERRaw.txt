@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tree-sitter-markdown"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.5.3-2"
+"url" -> "https://github.com/tree-sitter-grammars/tree-sitter-markdown"
+)

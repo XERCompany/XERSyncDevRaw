@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-shell-conduit-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "4.7.0-4build4"
+"url" -> "https://github.com/psibi/shell-conduit"
+)

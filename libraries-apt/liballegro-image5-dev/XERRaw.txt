@@ -1,0 +1,7 @@
+(
+"target" -> "liballegro-image5-dev"
+"deps" -> { "liballegro-image5.2"; "liballegro5-dev"; "libjpeg-dev"; "libpng-dev"; "libwebp-dev" }
+"mode" -> "apt"
+"version" -> "2:5.2.7.0-1build1"
+"url" -> "http://liballeg.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-pod-coverage-perl"
+"deps" -> { "libpod-coverage-perl" }
+"mode" -> "apt"
+"version" -> "1.10-2"
+"url" -> "https://metacpan.org/release/Test-Pod-Coverage"
+)

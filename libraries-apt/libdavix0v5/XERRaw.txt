@@ -1,0 +1,7 @@
+(
+"target" -> "libdavix0v5"
+"deps" -> { "libc6"; "libcurl4"; "libgcc-s1"; "libgsoap-2.8.117"; "libssl3"; "libstdc++6"; "libuuid1"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.8.0-1build1"
+"url" -> "https://dmc-docs.web.cern.ch/dmc-docs/davix.html"
+)

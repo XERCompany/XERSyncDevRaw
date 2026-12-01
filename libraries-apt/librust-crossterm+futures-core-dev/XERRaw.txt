@@ -1,0 +1,6 @@
+(
+"target" -> "librust-crossterm+futures-core-dev"
+"deps" -> { "librust-crossterm-dev" }
+"mode" -> "apt"
+"version" -> "0.22.1-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfwupdplugin5"
+"deps" -> { "libfwupd2"; "libarchive13"; "libc6"; "libgcab-1.0-0"; "libglib2.0-0"; "libgudev-1.0-0"; "libgusb2"; "libjcat1"; "libxmlb2" }
+"mode" -> "apt"
+"version" -> "1.7.9-1~22.04.3"
+"url" -> "https://github.com/fwupd/fwupd"
+)

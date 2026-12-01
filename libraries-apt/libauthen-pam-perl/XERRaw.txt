@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-pam-perl"
+"deps" -> { "libc6"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "0.16-3build9"
+"url" -> "https://metacpan.org/release/Authen-PAM"
+)

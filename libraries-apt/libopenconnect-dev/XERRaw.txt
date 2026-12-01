@@ -1,0 +1,7 @@
+(
+"target" -> "libopenconnect-dev"
+"deps" -> { "libgnutls28-dev"; "liblz4-dev"; "libopenconnect5"; "libp11-kit-dev"; "libpcsclite-dev"; "libpskc-dev"; "libproxy-dev"; "libstoken-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "8.20-1"
+"url" -> "https://www.infradead.org/openconnect/"
+)

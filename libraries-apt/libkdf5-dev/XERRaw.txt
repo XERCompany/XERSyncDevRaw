@@ -1,0 +1,7 @@
+(
+"target" -> "libkdf5-dev"
+"deps" -> { "libkdf5-2" }
+"mode" -> "apt"
+"version" -> "2.11.2+dfsg-4build2"
+"url" -> "https://github.com/ncbi/ncbi-vdb"
+)

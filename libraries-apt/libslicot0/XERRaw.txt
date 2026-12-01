@@ -1,0 +1,7 @@
+(
+"target" -> "libslicot0"
+"deps" -> { "libblas3"; "libc6"; "libgcc-s1"; "libgfortran5"; "liblapack3" }
+"mode" -> "apt"
+"version" -> "5.0+20101122-4build1"
+"url" -> "http://www.slicot.org"
+)

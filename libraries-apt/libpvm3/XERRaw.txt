@@ -1,0 +1,7 @@
+(
+"target" -> "libpvm3"
+"deps" -> { "libc6"; "libtirpc3" }
+"mode" -> "apt"
+"version" -> "3.4.6-3.2"
+"url" -> "http://www.csm.ornl.gov/pvm/"
+)

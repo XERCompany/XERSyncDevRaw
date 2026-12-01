@@ -1,0 +1,7 @@
+(
+"target" -> "libhdhomerun-dev"
+"deps" -> { "libhdhomerun4" }
+"mode" -> "apt"
+"version" -> "20210624-1"
+"url" -> "https://www.silicondust.com/support/linux/"
+)

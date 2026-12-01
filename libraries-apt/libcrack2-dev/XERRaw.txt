@@ -1,0 +1,7 @@
+(
+"target" -> "libcrack2-dev"
+"deps" -> { "libcrack2" }
+"mode" -> "apt"
+"version" -> "2.9.6-3.4build4"
+"url" -> "https://github.com/cracklib/cracklib"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-inspection-testing-dev"
+"deps" -> { "libc6"; "libgmp10"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "0.4.2.4-1build4"
+"url" -> "https://github.com/nomeata/inspection-testing"
+)

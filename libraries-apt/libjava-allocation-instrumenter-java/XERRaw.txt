@@ -1,0 +1,7 @@
+(
+"target" -> "libjava-allocation-instrumenter-java"
+"deps" -> { "libasm-java"; "libguava-java" }
+"mode" -> "apt"
+"version" -> "3.1.0-2"
+"url" -> "https://github.com/google/allocation-instrumenter"
+)

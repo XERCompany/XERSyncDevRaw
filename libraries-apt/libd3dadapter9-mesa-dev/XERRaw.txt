@@ -1,0 +1,7 @@
+(
+"target" -> "libd3dadapter9-mesa-dev"
+"deps" -> { "libd3dadapter9-mesa"; "libudev1" }
+"mode" -> "apt"
+"version" -> "23.2.1-1ubuntu3.1~22.04.4"
+"url" -> "https://mesa3d.org/"
+)

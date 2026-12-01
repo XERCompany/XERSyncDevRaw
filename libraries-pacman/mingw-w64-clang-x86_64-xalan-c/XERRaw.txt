@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-xalan-c"
+"deps" -> { "mingw-w64-clang-x86_64-icu"; "mingw-w64-clang-x86_64-xerces-c" }
+"mode" -> "pacman"
+"version" -> "1.12-16"
+"url" -> "https://xalan.apache.org/xalan-c"
+)

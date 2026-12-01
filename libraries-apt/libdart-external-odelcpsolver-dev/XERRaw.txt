@@ -1,0 +1,7 @@
+(
+"target" -> "libdart-external-odelcpsolver-dev"
+"deps" -> { "libdart-external-odelcpsolver6.12" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

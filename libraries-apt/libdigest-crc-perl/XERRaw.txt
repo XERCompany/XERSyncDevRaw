@@ -1,0 +1,7 @@
+(
+"target" -> "libdigest-crc-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.23-1build1"
+"url" -> "https://metacpan.org/release/Digest-CRC"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfluidsynth-dev"
+"deps" -> { "libfluidsynth3"; "libasound2-dev"; "libdbus-1-dev"; "libinstpatch-dev"; "libjack-dev"; "libpulse-dev"; "libreadline-dev"; "libsdl2-dev"; "libsystemd-dev" }
+"mode" -> "apt"
+"version" -> "2.2.5-1"
+"url" -> "https://github.com/Fluidsynth/fluidsynth"
+)

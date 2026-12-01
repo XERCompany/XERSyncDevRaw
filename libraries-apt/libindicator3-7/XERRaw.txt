@@ -1,0 +1,7 @@
+(
+"target" -> "libindicator3-7"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0" }
+"mode" -> "apt"
+"version" -> "16.10.0+18.04.20180321.1-0ubuntu5"
+"url" -> "https://launchpad.net/libindicator"
+)

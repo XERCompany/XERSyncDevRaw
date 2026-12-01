@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5templateparser-dev"
+"deps" -> { "libkf5templateparser5abi2" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

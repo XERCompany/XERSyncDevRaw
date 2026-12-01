@@ -1,0 +1,7 @@
+(
+"target" -> "libjavascriptcoregtk-4.0-bin"
+"deps" -> { "libc6"; "libjavascriptcoregtk-4.0-18"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.36.0-2ubuntu1"
+"url" -> "https://webkitgtk.org/"
+)

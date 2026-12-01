@@ -1,0 +1,7 @@
+(
+"target" -> "libproc-processtable-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.634-1build1"
+"url" -> "https://metacpan.org/release/Proc-ProcessTable"
+)

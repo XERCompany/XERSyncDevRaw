@@ -1,0 +1,7 @@
+(
+"target" -> "libhamlib++4"
+"deps" -> { "libc6"; "libgcc-s1"; "libhamlib4"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.3.1-1build2"
+"url" -> "https://sourceforge.net/projects/hamlib/"
+)

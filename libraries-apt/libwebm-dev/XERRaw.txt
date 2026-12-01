@@ -1,0 +1,7 @@
+(
+"target" -> "libwebm-dev"
+"deps" -> { "libwebm1" }
+"mode" -> "apt"
+"version" -> "1.0.0.28-1"
+"url" -> "https://chromium.googlesource.com/webm/libwebm"
+)

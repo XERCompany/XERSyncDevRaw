@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-wv"
+"deps" -> { "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-libgsf"; "mingw-w64-clang-x86_64-libxml2" }
+"mode" -> "pacman"
+"version" -> "1.2.9-4"
+"url" -> "https://github.com/AbiWord/wv"
+)

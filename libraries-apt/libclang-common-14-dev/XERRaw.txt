@@ -1,0 +1,7 @@
+(
+"target" -> "libclang-common-14-dev"
+"deps" -> { "lib32gcc-s1"; "lib32stdc++6"; "libc6"; "libc6-i386"; "libgcc-s1"; "libstdc++6"; "libllvm14" }
+"mode" -> "apt"
+"version" -> "1:14.0.0-1ubuntu1"
+"url" -> "https://www.llvm.org/"
+)

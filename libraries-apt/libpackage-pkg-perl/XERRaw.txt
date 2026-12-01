@@ -1,0 +1,7 @@
+(
+"target" -> "libpackage-pkg-perl"
+"deps" -> { "libclass-load-perl"; "libclone-perl"; "libmouse-perl"; "libsub-install-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.0020-1.1"
+"url" -> "http://search.cpan.org/dist/Package-Pkg/"
+)

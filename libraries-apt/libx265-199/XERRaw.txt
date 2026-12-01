@@ -1,0 +1,7 @@
+(
+"target" -> "libx265-199"
+"deps" -> { "libc6"; "libnuma1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.5-2"
+"url" -> "http://x265.org"
+)

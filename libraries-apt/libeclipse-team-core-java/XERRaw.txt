@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-team-core-java"
+"deps" -> { "libeclipse-compare-core-java"; "libeclipse-core-contenttype-java"; "libeclipse-core-filesystem-java"; "libeclipse-core-jobs-java"; "libeclipse-core-resources-java"; "libeclipse-core-runtime-java"; "libequinox-common-java"; "libequinox-preferences-java"; "libequinox-registry-java" }
+"mode" -> "apt"
+"version" -> "3.9.200+eclipse4.22-1"
+"url" -> "https://www.eclipse.org/eclipse/platform-team/"
+)

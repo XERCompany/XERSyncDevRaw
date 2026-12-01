@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-set-extra-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.4.1-4build2"
+"url" -> "https://github.com/ddssff/set-extra"
+)

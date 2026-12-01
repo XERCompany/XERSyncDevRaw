@@ -1,0 +1,7 @@
+(
+"target" -> "libgetdata8"
+"deps" -> { "libc6"; "libltdl7"; "libpcre3" }
+"mode" -> "apt"
+"version" -> "0.11.0-3ubuntu1"
+"url" -> "https://getdata.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librdfa-java"
+"deps" -> { "libapache-jena-java"; "libhtml5parser-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "1.0.0~BETA1-2"
+"url" -> "https://github.com/iteggmbh/java-rdfa"
+)

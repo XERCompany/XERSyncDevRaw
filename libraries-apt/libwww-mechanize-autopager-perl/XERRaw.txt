@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-mechanize-autopager-perl"
+"deps" -> { "libhtml-autopagerize-perl"; "libjson-perl"; "libwww-mechanize-perl" }
+"mode" -> "apt"
+"version" -> "0.02-3"
+"url" -> "https://metacpan.org/release/WWW-Mechanize-AutoPager"
+)

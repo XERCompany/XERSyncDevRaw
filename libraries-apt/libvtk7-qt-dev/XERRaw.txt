@@ -1,0 +1,7 @@
+(
+"target" -> "libvtk7-qt-dev"
+"deps" -> { "libvtk7-dev"; "libvtk7.1p-qt"; "libqt5opengl5-dev"; "libqt5webkit5-dev" }
+"mode" -> "apt"
+"version" -> "7.1.1+dfsg2-10.1build1"
+"url" -> "http://www.vtk.org/"
+)

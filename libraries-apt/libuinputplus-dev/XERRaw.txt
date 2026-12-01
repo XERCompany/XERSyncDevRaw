@@ -1,0 +1,7 @@
+(
+"target" -> "libuinputplus-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.4-2"
+"url" -> "https://github.com/YukiWorkshop/libuInputPlus"
+)

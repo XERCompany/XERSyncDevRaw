@@ -1,0 +1,6 @@
+(
+"target" -> "librust-owning-ref-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.1-1"
+)

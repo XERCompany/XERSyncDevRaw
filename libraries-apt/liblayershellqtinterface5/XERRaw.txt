@@ -1,0 +1,7 @@
+(
+"target" -> "liblayershellqtinterface5"
+"deps" -> { "libc6"; "libqt5core5a"; "libqt5gui5"; "libqt5waylandclient5"; "libstdc++6"; "libwayland-client0" }
+"mode" -> "apt"
+"version" -> "5.24.4-0ubuntu1"
+"url" -> "http://www.kde.org/"
+)

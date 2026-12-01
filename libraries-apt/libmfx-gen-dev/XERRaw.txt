@@ -1,0 +1,7 @@
+(
+"target" -> "libmfx-gen-dev"
+"deps" -> { "libmfx-gen1.2" }
+"mode" -> "apt"
+"version" -> "22.3.2-1"
+"url" -> "https://github.com/oneapi-src/oneVPL-intel-gpu"
+)

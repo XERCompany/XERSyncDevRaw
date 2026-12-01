@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-bootbox"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.5.2~ds-2"
+"url" -> "http://bootboxjs.org/"
+)

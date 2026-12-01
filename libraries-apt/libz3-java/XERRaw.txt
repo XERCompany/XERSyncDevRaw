@@ -1,0 +1,7 @@
+(
+"target" -> "libz3-java"
+"deps" -> { "libz3-jni"; "libz3-dev" }
+"mode" -> "apt"
+"version" -> "4.8.12-1"
+"url" -> "https://github.com/Z3Prover/z3"
+)

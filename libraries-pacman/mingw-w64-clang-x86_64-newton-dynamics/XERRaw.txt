@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-newton-dynamics"
+"deps" -> { "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "4.02-2"
+"url" -> "http://newtondynamics.com/"
+)

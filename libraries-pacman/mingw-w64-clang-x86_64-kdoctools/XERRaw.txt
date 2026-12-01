@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-kdoctools"
+"deps" -> { "mingw-w64-clang-x86_64-docbook-xml"; "mingw-w64-clang-x86_64-docbook-xsl"; "mingw-w64-clang-x86_64-karchive"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-libxslt"; "mingw-w64-clang-x86_64-qt6-base" }
+"mode" -> "pacman"
+"version" -> "6.32.0-1"
+"url" -> "https://community.kde.org/Frameworks/"
+)

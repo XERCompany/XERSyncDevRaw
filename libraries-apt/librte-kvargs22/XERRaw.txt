@@ -1,0 +1,7 @@
+(
+"target" -> "librte-kvargs22"
+"deps" -> { "libc6"; "libfdt1"; "libnuma1" }
+"mode" -> "apt"
+"version" -> "21.11.9-0ubuntu0.22.04.2"
+"url" -> "https://dpdk.org/doc/api/rte__kvargs_8h.html"
+)

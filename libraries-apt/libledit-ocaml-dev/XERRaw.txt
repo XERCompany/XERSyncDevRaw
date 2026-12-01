@@ -1,0 +1,7 @@
+(
+"target" -> "libledit-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.04-6build2"
+"url" -> "http://cristal.inria.fr/~ddr/ledit/"
+)

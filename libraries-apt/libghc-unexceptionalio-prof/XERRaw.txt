@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-unexceptionalio-prof"
+"deps" -> { "libghc-unexceptionalio-dev" }
+"mode" -> "apt"
+"version" -> "0.5.1-1build2"
+"url" -> "https://github.com/singpolyma/unexceptionalio"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libncl2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.1.21+git20210811.b1213a7-1"
+"url" -> "https://github.com/mtholder/ncl"
+)

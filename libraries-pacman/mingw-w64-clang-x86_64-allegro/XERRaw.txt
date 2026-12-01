@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-allegro"
+"deps" -> { "mingw-w64-clang-x86_64-dumb"; "mingw-w64-clang-x86_64-flac"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-libogg"; "mingw-w64-clang-x86_64-libtheora"; "mingw-w64-clang-x86_64-libvorbis"; "mingw-w64-clang-x86_64-libwebp"; "mingw-w64-clang-x86_64-openal"; "mingw-w64-clang-x86_64-opusfile"; "mingw-w64-clang-x86_64-physfs" }
+"mode" -> "pacman"
+"version" -> "5.2.11.3-1"
+"url" -> "https://liballeg.org/"
+)

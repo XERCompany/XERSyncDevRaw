@@ -1,0 +1,7 @@
+(
+"target" -> "libhash-multivalue-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.16-1"
+"url" -> "https://metacpan.org/release/Hash-MultiValue"
+)

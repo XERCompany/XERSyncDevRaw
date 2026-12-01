@@ -1,0 +1,7 @@
+(
+"target" -> "libvuser-google-api-perl"
+"deps" -> { "libhttp-message-perl"; "libmoose-perl"; "libwww-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "1.0.1-1.1"
+"url" -> "http://search.cpan.org/dist/VUser-Google-Api/"
+)

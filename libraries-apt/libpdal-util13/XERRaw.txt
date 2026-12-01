@@ -1,0 +1,7 @@
+(
+"target" -> "libpdal-util13"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.3.0+ds-2ubuntu4"
+"url" -> "http://pdal.io/"
+)

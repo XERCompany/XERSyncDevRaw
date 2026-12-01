@@ -1,0 +1,7 @@
+(
+"target" -> "libtevent-dev"
+"deps" -> { "libc6-dev"; "libtalloc-dev"; "libtevent0" }
+"mode" -> "apt"
+"version" -> "0.11.0-1build1"
+"url" -> "https://tevent.samba.org/"
+)

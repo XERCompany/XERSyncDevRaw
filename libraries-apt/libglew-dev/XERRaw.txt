@@ -1,0 +1,7 @@
+(
+"target" -> "libglew-dev"
+"deps" -> { "libgl1-mesa-dev"; "libglew2.2"; "libglu1-mesa-dev" }
+"mode" -> "apt"
+"version" -> "2.2.0-4"
+"url" -> "http://glew.sourceforge.net"
+)

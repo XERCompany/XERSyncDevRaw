@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-onlinepayment-payflowpro-perl"
+"deps" -> { "libcgi-pm-perl"; "libbusiness-onlinepayment-perl" }
+"mode" -> "apt"
+"version" -> "1.01-4.1"
+"url" -> "https://metacpan.org/release/Business-OnlinePayment-PayflowPro"
+)

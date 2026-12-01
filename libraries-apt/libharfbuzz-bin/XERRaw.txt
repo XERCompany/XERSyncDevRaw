@@ -1,0 +1,7 @@
+(
+"target" -> "libharfbuzz-bin"
+"deps" -> { "libc6"; "libcairo2"; "libfreetype6"; "libglib2.0-0"; "libharfbuzz0b"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.7.4-1ubuntu3"
+"url" -> "https://www.freedesktop.org/wiki/Software/HarfBuzz"
+)

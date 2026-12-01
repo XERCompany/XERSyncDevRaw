@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-linkextractor-perl"
+"deps" -> { "libhtml-parser-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.130-7"
+"url" -> "https://metacpan.org/release/HTML-LinkExtractor"
+)

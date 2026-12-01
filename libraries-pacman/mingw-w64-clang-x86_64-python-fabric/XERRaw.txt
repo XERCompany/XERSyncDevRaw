@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-fabric"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-invoke"; "mingw-w64-clang-x86_64-python-paramiko"; "mingw-w64-clang-x86_64-python-decorator"; "mingw-w64-clang-x86_64-python-deprecated" }
+"mode" -> "pacman"
+"version" -> "3.2.3-1"
+"url" -> "https://github.com/fabric/fabric"
+)

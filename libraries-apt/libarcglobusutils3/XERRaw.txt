@@ -1,0 +1,7 @@
+(
+"target" -> "libarcglobusutils3"
+"deps" -> { "libarccommon3v5"; "libc6"; "libgcc-s1"; "libglibmm-2.4-1v5"; "libglobus-common0"; "libglobus-gsi-callback0"; "libglobus-gssapi-gsi4"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.14.0-2"
+"url" -> "http://www.nordugrid.org"
+)

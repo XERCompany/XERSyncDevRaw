@@ -1,0 +1,7 @@
+(
+"target" -> "libgnat-9-m68k-cross"
+"deps" -> { "libc6-m68k-cross"; "libgcc-s2-m68k-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgda-5.0-mysql"
+"deps" -> { "libc6"; "libgda-5.0-4"; "libglib2.0-0"; "libmysqlclient21" }
+"mode" -> "apt"
+"version" -> "5.2.10-2"
+"url" -> "http://www.gnome-db.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcheese-gtk-dev"
+"deps" -> { "libcheese-gtk25"; "libcheese-dev"; "libglib2.0-dev"; "libgtk-3-dev"; "libgstreamer1.0-dev"; "libgstreamer-plugins-base1.0-dev"; "libclutter-gtk-1.0-dev"; "libcanberra-gtk3-dev" }
+"mode" -> "apt"
+"version" -> "41.1-1build1"
+"url" -> "https://wiki.gnome.org/Apps/Cheese"
+)

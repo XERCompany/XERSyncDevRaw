@@ -1,0 +1,7 @@
+(
+"target" -> "libleveldb-dev"
+"deps" -> { "libleveldb1d" }
+"mode" -> "apt"
+"version" -> "1.23-3build1"
+"url" -> "https://github.com/google/leveldb"
+)

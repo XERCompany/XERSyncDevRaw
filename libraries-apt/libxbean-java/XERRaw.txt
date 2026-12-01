@@ -1,0 +1,7 @@
+(
+"target" -> "libxbean-java"
+"deps" -> { "libasm-java"; "libcommons-logging-java"; "libmaven-archiver-java"; "libmaven3-core-java"; "libplexus-archiver-java"; "libqdox-java"; "libslf4j-java"; "libspring-beans-java"; "libspring-context-java"; "libxbean-reflect-java" }
+"mode" -> "apt"
+"version" -> "4.5-8"
+"url" -> "http://geronimo.apache.org/xbean/"
+)

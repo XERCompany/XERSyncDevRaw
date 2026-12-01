@@ -1,0 +1,7 @@
+(
+"target" -> "libstax-java"
+"deps" -> { "libjaxp1.3-java" }
+"mode" -> "apt"
+"version" -> "1.2.0-4"
+"url" -> "https://tracker.debian.org/pkg/libstax-java"
+)

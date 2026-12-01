@@ -1,0 +1,7 @@
+(
+"target" -> "libgrooveplayer4"
+"deps" -> { "libavutil56"; "libc6"; "libgroove4"; "libsdl2-2.0-0" }
+"mode" -> "apt"
+"version" -> "4.3.0-5"
+"url" -> "https://github.com/andrewrk/libgroove"
+)

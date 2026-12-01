@@ -1,0 +1,7 @@
+(
+"target" -> "libkeduvocdocument-dev"
+"deps" -> { "libkeduvocdocument5abi1" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://invent.kde.org/education/libkeduvocdocument"
+)

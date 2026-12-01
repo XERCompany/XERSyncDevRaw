@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-handlebars.runtime"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3:4.7.7+~4.1.0-1"
+"url" -> "https://handlebarsjs.com/"
+)

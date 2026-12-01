@@ -1,0 +1,7 @@
+(
+"target" -> "libjxmpp-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.1-3"
+"url" -> "https://github.com/igniterealtime/jxmpp"
+)

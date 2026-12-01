@@ -1,0 +1,7 @@
+(
+"target" -> "librtmidi-dev"
+"deps" -> { "libasound2-dev"; "libjack-dev"; "librtaudio-dev"; "librtmidi6" }
+"mode" -> "apt"
+"version" -> "5.0.0-2"
+"url" -> "https://www.music.mcgill.ca/~gary/rtmidi/"
+)

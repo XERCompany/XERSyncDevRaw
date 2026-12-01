@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++6-10-dbg-alpha-cross"
+"deps" -> { "libstdc++6-alpha-cross"; "libc6.1-alpha-cross"; "libgcc-s1-alpha-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-8ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

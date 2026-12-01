@@ -1,0 +1,6 @@
+(
+"target" -> "librust-wayland-commons-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.29.1-1"
+)

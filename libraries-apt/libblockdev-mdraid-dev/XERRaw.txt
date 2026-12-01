@@ -1,0 +1,7 @@
+(
+"target" -> "libblockdev-mdraid-dev"
+"deps" -> { "libblockdev-mdraid2"; "libblockdev-utils-dev"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "2.26-1"
+"url" -> "https://github.com/storaged-project/libblockdev"
+)

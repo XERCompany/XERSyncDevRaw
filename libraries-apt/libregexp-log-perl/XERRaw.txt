@@ -1,0 +1,7 @@
+(
+"target" -> "libregexp-log-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.06-3.1"
+"url" -> "http://search.cpan.org/dist/Regexp-Log/"
+)

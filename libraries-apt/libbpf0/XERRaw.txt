@@ -1,0 +1,6 @@
+(
+"target" -> "libbpf0"
+"deps" -> { "libc6"; "libelf1" }
+"mode" -> "apt"
+"version" -> "1:0.5.0-1ubuntu22.04.1"
+)

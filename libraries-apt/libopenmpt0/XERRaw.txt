@@ -1,0 +1,7 @@
+(
+"target" -> "libopenmpt0"
+"deps" -> { "libc6"; "libgcc-s1"; "libmpg123-0"; "libstdc++6"; "libvorbis0a"; "libvorbisfile3" }
+"mode" -> "apt"
+"version" -> "0.6.1-1"
+"url" -> "https://lib.openmpt.org/libopenmpt/"
+)

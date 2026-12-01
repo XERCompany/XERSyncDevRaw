@@ -1,0 +1,7 @@
+(
+"target" -> "libcontextual-return-perl"
+"deps" -> { "libwant-perl" }
+"mode" -> "apt"
+"version" -> "0.004014-2"
+"url" -> "https://metacpan.org/release/Contextual-Return"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcmor-dev"
+"deps" -> { "libcmor2"; "libjson-c-dev" }
+"mode" -> "apt"
+"version" -> "3.6.1-1build3"
+"url" -> "https://pcmdi.github.io/cmor-site/"
+)

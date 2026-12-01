@@ -1,0 +1,7 @@
+(
+"target" -> "librtfilter1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.1-4build1"
+"url" -> "http://cnbi.epfl.ch/software/rtfilter.html"
+)

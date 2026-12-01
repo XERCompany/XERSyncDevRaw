@@ -1,0 +1,7 @@
+(
+"target" -> "libmd-dev"
+"deps" -> { "libmd0" }
+"mode" -> "apt"
+"version" -> "1.0.4-1build1"
+"url" -> "https://www.hadrons.org/software/libmd/"
+)

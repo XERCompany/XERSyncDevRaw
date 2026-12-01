@@ -1,0 +1,7 @@
+(
+"target" -> "libalut0"
+"deps" -> { "libc6"; "libopenal1" }
+"mode" -> "apt"
+"version" -> "1.1.0-6"
+"url" -> "https://github.com/vancegroup/freealut"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsys-utmp-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.8-1build4"
+"url" -> "https://metacpan.org/release/Sys-Utmp"
+)

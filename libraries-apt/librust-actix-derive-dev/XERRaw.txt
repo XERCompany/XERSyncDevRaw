@@ -1,0 +1,7 @@
+(
+"target" -> "librust-actix-derive-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.0-2"
+"url" -> "https://github.com/actix/actix-derive/"
+)

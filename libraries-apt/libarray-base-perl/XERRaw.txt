@@ -1,0 +1,7 @@
+(
+"target" -> "libarray-base-perl"
+"deps" -> { "liblexical-sealrequirehints-perl" }
+"mode" -> "apt"
+"version" -> "0.006-3build2"
+"url" -> "https://metacpan.org/release/Array-Base"
+)

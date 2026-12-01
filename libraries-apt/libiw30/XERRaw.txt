@@ -1,0 +1,7 @@
+(
+"target" -> "libiw30"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "30~pre9-13.1ubuntu4"
+"url" -> "http://www.hpl.hp.com/personal/Jean_Tourrilhes/Linux/Tools.html"
+)

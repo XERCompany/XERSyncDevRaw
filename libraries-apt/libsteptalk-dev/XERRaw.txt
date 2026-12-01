@@ -1,0 +1,7 @@
+(
+"target" -> "libsteptalk-dev"
+"deps" -> { "libsteptalk0"; "libgnustep-base-dev" }
+"mode" -> "apt"
+"version" -> "0.10.0-6build9"
+"url" -> "http://www.gnustep.org/experience/StepTalk.html"
+)

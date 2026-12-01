@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-load-conditional-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.74-1"
+"url" -> "https://metacpan.org/release/Module-Load-Conditional"
+)

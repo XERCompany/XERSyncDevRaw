@@ -1,0 +1,7 @@
+(
+"target" -> "liba11y-profile-manager-0.1-dev"
+"deps" -> { "liba11y-profile-manager-0.1-0"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.1.11-0ubuntu4"
+"url" -> "https://launchpad.net/a11y-profile-manager"
+)

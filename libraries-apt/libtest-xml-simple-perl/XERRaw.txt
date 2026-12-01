@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-xml-simple-perl"
+"deps" -> { "libtest-longstring-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "1.05-3"
+"url" -> "https://metacpan.org/release/Test-XML-Simple"
+)

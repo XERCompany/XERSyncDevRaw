@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-model-dbi-perl"
+"deps" -> { "libcatalyst-perl"; "libdbi-perl"; "libdbix-connector-perl"; "libmro-compat-perl" }
+"mode" -> "apt"
+"version" -> "0.32-2.1"
+"url" -> "https://metacpan.org/release/Catalyst-Model-DBI"
+)

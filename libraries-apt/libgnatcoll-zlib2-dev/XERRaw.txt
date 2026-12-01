@@ -1,0 +1,7 @@
+(
+"target" -> "libgnatcoll-zlib2-dev"
+"deps" -> { "libgnatcoll19-dev"; "libgnatcoll-zlib2" }
+"mode" -> "apt"
+"version" -> "21.0.0-4"
+"url" -> "https://github.com/AdaCore/gnatcoll-bindings"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-orc"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.4.44-1"
+"url" -> "https://gstreamer.freedesktop.org/projects/orc.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-sort-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.01-2"
+"url" -> "https://metacpan.org/release/File-Sort"
+)

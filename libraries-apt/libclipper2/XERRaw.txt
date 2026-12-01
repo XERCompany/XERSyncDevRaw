@@ -1,0 +1,7 @@
+(
+"target" -> "libclipper2"
+"deps" -> { "libc6"; "libccp4c0"; "libgcc-s1"; "libmmdb2-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.1.20201109-1"
+"url" -> "http://www.ysbl.york.ac.uk/~cowtan/clipper/clipper.html"
+)

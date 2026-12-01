@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-librime"
+"deps" -> { "mingw-w64-clang-x86_64-capnproto"; "mingw-w64-clang-x86_64-leveldb"; "mingw-w64-clang-x86_64-lua"; "mingw-w64-clang-x86_64-marisa"; "mingw-w64-clang-x86_64-opencc"; "mingw-w64-clang-x86_64-yaml-cpp" }
+"mode" -> "pacman"
+"version" -> "1.18.0-1"
+"url" -> "https://rime.im/"
+)

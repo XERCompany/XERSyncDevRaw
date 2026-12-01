@@ -1,0 +1,7 @@
+(
+"target" -> "libtelepathy-farstream-dev"
+"deps" -> { "libtelepathy-farstream3"; "libglib2.0-dev"; "libdbus-glib-1-dev"; "libfarstream-0.2-dev"; "libtelepathy-glib-dev"; "libgstreamer1.0-dev" }
+"mode" -> "apt"
+"version" -> "0.6.2-1.1"
+"url" -> "http://telepathy.freedesktop.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-xio-gridftp-driver-dev"
+"deps" -> { "libglobus-xio-gridftp-driver"; "libglobus-common-dev"; "libglobus-xio-dev"; "libglobus-ftp-client-dev"; "libglobus-xio-gsi-driver-dev" }
+"mode" -> "apt"
+"version" -> "3.4-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

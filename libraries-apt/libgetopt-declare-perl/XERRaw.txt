@@ -1,0 +1,7 @@
+(
+"target" -> "libgetopt-declare-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.14-3"
+"url" -> "https://metacpan.org/release/Getopt-Declare"
+)

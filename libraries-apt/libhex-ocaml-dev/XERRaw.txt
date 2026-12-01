@@ -1,0 +1,7 @@
+(
+"target" -> "libhex-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.0-1build6"
+"url" -> "https://github.com/mirage/ocaml-hex"
+)

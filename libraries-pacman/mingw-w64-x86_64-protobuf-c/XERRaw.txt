@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-protobuf-c"
+"deps" -> { "mingw-w64-x86_64-abseil-cpp"; "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-protobuf" }
+"mode" -> "pacman"
+"version" -> "1.5.2-11"
+"url" -> "https://github.com/protobuf-c/protobuf-c"
+)

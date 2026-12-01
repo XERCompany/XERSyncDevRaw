@@ -1,0 +1,7 @@
+(
+"target" -> "libosmocoding0"
+"deps" -> { "libc6"; "libosmocodec0"; "libosmocore18"; "libosmogsm17" }
+"mode" -> "apt"
+"version" -> "1.6.0-3build1"
+"url" -> "http://bb.osmocom.org/trac/wiki/libosmocore"
+)

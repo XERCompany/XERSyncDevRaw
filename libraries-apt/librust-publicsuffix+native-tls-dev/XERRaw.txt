@@ -1,0 +1,6 @@
+(
+"target" -> "librust-publicsuffix+native-tls-dev"
+"deps" -> { "librust-publicsuffix-dev" }
+"mode" -> "apt"
+"version" -> "1.5.2-1"
+)

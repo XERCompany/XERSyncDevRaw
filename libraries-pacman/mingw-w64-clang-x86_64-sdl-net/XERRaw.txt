@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sdl-net"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.2.8-5"
+"url" -> "https://github.com/libsdl-org/SDL_net"
+)

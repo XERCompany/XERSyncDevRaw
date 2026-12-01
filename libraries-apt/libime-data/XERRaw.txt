@@ -1,0 +1,7 @@
+(
+"target" -> "libime-data"
+"deps" -> { "libime-data-language-model" }
+"mode" -> "apt"
+"version" -> "1.0.11-1build1"
+"url" -> "https://github.com/fcitx/libime"
+)

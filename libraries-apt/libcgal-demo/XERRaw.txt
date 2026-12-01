@@ -1,0 +1,7 @@
+(
+"target" -> "libcgal-demo"
+"deps" -> { "libcgal-dev" }
+"mode" -> "apt"
+"version" -> "5.4-1"
+"url" -> "http://www.cgal.org/"
+)

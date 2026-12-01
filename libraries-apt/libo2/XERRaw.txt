@@ -1,0 +1,7 @@
+(
+"target" -> "libo2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.0~repack-1"
+"url" -> "https://github.com/rbdannenberg/o2/"
+)

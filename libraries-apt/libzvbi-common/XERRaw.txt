@@ -1,0 +1,7 @@
+(
+"target" -> "libzvbi-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.35-19"
+"url" -> "http://zapping.sf.net/ZVBI"
+)

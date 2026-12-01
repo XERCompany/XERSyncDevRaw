@@ -1,0 +1,6 @@
+(
+"target" -> "librust-syn-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.76-1"
+)

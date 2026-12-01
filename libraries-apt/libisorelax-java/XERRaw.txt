@@ -1,0 +1,7 @@
+(
+"target" -> "libisorelax-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20041111-12"
+"url" -> "https://sourceforge.net/projects/iso-relax/"
+)

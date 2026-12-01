@@ -1,0 +1,6 @@
+(
+"target" -> "libxmuu1"
+"deps" -> { "libc6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "2:1.1.3-3"
+)

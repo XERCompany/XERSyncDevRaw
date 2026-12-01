@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-json-schema-acceptance-perl"
+"deps" -> { "libexperimental-perl"; "libfeature-compat-try-perl"; "libfile-sharedir-perl"; "libjson-maybexs-perl"; "libjson-perl"; "libmoo-perl"; "libmoox-typetiny-perl"; "libnamespace-clean-perl"; "libpath-tiny-perl"; "libref-util-perl"; "libscalar-list-utils-perl"; "libstrictures-perl"; "libtest-fatal-perl"; "libtest-simple-perl"; "libtest2-suite-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.015-1"
+"url" -> "https://metacpan.org/release/Test-JSON-Schema-Acceptance"
+)

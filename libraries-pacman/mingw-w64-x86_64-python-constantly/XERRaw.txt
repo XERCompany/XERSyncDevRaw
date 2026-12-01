@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-constantly"
+"deps" -> { "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "23.10.4-4"
+"url" -> "https://github.com/twisted/constantly"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libircclient1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.9-1"
+"url" -> "http://www.ulduzsoft.com/libircclient/"
+)

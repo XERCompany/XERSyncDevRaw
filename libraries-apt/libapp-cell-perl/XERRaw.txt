@@ -1,0 +1,7 @@
+(
+"target" -> "libapp-cell-perl"
+"deps" -> { "libtimedate-perl"; "libfile-homedir-perl"; "libfile-next-perl"; "libfile-sharedir-perl"; "liblog-any-perl"; "libparams-validate-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.229-1"
+"url" -> "https://metacpan.org/pod/App::CELL"
+)

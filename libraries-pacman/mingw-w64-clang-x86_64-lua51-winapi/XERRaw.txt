@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-lua51-winapi"
+"deps" -> { "mingw-w64-clang-x86_64-lua51" }
+"mode" -> "pacman"
+"version" -> "1.4.2-2"
+"url" -> "https://stevedonovan.github.io/winapi/api.html"
+)

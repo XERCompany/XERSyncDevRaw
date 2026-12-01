@@ -1,0 +1,7 @@
+(
+"target" -> "libwriter2latex-java"
+"deps" -> { "libxalan2-java"; "libxerces2-java"; "libandroid-json-java"; "libjaxb-api-java" }
+"mode" -> "apt"
+"version" -> "1.4-11"
+"url" -> "http://writer2latex.sourceforge.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfcl0.7"
+"deps" -> { "libc6"; "libccd2"; "libgcc-s1"; "liboctomap1.9"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.7.0-3"
+"url" -> "https://flexible-collision-library.github.io/"
+)

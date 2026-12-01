@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-wheel"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-packaging" }
+"mode" -> "pacman"
+"version" -> "0.48.0-1"
+"url" -> "https://github.com/pypa/wheel"
+)

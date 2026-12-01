@@ -1,0 +1,7 @@
+(
+"target" -> "libyade"
+"deps" -> { "libamd2"; "libboost-atomic1.74.0"; "libboost-chrono1.74.0"; "libboost-date-time1.74.0"; "libboost-filesystem1.74.0"; "libboost-iostreams1.74.0"; "libboost-log1.74.0"; "libboost-python1.74.0"; "libboost-serialization1.74.0"; "libboost-system1.74.0"; "libboost-thread1.74.0"; "libbz2-1.0"; "libc6"; "libcamd2"; "libccolamd2"; "libcholmod3"; "libcolamd2"; "libgcc-s1"; "libgl1"; "libgl2ps1.4"; "libglu1-mesa"; "libgmp10"; "libgmpxx4ldbl"; "libgomp1"; "libgts-0.7-5"; "libmetis5"; "libmpc3"; "libmpfr6"; "libopenblas0"; "libopenmpi3"; "libpython3.10"; "libqglviewer2-qt5"; "libqt5core5a"; "libqt5gui5"; "libqt5opengl5"; "libqt5widgets5"; "libqt5xml5"; "libquadmath0"; "libstdc++6"; "libsuitesparseconfig5"; "libtbb12"; "libvtk9.1" }
+"mode" -> "apt"
+"version" -> "2022.01a-7"
+"url" -> "https://yade-dem.org/doc/"
+)

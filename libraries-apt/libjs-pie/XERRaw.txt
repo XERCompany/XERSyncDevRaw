@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-pie"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0+dfsg-2.1"
+"url" -> "http://css3pie.com/"
+)

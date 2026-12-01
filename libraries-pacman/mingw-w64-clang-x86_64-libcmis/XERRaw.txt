@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libcmis"
+"deps" -> { "mingw-w64-clang-x86_64-boost-libs"; "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-libxml2" }
+"mode" -> "pacman"
+"version" -> "0.6.2-8"
+"url" -> "https://github.com/tdf/libcmis"
+)

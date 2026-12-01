@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-gl-580"
+"deps" -> { "libnvidia-common-580"; "libc6"; "libdrm2"; "libgbm1"; "libgcc-s1"; "libnvidia-compute-580"; "libx11-6"; "libx11-xcb1"; "libxcb-dri3-0"; "libxcb-present0"; "libxcb1"; "libxext6"; "libnvidia-egl-wayland1" }
+"mode" -> "apt"
+"version" -> "580.178.04-0ubuntu0.22.04.1"
+"url" -> "http://www.nvidia.com"
+)

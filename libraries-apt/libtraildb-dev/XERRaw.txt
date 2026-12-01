@@ -1,0 +1,7 @@
+(
+"target" -> "libtraildb-dev"
+"deps" -> { "libtraildb0" }
+"mode" -> "apt"
+"version" -> "0.6+dfsg1-1"
+"url" -> "https://github.com/traildb/traildb"
+)

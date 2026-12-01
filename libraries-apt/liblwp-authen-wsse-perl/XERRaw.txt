@@ -1,0 +1,7 @@
+(
+"target" -> "liblwp-authen-wsse-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.05-3"
+"url" -> "https://metacpan.org/release/LWP-Authen-Wsse"
+)

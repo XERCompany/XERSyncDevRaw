@@ -1,0 +1,7 @@
+(
+"target" -> "libcombblas1.16.0"
+"deps" -> { "libc6"; "libgcc-s1"; "libopenmpi3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.6.2-8"
+"url" -> "https://people.eecs.berkeley.edu/~aydin/CombBLAS/html/index.html"
+)

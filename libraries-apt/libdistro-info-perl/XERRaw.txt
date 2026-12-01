@@ -1,0 +1,6 @@
+(
+"target" -> "libdistro-info-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1ubuntu0.3"
+)

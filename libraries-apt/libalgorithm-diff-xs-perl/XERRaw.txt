@@ -1,0 +1,7 @@
+(
+"target" -> "libalgorithm-diff-xs-perl"
+"deps" -> { "libc6"; "libalgorithm-diff-perl" }
+"mode" -> "apt"
+"version" -> "0.04-6build3"
+"url" -> "https://metacpan.org/release/Algorithm-Diff-XS"
+)

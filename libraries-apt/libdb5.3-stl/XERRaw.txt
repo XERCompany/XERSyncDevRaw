@@ -1,0 +1,7 @@
+(
+"target" -> "libdb5.3-stl"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libdb5.3" }
+"mode" -> "apt"
+"version" -> "5.3.28+dfsg1-0.8ubuntu3"
+"url" -> "http://www.oracle.com/technetwork/database/database-technologies/berkeleydb/overview/index.html"
+)

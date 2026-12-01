@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-body-perl"
+"deps" -> { "libhttp-message-perl"; "libpath-class-perl"; "libwww-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "1.22-1.1"
+"url" -> "https://metacpan.org/release/HTTP-Body"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-core-nogui"
+"deps" -> { "libreoffice-common"; "libabsl20210324"; "libboost-locale1.74.0"; "libc6"; "libcairo2"; "libclucene-contribs1v5"; "libclucene-core1v5"; "libcurl3-gnutls"; "libdconf1"; "libeot0"; "libexpat1"; "libexttextcat-2.0-0"; "libfontconfig1"; "libfreetype6"; "libgcc-s1"; "libglib2.0-0"; "libgpgmepp6"; "libgraphite2-3"; "libharfbuzz-icu0"; "libharfbuzz0b"; "libhunspell-1.7-0"; "libhyphen0"; "libicu70"; "libjpeg8"; "liblcms2-2"; "libldap-2.5-0"; "libmythes-1.2-0"; "libnspr4"; "libnss3"; "libopenjp2-7"; "liborcus-0.17-0"; "libpng16-16"; "libpoppler118"; "libraptor2-0"; "librdf0"; "librevenge-0.0-0"; "libstdc++6"; "libuno-cppu3"; "libuno-cppuhelpergcc3-3"; "libuno-sal3"; "libuno-salhelpergcc3-3"; "libxml2"; "libxmlsec1"; "libxmlsec1-nss"; "libxslt1.1" }
+"mode" -> "apt"
+"version" -> "1:7.3.2-0ubuntu2"
+"url" -> "http://www.libreoffice.org"
+)

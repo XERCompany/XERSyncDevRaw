@@ -1,0 +1,7 @@
+(
+"target" -> "libwwwbrowser-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.23-3.1"
+"url" -> "http://user.cs.tu-berlin.de/~eserte/src/perl/WWWBrowser/"
+)

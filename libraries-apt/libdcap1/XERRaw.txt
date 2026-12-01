@@ -1,0 +1,7 @@
+(
+"target" -> "libdcap1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.47.12-4"
+"url" -> "http://www.dcache.org/manuals/libdcap.shtml"
+)

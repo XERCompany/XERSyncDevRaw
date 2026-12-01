@@ -1,0 +1,7 @@
+(
+"target" -> "libtrapperkeeper-authorization-clojure"
+"deps" -> { "libclojure-java"; "libkitchensink-clojure"; "libprismatic-schema-clojure"; "libpuppetlabs-i18n-clojure"; "libpuppetlabs-ring-middleware-clojure"; "librbac-client-clojure"; "libring-mock-clojure"; "libslingshot-clojure"; "libssl-utils-clojure"; "libtrapperkeeper-clojure"; "libtools-nrepl-clojure"; "libtools-logging-clojure" }
+"mode" -> "apt"
+"version" -> "1.0.0-2"
+"url" -> "https://github.com/puppetlabs/trapperkeeper-authorization"
+)

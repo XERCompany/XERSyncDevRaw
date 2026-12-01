@@ -1,0 +1,7 @@
+(
+"target" -> "libsswmcpl1"
+"deps" -> { "libc6"; "libmcpl1" }
+"mode" -> "apt"
+"version" -> "1.3.2-3"
+"url" -> "https://mctools.github.io/mcpl/"
+)

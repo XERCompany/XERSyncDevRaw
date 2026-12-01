@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-paginator-perl"
+"deps" -> { "libmoose-perl"; "libmoosex-types-perl" }
+"mode" -> "apt"
+"version" -> "0.08-1.1"
+"url" -> "https://metacpan.org/release/Data-Paginator"
+)

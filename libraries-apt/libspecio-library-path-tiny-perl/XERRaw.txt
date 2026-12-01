@@ -1,0 +1,7 @@
+(
+"target" -> "libspecio-library-path-tiny-perl"
+"deps" -> { "libpath-tiny-perl"; "libspecio-perl" }
+"mode" -> "apt"
+"version" -> "0.04-3"
+"url" -> "http://metacpan.org/release/Specio-Library-Path-Tiny"
+)

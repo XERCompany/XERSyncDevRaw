@@ -1,0 +1,6 @@
+(
+"target" -> "libxaw7"
+"deps" -> { "libc6"; "libx11-6"; "libxext6"; "libxmu6"; "libxpm4"; "libxt6" }
+"mode" -> "apt"
+"version" -> "2:1.0.14-1"
+)

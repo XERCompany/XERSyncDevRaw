@@ -1,0 +1,7 @@
+(
+"target" -> "libb-hooks-op-ppaddr-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.06-1build4"
+"url" -> "https://metacpan.org/release/B-Hooks-OP-PPAddr"
+)

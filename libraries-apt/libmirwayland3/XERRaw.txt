@@ -1,0 +1,7 @@
+(
+"target" -> "libmirwayland3"
+"deps" -> { "libc6"; "libgcc-s1"; "libmircommon8"; "libmircore1"; "libstdc++6"; "libwayland-server0" }
+"mode" -> "apt"
+"version" -> "2.7.0-0ubuntu3"
+"url" -> "https://mir-server.io/"
+)

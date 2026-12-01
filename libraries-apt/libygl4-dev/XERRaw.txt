@@ -1,0 +1,6 @@
+(
+"target" -> "libygl4-dev"
+"deps" -> { "libygl4" }
+"mode" -> "apt"
+"version" -> "4.2e-5"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtidy-dev"
+"deps" -> { "libtidy5deb1" }
+"mode" -> "apt"
+"version" -> "2:5.6.0-11ubuntu0.22.04.1"
+"url" -> "https://www.html-tidy.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcastor-codegen-java"
+"deps" -> { "libcastor-core-java"; "libcastor-xml-java"; "libcastor-xml-schema-java"; "libcommons-logging-java" }
+"mode" -> "apt"
+"version" -> "1.3.2-7"
+"url" -> "http://castor-data-binding.github.io/castor/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-resize"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "12-3"
+"url" -> "http://benalman.com/projects/jquery-resize-plugin/"
+)

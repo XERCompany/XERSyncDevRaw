@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-auth-pgsql"
+"deps" -> { "libc6"; "libpq5" }
+"mode" -> "apt"
+"version" -> "2.0.3-6.1ubuntu3"
+"url" -> "http://www.giuseppetanzilli.it/mod_auth_pgsql2"
+)

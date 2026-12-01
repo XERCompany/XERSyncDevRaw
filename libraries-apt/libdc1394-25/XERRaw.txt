@@ -1,0 +1,7 @@
+(
+"target" -> "libdc1394-25"
+"deps" -> { "libc6"; "libraw1394-11"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "2.2.6-4"
+"url" -> "https://sourceforge.net/projects/libdc1394/"
+)

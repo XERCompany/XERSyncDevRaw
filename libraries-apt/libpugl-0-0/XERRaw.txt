@@ -1,0 +1,7 @@
+(
+"target" -> "libpugl-0-0"
+"deps" -> { "libc6"; "libgl1"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "0~svn32+dfsg0-3"
+"url" -> "http://drobilla.net/software/pugl/"
+)

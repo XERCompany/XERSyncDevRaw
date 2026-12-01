@@ -1,0 +1,7 @@
+(
+"target" -> "libelixirfm-perl"
+"deps" -> { "libencode-arabic-perl"; "libxml-parser-perl" }
+"mode" -> "apt"
+"version" -> "1.1.976-4.1"
+"url" -> "http://elixir-fm.sourceforge.net"
+)

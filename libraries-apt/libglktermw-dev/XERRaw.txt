@@ -1,0 +1,7 @@
+(
+"target" -> "libglktermw-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.4+git20200122-2"
+"url" -> "https://www.eblong.com/zarf/glk/index.html"
+)

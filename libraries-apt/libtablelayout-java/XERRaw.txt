@@ -1,0 +1,7 @@
+(
+"target" -> "libtablelayout-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20090826-4"
+"url" -> "https://tablelayout.dev.java.net/"
+)

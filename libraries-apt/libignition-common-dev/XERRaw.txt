@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-common-dev"
+"deps" -> { "libignition-common-core-dev"; "libignition-common-av-dev"; "libignition-common-graphics-dev"; "libignition-common4-profiler4"; "libignition-common4-events4" }
+"mode" -> "apt"
+"version" -> "4.5.0+ds-1"
+"url" -> "https://ignitionrobotics.org/libs/common"
+)

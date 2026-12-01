@@ -1,0 +1,7 @@
+(
+"target" -> "libjung-free-java"
+"deps" -> { "libguava-java" }
+"mode" -> "apt"
+"version" -> "2.1.1-1"
+"url" -> "https://github.com/jrtom/jung"
+)

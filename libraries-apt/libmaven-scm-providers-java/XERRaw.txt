@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-scm-providers-java"
+"deps" -> { "libmaven-scm-java"; "libganymed-ssh2-java" }
+"mode" -> "apt"
+"version" -> "1.12.0-1"
+"url" -> "http://maven.apache.org/scm/"
+)

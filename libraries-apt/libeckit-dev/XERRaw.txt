@@ -1,0 +1,7 @@
+(
+"target" -> "libeckit-dev"
+"deps" -> { "libeckit0d"; "libeckit-utils"; "libopenmpi-dev"; "libaec-dev"; "libssl-dev"; "libcurl4-gnutls-dev"; "libxxhash-dev"; "libjemalloc-dev"; "libsnappy-dev"; "liblz4-dev"; "libbz2-dev"; "libeigen3-dev"; "libopenblas-dev" }
+"mode" -> "apt"
+"version" -> "1.18.7-1"
+"url" -> "https://github.com/ecmwf/eckit"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-tclink-perl"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "3.4.0-9build8"
+"url" -> "https://metacpan.org/release/Net_TCLink"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjackrabbit-java"
+"deps" -> { "libapache-pom-java"; "libhttpclient-java"; "libhttpcore-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.20.3-1"
+"url" -> "http://jackrabbit.apache.org/"
+)

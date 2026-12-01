@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-abstract-deque-prof"
+"deps" -> { "libghc-abstract-deque-dev" }
+"mode" -> "apt"
+"version" -> "0.3-10build2"
+"url" -> "https://github.com/rrnewton/haskell-lockfree/wiki"
+)

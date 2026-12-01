@@ -1,0 +1,7 @@
+(
+"target" -> "libnetlib-java"
+"deps" -> { "libjlapack-java" }
+"mode" -> "apt"
+"version" -> "0.9.3-7"
+"url" -> "https://github.com/fommil/netlib-java/"
+)

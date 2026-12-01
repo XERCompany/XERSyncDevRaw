@@ -1,0 +1,7 @@
+(
+"target" -> "libcpan-reporter-perl"
+"deps" -> { "libcapture-tiny-perl"; "libconfig-tiny-perl"; "libdevel-autoflush-perl"; "libfile-homedir-perl"; "libprobe-perl-perl"; "libtest-reporter-perl" }
+"mode" -> "apt"
+"version" -> "1.2018-1"
+"url" -> "https://metacpan.org/release/CPAN-Reporter"
+)

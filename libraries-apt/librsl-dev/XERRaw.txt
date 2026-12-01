@@ -1,0 +1,7 @@
+(
+"target" -> "librsl-dev"
+"deps" -> { "librsl1" }
+"mode" -> "apt"
+"version" -> "1.43-1.2build1"
+"url" -> "http://trmm-fc.gsfc.nasa.gov/trmm_gv/software/rsl/"
+)

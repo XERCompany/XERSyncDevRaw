@@ -1,0 +1,7 @@
+(
+"target" -> "libstd-rust-1.70"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.70.0+dfsg0ubuntu1~bpo2-0ubuntu0.22.04.2"
+"url" -> "http://www.rust-lang.org/"
+)

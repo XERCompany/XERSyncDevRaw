@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hdbc-prof"
+"deps" -> { "libghc-hdbc-dev" }
+"mode" -> "apt"
+"version" -> "2.4.0.3-1build2"
+"url" -> "https://github.com/hdbc/hdbc"
+)

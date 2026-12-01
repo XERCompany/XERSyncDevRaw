@@ -1,0 +1,7 @@
+(
+"target" -> "libx264-163"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2:0.163.3060+git5db6aa6-2build1"
+"url" -> "https://www.videolan.org/developers/x264.html"
+)

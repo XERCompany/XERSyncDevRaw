@@ -1,0 +1,7 @@
+(
+"target" -> "libfixbuf-dev"
+"deps" -> { "libfixbuf9"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "2.4.1+ds-1"
+"url" -> "http://tools.netsa.cert.org/fixbuf/index.html"
+)

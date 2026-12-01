@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-fatal-perl"
+"deps" -> { "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.016-1"
+"url" -> "https://metacpan.org/release/Test-Fatal"
+)

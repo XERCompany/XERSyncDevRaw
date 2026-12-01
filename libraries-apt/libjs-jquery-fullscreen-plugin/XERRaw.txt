@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-fullscreen-plugin"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.0+dfsg-5"
+"url" -> "https://github.com/private-face/jquery.fullscreen"
+)

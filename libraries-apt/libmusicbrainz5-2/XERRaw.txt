@@ -1,0 +1,7 @@
+(
+"target" -> "libmusicbrainz5-2"
+"deps" -> { "libc6"; "libgcc-s1"; "libmusicbrainz5cc2v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.1.0+git20150707-10"
+"url" -> "https://musicbrainz.org/doc/libmusicbrainz"
+)

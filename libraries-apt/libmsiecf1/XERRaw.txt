@@ -1,0 +1,7 @@
+(
+"target" -> "libmsiecf1"
+"deps" -> { "libbfio1"; "libc6" }
+"mode" -> "apt"
+"version" -> "20181227-2build1"
+"url" -> "https://github.com/libyal/libmsiecf"
+)

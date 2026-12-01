@@ -1,0 +1,7 @@
+(
+"target" -> "libjavascript-packer-perl"
+"deps" -> { "libregexp-reggrp-perl" }
+"mode" -> "apt"
+"version" -> "2.08+dfsg-1"
+"url" -> "https://metacpan.org/release/JavaScript-Packer"
+)

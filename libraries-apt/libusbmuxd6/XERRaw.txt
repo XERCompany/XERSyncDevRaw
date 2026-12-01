@@ -1,0 +1,7 @@
+(
+"target" -> "libusbmuxd6"
+"deps" -> { "libc6"; "libplist3" }
+"mode" -> "apt"
+"version" -> "2.0.2-3build2"
+"url" -> "https://libimobiledevice.org"
+)

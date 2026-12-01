@@ -1,0 +1,7 @@
+(
+"target" -> "libtimbl-dev"
+"deps" -> { "libtimbl4" }
+"mode" -> "apt"
+"version" -> "6.5-3"
+"url" -> "https://languagemachines.github.io/timbl/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5filemetadata-bin"
+"deps" -> { "libappimage0"; "libavformat58"; "libavutil56"; "libc6"; "libepub0"; "libexiv2-27"; "libgcc-s1"; "libkf5archive5"; "libkf5configcore5"; "libkf5filemetadata3"; "libpoppler-qt5-1"; "libqmobipocket2"; "libqt5core5a"; "libqt5gui5"; "libqt5xml5"; "libstdc++6"; "libtag1v5" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kfilemetadata"
+)

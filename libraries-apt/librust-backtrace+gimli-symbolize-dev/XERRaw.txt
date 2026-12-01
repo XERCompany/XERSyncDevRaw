@@ -1,0 +1,7 @@
+(
+"target" -> "librust-backtrace+gimli-symbolize-dev"
+"deps" -> { "librust-backtrace-dev" }
+"mode" -> "apt"
+"version" -> "0.3.44-6"
+"url" -> "https://github.com/rust-lang/backtrace-rs"
+)

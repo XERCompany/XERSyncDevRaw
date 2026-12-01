@@ -1,0 +1,7 @@
+(
+"target" -> "libsidplayfp6"
+"deps" -> { "libc6"; "libgcc-s1"; "libgcrypt20"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.3.1-1"
+"url" -> "https://sourceforge.net/p/sidplay-residfp/wiki/Home/"
+)

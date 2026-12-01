@@ -1,0 +1,7 @@
+(
+"target" -> "libsoftware-licensemoreutils-perl"
+"deps" -> { "libpath-tiny-perl"; "libsoftware-license-perl"; "libtext-template-perl"; "libtry-tiny-perl"; "libyaml-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.005-1"
+"url" -> "https://metacpan.org/release/Software-LicenseMoreUtils"
+)

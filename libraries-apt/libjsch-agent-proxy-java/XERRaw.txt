@@ -1,0 +1,7 @@
+(
+"target" -> "libjsch-agent-proxy-java"
+"deps" -> { "libjna-platform-java"; "libjsch-java" }
+"mode" -> "apt"
+"version" -> "0.0.9-1"
+"url" -> "http://www.jcraft.com/jsch-agent-proxy/"
+)

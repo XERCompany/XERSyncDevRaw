@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-valid-perl"
+"deps" -> { "libmailtools-perl"; "libnet-dns-perl"; "libnet-domain-tld-perl" }
+"mode" -> "apt"
+"version" -> "1.202-1"
+"url" -> "https://metacpan.org/release/Email-Valid"
+)

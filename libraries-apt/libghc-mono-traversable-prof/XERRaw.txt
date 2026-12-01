@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-mono-traversable-prof"
+"deps" -> { "libghc-mono-traversable-dev" }
+"mode" -> "apt"
+"version" -> "1.0.15.1-1build2"
+"url" -> "https://github.com/snoyberg/mono-traversable"
+)

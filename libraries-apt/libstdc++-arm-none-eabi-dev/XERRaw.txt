@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++-arm-none-eabi-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "15:10.3-2021.07-4+17"
+"url" -> "http://gcc.gnu.org/"
+)

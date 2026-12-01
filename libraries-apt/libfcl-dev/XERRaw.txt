@@ -1,0 +1,7 @@
+(
+"target" -> "libfcl-dev"
+"deps" -> { "libccd-dev"; "liboctomap-dev"; "libeigen3-dev"; "libfcl0.7" }
+"mode" -> "apt"
+"version" -> "0.7.0-3"
+"url" -> "https://flexible-collision-library.github.io/"
+)

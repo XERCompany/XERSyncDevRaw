@@ -1,0 +1,7 @@
+(
+"target" -> "libidw-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6.1-1.1"
+"url" -> "http://www.infonode.net/index.html?idw"
+)

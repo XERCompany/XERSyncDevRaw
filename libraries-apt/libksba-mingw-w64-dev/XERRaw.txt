@@ -1,0 +1,7 @@
+(
+"target" -> "libksba-mingw-w64-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6.0-2build1"
+"url" -> "https://www.gnupg.org/related_software/libksba/"
+)

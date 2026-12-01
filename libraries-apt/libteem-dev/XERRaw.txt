@@ -1,0 +1,7 @@
+(
+"target" -> "libteem-dev"
+"deps" -> { "libteem2" }
+"mode" -> "apt"
+"version" -> "1.12.0~20160122-4"
+"url" -> "http://teem.sourceforge.net/"
+)

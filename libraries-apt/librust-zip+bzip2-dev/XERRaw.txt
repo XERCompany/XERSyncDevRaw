@@ -1,0 +1,6 @@
+(
+"target" -> "librust-zip+bzip2-dev"
+"deps" -> { "librust-zip-dev" }
+"mode" -> "apt"
+"version" -> "0.5.13-1"
+)

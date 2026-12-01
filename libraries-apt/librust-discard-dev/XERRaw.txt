@@ -1,0 +1,7 @@
+(
+"target" -> "librust-discard-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.4-1"
+"url" -> "https://github.com/Pauan/rust-discard"
+)

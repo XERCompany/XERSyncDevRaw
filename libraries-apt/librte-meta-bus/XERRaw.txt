@@ -1,0 +1,7 @@
+(
+"target" -> "librte-meta-bus"
+"deps" -> { "librte-bus-auxiliary22"; "librte-bus-dpaa22"; "librte-bus-fslmc22"; "librte-bus-ifpga22"; "librte-bus-pci22"; "librte-bus-vdev22"; "librte-bus-vmbus22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://www.dpdk.org"
+)

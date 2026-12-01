@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-git-svn"
+"deps" -> { "mingw-w64-clang-x86_64-git"; "mingw-w64-clang-x86_64-git-perl" }
+"mode" -> "pacman"
+"version" -> "2.56.1.1-2"
+"url" -> "https://gitforwindows.org/"
+)

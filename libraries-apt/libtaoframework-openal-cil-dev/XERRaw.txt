@@ -1,0 +1,7 @@
+(
+"target" -> "libtaoframework-openal-cil-dev"
+"deps" -> { "libtaoframework-openal1.1-cil" }
+"mode" -> "apt"
+"version" -> "2.1.svn20090801-15"
+"url" -> "http://sourceforge.net/projects/taoframework/"
+)

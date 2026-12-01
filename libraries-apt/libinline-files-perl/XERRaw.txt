@@ -1,0 +1,7 @@
+(
+"target" -> "libinline-files-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.71-1"
+"url" -> "https://metacpan.org/release/Inline-Files"
+)

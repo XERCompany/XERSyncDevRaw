@@ -1,0 +1,7 @@
+(
+"target" -> "libxplc0.3.13"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.3.13-10build1"
+"url" -> "http://xplc.sourceforge.net/"
+)

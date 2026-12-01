@@ -1,0 +1,7 @@
+(
+"target" -> "libdbusmenu-gtk3-4"
+"deps" -> { "libatk1.0-0"; "libc6"; "libdbusmenu-glib4"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libpango-1.0-0" }
+"mode" -> "apt"
+"version" -> "16.04.1+18.10.20180917-0ubuntu8"
+"url" -> "https://launchpad.net/dbusmenu"
+)

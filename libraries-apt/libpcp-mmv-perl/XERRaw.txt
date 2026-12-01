@@ -1,0 +1,7 @@
+(
+"target" -> "libpcp-mmv-perl"
+"deps" -> { "libc6"; "libpcp-mmv1" }
+"mode" -> "apt"
+"version" -> "5.3.6-1build1"
+"url" -> "https://pcp.io"
+)

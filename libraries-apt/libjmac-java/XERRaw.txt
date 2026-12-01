@@ -1,0 +1,7 @@
+(
+"target" -> "libjmac-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.74-7"
+"url" -> "http://jmac.sourceforge.net/"
+)

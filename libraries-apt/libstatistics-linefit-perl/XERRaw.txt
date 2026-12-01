@@ -1,0 +1,7 @@
+(
+"target" -> "libstatistics-linefit-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.07-2"
+"url" -> "https://metacpan.org/release/Statistics-LineFit"
+)

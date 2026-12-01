@@ -1,0 +1,7 @@
+(
+"target" -> "libzulucrypt-exe1.2.0"
+"deps" -> { "libblkid1"; "libc6"; "libcryptsetup12"; "libzulucrypt1.2.0"; "libzulucryptpluginmanager1.0.0" }
+"mode" -> "apt"
+"version" -> "5.7.1-2"
+"url" -> "http://mhogomchungu.github.io/zuluCrypt"
+)

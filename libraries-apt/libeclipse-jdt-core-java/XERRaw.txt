@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-jdt-core-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.27.0+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/jdt/core/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-mix-perl"
+"deps" -> { "libparams-classify-perl" }
+"mode" -> "apt"
+"version" -> "0.006-1"
+"url" -> "https://metacpan.org/release/Class-Mix"
+)

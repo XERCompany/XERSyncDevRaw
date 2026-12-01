@@ -1,0 +1,7 @@
+(
+"target" -> "libppx-optcomp-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:0.15.0-1build1"
+"url" -> "https://github.com/janestreet/ppx_optcomp"
+)

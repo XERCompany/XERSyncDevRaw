@@ -1,0 +1,7 @@
+(
+"target" -> "libimage-view-dev"
+"deps" -> { "libcamera-calibration-parsers-dev"; "libcv-bridge-dev"; "libdynamic-reconfigure-config-init-mutex-dev"; "libimage-transport-dev"; "libimage-view0d"; "libmessage-filters-dev"; "libnodelet-dev"; "libsensor-msgs-dev"; "libstd-srvs-dev"; "libstereo-msgs-dev" }
+"mode" -> "apt"
+"version" -> "1.16.0-2"
+"url" -> "https://wiki.ros.org/image_pipeline"
+)

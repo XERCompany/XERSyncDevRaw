@@ -1,0 +1,7 @@
+(
+"target" -> "liballegro-acodec5-dev"
+"deps" -> { "liballegro-acodec5.2"; "liballegro5-dev"; "libopenal-dev"; "libopus-dev"; "libpulse-dev"; "libdumb1-dev"; "libflac-dev"; "libvorbis-dev" }
+"mode" -> "apt"
+"version" -> "2:5.2.7.0-1build1"
+"url" -> "http://liballeg.org/"
+)

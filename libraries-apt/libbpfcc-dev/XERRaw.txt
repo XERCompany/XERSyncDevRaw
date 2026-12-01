@@ -1,0 +1,7 @@
+(
+"target" -> "libbpfcc-dev"
+"deps" -> { "libbpfcc" }
+"mode" -> "apt"
+"version" -> "0.18.0+ds-2"
+"url" -> "https://github.com/iovisor/bcc"
+)

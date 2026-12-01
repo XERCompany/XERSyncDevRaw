@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-role-cloneset-perl"
+"deps" -> { "libmoo-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "0.1.0-5"
+"url" -> "https://metacpan.org/release/MooX-Role-CloneSet"
+)

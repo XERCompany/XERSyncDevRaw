@@ -1,0 +1,7 @@
+(
+"target" -> "libuniversal-require-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.19-1"
+"url" -> "https://metacpan.org/release/UNIVERSAL-require"
+)

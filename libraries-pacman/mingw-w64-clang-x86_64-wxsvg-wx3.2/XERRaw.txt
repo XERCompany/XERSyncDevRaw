@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-wxsvg-wx3.2"
+"deps" -> { "mingw-w64-clang-x86_64-wxwidgets3.2-msw-libs"; "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-pango"; "mingw-w64-clang-x86_64-expat"; "mingw-w64-clang-x86_64-libexif"; "mingw-w64-clang-x86_64-ffmpeg" }
+"mode" -> "pacman"
+"version" -> "1.5.25-6"
+"url" -> "https://wxsvg.sourceforge.io/"
+)

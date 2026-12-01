@@ -1,0 +1,7 @@
+(
+"target" -> "librheolef1"
+"deps" -> { "libboost-iostreams1.74.0"; "libboost-mpi1.74.0"; "libc6"; "libcholmod3"; "libgcc-s1"; "libgmp10"; "libmumps-ptscotch-5.4"; "libopenmpi3"; "libptscotch-6.1"; "libstdc++6"; "libumfpack5" }
+"mode" -> "apt"
+"version" -> "7.1-7build1"
+"url" -> "http://ljk.imag.fr/membres/Pierre.Saramito/rheolef"
+)

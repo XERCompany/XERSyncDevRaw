@@ -1,0 +1,7 @@
+(
+"target" -> "libpreludedbcpp2"
+"deps" -> { "libc6"; "libgcc-s1"; "libpreludedb7"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.2.0-2build1"
+"url" -> "https://www.prelude-siem.org/"
+)

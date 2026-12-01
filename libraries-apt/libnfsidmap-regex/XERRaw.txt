@@ -1,0 +1,7 @@
+(
+"target" -> "libnfsidmap-regex"
+"deps" -> { "libc6"; "libnfsidmap1" }
+"mode" -> "apt"
+"version" -> "1.2-1build1"
+"url" -> "https://github.com/isginf/libnfsidmap-regex"
+)

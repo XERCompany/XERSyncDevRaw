@@ -1,0 +1,6 @@
+(
+"target" -> "libwrap0-dev"
+"deps" -> { "libwrap0" }
+"mode" -> "apt"
+"version" -> "7.6.q-31build2"
+)

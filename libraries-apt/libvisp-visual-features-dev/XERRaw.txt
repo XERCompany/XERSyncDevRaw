@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-visual-features-dev"
+"deps" -> { "libvisp-blob-dev"; "libvisp-me-dev"; "libvisp-visual-features3.5" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

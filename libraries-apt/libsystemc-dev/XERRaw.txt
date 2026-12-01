@@ -1,0 +1,7 @@
+(
+"target" -> "libsystemc-dev"
+"deps" -> { "libsystemc" }
+"mode" -> "apt"
+"version" -> "2.3.3-5.1"
+"url" -> "https://www.accellera.org/downloads/standards/systemc/"
+)

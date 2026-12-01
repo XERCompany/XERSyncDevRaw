@@ -1,0 +1,7 @@
+(
+"target" -> "libxrdesktop-dev"
+"deps" -> { "libgxr-dev"; "libxrdesktop-0.15-0" }
+"mode" -> "apt"
+"version" -> "0.15.1-5"
+"url" -> "https://gitlab.freedesktop.org/xrdesktop/xrdesktop/"
+)

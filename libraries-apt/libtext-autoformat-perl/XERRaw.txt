@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-autoformat-perl"
+"deps" -> { "libtext-reform-perl" }
+"mode" -> "apt"
+"version" -> "1.750000-1"
+"url" -> "https://metacpan.org/release/Text-Autoformat"
+)

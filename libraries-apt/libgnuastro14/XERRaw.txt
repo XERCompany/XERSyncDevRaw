@@ -1,0 +1,7 @@
+(
+"target" -> "libgnuastro14"
+"deps" -> { "libc6"; "libcfitsio9"; "libgit2-1.1"; "libgsl27"; "libjpeg8"; "libtiff5"; "libwcs7" }
+"mode" -> "apt"
+"version" -> "0.16.1-1build1"
+"url" -> "https://www.gnu.org/software/gnuastro"
+)

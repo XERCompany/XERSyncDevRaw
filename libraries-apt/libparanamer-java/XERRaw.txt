@@ -1,0 +1,7 @@
+(
+"target" -> "libparanamer-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.8-6"
+"url" -> "https://github.com/paul-hammant/paranamer"
+)

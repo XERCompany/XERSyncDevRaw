@@ -1,0 +1,7 @@
+(
+"target" -> "libcoq-core-ocaml"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "8.15.0+dfsg-2"
+"url" -> "http://coq.inria.fr/"
+)

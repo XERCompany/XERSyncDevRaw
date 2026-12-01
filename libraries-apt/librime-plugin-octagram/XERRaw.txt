@@ -1,0 +1,7 @@
+(
+"target" -> "librime-plugin-octagram"
+"deps" -> { "libc6"; "libgcc-s1"; "libgoogle-glog0v5"; "librime1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.7.3+dfsg3-2build2"
+"url" -> "https://github.com/lotem/librime-octagram"
+)

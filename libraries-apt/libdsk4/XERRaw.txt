@@ -1,0 +1,7 @@
+(
+"target" -> "libdsk4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.5.9+dfsg-1"
+"url" -> "http://www.seasip.info/Unix/LibDsk/"
+)

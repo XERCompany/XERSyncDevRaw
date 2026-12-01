@@ -1,0 +1,7 @@
+(
+"target" -> "libmrpt-opengl-dev"
+"deps" -> { "libmrpt-opengl2.4"; "libmrpt-common-dev"; "libmrpt-poses-dev"; "libmrpt-img-dev" }
+"mode" -> "apt"
+"version" -> "1:2.4.2+ds-2"
+"url" -> "https://www.mrpt.org/"
+)

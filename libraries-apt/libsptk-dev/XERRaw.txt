@@ -1,0 +1,7 @@
+(
+"target" -> "libsptk-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.9-3"
+"url" -> "http://sp-tk.sourceforge.net/"
+)

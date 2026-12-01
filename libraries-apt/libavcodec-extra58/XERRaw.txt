@@ -1,0 +1,7 @@
+(
+"target" -> "libavcodec-extra58"
+"deps" -> { "libaom3"; "libaribb24-0"; "libavutil56"; "libc6"; "libcairo2"; "libcodec2-1.0"; "libdav1d5"; "libglib2.0-0"; "libgsm1"; "liblzma5"; "libmfx1"; "libmp3lame0"; "libopencore-amrnb0"; "libopencore-amrwb0"; "libopenjp2-7"; "libopus0"; "librsvg2-2"; "libshine3"; "libsnappy1v5"; "libspeex1"; "libswresample3"; "libtheora0"; "libtwolame0"; "libva2"; "libvo-amrwbenc0"; "libvorbis0a"; "libvorbisenc2"; "libvpx7"; "libwebp7"; "libwebpmux3"; "libx264-163"; "libx265-199"; "libxvidcore4"; "libzvbi0" }
+"mode" -> "apt"
+"version" -> "7:4.4.1-3ubuntu5"
+"url" -> "https://ffmpeg.org/"
+)

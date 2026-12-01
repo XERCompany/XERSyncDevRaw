@@ -1,0 +1,6 @@
+(
+"target" -> "libc6-amd64-i386-cross"
+"deps" -> { "libc6-i386-cross" }
+"mode" -> "apt"
+"version" -> "2.35-0ubuntu1cross3"
+)

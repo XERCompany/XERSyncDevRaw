@@ -1,0 +1,7 @@
+(
+"target" -> "libcv-bridge-dev"
+"deps" -> { "libcv-bridge2d"; "librosconsole-dev"; "libsensor-msgs-dev"; "libopencv-dev" }
+"mode" -> "apt"
+"version" -> "1.16.0+ds-1build3"
+"url" -> "https://wiki.ros.org/vision_opencv"
+)

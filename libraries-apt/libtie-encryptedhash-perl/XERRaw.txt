@@ -1,0 +1,7 @@
+(
+"target" -> "libtie-encryptedhash-perl"
+"deps" -> { "libcrypt-cbc-perl"; "libcrypt-des-perl"; "libcrypt-blowfish-perl" }
+"mode" -> "apt"
+"version" -> "1.24-2"
+"url" -> "https://metacpan.org/release/Tie-EncryptedHash"
+)

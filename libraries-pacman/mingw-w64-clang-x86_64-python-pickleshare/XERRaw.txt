@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pickleshare"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-path" }
+"mode" -> "pacman"
+"version" -> "0.7.5-8"
+"url" -> "https://github.com/pickleshare/pickleshare"
+)

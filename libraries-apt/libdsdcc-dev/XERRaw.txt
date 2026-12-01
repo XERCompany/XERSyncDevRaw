@@ -1,0 +1,7 @@
+(
+"target" -> "libdsdcc-dev"
+"deps" -> { "libdsdcc1" }
+"mode" -> "apt"
+"version" -> "1.9.3-1"
+"url" -> "https://github.com/f4exb/dsdcc"
+)

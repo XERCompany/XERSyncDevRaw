@@ -1,0 +1,7 @@
+(
+"target" -> "libxy-dev"
+"deps" -> { "libxy3v5" }
+"mode" -> "apt"
+"version" -> "1.6-1"
+"url" -> "https://github.com/wojdyr/xylib"
+)

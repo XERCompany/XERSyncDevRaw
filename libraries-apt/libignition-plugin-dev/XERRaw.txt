@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-plugin-dev"
+"deps" -> { "libignition-plugin1-1"; "libignition-cmake-dev" }
+"mode" -> "apt"
+"version" -> "1.2.1+ds-1"
+"url" -> "http://ignitionrobotics.org/libs/plugin"
+)

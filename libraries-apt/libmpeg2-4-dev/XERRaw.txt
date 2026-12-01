@@ -1,0 +1,7 @@
+(
+"target" -> "libmpeg2-4-dev"
+"deps" -> { "libmpeg2-4" }
+"mode" -> "apt"
+"version" -> "0.5.1-9"
+"url" -> "http://libmpeg2.sourceforge.net/"
+)

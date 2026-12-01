@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-xml-perl"
+"deps" -> { "libcatmandu-perl"; "libxml-libxslt-perl"; "libxml-struct-perl" }
+"mode" -> "apt"
+"version" -> "0.16-1.1"
+"url" -> "https://github.com/LibreCat/Catmandu-XML"
+)

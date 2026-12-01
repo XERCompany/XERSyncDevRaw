@@ -1,0 +1,6 @@
+(
+"target" -> "librust-winapi-x86-64-pc-windows-gnu-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.0-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tasty-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.2.3-1build4"
+"url" -> "https://github.com/feuerbach/tasty"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphicsmagick-q16-3"
+"deps" -> { "libtiff5"; "libbz2-1.0"; "libc6"; "libfreetype6"; "libgomp1"; "libheif1"; "libjbig0"; "libjpeg8"; "liblcms2-2"; "libpng16-16"; "libwebp7"; "libwebpmux3"; "libwmflite-0.2-7"; "libx11-6"; "libxext6"; "libxml2"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "1.4+really1.3.38-1"
+"url" -> "http://www.graphicsmagick.org/"
+)

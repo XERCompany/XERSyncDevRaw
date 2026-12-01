@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-text-zipper-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.10.1-5build2"
+"url" -> "https://github.com/jtdaugherty/text-zipper/"
+)

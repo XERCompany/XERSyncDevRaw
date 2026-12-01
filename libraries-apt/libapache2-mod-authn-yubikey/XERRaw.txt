@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-authn-yubikey"
+"deps" -> { "libc6"; "libcurl4" }
+"mode" -> "apt"
+"version" -> "1.0-2"
+"url" -> "http://www.coffeecrew.org/software/yubikey-apache-plugin/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjug-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.1.5-1"
+"url" -> "http://wiki.fasterxml.com/JugHome"
+)

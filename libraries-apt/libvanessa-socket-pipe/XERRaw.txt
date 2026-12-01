@@ -1,0 +1,7 @@
+(
+"target" -> "libvanessa-socket-pipe"
+"deps" -> { "libvanessa-socket2"; "libc6"; "libpopt0"; "libvanessa-logger0" }
+"mode" -> "apt"
+"version" -> "0.0.13-1build1"
+"url" -> "http://horms.net/projects/vanessa/"
+)

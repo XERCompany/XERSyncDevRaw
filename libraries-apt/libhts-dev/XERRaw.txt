@@ -1,0 +1,7 @@
+(
+"target" -> "libhts-dev"
+"deps" -> { "libhts3"; "libcurl4-gnutls-dev"; "libdeflate-dev"; "liblzma-dev" }
+"mode" -> "apt"
+"version" -> "1.13+ds-2build1"
+"url" -> "https://github.com/samtools/htslib"
+)

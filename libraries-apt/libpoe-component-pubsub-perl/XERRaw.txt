@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-pubsub-perl"
+"deps" -> { "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "0.05-2.1"
+"url" -> "http://backpan.perl.org/authors/id/N/NP/NPEREZ/"
+)

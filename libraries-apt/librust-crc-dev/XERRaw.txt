@@ -1,0 +1,6 @@
+(
+"target" -> "librust-crc-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.8.1-1"
+)

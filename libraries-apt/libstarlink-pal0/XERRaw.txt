@@ -1,0 +1,7 @@
+(
+"target" -> "libstarlink-pal0"
+"deps" -> { "libc6"; "liberfa1" }
+"mode" -> "apt"
+"version" -> "0.9.8-1"
+"url" -> "http://starlink.eao.hawaii.edu/starlink"
+)

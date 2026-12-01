@@ -1,0 +1,7 @@
+(
+"target" -> "libacpi0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.2-7"
+"url" -> "http://www.ngolde.de/libacpi.html"
+)

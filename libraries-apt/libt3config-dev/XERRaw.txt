@@ -1,0 +1,7 @@
+(
+"target" -> "libt3config-dev"
+"deps" -> { "libt3config0" }
+"mode" -> "apt"
+"version" -> "1.0.0-1"
+"url" -> "https://os.ghalkes.nl/t3/libt3config.html"
+)

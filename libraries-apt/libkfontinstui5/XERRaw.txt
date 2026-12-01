@@ -1,0 +1,7 @@
+(
+"target" -> "libkfontinstui5"
+"deps" -> { "libc6"; "libfontconfig1"; "libfreetype6"; "libkf5configcore5"; "libkf5i18n5"; "libkfontinst5"; "libqt5core5a"; "libqt5gui5"; "libqt5x11extras5"; "libstdc++6"; "libx11-6"; "libxcb-image0"; "libxft2" }
+"mode" -> "apt"
+"version" -> "4:5.24.4-0ubuntu1"
+"url" -> "https://invent.kde.org/plasma/plasma-workspace"
+)

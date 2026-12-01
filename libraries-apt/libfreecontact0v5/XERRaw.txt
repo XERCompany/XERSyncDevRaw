@@ -1,0 +1,7 @@
+(
+"target" -> "libfreecontact0v5"
+"deps" -> { "libblas3"; "libc6"; "libgcc-s1"; "libgfortran5"; "libgomp1"; "liblapack3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.21-12"
+"url" -> "https://rostlab.org/"
+)

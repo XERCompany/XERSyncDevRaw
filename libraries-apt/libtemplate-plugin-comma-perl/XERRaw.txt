@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-comma-perl"
+"deps" -> { "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "0.04-1.1"
+"url" -> "http://search.cpan.org/dist/Template-Plugin-Comma/"
+)

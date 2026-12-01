@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-joblib"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-cloudpickle" }
+"mode" -> "pacman"
+"version" -> "1.6.0-1"
+"url" -> "https://joblib.readthedocs.io/"
+)

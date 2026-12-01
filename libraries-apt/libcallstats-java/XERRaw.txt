@@ -1,0 +1,7 @@
+(
+"target" -> "libcallstats-java"
+"deps" -> { "libcommons-codec-java"; "libcommons-lang3-java"; "libgoogle-gson-java"; "libjose4j-java"; "liblog4j2-java"; "libokhttp-java"; "libokio-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "5.2.0-3"
+"url" -> "https://github.com/callstats-io/callstats.java"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjbig2dec0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.19-3ubuntu0.1"
+"url" -> "https://jbig2dec.com/"
+)

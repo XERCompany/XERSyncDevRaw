@@ -1,0 +1,7 @@
+(
+"target" -> "libm17n-im-config-dev"
+"deps" -> { "libm17n-dev"; "libm17n-im-config0" }
+"mode" -> "apt"
+"version" -> "0.9.0-5"
+"url" -> "https://www.m17n.org/"
+)

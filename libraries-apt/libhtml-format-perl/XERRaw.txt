@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-format-perl"
+"deps" -> { "libfont-afm-perl"; "libhtml-tree-perl" }
+"mode" -> "apt"
+"version" -> "2.12-1.1"
+"url" -> "https://metacpan.org/release/HTML-Format"
+)

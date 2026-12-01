@@ -1,0 +1,7 @@
+(
+"target" -> "libtime-clock-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.03-1"
+"url" -> "https://metacpan.org/release/Time-Clock"
+)

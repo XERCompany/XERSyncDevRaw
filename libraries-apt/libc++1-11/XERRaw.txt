@@ -1,0 +1,7 @@
+(
+"target" -> "libc++1-11"
+"deps" -> { "libatomic1"; "libc++abi1-11"; "libc6" }
+"mode" -> "apt"
+"version" -> "1:11.1.0-6"
+"url" -> "https://www.llvm.org/"
+)

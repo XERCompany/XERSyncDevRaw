@@ -1,0 +1,7 @@
+(
+"target" -> "libyang-tools"
+"deps" -> { "libyang2-tools" }
+"mode" -> "apt"
+"version" -> "2.0.112-6ubuntu2"
+"url" -> "https://github.com/CESNET/libyang/"
+)

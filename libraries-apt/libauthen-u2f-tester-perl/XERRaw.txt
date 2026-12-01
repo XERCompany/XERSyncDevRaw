@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-u2f-tester-perl"
+"deps" -> { "libcrypt-openssl-x509-perl"; "libcryptx-perl"; "libjson-maybexs-perl"; "libmoose-perl"; "libmoosex-attributeshortcuts-perl"; "libmoosex-singlearg-perl"; "libnamespace-autoclean-perl"; "libstrictures-perl" }
+"mode" -> "apt"
+"version" -> "0.03-1"
+"url" -> "https://metacpan.org/release/Authen-U2F-Tester"
+)

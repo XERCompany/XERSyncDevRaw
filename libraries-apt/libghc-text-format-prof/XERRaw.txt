@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-text-format-prof"
+"deps" -> { "libghc-text-format-dev" }
+"mode" -> "apt"
+"version" -> "0.3.2-4build2"
+"url" -> "https://github.com/bos/text-format"
+)

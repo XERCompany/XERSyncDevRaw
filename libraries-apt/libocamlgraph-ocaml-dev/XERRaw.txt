@@ -1,0 +1,7 @@
+(
+"target" -> "libocamlgraph-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.0-3build1"
+"url" -> "http://ocamlgraph.lri.fr/"
+)

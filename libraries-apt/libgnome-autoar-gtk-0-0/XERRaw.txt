@@ -1,0 +1,6 @@
+(
+"target" -> "libgnome-autoar-gtk-0-0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgnome-autoar-0-0"; "libgtk-3-0" }
+"mode" -> "apt"
+"version" -> "0.4.3-1"
+)

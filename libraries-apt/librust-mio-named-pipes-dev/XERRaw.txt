@@ -1,0 +1,7 @@
+(
+"target" -> "librust-mio-named-pipes-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.6-2"
+"url" -> "https://github.com/alexcrichton/mio-named-pipes"
+)

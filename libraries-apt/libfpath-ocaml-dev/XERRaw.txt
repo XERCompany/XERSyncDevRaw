@@ -1,0 +1,7 @@
+(
+"target" -> "libfpath-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.3-2build2"
+"url" -> "https://erratique.ch/software/fpath"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-params-validate"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-module-implementation" }
+"mode" -> "pacman"
+"version" -> "1.31-2"
+"url" -> "https://metacpan.org/dist/Params-Validate"
+)

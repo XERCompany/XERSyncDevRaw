@@ -1,0 +1,7 @@
+(
+"target" -> "libopenxr1-monado"
+"deps" -> { "libc6"; "libgcc-s1"; "libglx0"; "libjpeg8"; "libsdl2-2.0-0"; "libstdc++6"; "libvulkan1" }
+"mode" -> "apt"
+"version" -> "21.0.0~dfsg1-2ubuntu2"
+"url" -> "https://monado.freedesktop.org/"
+)

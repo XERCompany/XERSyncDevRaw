@@ -1,0 +1,7 @@
+(
+"target" -> "libgmt6"
+"deps" -> { "libblas3"; "libc6"; "libcurl3-gnutls"; "libfftw3-single3"; "libgdal30"; "libgeos-c1v5"; "liblapack3"; "libnetcdf19"; "libpcre3" }
+"mode" -> "apt"
+"version" -> "6.3.0+dfsg-2build1"
+"url" -> "http://gmt.soest.hawaii.edu/"
+)

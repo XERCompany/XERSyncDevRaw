@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-selector-xpath-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.26-1"
+"url" -> "https://metacpan.org/release/HTML-Selector-XPath"
+)

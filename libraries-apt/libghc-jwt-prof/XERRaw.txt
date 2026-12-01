@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-jwt-prof"
+"deps" -> { "libghc-jwt-dev" }
+"mode" -> "apt"
+"version" -> "0.10.0-1build4"
+"url" -> "https://bitbucket.org/ssaasen/haskell-jwt"
+)

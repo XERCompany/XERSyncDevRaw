@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gitit-data"
+"deps" -> { "libjs-jquery"; "libjs-jquery-hotkeys"; "libjs-jquery-ui" }
+"mode" -> "apt"
+"version" -> "0.13.0.0+dfsg-2build5"
+"url" -> "https://hackage.haskell.org/package/gitit"
+)

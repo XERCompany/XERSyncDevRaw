@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-skylighting-core-prof"
+"deps" -> { "libghc-skylighting-core-dev" }
+"mode" -> "apt"
+"version" -> "0.8.5-1build1"
+"url" -> "https://github.com/jgm/skylighting"
+)

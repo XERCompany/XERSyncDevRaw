@@ -1,0 +1,7 @@
+(
+"target" -> "libgphobos-11-dev"
+"deps" -> { "libgphobos2" }
+"mode" -> "apt"
+"version" -> "11.2.0-19ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

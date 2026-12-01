@@ -1,0 +1,7 @@
+(
+"target" -> "liboping0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.10.0-5"
+"url" -> "https://noping.cc"
+)

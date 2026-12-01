@@ -1,0 +1,7 @@
+(
+"target" -> "libjlatexmath-fop-java"
+"deps" -> { "libjlatexmath-java" }
+"mode" -> "apt"
+"version" -> "1.0.7-3"
+"url" -> "https://github.com/opencollab/jlatexmath"
+)

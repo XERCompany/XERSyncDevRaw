@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-cups-perl"
+"deps" -> { "libc6"; "libcups2" }
+"mode" -> "apt"
+"version" -> "0.64-1build4"
+"url" -> "https://metacpan.org/release/Net-CUPS"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libp4est-sc-2.2"
+"deps" -> { "libblas3"; "libc6"; "liblapack3"; "libopenmpi3" }
+"mode" -> "apt"
+"version" -> "2.2-3"
+"url" -> "http://www.p4est.org/"
+)

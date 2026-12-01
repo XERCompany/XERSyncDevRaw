@@ -1,0 +1,7 @@
+(
+"target" -> "libpcl-conversions-dev"
+"deps" -> { "libroscpp-core-dev"; "libstd-msgs-dev"; "libpcl-msgs-dev"; "libsensor-msgs-dev"; "libeigen3-dev"; "libpcl-dev"; "libroscpp-dev" }
+"mode" -> "apt"
+"version" -> "1.7.4-1"
+"url" -> "http://wiki.ros.org/perception_pcl"
+)

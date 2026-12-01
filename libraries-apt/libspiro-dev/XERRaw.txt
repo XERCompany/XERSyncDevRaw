@@ -1,0 +1,7 @@
+(
+"target" -> "libspiro-dev"
+"deps" -> { "libspiro1" }
+"mode" -> "apt"
+"version" -> "1:20200505-2"
+"url" -> "https://github.com/fontforge/libspiro/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libzmq-ffi-perl"
+"deps" -> { "libclass-xsaccessor-perl"; "libffi-platypus-perl"; "libimport-into-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libsub-exporter-perl"; "libtry-tiny-perl"; "libzmq3-dev" }
+"mode" -> "apt"
+"version" -> "1.17-2"
+"url" -> "https://metacpan.org/release/ZMQ-FFI"
+)

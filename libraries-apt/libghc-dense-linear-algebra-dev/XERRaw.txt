@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-dense-linear-algebra-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.0.0-3build3"
+)

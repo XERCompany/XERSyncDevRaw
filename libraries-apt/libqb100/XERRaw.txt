@@ -1,0 +1,7 @@
+(
+"target" -> "libqb100"
+"deps" -> { "libc6"; "libsystemd0" }
+"mode" -> "apt"
+"version" -> "2.0.4-1ubuntu0.2"
+"url" -> "https://github.com/clusterlabs/libqb/wiki"
+)

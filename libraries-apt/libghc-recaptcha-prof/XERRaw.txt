@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-recaptcha-prof"
+"deps" -> { "libghc-recaptcha-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.4-3build2"
+"url" -> "http://github.com/jgm/recaptcha/tree/master"
+)

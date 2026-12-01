@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-diagrams-cairo-dev"
+"deps" -> { "libc6"; "libcairo2"; "libglib2.0-0"; "libgmp10"; "libharfbuzz0b"; "libpango-1.0-0"; "libpangocairo-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.4.1.1-1build5"
+"url" -> "http://projects.haskell.org/diagrams"
+)

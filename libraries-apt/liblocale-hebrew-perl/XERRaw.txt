@@ -1,0 +1,7 @@
+(
+"target" -> "liblocale-hebrew-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.05-1build8"
+"url" -> "https://metacpan.org/release/Locale-Hebrew"
+)

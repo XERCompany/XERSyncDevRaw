@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-sax-perl"
+"deps" -> { "libxml-namespacesupport-perl"; "libxml-sax-base-perl" }
+"mode" -> "apt"
+"version" -> "1.02+dfsg-3"
+"url" -> "https://metacpan.org/release/XML-SAX/"
+)

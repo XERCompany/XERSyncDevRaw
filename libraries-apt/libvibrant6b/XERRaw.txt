@@ -1,0 +1,7 @@
+(
+"target" -> "libvibrant6b"
+"deps" -> { "libncbi6"; "libc6"; "libgl1"; "libglu1-mesa"; "libpng16-16"; "libx11-6"; "libxm4"; "libxmu6"; "libxt6" }
+"mode" -> "apt"
+"version" -> "6.1.20170106+dfsg1-9"
+"url" -> "https://www.ncbi.nlm.nih.gov/IEB/ToolBox/"
+)

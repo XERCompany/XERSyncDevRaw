@@ -1,0 +1,6 @@
+(
+"target" -> "libresid-builder0c2a"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.1.1-15ubuntu2"
+)

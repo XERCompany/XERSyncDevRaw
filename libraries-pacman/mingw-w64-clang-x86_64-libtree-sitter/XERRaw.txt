@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libtree-sitter"
+"deps" -> { "mingw-w64-clang-x86_64-libwasmtime"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "1~0.27.2-2"
+"url" -> "https://tree-sitter.github.io/"
+)

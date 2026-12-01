@@ -1,0 +1,7 @@
+(
+"target" -> "libfyaml-dev"
+"deps" -> { "libfyaml0" }
+"mode" -> "apt"
+"version" -> "0.7.12-1"
+"url" -> "https://github.com/pantoniou/libfyaml"
+)

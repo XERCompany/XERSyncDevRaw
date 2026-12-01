@@ -1,0 +1,6 @@
+(
+"target" -> "libgeronimo-jpa-2.0-spec-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1-4"
+)

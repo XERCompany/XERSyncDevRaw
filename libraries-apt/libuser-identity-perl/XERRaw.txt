@@ -1,0 +1,7 @@
+(
+"target" -> "libuser-identity-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.01-1"
+"url" -> "https://metacpan.org/release/User-Identity"
+)

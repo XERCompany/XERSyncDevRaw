@@ -1,0 +1,7 @@
+(
+"target" -> "libreverseproxy-formfiller-perl"
+"deps" -> { "libapache2-mod-perl2" }
+"mode" -> "apt"
+"version" -> "0.5-1.1"
+"url" -> "https://metacpan.org/release/ReverseProxy-FormFiller"
+)

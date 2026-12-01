@@ -1,0 +1,7 @@
+(
+"target" -> "libexif-gtk-dev"
+"deps" -> { "libexif-gtk5"; "libexif-gtk3-5"; "libexif-dev"; "libgtk2.0-dev"; "libgtk-3-dev" }
+"mode" -> "apt"
+"version" -> "0.5.0-2build1"
+"url" -> "https://libexif.github.io/"
+)

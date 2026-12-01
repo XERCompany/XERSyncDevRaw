@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-glib-networking"
+"deps" -> { "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gnutls"; "mingw-w64-clang-x86_64-gsettings-desktop-schemas"; "mingw-w64-clang-x86_64-libproxy"; "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "2.90.1-2"
+"url" -> "https://gitlab.gnome.org/GNOME/glib-networking"
+)

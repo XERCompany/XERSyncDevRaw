@@ -1,0 +1,7 @@
+(
+"target" -> "libnthash-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.2.0-2"
+"url" -> "https://github.com/bcgsc/ntHash"
+)

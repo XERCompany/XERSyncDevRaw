@@ -1,0 +1,7 @@
+(
+"target" -> "libregfi1"
+"deps" -> { "libc6"; "libtalloc2" }
+"mode" -> "apt"
+"version" -> "1.0.1+svn287-9"
+"url" -> "http://projects.sentinelchicken.org/reglookup/"
+)

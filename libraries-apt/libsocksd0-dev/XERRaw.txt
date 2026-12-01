@@ -1,0 +1,7 @@
+(
+"target" -> "libsocksd0-dev"
+"deps" -> { "libsocksd0" }
+"mode" -> "apt"
+"version" -> "1.4.2+dfsg-7build4"
+"url" -> "https://www.inet.no/dante/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-base-orphans-prof"
+"deps" -> { "libghc-base-orphans-dev" }
+"mode" -> "apt"
+"version" -> "0.8.2-1build2"
+"url" -> "https://github.com/haskell-compat/base-orphans#readme"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libriemann-client-dev"
+"deps" -> { "libriemann-client0"; "libprotobuf-c-dev" }
+"mode" -> "apt"
+"version" -> "1.10.4-2build2"
+"url" -> "https://git.madhouse-project.org/algernon/riemann-c-client"
+)

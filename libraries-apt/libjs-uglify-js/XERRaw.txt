@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-uglify-js"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.15.1-1"
+"url" -> "https://github.com/mishoo/UglifyJS"
+)

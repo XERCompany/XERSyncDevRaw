@@ -1,0 +1,7 @@
+(
+"target" -> "libmediastreamer-dev"
+"deps" -> { "libmediastreamer11" }
+"mode" -> "apt"
+"version" -> "1:4.4.21-3.1build1"
+"url" -> "https://www.linphone.org/technical-corner/mediastreamer2/overview"
+)

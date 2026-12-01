@@ -1,0 +1,7 @@
+(
+"target" -> "libnfs-utils"
+"deps" -> { "libc6"; "libnfs13" }
+"mode" -> "apt"
+"version" -> "4.0.0-1build2"
+"url" -> "https://github.com/sahlberg/libnfs"
+)

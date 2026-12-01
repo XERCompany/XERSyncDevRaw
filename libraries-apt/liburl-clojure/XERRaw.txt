@@ -1,0 +1,7 @@
+(
+"target" -> "liburl-clojure"
+"deps" -> { "libclojure-java"; "libpathetic-clojure" }
+"mode" -> "apt"
+"version" -> "0.1.1-2"
+"url" -> "https://github.com/cemerick/url"
+)

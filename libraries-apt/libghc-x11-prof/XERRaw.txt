@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-x11-prof"
+"deps" -> { "libghc-x11-dev" }
+"mode" -> "apt"
+"version" -> "1.9.1-1build2"
+"url" -> "https://github.com/xmonad/X11"
+)

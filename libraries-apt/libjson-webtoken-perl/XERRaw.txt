@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-webtoken-perl"
+"deps" -> { "libjson-perl"; "libmodule-runtime-perl" }
+"mode" -> "apt"
+"version" -> "0.10-2"
+"url" -> "https://github.com/xaicron/p5-JSON-WebToken"
+)

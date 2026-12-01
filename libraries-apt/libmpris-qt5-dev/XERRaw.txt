@@ -1,0 +1,7 @@
+(
+"target" -> "libmpris-qt5-dev"
+"deps" -> { "libmpris-qt5-1" }
+"mode" -> "apt"
+"version" -> "1.0.6-1ubuntu1"
+"url" -> "https://git.sailfishos.org/mer-core/qtmpris"
+)

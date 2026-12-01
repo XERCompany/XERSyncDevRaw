@@ -1,0 +1,7 @@
+(
+"target" -> "libthrift-c-glib-dev"
+"deps" -> { "libthrift-c-glib0" }
+"mode" -> "apt"
+"version" -> "0.16.0-2"
+"url" -> "https://thrift.apache.org/"
+)

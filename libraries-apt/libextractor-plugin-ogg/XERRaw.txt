@@ -1,0 +1,7 @@
+(
+"target" -> "libextractor-plugin-ogg"
+"deps" -> { "libextractor3"; "libc6"; "libvorbis0a"; "libvorbisfile3" }
+"mode" -> "apt"
+"version" -> "1:1.11-5"
+"url" -> "https://www.gnu.org/software/libextractor/"
+)

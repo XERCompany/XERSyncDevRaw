@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5globalaccel5"
+"deps" -> { "libkf5globalaccel-data"; "libc6"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libqt5widgets5"; "libqt5x11extras5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kglobalaccel"
+)

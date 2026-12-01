@@ -1,0 +1,6 @@
+(
+"target" -> "librust-spin-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.2-1"
+)

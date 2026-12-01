@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-defang-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.07-1"
+"url" -> "https://metacpan.org/release/HTML-Defang"
+)

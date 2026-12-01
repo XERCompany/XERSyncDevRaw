@@ -1,0 +1,7 @@
+(
+"target" -> "libstfl-ruby"
+"deps" -> { "libc6"; "libncursesw6"; "libruby3.0"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "0.22-3build1"
+"url" -> "http://www.clifford.at/stfl/"
+)

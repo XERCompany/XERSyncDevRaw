@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-e4-core-di-extensions-supplier-java"
+"deps" -> { "libeclipse-osgi-services-java"; "libequinox-preferences-java" }
+"mode" -> "apt"
+"version" -> "0.15.800+eclipse4.19-1"
+"url" -> "http://www.eclipse.org/eclipse/platform-core/"
+)

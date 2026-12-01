@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-util-test-kentnl-perl"
+"deps" -> { "libdata-dpath-perl"; "libdist-zilla-perl"; "libmodule-runtime-perl"; "libmoo-perl"; "libpath-tiny-perl"; "librecommended-perl"; "libsub-exporter-perl"; "libtest-fatal-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.005014-1.1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Util-Test-KENTNL"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libtermkey"
+"deps" -> { "mingw-w64-clang-x86_64-unibilium" }
+"mode" -> "pacman"
+"version" -> "0.22-2"
+"url" -> "https://www.leonerd.org.uk/code/libtermkey"
+)

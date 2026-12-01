@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-bootstrap-flask"
+"deps" -> { "mingw-w64-clang-x86_64-python-flask"; "mingw-w64-clang-x86_64-python-wtforms" }
+"mode" -> "pacman"
+"version" -> "2.6.0-1"
+"url" -> "https://bootstrap-flask.readthedocs.io/"
+)

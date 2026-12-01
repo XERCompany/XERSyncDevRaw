@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pycares"
+"deps" -> { "mingw-w64-clang-x86_64-c-ares"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-cffi" }
+"mode" -> "pacman"
+"version" -> "5.2.1-1"
+"url" -> "https://github.com/saghul/pycares"
+)

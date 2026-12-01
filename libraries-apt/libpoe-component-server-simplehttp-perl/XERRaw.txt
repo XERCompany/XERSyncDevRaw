@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-server-simplehttp-perl"
+"deps" -> { "libmoose-perl"; "libmoosex-poe-perl"; "libpoe-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "2.28-1"
+"url" -> "https://metacpan.org/release/POE-Component-Server-SimpleHTTP"
+)

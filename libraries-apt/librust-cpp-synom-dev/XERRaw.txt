@@ -1,0 +1,6 @@
+(
+"target" -> "librust-cpp-synom-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.12.0-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-rfc3339-validator"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-six" }
+"mode" -> "pacman"
+"version" -> "0.1.4-6"
+"url" -> "https://github.com/naimetti/rfc3339-validator"
+)

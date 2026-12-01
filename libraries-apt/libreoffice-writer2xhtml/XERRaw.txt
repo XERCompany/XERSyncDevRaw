@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-writer2xhtml"
+"deps" -> { "liblibreoffice-java"; "libreoffice-core"; "libreoffice-java-common" }
+"mode" -> "apt"
+"version" -> "1.4-11"
+"url" -> "http://writer2latex.sourceforge.net"
+)

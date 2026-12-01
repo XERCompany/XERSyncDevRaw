@@ -1,0 +1,7 @@
+(
+"target" -> "libdbd-mysql"
+"deps" -> { "libc6"; "libdbi1"; "libmysqlclient21" }
+"mode" -> "apt"
+"version" -> "0.9.0-10"
+"url" -> "http://libdbi.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tldr-prof"
+"deps" -> { "libghc-tldr-dev" }
+"mode" -> "apt"
+"version" -> "0.6.4-1build6.3"
+"url" -> "https://github.com/psibi/tldr-hs#readme"
+)

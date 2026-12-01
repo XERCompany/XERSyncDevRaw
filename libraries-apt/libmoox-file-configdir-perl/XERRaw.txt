@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-file-configdir-perl"
+"deps" -> { "libfile-configdir-perl"; "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.008-1"
+"url" -> "https://metacpan.org/release/MooX-File-ConfigDir"
+)

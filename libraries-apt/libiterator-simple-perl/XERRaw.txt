@@ -1,0 +1,7 @@
+(
+"target" -> "libiterator-simple-perl"
+"deps" -> { "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.07-2"
+"url" -> "https://metacpan.org/release/Iterator-Simple"
+)

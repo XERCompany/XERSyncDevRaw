@@ -1,0 +1,7 @@
+(
+"target" -> "libhealpix-cxx3"
+"deps" -> { "libc6"; "libcfitsio9"; "libgcc-s1"; "libgomp1"; "libsharp0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.80.0-5"
+"url" -> "http://healpix.sourceforge.net"
+)

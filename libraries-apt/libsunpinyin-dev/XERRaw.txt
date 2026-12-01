@@ -1,0 +1,7 @@
+(
+"target" -> "libsunpinyin-dev"
+"deps" -> { "libsqlite3-dev"; "libsunpinyin3v5" }
+"mode" -> "apt"
+"version" -> "3.0.0~rc2+ds1-4"
+"url" -> "https://github.com/sunpinyin/sunpinyin"
+)

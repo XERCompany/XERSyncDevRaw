@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-gl-470"
+"deps" -> { "libnvidia-common-470"; "libc6"; "libegl1"; "libgcc-s1"; "libnvidia-egl-wayland1"; "libx11-6"; "libxext6" }
+"mode" -> "apt"
+"version" -> "470.103.01-0ubuntu2"
+"url" -> "http://www.nvidia.com"
+)

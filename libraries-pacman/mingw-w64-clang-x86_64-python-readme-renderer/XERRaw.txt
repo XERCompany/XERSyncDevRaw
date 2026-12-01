@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-readme-renderer"
+"deps" -> { "mingw-w64-clang-x86_64-python-docutils"; "mingw-w64-clang-x86_64-python-nh3"; "mingw-w64-clang-x86_64-python-pygments" }
+"mode" -> "pacman"
+"version" -> "46.0-1"
+"url" -> "https://github.com/pypa/readme_renderer"
+)

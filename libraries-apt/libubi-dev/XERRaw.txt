@@ -1,0 +1,7 @@
+(
+"target" -> "libubi-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:2.1.4-1"
+"url" -> "http://www.linux-mtd.infradead.org/"
+)

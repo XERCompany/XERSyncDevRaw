@@ -1,0 +1,7 @@
+(
+"target" -> "libpiano0"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libgcrypt20"; "libjson-c5" }
+"mode" -> "apt"
+"version" -> "2020.11.28-1"
+"url" -> "https://6xq.net/pianobar/"
+)

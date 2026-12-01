@@ -1,0 +1,7 @@
+(
+"target" -> "libzmq3-dev"
+"deps" -> { "libzmq5"; "libpgm-dev"; "libsodium-dev"; "libnorm-dev"; "libkrb5-dev"; "libbsd-dev" }
+"mode" -> "apt"
+"version" -> "4.3.4-2"
+"url" -> "https://www.zeromq.org/"
+)

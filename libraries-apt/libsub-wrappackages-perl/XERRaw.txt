@@ -1,0 +1,7 @@
+(
+"target" -> "libsub-wrappackages-perl"
+"deps" -> { "libdevel-caller-ignorenamespaces-perl"; "libsub-prototype-perl" }
+"mode" -> "apt"
+"version" -> "2.01-1"
+"url" -> "https://metacpan.org/release/Sub-WrapPackages"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-rate-limit-prof"
+"deps" -> { "libghc-rate-limit-dev" }
+"mode" -> "apt"
+"version" -> "1.4.2-1build2"
+"url" -> "https://github.com/acw/rate-limit"
+)

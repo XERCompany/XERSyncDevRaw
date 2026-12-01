@@ -1,0 +1,7 @@
+(
+"target" -> "libwpebackend-fdo-1.0-1"
+"deps" -> { "libc6"; "libepoxy0"; "libglib2.0-0"; "libstdc++6"; "libwayland-client0"; "libwayland-egl1"; "libwayland-server0"; "libwpe-1.0-1" }
+"mode" -> "apt"
+"version" -> "1.14.2-0ubuntu0.22.04.1"
+"url" -> "https://wpewebkit.org/"
+)

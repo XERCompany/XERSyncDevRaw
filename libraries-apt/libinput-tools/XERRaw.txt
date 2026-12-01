@@ -1,0 +1,7 @@
+(
+"target" -> "libinput-tools"
+"deps" -> { "libinput10"; "libc6"; "libcairo2"; "libevdev2"; "libglib2.0-0"; "libgtk-3-0"; "libudev1"; "libwayland-client0"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "1.20.0-1"
+"url" -> "http://www.freedesktop.org/wiki/Software/libinput/"
+)

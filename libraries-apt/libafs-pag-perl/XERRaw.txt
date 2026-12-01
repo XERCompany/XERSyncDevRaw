@@ -1,0 +1,7 @@
+(
+"target" -> "libafs-pag-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.02-2build4"
+"url" -> "https://www.eyrie.org/~eagle/software/afs-pag/"
+)

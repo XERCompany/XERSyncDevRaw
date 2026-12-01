@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-s2geometry"
+"deps" -> { "mingw-w64-x86_64-openssl"; "mingw-w64-x86_64-abseil-cpp" }
+"mode" -> "pacman"
+"version" -> "0.14.0-2"
+"url" -> "http://s2geometry.io/"
+)

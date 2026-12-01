@@ -1,0 +1,7 @@
+(
+"target" -> "libdaemon-generic-perl"
+"deps" -> { "libfile-flock-perl"; "libfile-slurp-perl" }
+"mode" -> "apt"
+"version" -> "0.85-1"
+"url" -> "https://metacpan.org/release/Daemon-Generic"
+)

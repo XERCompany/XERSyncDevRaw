@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-descent-perl"
+"deps" -> { "libxml-tokeparser-perl" }
+"mode" -> "apt"
+"version" -> "1.04-5"
+"url" -> "https://metacpan.org/release/XML-Descent"
+)

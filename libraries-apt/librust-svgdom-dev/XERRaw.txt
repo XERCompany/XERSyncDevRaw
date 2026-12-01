@@ -1,0 +1,6 @@
+(
+"target" -> "librust-svgdom-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.18.0-2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-server-simple-authen-perl"
+"deps" -> { "libauthen-simple-perl"; "libhttp-server-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2"
+"url" -> "https://metacpan.org/release/HTTP-Server-Simple-Authen/"
+)

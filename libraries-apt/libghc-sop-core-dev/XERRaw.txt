@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-sop-core-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.5.0.1-2build2"
+)

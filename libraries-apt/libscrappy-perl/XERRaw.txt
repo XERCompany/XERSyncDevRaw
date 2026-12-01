@@ -1,0 +1,7 @@
+(
+"target" -> "libscrappy-perl"
+"deps" -> { "libarray-unique-perl"; "libdatetime-perl"; "libdatetime-format-sqlite-perl"; "libfile-find-rule-perl"; "libfile-sharedir-perl"; "libfile-sharedir-install-perl"; "libfile-slurp-perl"; "libfile-util-perl"; "libhtml-tree-perl"; "libmoose-perl"; "libparallel-forkmanager-perl"; "libstring-tt-perl"; "libtemplate-perl"; "liburi-perl"; "libwww-mechanize-perl"; "libweb-scraper-perl"; "libyaml-syck-perl" }
+"mode" -> "apt"
+"version" -> "0.94112090-2.1"
+"url" -> "https://metacpan.org/release/Scrappy"
+)

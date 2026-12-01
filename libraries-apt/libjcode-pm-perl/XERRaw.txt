@@ -1,0 +1,6 @@
+(
+"target" -> "libjcode-pm-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.06-1.1"
+)

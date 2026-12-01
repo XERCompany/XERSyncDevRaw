@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gjs"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gobject-introspection-runtime"; "mingw-w64-clang-x86_64-js140"; "mingw-w64-clang-x86_64-libffi" }
+"mode" -> "pacman"
+"version" -> "1.90.1-2"
+"url" -> "https://gitlab.gnome.org/GNOME/gjs"
+)

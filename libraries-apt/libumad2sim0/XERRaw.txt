@@ -1,0 +1,7 @@
+(
+"target" -> "libumad2sim0"
+"deps" -> { "libc6"; "libibmad5"; "libibumad3" }
+"mode" -> "apt"
+"version" -> "0.10-2"
+"url" -> "https://github.com/linux-rdma/ibsim/"
+)

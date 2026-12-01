@@ -1,0 +1,7 @@
+(
+"target" -> "liblingua-ga-gramadoir-perl"
+"deps" -> { "libstring-approx-perl" }
+"mode" -> "apt"
+"version" -> "0.7-4.1"
+"url" -> "http://borel.slu.edu/gramadoir/index.html"
+)

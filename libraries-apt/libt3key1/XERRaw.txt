@@ -1,0 +1,7 @@
+(
+"target" -> "libt3key1"
+"deps" -> { "libc6"; "libt3config0"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "0.2.10-1"
+"url" -> "https://os.ghalkes.nl/t3/libt3key.html"
+)

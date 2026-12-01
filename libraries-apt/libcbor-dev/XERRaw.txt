@@ -1,0 +1,7 @@
+(
+"target" -> "libcbor-dev"
+"deps" -> { "libcbor0.8" }
+"mode" -> "apt"
+"version" -> "0.8.0-2ubuntu1"
+"url" -> "https://github.com/PJK/libcbor"
+)

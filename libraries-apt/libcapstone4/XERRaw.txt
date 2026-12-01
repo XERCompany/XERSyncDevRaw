@@ -1,0 +1,7 @@
+(
+"target" -> "libcapstone4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "4.0.2-5"
+"url" -> "https://www.capstone-engine.org/"
+)

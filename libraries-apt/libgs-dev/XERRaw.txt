@@ -1,0 +1,7 @@
+(
+"target" -> "libgs-dev"
+"deps" -> { "libgs9" }
+"mode" -> "apt"
+"version" -> "9.55.0~dfsg1-0ubuntu5.15"
+"url" -> "https://www.ghostscript.com/"
+)

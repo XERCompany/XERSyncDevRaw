@@ -1,0 +1,7 @@
+(
+"target" -> "libicu-dev"
+"deps" -> { "libicu70"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "70.1-2ubuntu1.1"
+"url" -> "https://icu.unicode.org/"
+)

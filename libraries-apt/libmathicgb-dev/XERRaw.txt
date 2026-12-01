@@ -1,0 +1,7 @@
+(
+"target" -> "libmathicgb-dev"
+"deps" -> { "libmathicgb0" }
+"mode" -> "apt"
+"version" -> "1.0~git20211216-3build1"
+"url" -> "https://github.com/Macaulay2/mathicgb"
+)

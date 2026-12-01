@@ -1,0 +1,7 @@
+(
+"target" -> "libpathetic-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.5.1-2"
+"url" -> "https://github.com/davidsantiago/pathetic"
+)

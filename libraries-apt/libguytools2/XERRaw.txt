@@ -1,0 +1,7 @@
+(
+"target" -> "libguytools2"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.1.0-1"
+"url" -> "https://sourceforge.net/projects/libguytools/"
+)

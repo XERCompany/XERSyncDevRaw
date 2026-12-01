@@ -1,0 +1,7 @@
+(
+"target" -> "libvulkan-volk-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.198-1"
+"url" -> "https://github.com/zeux/volk"
+)

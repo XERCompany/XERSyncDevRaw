@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-web-routes-th-prof"
+"deps" -> { "libghc-web-routes-th-dev" }
+"mode" -> "apt"
+"version" -> "0.22.6.6-1build2"
+"url" -> "https://github.com/happstack/web-routes-th"
+)

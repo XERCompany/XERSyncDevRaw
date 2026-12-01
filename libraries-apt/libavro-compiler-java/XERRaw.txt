@@ -1,0 +1,7 @@
+(
+"target" -> "libavro-compiler-java"
+"deps" -> { "libavro-java"; "libcommons-lang-java" }
+"mode" -> "apt"
+"version" -> "1.8.2-1"
+"url" -> "http://avro.apache.org"
+)

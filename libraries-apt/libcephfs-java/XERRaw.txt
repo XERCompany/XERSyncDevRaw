@@ -1,0 +1,7 @@
+(
+"target" -> "libcephfs-java"
+"deps" -> { "libcephfs-jni" }
+"mode" -> "apt"
+"version" -> "17.1.0-0ubuntu3"
+"url" -> "http://ceph.com/"
+)

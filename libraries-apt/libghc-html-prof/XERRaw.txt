@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-html-prof"
+"deps" -> { "libghc-html-dev" }
+"mode" -> "apt"
+"version" -> "1.0.1.2-16build2"
+"url" -> "http://hackage.haskell.org/package/html"
+)

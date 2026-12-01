@@ -1,0 +1,7 @@
+(
+"target" -> "libspandsp2"
+"deps" -> { "libc6"; "libtiff5" }
+"mode" -> "apt"
+"version" -> "0.0.6+dfsg-2"
+"url" -> "https://www.soft-switch.org/installing-spandsp.html"
+)

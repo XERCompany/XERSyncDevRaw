@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-kicad"
+"deps" -> { "mingw-w64-clang-x86_64-abseil-cpp"; "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-freeglut"; "mingw-w64-clang-x86_64-glew"; "mingw-w64-clang-x86_64-glm"; "mingw-w64-clang-x86_64-nng"; "mingw-w64-clang-x86_64-protobuf"; "mingw-w64-clang-x86_64-kicad-footprints"; "mingw-w64-clang-x86_64-kicad-symbols"; "mingw-w64-clang-x86_64-libgit2"; "mingw-w64-clang-x86_64-ngspice"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-opencascade"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-wxPython"; "mingw-w64-clang-x86_64-wxwidgets3.2-msw-libs"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "10.0.8-1"
+"url" -> "https://www.kicad.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-metis"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "5.1.0-7"
+"url" -> "https://papers.karypis.org/glaros/software/metis/overview.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gass-copy-dev"
+"deps" -> { "libglobus-gass-copy2"; "libglobus-common-dev"; "libglobus-ftp-client-dev"; "libglobus-ftp-control-dev"; "libglobus-gsi-sysconfig-dev"; "libglobus-gass-transfer-dev"; "libglobus-io-dev"; "libglobus-gssapi-gsi-dev"; "libglobus-gssapi-error-dev"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "10.10-1build1"
+"url" -> "https://github.com/gridcf/gct/"
+)

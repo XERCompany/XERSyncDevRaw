@@ -1,0 +1,7 @@
+(
+"target" -> "libmicrohttpd12"
+"deps" -> { "libc6"; "libgnutls30" }
+"mode" -> "apt"
+"version" -> "0.9.75-3ubuntu1"
+"url" -> "https://www.gnu.org/software/libmicrohttpd/"
+)

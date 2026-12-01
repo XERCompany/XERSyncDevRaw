@@ -1,0 +1,7 @@
+(
+"target" -> "libcerf-dev"
+"deps" -> { "libcerf1" }
+"mode" -> "apt"
+"version" -> "1.3-2.1"
+"url" -> "http://apps.jcns.fz-juelich.de/doku/sc/libcerf"
+)

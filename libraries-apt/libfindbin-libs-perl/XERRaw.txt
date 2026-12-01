@@ -1,0 +1,7 @@
+(
+"target" -> "libfindbin-libs-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.190.02-1"
+"url" -> "https://metacpan.org/release/FindBin-libs"
+)

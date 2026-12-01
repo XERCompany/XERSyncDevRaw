@@ -1,0 +1,7 @@
+(
+"target" -> "libjpf-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5.1+dfsg-5"
+"url" -> "http://jpf.sourceforge.net/"
+)

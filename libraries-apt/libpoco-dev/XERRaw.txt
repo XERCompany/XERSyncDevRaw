@@ -1,0 +1,7 @@
+(
+"target" -> "libpoco-dev"
+"deps" -> { "libpocoactiverecord80"; "libpococrypto80"; "libpocodata80"; "libpocoencodings80"; "libpocofoundation80"; "libpocojson80"; "libpocojwt80"; "libpocodatamysql80"; "libpocodatapostgresql80"; "libpocomongodb80"; "libpoconet80"; "libpoconetssl80"; "libpocodataodbc80"; "libpocodatasqlite80"; "libpocoredis80"; "libpocoutil80"; "libpocoxml80"; "libpocozip80"; "libexpat1-dev"; "libpcre3-dev"; "libsqlite3-dev"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "1.11.0-3"
+"url" -> "https://pocoproject.org/"
+)

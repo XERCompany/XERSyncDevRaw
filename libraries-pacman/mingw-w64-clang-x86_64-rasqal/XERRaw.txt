@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-rasqal"
+"deps" -> { "mingw-w64-clang-x86_64-libgcrypt"; "mingw-w64-clang-x86_64-mpfr"; "mingw-w64-clang-x86_64-pcre2"; "mingw-w64-clang-x86_64-raptor" }
+"mode" -> "pacman"
+"version" -> "0.9.33-2"
+"url" -> "https://librdf.org/rasqal"
+)

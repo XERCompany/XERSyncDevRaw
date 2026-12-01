@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5kontactinterface-dev"
+"deps" -> { "libkf5kdelibs4support-dev"; "libkf5kontactinterface5"; "libkf5parts-dev" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/kontactinterface"
+)

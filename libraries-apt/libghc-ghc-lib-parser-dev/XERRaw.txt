@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ghc-lib-parser-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "8.10.2.20200808-1ubuntu1"
+"url" -> "https://github.com/digital-asset/ghc-lib"
+)

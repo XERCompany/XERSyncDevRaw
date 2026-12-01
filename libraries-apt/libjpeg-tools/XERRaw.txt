@@ -1,0 +1,7 @@
+(
+"target" -> "libjpeg-tools"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.0~git20211203.966a8ed-1"
+"url" -> "https://github.com/thorfdbg/libjpeg"
+)

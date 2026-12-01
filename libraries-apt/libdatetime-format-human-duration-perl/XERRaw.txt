@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-format-human-duration-perl"
+"deps" -> { "libdatetime-perl" }
+"mode" -> "apt"
+"version" -> "0.64-1"
+"url" -> "https://metacpan.org/release/DateTime-Format-Human-Duration"
+)

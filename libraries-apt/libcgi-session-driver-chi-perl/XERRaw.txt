@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-session-driver-chi-perl"
+"deps" -> { "libchi-perl"; "libcgi-session-perl" }
+"mode" -> "apt"
+"version" -> "1.0.3-2"
+"url" -> "https://metacpan.org/release/CGI-Session-Driver-chi"
+)

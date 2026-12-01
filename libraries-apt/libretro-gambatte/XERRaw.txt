@@ -1,0 +1,7 @@
+(
+"target" -> "libretro-gambatte"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.5.0+git20160522+dfsg1-2.1"
+"url" -> "http://gambatte.sourceforge.net"
+)

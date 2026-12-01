@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-io-java"
+"deps" -> { "libcommons-io-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "3.2.0-1.1"
+"url" -> "https://github.com/codehaus-plexus/plexus-io"
+)

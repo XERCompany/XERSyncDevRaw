@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-core-filesystem-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.9.100+eclipse4.21-1"
+"url" -> "http://wiki.eclipse.org/Resources"
+)

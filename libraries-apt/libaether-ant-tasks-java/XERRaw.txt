@@ -1,0 +1,7 @@
+(
+"target" -> "libaether-ant-tasks-java"
+"deps" -> { "libmaven-resolver-java"; "libmaven-resolver-transport-http-java"; "libmaven3-core-java"; "libplexus-interpolation-java"; "libsisu-plexus-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "1.0.1-5"
+"url" -> "http://www.eclipse.org/aether/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libresvg-dev"
+"deps" -> { "libresvg0" }
+"mode" -> "apt"
+"version" -> "0.8.0-4"
+"url" -> "https://github.com/RazrFalcon/resvg"
+)

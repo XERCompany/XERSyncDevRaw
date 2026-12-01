@@ -1,0 +1,7 @@
+(
+"target" -> "libdanga-socket-perl"
+"deps" -> { "libsys-syscall-perl" }
+"mode" -> "apt"
+"version" -> "1.62-1"
+"url" -> "https://metacpan.org/release/Danga-Socket"
+)

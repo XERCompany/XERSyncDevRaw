@@ -1,0 +1,7 @@
+(
+"target" -> "libmatemixer0"
+"deps" -> { "libmatemixer-common"; "libasound2"; "libc6"; "libglib2.0-0"; "libpulse-mainloop-glib0"; "libpulse0" }
+"mode" -> "apt"
+"version" -> "1.26.0-2"
+"url" -> "http://www.mate-desktop.org/"
+)

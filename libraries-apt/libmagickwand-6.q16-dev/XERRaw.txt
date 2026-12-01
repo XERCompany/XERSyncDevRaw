@@ -1,0 +1,7 @@
+(
+"target" -> "libmagickwand-6.q16-dev"
+"deps" -> { "libmagickwand-6-headers"; "libmagickwand-6.q16-6"; "libmagickcore-6.q16-6-extra"; "libmagickcore-6.q16-dev" }
+"mode" -> "apt"
+"version" -> "8:6.9.11.60+dfsg-1.3build2"
+"url" -> "https://www.imagemagick.org/"
+)

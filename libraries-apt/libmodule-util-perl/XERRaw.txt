@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-util-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.09-3"
+"url" -> "https://metacpan.org/release/Module-Util"
+)

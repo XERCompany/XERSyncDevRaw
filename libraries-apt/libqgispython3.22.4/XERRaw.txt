@@ -1,0 +1,7 @@
+(
+"target" -> "libqgispython3.22.4"
+"deps" -> { "libc6"; "libgcc-s1"; "libpython3.10"; "libqgis-core3.22.4"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.22.4+dfsg-3build1"
+"url" -> "https://qgis.org/"
+)

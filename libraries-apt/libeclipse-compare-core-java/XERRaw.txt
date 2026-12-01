@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-compare-core-java"
+"deps" -> { "libeclipse-core-runtime-java"; "libequinox-common-java"; "libicu4j-java" }
+"mode" -> "apt"
+"version" -> "3.6.1000+eclipse4.22-1"
+"url" -> "https://www.eclipse.org/eclipse/platform-team/"
+)

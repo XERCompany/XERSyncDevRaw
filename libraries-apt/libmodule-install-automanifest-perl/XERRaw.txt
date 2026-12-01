@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-install-automanifest-perl"
+"deps" -> { "libmodule-install-perl" }
+"mode" -> "apt"
+"version" -> "0.003-4"
+"url" -> "https://metacpan.org/release/Module-Install-AutoManifest"
+)

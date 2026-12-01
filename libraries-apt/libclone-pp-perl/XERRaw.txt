@@ -1,0 +1,7 @@
+(
+"target" -> "libclone-pp-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.08-1"
+"url" -> "https://metacpan.org/release/Clone-PP"
+)

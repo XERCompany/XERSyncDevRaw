@@ -1,0 +1,7 @@
+(
+"target" -> "liburi-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.2.0-1build1"
+"url" -> "https://github.com/mirage/ocaml-uri"
+)

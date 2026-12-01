@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-network-conduit-tls-prof"
+"deps" -> { "libghc-network-conduit-tls-dev" }
+"mode" -> "apt"
+"version" -> "1.3.2-4build5"
+"url" -> "https://github.com/snoyberg/conduit"
+)

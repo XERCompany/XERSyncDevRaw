@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-docxtpl"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-docx"; "mingw-w64-clang-x86_64-python-docxcompose"; "mingw-w64-clang-x86_64-python-jinja"; "mingw-w64-clang-x86_64-python-black"; "mingw-w64-clang-x86_64-twine" }
+"mode" -> "pacman"
+"version" -> "0.20.2-4"
+"url" -> "https://docxtpl.readthedocs.io"
+)

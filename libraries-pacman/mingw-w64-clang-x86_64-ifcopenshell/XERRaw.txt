@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ifcopenshell"
+"deps" -> { "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-mpfr"; "mingw-w64-clang-x86_64-gmp"; "mingw-w64-clang-x86_64-opencascade"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-shapely"; "mingw-w64-clang-x86_64-python-typing_extensions" }
+"mode" -> "pacman"
+"version" -> "0.9.0-2"
+"url" -> "https://ifcopenshell.org/"
+)

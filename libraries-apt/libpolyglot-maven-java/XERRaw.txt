@@ -1,0 +1,7 @@
+(
+"target" -> "libpolyglot-maven-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8~tobrien+git20120905-10"
+"url" -> "https://github.com/tobrien/polyglot-maven"
+)

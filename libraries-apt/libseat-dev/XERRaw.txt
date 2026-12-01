@@ -1,0 +1,7 @@
+(
+"target" -> "libseat-dev"
+"deps" -> { "libseat1" }
+"mode" -> "apt"
+"version" -> "0.6.4-1"
+"url" -> "https://git.sr.ht/~kennylevinsen/seatd"
+)

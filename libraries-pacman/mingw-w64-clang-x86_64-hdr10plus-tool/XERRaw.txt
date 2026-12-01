@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-hdr10plus-tool"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.7.2-1"
+"url" -> "https://github.com/quietvoid/hdr10plus_tool"
+)

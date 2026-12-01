@@ -1,0 +1,7 @@
+(
+"target" -> "libavalon-framework-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.2.0-10"
+"url" -> "http://excalibur.apache.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsexplib0-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14.0-1build2"
+"url" -> "https://github.com/janestreet/sexplib0"
+)

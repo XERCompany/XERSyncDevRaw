@@ -1,0 +1,7 @@
+(
+"target" -> "libdolfin64-2019.2"
+"deps" -> { "libboost-filesystem1.74.0"; "libboost-iostreams1.74.0"; "libboost-program-options1.74.0"; "libboost-timer1.74.0"; "libc6"; "libcholmod3"; "libgcc-s1"; "libhdf5-openmpi-103-1"; "libopenmpi3"; "libpetsc64-real3.15"; "libptscotch-6.1"; "libslepc64-real3.15"; "libstdc++6"; "libumfpack5" }
+"mode" -> "apt"
+"version" -> "2019.2.0~git20210928.3eacdb4-3build1"
+"url" -> "http://fenicsproject.org"
+)

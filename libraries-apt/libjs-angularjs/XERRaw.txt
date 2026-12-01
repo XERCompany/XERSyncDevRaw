@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-angularjs"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.8.2-2"
+"url" -> "https://angularjs.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpulse-jni"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.4.7-2"
+"url" -> "http://icedtea.classpath.org"
+)

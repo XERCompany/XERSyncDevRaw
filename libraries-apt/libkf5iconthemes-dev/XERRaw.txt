@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5iconthemes-dev"
+"deps" -> { "libkf5configwidgets-dev"; "libkf5i18n-dev"; "libkf5iconthemes5"; "libkf5itemviews-dev"; "libkf5widgetsaddons-dev"; "libc6"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kiconthemes"
+)

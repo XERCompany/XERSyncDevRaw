@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-wai-websockets-prof"
+"deps" -> { "libghc-wai-websockets-dev" }
+"mode" -> "apt"
+"version" -> "3.0.1.2-4build4"
+"url" -> "https://github.com/yesodweb/wai"
+)

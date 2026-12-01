@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-snap-core-prof"
+"deps" -> { "libghc-snap-core-dev" }
+"mode" -> "apt"
+"version" -> "1.0.4.2-1build2"
+"url" -> "http://snapframework.com/"
+)

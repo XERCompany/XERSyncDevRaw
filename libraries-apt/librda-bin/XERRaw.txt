@@ -1,0 +1,7 @@
+(
+"target" -> "librda-bin"
+"deps" -> { "libc6"; "libglib2.0-0"; "librda0" }
+"mode" -> "apt"
+"version" -> "0.0.5-1.1"
+"url" -> "https://github.com/ArcticaProject/librda"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxz-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.9-1"
+"url" -> "http://tukaani.org/xz/java.html"
+)

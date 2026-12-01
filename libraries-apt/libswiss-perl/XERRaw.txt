@@ -1,0 +1,7 @@
+(
+"target" -> "libswiss-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.80-1"
+"url" -> "http://swissknife.sourceforge.net"
+)

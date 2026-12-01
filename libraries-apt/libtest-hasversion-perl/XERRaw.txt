@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-hasversion-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.014-1"
+"url" -> "https://metacpan.org/release/Test-HasVersion"
+)

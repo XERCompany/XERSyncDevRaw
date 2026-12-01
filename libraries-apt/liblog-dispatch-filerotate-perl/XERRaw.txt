@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-dispatch-filerotate-perl"
+"deps" -> { "liblog-log4perl-perl"; "libdate-manip-perl"; "liblog-dispatch-perl"; "libparams-validate-perl" }
+"mode" -> "apt"
+"version" -> "1.19-1.2"
+"url" -> "http://search.cpan.org/dist/Log-Dispatch-FileRotate/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtrilinos-sacado-dev"
+"deps" -> { "libtrilinos-sacado-13.2" }
+"mode" -> "apt"
+"version" -> "13.2.0-1ubuntu1"
+"url" -> "https://trilinos.github.io/"
+)

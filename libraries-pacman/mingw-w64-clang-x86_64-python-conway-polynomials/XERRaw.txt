@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-conway-polynomials"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.10-1"
+"url" -> "https://github.com/sagemath/conway-polynomials"
+)

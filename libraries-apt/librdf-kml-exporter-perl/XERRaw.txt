@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-kml-exporter-perl"
+"deps" -> { "libgeo-googleearth-pluggable-perl"; "libnamespace-clean-perl"; "libperlx-maybe-perl"; "librdf-trinex-functions-perl" }
+"mode" -> "apt"
+"version" -> "0.003-2"
+"url" -> "https://metacpan.org/release/RDF-KML-Exporter"
+)

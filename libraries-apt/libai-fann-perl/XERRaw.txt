@@ -1,0 +1,7 @@
+(
+"target" -> "libai-fann-perl"
+"deps" -> { "libc6"; "libfann2" }
+"mode" -> "apt"
+"version" -> "0.10-5build2"
+"url" -> "https://metacpan.org/release/AI-FANN"
+)

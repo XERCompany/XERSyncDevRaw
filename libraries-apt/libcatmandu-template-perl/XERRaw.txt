@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-template-perl"
+"deps" -> { "libcatmandu-perl"; "libmoo-perl"; "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "0.13-1"
+"url" -> "https://github.com/LibreCat/Catmandu-Template"
+)

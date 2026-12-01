@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-ldapapi-perl"
+"deps" -> { "libconvert-asn1-perl"; "libc6"; "libldap-2.5-0" }
+"mode" -> "apt"
+"version" -> "3.0.7-2build2"
+"url" -> "https://github.com/quanah/net-ldapapi"
+)

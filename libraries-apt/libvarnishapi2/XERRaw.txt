@@ -1,0 +1,7 @@
+(
+"target" -> "libvarnishapi2"
+"deps" -> { "libc6"; "libpcre3" }
+"mode" -> "apt"
+"version" -> "6.6.1-1"
+"url" -> "https://www.varnish-cache.org/"
+)

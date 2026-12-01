@@ -1,0 +1,7 @@
+(
+"target" -> "libs3-2"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libxml2" }
+"mode" -> "apt"
+"version" -> "2.0-3"
+"url" -> "https://github.com/bji/libs3"
+)

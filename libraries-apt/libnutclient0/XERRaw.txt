@@ -1,0 +1,7 @@
+(
+"target" -> "libnutclient0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.7.4-14ubuntu2"
+"url" -> "https://networkupstools.org/"
+)

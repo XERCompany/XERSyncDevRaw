@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-espeak-ng"
+"deps" -> { "mingw-w64-clang-x86_64-pcaudiolib" }
+"mode" -> "pacman"
+"version" -> "1.52.0.r141.g0d451f8c-1"
+"url" -> "https://github.com/espeak-ng/espeak-ng"
+)

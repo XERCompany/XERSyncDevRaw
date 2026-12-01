@@ -1,0 +1,7 @@
+(
+"target" -> "libsphere-dev"
+"deps" -> { "libsphere0d" }
+"mode" -> "apt"
+"version" -> "3.3~a1-4build3"
+"url" -> "https://www2.cisl.ucar.edu/resources/legacy/spherepack"
+)

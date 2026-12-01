@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-signature-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.88-1"
+"url" -> "https://metacpan.org/release/Module-Signature"
+)

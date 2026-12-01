@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-shelly-prof"
+"deps" -> { "libghc-shelly-dev" }
+"mode" -> "apt"
+"version" -> "1.9.0-1build3"
+"url" -> "https://github.com/yesodweb/Shelly.hs"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqpdf-dev"
+"deps" -> { "libqpdf28"; "libjpeg-dev" }
+"mode" -> "apt"
+"version" -> "10.6.3-1ubuntu0.1"
+"url" -> "http://qpdf.sourceforge.net"
+)

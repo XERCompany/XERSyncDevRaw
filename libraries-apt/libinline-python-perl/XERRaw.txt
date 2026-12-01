@@ -1,0 +1,7 @@
+(
+"target" -> "libinline-python-perl"
+"deps" -> { "libc6"; "libpython3.10"; "libinline-perl" }
+"mode" -> "apt"
+"version" -> "0.56-3"
+"url" -> "https://metacpan.org/release/Inline-Python"
+)

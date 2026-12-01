@@ -1,0 +1,7 @@
+(
+"target" -> "libgcc-11-dev-i386-cross"
+"deps" -> { "libgcc-s1-i386-cross"; "libgomp1-i386-cross"; "libitm1-i386-cross"; "libatomic1-i386-cross"; "libasan6-i386-cross"; "libubsan1-i386-cross"; "libquadmath0-i386-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-17ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

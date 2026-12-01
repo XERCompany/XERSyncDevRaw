@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-rivet"
+"deps" -> { "libc6"; "libtcl8.6" }
+"mode" -> "apt"
+"version" -> "3.2.1-5"
+"url" -> "http://tcl.apache.org/rivet/"
+)

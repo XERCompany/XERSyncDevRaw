@@ -1,0 +1,7 @@
+(
+"target" -> "libqaccessibilityclient-qt5-0"
+"deps" -> { "libc6"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.4.1-1build1"
+"url" -> "https://phabricator.kde.org/source/libqaccessibilityclient"
+)

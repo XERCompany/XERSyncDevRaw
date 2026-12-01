@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-timezone-tzfile-perl"
+"deps" -> { "libdate-iso8601-perl"; "libdatetime-timezone-systemv-perl"; "libparams-classify-perl" }
+"mode" -> "apt"
+"version" -> "0.011-1"
+"url" -> "https://metacpan.org/release/DateTime-TimeZone-Tzfile"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-monadcryptorandom-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.7.2.1-4build2"
+"url" -> "https://github.com/TomMD/monadcryptorandom"
+)

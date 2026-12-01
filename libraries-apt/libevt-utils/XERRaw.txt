@@ -1,0 +1,7 @@
+(
+"target" -> "libevt-utils"
+"deps" -> { "libbfio1"; "libc6"; "libevt1" }
+"mode" -> "apt"
+"version" -> "20200926-1build1"
+"url" -> "https://github.com/libyal/libevt"
+)

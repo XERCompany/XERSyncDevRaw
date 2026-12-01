@@ -1,0 +1,7 @@
+(
+"target" -> "libsbt-serialization-java"
+"deps" -> { "libjawn-java"; "libjson4s-java"; "libscala-pickling-java" }
+"mode" -> "apt"
+"version" -> "0.1.2+repack-1"
+"url" -> "https://github.com/sbt/serialization"
+)

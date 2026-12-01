@@ -1,0 +1,6 @@
+(
+"target" -> "libwacom-bin"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgudev-1.0-0"; "libwacom9" }
+"mode" -> "apt"
+"version" -> "2.2.0-1"
+)

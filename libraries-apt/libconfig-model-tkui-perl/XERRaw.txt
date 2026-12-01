@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-model-tkui-perl"
+"deps" -> { "libconfig-model-perl"; "libfile-homedir-perl"; "liblist-moreutils-perl"; "liblog-log4perl-perl"; "libpath-tiny-perl"; "libpod-pom-perl"; "libtext-diff-perl"; "libtk-dirselect-perl"; "libtk-doubleclick-perl"; "libtk-fontdialog-perl"; "libtk-pod-perl"; "libtry-tiny-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "1.375-1"
+"url" -> "https://github.com/dod38fr/config-model/wiki"
+)

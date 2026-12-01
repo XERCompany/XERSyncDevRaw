@@ -1,0 +1,7 @@
+(
+"target" -> "libgdiplus"
+"deps" -> { "libc6"; "libcairo2"; "libexif12"; "libfontconfig1"; "libfreetype6"; "libgif7"; "libglib2.0-0"; "libjpeg8"; "libpng16-16"; "libtiff5"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "6.0.4+dfsg-2"
+"url" -> "http://www.mono-project.com/Libgdiplus"
+)

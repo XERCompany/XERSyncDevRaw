@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ginkgo"
+"deps" -> { "mingw-w64-clang-x86_64-hwloc"; "mingw-w64-clang-x86_64-metis" }
+"mode" -> "pacman"
+"version" -> "1.11.0-1"
+"url" -> "https://ginkgo-project.github.io"
+)

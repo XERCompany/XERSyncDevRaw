@@ -1,0 +1,7 @@
+(
+"target" -> "libicon-famfamfam-silk-perl"
+"deps" -> { "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.002001003-1.1"
+"url" -> "http://search.cpan.org/dist/Icon-FamFamFam-Silk/"
+)

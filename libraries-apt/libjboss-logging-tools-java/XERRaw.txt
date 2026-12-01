@@ -1,0 +1,7 @@
+(
+"target" -> "libjboss-logging-tools-java"
+"deps" -> { "libjboss-jdeparser2-java" }
+"mode" -> "apt"
+"version" -> "2.2.1-3"
+"url" -> "https://github.com/jboss-logging/jboss-logging-tools"
+)

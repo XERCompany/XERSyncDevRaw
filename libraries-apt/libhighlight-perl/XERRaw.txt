@@ -1,0 +1,7 @@
+(
+"target" -> "libhighlight-perl"
+"deps" -> { "libc6"; "libgcc-s1"; "liblua5.2-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.41-2build5"
+"url" -> "http://www.andre-simon.de"
+)

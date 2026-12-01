@@ -1,0 +1,6 @@
+(
+"target" -> "libc6-dbg-sh4-cross"
+"deps" -> { "libc6-sh4-cross" }
+"mode" -> "apt"
+"version" -> "2.35-0ubuntu3cross4"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsql-tokenizer-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.24-8"
+"url" -> "https://metacpan.org/release/SQL-Tokenizer"
+)

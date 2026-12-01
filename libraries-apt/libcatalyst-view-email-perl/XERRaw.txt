@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-view-email-perl"
+"deps" -> { "libauthen-sasl-perl"; "libcatalyst-perl"; "libemail-mime-perl"; "libemail-sender-perl"; "libmodule-runtime-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.36-1"
+"url" -> "https://metacpan.org/release/Catalyst-View-Email"
+)

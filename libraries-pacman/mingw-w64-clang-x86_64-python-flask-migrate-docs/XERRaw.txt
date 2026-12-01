@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-flask-migrate-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.1.0-3"
+"url" -> "http://flask-migrate.readthedocs.io/"
+)

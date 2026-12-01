@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-format-pg-perl"
+"deps" -> { "libdatetime-format-builder-perl"; "libdatetime-perl"; "libdatetime-timezone-perl" }
+"mode" -> "apt"
+"version" -> "0.16014-1"
+"url" -> "https://metacpan.org/release/DateTime-Format-Pg"
+)

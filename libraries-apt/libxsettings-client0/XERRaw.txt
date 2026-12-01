@@ -1,0 +1,7 @@
+(
+"target" -> "libxsettings-client0"
+"deps" -> { "libc6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "0.17-10"
+"url" -> "http://standards.freedesktop.org/xsettings-spec/0.5/"
+)

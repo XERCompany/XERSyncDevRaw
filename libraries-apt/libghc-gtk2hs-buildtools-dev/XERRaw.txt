@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gtk2hs-buildtools-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.13.8.0-2"
+"url" -> "http://projects.haskell.org/gtk2hs/"
+)

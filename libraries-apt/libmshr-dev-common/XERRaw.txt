@@ -1,0 +1,7 @@
+(
+"target" -> "libmshr-dev-common"
+"deps" -> { "libproj-dev" }
+"mode" -> "apt"
+"version" -> "2019.2.0~git20200924.c27eb18+dfsg1-7build1"
+"url" -> "http://fenicsproject.org"
+)

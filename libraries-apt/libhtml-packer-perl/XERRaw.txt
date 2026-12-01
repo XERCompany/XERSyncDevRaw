@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-packer-perl"
+"deps" -> { "libdigest-sha-perl"; "libregexp-reggrp-perl" }
+"mode" -> "apt"
+"version" -> "2.100000-1"
+"url" -> "https://metacpan.org/release/HTML-Packer"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libomxil-bellagio0-components-videosrc"
+"deps" -> { "libc6"; "libomxil-bellagio0" }
+"mode" -> "apt"
+"version" -> "0.1-2"
+"url" -> "http://omxil.sourceforge.net/"
+)

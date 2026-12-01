@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-gazebo-dev"
+"deps" -> { "libtinyxml2-dev"; "libignition-cmake-dev"; "libignition-common-av-dev"; "libignition-common-dev"; "libignition-fuel-tools-dev"; "libignition-gui-dev"; "libignition-math-dev"; "libignition-msgs-dev"; "libignition-plugin-dev"; "libignition-physics-dev"; "libignition-physics-heightmap-dev"; "libignition-physics-mesh-dev"; "libignition-sensors-dev"; "libignition-rendering-dev"; "libignition-transport-dev"; "libignition-utils-dev"; "libsdformat-dev"; "libignition-gazebo6-6"; "libignition-gazebo-plugins" }
+"mode" -> "apt"
+"version" -> "6.4.0+ds-0ubuntu1"
+"url" -> "http://ignitionrobotics.org/libs/gazebo"
+)

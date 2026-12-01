@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-container-default1.5-java"
+"deps" -> { "libplexus-container-default-java" }
+"mode" -> "apt"
+"version" -> "2.1.0-1"
+"url" -> "https://github.com/codehaus-plexus/plexus-containers"
+)

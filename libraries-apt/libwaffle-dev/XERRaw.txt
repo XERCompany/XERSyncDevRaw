@@ -1,0 +1,7 @@
+(
+"target" -> "libwaffle-dev"
+"deps" -> { "libegl-dev"; "libgbm-dev"; "libgl-dev"; "libudev-dev"; "libwaffle-1-0"; "libwayland-dev"; "libx11-xcb-dev" }
+"mode" -> "apt"
+"version" -> "1.7.0-2"
+"url" -> "https://waffle.freedesktop.org/"
+)

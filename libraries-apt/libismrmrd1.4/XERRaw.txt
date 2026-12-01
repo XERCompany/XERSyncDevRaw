@@ -1,0 +1,7 @@
+(
+"target" -> "libismrmrd1.4"
+"deps" -> { "libc6"; "libgcc-s1"; "libhdf5-103-1"; "libpugixml1v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.4.2.1-6"
+"url" -> "https://ismrmrd.github.io/"
+)

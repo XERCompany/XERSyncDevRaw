@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-typeahead"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.11.0+dfsg1-3"
+"url" -> "https://github.com/running-coder/jquery-typeahead"
+)

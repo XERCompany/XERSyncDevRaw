@@ -1,0 +1,7 @@
+(
+"target" -> "liballelecount-perl"
+"deps" -> { "libconst-fast-perl"; "libdevel-cover-perl"; "libfile-slurp-perl"; "libfile-which-perl"; "libipc-system-simple-perl"; "libpod-coverage-perl"; "libtest-fatal-perl"; "libtry-tiny-perl"; "libjson-perl" }
+"mode" -> "apt"
+"version" -> "4.3.0-1.1"
+"url" -> "https://github.com/cancerit/alleleCount"
+)

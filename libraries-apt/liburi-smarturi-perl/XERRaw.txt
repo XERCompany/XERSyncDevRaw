@@ -1,0 +1,7 @@
+(
+"target" -> "liburi-smarturi-perl"
+"deps" -> { "libclass-c3-componentised-perl"; "libfile-find-rule-perl"; "liblist-moreutils-perl"; "libmoose-perl"; "libnamespace-clean-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.032-2"
+"url" -> "https://metacpan.org/release/URI-SmartURI"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liballegro4.4"
+"deps" -> { "libasound2"; "libc6"; "libx11-6"; "libxcursor1"; "libxext6"; "libxpm4"; "libxxf86dga1"; "libxxf86vm1" }
+"mode" -> "apt"
+"version" -> "2:4.4.3.1-2"
+"url" -> "http://www.liballeg.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnews-nntpclient-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.37-9.1"
+"url" -> "https://metacpan.org/release/NNTPClient"
+)

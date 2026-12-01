@@ -1,0 +1,7 @@
+(
+"target" -> "libnutclient-dev"
+"deps" -> { "libnutclient0" }
+"mode" -> "apt"
+"version" -> "2.7.4-14ubuntu2"
+"url" -> "https://networkupstools.org/"
+)

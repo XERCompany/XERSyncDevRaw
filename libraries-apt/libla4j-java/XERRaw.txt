@@ -1,0 +1,7 @@
+(
+"target" -> "libla4j-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.0-3"
+"url" -> "http://la4j.org"
+)

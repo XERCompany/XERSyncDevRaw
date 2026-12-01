@@ -1,0 +1,7 @@
+(
+"target" -> "libxcb-present-dev"
+"deps" -> { "libxcb-present0"; "libxcb1-dev"; "libxcb-randr0-dev"; "libxcb-xfixes0-dev"; "libxcb-sync-dev" }
+"mode" -> "apt"
+"version" -> "1.14-3ubuntu3"
+"url" -> "https://xcb.freedesktop.org"
+)

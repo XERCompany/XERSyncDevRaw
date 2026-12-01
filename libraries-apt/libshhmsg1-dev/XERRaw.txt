@@ -1,0 +1,7 @@
+(
+"target" -> "libshhmsg1-dev"
+"deps" -> { "libshhmsg1"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "1.4.2-1"
+"url" -> "http://shh.thathost.com/"
+)

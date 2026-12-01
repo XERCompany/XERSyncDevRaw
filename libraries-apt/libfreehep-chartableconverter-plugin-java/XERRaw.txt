@@ -1,0 +1,7 @@
+(
+"target" -> "libfreehep-chartableconverter-plugin-java"
+"deps" -> { "libmaven3-core-java"; "libplexus-compiler-java" }
+"mode" -> "apt"
+"version" -> "2.0-10"
+"url" -> "http://java.freehep.org/"
+)

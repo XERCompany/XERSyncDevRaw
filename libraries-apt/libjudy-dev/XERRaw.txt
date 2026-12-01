@@ -1,0 +1,6 @@
+(
+"target" -> "libjudy-dev"
+"deps" -> { "libjudydebian1" }
+"mode" -> "apt"
+"version" -> "1.0.5-5"
+)

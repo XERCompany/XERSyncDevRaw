@@ -1,0 +1,7 @@
+(
+"target" -> "libsisu-plexus-java"
+"deps" -> { "libcdi-api-java"; "libplexus-classworlds-java"; "libplexus-component-annotations-java"; "libplexus-utils2-java"; "libsisu-inject-java" }
+"mode" -> "apt"
+"version" -> "0.3.4-3"
+"url" -> "http://www.eclipse.org/sisu/"
+)

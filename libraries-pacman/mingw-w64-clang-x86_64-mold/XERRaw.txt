@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mold"
+"deps" -> { "mingw-w64-clang-x86_64-dlfcn"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "3.0.0-4"
+"url" -> "https://github.com/rui314/mold"
+)

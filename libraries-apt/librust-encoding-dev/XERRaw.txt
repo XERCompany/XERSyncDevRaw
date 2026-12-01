@@ -1,0 +1,7 @@
+(
+"target" -> "librust-encoding-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.33-1"
+"url" -> "https://github.com/lifthrasiir/rust-encoding"
+)

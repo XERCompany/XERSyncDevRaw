@@ -1,0 +1,7 @@
+(
+"target" -> "libtorrent-dev"
+"deps" -> { "libsigc++-2.0-dev"; "libtorrent21" }
+"mode" -> "apt"
+"version" -> "0.13.8-2build2"
+"url" -> "https://rakshasa.github.io/rtorrent/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcsv-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1-2"
+"url" -> "http://sourceforge.net/projects/javacsv/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libm17n-0"
+"deps" -> { "libc6"; "libfontconfig1"; "libfreetype6"; "libfribidi0"; "libgd3"; "libotf1"; "libthai0"; "libx11-6"; "libxft2"; "libxml2"; "libxt6" }
+"mode" -> "apt"
+"version" -> "1.8.0-4"
+"url" -> "http://www.nongnu.org/m17n/"
+)

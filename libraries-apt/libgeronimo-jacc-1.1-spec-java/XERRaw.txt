@@ -1,0 +1,7 @@
+(
+"target" -> "libgeronimo-jacc-1.1-spec-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.3-1"
+"url" -> "http://geronimo.apache.org"
+)

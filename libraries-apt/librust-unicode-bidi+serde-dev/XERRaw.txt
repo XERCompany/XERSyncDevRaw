@@ -1,0 +1,6 @@
+(
+"target" -> "librust-unicode-bidi+serde-dev"
+"deps" -> { "librust-unicode-bidi-dev" }
+"mode" -> "apt"
+"version" -> "0.3.7-1"
+)

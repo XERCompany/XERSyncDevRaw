@@ -1,0 +1,7 @@
+(
+"target" -> "libgmsh-dev"
+"deps" -> { "libgmsh4.8" }
+"mode" -> "apt"
+"version" -> "4.8.4+ds2-2build1"
+"url" -> "https://gmsh.info"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-regex+unicode-gencat-dev"
+"deps" -> { "librust-regex-dev" }
+"mode" -> "apt"
+"version" -> "1.5.4-1"
+"url" -> "https://github.com/rust-lang/regex"
+)

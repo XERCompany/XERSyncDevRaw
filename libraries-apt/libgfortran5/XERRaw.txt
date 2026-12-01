@@ -1,0 +1,7 @@
+(
+"target" -> "libgfortran5"
+"deps" -> { "libc6"; "libgcc-s1"; "libquadmath0" }
+"mode" -> "apt"
+"version" -> "12.3.0-1ubuntu1~22.04.3"
+"url" -> "http://gcc.gnu.org/"
+)

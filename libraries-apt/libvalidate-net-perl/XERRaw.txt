@@ -1,0 +1,7 @@
+(
+"target" -> "libvalidate-net-perl"
+"deps" -> { "libclass-default-perl" }
+"mode" -> "apt"
+"version" -> "0.6-2.1"
+"url" -> "https://metacpan.org/release/Validate-Net"
+)

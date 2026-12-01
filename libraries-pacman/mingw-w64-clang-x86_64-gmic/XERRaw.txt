@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gmic"
+"deps" -> { "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-fftw"; "mingw-w64-clang-x86_64-graphicsmagick"; "mingw-w64-clang-x86_64-imath"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-opencv"; "mingw-w64-clang-x86_64-openexr" }
+"mode" -> "pacman"
+"version" -> "4.0.8-1"
+"url" -> "https://gmic.eu"
+)

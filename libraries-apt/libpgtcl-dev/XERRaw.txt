@@ -1,0 +1,7 @@
+(
+"target" -> "libpgtcl-dev"
+"deps" -> { "libpgtcl" }
+"mode" -> "apt"
+"version" -> "1:2.8.0-1"
+"url" -> "http://github.com/flightaware/pgtcl/"
+)

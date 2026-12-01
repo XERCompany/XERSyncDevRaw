@@ -1,0 +1,7 @@
+(
+"target" -> "libjack-jackd2-dev"
+"deps" -> { "libjack-jackd2-0" }
+"mode" -> "apt"
+"version" -> "1.9.20~dfsg-1"
+"url" -> "https://jackaudio.org/"
+)

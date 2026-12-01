@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-winfile"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "10.2.0.0-4"
+"url" -> "https://github.com/microsoft/winfile"
+)

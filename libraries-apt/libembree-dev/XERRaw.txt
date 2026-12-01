@@ -1,0 +1,7 @@
+(
+"target" -> "libembree-dev"
+"deps" -> { "libembree3-3" }
+"mode" -> "apt"
+"version" -> "3.12.2+dfsg-1"
+"url" -> "https://embree.github.io/"
+)

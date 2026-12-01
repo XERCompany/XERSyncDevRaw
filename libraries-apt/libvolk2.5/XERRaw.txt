@@ -1,0 +1,7 @@
+(
+"target" -> "libvolk2.5"
+"deps" -> { "libc6"; "liborc-0.4-0" }
+"mode" -> "apt"
+"version" -> "2.5.1-1"
+"url" -> "https://libvolk.org"
+)

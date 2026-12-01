@@ -1,0 +1,7 @@
+(
+"target" -> "libqglviewer-dev-qt5"
+"deps" -> { "libgl1-mesa-dev"; "libqglviewer2-qt5"; "libqglviewer-headers"; "libqt5opengl5-dev"; "libx11-dev"; "libxext-dev"; "libxmu-dev" }
+"mode" -> "apt"
+"version" -> "2.6.3+dfsg2-9"
+"url" -> "http://www.libqglviewer.com/"
+)

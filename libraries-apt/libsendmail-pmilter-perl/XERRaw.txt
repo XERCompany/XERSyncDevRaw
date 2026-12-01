@@ -1,0 +1,6 @@
+(
+"target" -> "libsendmail-pmilter-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.00-1.2"
+)

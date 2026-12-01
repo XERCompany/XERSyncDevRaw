@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5baloowidgets-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://projects.kde.org/baloo-widgets"
+)

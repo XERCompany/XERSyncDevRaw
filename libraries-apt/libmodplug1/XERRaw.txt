@@ -1,0 +1,7 @@
+(
+"target" -> "libmodplug1"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:0.8.9.0-3"
+"url" -> "http://modplug-xmms.sourceforge.net/"
+)

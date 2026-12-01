@@ -1,0 +1,7 @@
+(
+"target" -> "libregf-dev"
+"deps" -> { "libregf1" }
+"mode" -> "apt"
+"version" -> "20201007-2build1"
+"url" -> "https://github.com/libyal/libregf"
+)

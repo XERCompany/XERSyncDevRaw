@@ -1,0 +1,6 @@
+(
+"target" -> "librust-dyn-clone-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.2-1"
+)

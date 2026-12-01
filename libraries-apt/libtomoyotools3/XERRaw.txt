@@ -1,0 +1,7 @@
+(
+"target" -> "libtomoyotools3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.6.1-20210910-1"
+"url" -> "https://tomoyo.osdn.jp/"
+)

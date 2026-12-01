@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-rabbitmq-c"
+"deps" -> { "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-popt"; "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "0.18.1-1"
+"url" -> "https://github.com/alanxz/rabbitmq-c"
+)

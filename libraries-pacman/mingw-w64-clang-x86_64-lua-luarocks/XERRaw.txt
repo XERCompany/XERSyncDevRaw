@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-lua-luarocks"
+"deps" -> { "mingw-w64-clang-x86_64-lua" }
+"mode" -> "pacman"
+"version" -> "3.13.0-3"
+"url" -> "https://luarocks.org"
+)

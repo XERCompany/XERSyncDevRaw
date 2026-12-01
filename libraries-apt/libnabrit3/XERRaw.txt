@@ -1,0 +1,7 @@
+(
+"target" -> "libnabrit3"
+"deps" -> { "libc6"; "libnacore5" }
+"mode" -> "apt"
+"version" -> "0.5.1-2"
+"url" -> "http://naspro.sourceforge.net/"
+)

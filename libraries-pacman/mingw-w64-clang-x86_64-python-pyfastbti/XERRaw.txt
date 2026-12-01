@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pyfastbti"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.r3.da01c14-8"
+"url" -> "https://github.com/LagoLunatic/PyFastBTI"
+)

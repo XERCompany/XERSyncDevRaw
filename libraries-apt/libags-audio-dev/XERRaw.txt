@@ -1,0 +1,7 @@
+(
+"target" -> "libags-audio-dev"
+"deps" -> { "libags-dev"; "libags-audio3" }
+"mode" -> "apt"
+"version" -> "3.18.2-1"
+"url" -> "https://nongnu.org/gsequencer"
+)

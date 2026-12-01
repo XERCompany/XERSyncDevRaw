@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-sphinx-tabs"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-docutils"; "mingw-w64-clang-x86_64-python-sphinx"; "mingw-w64-clang-x86_64-python-pygments" }
+"mode" -> "pacman"
+"version" -> "3.5.0-1"
+"url" -> "https://sphinx-tabs.readthedocs.io/"
+)

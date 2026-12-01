@@ -1,0 +1,7 @@
+(
+"target" -> "libuser-agent-utils-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.21-1"
+"url" -> "http://www.bitwalker.eu/software/user-agent-utils"
+)

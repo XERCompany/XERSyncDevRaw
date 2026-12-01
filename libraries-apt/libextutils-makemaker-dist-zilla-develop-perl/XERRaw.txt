@@ -1,0 +1,7 @@
+(
+"target" -> "libextutils-makemaker-dist-zilla-develop-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.03-2"
+"url" -> "https://metacpan.org/release/ExtUtils-MakeMaker-Dist-Zilla-Develop"
+)

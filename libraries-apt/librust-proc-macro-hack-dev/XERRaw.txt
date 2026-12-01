@@ -1,0 +1,6 @@
+(
+"target" -> "librust-proc-macro-hack-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.19-1"
+)

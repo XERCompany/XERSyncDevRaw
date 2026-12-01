@@ -1,0 +1,7 @@
+(
+"target" -> "libinsighttoolkit4.13"
+"deps" -> { "libc6"; "libdouble-conversion3"; "libexpat1"; "libfftw3-double3"; "libfftw3-single3"; "libgcc-s1"; "libgdcm3.0"; "libhdf5-103-1"; "libhdf5-cpp-103-1"; "libjpeg8"; "libminc2-5.2.0"; "libniftiio2"; "libpng16-16"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.13.3withdata-dfsg2-1ubuntu1"
+"url" -> "http://www.itk.org/"
+)

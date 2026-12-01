@@ -1,0 +1,7 @@
+(
+"target" -> "libmimetic-dev"
+"deps" -> { "libmimetic0v5" }
+"mode" -> "apt"
+"version" -> "0.9.8-10"
+"url" -> "http://www.codesink.org/mimetic_mime_library.html"
+)

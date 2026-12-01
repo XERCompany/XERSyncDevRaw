@@ -1,0 +1,7 @@
+(
+"target" -> "liblink-grammar-java"
+"deps" -> { "liblink-grammar5"; "libc6" }
+"mode" -> "apt"
+"version" -> "5.10.2~dfsg-2ubuntu1"
+"url" -> "https://www.abisource.com/projects/link-grammar/"
+)

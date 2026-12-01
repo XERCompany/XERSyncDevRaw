@@ -1,0 +1,7 @@
+(
+"target" -> "libspring-jms-java"
+"deps" -> { "libgeronimo-jms-1.1-spec-java"; "libgeronimo-jta-1.2-spec-java"; "libspring-beans-java"; "libspring-messaging-java"; "libspring-transaction-java" }
+"mode" -> "apt"
+"version" -> "4.3.30-1"
+"url" -> "https://spring.io/projects/spring-framework"
+)

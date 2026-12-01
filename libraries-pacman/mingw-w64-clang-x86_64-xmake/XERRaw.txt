@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-xmake"
+"deps" -> { "mingw-w64-clang-x86_64-ncurses"; "mingw-w64-clang-x86_64-readline" }
+"mode" -> "pacman"
+"version" -> "3.1.2-1"
+"url" -> "https://xmake.io/"
+)

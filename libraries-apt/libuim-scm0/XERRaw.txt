@@ -1,0 +1,7 @@
+(
+"target" -> "libuim-scm0"
+"deps" -> { "libc6"; "libgcroots0" }
+"mode" -> "apt"
+"version" -> "1:1.8.8-9build1"
+"url" -> "https://github.com/uim/uim/wiki"
+)

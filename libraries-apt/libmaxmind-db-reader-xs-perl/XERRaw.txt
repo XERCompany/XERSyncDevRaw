@@ -1,0 +1,7 @@
+(
+"target" -> "libmaxmind-db-reader-xs-perl"
+"deps" -> { "libc6"; "libmaxminddb0"; "libmath-int128-perl"; "libmath-int64-perl"; "libmaxmind-db-common-perl"; "libmaxmind-db-reader-perl"; "libmoo-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "1.000008-1build3"
+"url" -> "https://metacpan.org/release/MaxMind-DB-Reader-XS"
+)

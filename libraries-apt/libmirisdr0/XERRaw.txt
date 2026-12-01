@@ -1,0 +1,7 @@
+(
+"target" -> "libmirisdr0"
+"deps" -> { "libc6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.0.4.59ba37-5"
+"url" -> "http://sdr.osmocom.org/trac/"
+)

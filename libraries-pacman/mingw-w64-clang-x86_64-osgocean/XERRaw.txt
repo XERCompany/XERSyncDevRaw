@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-osgocean"
+"deps" -> { "mingw-w64-clang-x86_64-fftw"; "mingw-w64-clang-x86_64-OpenSceneGraph" }
+"mode" -> "pacman"
+"version" -> "1.0.1.r164-2"
+"url" -> "https://github.com/kbale/osgocean/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblist-someutils-perl"
+"deps" -> { "libmodule-implementation-perl" }
+"mode" -> "apt"
+"version" -> "0.58-1"
+"url" -> "https://metacpan.org/release/List-SomeUtils"
+)

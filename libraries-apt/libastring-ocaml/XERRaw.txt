@@ -1,0 +1,7 @@
+(
+"target" -> "libastring-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.5-1build2"
+"url" -> "http://erratique.ch/software/astring"
+)

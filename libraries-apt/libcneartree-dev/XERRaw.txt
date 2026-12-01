@@ -1,0 +1,7 @@
+(
+"target" -> "libcneartree-dev"
+"deps" -> { "libcneartree7" }
+"mode" -> "apt"
+"version" -> "5.1.1+dfsg1-1"
+"url" -> "http://neartree.sourceforge.net/"
+)

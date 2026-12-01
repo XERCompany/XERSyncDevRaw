@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-uri-bytestring-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.3.2.2-1build3"
+"url" -> "https://github.com/Soostone/uri-bytestring"
+)

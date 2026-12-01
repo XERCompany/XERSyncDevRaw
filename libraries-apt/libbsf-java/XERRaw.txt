@@ -1,0 +1,7 @@
+(
+"target" -> "libbsf-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:2.4.0-8"
+"url" -> "http://commons.apache.org/bsf"
+)

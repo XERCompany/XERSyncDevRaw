@@ -1,0 +1,7 @@
+(
+"target" -> "libgcu0v5"
+"deps" -> { "libc6"; "libcairo2"; "libgcc-s1"; "libgdk-pixbuf-2.0-0"; "libgl1"; "libglib2.0-0"; "libgoffice-0.10-10"; "libgsf-1-114"; "libgtk-3-0"; "libopenbabel7"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libstdc++6"; "libx11-6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.14.17-6.1"
+"url" -> "http://www.nongnu.org/gchemutils/"
+)

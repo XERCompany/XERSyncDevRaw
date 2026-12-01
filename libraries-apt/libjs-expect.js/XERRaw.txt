@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-expect.js"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.1+dfsg+~0.3.29-2"
+"url" -> "https://github.com/LearnBoost/expect.js"
+)

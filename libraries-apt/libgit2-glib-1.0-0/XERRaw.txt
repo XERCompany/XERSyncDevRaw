@@ -1,0 +1,7 @@
+(
+"target" -> "libgit2-glib-1.0-0"
+"deps" -> { "libc6"; "libgit2-1.1"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "1.0.0.1-1"
+"url" -> "https://wiki.gnome.org/Projects/Libgit2-glib"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-jupyter-events"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-click"; "mingw-w64-clang-x86_64-python-jsonschema"; "mingw-w64-clang-x86_64-python-json-logger"; "mingw-w64-clang-x86_64-python-referencing"; "mingw-w64-clang-x86_64-python-rfc3339-validator"; "mingw-w64-clang-x86_64-python-rfc3986-validator"; "mingw-w64-clang-x86_64-python-rich"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-traitlets"; "mingw-w64-clang-x86_64-python-yaml" }
+"mode" -> "pacman"
+"version" -> "0.12.1-1"
+"url" -> "https://jupyter-events.readthedocs.io/"
+)

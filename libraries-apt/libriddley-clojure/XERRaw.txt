@@ -1,0 +1,7 @@
+(
+"target" -> "libriddley-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.2.0-2"
+"url" -> "https://github.com/ztellman/riddley"
+)

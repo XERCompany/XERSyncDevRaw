@@ -1,0 +1,7 @@
+(
+"target" -> "libdart-gui-dev"
+"deps" -> { "libdart-dev"; "libdart-utils-dev"; "libdart-gui6.12"; "libxi-dev"; "libxmu-dev" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-sphinx"
+"deps" -> { "mingw-w64-x86_64-python-babel"; "mingw-w64-x86_64-python-colorama"; "mingw-w64-x86_64-python-docutils"; "mingw-w64-x86_64-python-imagesize"; "mingw-w64-x86_64-python-jinja"; "mingw-w64-x86_64-python-packaging"; "mingw-w64-x86_64-python-pygments"; "mingw-w64-x86_64-python-requests"; "mingw-w64-x86_64-python-roman-numerals"; "mingw-w64-x86_64-python-snowballstemmer"; "mingw-w64-x86_64-python-sphinx-alabaster-theme"; "mingw-w64-x86_64-python-sphinxcontrib-applehelp"; "mingw-w64-x86_64-python-sphinxcontrib-devhelp"; "mingw-w64-x86_64-python-sphinxcontrib-htmlhelp"; "mingw-w64-x86_64-python-sphinxcontrib-jsmath"; "mingw-w64-x86_64-python-sphinxcontrib-qthelp"; "mingw-w64-x86_64-python-sphinxcontrib-serializinghtml" }
+"mode" -> "pacman"
+"version" -> "9.2.0-1"
+"url" -> "https://www.sphinx-doc.org/"
+)

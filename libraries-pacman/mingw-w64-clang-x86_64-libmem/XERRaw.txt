@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libmem"
+"deps" -> { "mingw-w64-clang-x86_64-capstone"; "mingw-w64-clang-x86_64-keystone" }
+"mode" -> "pacman"
+"version" -> "5.1.5-1"
+"url" -> "https://github.com/rdbo/libmem/"
+)

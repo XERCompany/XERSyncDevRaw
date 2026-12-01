@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-byte-order-prof"
+"deps" -> { "libghc-byte-order-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2.0-2build1"
+"url" -> "https://github.com/andrewthad/byte-order"
+)

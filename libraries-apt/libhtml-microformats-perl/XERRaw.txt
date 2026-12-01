@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-microformats-perl"
+"deps" -> { "libdatetime-format-builder-perl"; "libdatetime-format-natural-perl"; "libdatetime-format-strptime-perl"; "libdatetime-perl"; "libdatetime-set-perl"; "libhtml-html5-parser-perl"; "libhtml-html5-sanity-perl"; "libhttp-date-perl"; "libjson-perl"; "liblocale-codes-perl"; "libmodule-pluggable-perl"; "librdf-trine-perl"; "librole-commons-perl"; "liburi-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.105-6"
+"url" -> "https://metacpan.org/release/HTML-Microformats"
+)

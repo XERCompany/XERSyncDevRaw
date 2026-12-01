@@ -1,0 +1,7 @@
+(
+"target" -> "libopencv-features2d-dev"
+"deps" -> { "libopencv-features2d4.5d"; "libopencv-flann-dev"; "libopencv-highgui-dev"; "libopencv-ml-dev" }
+"mode" -> "apt"
+"version" -> "4.5.4+dfsg-9ubuntu4"
+"url" -> "https://opencv.org"
+)

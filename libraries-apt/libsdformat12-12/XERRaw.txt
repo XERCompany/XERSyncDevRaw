@@ -1,0 +1,7 @@
+(
+"target" -> "libsdformat12-12"
+"deps" -> { "libc6"; "libgcc-s1"; "libignition-math6-6"; "libstdc++6"; "libtinyxml2-9"; "liburdfdom-model3.0" }
+"mode" -> "apt"
+"version" -> "12.3.0+ds-2"
+"url" -> "http://sdformat.org"
+)

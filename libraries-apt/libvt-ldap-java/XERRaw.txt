@@ -1,0 +1,7 @@
+(
+"target" -> "libvt-ldap-java"
+"deps" -> { "libcommons-cli-java"; "libcommons-codec-java"; "libcommons-logging-java"; "libdom4j-java" }
+"mode" -> "apt"
+"version" -> "3.3.8-4"
+"url" -> "http://code.google.com/p/vt-middleware/wiki/vtldap"
+)

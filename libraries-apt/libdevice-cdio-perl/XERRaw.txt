@@ -1,0 +1,7 @@
+(
+"target" -> "libdevice-cdio-perl"
+"deps" -> { "libc6"; "libcdio19"; "libiso9660-11" }
+"mode" -> "apt"
+"version" -> "2.0.0-1build5"
+"url" -> "https://metacpan.org/release/Device-Cdio"
+)

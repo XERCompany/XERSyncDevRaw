@@ -1,0 +1,7 @@
+(
+"target" -> "libtools-analyzer-jvm-clojure"
+"deps" -> { "libasm-java"; "libclojure-java"; "libcore-memoize-clojure"; "libtools-analyzer-clojure"; "libtools-reader-clojure"; "libcore-cache-clojure" }
+"mode" -> "apt"
+"version" -> "1.1.0-2"
+"url" -> "https://github.com/clojure/tools.analyzer.jvm"
+)

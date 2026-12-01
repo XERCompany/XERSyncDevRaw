@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-wordlist-hanekomu-perl"
+"deps" -> { "libtest-spelling-perl" }
+"mode" -> "apt"
+"version" -> "1.132680-2.1"
+"url" -> "https://metacpan.org/release/Pod-Wordlist-hanekomu"
+)

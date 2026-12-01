@@ -1,0 +1,7 @@
+(
+"target" -> "libpython-all-dbg"
+"deps" -> { "libpython2-dbg"; "libpython2.7-dbg" }
+"mode" -> "apt"
+"version" -> "2.7.18-3"
+"url" -> "https://www.python.org/"
+)

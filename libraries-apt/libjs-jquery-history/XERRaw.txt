@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-history"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "12-3"
+"url" -> "http://tkyk.github.com/jquery-history-plugin/"
+)

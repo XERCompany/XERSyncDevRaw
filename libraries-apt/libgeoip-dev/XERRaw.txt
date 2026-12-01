@@ -1,0 +1,7 @@
+(
+"target" -> "libgeoip-dev"
+"deps" -> { "libgeoip1" }
+"mode" -> "apt"
+"version" -> "1.6.12-8"
+"url" -> "https://www.maxmind.com/"
+)

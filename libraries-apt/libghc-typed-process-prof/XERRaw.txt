@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-typed-process-prof"
+"deps" -> { "libghc-typed-process-dev" }
+"mode" -> "apt"
+"version" -> "0.2.6.0-1build2"
+"url" -> "https://haskell-lang.org/library/typed-process"
+)

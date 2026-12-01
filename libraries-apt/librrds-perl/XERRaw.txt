@@ -1,0 +1,7 @@
+(
+"target" -> "librrds-perl"
+"deps" -> { "libc6"; "librrd8" }
+"mode" -> "apt"
+"version" -> "1.7.2-3ubuntu6"
+"url" -> "https://oss.oetiker.ch/rrdtool/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libexception-handler-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.004-2.1"
+"url" -> "https://metacpan.org/release/Exception-Handler"
+)

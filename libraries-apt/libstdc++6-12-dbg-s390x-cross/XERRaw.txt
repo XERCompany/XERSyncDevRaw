@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++6-12-dbg-s390x-cross"
+"deps" -> { "libstdc++6-s390x-cross"; "libc6-s390x-cross"; "libgcc-s1-s390x-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

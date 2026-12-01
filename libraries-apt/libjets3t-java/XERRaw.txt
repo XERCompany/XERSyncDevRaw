@@ -1,0 +1,7 @@
+(
+"target" -> "libjets3t-java"
+"deps" -> { "libaxis-java"; "libcommons-codec-java"; "libcommons-httpclient-java"; "libcommons-logging-java"; "libjava-xmlbuilder-java" }
+"mode" -> "apt"
+"version" -> "0.8.1+dfsg-4"
+"url" -> "https://jets3t.s3.amazonaws.com/index.html"
+)

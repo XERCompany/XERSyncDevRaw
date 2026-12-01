@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sox"
+"deps" -> { "mingw-w64-clang-x86_64-flac"; "mingw-w64-clang-x86_64-gsm"; "mingw-w64-clang-x86_64-id3lib"; "mingw-w64-clang-x86_64-lame"; "mingw-w64-clang-x86_64-libao"; "mingw-w64-clang-x86_64-libid3tag"; "mingw-w64-clang-x86_64-libmad"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libsndfile"; "mingw-w64-clang-x86_64-libltdl"; "mingw-w64-clang-x86_64-libvorbis"; "mingw-w64-clang-x86_64-opencore-amr"; "mingw-w64-clang-x86_64-opusfile"; "mingw-w64-clang-x86_64-twolame"; "mingw-w64-clang-x86_64-vo-amrwbenc"; "mingw-w64-clang-x86_64-wavpack" }
+"mode" -> "pacman"
+"version" -> "14.4.2.r3239.f3094754-2"
+"url" -> "https://sourceforge.net/projects/sox/"
+)

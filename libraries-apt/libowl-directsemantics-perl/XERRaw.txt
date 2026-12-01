@@ -1,0 +1,7 @@
+(
+"target" -> "libowl-directsemantics-perl"
+"deps" -> { "libmodule-pluggable-perl"; "libmoose-perl"; "librdf-trine-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.001-3"
+"url" -> "https://metacpan.org/release/OWL-DirectSemantics"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libmlpcap-ocaml"
+"deps" -> { "libc6"; "libffcall1b"; "libpcap0.8" }
+"mode" -> "apt"
+"version" -> "0.9-20build1"
+)

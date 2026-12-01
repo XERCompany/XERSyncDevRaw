@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-binary-orphans-prof"
+"deps" -> { "libghc-binary-orphans-dev" }
+"mode" -> "apt"
+"version" -> "1.0.1-3build2"
+"url" -> "https://hackage.haskell.org/package/binary-orphans"
+)

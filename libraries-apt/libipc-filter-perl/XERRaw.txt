@@ -1,0 +1,7 @@
+(
+"target" -> "libipc-filter-perl"
+"deps" -> { "libipc-signal-perl" }
+"mode" -> "apt"
+"version" -> "0.004-2.1"
+"url" -> "https://metacpan.org/release/IPC-Filter"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-texlive-pstricks"
+"deps" -> { "mingw-w64-clang-x86_64-texlive-core"; "mingw-w64-clang-x86_64-texlive-plain-generic" }
+"mode" -> "pacman"
+"version" -> "2026.20261120-1"
+"url" -> "https://tug.org/texlive/"
+)

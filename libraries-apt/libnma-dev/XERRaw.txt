@@ -1,0 +1,7 @@
+(
+"target" -> "libnma-dev"
+"deps" -> { "libnma0"; "libnm-dev" }
+"mode" -> "apt"
+"version" -> "1.8.34-1ubuntu1"
+"url" -> "https://www.gnome.org/projects/NetworkManager/"
+)

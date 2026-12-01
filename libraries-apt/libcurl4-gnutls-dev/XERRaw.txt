@@ -1,0 +1,7 @@
+(
+"target" -> "libcurl4-gnutls-dev"
+"deps" -> { "libcurl3-gnutls" }
+"mode" -> "apt"
+"version" -> "7.81.0-1ubuntu1.30"
+"url" -> "https://curl.haxx.se"
+)

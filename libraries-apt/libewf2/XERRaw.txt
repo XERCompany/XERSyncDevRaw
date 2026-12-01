@@ -1,0 +1,7 @@
+(
+"target" -> "libewf2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "20140807-2ubuntu2"
+"url" -> "https://github.com/libyal/libewf-legacy"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5crash5"
+"deps" -> { "libc6"; "libkf5coreaddons5"; "libkf5windowsystem5"; "libqt5core5a"; "libqt5gui5"; "libqt5x11extras5"; "libstdc++6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kcrash"
+)

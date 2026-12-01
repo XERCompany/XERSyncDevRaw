@@ -1,0 +1,7 @@
+(
+"target" -> "libclaws-mail-dev"
+"deps" -> { "libssl-dev"; "libenchant-2-dev" }
+"mode" -> "apt"
+"version" -> "4.0.0-3"
+"url" -> "https://www.claws-mail.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgexiv2-dev"
+"deps" -> { "libexiv2-dev"; "libgexiv2-2"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.14.0-1build1"
+"url" -> "https://wiki.gnome.org/Projects/gexiv2"
+)

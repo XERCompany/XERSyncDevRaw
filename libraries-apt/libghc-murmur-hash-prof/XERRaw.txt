@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-murmur-hash-prof"
+"deps" -> { "libghc-murmur-hash-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.9-4build2"
+"url" -> "http://github.com/nominolo/murmur-hash"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-objectdriver-perl"
+"deps" -> { "libclass-accessor-perl"; "libclass-data-inheritable-perl"; "libclass-trigger-perl"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "0.21-1"
+"url" -> "https://metacpan.org/release/Data-ObjectDriver"
+)

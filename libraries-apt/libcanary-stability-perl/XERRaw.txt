@@ -1,0 +1,7 @@
+(
+"target" -> "libcanary-stability-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2006-2"
+"url" -> "http://software.schmorp.de/pkg/Canary-Stability.html"
+)

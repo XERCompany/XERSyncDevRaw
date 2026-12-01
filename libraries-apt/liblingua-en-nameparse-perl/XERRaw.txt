@@ -1,0 +1,7 @@
+(
+"target" -> "liblingua-en-nameparse-perl"
+"deps" -> { "libparse-recdescent-perl" }
+"mode" -> "apt"
+"version" -> "1.38-1"
+"url" -> "https://metacpan.org/release/Lingua-EN-NameParse"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-hiredis"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "3.5.0-1"
+"url" -> "https://github.com/redis/hiredis-py"
+)

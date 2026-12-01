@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tcl-nsf"
+"deps" -> { "mingw-w64-clang-x86_64-tcl" }
+"mode" -> "pacman"
+"version" -> "2.4.0-1"
+"url" -> "https://next-scripting.org"
+)

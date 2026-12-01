@@ -1,0 +1,7 @@
+(
+"target" -> "libdancer-plugin-email-perl"
+"deps" -> { "libauthen-sasl-perl"; "libdancer-perl"; "libemail-date-format-perl"; "libemail-sender-perl"; "libfile-type-perl"; "libmime-tools-perl"; "libnet-smtp-ssl-perl"; "libnet-ssleay-perl" }
+"mode" -> "apt"
+"version" -> "1.0400-1.1"
+"url" -> "https://metacpan.org/release/Dancer-Plugin-Email"
+)

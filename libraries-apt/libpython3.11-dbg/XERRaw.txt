@@ -1,0 +1,6 @@
+(
+"target" -> "libpython3.11-dbg"
+"deps" -> { "libpython3.11-stdlib"; "libbz2-1.0"; "libc6"; "libcrypt1"; "libdb5.3"; "libexpat1"; "libffi8"; "liblzma5"; "libmpdec3"; "libncursesw6"; "libnsl2"; "libreadline8"; "libsqlite3-0"; "libssl3"; "libtinfo6"; "libtirpc3"; "libuuid1" }
+"mode" -> "apt"
+"version" -> "3.11.0~rc1-1~22.04.1"
+)

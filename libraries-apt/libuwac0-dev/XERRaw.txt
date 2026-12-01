@@ -1,0 +1,7 @@
+(
+"target" -> "libuwac0-dev"
+"deps" -> { "libuwac0-0" }
+"mode" -> "apt"
+"version" -> "2.6.1+dfsg1-3ubuntu2.11"
+"url" -> "https://www.freerdp.com/"
+)

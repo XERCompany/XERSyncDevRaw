@@ -1,0 +1,7 @@
+(
+"target" -> "librust-stacker-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.9-1"
+"url" -> "https://github.com/rust-lang/stacker"
+)

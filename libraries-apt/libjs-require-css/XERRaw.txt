@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-require-css"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "0.1.10+ds-2.1"
+"url" -> "https://github.com/guybedford/require-css"
+)

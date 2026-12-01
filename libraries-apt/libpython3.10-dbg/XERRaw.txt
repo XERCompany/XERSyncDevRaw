@@ -1,0 +1,6 @@
+(
+"target" -> "libpython3.10-dbg"
+"deps" -> { "libpython3.10-stdlib"; "libbz2-1.0"; "libc6"; "libcrypt1"; "libdb5.3"; "libexpat1"; "libffi8"; "liblzma5"; "libmpdec3"; "libncursesw6"; "libnsl2"; "libreadline8"; "libsqlite3-0"; "libssl3"; "libtinfo6"; "libtirpc3"; "libuuid1" }
+"mode" -> "apt"
+"version" -> "3.10.12-1~22.04.18"
+)

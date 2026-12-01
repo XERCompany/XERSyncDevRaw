@@ -1,0 +1,7 @@
+(
+"target" -> "libstfl0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.22-3build1"
+"url" -> "http://www.clifford.at/stfl/"
+)

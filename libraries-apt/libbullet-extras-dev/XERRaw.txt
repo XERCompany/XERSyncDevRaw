@@ -1,0 +1,7 @@
+(
+"target" -> "libbullet-extras-dev"
+"deps" -> { "libbullet-extras3.06" }
+"mode" -> "apt"
+"version" -> "3.06+dfsg-4build2"
+"url" -> "http://www.bulletphysics.org/"
+)

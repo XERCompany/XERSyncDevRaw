@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-sensors6-logical-camera6"
+"deps" -> { "libc6"; "libgcc-s1"; "libignition-common4-4"; "libignition-math6-6"; "libignition-sensors6-6"; "libignition-transport11-11"; "libprotobuf23"; "libsdformat12-12"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.1.0+ds-0ubuntu1"
+"url" -> "https://ignitionrobotics.org/libs/sensors"
+)

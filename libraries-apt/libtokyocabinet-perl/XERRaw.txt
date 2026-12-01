@@ -1,0 +1,7 @@
+(
+"target" -> "libtokyocabinet-perl"
+"deps" -> { "libc6"; "libtokyocabinet9" }
+"mode" -> "apt"
+"version" -> "1.34-2build8"
+"url" -> "http://fallabs.com/tokyocabinet/"
+)

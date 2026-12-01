@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-csv-xs-perl"
+"deps" -> { "libc6"; "libencode-perl" }
+"mode" -> "apt"
+"version" -> "1.47-1build1"
+"url" -> "https://metacpan.org/release/Text-CSV_XS"
+)

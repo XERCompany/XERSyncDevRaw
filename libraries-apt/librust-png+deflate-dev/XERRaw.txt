@@ -1,0 +1,6 @@
+(
+"target" -> "librust-png+deflate-dev"
+"deps" -> { "librust-png-dev" }
+"mode" -> "apt"
+"version" -> "0.15.0-1"
+)

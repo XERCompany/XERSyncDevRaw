@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libmspack"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.12-1"
+"url" -> "https://www.cabextract.org.uk/libmspack"
+)

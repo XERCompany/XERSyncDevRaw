@@ -1,0 +1,7 @@
+(
+"target" -> "libmovit8"
+"deps" -> { "libc6"; "libepoxy0"; "libfftw3-double3"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.6.3-5build1"
+"url" -> "http://movit.sesse.net/"
+)

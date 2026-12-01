@@ -1,0 +1,7 @@
+(
+"target" -> "libfreeimage3"
+"deps" -> { "libc6"; "libgcc-s1"; "libilmbase25"; "libjpeg8"; "libjxr0"; "libopenexr25"; "libopenjp2-7"; "libpng16-16"; "libraw20"; "libstdc++6"; "libtiff5"; "libwebp7"; "libwebpmux3" }
+"mode" -> "apt"
+"version" -> "3.18.0+ds2-6ubuntu5"
+"url" -> "http://freeimage.sourceforge.net/"
+)

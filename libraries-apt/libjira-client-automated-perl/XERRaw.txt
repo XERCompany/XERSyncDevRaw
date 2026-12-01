@@ -1,0 +1,7 @@
+(
+"target" -> "libjira-client-automated-perl"
+"deps" -> { "libdata-dump-perl"; "libjson-perl"; "libjson-xs-perl"; "liblwp-protocol-https-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.90-1"
+"url" -> "https://metacpan.org/release/JIRA-Client-Automated"
+)

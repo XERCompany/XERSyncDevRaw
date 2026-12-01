@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-regexpr-prof"
+"deps" -> { "libghc-regexpr-dev" }
+"mode" -> "apt"
+"version" -> "0.5.4-15build2"
+"url" -> "http://homepage3.nifty.com/salamander/second/projects/regexpr/"
+)

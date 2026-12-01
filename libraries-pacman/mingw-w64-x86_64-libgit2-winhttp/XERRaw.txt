@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-libgit2-winhttp"
+"deps" -> { "mingw-w64-x86_64-http-parser"; "mingw-w64-x86_64-libssh2"; "mingw-w64-x86_64-libiconv"; "mingw-w64-x86_64-pcre2"; "mingw-w64-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.9.7-3"
+"url" -> "https://libgit2.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-view-component-subinclude-perl"
+"deps" -> { "libcatalyst-action-renderview-perl"; "libcatalyst-perl"; "libcatalyst-plugin-subrequest-perl"; "liblist-moreutils-perl"; "libmoose-perl"; "libmoosex-types-perl"; "libwww-perl"; "libclass-load-perl" }
+"mode" -> "apt"
+"version" -> "0.10-3"
+"url" -> "https://metacpan.org/release/Catalyst-View-Component-SubInclude"
+)

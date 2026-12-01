@@ -1,0 +1,7 @@
+(
+"target" -> "librosbag-storage-dev"
+"deps" -> { "librosbag-storage4d"; "libconsole-bridge-dev"; "libboost-date-time-dev"; "libboost-filesystem-dev"; "libboost-program-options-dev"; "libboost-regex-dev"; "libroslz4-dev"; "libbz2-dev"; "libgpgme-dev" }
+"mode" -> "apt"
+"version" -> "1.15.14+ds-2build2"
+"url" -> "https://wiki.ros.org/ros_comm"
+)

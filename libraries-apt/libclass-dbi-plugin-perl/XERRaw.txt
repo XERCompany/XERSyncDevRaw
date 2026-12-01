@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-dbi-plugin-perl"
+"deps" -> { "libclass-dbi-perl" }
+"mode" -> "apt"
+"version" -> "0.03-6.1"
+"url" -> "https://metacpan.org/release/Class-DBI-Plugin"
+)

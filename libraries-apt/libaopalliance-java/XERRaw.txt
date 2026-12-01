@@ -1,0 +1,7 @@
+(
+"target" -> "libaopalliance-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20070526-6"
+"url" -> "http://aopalliance.sourceforge.net/"
+)

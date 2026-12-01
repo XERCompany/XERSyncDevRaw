@@ -1,0 +1,7 @@
+(
+"target" -> "libouch-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0501-1"
+"url" -> "https://metacpan.org/release/Ouch"
+)

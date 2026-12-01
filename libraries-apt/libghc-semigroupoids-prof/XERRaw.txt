@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-semigroupoids-prof"
+"deps" -> { "libghc-semigroupoids-dev" }
+"mode" -> "apt"
+"version" -> "5.3.4-1build2"
+"url" -> "http://github.com/ekmett/semigroupoids"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hsh-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.1.3-4build2"
+"url" -> "http://software.complete.org/hsh"
+)

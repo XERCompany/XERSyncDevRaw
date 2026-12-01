@@ -1,0 +1,7 @@
+(
+"target" -> "libgemmlowp-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0~git20200506.fda83bd-1"
+"url" -> "https://github.com/google/gemmlowp"
+)

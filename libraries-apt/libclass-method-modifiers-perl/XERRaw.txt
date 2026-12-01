@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-method-modifiers-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.13-1"
+"url" -> "https://metacpan.org/release/Class-Method-Modifiers"
+)

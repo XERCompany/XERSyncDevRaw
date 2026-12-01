@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5gstreamerui-1.0-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5glib-2.0-0"; "libqt5gstreamer-1.0-0"; "libqt5gui5"; "libqt5opengl5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.2.0-5.1"
+"url" -> "https://gstreamer.freedesktop.org"
+)

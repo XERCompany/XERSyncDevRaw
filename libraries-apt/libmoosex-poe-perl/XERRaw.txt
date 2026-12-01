@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-poe-perl"
+"deps" -> { "libmoose-perl"; "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "0.215-2"
+"url" -> "https://metacpan.org/release/MooseX-POE"
+)

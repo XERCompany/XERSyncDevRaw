@@ -1,0 +1,7 @@
+(
+"target" -> "libbindex-java"
+"deps" -> { "libfelix-osgi-obr-java"; "libkxml2-java"; "libosgi-core-java" }
+"mode" -> "apt"
+"version" -> "2.2+svn101-4"
+"url" -> "http://www.osgi.org/Repository/BIndex"
+)

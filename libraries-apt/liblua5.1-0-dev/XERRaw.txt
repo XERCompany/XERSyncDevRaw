@@ -1,0 +1,7 @@
+(
+"target" -> "liblua5.1-0-dev"
+"deps" -> { "liblua5.1-0"; "libc6-dev"; "libreadline-dev" }
+"mode" -> "apt"
+"version" -> "5.1.5-8.1build4"
+"url" -> "http://www.lua.org"
+)

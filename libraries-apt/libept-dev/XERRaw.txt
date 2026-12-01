@@ -1,0 +1,6 @@
+(
+"target" -> "libept-dev"
+"deps" -> { "libept1.6.0"; "libapt-pkg-dev"; "libxapian-dev" }
+"mode" -> "apt"
+"version" -> "1.2.1"
+)

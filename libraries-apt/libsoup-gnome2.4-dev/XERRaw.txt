@@ -1,0 +1,7 @@
+(
+"target" -> "libsoup-gnome2.4-dev"
+"deps" -> { "libsoup-gnome2.4-1"; "libsoup2.4-dev" }
+"mode" -> "apt"
+"version" -> "2.74.2-3ubuntu0.10"
+"url" -> "https://wiki.gnome.org/Projects/libsoup"
+)

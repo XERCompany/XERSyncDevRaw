@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-options-perl"
+"deps" -> { "libdata-record-perl"; "libgetopt-long-descriptive-perl"; "libintl-perl"; "libjson-maybexs-perl"; "libmodule-runtime-perl"; "libmoo-perl"; "libmoox-configfromfile-perl"; "libmoox-locale-passthrough-perl"; "libmro-compat-perl"; "libpath-class-perl"; "libregexp-common-perl"; "libstrictures-perl"; "libunicode-linebreak-perl" }
+"mode" -> "apt"
+"version" -> "4.103-3"
+"url" -> "https://tasks.celogeek.com/projects/perl-modules-moox-options"
+)

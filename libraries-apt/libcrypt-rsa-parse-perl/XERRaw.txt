@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-rsa-parse-perl"
+"deps" -> { "libclass-accessor-perl"; "libconvert-asn1-perl"; "libcrypt-format-perl" }
+"mode" -> "apt"
+"version" -> "0.044-1"
+"url" -> "https://metacpan.org/release/Crypt-RSA-Parse"
+)

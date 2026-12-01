@@ -1,0 +1,7 @@
+(
+"target" -> "libharfbuzz-icu0"
+"deps" -> { "libc6"; "libharfbuzz0b"; "libicu70" }
+"mode" -> "apt"
+"version" -> "2.7.4-1ubuntu3.2"
+"url" -> "https://www.freedesktop.org/wiki/Software/HarfBuzz"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgmm++-dev"
+"deps" -> { "libmumps-dev" }
+"mode" -> "apt"
+"version" -> "5.3+dfsg1-4ubuntu1"
+"url" -> "http://getfem.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libarrayfire-opencl3"
+"deps" -> { "libblas3"; "libc6"; "libclblas2"; "libclfft2"; "libfreeimage3"; "libgcc-s1"; "liblapacke"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.3.2+dfsg1-4ubuntu4"
+"url" -> "http://arrayfire.com/"
+)

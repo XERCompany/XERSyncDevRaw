@@ -1,0 +1,7 @@
+(
+"target" -> "librust-dotenv+clap-dev"
+"deps" -> { "librust-dotenv-dev" }
+"mode" -> "apt"
+"version" -> "0.15.0-2build1"
+"url" -> "https://github.com/dotenv-rs/dotenv"
+)

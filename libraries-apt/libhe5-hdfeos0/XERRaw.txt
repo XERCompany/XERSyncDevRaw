@@ -1,0 +1,7 @@
+(
+"target" -> "libhe5-hdfeos0"
+"deps" -> { "libc6"; "libgctp-2.0.0"; "libhdf5-103-1"; "libhdf5-hl-100" }
+"mode" -> "apt"
+"version" -> "5.1.16.dfsg.1-4"
+"url" -> "https://www.hdfeos.org"
+)

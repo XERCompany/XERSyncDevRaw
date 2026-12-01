@@ -1,0 +1,7 @@
+(
+"target" -> "libjutils-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20100502+dfsg-5"
+"url" -> "https://java.net/projects/jutils"
+)

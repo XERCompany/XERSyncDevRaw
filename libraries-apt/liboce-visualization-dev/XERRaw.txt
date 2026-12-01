@@ -1,0 +1,7 @@
+(
+"target" -> "liboce-visualization-dev"
+"deps" -> { "liboce-foundation-dev"; "liboce-modeling-dev"; "liboce-ocaf-lite-dev"; "liboce-visualization11"; "libx11-dev"; "libxmu-dev"; "libxext-dev"; "libfreetype6-dev"; "libgl1-mesa-dev"; "libglu1-mesa-dev"; "libgl2ps-dev"; "libfreeimage-dev" }
+"mode" -> "apt"
+"version" -> "0.18.3-2"
+"url" -> "https://github.com/tpaviot/oce/wiki"
+)

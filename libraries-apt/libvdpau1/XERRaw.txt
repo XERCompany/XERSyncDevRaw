@@ -1,0 +1,7 @@
+(
+"target" -> "libvdpau1"
+"deps" -> { "libc6"; "libx11-6"; "libxext6" }
+"mode" -> "apt"
+"version" -> "1.4-3build2"
+"url" -> "https://gitlab.freedesktop.org/vdpau/libvdpau"
+)

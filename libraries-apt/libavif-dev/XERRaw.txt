@@ -1,0 +1,7 @@
+(
+"target" -> "libavif-dev"
+"deps" -> { "libavif13" }
+"mode" -> "apt"
+"version" -> "0.9.3-3"
+"url" -> "https://github.com/AOMediaCodec/libavif"
+)

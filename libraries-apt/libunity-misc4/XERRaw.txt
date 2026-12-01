@@ -1,0 +1,7 @@
+(
+"target" -> "libunity-misc4"
+"deps" -> { "libc6"; "libcairo2"; "libglib2.0-0"; "libgtk-3-0"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "4.0.5+14.04.20140115-0ubuntu3"
+"url" -> "https://launchpad.net/libunity-misc"
+)

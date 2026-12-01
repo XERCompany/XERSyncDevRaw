@@ -1,0 +1,7 @@
+(
+"target" -> "libhocr0"
+"deps" -> { "libc6"; "libfftw3-double3"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk2.0-0"; "libtiff5" }
+"mode" -> "apt"
+"version" -> "0.10.18-3.2build1"
+"url" -> "https://sourceforge.net/projects/hocr.berlios/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libupnp-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.4+triplea-1.1"
+"url" -> "http://sourceforge.net/p/triplea/code/HEAD/tree/upnp/"
+)

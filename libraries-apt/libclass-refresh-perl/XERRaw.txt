@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-refresh-perl"
+"deps" -> { "libclass-load-perl"; "libclass-unload-perl"; "libdevel-overrideglobalrequire-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.07-2"
+"url" -> "https://metacpan.org/release/Class-Refresh"
+)

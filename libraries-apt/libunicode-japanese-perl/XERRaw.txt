@@ -1,0 +1,7 @@
+(
+"target" -> "libunicode-japanese-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.49-1build7"
+"url" -> "https://metacpan.org/release/Unicode-Japanese"
+)

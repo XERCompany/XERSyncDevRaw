@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5-ukui-style1"
+"deps" -> { "libglib2.0-0"; "libqt5widgets5"; "libgsettings-qt1"; "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.8-1build1"
+"url" -> "https://www.ukui.org"
+)

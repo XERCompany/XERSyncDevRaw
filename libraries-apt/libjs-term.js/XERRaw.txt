@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-term.js"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.7-3"
+"url" -> "https://github.com/chjj/term.js"
+)

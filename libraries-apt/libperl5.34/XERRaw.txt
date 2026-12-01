@@ -1,0 +1,7 @@
+(
+"target" -> "libperl5.34"
+"deps" -> { "libbz2-1.0"; "libc6"; "libcrypt1"; "libdb5.3"; "libgdbm-compat4"; "libgdbm6" }
+"mode" -> "apt"
+"version" -> "5.34.0-3ubuntu1.10"
+"url" -> "http://dev.perl.org/perl5/"
+)

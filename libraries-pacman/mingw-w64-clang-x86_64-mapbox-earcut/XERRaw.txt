@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mapbox-earcut"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-numpy" }
+"mode" -> "pacman"
+"version" -> "1.0.3-5"
+"url" -> "https://github.com/skogler/mapbox_earcut_python"
+)

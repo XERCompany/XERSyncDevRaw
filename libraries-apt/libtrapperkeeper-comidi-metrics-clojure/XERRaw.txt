@@ -1,0 +1,7 @@
+(
+"target" -> "libtrapperkeeper-comidi-metrics-clojure"
+"deps" -> { "libclojure-java"; "libclj-time-clojure"; "libslingshot-clojure"; "libslf4j-java"; "libcommons-io-java"; "libkitchensink-clojure"; "libtrapperkeeper-clojure"; "libtrapperkeeper-metrics-clojure"; "libcomidi-clojure" }
+"mode" -> "apt"
+"version" -> "0.1.2-2"
+"url" -> "https://github.com/puppetlabs/trapperkeeper-comidi-metrics"
+)

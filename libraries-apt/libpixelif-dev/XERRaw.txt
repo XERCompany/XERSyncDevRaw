@@ -1,0 +1,7 @@
+(
+"target" -> "libpixelif-dev"
+"deps" -> { "libpixelif-common"; "libfizmo-dev"; "libdrilbo-dev"; "libfreetype6-dev" }
+"mode" -> "apt"
+"version" -> "0.8.4-3.1"
+"url" -> "https://fizmo.spellbreaker.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdbus-glib-1-dev"
+"deps" -> { "libdbus-1-dev"; "libdbus-glib-1-2"; "libdbus-glib-1-dev-bin"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.112-2build1"
+"url" -> "https://www.freedesktop.org/wiki/Software/DBusBindings"
+)

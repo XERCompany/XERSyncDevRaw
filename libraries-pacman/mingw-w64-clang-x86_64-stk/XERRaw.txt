@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-stk"
+"deps" -> { "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "5.0.1-2"
+"url" -> "https://ccrma.stanford.edu/software/stk/"
+)

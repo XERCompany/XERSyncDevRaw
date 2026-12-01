@@ -1,0 +1,7 @@
+(
+"target" -> "libqtermwidget5-0"
+"deps" -> { "libc6"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6"; "libutf8proc2" }
+"mode" -> "apt"
+"version" -> "0.17.0-0ubuntu1"
+"url" -> "https://github.com/lxqt/qtermwidget"
+)

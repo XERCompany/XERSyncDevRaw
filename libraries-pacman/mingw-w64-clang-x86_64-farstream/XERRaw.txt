@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-farstream"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gst-plugins-base"; "mingw-w64-clang-x86_64-gstreamer"; "mingw-w64-clang-x86_64-libnice" }
+"mode" -> "pacman"
+"version" -> "0.2.9-2"
+"url" -> "https://www.freedesktop.org/wiki/Software/Farstream"
+)

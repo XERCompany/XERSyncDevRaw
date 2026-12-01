@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-middleware-cache-perl"
+"deps" -> { "libplack-perl" }
+"mode" -> "apt"
+"version" -> "0.19-1"
+"url" -> "https://metacpan.org/release/Plack-Middleware-Cache"
+)

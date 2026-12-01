@@ -1,0 +1,7 @@
+(
+"target" -> "libgtkada20"
+"deps" -> { "libc6"; "libcairo2"; "libfontconfig1"; "libgcc-s1"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgnat-10"; "libgtk-3-0"; "libpango-1.0-0"; "libpangocairo-1.0-0" }
+"mode" -> "apt"
+"version" -> "21.0.0.785f3cf4-3"
+"url" -> "https://github.com/AdaCore/gtkada"
+)

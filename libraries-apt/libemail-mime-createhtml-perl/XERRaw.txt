@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-mime-createhtml-perl"
+"deps" -> { "libdata-serializer-perl"; "libemail-mime-perl"; "libfile-policy-perl"; "libhtml-tagset-perl"; "libhtml-tokeparser-simple-perl"; "liblog-trace-perl"; "libmime-types-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.042-2"
+"url" -> "https://metacpan.org/release/Email-MIME-CreateHTML"
+)

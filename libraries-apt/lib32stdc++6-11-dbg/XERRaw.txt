@@ -1,0 +1,7 @@
+(
+"target" -> "lib32stdc++6-11-dbg"
+"deps" -> { "lib32stdc++6"; "libstdc++-11-dev"; "lib32gcc-s1"; "libc6-i386" }
+"mode" -> "apt"
+"version" -> "11.2.0-19ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

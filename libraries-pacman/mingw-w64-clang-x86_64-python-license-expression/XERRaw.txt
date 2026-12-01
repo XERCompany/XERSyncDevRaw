@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-license-expression"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-boolean.py" }
+"mode" -> "pacman"
+"version" -> "30.4.4-3"
+"url" -> "https://github.com/aboutcode-org/license-expression"
+)

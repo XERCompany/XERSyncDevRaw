@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pyqt5-3d"
+"deps" -> { "mingw-w64-clang-x86_64-python-pyqt5"; "mingw-w64-clang-x86_64-qt5-3d"; "mingw-w64-clang-x86_64-qt5-gamepad" }
+"mode" -> "pacman"
+"version" -> "5.15.7-3"
+"url" -> "https://riverbankcomputing.com/software/pyqt3d"
+)

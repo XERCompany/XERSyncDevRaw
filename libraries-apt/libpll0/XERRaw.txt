@@ -1,0 +1,7 @@
+(
+"target" -> "libpll0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.3.2-4"
+"url" -> "http://www.libpll.org/"
+)

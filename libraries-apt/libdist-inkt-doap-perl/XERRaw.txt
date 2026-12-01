@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-inkt-doap-perl"
+"deps" -> { "libdist-inkt-perl"; "libmoose-perl"; "libmoox-struct-perl"; "libnamespace-autoclean-perl"; "libpath-iterator-rule-perl"; "libpath-tiny-perl"; "librdf-doap-perl"; "librdf-trin3-perl"; "librdf-trine-perl"; "librdf-trinex-functions-perl"; "librdf-trinex-serializer-mockturtlesoup-perl"; "libsoftware-license-perl"; "libtype-tiny-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.110-3"
+"url" -> "https://metacpan.org/release/Dist-Inkt-DOAP"
+)

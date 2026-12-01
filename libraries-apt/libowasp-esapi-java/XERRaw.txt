@@ -1,0 +1,7 @@
+(
+"target" -> "libowasp-esapi-java"
+"deps" -> { "libbsh-java"; "libcommons-beanutils-java"; "libcommons-collections4-java"; "libcommons-configuration-java"; "libcommons-fileupload-java"; "libcommons-io-java"; "libcommons-lang-java"; "libjaxp1.3-java"; "liblog4j1.2-java"; "libowasp-antisamy-java"; "libslf4j-java"; "libxom-java" }
+"mode" -> "apt"
+"version" -> "2.2.3.1-1"
+"url" -> "https://github.com/esapi/esapi-java-legacy"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-control-monad-free-prof"
+"deps" -> { "libghc-control-monad-free-dev" }
+"mode" -> "apt"
+"version" -> "0.6.2-3build2"
+"url" -> "https://github.com/pepeiborra/control-monad-free"
+)

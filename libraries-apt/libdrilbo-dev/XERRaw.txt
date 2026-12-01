@@ -1,0 +1,7 @@
+(
+"target" -> "libdrilbo-dev"
+"deps" -> { "libdrilbo-common"; "libfizmo-dev"; "libx11-dev"; "libjpeg-dev"; "libpng-dev" }
+"mode" -> "apt"
+"version" -> "0.2.11-2.1"
+"url" -> "https://fizmo.spellbreaker.org/"
+)

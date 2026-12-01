@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-qwt-qt5"
+"deps" -> { "mingw-w64-clang-x86_64-qt5-base"; "mingw-w64-clang-x86_64-qt5-svg" }
+"mode" -> "pacman"
+"version" -> "6.3.0-2"
+"url" -> "https://qwt.sourceforge.io/"
+)

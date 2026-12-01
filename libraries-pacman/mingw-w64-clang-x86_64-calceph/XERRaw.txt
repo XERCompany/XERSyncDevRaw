@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-calceph"
+"deps" -> { "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-fc-libs" }
+"mode" -> "pacman"
+"version" -> "5.0.1-2"
+"url" -> "https://calceph.imcce.fr/"
+)

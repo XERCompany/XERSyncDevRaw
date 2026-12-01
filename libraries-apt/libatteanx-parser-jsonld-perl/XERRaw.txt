@@ -1,0 +1,7 @@
+(
+"target" -> "libatteanx-parser-jsonld-perl"
+"deps" -> { "libattean-perl"; "libjson-perl"; "libjsonld-perl" }
+"mode" -> "apt"
+"version" -> "0.001-3"
+"url" -> "https://metacpan.org/release/AtteanX-Parser-JSONLD"
+)

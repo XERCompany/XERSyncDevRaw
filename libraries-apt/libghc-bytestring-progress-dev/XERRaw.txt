@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bytestring-progress-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.4-2build2"
+"url" -> "http://github.com/acw/bytestring-progress"
+)

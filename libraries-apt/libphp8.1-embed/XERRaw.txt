@@ -1,0 +1,7 @@
+(
+"target" -> "libphp8.1-embed"
+"deps" -> { "libmagic1"; "libargon2-1"; "libc6"; "libpcre2-8-0"; "libsodium23"; "libssl3"; "libxml2" }
+"mode" -> "apt"
+"version" -> "8.1.2-1ubuntu2"
+"url" -> "http://www.php.net/"
+)

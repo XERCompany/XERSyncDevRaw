@@ -1,0 +1,7 @@
+(
+"target" -> "libui-utilcpp-dev"
+"deps" -> { "libui-utilcpp9v5"; "libucommon-dev"; "libreadline-dev"; "librecode-dev"; "libidn11-dev"; "libcap-dev"; "libc6-dev"; "libboost-all-dev" }
+"mode" -> "apt"
+"version" -> "1.10.0-1.1build1"
+"url" -> "http://ui-utilcpp.sourceforge.net/"
+)

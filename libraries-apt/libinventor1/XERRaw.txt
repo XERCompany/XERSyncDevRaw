@@ -1,0 +1,7 @@
+(
+"target" -> "libinventor1"
+"deps" -> { "libc6"; "libfreetype6"; "libgcc-s1"; "libgl1"; "libglu1-mesa"; "libjpeg8"; "libstdc++6"; "libx11-6"; "libxi6"; "libxm4"; "libxt6" }
+"mode" -> "apt"
+"version" -> "2.1.5-10-24"
+"url" -> "http://oss.sgi.com/projects/inventor/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-docxcompose"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-babel"; "mingw-w64-clang-x86_64-python-docx"; "mingw-w64-clang-x86_64-python-lxml" }
+"mode" -> "pacman"
+"version" -> "2.2.0-1"
+"url" -> "https://github.com/4teamwork/docxcompose"
+)

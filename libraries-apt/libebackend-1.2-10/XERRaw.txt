@@ -1,0 +1,7 @@
+(
+"target" -> "libebackend-1.2-10"
+"deps" -> { "libc6"; "libcamel-1.2-63"; "libdb5.3"; "libedataserver-1.2-26"; "libglib2.0-0"; "libsoup2.4-1"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "3.44.4-0ubuntu1.2"
+"url" -> "https://wiki.gnome.org/Apps/Evolution"
+)

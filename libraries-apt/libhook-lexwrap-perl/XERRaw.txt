@@ -1,0 +1,7 @@
+(
+"target" -> "libhook-lexwrap-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.26-1"
+"url" -> "https://metacpan.org/release/Hook-LexWrap"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgnuradio-fosphor3.9.0"
+"deps" -> { "libboost-chrono1.74.0"; "libboost-thread1.74.0"; "libc6"; "libfreetype6"; "libgcc-s1"; "libglfw3"; "libglx0"; "libgnuradio-fft3.10.1"; "libgnuradio-pmt3.10.1"; "libgnuradio-runtime3.10.1"; "libopengl0"; "libpython3.10"; "libqt5core5a"; "libqt5opengl5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.9~0.974ab2f-1build2"
+"url" -> "http://sdr.osmocom.org/trac/wiki/fosphor"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-ftp-client-dev"
+"deps" -> { "libglobus-ftp-client2"; "libglobus-common-dev"; "libglobus-ftp-control-dev"; "libglobus-gsi-callback-dev"; "libglobus-gsi-credential-dev"; "libglobus-gsi-sysconfig-dev"; "libglobus-gssapi-gsi-dev"; "libglobus-xio-dev"; "libglobus-xio-popen-driver-dev"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "9.6-1build1"
+"url" -> "https://github.com/gridcf/gct/"
+)

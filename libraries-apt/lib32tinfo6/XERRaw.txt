@@ -1,0 +1,7 @@
+(
+"target" -> "lib32tinfo6"
+"deps" -> { "libc6-i386" }
+"mode" -> "apt"
+"version" -> "6.3-2ubuntu0.3"
+"url" -> "https://invisible-island.net/ncurses/"
+)

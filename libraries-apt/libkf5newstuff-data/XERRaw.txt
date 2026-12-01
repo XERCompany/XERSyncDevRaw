@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5newstuff-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/knewstuff"
+)

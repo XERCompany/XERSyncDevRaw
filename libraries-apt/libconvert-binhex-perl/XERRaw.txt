@@ -1,0 +1,7 @@
+(
+"target" -> "libconvert-binhex-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.125-1"
+"url" -> "https://metacpan.org/release/Convert-BinHex"
+)

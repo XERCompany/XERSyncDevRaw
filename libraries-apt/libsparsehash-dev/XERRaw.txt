@@ -1,0 +1,7 @@
+(
+"target" -> "libsparsehash-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.3-2"
+"url" -> "https://github.com/sparsehash/sparsehash"
+)

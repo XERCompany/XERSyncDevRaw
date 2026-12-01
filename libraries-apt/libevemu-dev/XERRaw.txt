@@ -1,0 +1,7 @@
+(
+"target" -> "libevemu-dev"
+"deps" -> { "libevemu3" }
+"mode" -> "apt"
+"version" -> "2.7.0-3"
+"url" -> "https://www.freedesktop.org/wiki/Evemu/"
+)

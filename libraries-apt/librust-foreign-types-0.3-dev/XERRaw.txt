@@ -1,0 +1,6 @@
+(
+"target" -> "librust-foreign-types-0.3-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.2-1"
+)

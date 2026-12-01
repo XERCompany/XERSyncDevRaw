@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-deliverystatus-bounceparser-perl"
+"deps" -> { "libmailtools-perl"; "libmime-tools-perl" }
+"mode" -> "apt"
+"version" -> "1.543+repacked-1"
+"url" -> "https://metacpan.org/release/Mail-DeliveryStatus-BounceParser"
+)

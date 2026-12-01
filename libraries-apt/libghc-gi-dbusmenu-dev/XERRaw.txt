@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gi-dbusmenu-dev"
+"deps" -> { "libc6"; "libdbusmenu-glib4"; "libgirepository-1.0-1"; "libglib2.0-0"; "libgmp10"; "libdbusmenu-glib-dev" }
+"mode" -> "apt"
+"version" -> "0.4.8-1build1"
+"url" -> "https://github.com/haskell-gi/haskell-gi"
+)

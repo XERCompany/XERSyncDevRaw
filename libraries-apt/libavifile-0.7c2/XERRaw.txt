@@ -1,0 +1,7 @@
+(
+"target" -> "libavifile-0.7c2"
+"deps" -> { "libavifile-0.7-common"; "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libfontconfig1"; "libgcc-s1"; "libjpeg8"; "libogg0"; "libsdl1.2debian"; "libstdc++6"; "libswresample3"; "libvorbis0a"; "libx11-6"; "libxext6"; "libxft2"; "libxxf86vm1" }
+"mode" -> "apt"
+"version" -> "1:0.7.48~20090503.ds-21"
+"url" -> "http://avifile.sf.net"
+)

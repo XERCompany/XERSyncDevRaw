@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-trinex-functions-perl"
+"deps" -> { "libscalar-does-perl"; "libperlx-maybe-perl"; "librdf-ns-perl"; "librdf-trine-perl"; "libsub-exporter-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.005-1.1"
+"url" -> "https://metacpan.org/release/RDF-TrineX-Functions"
+)

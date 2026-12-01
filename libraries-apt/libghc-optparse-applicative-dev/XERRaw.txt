@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-optparse-applicative-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.15.1.0-1build4"
+"url" -> "https://github.com/pcapriotti/optparse-applicative"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-myst-parser"
+"deps" -> { "mingw-w64-x86_64-python-docutils"; "mingw-w64-x86_64-python-jinja"; "mingw-w64-x86_64-python-markdown-it-py"; "mingw-w64-x86_64-python-mdit_py_plugins"; "mingw-w64-x86_64-python-sphinx"; "mingw-w64-x86_64-python-typing_extensions"; "mingw-w64-x86_64-python-yaml" }
+"mode" -> "pacman"
+"version" -> "5.2.0-1"
+"url" -> "https://myst-parser.readthedocs.io/"
+)

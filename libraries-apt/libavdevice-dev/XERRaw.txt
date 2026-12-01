@@ -1,0 +1,7 @@
+(
+"target" -> "libavdevice-dev"
+"deps" -> { "libavcodec-dev"; "libavdevice58"; "libavfilter-dev"; "libavformat-dev"; "libavutil-dev"; "libpostproc-dev"; "libswscale-dev"; "libswresample-dev" }
+"mode" -> "apt"
+"version" -> "7:4.4.1-3ubuntu5"
+"url" -> "https://ffmpeg.org/"
+)

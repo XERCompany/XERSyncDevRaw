@@ -1,0 +1,7 @@
+(
+"target" -> "libncbi-vdb2"
+"deps" -> { "libbz2-1.0"; "libc6"; "libmbedcrypto7"; "libmbedtls14"; "libmbedx509-1"; "libxml2"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "2.11.2+dfsg-4build2"
+"url" -> "https://github.com/ncbi/ncbi-vdb"
+)

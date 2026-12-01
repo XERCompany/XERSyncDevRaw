@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-ical-datetime-perl"
+"deps" -> { "libclass-accessor-perl"; "libclone-perl"; "libdata-ical-perl"; "libdatetime-format-ical-perl"; "libdatetime-set-perl" }
+"mode" -> "apt"
+"version" -> "0.82-2"
+"url" -> "https://metacpan.org/pod/Test::Synopsis::Expectation"
+)

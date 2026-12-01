@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hxt-curl-dev"
+"deps" -> { "libc6"; "libcurl4"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "9.1.1.1-10build4"
+"url" -> "https://github.com/UweSchmidt/hxt"
+)

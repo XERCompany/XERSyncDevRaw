@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-acl-perl"
+"deps" -> { "libossp-uuid-perl"; "liberror-perl"; "librdf-query-perl"; "librdf-query-client-perl"; "librdf-trinex-functions-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.104-1.1"
+"url" -> "https://metacpan.org/release/RDF-ACL"
+)

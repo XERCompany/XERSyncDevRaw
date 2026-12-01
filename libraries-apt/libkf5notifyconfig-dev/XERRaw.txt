@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5notifyconfig-dev"
+"deps" -> { "libkf5i18n-dev"; "libkf5kio-dev"; "libkf5notifyconfig5" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/knotifyconfig"
+)

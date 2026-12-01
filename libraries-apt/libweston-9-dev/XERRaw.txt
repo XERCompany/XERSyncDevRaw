@@ -1,0 +1,7 @@
+(
+"target" -> "libweston-9-dev"
+"deps" -> { "libpixman-1-dev"; "libwayland-dev"; "libweston-9-0"; "libxkbcommon-dev" }
+"mode" -> "apt"
+"version" -> "9.0.0-4ubuntu1"
+"url" -> "http://wayland.freedesktop.org/"
+)

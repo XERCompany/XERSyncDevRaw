@@ -1,0 +1,7 @@
+(
+"target" -> "libglobalarrays-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.8.1-5"
+"url" -> "http://hpc.pnl.gov/globalarrays/"
+)

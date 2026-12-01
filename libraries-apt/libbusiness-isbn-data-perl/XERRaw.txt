@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-isbn-data-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20210112.006-1"
+"url" -> "https://metacpan.org/release/Business-ISBN-Data"
+)

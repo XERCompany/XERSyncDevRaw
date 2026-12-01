@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-krb5-migrate-mit"
+"deps" -> { "libpam-runtime"; "libc6"; "libcom-err2"; "libkadm5clnt-mit12"; "libkrb5-3"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "0.0.11-5build1"
+"url" -> "https://jelmer.uk/code/pam-krb5-migrate/"
+)

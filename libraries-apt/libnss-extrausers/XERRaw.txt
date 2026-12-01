@@ -1,0 +1,6 @@
+(
+"target" -> "libnss-extrausers"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.6-4"
+)

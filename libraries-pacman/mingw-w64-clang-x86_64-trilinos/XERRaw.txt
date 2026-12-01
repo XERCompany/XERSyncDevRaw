@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-trilinos"
+"deps" -> { "mingw-w64-clang-x86_64-openblas"; "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "17.1.1-3"
+"url" -> "http://trilinos.org"
+)

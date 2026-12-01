@@ -1,0 +1,7 @@
+(
+"target" -> "librep-dev"
+"deps" -> { "libgmp-dev"; "librep16"; "libc6"; "libgdbm6" }
+"mode" -> "apt"
+"version" -> "0.92.5-3build5"
+"url" -> "http://sawfish.tuxfamily.org/"
+)

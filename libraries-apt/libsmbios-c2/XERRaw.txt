@@ -1,0 +1,7 @@
+(
+"target" -> "libsmbios-c2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.4.3-1build1"
+"url" -> "https://github.com/dell/libsmbios/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmbt-dev"
+"deps" -> { "libmbt1" }
+"mode" -> "apt"
+"version" -> "3.6-3"
+"url" -> "http://languagemachines.github.io/mbt/"
+)

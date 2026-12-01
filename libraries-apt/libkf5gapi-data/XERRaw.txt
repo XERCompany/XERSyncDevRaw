@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5gapi-data"
+"deps" -> { "libkpimgapi-data" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/libkgapi"
+)

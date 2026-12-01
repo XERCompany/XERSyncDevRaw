@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libgda"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-gtksourceview3"; "mingw-w64-clang-x86_64-goocanvas"; "mingw-w64-clang-x86_64-iso-codes"; "mingw-w64-clang-x86_64-json-glib"; "mingw-w64-clang-x86_64-libsecret"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-libxslt"; "mingw-w64-clang-x86_64-glade"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-pango" }
+"mode" -> "pacman"
+"version" -> "6.0.0-6"
+"url" -> "https://www.gnome-db.org/"
+)

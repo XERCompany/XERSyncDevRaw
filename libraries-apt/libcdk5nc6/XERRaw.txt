@@ -1,0 +1,7 @@
+(
+"target" -> "libcdk5nc6"
+"deps" -> { "libc6"; "libncurses6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "5.0.20180306-3"
+"url" -> "http://invisible-island.net/cdk"
+)

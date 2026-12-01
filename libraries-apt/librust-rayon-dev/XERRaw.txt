@@ -1,0 +1,6 @@
+(
+"target" -> "librust-rayon-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.1-1"
+)

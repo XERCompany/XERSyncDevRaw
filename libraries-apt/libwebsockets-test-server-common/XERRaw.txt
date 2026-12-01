@@ -1,0 +1,7 @@
+(
+"target" -> "libwebsockets-test-server-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.0.20-2ubuntu1"
+"url" -> "https://libwebsockets.org/"
+)

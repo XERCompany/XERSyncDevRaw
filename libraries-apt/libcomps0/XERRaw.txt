@@ -1,0 +1,7 @@
+(
+"target" -> "libcomps0"
+"deps" -> { "libc6"; "libexpat1"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.1.15-5build1"
+"url" -> "https://github.com/rpm-software-management/libcomps"
+)

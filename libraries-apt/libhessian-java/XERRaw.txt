@@ -1,0 +1,7 @@
+(
+"target" -> "libhessian-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.0.38-2.1"
+"url" -> "http://hessian.caucho.com"
+)

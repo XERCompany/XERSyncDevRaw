@@ -1,0 +1,7 @@
+(
+"target" -> "libvde0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.3.2+r586-8"
+"url" -> "http://vde.sourceforge.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfinbin-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.2-3"
+"url" -> "https://github.com/riversun/finbin"
+)

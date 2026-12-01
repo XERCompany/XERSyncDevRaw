@@ -1,0 +1,7 @@
+(
+"target" -> "libconsole-bridge1.0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.1+dfsg2-3"
+"url" -> "https://github.com/ros/console_bridge"
+)

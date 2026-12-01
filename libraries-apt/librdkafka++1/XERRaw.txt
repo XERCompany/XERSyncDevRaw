@@ -1,0 +1,7 @@
+(
+"target" -> "librdkafka++1"
+"deps" -> { "libc6"; "libgcc-s1"; "librdkafka1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.8.0-1build1"
+"url" -> "https://github.com/edenhill/librdkafka"
+)

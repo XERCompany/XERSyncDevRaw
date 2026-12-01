@@ -1,0 +1,7 @@
+(
+"target" -> "libodsstream-dev"
+"deps" -> { "libodsstream0"; "libquazip5-dev" }
+"mode" -> "apt"
+"version" -> "0.7.11-1"
+"url" -> "http://pappso.inrae.fr/bioinfo"
+)

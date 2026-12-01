@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-javadoc-plugin-java"
+"deps" -> { "libcommons-io-java"; "libcommons-lang3-java"; "libdoxia-core-java"; "libdoxia-sitetools-java"; "libhttpclient-java"; "libmaven-archiver-java"; "libmaven-artifact-transfer-java"; "libmaven-common-artifact-filters-java"; "libmaven-invoker-java"; "libmaven-reporting-api-java"; "libmaven3-core-java"; "libplexus-archiver-java"; "libplexus-interactivity-api-java"; "libplexus-languages-java"; "libplexus-utils2-java"; "libqdox2-java"; "libwagon-provider-api-java" }
+"mode" -> "apt"
+"version" -> "3.0.1-4"
+"url" -> "https://maven.apache.org/plugins/maven-javadoc-plugin/"
+)

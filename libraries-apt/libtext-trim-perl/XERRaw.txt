@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-trim-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.04-1"
+"url" -> "https://metacpan.org/release/Text-Trim"
+)

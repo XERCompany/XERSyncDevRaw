@@ -1,0 +1,7 @@
+(
+"target" -> "libopenhft-affinity-java"
+"deps" -> { "libintellij-annotations-java"; "libjna-java"; "libjna-platform-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "3.1.7-1"
+"url" -> "http://chronicle.software/products/thread-affinity/"
+)

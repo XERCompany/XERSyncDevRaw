@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-yi-frontend-vty-dev"
+"deps" -> { "libc6"; "libgmp10"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "0.19.0-1"
+"url" -> "https://github.com/yi-editor/yi#readme"
+)

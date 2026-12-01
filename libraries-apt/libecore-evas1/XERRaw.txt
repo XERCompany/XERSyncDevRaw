@@ -1,0 +1,7 @@
+(
+"target" -> "libecore-evas1"
+"deps" -> { "libc6"; "libecore-drm2-1"; "libecore-fb1"; "libecore-input1"; "libecore-ipc1"; "libecore-wl2-1"; "libecore-x1"; "libecore1"; "libefreet-bin"; "libefreet1a"; "libeina1a"; "libelput1"; "libevas1" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "https://www.enlightenment.org"
+)

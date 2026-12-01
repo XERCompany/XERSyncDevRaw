@@ -1,0 +1,7 @@
+(
+"target" -> "libcvector2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.0.4.1-2"
+"url" -> "https://github.com/yayahjb/cvector"
+)

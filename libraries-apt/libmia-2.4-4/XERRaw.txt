@@ -1,0 +1,7 @@
+(
+"target" -> "libmia-2.4-4"
+"deps" -> { "libboost-filesystem1.74.0"; "libboost-serialization1.74.0"; "libboost-test1.74.0"; "libc6"; "libdcmtk16"; "libfftw3-single3"; "libgcc-s1"; "libglib2.0-0"; "libgsl27"; "libgslcblas0"; "libgts-0.7-5"; "libhdf5-103-1"; "libitpp8v5"; "libjpeg8"; "libmaxflow0"; "libniftiio2"; "libnlopt0"; "libopenexr25"; "libpng16-16"; "libstdc++6"; "libtiff5"; "libvistaio14"; "libvtk7.1p"; "libxml2" }
+"mode" -> "apt"
+"version" -> "2.4.7-8ubuntu1"
+"url" -> "http://mia.sourceforge.net"
+)

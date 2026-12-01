@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-integer-logarithms-prof"
+"deps" -> { "libghc-integer-logarithms-dev" }
+"mode" -> "apt"
+"version" -> "1.0.3-3build2"
+"url" -> "https://github.com/Bodigrim/integer-logarithms"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcsound64-6.0"
+"deps" -> { "libasound2"; "libc6"; "libgcc-s1"; "libjack-jackd2-0"; "liblo7"; "libportaudio2"; "libportmidi0"; "libpulse0"; "libsndfile1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:6.17.0~dfsg-3ubuntu1"
+"url" -> "https://csound.github.io/"
+)

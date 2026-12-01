@@ -1,0 +1,7 @@
+(
+"target" -> "libloudmouth1-0"
+"deps" -> { "libasyncns0"; "libc6"; "libglib2.0-0"; "libgnutls30"; "libgssapi-krb5-2"; "libidn12" }
+"mode" -> "apt"
+"version" -> "1.5.4-1"
+"url" -> "https://mcabber.com/"
+)

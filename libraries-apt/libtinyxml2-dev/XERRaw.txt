@@ -1,0 +1,7 @@
+(
+"target" -> "libtinyxml2-dev"
+"deps" -> { "libtinyxml2-9" }
+"mode" -> "apt"
+"version" -> "9.0.0+dfsg-3"
+"url" -> "http://www.grinninglizard.com/tinyxml2/"
+)

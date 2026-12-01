@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-winico"
+"deps" -> { "mingw-w64-clang-x86_64-tk" }
+"mode" -> "pacman"
+"version" -> "0.6-5"
+"url" -> "https://tktable.sourceforge.io/"
+)

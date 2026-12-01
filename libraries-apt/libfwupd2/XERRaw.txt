@@ -1,0 +1,7 @@
+(
+"target" -> "libfwupd2"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libglib2.0-0"; "libjcat1"; "libjson-glib-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.7.9-1~22.04.3"
+"url" -> "https://github.com/fwupd/fwupd"
+)

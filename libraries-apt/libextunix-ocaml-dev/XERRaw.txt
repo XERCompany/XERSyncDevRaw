@@ -1,0 +1,7 @@
+(
+"target" -> "libextunix-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.2-1build1"
+"url" -> "https://github.com/ygrek/extunix"
+)

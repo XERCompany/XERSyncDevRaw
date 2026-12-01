@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-generator-void-perl"
+"deps" -> { "libossp-uuid-perl"; "libmoose-perl"; "librdf-trine-perl"; "liburi-perl"; "libaliased-perl" }
+"mode" -> "apt"
+"version" -> "0.16-3.1"
+"url" -> "https://metacpan.org/module/RDF::Generator::Void"
+)

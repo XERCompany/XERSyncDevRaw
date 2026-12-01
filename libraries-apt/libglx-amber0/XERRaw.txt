@@ -1,0 +1,7 @@
+(
+"target" -> "libglx-amber0"
+"deps" -> { "libgl1-amber-dri"; "libc6"; "libdrm2"; "libexpat1"; "libglapi-mesa"; "libx11-6"; "libx11-xcb1"; "libxcb-dri2-0"; "libxcb-glx0"; "libxcb-shm0"; "libxcb1"; "libxext6"; "libxfixes3"; "libxxf86vm1" }
+"mode" -> "apt"
+"version" -> "21.3.7-0ubuntu1"
+"url" -> "https://mesa3d.org/"
+)

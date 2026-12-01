@@ -1,0 +1,7 @@
+(
+"target" -> "libquvi-0.9-dev"
+"deps" -> { "libquvi-0.9-0.9.4" }
+"mode" -> "apt"
+"version" -> "0.9.4-1"
+"url" -> "http://quvi.sourceforge.net"
+)

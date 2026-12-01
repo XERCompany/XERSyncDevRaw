@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-popuptreeselect-perl"
+"deps" -> { "libhtml-template-perl" }
+"mode" -> "apt"
+"version" -> "1.6-7.2"
+"url" -> "http://search.cpan.org/dist/HTML-PopupTreeSelect/"
+)

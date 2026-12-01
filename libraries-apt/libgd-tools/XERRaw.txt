@@ -1,0 +1,7 @@
+(
+"target" -> "libgd-tools"
+"deps" -> { "libc6"; "libgd3" }
+"mode" -> "apt"
+"version" -> "2.3.0-2ubuntu2"
+"url" -> "http://www.libgd.org/"
+)

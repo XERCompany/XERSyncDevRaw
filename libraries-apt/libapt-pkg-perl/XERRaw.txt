@@ -1,0 +1,6 @@
+(
+"target" -> "libapt-pkg-perl"
+"deps" -> { "libapt-pkg6.0"; "libc6"; "libgcc-s1" }
+"mode" -> "apt"
+"version" -> "0.1.40build2"
+)

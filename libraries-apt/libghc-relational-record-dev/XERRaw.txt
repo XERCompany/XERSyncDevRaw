@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-relational-record-dev"
+"deps" -> { "libghc-persistable-types-hdbc-pg-dev"; "libghc-relational-query-dev"; "libghc-relational-query-hdbc-dev"; "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.2.0-5build2"
+"url" -> "https://khibino.github.io/haskell-relational-record/"
+)

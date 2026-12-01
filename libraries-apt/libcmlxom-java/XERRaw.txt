@@ -1,0 +1,7 @@
+(
+"target" -> "libcmlxom-java"
+"deps" -> { "libeuclid-java"; "libjaxp1.3-java"; "libtagsoup-java" }
+"mode" -> "apt"
+"version" -> "4.0-1"
+"url" -> "https://github.com/BlueObelisk/cmlxom"
+)

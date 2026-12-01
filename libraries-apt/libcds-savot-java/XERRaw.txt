@@ -1,0 +1,7 @@
+(
+"target" -> "libcds-savot-java"
+"deps" -> { "libkxml2-java" }
+"mode" -> "apt"
+"version" -> "4.0.0-2"
+"url" -> "https://cdsweb.u-strasbg.fr/cdsdevcorner/savot.html"
+)

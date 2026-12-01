@@ -1,0 +1,7 @@
+(
+"target" -> "libclj-stacktrace-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.2.7-1"
+"url" -> "https://github.com/mmcgrana/clj-stacktrace"
+)

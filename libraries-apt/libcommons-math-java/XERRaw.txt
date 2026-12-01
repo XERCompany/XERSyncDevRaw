@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-math-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.2-8"
+"url" -> "http://commons.apache.org/math/"
+)

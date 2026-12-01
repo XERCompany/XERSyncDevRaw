@@ -1,0 +1,7 @@
+(
+"target" -> "libgcroots-dev"
+"deps" -> { "libgcroots0" }
+"mode" -> "apt"
+"version" -> "0.9.1-1"
+"url" -> "https://github.com/uim/sigscheme"
+)

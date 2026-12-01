@@ -1,0 +1,7 @@
+(
+"target" -> "libjulius-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.2.2-0ubuntu3"
+"url" -> "http://julius.sourceforge.jp/en_index.php"
+)

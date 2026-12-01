@@ -1,0 +1,7 @@
+(
+"target" -> "libgfortran5-amd64-cross"
+"deps" -> { "libc6"; "libgcc-s1-amd64-cross"; "libquadmath0-amd64-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

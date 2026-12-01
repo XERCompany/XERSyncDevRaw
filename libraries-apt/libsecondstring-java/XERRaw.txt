@@ -1,0 +1,7 @@
+(
+"target" -> "libsecondstring-java"
+"deps" -> { "liblog4j1.2-java" }
+"mode" -> "apt"
+"version" -> "0.1~dfsg-2"
+"url" -> "https://github.com/TeamCohen/secondstring"
+)

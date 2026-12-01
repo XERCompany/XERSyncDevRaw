@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-e4-core-di-extensions-java"
+"deps" -> { "libatinject-jsr330-api-java" }
+"mode" -> "apt"
+"version" -> "0.16.0+eclipse4.19-1"
+"url" -> "http://www.eclipse.org/eclipse/platform-core/"
+)

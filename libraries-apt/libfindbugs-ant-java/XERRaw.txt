@@ -1,0 +1,7 @@
+(
+"target" -> "libfindbugs-ant-java"
+"deps" -> { "libfindbugs-java" }
+"mode" -> "apt"
+"version" -> "3.1.0~preview2-3"
+"url" -> "http://findbugs.sourceforge.net"
+)

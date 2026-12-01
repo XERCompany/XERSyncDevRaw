@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-data-inttrie-prof"
+"deps" -> { "libghc-data-inttrie-dev" }
+"mode" -> "apt"
+"version" -> "0.1.4-3build2"
+"url" -> "https://github.com/luqui/data-inttrie"
+)

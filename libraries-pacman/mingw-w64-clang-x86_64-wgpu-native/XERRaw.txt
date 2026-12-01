@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-wgpu-native"
+"deps" -> { "mingw-w64-clang-x86_64-webgpu-headers" }
+"mode" -> "pacman"
+"version" -> "29.0.1.1-2"
+"url" -> "https://github.com/gfx-rs/wgpu-native"
+)

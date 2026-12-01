@@ -1,0 +1,7 @@
+(
+"target" -> "libmapnik3.1"
+"deps" -> { "libboost-filesystem1.74.0"; "libc6"; "libcairo2"; "libfreetype6"; "libgcc-s1"; "libgdal30"; "libharfbuzz0b"; "libicu70"; "libjpeg8"; "libpng16-16"; "libpq5"; "libsqlite3-0"; "libstdc++6"; "libtiff5"; "libwebp7"; "libxml2" }
+"mode" -> "apt"
+"version" -> "3.1.0+ds-1ubuntu2"
+"url" -> "http://www.mapnik.org/"
+)

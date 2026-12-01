@@ -1,0 +1,7 @@
+(
+"target" -> "libeditorconfig0"
+"deps" -> { "libc6"; "libpcre2-8-0" }
+"mode" -> "apt"
+"version" -> "0.12.5-2"
+"url" -> "http://editorconfig.org/"
+)

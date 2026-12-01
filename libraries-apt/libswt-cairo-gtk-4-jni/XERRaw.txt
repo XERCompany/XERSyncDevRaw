@@ -1,0 +1,7 @@
+(
+"target" -> "libswt-cairo-gtk-4-jni"
+"deps" -> { "libswt-gtk-4-jni"; "libc6"; "libcairo2" }
+"mode" -> "apt"
+"version" -> "4.20.0-2"
+"url" -> "http://www.eclipse.org/swt/"
+)

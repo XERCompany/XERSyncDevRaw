@@ -1,0 +1,7 @@
+(
+"target" -> "libpog-dev"
+"deps" -> { "libre2-dev"; "libfmt-dev" }
+"mode" -> "apt"
+"version" -> "0.5.3-3"
+"url" -> "https://github.com/metthal/pog"
+)

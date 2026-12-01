@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-msitools"
+"deps" -> { "mingw-w64-clang-x86_64-gcab"; "mingw-w64-clang-x86_64-libgsf" }
+"mode" -> "pacman"
+"version" -> "0.106-4"
+"url" -> "https://wiki.gnome.org/msitools"
+)

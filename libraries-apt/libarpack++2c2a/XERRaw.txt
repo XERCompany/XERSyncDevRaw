@@ -1,0 +1,7 @@
+(
+"target" -> "libarpack++2c2a"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.3-10build1"
+"url" -> "https://www.caam.rice.edu/software/ARPACK/arpack++.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwagon-provider-api-java"
+"deps" -> { "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "3.3.4-1"
+"url" -> "http://maven.apache.org/wagon/"
+)

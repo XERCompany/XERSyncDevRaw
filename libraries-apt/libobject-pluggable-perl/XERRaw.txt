@@ -1,0 +1,7 @@
+(
+"target" -> "libobject-pluggable-perl"
+"deps" -> { "libtask-weaken-perl" }
+"mode" -> "apt"
+"version" -> "1.29-2.1"
+"url" -> "https://metacpan.org/release/Object-Pluggable"
+)

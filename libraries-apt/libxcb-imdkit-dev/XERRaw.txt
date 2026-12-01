@@ -1,0 +1,7 @@
+(
+"target" -> "libxcb-imdkit-dev"
+"deps" -> { "libxcb-imdkit1"; "libxcb-keysyms1-dev"; "libxcb-util0-dev"; "libxcb1-dev" }
+"mode" -> "apt"
+"version" -> "1.0.3-1"
+"url" -> "https://github.com/fcitx/xcb-imdkit"
+)

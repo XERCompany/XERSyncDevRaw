@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-flang"
+"deps" -> { "mingw-w64-clang-x86_64-clang"; "mingw-w64-clang-x86_64-llvm"; "mingw-w64-clang-x86_64-mlir"; "mingw-w64-clang-x86_64-flang-rt" }
+"mode" -> "pacman"
+"version" -> "23.1.6-1"
+"url" -> "https://flang.llvm.org/"
+)

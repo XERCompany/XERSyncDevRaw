@@ -1,0 +1,7 @@
+(
+"target" -> "libwsutil13"
+"deps" -> { "libc6"; "libgcrypt20"; "libglib2.0-0"; "libgnutls30" }
+"mode" -> "apt"
+"version" -> "3.6.2-2"
+"url" -> "https://www.wireshark.org/"
+)

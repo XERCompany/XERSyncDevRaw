@@ -1,0 +1,7 @@
+(
+"target" -> "libftgl-dev"
+"deps" -> { "libftgl2"; "libfreetype6-dev"; "libgl1-mesa-dev"; "libglu1-mesa-dev" }
+"mode" -> "apt"
+"version" -> "2.4.0-2.1"
+"url" -> "https://github.com/frankheckenbach/ftgl"
+)

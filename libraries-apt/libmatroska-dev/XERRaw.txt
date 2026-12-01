@@ -1,0 +1,7 @@
+(
+"target" -> "libmatroska-dev"
+"deps" -> { "libmatroska7"; "libebml-dev" }
+"mode" -> "apt"
+"version" -> "1.6.3-2"
+"url" -> "https://www.matroska.org/"
+)

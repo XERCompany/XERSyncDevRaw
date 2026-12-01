@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5akonadicontact5abi1"
+"deps" -> { "libkf5akonadicontact-data"; "libc6"; "libgcc-s1"; "libgrantlee-templates5"; "libkf5akonadicore-bin"; "libkf5akonadicore5abi2"; "libkf5akonadiwidgets5abi1"; "libkf5codecs5"; "libkf5completion5"; "libkf5configcore5"; "libkf5configgui5"; "libkf5configwidgets5"; "libkf5contacteditor5"; "libkf5contacts5"; "libkf5coreaddons5"; "libkf5grantleetheme-plugins"; "libkf5grantleetheme5"; "libkf5i18n5"; "libkf5i18nlocaledata5"; "libkf5iconthemes5"; "libkf5jobwidgets5"; "libkf5kiocore5"; "libkf5kiogui5"; "libkf5libkleo5abi1"; "libkf5mime5abi2"; "libkf5prison5"; "libkf5textwidgets5"; "libkf5widgetsaddons5"; "libkf5xmlgui5"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

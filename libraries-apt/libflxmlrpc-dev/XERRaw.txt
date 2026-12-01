@@ -1,0 +1,7 @@
+(
+"target" -> "libflxmlrpc-dev"
+"deps" -> { "libflxmlrpc1" }
+"mode" -> "apt"
+"version" -> "0.1.4-6"
+"url" -> "http://www.w1hkj.com/downloads/flxmlrpc/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libany-uri-escape-perl"
+"deps" -> { "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.01-3"
+"url" -> "https://metacpan.org/release/Any-URI-Escape"
+)

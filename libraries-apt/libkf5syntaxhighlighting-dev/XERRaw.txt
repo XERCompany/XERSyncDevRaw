@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5syntaxhighlighting-dev"
+"deps" -> { "libkf5syntaxhighlighting5"; "libqt5xmlpatterns5-dev" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/syntax-highlighting"
+)

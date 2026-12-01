@@ -1,0 +1,7 @@
+(
+"target" -> "libg3d0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgsf-1-114" }
+"mode" -> "apt"
+"version" -> "0.0.8-31build1"
+"url" -> "http://automagically.de/g3dviewer/"
+)

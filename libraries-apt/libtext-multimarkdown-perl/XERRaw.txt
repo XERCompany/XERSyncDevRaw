@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-multimarkdown-perl"
+"deps" -> { "libhtml-parser-perl"; "libtext-markdown-perl" }
+"mode" -> "apt"
+"version" -> "1.000035-2"
+"url" -> "https://metacpan.org/release/Text-MultiMarkdown"
+)

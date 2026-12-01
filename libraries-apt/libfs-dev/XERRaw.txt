@@ -1,0 +1,6 @@
+(
+"target" -> "libfs-dev"
+"deps" -> { "libfs6" }
+"mode" -> "apt"
+"version" -> "2:1.0.8-1build2"
+)

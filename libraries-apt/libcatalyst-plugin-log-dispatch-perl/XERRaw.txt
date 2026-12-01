@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-log-dispatch-perl"
+"deps" -> { "libcatalyst-perl"; "liblog-dispatch-perl"; "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "0.121-2.1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Log-Dispatch"
+)

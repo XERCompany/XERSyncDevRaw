@@ -1,0 +1,7 @@
+(
+"target" -> "libnotify0.4-cil"
+"deps" -> { "libdbus-glib2.0-cil"; "libdbus2.0-cil"; "libglib2.0-cil"; "libgtk2.0-cil"; "libmono-corlib4.5-cil" }
+"mode" -> "apt"
+"version" -> "0.4.0~r3032-7.1"
+"url" -> "http://www.ndesk.org/NotifySharp"
+)

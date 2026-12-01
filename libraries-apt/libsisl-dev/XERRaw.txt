@@ -1,0 +1,7 @@
+(
+"target" -> "libsisl-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.6.0-2"
+"url" -> "http://www.sintef.no/projectweb/geometry-toolkits/sisl/"
+)

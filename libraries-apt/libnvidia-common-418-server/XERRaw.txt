@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-common-418-server"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "418.226.00-0ubuntu4"
+"url" -> "http://www.nvidia.com"
+)

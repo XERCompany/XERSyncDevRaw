@@ -1,0 +1,7 @@
+(
+"target" -> "libi18n-charset-perl"
+"deps" -> { "libio-string-perl" }
+"mode" -> "apt"
+"version" -> "1.419-1"
+"url" -> "https://metacpan.org/release/I18N-Charset"
+)

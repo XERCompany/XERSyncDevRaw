@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-uniplate-prof"
+"deps" -> { "libghc-uniplate-dev" }
+"mode" -> "apt"
+"version" -> "1.6.12-9build2"
+"url" -> "http://community.haskell.org/~ndm/uniplate/"
+)

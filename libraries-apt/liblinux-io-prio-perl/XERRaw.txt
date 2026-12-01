@@ -1,0 +1,7 @@
+(
+"target" -> "liblinux-io-prio-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.03-2.1"
+"url" -> "http://search.cpan.org/dist/Linux-IO_Prio/"
+)

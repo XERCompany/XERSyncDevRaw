@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-clickable-perl"
+"deps" -> { "libuniversal-exports-perl"; "liburi-find-perl"; "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "0.06-3.1"
+"url" -> "https://metacpan.org/release/Template-Plugin-Clickable/"
+)

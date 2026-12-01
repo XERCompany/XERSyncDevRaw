@@ -1,0 +1,7 @@
+(
+"target" -> "libsis-jhdf5-jni"
+"deps" -> { "libc6"; "libhdf5-103-1" }
+"mode" -> "apt"
+"version" -> "19.04.0+dfsg-4"
+"url" -> "https://sissource.ethz.ch/sispub/jhdf5"
+)

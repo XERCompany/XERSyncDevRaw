@@ -1,0 +1,7 @@
+(
+"target" -> "libhandy-0.0-dev"
+"deps" -> { "libhandy-0.0-0"; "libgtk-3-dev" }
+"mode" -> "apt"
+"version" -> "0.0.13-3"
+"url" -> "https://source.puri.sm/Librem5/libhandy"
+)

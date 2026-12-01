@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-methodmaker-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.24-2build2"
+"url" -> "https://metacpan.org/release/Class-MethodMaker"
+)

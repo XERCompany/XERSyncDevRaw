@@ -1,0 +1,7 @@
+(
+"target" -> "libdbus-c++-bin"
+"deps" -> { "libdbus-c++-1-0v5"; "libc6"; "libexpat1"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.9.0-8.2"
+"url" -> "http://sourceforge.net/projects/dbus-cplusplus/"
+)

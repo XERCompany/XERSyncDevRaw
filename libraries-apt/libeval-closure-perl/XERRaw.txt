@@ -1,0 +1,7 @@
+(
+"target" -> "libeval-closure-perl"
+"deps" -> { "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.14-1"
+"url" -> "https://metacpan.org/release/Eval-Closure"
+)

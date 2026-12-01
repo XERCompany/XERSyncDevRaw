@@ -1,0 +1,7 @@
+(
+"target" -> "liblcms2-2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.12~rc1-2ubuntu0.1"
+"url" -> "http://www.littlecms.com/"
+)

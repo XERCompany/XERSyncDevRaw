@@ -1,0 +1,7 @@
+(
+"target" -> "libukui-touchpadclient0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libukui-print0"; "libukui-gsettings0" }
+"mode" -> "apt"
+"version" -> "1.0.1-2"
+"url" -> "https://github.com/ukui/ukui-interface"
+)

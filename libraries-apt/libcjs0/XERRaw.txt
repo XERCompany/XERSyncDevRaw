@@ -1,0 +1,7 @@
+(
+"target" -> "libcjs0"
+"deps" -> { "libc6"; "libcairo-gobject2"; "libcairo2"; "libffi8"; "libgcc-s1"; "libgirepository-1.0-1"; "libglib2.0-0"; "libmozjs-78-0"; "libreadline8"; "libstdc++6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "5.2.0-2"
+"url" -> "http://cinnamon.linuxmint.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-app-cmd-perl"
+"deps" -> { "libapp-cmd-perl"; "libgetopt-long-descriptive-perl"; "libmoose-perl"; "libmoosex-configfromfile-perl"; "libmoosex-getopt-perl"; "libmoosex-nonmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.34-1"
+"url" -> "https://metacpan.org/release/MooseX-App-Cmd"
+)

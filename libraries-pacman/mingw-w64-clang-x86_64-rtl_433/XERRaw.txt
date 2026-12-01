@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-rtl_433"
+"deps" -> { "mingw-w64-clang-x86_64-libusb"; "mingw-w64-clang-x86_64-rtl-sdr"; "mingw-w64-clang-x86_64-soapysdr" }
+"mode" -> "pacman"
+"version" -> "25.12-3"
+"url" -> "https://github.com/merbanan/rtl_433"
+)

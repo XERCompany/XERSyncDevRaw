@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-yubico"
+"deps" -> { "libpam-runtime"; "libc6"; "libldap-2.5-0"; "libpam0g"; "libykclient3"; "libykpers-1-1"; "libyubikey0" }
+"mode" -> "apt"
+"version" -> "2.26-1.1build1"
+"url" -> "https://developers.yubico.com/yubico-pam/"
+)

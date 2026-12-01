@@ -1,0 +1,7 @@
+(
+"target" -> "libmircommon8"
+"deps" -> { "libboost-filesystem1.74.0"; "libc6"; "libgcc-s1"; "libmircore1"; "libstdc++6"; "libxkbcommon0" }
+"mode" -> "apt"
+"version" -> "2.7.0-0ubuntu3"
+"url" -> "https://mir-server.io/"
+)

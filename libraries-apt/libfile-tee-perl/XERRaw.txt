@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-tee-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.07-2"
+"url" -> "https://metacpan.org/release/File-Tee"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdmtx-dev"
+"deps" -> { "libdmtx0b" }
+"mode" -> "apt"
+"version" -> "0.7.5-3"
+"url" -> "http://libdmtx.sourceforge.net"
+)

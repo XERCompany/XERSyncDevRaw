@@ -1,0 +1,6 @@
+(
+"target" -> "librust-nettle-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "7.1.0-1"
+)

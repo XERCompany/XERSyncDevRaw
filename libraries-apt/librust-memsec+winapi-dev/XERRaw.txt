@@ -1,0 +1,6 @@
+(
+"target" -> "librust-memsec+winapi-dev"
+"deps" -> { "librust-memsec-dev" }
+"mode" -> "apt"
+"version" -> "0.5.7-4"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libakuma-java"
+"deps" -> { "libjna-java" }
+"mode" -> "apt"
+"version" -> "1.10-3"
+"url" -> "http://akuma.kohsuke.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librem0"
+"deps" -> { "libc6"; "libre0" }
+"mode" -> "apt"
+"version" -> "0.6.0-4"
+"url" -> "http://www.creytiv.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-rclone"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.76.0-1"
+"url" -> "https://rclone.org/"
+)

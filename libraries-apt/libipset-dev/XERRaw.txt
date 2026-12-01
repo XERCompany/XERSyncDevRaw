@@ -1,0 +1,7 @@
+(
+"target" -> "libipset-dev"
+"deps" -> { "libipset13"; "libmnl-dev" }
+"mode" -> "apt"
+"version" -> "7.15-1build1"
+"url" -> "http://ipset.netfilter.org/"
+)

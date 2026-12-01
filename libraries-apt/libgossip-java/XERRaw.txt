@@ -1,0 +1,7 @@
+(
+"target" -> "libgossip-java"
+"deps" -> { "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "1.8-2.1"
+"url" -> "http://github.com/jdillon/gossip"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtime-y2038-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "20100403-6build1"
+"url" -> "https://metacpan.org/release/Time-y2038"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-gstreamer-base-sys-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.17.0-1"
+"url" -> "https://gstreamer.freedesktop.org"
+)

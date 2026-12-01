@@ -1,0 +1,7 @@
+(
+"target" -> "libpreferencepanes-dev"
+"deps" -> { "libpreferencepanes1"; "libgnustep-gui-dev" }
+"mode" -> "apt"
+"version" -> "1.2.0-2build7"
+"url" -> "http://gnustep.org/experience/systempreferences.html"
+)

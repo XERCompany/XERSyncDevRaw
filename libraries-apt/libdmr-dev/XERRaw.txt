@@ -1,0 +1,7 @@
+(
+"target" -> "libdmr-dev"
+"deps" -> { "libdmr0.1"; "libgsettings-qt-dev" }
+"mode" -> "apt"
+"version" -> "5.7.15-2"
+"url" -> "https://github.com/linuxdeepin/deepin-movie-reborn"
+)

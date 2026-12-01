@@ -1,0 +1,7 @@
+(
+"target" -> "libboost-atomic-dev"
+"deps" -> { "libboost-atomic1.74-dev" }
+"mode" -> "apt"
+"version" -> "1.74.0.3ubuntu7"
+"url" -> "http://www.boost.org/libs/atomic/"
+)

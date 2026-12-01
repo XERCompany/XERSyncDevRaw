@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hsyaml-prof"
+"deps" -> { "libghc-hsyaml-dev" }
+"mode" -> "apt"
+"version" -> "0.2.1.0-2build2"
+"url" -> "https://github.com/haskell-hvr/HsYAML"
+)

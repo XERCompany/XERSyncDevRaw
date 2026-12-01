@@ -1,0 +1,6 @@
+(
+"target" -> "libgltf-0.1-1"
+"deps" -> { "libc6"; "libepoxy0"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.1.0-3build1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-e4-ui-ide-java"
+"deps" -> { "libeclipse-core-jobs-java"; "libeclipse-core-resources-java"; "libeclipse-core-runtime-java"; "libequinox-common-java" }
+"mode" -> "apt"
+"version" -> "3.16.0+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/eclipse/platform-ui/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libx32gphobos2"
+"deps" -> { "libc6-x32"; "libx32gcc-s1"; "libx32z1" }
+"mode" -> "apt"
+"version" -> "11.2.0-19ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

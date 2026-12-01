@@ -1,0 +1,7 @@
+(
+"target" -> "libmapcache1"
+"deps" -> { "libapr1"; "libaprutil1"; "libc6"; "libcurl3-gnutls"; "libgdal30"; "libhiredis0.14"; "libjpeg8"; "libpcre3"; "libpixman-1-0"; "libpng16-16"; "libsqlite3-0"; "libtiff5" }
+"mode" -> "apt"
+"version" -> "1.12.0-1"
+"url" -> "http://www.mapserver.org/mapcache/"
+)

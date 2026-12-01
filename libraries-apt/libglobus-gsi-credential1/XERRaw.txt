@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gsi-credential1"
+"deps" -> { "libc6"; "libglobus-common0"; "libglobus-gsi-callback0"; "libglobus-gsi-cert-utils0"; "libglobus-gsi-openssl-error0"; "libglobus-gsi-sysconfig1"; "libssl3" }
+"mode" -> "apt"
+"version" -> "8.3-1build1"
+"url" -> "https://github.com/gridcf/gct/"
+)

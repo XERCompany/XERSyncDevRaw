@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-authcassimple-perl"
+"deps" -> { "libapache-session-wrapper-perl"; "libapache2-mod-perl2"; "libauthen-cas-client-perl"; "libapache2-request-perl"; "libcrypt-ssleay-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.10-3"
+"url" -> "https://metacpan.org/release/Apache2-AuthCASSimple"
+)

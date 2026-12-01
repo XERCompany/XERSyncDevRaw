@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-c3"
+"deps" -> { "libjs-d3" }
+"mode" -> "apt"
+"version" -> "0.4.11+dfsg-4"
+"url" -> "https://c3js.org/"
+)

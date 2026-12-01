@@ -1,0 +1,7 @@
+(
+"target" -> "libpodofo0.9.7"
+"deps" -> { "libc6"; "libfontconfig1"; "libfreetype6"; "libgcc-s1"; "libidn12"; "libjpeg8"; "libpng16-16"; "libssl3"; "libstdc++6"; "libtiff5"; "libunistring2" }
+"mode" -> "apt"
+"version" -> "0.9.7+dfsg-3"
+"url" -> "http://podofo.sourceforge.net"
+)

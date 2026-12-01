@@ -1,0 +1,7 @@
+(
+"target" -> "libcompress-raw-zlib-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.101-1build1"
+"url" -> "https://metacpan.org/release/Compress-Raw-Zlib"
+)

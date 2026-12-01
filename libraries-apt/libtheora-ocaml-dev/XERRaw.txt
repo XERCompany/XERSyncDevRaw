@@ -1,0 +1,7 @@
+(
+"target" -> "libtheora-ocaml-dev"
+"deps" -> { "libtheora-dev"; "libogg-ocaml-dev"; "libtheora-ocaml" }
+"mode" -> "apt"
+"version" -> "0.4.0-1build1"
+"url" -> "http://savonet.sourceforge.net/"
+)

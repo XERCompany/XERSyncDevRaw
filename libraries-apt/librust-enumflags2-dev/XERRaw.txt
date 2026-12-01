@@ -1,0 +1,6 @@
+(
+"target" -> "librust-enumflags2-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.4-1"
+)

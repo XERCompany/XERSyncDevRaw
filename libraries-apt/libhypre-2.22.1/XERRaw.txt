@@ -1,0 +1,7 @@
+(
+"target" -> "libhypre-2.22.1"
+"deps" -> { "libblas3"; "libc6"; "liblapack3"; "libopenmpi3"; "libsuperlu-dist7" }
+"mode" -> "apt"
+"version" -> "2.22.1-7"
+"url" -> "http://www.llnl.gov/casc/hypre/"
+)

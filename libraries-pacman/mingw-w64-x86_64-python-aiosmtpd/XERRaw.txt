@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-aiosmtpd"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-atpublic"; "mingw-w64-x86_64-python-attrs" }
+"mode" -> "pacman"
+"version" -> "1.4.6-5"
+"url" -> "https://aiosmtpd.aio-libs.org/"
+)

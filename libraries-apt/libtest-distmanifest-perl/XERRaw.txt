@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-distmanifest-perl"
+"deps" -> { "libmodule-manifest-perl" }
+"mode" -> "apt"
+"version" -> "1.014-2"
+"url" -> "https://metacpan.org/release/Test-DistManifest"
+)

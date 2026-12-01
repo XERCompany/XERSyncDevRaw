@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-hatch-nodejs-version"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-hatchling" }
+"mode" -> "pacman"
+"version" -> "0.4.0-3"
+"url" -> "https://github.com/agoose77/hatch-nodejs-version"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libaria2-0"
+"deps" -> { "libc-ares2"; "libc6"; "libgcc-s1"; "libgmp10"; "libgnutls30"; "libnettle8"; "libsqlite3-0"; "libssh2-1"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1.36.0-1"
+"url" -> "https://aria2.github.io/"
+)

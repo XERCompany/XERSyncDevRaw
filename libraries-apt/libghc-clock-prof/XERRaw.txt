@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-clock-prof"
+"deps" -> { "libghc-clock-dev" }
+"mode" -> "apt"
+"version" -> "0.8-1build2"
+"url" -> "https://github.com/corsis/clock"
+)

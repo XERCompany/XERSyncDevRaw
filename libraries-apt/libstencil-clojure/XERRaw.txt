@@ -1,0 +1,7 @@
+(
+"target" -> "libstencil-clojure"
+"deps" -> { "libclojure-java"; "libscout-clojure"; "libquoin-clojure" }
+"mode" -> "apt"
+"version" -> "0.5.0-2"
+"url" -> "https://github.com/davidsantiago/stencil"
+)

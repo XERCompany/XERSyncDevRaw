@@ -1,0 +1,7 @@
+(
+"target" -> "libcreaterepo-c-dev"
+"deps" -> { "libcreaterepo-c0"; "libbz2-dev"; "libcurl4-openssl-dev"; "libglib2.0-dev"; "liblzma-dev"; "libmagic-dev"; "libpython3-dev"; "librpm-dev"; "libssl-dev"; "libsqlite3-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "0.17.0-1build2"
+"url" -> "https://github.com/rpm-software-management/createrepo_c/"
+)

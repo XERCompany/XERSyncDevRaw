@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-casa-types-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.0.1-2build4"
+"url" -> "https://hackage.haskell.org/package/casa-types"
+)

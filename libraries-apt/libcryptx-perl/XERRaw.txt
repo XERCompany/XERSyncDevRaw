@@ -1,0 +1,7 @@
+(
+"target" -> "libcryptx-perl"
+"deps" -> { "libc6"; "libmath-bigint-perl" }
+"mode" -> "apt"
+"version" -> "0.076-1build1"
+"url" -> "https://metacpan.org/release/CryptX"
+)

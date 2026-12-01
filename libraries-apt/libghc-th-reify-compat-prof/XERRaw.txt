@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-th-reify-compat-prof"
+"deps" -> { "libghc-th-reify-compat-dev" }
+"mode" -> "apt"
+"version" -> "0.0.1.5-2build2"
+"url" -> "https://github.com/khibino/haskell-th-reify-compat/"
+)

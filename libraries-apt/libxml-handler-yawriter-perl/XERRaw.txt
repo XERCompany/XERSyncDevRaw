@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-handler-yawriter-perl"
+"deps" -> { "libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.23-7"
+"url" -> "https://metacpan.org/release/XML-Handler-YAWriter"
+)

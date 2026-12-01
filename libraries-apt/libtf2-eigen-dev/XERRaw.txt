@@ -1,0 +1,7 @@
+(
+"target" -> "libtf2-eigen-dev"
+"deps" -> { "libeigen3-dev"; "libgeometry-msgs-dev"; "libtf2-dev" }
+"mode" -> "apt"
+"version" -> "0.7.5-9build1"
+"url" -> "https://wiki.ros.org/geometry2"
+)

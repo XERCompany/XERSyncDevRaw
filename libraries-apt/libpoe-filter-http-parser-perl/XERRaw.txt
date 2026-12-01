@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-filter-http-parser-perl"
+"deps" -> { "libhttp-parser-perl"; "libwww-perl"; "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "1.08-1"
+"url" -> "https://metacpan.org/release/POE-Filter-HTTP-Parser"
+)

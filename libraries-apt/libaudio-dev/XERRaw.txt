@@ -1,0 +1,6 @@
+(
+"target" -> "libaudio-dev"
+"deps" -> { "libaudio2" }
+"mode" -> "apt"
+"version" -> "1.9.4-7build1"
+)

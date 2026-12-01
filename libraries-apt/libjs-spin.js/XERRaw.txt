@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-spin.js"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.8+dfsg2-1.1"
+"url" -> "https://github.com/fgnass/spin.js"
+)

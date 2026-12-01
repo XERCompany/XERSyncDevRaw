@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-yesod-test-prof"
+"deps" -> { "libghc-yesod-test-dev" }
+"mode" -> "apt"
+"version" -> "1.6.10-1build1"
+"url" -> "http://www.yesodweb.com"
+)

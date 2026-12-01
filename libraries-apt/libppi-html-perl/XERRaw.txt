@@ -1,0 +1,7 @@
+(
+"target" -> "libppi-html-perl"
+"deps" -> { "libcss-tiny-perl"; "libfile-slurp-perl"; "libparams-util-perl"; "libppi-perl" }
+"mode" -> "apt"
+"version" -> "1.08-2.1"
+"url" -> "https://metacpan.org/release/PPI-HTML"
+)

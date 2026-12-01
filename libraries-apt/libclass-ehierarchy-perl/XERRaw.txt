@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-ehierarchy-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.01-1"
+"url" -> "https://metacpan.org/release/Class-EHierarchy"
+)

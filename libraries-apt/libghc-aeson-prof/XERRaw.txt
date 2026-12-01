@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-aeson-prof"
+"deps" -> { "libghc-aeson-dev" }
+"mode" -> "apt"
+"version" -> "1.4.7.1-2build2"
+"url" -> "https://github.com/bos/aeson"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sdl2-gfx"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.0.4-3"
+"url" -> "https://www.ferzkopp.net/wordpress/2016/01/02/sdl_gfx-sdl2_gfx/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libmath-combinatorics-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.1.4-1.1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-validate-uri-perl"
+"deps" -> { "libdata-validate-domain-perl"; "libdata-validate-ip-perl" }
+"mode" -> "apt"
+"version" -> "0.07-2"
+"url" -> "https://metacpan.org/release/Data-Validate-URI"
+)

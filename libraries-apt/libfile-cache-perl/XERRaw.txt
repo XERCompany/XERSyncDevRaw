@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-cache-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.16-16"
+"url" -> "https://metacpan.org/release/File-Cache/"
+)

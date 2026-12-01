@@ -1,0 +1,7 @@
+(
+"target" -> "libgdamm5.0-dev"
+"deps" -> { "libgdamm-5.0-13"; "libglibmm-2.4-dev"; "libgda-5.0-dev" }
+"mode" -> "apt"
+"version" -> "4.99.11-3build1"
+"url" -> "http://www.gtkmm.org/"
+)

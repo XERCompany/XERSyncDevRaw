@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-store-elasticsearch-perl"
+"deps" -> { "libcatmandu-perl"; "libcpanel-json-xs-perl"; "libcql-parser-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libsearch-elasticsearch-perl" }
+"mode" -> "apt"
+"version" -> "1.0202-1"
+"url" -> "https://metacpan.org/release/Catmandu-Store-Elasticsearch"
+)

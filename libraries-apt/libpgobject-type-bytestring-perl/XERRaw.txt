@@ -1,0 +1,7 @@
+(
+"target" -> "libpgobject-type-bytestring-perl"
+"deps" -> { "libdbd-pg-perl"; "libpgobject-perl"; "libref-util-perl" }
+"mode" -> "apt"
+"version" -> "1.2.3-1"
+"url" -> "https://metacpan.org/release/PGObject-Type-ByteString"
+)

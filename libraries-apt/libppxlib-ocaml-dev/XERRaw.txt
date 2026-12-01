@@ -1,0 +1,7 @@
+(
+"target" -> "libppxlib-ocaml-dev"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.24.0-1build2"
+"url" -> "https://github.com/ocaml-ppx/ppxlib"
+)

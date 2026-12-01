@@ -1,0 +1,7 @@
+(
+"target" -> "libgle3"
+"deps" -> { "libc6"; "libgl1"; "libglu1-mesa" }
+"mode" -> "apt"
+"version" -> "3.1.0-10"
+"url" -> "https://www.linas.org/gle/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-countdown"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "12-3"
+"url" -> "http://keith-wood.name/countdown.html"
+)

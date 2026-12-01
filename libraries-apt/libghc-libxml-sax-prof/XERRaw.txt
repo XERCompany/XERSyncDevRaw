@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-libxml-sax-prof"
+"deps" -> { "libghc-libxml-sax-dev" }
+"mode" -> "apt"
+"version" -> "0.7.5-11build3"
+"url" -> "https://john-millikin.com/software/haskell-libxml/"
+)

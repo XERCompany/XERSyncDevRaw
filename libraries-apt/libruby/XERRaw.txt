@@ -1,0 +1,7 @@
+(
+"target" -> "libruby"
+"deps" -> { "libruby3.0" }
+"mode" -> "apt"
+"version" -> "1:3.0~exp1"
+"url" -> "https://www.ruby-lang.org/"
+)

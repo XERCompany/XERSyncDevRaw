@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-glbinding"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.5.0-2"
+"url" -> "https://github.com/cginternals/glbinding"
+)

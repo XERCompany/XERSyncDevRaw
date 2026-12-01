@@ -1,0 +1,7 @@
+(
+"target" -> "libtap-harness-junit-perl"
+"deps" -> { "libencode-perl"; "libscalar-list-utils-perl"; "libtest-simple-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.42-2"
+"url" -> "https://metacpan.org/release/TAP-Harness-JUnit"
+)

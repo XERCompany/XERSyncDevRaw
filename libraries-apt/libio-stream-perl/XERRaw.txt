@@ -1,0 +1,7 @@
+(
+"target" -> "libio-stream-perl"
+"deps" -> { "libanyevent-perl"; "libev-perl" }
+"mode" -> "apt"
+"version" -> "2.0.3-2"
+"url" -> "https://metacpan.org/release/IO-Stream"
+)

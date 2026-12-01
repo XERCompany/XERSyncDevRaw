@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5mailtransport-dev"
+"deps" -> { "libkf5akonadimime-dev"; "libkf5mailtransport5abi2"; "libkf5mailtransportakonadi5"; "libkf5mime-dev"; "libkf5wallet-dev"; "libsasl2-dev" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/kmailtransport"
+)

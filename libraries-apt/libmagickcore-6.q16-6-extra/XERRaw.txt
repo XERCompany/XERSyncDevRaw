@@ -1,0 +1,7 @@
+(
+"target" -> "libmagickcore-6.q16-6-extra"
+"deps" -> { "libc6"; "libcairo2"; "libdjvulibre21"; "libglib2.0-0"; "libmagickcore-6.q16-6"; "libmagickwand-6.q16-6"; "libopenexr25"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libwmflite-0.2-7"; "libxml2" }
+"mode" -> "apt"
+"version" -> "8:6.9.11.60+dfsg-1.3build2"
+"url" -> "https://www.imagemagick.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libio-interactive-tiny-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2-2"
+"url" -> "https://metacpan.org/release/IO-Interactive-Tiny"
+)

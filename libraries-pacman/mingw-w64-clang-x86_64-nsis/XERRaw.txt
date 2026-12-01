@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-nsis"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.13-2"
+"url" -> "https://nsis.sourceforge.io/"
+)

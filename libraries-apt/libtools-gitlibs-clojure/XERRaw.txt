@@ -1,0 +1,7 @@
+(
+"target" -> "libtools-gitlibs-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "2.3.167-2"
+"url" -> "https://github.com/clojure/tools.gitlibs"
+)

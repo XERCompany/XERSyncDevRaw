@@ -1,0 +1,7 @@
+(
+"target" -> "libcdio-utils"
+"deps" -> { "libc6"; "libcdio19"; "libiso9660-11"; "libncursesw6"; "libtinfo6"; "libudf0" }
+"mode" -> "apt"
+"version" -> "2.1.0-3build1"
+"url" -> "https://www.gnu.org/software/libcdio/"
+)

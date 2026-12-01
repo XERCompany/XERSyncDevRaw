@@ -1,0 +1,6 @@
+(
+"target" -> "librust-gpg-error-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.1-2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-swi-prolog-archive"
+"deps" -> { "mingw-w64-clang-x86_64-swi-prolog-core"; "mingw-w64-clang-x86_64-libarchive" }
+"mode" -> "pacman"
+"version" -> "11.0.0-2"
+"url" -> "https://www.swi-prolog.org/"
+)

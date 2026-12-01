@@ -1,0 +1,7 @@
+(
+"target" -> "libantlr3c-3.4-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.4+dfsg-4build1"
+"url" -> "https://www.antlr3.org/api/C/index.html"
+)

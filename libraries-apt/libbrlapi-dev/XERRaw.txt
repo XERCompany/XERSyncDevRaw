@@ -1,0 +1,7 @@
+(
+"target" -> "libbrlapi-dev"
+"deps" -> { "libbrlapi0.8" }
+"mode" -> "apt"
+"version" -> "6.4-4ubuntu3"
+"url" -> "https://brltty.com"
+)

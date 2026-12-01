@@ -1,0 +1,7 @@
+(
+"target" -> "libautobox-transform-perl"
+"deps" -> { "libautobox-core-perl"; "libautobox-perl"; "liblist-moreutils-perl"; "libsort-maker-perl" }
+"mode" -> "apt"
+"version" -> "1.035-1"
+"url" -> "https://metacpan.org/release/autobox-Transform"
+)

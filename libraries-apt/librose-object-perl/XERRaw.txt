@@ -1,0 +1,7 @@
+(
+"target" -> "librose-object-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.860-1.1"
+"url" -> "https://metacpan.org/release/Rose-Class/"
+)

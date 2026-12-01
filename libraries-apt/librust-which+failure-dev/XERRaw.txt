@@ -1,0 +1,6 @@
+(
+"target" -> "librust-which+failure-dev"
+"deps" -> { "librust-which-dev" }
+"mode" -> "apt"
+"version" -> "3.0.0-2"
+)

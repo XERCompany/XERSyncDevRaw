@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-memory-cycle-perl"
+"deps" -> { "libdevel-cycle-perl"; "libpadwalker-perl" }
+"mode" -> "apt"
+"version" -> "1.06-1"
+"url" -> "https://metacpan.org/release/Test-Memory-Cycle"
+)

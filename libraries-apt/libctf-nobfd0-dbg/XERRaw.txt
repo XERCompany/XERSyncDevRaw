@@ -1,0 +1,7 @@
+(
+"target" -> "libctf-nobfd0-dbg"
+"deps" -> { "libctf-nobfd0" }
+"mode" -> "apt"
+"version" -> "2.38-4ubuntu2.14"
+"url" -> "https://www.gnu.org/software/binutils/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvirt0"
+"deps" -> { "libacl1"; "libapparmor1"; "libaudit1"; "libc6"; "libcap-ng0"; "libcurl3-gnutls"; "libgcc-s1"; "libglib2.0-0"; "libgnutls30"; "libnl-3-200"; "libnuma1"; "libsasl2-2"; "libselinux1"; "libssh-4"; "libtirpc3"; "libxml2"; "libyajl2" }
+"mode" -> "apt"
+"version" -> "8.0.0-1ubuntu7.21"
+"url" -> "https://libvirt.org/"
+)

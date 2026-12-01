@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-gl-595-server"
+"deps" -> { "libnvidia-common-595-server"; "libc6"; "libdrm2"; "libgbm1"; "libgcc-s1"; "libnvidia-compute-595-server"; "libwayland-client0"; "libx11-6"; "libx11-xcb1"; "libxcb-dri3-0"; "libxcb-present0"; "libxcb1"; "libxext6"; "libnvidia-egl-wayland1" }
+"mode" -> "apt"
+"version" -> "595.91.07-0ubuntu0.22.04.1"
+"url" -> "http://www.nvidia.com"
+)

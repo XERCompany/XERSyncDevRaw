@@ -1,0 +1,7 @@
+(
+"target" -> "librust-lru-cache+heapsize-dev"
+"deps" -> { "librust-lru-cache-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2-1"
+"url" -> "https://github.com/contain-rs/lru-cache"
+)

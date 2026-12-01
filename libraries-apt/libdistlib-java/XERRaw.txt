@@ -1,0 +1,7 @@
+(
+"target" -> "libdistlib-java"
+"deps" -> { "libcommons-math-java"; "libcommons-logging-java" }
+"mode" -> "apt"
+"version" -> "1.0-2"
+"url" -> "https://sourceforge.net/projects/statdistlib/"
+)

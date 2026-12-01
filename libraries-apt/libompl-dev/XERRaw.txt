@@ -1,0 +1,7 @@
+(
+"target" -> "libompl-dev"
+"deps" -> { "libompl16"; "libboost-dev"; "libeigen3-dev"; "libode-dev" }
+"mode" -> "apt"
+"version" -> "1.5.2+ds1-1"
+"url" -> "https://ompl.kavrakilab.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libquickfix17"
+"deps" -> { "libc6"; "libgcc-s1"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.15.1+dfsg-4build1"
+"url" -> "http://www.quickfixengine.org/index.html"
+)

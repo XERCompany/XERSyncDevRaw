@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-authenticationresults-perl"
+"deps" -> { "libclone-perl"; "libjson-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "2.20210915-1"
+"url" -> "https://metacpan.org/release/Mail-AuthenticationResults"
+)

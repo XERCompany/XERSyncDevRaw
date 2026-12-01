@@ -1,0 +1,7 @@
+(
+"target" -> "libmed11"
+"deps" -> { "libc6"; "libgcc-s1"; "libgfortran5"; "libhdf5-openmpi-103-1"; "libopenmpi3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.1.0+repack-3build1"
+"url" -> "http://www.salome-platform.org/user-section/about/med"
+)

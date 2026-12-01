@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-format-builder-perl"
+"deps" -> { "libdatetime-format-strptime-perl"; "libdatetime-perl"; "libparams-validate-perl" }
+"mode" -> "apt"
+"version" -> "0.8300-1"
+"url" -> "https://metacpan.org/release/DateTime-Format-Builder"
+)

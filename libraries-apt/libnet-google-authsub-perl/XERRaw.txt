@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-google-authsub-perl"
+"deps" -> { "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.5-2.1"
+"url" -> "https://metacpan.org/release/Net-Google-AuthSub"
+)

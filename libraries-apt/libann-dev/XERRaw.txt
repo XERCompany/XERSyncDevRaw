@@ -1,0 +1,7 @@
+(
+"target" -> "libann-dev"
+"deps" -> { "libann0" }
+"mode" -> "apt"
+"version" -> "1.1.2+doc-7build1"
+"url" -> "http://www.cs.umd.edu/~mount/ANN/"
+)

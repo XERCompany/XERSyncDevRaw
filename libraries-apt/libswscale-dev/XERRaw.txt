@@ -1,0 +1,7 @@
+(
+"target" -> "libswscale-dev"
+"deps" -> { "libavutil-dev"; "libswscale5" }
+"mode" -> "apt"
+"version" -> "7:4.4.1-3ubuntu5"
+"url" -> "https://ffmpeg.org/"
+)

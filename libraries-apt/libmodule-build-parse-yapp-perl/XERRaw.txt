@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-build-parse-yapp-perl"
+"deps" -> { "libmodule-build-perl"; "libparse-yapp-perl" }
+"mode" -> "apt"
+"version" -> "0.1.2-2"
+"url" -> "https://metacpan.org/release/Module-Build-Parse-Yapp"
+)

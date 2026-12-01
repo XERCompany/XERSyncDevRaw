@@ -1,0 +1,7 @@
+(
+"target" -> "libregexp-wildcards-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.05-2"
+"url" -> "https://metacpan.org/release/Regexp-Wildcards"
+)

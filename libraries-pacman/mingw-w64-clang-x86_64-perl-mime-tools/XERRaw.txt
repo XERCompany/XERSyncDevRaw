@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-mime-tools"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-convert-binhex"; "mingw-w64-clang-x86_64-perl-io-stringy"; "mingw-w64-clang-x86_64-perl-mailtools" }
+"mode" -> "pacman"
+"version" -> "5.523-1"
+"url" -> "https://metacpan.org/dist/MIME-tools"
+)

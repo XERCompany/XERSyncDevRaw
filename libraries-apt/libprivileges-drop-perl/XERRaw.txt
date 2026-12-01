@@ -1,0 +1,7 @@
+(
+"target" -> "libprivileges-drop-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.03-2.1"
+"url" -> "https://metacpan.org/release/Privileges-Drop"
+)

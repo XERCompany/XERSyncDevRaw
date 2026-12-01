@@ -1,0 +1,7 @@
+(
+"target" -> "librep-dbg"
+"deps" -> { "librep16" }
+"mode" -> "apt"
+"version" -> "0.92.5-3build5"
+"url" -> "http://sawfish.tuxfamily.org/"
+)

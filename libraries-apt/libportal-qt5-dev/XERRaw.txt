@@ -1,0 +1,7 @@
+(
+"target" -> "libportal-qt5-dev"
+"deps" -> { "libportal-dev"; "libportal-qt5-1"; "libqt5x11extras5-dev" }
+"mode" -> "apt"
+"version" -> "0.6-2"
+"url" -> "https://github.com/flatpak/libportal"
+)

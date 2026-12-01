@@ -1,0 +1,7 @@
+(
+"target" -> "libgetopt-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.14+dfsg-6"
+"url" -> "http://www.urbanophile.com/arenn/hacking/download.html"
+)

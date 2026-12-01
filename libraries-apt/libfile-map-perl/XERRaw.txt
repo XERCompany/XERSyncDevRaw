@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-map-perl"
+"deps" -> { "libc6"; "libperlio-layers-perl"; "libsub-exporter-progressive-perl" }
+"mode" -> "apt"
+"version" -> "0.67-1build2"
+"url" -> "https://metacpan.org/release/File-Map"
+)

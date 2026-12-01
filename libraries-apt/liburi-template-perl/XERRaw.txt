@@ -1,0 +1,7 @@
+(
+"target" -> "liburi-template-perl"
+"deps" -> { "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.24-0.1"
+"url" -> "http://search.cpan.org/dist/URI-Template/"
+)

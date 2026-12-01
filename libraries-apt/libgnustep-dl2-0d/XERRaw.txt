@@ -1,0 +1,7 @@
+(
+"target" -> "libgnustep-dl2-0d"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnustep-base1.28"; "libgnustep-gui0.29"; "libobjc4" }
+"mode" -> "apt"
+"version" -> "0.12.0-15.1build6"
+"url" -> "http://www.gnustep.org/experience/GDL2.html"
+)

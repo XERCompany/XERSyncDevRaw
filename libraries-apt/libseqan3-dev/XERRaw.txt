@@ -1,0 +1,7 @@
+(
+"target" -> "libseqan3-dev"
+"deps" -> { "libbz2-dev"; "libcereal-dev"; "librange-v3-dev" }
+"mode" -> "apt"
+"version" -> "3.1.0+ds-1"
+"url" -> "http://www.seqan.de/"
+)

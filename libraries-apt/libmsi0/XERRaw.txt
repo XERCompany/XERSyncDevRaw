@@ -1,0 +1,7 @@
+(
+"target" -> "libmsi0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgsf-1-114" }
+"mode" -> "apt"
+"version" -> "0.101+repack-1"
+"url" -> "https://wiki.gnome.org/msitools"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-socket2-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.2-1"
+"url" -> "https://github.com/rust-lang/socket2"
+)

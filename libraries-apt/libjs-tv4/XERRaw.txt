@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-tv4"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.7+dfsg1-2.1"
+"url" -> "https://github.com/geraintluff/tv4"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnetsds-kannel-perl"
+"deps" -> { "libnetsds-perl"; "libnetsds-util-perl"; "libwww-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "1.300-7"
+"url" -> "https://metacpan.org/release/NetSDS-Kannel"
+)

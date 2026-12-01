@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-ldap-userdir-dbg"
+"deps" -> { "libapache2-mod-ldap-userdir" }
+"mode" -> "apt"
+"version" -> "1.1.19-2.1build1"
+"url" -> "http://horde.net/~jwm/software/mod_ldap_userdir/"
+)

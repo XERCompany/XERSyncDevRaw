@@ -1,0 +1,7 @@
+(
+"target" -> "libogdf-tulip-5.4-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libgomp1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.4.0+dfsg-3build2"
+"url" -> "http://tulip.labri.fr/"
+)

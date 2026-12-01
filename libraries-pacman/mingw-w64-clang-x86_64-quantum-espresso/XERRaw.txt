@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-quantum-espresso"
+"deps" -> { "mingw-w64-clang-x86_64-fftw"; "mingw-w64-clang-x86_64-fc-libs"; "mingw-w64-clang-x86_64-hdf5"; "mingw-w64-clang-x86_64-libmbd"; "mingw-w64-clang-x86_64-openblas" }
+"mode" -> "pacman"
+"version" -> "7.6-1"
+"url" -> "http://www.quantum-espresso.org/"
+)

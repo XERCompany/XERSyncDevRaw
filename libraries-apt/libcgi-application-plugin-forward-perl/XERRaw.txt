@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-forward-perl"
+"deps" -> { "libcgi-application-perl" }
+"mode" -> "apt"
+"version" -> "1.06-2.1"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-Forward"
+)

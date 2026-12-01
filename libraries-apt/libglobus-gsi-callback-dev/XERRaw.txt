@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gsi-callback-dev"
+"deps" -> { "libglobus-gsi-callback0"; "libglobus-common-dev"; "libglobus-openssl-module-dev"; "libglobus-gsi-openssl-error-dev"; "libglobus-gsi-cert-utils-dev"; "libglobus-gsi-sysconfig-dev"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "6.2-1build1"
+"url" -> "https://github.com/gridcf/gct/"
+)

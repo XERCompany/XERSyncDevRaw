@@ -1,0 +1,7 @@
+(
+"target" -> "libgnustep-gui0.29"
+"deps" -> { "libc6"; "libgcc-s1"; "libgif7"; "libgnustep-base1.28"; "libicns1"; "libicu70"; "libjpeg8"; "libmagickcore-6.q16-6"; "libobjc4"; "libpng16-16"; "libtiff5" }
+"mode" -> "apt"
+"version" -> "0.29.0-2build1"
+"url" -> "http://gnustep.org"
+)

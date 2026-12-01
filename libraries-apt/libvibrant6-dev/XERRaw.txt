@@ -1,0 +1,7 @@
+(
+"target" -> "libvibrant6-dev"
+"deps" -> { "libglu1-mesa-dev"; "libmotif-dev"; "libncbi6-dev"; "libvibrant6b"; "libxmu-dev" }
+"mode" -> "apt"
+"version" -> "6.1.20170106+dfsg1-9"
+"url" -> "https://www.ncbi.nlm.nih.gov/IEB/ToolBox/"
+)

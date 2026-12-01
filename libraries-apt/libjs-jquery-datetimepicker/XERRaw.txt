@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-datetimepicker"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "2.5.20+ds-1"
+"url" -> "https://xdsoft.net/jqplugins/datetimepicker/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-text-icu-prof"
+"deps" -> { "libghc-text-icu-dev" }
+"mode" -> "apt"
+"version" -> "0.7.0.1-14ubuntu3"
+"url" -> "https://github.com/bos/text-icu"
+)

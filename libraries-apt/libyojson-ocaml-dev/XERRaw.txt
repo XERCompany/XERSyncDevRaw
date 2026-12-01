@@ -1,0 +1,7 @@
+(
+"target" -> "libyojson-ocaml-dev"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.7.0-1build3"
+"url" -> "https://github.com/ocaml-community/yojson"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnetty-tcnative-java"
+"deps" -> { "libnetty-tcnative-jni" }
+"mode" -> "apt"
+"version" -> "2.0.28-1build1"
+"url" -> "https://github.com/netty/netty-tcnative/"
+)

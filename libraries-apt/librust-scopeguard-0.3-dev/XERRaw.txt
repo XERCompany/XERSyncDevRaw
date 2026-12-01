@@ -1,0 +1,6 @@
+(
+"target" -> "librust-scopeguard-0.3-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.3-1"
+)

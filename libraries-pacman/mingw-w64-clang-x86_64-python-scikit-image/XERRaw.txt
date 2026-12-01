@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-scikit-image"
+"deps" -> { "mingw-w64-clang-x86_64-python-matplotlib"; "mingw-w64-clang-x86_64-python-scipy"; "mingw-w64-clang-x86_64-python-pywavelets"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-networkx"; "mingw-w64-clang-x86_64-python-imageio"; "mingw-w64-clang-x86_64-python-tifffile"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-pillow"; "mingw-w64-clang-x86_64-python-lazy-loader" }
+"mode" -> "pacman"
+"version" -> "0.26.0-4"
+"url" -> "https://scikit-image.org/"
+)

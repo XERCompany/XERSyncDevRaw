@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pydantic-core"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-typing_extensions" }
+"mode" -> "pacman"
+"version" -> "2.50.5-1"
+"url" -> "https://github.com/pydantic/pydantic/tree/main/pydantic-core"
+)

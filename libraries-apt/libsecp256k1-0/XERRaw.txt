@@ -1,0 +1,7 @@
+(
+"target" -> "libsecp256k1-0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.1~20210825-2"
+"url" -> "https://github.com/bitcoin/secp256k1"
+)

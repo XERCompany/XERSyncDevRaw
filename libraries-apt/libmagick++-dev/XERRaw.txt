@@ -1,0 +1,7 @@
+(
+"target" -> "libmagick++-dev"
+"deps" -> { "libmagick++-6.q16-dev" }
+"mode" -> "apt"
+"version" -> "8:6.9.11.60+dfsg-1.3build2"
+"url" -> "https://www.imagemagick.org/"
+)

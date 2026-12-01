@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-rime-pinyin-simp"
+"deps" -> { "mingw-w64-clang-x86_64-rime-stroke" }
+"mode" -> "pacman"
+"version" -> "0.0.0.20241229-1"
+"url" -> "https://github.com/rime/rime-pinyin-simp"
+)

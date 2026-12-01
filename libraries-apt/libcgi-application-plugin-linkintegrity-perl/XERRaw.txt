@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-linkintegrity-perl"
+"deps" -> { "libcgi-application-perl"; "liburi-perl"; "libdigest-hmac-perl" }
+"mode" -> "apt"
+"version" -> "0.06-3.1"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-LinkIntegrity"
+)

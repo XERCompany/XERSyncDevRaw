@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-popt"
+"deps" -> { "mingw-w64-clang-x86_64-gettext-runtime" }
+"mode" -> "pacman"
+"version" -> "1.19-2"
+"url" -> "https://github.com/rpm-software-management/popt"
+)

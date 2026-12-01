@@ -1,0 +1,7 @@
+(
+"target" -> "librg-reprof-bundle-perl"
+"deps" -> { "libai-fann-perl" }
+"mode" -> "apt"
+"version" -> "1.0.1-8"
+"url" -> "https://rostlab.org/"
+)

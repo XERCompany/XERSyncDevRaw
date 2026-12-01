@@ -1,0 +1,7 @@
+(
+"target" -> "libarchive-any-perl"
+"deps" -> { "libarchive-zip-perl"; "libfile-mmagic-perl"; "libmime-types-perl"; "libmodule-find-perl"; "libtest-warn-perl" }
+"mode" -> "apt"
+"version" -> "0.0946-1"
+"url" -> "https://metacpan.org/release/Archive-Any"
+)

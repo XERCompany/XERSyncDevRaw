@@ -1,0 +1,7 @@
+(
+"target" -> "libjsonrpccpp-stub0"
+"deps" -> { "libjsonrpccpp-common0"; "libargtable2-0"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.7.0-1.1build2"
+"url" -> "https://github.com/cinemast/libjson-rpc-cpp"
+)

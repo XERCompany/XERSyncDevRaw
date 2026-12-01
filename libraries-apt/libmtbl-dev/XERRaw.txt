@@ -1,0 +1,6 @@
+(
+"target" -> "libmtbl-dev"
+"deps" -> { "libmtbl1" }
+"mode" -> "apt"
+"version" -> "1.3.0-1"
+)

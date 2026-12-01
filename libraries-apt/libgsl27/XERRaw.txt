@@ -1,0 +1,7 @@
+(
+"target" -> "libgsl27"
+"deps" -> { "libc6"; "libgslcblas0" }
+"mode" -> "apt"
+"version" -> "2.7.1+dfsg-3"
+"url" -> "https://www.gnu.org/software/gsl"
+)

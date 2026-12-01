@@ -1,0 +1,7 @@
+(
+"target" -> "libimage-math-constrain-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.02-2"
+"url" -> "https://metacpan.org/release/Image-Math-Constrain"
+)

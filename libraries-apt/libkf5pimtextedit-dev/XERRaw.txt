@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5pimtextedit-dev"
+"deps" -> { "libkf5pimtextedit5abi3"; "libkf5syntaxhighlighting-dev"; "libkf5textwidgets-dev"; "libc6"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/kpimtextedit"
+)

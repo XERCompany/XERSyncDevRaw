@@ -1,0 +1,7 @@
+(
+"target" -> "libglpk-java"
+"deps" -> { "libc6"; "libglpk40" }
+"mode" -> "apt"
+"version" -> "1.12.0-2"
+"url" -> "http://glpk-java.sourceforge.net"
+)

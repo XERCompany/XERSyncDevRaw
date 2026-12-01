@@ -1,0 +1,7 @@
+(
+"target" -> "libopenmpi3"
+"deps" -> { "libc6"; "libevent-core-2.1-7"; "libevent-pthreads-2.1-7"; "libfabric1"; "libgcc-s1"; "libhwloc15"; "libibverbs1"; "libnl-3-200"; "libpmix2"; "libpsm-infinipath1"; "libpsm2-2"; "libstdc++6"; "libucx0"; "libhwloc-plugins" }
+"mode" -> "apt"
+"version" -> "4.1.2-2ubuntu1"
+"url" -> "https://www.open-mpi.org/"
+)

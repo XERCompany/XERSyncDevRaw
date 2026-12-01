@@ -1,0 +1,7 @@
+(
+"target" -> "libst-dev"
+"deps" -> { "libst1"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "1.9-3.2"
+"url" -> "http://state-threads.sourceforge.net/"
+)

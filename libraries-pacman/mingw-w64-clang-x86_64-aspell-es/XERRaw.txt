@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-aspell-es"
+"deps" -> { "mingw-w64-clang-x86_64-aspell" }
+"mode" -> "pacman"
+"version" -> "1.11.2-2"
+"url" -> "http://aspell.net/"
+)

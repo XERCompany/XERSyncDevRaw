@@ -1,0 +1,7 @@
+(
+"target" -> "libbsd-arc4random-perl"
+"deps" -> { "libbsd0"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.50-6build9"
+"url" -> "https://www.mirbsd.org/a4rp5bsd.htm"
+)

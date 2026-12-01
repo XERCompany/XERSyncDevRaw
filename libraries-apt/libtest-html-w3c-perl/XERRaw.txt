@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-html-w3c-perl"
+"deps" -> { "libwebservice-validator-html-w3c-perl" }
+"mode" -> "apt"
+"version" -> "0.04-1.1"
+"url" -> "http://search.cpan.org/dist/Test-HTML-W3C/"
+)

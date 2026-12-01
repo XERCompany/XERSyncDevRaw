@@ -1,0 +1,7 @@
+(
+"target" -> "libhsa-runtime64-1"
+"deps" -> { "libc6"; "libelf1"; "libgcc-s1"; "libhsakmt1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.0.0-1"
+"url" -> "https://github.com/RadeonOpenCompute/ROCR-Runtime/"
+)

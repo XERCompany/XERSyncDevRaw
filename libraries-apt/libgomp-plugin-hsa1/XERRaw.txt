@@ -1,0 +1,7 @@
+(
+"target" -> "libgomp-plugin-hsa1"
+"deps" -> { "libgomp1"; "libc6" }
+"mode" -> "apt"
+"version" -> "10.3.0-15ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

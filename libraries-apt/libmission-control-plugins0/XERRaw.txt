@@ -1,0 +1,7 @@
+(
+"target" -> "libmission-control-plugins0"
+"deps" -> { "libc6"; "libdbus-glib-1-2"; "libglib2.0-0"; "libtelepathy-glib0" }
+"mode" -> "apt"
+"version" -> "1:5.16.5-2ubuntu1"
+"url" -> "https://telepathy.freedesktop.org/wiki/"
+)

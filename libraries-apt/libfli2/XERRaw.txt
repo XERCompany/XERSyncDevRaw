@@ -1,0 +1,7 @@
+(
+"target" -> "libfli2"
+"deps" -> { "libc6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "2.0-2"
+"url" -> "https://github.com/indilib/indi-3rdparty"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-edit-distance-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.2.1-11build2"
+"url" -> "https://github.com/phadej/edit-distance"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libselinux1-dev"
+"deps" -> { "libselinux1"; "libsepol-dev"; "libpcre2-dev" }
+"mode" -> "apt"
+"version" -> "3.3-1build2"
+"url" -> "https://selinuxproject.org"
+)

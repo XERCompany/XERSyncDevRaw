@@ -1,0 +1,7 @@
+(
+"target" -> "libtrilinos-rtop-dev"
+"deps" -> { "libtrilinos-rtop-13.2" }
+"mode" -> "apt"
+"version" -> "13.2.0-1ubuntu1"
+"url" -> "https://trilinos.github.io/"
+)

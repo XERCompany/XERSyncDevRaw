@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-e4-emf-xpath-java"
+"deps" -> { "libequinox-common-java" }
+"mode" -> "apt"
+"version" -> "0.3.0+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/eclipse/platform-ui/"
+)

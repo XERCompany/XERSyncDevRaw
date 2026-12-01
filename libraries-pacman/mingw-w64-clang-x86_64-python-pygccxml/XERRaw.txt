@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pygccxml"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-castxml" }
+"mode" -> "pacman"
+"version" -> "3.0.2-3"
+"url" -> "https://pygccxml.readthedocs.io/"
+)

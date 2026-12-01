@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-parse-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.61-1build1"
+"url" -> "https://metacpan.org/release/JSON-Parse"
+)

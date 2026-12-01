@@ -1,0 +1,7 @@
+(
+"target" -> "libperl-destruct-level-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.02-2build8"
+"url" -> "https://metacpan.org/release/Perl-Destruct-Level/"
+)

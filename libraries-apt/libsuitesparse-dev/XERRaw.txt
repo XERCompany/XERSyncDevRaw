@@ -1,0 +1,7 @@
+(
+"target" -> "libsuitesparse-dev"
+"deps" -> { "libamd2"; "libcamd2"; "libbtf1"; "libcolamd2"; "libccolamd2"; "libcholmod3"; "libcxsparse3"; "libklu1"; "libldl2"; "libmongoose2"; "libumfpack5"; "librbio2"; "libspqr2"; "libsliplu1"; "libsuitesparseconfig5"; "libblas-dev"; "liblapack-dev" }
+"mode" -> "apt"
+"version" -> "1:5.10.1+dfsg-4build1"
+"url" -> "http://suitesparse.com"
+)

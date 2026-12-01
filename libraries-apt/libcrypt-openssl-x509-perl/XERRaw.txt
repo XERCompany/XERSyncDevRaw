@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-openssl-x509-perl"
+"deps" -> { "libc6"; "libssl3"; "libconvert-asn1-perl" }
+"mode" -> "apt"
+"version" -> "1.9.12-1build1"
+"url" -> "https://metacpan.org/release/Crypt-OpenSSL-X509"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-binary-heap-plus+serde-dev"
+"deps" -> { "librust-binary-heap-plus-dev" }
+"mode" -> "apt"
+"version" -> "0.4.1-1"
+)

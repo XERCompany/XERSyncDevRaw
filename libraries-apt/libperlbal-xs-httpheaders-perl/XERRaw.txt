@@ -1,0 +1,7 @@
+(
+"target" -> "libperlbal-xs-httpheaders-perl"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libperlbal-perl" }
+"mode" -> "apt"
+"version" -> "0.20-2build10"
+"url" -> "http://search.cpan.org/dist/Perlbal-XS-HTTPHeaders/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtoon-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0~git20220106104723.370dcd9-2"
+"url" -> "http://www.edwardrosten.com/cvd/toon.html"
+)

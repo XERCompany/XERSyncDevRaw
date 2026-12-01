@@ -1,0 +1,7 @@
+(
+"target" -> "libcsv-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.4-1build3"
+"url" -> "https://github.com/Chris00/ocaml-csv"
+)

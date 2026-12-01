@@ -1,0 +1,7 @@
+(
+"target" -> "libfckit-dev"
+"deps" -> { "libfckit0d" }
+"mode" -> "apt"
+"version" -> "0.9.5-1"
+"url" -> "https://github.com/ecmwf/fckit"
+)

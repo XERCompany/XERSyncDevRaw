@@ -1,0 +1,7 @@
+(
+"target" -> "libsvn-java"
+"deps" -> { "libsvn1"; "libapr1"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.14.1-3build4"
+"url" -> "http://subversion.apache.org/"
+)

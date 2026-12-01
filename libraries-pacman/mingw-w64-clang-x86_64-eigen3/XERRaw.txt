@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-eigen3"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "5.0.1-1"
+"url" -> "https://eigen.tuxfamily.org/"
+)

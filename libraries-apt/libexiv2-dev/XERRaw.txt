@@ -1,0 +1,7 @@
+(
+"target" -> "libexiv2-dev"
+"deps" -> { "libexiv2-27" }
+"mode" -> "apt"
+"version" -> "0.27.5-3ubuntu1.3"
+"url" -> "https://www.exiv2.org/"
+)

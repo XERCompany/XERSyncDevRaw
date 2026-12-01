@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-syb-prof"
+"deps" -> { "libghc-syb-dev" }
+"mode" -> "apt"
+"version" -> "0.7.1-2build2"
+"url" -> "http://www.cs.uu.nl/wiki/GenericProgramming/SYB"
+)

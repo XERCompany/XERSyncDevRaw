@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-checkdeps-perl"
+"deps" -> { "libcpan-meta-check-perl" }
+"mode" -> "apt"
+"version" -> "0.010-2.1"
+"url" -> "http://search.cpan.org/dist/Test-CheckDeps/"
+)

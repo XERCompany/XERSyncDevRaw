@@ -1,0 +1,7 @@
+(
+"target" -> "libjopendocument-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.3repack-1.1"
+"url" -> "http://www.jopendocument.org/"
+)

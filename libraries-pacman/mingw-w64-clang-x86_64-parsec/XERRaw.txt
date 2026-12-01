@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-parsec"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.0.2209-2"
+"url" -> "https://icl.utk.edu/parsec/"
+)

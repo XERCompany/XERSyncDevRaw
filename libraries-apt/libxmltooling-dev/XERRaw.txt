@@ -1,0 +1,7 @@
+(
+"target" -> "libxmltooling-dev"
+"deps" -> { "libboost-dev"; "libcurl4-openssl-dev"; "liblog4shib-dev"; "libssl-dev"; "libxerces-c-dev"; "libxml-security-c-dev"; "libxmltooling10" }
+"mode" -> "apt"
+"version" -> "3.2.1-1ubuntu2"
+"url" -> "https://wiki.shibboleth.net/confluence/display/OpenSAML/XMLTooling-C"
+)

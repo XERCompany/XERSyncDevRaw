@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ghc-events-dev"
+"deps" -> { "libc6"; "libffi8"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.13.0-1build3.1"
+"url" -> "https://hackage.haskell.org/package/ghc-events"
+)

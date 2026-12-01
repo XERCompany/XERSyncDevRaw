@@ -1,0 +1,7 @@
+(
+"target" -> "libnewt-pic"
+"deps" -> { "libnewt-dev" }
+"mode" -> "apt"
+"version" -> "0.52.21-5ubuntu2"
+"url" -> "https://pagure.io/newt"
+)

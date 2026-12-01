@@ -1,0 +1,7 @@
+(
+"target" -> "libmaloc1"
+"deps" -> { "libc6"; "libreadline8" }
+"mode" -> "apt"
+"version" -> "1.5-1"
+"url" -> "http://fetk.org/codes/maloc/"
+)

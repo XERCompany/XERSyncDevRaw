@@ -1,0 +1,7 @@
+(
+"target" -> "libqoauth-dev"
+"deps" -> { "libqca-qt5-2-dev"; "libqoauth2" }
+"mode" -> "apt"
+"version" -> "2.0.1~1-3build1"
+"url" -> "http://wiki.github.com/ayoy/qoauth/"
+)

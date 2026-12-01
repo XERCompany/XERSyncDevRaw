@@ -1,0 +1,7 @@
+(
+"target" -> "libmate-slab-dev"
+"deps" -> { "libmate-slab0" }
+"mode" -> "apt"
+"version" -> "1.26.0-2ubuntu3"
+"url" -> "http://www.mate-desktop.org/"
+)

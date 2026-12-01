@@ -1,0 +1,7 @@
+(
+"target" -> "libnginx-mod-http-auth-pam"
+"deps" -> { "libc6"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "1.18.0-6ubuntu14"
+"url" -> "https://nginx.net"
+)

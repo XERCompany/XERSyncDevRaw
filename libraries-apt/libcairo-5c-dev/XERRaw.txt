@@ -1,0 +1,6 @@
+(
+"target" -> "libcairo-5c-dev"
+"deps" -> { "libcairo-5c0" }
+"mode" -> "apt"
+"version" -> "1.21"
+)

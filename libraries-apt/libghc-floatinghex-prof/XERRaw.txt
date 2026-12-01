@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-floatinghex-prof"
+"deps" -> { "libghc-floatinghex-dev" }
+"mode" -> "apt"
+"version" -> "0.4-4build2"
+)

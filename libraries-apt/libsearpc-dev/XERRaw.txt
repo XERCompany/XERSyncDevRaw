@@ -1,0 +1,7 @@
+(
+"target" -> "libsearpc-dev"
+"deps" -> { "libsearpc1"; "libglib2.0-dev"; "libjansson-dev" }
+"mode" -> "apt"
+"version" -> "3.2.0-7-g50ff08b-1"
+"url" -> "https://github.com/haiwen/libsearpc"
+)

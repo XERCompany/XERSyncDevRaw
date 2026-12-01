@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-civetweb"
+"deps" -> { "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "1.16-7"
+"url" -> "https://github.com/civetweb/civetweb"
+)

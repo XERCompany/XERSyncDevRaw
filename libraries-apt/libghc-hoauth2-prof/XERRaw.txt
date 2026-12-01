@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hoauth2-prof"
+"deps" -> { "libghc-hoauth2-dev" }
+"mode" -> "apt"
+"version" -> "1.14.0-1build1"
+"url" -> "https://github.com/freizl/hoauth2"
+)

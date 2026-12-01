@@ -1,0 +1,7 @@
+(
+"target" -> "libinput-dev"
+"deps" -> { "libinput10"; "libmtdev-dev"; "libudev-dev"; "libevdev-dev"; "libwacom-dev" }
+"mode" -> "apt"
+"version" -> "1.20.0-1ubuntu0.4"
+"url" -> "http://www.freedesktop.org/wiki/Software/libinput/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl-perl"
+"deps" -> { "libc6"; "libsdl-gfx1.2-5"; "libsdl-image1.2"; "libsdl-mixer1.2"; "libsdl-pango1"; "libsdl-ttf2.0-0"; "libsdl1.2debian"; "libalien-sdl-perl"; "libtie-simple-perl" }
+"mode" -> "apt"
+"version" -> "2.548-1build4"
+"url" -> "http://sdl.perl.org/"
+)

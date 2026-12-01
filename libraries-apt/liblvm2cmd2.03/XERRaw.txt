@@ -1,0 +1,7 @@
+(
+"target" -> "liblvm2cmd2.03"
+"deps" -> { "libaio1"; "libblkid1"; "libc6"; "libselinux1"; "libsystemd0"; "libudev1" }
+"mode" -> "apt"
+"version" -> "2.03.11-2.1ubuntu5"
+"url" -> "https://sourceware.org/lvm2/"
+)

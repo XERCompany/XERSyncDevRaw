@@ -1,0 +1,7 @@
+(
+"target" -> "libnumbertext-tools"
+"deps" -> { "libc6"; "libgcc-s1"; "libnumbertext-1.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.8-1"
+"url" -> "https://numbertext.github.io/"
+)

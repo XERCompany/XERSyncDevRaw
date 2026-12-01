@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-google-api-core"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-google-auth"; "mingw-w64-clang-x86_64-python-googleapis-common-protos"; "mingw-w64-clang-x86_64-python-opentelemetry-api"; "mingw-w64-clang-x86_64-python-proto-plus"; "mingw-w64-clang-x86_64-python-protobuf"; "mingw-w64-clang-x86_64-python-requests" }
+"mode" -> "pacman"
+"version" -> "2.44.0-1"
+"url" -> "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-api-core"
+)

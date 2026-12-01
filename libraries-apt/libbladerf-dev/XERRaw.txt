@@ -1,0 +1,7 @@
+(
+"target" -> "libbladerf-dev"
+"deps" -> { "libbladerf2"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "0.2021.10-2"
+"url" -> "https://www.Nuand.com/bladeRF"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libstorm9"
+"deps" -> { "libbz2-1.0"; "libc6"; "libgcc-s1"; "libstdc++6"; "libtomcrypt1" }
+"mode" -> "apt"
+"version" -> "9.22-1build1"
+"url" -> "http://www.zezula.net/en/mpq/stormlib.html"
+)

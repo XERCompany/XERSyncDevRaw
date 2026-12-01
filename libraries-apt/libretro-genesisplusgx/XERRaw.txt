@@ -1,0 +1,7 @@
+(
+"target" -> "libretro-genesisplusgx"
+"deps" -> { "libc6"; "libvorbisfile3" }
+"mode" -> "apt"
+"version" -> "1.7.4+git20160410-1ubuntu1"
+"url" -> "https://github.com/ekeeke/Genesis-Plus-GX"
+)

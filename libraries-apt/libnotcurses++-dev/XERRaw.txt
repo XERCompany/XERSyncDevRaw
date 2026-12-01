@@ -1,0 +1,7 @@
+(
+"target" -> "libnotcurses++-dev"
+"deps" -> { "libnotcurses++3"; "libnotcurses-dev" }
+"mode" -> "apt"
+"version" -> "3.0.6+dfsg.1-1"
+"url" -> "https://nick-black.com/dankwiki/index.php/Notcurses"
+)

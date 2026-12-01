@@ -1,0 +1,7 @@
+(
+"target" -> "libcpp-hocon-dev"
+"deps" -> { "libcpp-hocon0.3.0" }
+"mode" -> "apt"
+"version" -> "0.3.0-1build3"
+"url" -> "https://github.com/puppetlabs/cpp-hocon"
+)

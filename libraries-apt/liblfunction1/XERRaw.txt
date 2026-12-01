@@ -1,0 +1,7 @@
+(
+"target" -> "liblfunction1"
+"deps" -> { "libc6"; "libgcc-s1"; "libpari-gmp-tls7"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.0.5-1"
+"url" -> "http://oto.math.uwaterloo.ca/~mrubinst/L_function_public/L.html"
+)

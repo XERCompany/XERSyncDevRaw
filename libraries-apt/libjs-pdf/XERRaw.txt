@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-pdf"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.6.347+dfsg-3"
+"url" -> "https://mozilla.github.io/pdf.js/"
+)

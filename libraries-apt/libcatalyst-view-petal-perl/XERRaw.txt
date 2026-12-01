@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-view-petal-perl"
+"deps" -> { "libcatalyst-perl"; "libpetal-perl" }
+"mode" -> "apt"
+"version" -> "0.03-1.1"
+"url" -> "http://search.cpan.org/dist/Catalyst-View-Petal/"
+)

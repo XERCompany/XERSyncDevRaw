@@ -1,0 +1,7 @@
+(
+"target" -> "libopencv-superres-dev"
+"deps" -> { "libopencv-superres4.5d"; "libopencv-video-dev"; "libopencv-videoio-dev" }
+"mode" -> "apt"
+"version" -> "4.5.4+dfsg-9ubuntu4"
+"url" -> "https://opencv.org"
+)

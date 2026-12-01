@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-xml-perl"
+"deps" -> { "libtemplate-perl"; "libxml-dom-perl"; "libxml-libxml-perl"; "libxml-parser-perl"; "libxml-rss-perl"; "libxml-simple-perl"; "libxml-xpath-perl" }
+"mode" -> "apt"
+"version" -> "2.17-5"
+"url" -> "https://metacpan.org/release/Template-XML"
+)

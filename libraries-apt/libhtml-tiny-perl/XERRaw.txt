@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-tiny-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.05-3.1"
+"url" -> "https://metacpan.org/release/HTML-Tiny"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++6-9-dbg"
+"deps" -> { "libstdc++6"; "libc6"; "libgcc-s1" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsofthsm2-dev"
+"deps" -> { "libsofthsm2" }
+"mode" -> "apt"
+"version" -> "2.6.1-2ubuntu1"
+"url" -> "https://www.opendnssec.org/softhsm/"
+)

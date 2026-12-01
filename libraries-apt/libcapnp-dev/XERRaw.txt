@@ -1,0 +1,7 @@
+(
+"target" -> "libcapnp-dev"
+"deps" -> { "libcapnp-0.8.0" }
+"mode" -> "apt"
+"version" -> "0.8.0-2ubuntu2"
+"url" -> "https://capnproto.org/"
+)

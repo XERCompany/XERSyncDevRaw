@@ -1,0 +1,7 @@
+(
+"target" -> "libp4est-dev"
+"deps" -> { "libp4est-2.2"; "libp4est-sc-2.2" }
+"mode" -> "apt"
+"version" -> "2.2-3"
+"url" -> "http://www.p4est.org/"
+)

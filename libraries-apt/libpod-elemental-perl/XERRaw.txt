@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-elemental-perl"
+"deps" -> { "libclass-load-perl"; "libmixin-linewise-perl"; "libmoose-perl"; "libmoosex-types-perl"; "libnamespace-autoclean-perl"; "libpod-eventual-perl"; "libscalar-list-utils-perl"; "libstring-rewriteprefix-perl"; "libstring-truncate-perl"; "libsub-exporter-formethods-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.103005-1"
+"url" -> "https://metacpan.org/release/Pod-Elemental"
+)

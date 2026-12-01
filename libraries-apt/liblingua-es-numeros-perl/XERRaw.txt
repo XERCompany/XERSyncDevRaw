@@ -1,0 +1,7 @@
+(
+"target" -> "liblingua-es-numeros-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.09-2.1"
+"url" -> "https://metacpan.org/release/Lingua-ES-Numeros"
+)

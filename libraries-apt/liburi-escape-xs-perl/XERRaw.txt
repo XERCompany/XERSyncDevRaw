@@ -1,0 +1,7 @@
+(
+"target" -> "liburi-escape-xs-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.14-1build6"
+"url" -> "https://metacpan.org/release/URI-Escape-XS"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libextractor-java0"
+"deps" -> { "libc6"; "libextractor3" }
+"mode" -> "apt"
+"version" -> "1.0.0-5"
+"url" -> "https://www.gnu.org/software/libextractor/"
+)

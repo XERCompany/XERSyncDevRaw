@@ -1,0 +1,7 @@
+(
+"target" -> "libspread-sheet-widget-dev"
+"deps" -> { "libspread-sheet-widget"; "libgtk-3-dev" }
+"mode" -> "apt"
+"version" -> "0.6-3"
+"url" -> "https://www.gnu.org/software/ssw/"
+)

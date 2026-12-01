@@ -1,0 +1,6 @@
+(
+"target" -> "librust-dirs-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0.1-1"
+)

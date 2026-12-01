@@ -1,0 +1,7 @@
+(
+"target" -> "libcss-lessp-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.86-1.1"
+"url" -> "https://metacpan.org/pod/CSS::LESSp"
+)

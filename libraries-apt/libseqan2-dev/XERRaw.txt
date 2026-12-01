@@ -1,0 +1,7 @@
+(
+"target" -> "libseqan2-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.4.0+dfsg-14ubuntu1"
+"url" -> "http://www.seqan.de/"
+)

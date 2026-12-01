@@ -1,0 +1,7 @@
+(
+"target" -> "libdframeworkdbus2"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5dbus5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.5.5-1"
+"url" -> "https://github.com/linuxdeepin/dde-qt-dbus-factory"
+)

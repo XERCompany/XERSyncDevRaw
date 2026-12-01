@@ -1,0 +1,7 @@
+(
+"target" -> "libpdfrenderer-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.0-2"
+"url" -> "https://tracker.debian.org/pkg/libpdfrenderer-java"
+)

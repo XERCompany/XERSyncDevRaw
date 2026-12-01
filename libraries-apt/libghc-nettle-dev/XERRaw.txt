@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-nettle-dev"
+"deps" -> { "libc6"; "libgmp10"; "libnettle8" }
+"mode" -> "apt"
+"version" -> "0.3.0-4build3"
+"url" -> "https://github.com/stbuehler/haskell-nettle"
+)

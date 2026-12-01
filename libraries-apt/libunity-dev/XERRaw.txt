@@ -1,0 +1,7 @@
+(
+"target" -> "libunity-dev"
+"deps" -> { "libunity9"; "libunity-protocol-private0"; "libglib2.0-dev"; "libdee-dev"; "libdbusmenu-glib-dev" }
+"mode" -> "apt"
+"version" -> "7.1.4+19.04.20190319-6build1"
+"url" -> "https://launchpad.net/libunity"
+)

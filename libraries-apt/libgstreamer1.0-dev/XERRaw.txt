@@ -1,0 +1,7 @@
+(
+"target" -> "libgstreamer1.0-dev"
+"deps" -> { "libgstreamer1.0-0"; "libc6-dev"; "libglib2.0-dev"; "libunwind-dev"; "libdw-dev"; "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "1.20.3-0ubuntu1.2"
+"url" -> "https://gstreamer.freedesktop.org"
+)

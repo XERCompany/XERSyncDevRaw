@@ -1,0 +1,7 @@
+(
+"target" -> "libsaxonhe-java"
+"deps" -> { "libdom4j-java"; "libicu4j-java"; "libintellij-annotations-java"; "libjdom1-java"; "libxml-commons-resolver1.1-java"; "libxom-java" }
+"mode" -> "apt"
+"version" -> "9.9.1.5+dfsg-1"
+"url" -> "https://www.saxonica.com/"
+)

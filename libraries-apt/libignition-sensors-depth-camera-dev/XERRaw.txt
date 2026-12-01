@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-sensors-depth-camera-dev"
+"deps" -> { "libignition-cmake-dev"; "libignition-common-dev"; "libignition-math-dev"; "libignition-msgs-dev"; "libignition-transport-dev"; "libignition-sensors-core-dev"; "libignition-sensors-camera-dev"; "libsdformat-dev"; "libignition-sensors6-depth-camera6" }
+"mode" -> "apt"
+"version" -> "6.1.0+ds-0ubuntu1"
+"url" -> "https://ignitionrobotics.org/libs/sensors"
+)

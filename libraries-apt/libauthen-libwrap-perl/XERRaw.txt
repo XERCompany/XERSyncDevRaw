@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-libwrap-perl"
+"deps" -> { "libc6"; "libwrap0" }
+"mode" -> "apt"
+"version" -> "0.23-1build6"
+"url" -> "https://metacpan.org/release/Authen-Libwrap"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-vergen-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0.4-2"
+"url" -> "http://github.com/rustyhorde/vergen"
+)

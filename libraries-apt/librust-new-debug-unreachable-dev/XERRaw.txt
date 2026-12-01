@@ -1,0 +1,6 @@
+(
+"target" -> "librust-new-debug-unreachable-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.1-1"
+)

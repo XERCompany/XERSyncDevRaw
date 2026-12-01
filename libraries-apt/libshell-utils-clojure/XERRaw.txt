@@ -1,0 +1,7 @@
+(
+"target" -> "libshell-utils-clojure"
+"deps" -> { "libclojure-java"; "libcommons-exec-java"; "libcommons-io-java"; "libkitchensink-clojure"; "libprismatic-schema-clojure"; "libpuppetlabs-i18n-clojure"; "libslf4j-java"; "libtrapperkeeper-clojure" }
+"mode" -> "apt"
+"version" -> "1.0.2-2"
+"url" -> "https://github.com/puppetlabs/clj-shell-utils"
+)

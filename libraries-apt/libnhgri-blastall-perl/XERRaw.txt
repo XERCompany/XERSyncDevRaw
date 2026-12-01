@@ -1,0 +1,7 @@
+(
+"target" -> "libnhgri-blastall-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.66-4"
+"url" -> "ftp://ftp.nhgri.nih.gov/pub/software/blastall/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmimetic0v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.9.8-10"
+"url" -> "http://www.codesink.org/mimetic_mime_library.html"
+)

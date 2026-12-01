@@ -1,0 +1,7 @@
+(
+"target" -> "libwebservice-cia-perl"
+"deps" -> { "libcrypt-ssleay-perl"; "libmldbm-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.4-3.1"
+"url" -> "https://metacpan.org/release/WebService-CIA"
+)

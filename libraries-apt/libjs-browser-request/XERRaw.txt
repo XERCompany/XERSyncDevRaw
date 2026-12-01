@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-browser-request"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.3-5"
+"url" -> "https://github.com/jhs/browser-request"
+)

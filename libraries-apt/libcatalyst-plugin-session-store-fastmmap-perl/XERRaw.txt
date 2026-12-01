@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-session-store-fastmmap-perl"
+"deps" -> { "libcache-fastmmap-perl"; "libcatalyst-perl"; "libcatalyst-plugin-session-perl"; "libmoosex-emulate-class-accessor-fast-perl"; "libmro-compat-perl"; "libpath-class-perl" }
+"mode" -> "apt"
+"version" -> "0.16-2.1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Session-Store-FastMmap"
+)

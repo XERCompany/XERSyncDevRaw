@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5akonadisearchpim5"
+"deps" -> { "libc6"; "libgcc-s1"; "libkf5akonadicore-bin"; "libkf5akonadicore5abi2"; "libqt5core5a"; "libstdc++6"; "libxapian30" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/akonadi-search"
+)

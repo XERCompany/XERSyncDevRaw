@@ -1,0 +1,7 @@
+(
+"target" -> "libbenchmark-progressbar-perl"
+"deps" -> { "libterm-progressbar-perl" }
+"mode" -> "apt"
+"version" -> "0.00001-2"
+"url" -> "https://metacpan.org/release/Benchmark-ProgressBar"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-sql-words-prof"
+"deps" -> { "libghc-sql-words-dev" }
+"mode" -> "apt"
+"version" -> "0.1.6.4-1build2"
+"url" -> "http://khibino.github.io/haskell-relational-record/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvformat0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.13-12build2"
+"url" -> "http://sourceforge.net/projects/vformat/"
+)

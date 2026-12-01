@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-i3-perl"
+"deps" -> { "libanyevent-perl"; "libjson-xs-perl" }
+"mode" -> "apt"
+"version" -> "0.17-1"
+"url" -> "https://metacpan.org/release/AnyEvent-I3"
+)

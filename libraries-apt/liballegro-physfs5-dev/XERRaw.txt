@@ -1,0 +1,7 @@
+(
+"target" -> "liballegro-physfs5-dev"
+"deps" -> { "liballegro-physfs5.2"; "liballegro5-dev"; "libphysfs-dev" }
+"mode" -> "apt"
+"version" -> "2:5.2.7.0-1build1"
+"url" -> "http://liballeg.org/"
+)

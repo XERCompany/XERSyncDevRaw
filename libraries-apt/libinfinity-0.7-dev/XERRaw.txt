@@ -1,0 +1,7 @@
+(
+"target" -> "libinfinity-0.7-dev"
+"deps" -> { "libinfinity-0.7-0"; "libinfgtk-0.7-0"; "libgnutls28-dev"; "libgsasl7-dev"; "libxml2-dev"; "libgtk-3-dev" }
+"mode" -> "apt"
+"version" -> "0.7.2-1"
+"url" -> "https://gobby.github.io"
+)

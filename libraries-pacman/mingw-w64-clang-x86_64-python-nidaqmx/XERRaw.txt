@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-nidaqmx"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-click"; "mingw-w64-clang-x86_64-python-decouple"; "mingw-w64-clang-x86_64-python-deprecation"; "mingw-w64-clang-x86_64-python-hightime"; "mingw-w64-clang-x86_64-python-nitypes"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-requests"; "mingw-w64-clang-x86_64-python-typing_extensions"; "mingw-w64-clang-x86_64-python-tzlocal" }
+"mode" -> "pacman"
+"version" -> "1.7.0-1"
+"url" -> "https://nidaqmx-python.readthedocs.io/"
+)

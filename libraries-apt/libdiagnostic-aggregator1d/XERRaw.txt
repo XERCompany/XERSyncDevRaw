@@ -1,0 +1,7 @@
+(
+"target" -> "libdiagnostic-aggregator1d"
+"deps" -> { "libbondcpp1d"; "libboost-filesystem1.74.0"; "libc6"; "libclass-loader1d"; "libconsole-bridge1.0"; "libgcc-s1"; "librosconsole3d"; "libroscpp-serialization0d"; "libroscpp4d"; "libroslib0d"; "librostime1d"; "libstdc++6"; "libtinyxml2-9"; "libxmlrpcpp3d" }
+"mode" -> "apt"
+"version" -> "1.11.0+ds-1build1"
+"url" -> "https://wiki.ros.org/diagnostics"
+)

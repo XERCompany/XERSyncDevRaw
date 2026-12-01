@@ -1,0 +1,7 @@
+(
+"target" -> "liboglappth-dev"
+"deps" -> { "libgl1-mesa-dev"; "libglu1-mesa-dev"; "liboglappth2" }
+"mode" -> "apt"
+"version" -> "1.0.0-2ubuntu2"
+"url" -> "http://bioinformatics.org/ghemical/ghemical/"
+)

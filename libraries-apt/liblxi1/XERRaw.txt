@@ -1,0 +1,7 @@
+(
+"target" -> "liblxi1"
+"deps" -> { "libavahi-client3"; "libavahi-common3"; "libc6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1.16-1"
+"url" -> "https://lxi-tools.github.io/"
+)

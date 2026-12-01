@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pango-prof"
+"deps" -> { "libghc-pango-dev" }
+"mode" -> "apt"
+"version" -> "0.13.8.1-1build1"
+"url" -> "http://projects.haskell.org/gtk2hs/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libphp-jabber"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.3-6"
+"url" -> "https://salsa.debian.org/xmpp-team/libphp-jabber"
+)

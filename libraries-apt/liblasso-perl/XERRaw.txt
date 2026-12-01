@@ -1,0 +1,7 @@
+(
+"target" -> "liblasso-perl"
+"deps" -> { "libc6"; "libglib2.0-0"; "liblasso3"; "libxml2" }
+"mode" -> "apt"
+"version" -> "2.7.0-2build3"
+"url" -> "http://lasso.entrouvert.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-session-perl"
+"deps" -> { "libcgi-pm-perl" }
+"mode" -> "apt"
+"version" -> "4.48-3"
+"url" -> "https://metacpan.org/release/CGI-Session"
+)

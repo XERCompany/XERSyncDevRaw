@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-robot-dev"
+"deps" -> { "libvisp-gui-dev"; "libvisp-io-dev"; "libvisp-robot3.5"; "libcoin-dev" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

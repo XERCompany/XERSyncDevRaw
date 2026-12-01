@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-vfs-java"
+"deps" -> { "libcommons-logging-java"; "libcommons-parent-java" }
+"mode" -> "apt"
+"version" -> "2.1-2"
+"url" -> "http://commons.apache.org/vfs/"
+)

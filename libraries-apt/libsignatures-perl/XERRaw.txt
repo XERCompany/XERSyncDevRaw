@@ -1,0 +1,7 @@
+(
+"target" -> "libsignatures-perl"
+"deps" -> { "libc6"; "libb-hooks-endofscope-perl"; "libb-hooks-op-check-perl"; "libb-hooks-op-ppaddr-perl"; "libb-hooks-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.14-1build2"
+"url" -> "https://metacpan.org/release/signatures"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-ifconfig-wrapper-perl"
+"deps" -> { "libnet-netmask-perl" }
+"mode" -> "apt"
+"version" -> "0.26-1"
+"url" -> "https://metacpan.org/release/Net-Ifconfig-Wrapper"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libzipios++0v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.1.5.9+cvs.2007.04.28-11build1"
+"url" -> "http://zipios.sourceforge.net/"
+)

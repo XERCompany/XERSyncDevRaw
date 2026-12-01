@@ -1,0 +1,6 @@
+(
+"target" -> "librust-xml-rs-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.3-1"
+)

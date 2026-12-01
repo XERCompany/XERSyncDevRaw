@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-rpds-py"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "2026.9.1-1"
+"url" -> "https://github.com/crate-py/rpds"
+)

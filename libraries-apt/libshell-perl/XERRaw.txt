@@ -1,0 +1,7 @@
+(
+"target" -> "libshell-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.73-1"
+"url" -> "https://metacpan.org/release/Shell"
+)

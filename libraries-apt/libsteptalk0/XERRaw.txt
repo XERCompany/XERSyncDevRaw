@@ -1,0 +1,7 @@
+(
+"target" -> "libsteptalk0"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnustep-base1.28"; "libgnustep-dl2-0d"; "libgnustep-gui0.29"; "libobjc4" }
+"mode" -> "apt"
+"version" -> "0.10.0-6build9"
+"url" -> "http://www.gnustep.org/experience/StepTalk.html"
+)

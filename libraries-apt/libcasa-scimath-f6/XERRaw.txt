@@ -1,0 +1,7 @@
+(
+"target" -> "libcasa-scimath-f6"
+"deps" -> { "libc6"; "libgcc-s1"; "libgfortran5"; "liblapack3" }
+"mode" -> "apt"
+"version" -> "3.4.0-2build1"
+"url" -> "https://casacore.github.io/casacore"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-starter-perl"
+"deps" -> { "libmodule-install-authortests-perl"; "libmodule-runtime-perl"; "libsoftware-license-perl" }
+"mode" -> "apt"
+"version" -> "1.770+dfsg-1"
+"url" -> "https://metacpan.org/release/Module-Starter"
+)

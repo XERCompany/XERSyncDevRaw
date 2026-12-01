@@ -1,0 +1,7 @@
+(
+"target" -> "libgegl-dev"
+"deps" -> { "libbabl-dev"; "libgegl-0.4-0"; "libglib2.0-dev"; "libjson-glib-dev" }
+"mode" -> "apt"
+"version" -> "1:0.4.34-1build1"
+"url" -> "https://gegl.org/"
+)

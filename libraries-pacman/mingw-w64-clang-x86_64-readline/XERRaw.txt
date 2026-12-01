@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-readline"
+"deps" -> { "mingw-w64-clang-x86_64-termcap" }
+"mode" -> "pacman"
+"version" -> "8.3.003-1"
+"url" -> "https://tiswww.case.edu/php/chet/readline/rltop.html"
+)

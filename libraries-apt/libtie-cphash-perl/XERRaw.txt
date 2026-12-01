@@ -1,0 +1,7 @@
+(
+"target" -> "libtie-cphash-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.000-1.1"
+"url" -> "https://metacpan.org/release/Tie-CPHash"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libeasymock-java"
+"deps" -> { "libasm-java"; "libcglib-java"; "libobjenesis-java" }
+"mode" -> "apt"
+"version" -> "4.3-1"
+"url" -> "http://www.easymock.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-textarea-caret"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0.2-2"
+"url" -> "https://github.com/component/textarea-caret-position"
+)

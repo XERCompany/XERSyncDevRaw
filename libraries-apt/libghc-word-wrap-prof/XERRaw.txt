@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-word-wrap-prof"
+"deps" -> { "libghc-word-wrap-dev" }
+"mode" -> "apt"
+"version" -> "0.4.1-4build2"
+"url" -> "https://github.com/jtdaugherty/word-wrap/"
+)

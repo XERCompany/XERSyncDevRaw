@@ -1,0 +1,7 @@
+(
+"target" -> "libmlpost-ocaml-dev"
+"deps" -> { "libfreetype6" }
+"mode" -> "apt"
+"version" -> "0.9-2build1"
+"url" -> "http://mlpost.lri.fr/"
+)

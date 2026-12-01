@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-atwho"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5.4+dfsg.1-3"
+"url" -> "https://github.com/ichord/At.js/"
+)

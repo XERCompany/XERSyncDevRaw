@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-cli-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4-2"
+"url" -> "http://commons.apache.org/cli/"
+)

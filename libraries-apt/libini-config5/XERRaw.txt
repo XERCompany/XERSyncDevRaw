@@ -1,0 +1,7 @@
+(
+"target" -> "libini-config5"
+"deps" -> { "libbasicobjects0"; "libc6"; "libcollection4"; "libpath-utils1"; "libref-array1" }
+"mode" -> "apt"
+"version" -> "0.6.2-1"
+"url" -> "https://github.com/SSSD/ding-libs"
+)

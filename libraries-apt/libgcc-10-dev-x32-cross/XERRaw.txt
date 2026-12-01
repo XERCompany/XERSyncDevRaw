@@ -1,0 +1,7 @@
+(
+"target" -> "libgcc-10-dev-x32-cross"
+"deps" -> { "libgcc-s1-x32-cross"; "libgomp1-x32-cross"; "libitm1-x32-cross"; "libatomic1-x32-cross"; "libasan6-x32-cross"; "libubsan1-x32-cross"; "libquadmath0-x32-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-8ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

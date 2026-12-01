@@ -1,0 +1,7 @@
+(
+"target" -> "libevent-execflow-perl"
+"deps" -> { "libanyevent-perl"; "libintl-perl" }
+"mode" -> "apt"
+"version" -> "0.64-0ubuntu3"
+"url" -> "http://www.exit1.org/Event-ExecFlow/"
+)

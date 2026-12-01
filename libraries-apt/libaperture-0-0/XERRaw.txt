@@ -1,0 +1,7 @@
+(
+"target" -> "libaperture-0-0"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgstreamer1.0-0"; "libgtk-3-0" }
+"mode" -> "apt"
+"version" -> "0.1.0+git20200908-3"
+"url" -> "https://gitlab.gnome.org/jwestman/libaperture"
+)

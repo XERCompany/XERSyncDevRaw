@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-nox"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-argcomplete"; "mingw-w64-clang-x86_64-python-attrs"; "mingw-w64-clang-x86_64-python-colorlog"; "mingw-w64-clang-x86_64-python-dependency-groups"; "mingw-w64-clang-x86_64-python-humanize"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-virtualenv" }
+"mode" -> "pacman"
+"version" -> "2026.10.20-1"
+"url" -> "https://nox.thea.codes/"
+)

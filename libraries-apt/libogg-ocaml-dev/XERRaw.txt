@@ -1,0 +1,7 @@
+(
+"target" -> "libogg-ocaml-dev"
+"deps" -> { "libogg-dev"; "libogg-ocaml" }
+"mode" -> "apt"
+"version" -> "0.7.0-1build1"
+"url" -> "http://savonet.sourceforge.net/"
+)

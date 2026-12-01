@@ -1,0 +1,7 @@
+(
+"target" -> "libstd-rust-1.62-dev"
+"deps" -> { "libstd-rust-1.62" }
+"mode" -> "apt"
+"version" -> "1.62.1+dfsg1-1ubuntu0.22.04.3"
+"url" -> "http://www.rust-lang.org/"
+)

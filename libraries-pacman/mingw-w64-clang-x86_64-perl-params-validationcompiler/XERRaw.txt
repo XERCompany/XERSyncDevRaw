@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-params-validationcompiler"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-eval-closure"; "mingw-w64-clang-x86_64-perl-exception-class"; "mingw-w64-clang-x86_64-perl-role-tiny" }
+"mode" -> "pacman"
+"version" -> "0.31-2"
+"url" -> "https://metacpan.org/dist/Params-ValidationCompiler"
+)

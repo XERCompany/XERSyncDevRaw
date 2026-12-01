@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-heist-prof"
+"deps" -> { "libghc-heist-dev" }
+"mode" -> "apt"
+"version" -> "1.1.0.1-3build3"
+"url" -> "http://snapframework.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsocket-wrapper"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.2.5-1"
+"url" -> "http://cwrap.org/socket_wrapper.html"
+)

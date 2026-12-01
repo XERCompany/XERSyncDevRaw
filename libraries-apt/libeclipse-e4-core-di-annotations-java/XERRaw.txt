@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-e4-core-di-annotations-java"
+"deps" -> { "libatinject-jsr330-api-java" }
+"mode" -> "apt"
+"version" -> "1.6.600+eclipse4.19-1"
+"url" -> "http://www.eclipse.org/eclipse/platform-core/"
+)

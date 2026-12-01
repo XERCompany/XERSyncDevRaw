@@ -1,0 +1,7 @@
+(
+"target" -> "libdpkg-dev"
+"deps" -> { "libzstd-dev"; "liblzma-dev"; "libbz2-dev" }
+"mode" -> "apt"
+"version" -> "1.21.1ubuntu2.6"
+"url" -> "https://wiki.debian.org/Teams/Dpkg"
+)

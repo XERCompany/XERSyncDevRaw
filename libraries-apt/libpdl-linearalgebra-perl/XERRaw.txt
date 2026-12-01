@@ -1,0 +1,7 @@
+(
+"target" -> "libpdl-linearalgebra-perl"
+"deps" -> { "libblas3"; "libc6"; "liblapack3" }
+"mode" -> "apt"
+"version" -> "0.26-2build1"
+"url" -> "https://metacpan.org/release/PDL-LinearAlgebra"
+)

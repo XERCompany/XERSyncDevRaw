@@ -1,0 +1,7 @@
+(
+"target" -> "libstarlink-ast9"
+"deps" -> { "libc6"; "libcminpack1"; "liberfa1"; "libstarlink-pal0" }
+"mode" -> "apt"
+"version" -> "9.2.7+dfsg-1"
+"url" -> "https://starlink.eao.hawaii.edu/starlink/AST"
+)

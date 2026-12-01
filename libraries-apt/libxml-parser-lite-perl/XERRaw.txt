@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-parser-lite-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.722-1"
+"url" -> "https://metacpan.org/release/XML-Parser-Lite"
+)

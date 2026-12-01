@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-regex-applicative-text-prof"
+"deps" -> { "libghc-regex-applicative-text-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.1-8build2"
+"url" -> "https://github.com/phadej/regex-applicative-text#readme"
+)

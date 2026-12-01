@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-comonad-prof"
+"deps" -> { "libghc-comonad-dev" }
+"mode" -> "apt"
+"version" -> "5.0.6-1build2"
+"url" -> "http://github.com/ekmett/comonad/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bytestring-mmap-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.2-13build2"
+"url" -> "http://code.haskell.org/~dons/code/bytestring-mmap/"
+)

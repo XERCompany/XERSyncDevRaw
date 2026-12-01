@@ -1,0 +1,6 @@
+(
+"target" -> "librust-publicsuffix-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5.2-1"
+)

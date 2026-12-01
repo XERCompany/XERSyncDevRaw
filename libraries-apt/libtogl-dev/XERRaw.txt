@@ -1,0 +1,7 @@
+(
+"target" -> "libtogl-dev"
+"deps" -> { "libtogl2" }
+"mode" -> "apt"
+"version" -> "2.0-1.1"
+"url" -> "http://togl.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-spooles"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.2-5"
+"url" -> "https://www.netlib.org/linalg/spooles"
+)

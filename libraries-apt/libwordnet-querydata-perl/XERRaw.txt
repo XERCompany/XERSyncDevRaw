@@ -1,0 +1,7 @@
+(
+"target" -> "libwordnet-querydata-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.49-1"
+"url" -> "https://metacpan.org/release/WordNet-QueryData"
+)

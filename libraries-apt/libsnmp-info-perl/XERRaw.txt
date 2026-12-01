@@ -1,0 +1,7 @@
+(
+"target" -> "libsnmp-info-perl"
+"deps" -> { "libnetaddr-ip-perl"; "libsnmp-perl" }
+"mode" -> "apt"
+"version" -> "3.81-1"
+"url" -> "http://snmp-info.sourceforge.net"
+)

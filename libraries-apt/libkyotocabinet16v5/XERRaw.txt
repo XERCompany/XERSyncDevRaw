@@ -1,0 +1,7 @@
+(
+"target" -> "libkyotocabinet16v5"
+"deps" -> { "libc6"; "libgcc-s1"; "liblzma5"; "liblzo2-2"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.2.79-1"
+"url" -> "https://dbmx.net/kyotocabinet/"
+)

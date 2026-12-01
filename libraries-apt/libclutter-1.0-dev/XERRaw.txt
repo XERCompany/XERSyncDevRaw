@@ -1,0 +1,7 @@
+(
+"target" -> "libclutter-1.0-dev"
+"deps" -> { "libatk1.0-dev"; "libcairo2-dev"; "libclutter-1.0-0"; "libcogl-dev"; "libcogl-pango-dev"; "libcogl-path-dev"; "libdrm-dev"; "libgdk-pixbuf-2.0-dev"; "libgl-dev"; "libglib2.0-dev"; "libgtk-3-dev"; "libinput-dev"; "libjson-glib-dev"; "libpango1.0-dev"; "libudev-dev"; "libwayland-dev"; "libx11-dev"; "libxcomposite-dev"; "libxdamage-dev"; "libxext-dev"; "libxfixes-dev"; "libxi-dev"; "libxkbcommon-dev" }
+"mode" -> "apt"
+"version" -> "1.26.4+dfsg-4build1"
+"url" -> "https://blogs.gnome.org/clutter/"
+)

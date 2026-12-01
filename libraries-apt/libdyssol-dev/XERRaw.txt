@@ -1,0 +1,7 @@
+(
+"target" -> "libdyssol-dev"
+"deps" -> { "libdyssol1.0" }
+"mode" -> "apt"
+"version" -> "1.0.2+ds2-1"
+"url" -> "https://github.com/FlowsheetSimulation/Dyssol-open"
+)

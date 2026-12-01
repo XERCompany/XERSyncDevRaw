@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-dpath-perl"
+"deps" -> { "libaliased-perl"; "libclass-xsaccessor-perl"; "libiterator-util-perl"; "liblist-moreutils-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.58-1"
+"url" -> "https://metacpan.org/release/Data-DPath"
+)

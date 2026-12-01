@@ -1,0 +1,7 @@
+(
+"target" -> "libmods-record-perl"
+"deps" -> { "libjson-perl"; "libmoo-perl"; "libxml-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.13-1"
+"url" -> "https://github.com/LibreCat/MODS-Record"
+)

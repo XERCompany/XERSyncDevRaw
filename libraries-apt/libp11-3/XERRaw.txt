@@ -1,0 +1,7 @@
+(
+"target" -> "libp11-3"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.4.11-1ubuntu0.22.04.1"
+"url" -> "https://github.com/OpenSC/libp11"
+)

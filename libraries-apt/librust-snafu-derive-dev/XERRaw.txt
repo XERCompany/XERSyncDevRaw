@@ -1,0 +1,6 @@
+(
+"target" -> "librust-snafu-derive-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.10-1"
+)

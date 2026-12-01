@@ -1,0 +1,7 @@
+(
+"target" -> "libquadrule1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0~20121001-2build1"
+"url" -> "http://people.sc.fsu.edu/~jburkardt/c_src/quadrule/quadrule.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsfst1-1.4-dev"
+"deps" -> { "libsfst1-1.4" }
+"mode" -> "apt"
+"version" -> "1.4.7b-1build2"
+"url" -> "http://www.cis.uni-muenchen.de/~schmid/tools/SFST/"
+)

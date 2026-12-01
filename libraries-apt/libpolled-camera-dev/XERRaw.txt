@@ -1,0 +1,7 @@
+(
+"target" -> "libpolled-camera-dev"
+"deps" -> { "libpolled-camera0d"; "libroscpp-dev"; "libsensor-msgs-dev"; "libimage-transport-dev"; "librosconsole-dev" }
+"mode" -> "apt"
+"version" -> "1.12.0-9build4"
+"url" -> "https://wiki.ros.org/image_common"
+)

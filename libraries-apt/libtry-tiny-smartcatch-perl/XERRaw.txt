@@ -1,0 +1,7 @@
+(
+"target" -> "libtry-tiny-smartcatch-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5-1.1"
+"url" -> "https://github.com/mysz/try-tiny-smartcatch"
+)

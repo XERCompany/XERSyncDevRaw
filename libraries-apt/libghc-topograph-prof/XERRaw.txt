@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-topograph-prof"
+"deps" -> { "libghc-topograph-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0.1-1build2"
+"url" -> "https://github.com/phadej/topograph"
+)

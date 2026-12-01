@@ -1,0 +1,7 @@
+(
+"target" -> "liblist-compare-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.55-1"
+"url" -> "https://metacpan.org/release/List-Compare"
+)

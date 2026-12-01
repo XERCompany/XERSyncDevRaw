@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-symmetrica"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.1.0-2"
+"url" -> "https://www.algorithm.uni-bayreuth.de/en/research/SYMMETRICA/index.html"
+)

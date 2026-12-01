@@ -1,0 +1,7 @@
+(
+"target" -> "libass9"
+"deps" -> { "libc6"; "libfontconfig1"; "libfreetype6"; "libfribidi0"; "libharfbuzz0b" }
+"mode" -> "apt"
+"version" -> "1:0.15.2-1"
+"url" -> "https://github.com/libass/libass"
+)

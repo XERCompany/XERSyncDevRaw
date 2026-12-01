@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-ldapd"
+"deps" -> { "libc6"; "libpam0g"; "libpam-runtime" }
+"mode" -> "apt"
+"version" -> "0.9.12-2"
+"url" -> "https://arthurdejong.org/nss-pam-ldapd/"
+)

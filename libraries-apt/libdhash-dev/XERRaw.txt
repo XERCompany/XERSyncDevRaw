@@ -1,0 +1,7 @@
+(
+"target" -> "libdhash-dev"
+"deps" -> { "libdhash1" }
+"mode" -> "apt"
+"version" -> "0.6.2-1"
+"url" -> "https://github.com/SSSD/ding-libs"
+)

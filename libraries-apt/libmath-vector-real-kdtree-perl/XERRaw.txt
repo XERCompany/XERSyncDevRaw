@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-vector-real-kdtree-perl"
+"deps" -> { "libmath-vector-real-perl"; "libsort-key-top-perl" }
+"mode" -> "apt"
+"version" -> "0.15-1.1"
+"url" -> "https://metacpan.org/release/Math-Vector-Real-kdTree"
+)

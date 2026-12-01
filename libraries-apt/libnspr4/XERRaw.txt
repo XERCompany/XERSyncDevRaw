@@ -1,0 +1,7 @@
+(
+"target" -> "libnspr4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2:4.35-0ubuntu0.22.04.1"
+"url" -> "http://www.mozilla.org/projects/nspr/"
+)

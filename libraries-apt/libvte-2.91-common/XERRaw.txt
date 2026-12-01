@@ -1,0 +1,7 @@
+(
+"target" -> "libvte-2.91-common"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.68.0-1ubuntu0.1"
+"url" -> "https://wiki.gnome.org/Apps/Terminal/VTE"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libuvc0"
+"deps" -> { "libc6"; "libjpeg8"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.0.6-1.1"
+"url" -> "https://github.com/ktossell/libuvc"
+)

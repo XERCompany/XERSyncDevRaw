@@ -1,0 +1,7 @@
+(
+"target" -> "librust-jemalloc-sys-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.2-2"
+"url" -> "https://github.com/gnzlbg/jemallocator"
+)

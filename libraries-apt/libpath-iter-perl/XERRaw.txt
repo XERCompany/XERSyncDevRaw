@@ -1,0 +1,7 @@
+(
+"target" -> "libpath-iter-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2-1.1"
+"url" -> "https://metacpan.org/release/Path-Iter"
+)

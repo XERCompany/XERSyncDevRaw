@@ -1,0 +1,7 @@
+(
+"target" -> "libdancer-logger-syslog-perl"
+"deps" -> { "libdancer-perl" }
+"mode" -> "apt"
+"version" -> "0.6-1.1"
+"url" -> "https://metacpan.org/release/Dancer-Logger-Syslog"
+)

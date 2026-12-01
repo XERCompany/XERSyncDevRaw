@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-transformers-compat-prof"
+"deps" -> { "libghc-transformers-compat-dev" }
+"mode" -> "apt"
+"version" -> "0.6.5-2build2"
+"url" -> "http://github.com/ekmett/transformers-compat/"
+)

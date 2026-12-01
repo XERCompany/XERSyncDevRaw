@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-gl-440-server"
+"deps" -> { "libnvidia-gl-450-server" }
+"mode" -> "apt"
+"version" -> "450.172.01-0ubuntu3"
+"url" -> "http://www.nvidia.com"
+)

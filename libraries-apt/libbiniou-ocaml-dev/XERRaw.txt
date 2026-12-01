@@ -1,0 +1,7 @@
+(
+"target" -> "libbiniou-ocaml-dev"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.2.1-1build3"
+"url" -> "https://github.com/ocaml-community/biniou"
+)

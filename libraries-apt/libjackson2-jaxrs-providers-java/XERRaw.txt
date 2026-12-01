@@ -1,0 +1,7 @@
+(
+"target" -> "libjackson2-jaxrs-providers-java"
+"deps" -> { "libjackson2-core-java"; "libjackson2-databind-java"; "libjackson2-dataformat-cbor"; "libjackson2-dataformat-smile"; "libjackson2-dataformat-xml-java"; "libjackson2-dataformat-yaml"; "libjackson2-module-jaxb-annotations-java"; "libstax2-api-java"; "libwoodstox-java" }
+"mode" -> "apt"
+"version" -> "2.12.1-1"
+"url" -> "http://wiki.fasterxml.com/JacksonHome"
+)

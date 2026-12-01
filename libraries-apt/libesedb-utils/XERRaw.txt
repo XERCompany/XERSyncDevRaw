@@ -1,0 +1,7 @@
+(
+"target" -> "libesedb-utils"
+"deps" -> { "libc6"; "libesedb1" }
+"mode" -> "apt"
+"version" -> "20181229-3.1build2"
+"url" -> "https://github.com/libyal/libesedb"
+)

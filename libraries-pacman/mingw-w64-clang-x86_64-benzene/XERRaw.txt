@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-benzene"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "20130630-1"
+"url" -> "https://github.com/sagemath/sage/tree/develop/build/pkgs/benzene"
+)

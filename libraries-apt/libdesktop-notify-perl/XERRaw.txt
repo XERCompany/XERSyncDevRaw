@@ -1,0 +1,7 @@
+(
+"target" -> "libdesktop-notify-perl"
+"deps" -> { "libnet-dbus-perl"; "libclass-accessor-perl" }
+"mode" -> "apt"
+"version" -> "0.05-2"
+"url" -> "https://metacpan.org/release/Desktop-Notify"
+)

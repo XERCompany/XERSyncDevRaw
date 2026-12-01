@@ -1,0 +1,7 @@
+(
+"target" -> "libtaoframework-opengl3.0-cil"
+"deps" -> { "libgl1"; "libglu1-mesa"; "libmono-corlib4.5-cil"; "libmono-system-drawing4.0-cil"; "libmono-system-windows-forms4.0-cil"; "libmono-system4.0-cil"; "libx11-6"; "libxxf86vm1" }
+"mode" -> "apt"
+"version" -> "2.1.svn20090801-15"
+"url" -> "http://sourceforge.net/projects/taoframework/"
+)

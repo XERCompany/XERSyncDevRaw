@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphics-primitive-perl"
+"deps" -> { "libforest-perl"; "libgeometry-primitive-perl"; "libgraphics-color-perl"; "libjson-any-perl"; "libmoose-perl"; "libmoosex-clone-perl"; "libmoosex-storage-perl" }
+"mode" -> "apt"
+"version" -> "0.67-1"
+"url" -> "https://metacpan.org/release/Graphics-Primitive"
+)

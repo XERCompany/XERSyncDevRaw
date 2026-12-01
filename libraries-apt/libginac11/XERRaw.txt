@@ -1,0 +1,7 @@
+(
+"target" -> "libginac11"
+"deps" -> { "libc6"; "libcln6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.8.2-3"
+"url" -> "http://www.ginac.de/"
+)

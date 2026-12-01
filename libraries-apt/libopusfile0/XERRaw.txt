@@ -1,0 +1,7 @@
+(
+"target" -> "libopusfile0"
+"deps" -> { "libc6"; "libogg0"; "libopus0"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.9+20170913-1.1build1"
+"url" -> "http://www.opus-codec.org"
+)

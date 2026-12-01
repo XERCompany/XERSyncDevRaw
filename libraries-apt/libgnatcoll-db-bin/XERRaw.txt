@@ -1,0 +1,7 @@
+(
+"target" -> "libgnatcoll-db-bin"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnat-10"; "libgnatcoll-iconv20"; "libgnatcoll-postgres1"; "libgnatcoll-sql3"; "libgnatcoll-sqlite20"; "libgnatcoll-xref20"; "libgnatcoll19"; "libgnatprj8"; "libxmlada-dom7"; "libxmlada-input7"; "libxmlada-sax7"; "libxmlada-schema7"; "libxmlada-unicode7" }
+"mode" -> "apt"
+"version" -> "21.0.0-6"
+"url" -> "https://github.com/AdaCore/gnatcoll-db"
+)

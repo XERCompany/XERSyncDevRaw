@@ -1,0 +1,7 @@
+(
+"target" -> "liblingua-translit-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.28-1"
+"url" -> "https://metacpan.org/release/Lingua-Translit"
+)

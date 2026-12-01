@@ -1,0 +1,7 @@
+(
+"target" -> "libmpj-java"
+"deps" -> { "libcommons-cli-java"; "libcommons-codec-java"; "libcommons-io-java"; "liblog4j1.2-java" }
+"mode" -> "apt"
+"version" -> "0.44+dfsg-4"
+"url" -> "http://mpj-express.org/"
+)

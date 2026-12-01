@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-perl-perl"
+"deps" -> { "libio-string-perl"; "libdata-stag-perl" }
+"mode" -> "apt"
+"version" -> "1.7.8-1"
+"url" -> "http://www.bioperl.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libimath-dev"
+"deps" -> { "libimath-3-1-29" }
+"mode" -> "apt"
+"version" -> "3.1.4-3"
+"url" -> "https://www.openexr.com"
+)

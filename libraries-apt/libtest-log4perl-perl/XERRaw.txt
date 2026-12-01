@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-log4perl-perl"
+"deps" -> { "libclass-accessor-chained-perl"; "liblingua-en-numbers-ordinate-perl"; "liblog-log4perl-perl" }
+"mode" -> "apt"
+"version" -> "0.1001-4.1"
+"url" -> "https://metacpan.org/release/Test-Log4perl"
+)

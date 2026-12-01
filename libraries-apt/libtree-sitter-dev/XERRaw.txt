@@ -1,0 +1,7 @@
+(
+"target" -> "libtree-sitter-dev"
+"deps" -> { "libtree-sitter0" }
+"mode" -> "apt"
+"version" -> "0.20.3-1"
+"url" -> "https://tree-sitter.github.io/tree-sitter/"
+)

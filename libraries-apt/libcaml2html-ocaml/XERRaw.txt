@@ -1,0 +1,7 @@
+(
+"target" -> "libcaml2html-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.4-2build3"
+"url" -> "https://github.com/mjambon/caml2html"
+)

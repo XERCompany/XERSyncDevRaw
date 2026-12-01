@@ -1,0 +1,7 @@
+(
+"target" -> "libqdjango-db0"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5sql5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.6.2-3.3"
+"url" -> "https://github.com/jlaine/qdjango"
+)

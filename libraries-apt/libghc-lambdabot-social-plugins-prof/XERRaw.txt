@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-lambdabot-social-plugins-prof"
+"deps" -> { "libghc-lambdabot-social-plugins-dev" }
+"mode" -> "apt"
+"version" -> "5.3-1build3"
+"url" -> "https://wiki.haskell.org/Lambdabot"
+)

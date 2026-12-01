@@ -1,0 +1,7 @@
+(
+"target" -> "libforms-bin"
+"deps" -> { "libc6"; "libforms2"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "1.2.3-1.6"
+"url" -> "http://savannah.nongnu.org/projects/xforms/"
+)

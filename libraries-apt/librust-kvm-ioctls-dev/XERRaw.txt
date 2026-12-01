@@ -1,0 +1,6 @@
+(
+"target" -> "librust-kvm-ioctls-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.0-1"
+)

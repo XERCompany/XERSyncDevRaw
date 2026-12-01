@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-wst-common-frameworks-ui-java"
+"deps" -> { "libeclipse-wst-common-core-java"; "libeclipse-wst-common-environment-java"; "libeclipse-wst-common-frameworks-java" }
+"mode" -> "apt"
+"version" -> "1.2.400+eclipse3.18-5"
+"url" -> "https://www.eclipse.org/webtools/"
+)

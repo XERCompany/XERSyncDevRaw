@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-parmetis"
+"deps" -> { "mingw-w64-clang-x86_64-metis" }
+"mode" -> "pacman"
+"version" -> "4.0.3-5"
+"url" -> "http://glaros.dtc.umn.edu/gkhome/metis/parmetis/overview"
+)

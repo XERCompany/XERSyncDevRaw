@@ -1,0 +1,6 @@
+(
+"target" -> "librust-ord-subset-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.1.1-1"
+)

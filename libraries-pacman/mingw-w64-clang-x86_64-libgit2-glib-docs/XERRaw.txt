@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libgit2-glib-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.2.0-8"
+"url" -> "https://wiki.gnome.org/Projects/Libgit2-glib"
+)

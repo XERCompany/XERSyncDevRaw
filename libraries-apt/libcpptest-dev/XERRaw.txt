@@ -1,0 +1,7 @@
+(
+"target" -> "libcpptest-dev"
+"deps" -> { "libcpptest1" }
+"mode" -> "apt"
+"version" -> "2.0.0-3build1"
+"url" -> "https://github.com/cpptest/cpptest"
+)

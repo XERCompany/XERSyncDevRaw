@@ -1,0 +1,7 @@
+(
+"target" -> "libjacoco-java"
+"deps" -> { "libasm-java" }
+"mode" -> "apt"
+"version" -> "0.8.6-1"
+"url" -> "http://www.eclemma.org/jacoco"
+)

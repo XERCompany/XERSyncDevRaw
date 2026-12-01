@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-trac-perl"
+"deps" -> { "libdatetime-perl"; "liburi-perl"; "libwww-mechanize-perl"; "libtext-csv-perl"; "libwww-perl"; "libparams-validate-perl"; "libany-moose-perl"; "liblingua-en-inflect-perl" }
+"mode" -> "apt"
+"version" -> "0.16-2.1"
+"url" -> "https://metacpan.org/release/Net-Trac"
+)

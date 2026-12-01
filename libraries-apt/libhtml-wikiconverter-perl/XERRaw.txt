@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-wikiconverter-perl"
+"deps" -> { "libclass-data-accessor-perl"; "libcss-perl"; "libhtml-parser-perl"; "libhtml-tagset-perl"; "libhtml-tree-perl"; "libparams-validate-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.68-3.1"
+"url" -> "https://metacpan.org/release/HTML-WikiConverter"
+)

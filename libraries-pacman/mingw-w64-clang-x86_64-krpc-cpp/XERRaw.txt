@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-krpc-cpp"
+"deps" -> { "mingw-w64-clang-x86_64-asio"; "mingw-w64-clang-x86_64-protobuf" }
+"mode" -> "pacman"
+"version" -> "0.5.4-7"
+"url" -> "https://github.com/krpc/krpc"
+)

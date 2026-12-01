@@ -1,0 +1,7 @@
+(
+"target" -> "libopencv-contrib-dev"
+"deps" -> { "libopencv-calib3d-dev"; "libopencv-contrib4.5d"; "libopencv-core-dev"; "libopencv-dnn-dev"; "libopencv-features2d-dev"; "libopencv-flann-dev"; "libopencv-highgui-dev"; "libopencv-imgcodecs-dev"; "libopencv-imgproc-dev"; "libopencv-ml-dev"; "libopencv-objdetect-dev"; "libopencv-photo-dev"; "libopencv-shape-dev"; "libopencv-stitching-dev"; "libopencv-superres-dev"; "libopencv-video-dev"; "libopencv-videoio-dev"; "libopencv-videostab-dev"; "libopencv-viz-dev" }
+"mode" -> "apt"
+"version" -> "4.5.4+dfsg-9ubuntu4"
+"url" -> "https://opencv.org"
+)

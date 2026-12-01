@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-container-perl"
+"deps" -> { "libparams-validate-perl" }
+"mode" -> "apt"
+"version" -> "0.13-1"
+"url" -> "https://metacpan.org/release/Class-Container"
+)

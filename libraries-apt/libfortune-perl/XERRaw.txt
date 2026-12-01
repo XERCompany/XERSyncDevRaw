@@ -1,0 +1,7 @@
+(
+"target" -> "libfortune-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2+ds-1.1"
+"url" -> "https://metacpan.org/release/Fortune"
+)

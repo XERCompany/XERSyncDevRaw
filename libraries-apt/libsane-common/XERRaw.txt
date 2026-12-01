@@ -1,0 +1,7 @@
+(
+"target" -> "libsane-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1.1-5"
+"url" -> "http://www.sane-project.org"
+)

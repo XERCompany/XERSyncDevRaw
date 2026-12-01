@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-write-perl"
+"deps" -> { "libclass-gomor-perl"; "libnet-pcap-perl"; "libsocket6-perl"; "libsocket-getaddrinfo-perl" }
+"mode" -> "apt"
+"version" -> "1.10-1.1"
+"url" -> "https://metacpan.org/release/Net-Write"
+)

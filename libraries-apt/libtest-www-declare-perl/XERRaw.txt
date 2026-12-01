@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-www-declare-perl"
+"deps" -> { "libtest-www-mechanize-perl" }
+"mode" -> "apt"
+"version" -> "0.02-4"
+"url" -> "https://metacpan.org/release/Test-WWW-Declare"
+)

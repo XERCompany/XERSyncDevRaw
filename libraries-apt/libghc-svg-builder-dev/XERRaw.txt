@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-svg-builder-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.1-5build2"
+"url" -> "https://github.com/diagrams/svg-builder.git"
+)

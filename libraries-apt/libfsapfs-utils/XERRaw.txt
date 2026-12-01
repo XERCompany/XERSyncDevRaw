@@ -1,0 +1,7 @@
+(
+"target" -> "libfsapfs-utils"
+"deps" -> { "libbfio1"; "libc6"; "libfsapfs1"; "libfuse2"; "libssl3" }
+"mode" -> "apt"
+"version" -> "20201107-1build2"
+"url" -> "https://github.com/libyal/libfsapfs"
+)

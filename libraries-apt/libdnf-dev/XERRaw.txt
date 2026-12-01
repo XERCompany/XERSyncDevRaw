@@ -1,0 +1,7 @@
+(
+"target" -> "libdnf-dev"
+"deps" -> { "libdnf2"; "libsolv-dev"; "libsolvext-dev" }
+"mode" -> "apt"
+"version" -> "0.55.2-6build2"
+"url" -> "https://github.com/rpm-software-management/libdnf"
+)

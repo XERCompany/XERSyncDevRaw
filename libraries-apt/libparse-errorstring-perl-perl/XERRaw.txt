@@ -1,0 +1,7 @@
+(
+"target" -> "libparse-errorstring-perl-perl"
+"deps" -> { "libclass-xsaccessor-perl"; "libpod-parser-perl"; "libpod-pom-perl" }
+"mode" -> "apt"
+"version" -> "0.27-2"
+"url" -> "https://metacpan.org/release/Parse-ErrorString-Perl"
+)

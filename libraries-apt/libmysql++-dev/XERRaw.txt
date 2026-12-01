@@ -1,0 +1,7 @@
+(
+"target" -> "libmysql++-dev"
+"deps" -> { "libmysql++3v5" }
+"mode" -> "apt"
+"version" -> "3.2.5-2.1"
+"url" -> "https://tangentsoft.net/mysqlpp/"
+)

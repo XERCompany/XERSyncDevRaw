@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-listlike-prof"
+"deps" -> { "libghc-listlike-dev" }
+"mode" -> "apt"
+"version" -> "4.7.1-1build1"
+"url" -> "https://github.com/ddssff/listlike"
+)

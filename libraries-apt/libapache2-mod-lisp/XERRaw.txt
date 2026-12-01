@@ -1,0 +1,6 @@
+(
+"target" -> "libapache2-mod-lisp"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.3.1-1.3"
+)

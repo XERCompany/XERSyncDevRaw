@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6quickdialogs2utils6"
+"deps" -> { "libc6"; "libqt6core6"; "libqt6gui6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.2.4+dfsg-3ubuntu1"
+"url" -> "https://www.qt.io/developers/"
+)

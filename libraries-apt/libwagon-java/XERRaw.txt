@@ -1,0 +1,7 @@
+(
+"target" -> "libwagon-java"
+"deps" -> { "libwagon-provider-api-java"; "libwagon-file-java"; "libwagon-ftp-java"; "libwagon-http-java"; "libwagon-http-shaded-java" }
+"mode" -> "apt"
+"version" -> "3.3.4-1"
+"url" -> "http://maven.apache.org/wagon/"
+)

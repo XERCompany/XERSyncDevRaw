@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-helmerttransform-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.14-3"
+"url" -> "https://metacpan.org/release/Geo-HelmertTransform"
+)

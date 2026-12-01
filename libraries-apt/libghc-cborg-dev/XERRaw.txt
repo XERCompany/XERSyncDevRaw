@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-cborg-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.4.0-1build1"
+)

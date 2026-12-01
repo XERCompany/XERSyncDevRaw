@@ -1,0 +1,7 @@
+(
+"target" -> "lib32gcc-9-dev-amd64-cross"
+"deps" -> { "lib32gcc-s1-amd64-cross"; "libx32gcc-s1-amd64-cross"; "lib32gomp1-amd64-cross"; "libx32gomp1-amd64-cross"; "lib32itm1-amd64-cross"; "libx32itm1-amd64-cross"; "lib32atomic1-amd64-cross"; "libx32atomic1-amd64-cross"; "lib32asan5-amd64-cross"; "libx32asan5-amd64-cross"; "lib32ubsan1-amd64-cross"; "libx32ubsan1-amd64-cross"; "lib32quadmath0-amd64-cross"; "libx32quadmath0-amd64-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

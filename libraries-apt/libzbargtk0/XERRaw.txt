@@ -1,0 +1,7 @@
+(
+"target" -> "libzbargtk0"
+"deps" -> { "libzbar0"; "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0" }
+"mode" -> "apt"
+"version" -> "0.23.92-4build2"
+"url" -> "https://github.com/mchehab/zbar"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-types-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.05-1.1"
+"url" -> "http://search.cpan.org/dist/JSON-Types/"
+)

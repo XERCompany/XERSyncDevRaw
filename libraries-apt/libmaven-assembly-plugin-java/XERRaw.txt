@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-assembly-plugin-java"
+"deps" -> { "libcommons-codec-java"; "libcommons-io-java"; "libmaven-archiver-java"; "libmaven-artifact-transfer-java"; "libmaven-common-artifact-filters-java"; "libmaven-file-management-java"; "libmaven-filtering-java"; "libmaven-plugin-tools-java"; "libmaven-shared-io-java"; "libmaven3-core-java"; "libplexus-archiver-java"; "libplexus-interpolation-java"; "libplexus-io-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "3.1.0-1"
+"url" -> "https://maven.apache.org/plugins/maven-assembly-plugin/"
+)

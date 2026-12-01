@@ -1,0 +1,7 @@
+(
+"target" -> "libatomic-ops-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "7.6.12-1"
+"url" -> "https://github.com/ivmai/libatomic_ops"
+)

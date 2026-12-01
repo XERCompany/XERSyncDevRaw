@@ -1,0 +1,7 @@
+(
+"target" -> "libtamuanova-0.2"
+"deps" -> { "libc6"; "libgsl27" }
+"mode" -> "apt"
+"version" -> "0.2-5build1"
+"url" -> "http://www.stat.tamu.edu/~aredd/tamuanova/"
+)

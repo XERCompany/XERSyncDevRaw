@@ -1,0 +1,7 @@
+(
+"target" -> "libfast-zip-visit-clojure"
+"deps" -> { "libclojure-java"; "libfast-zip-clojure" }
+"mode" -> "apt"
+"version" -> "1.0.2-2"
+"url" -> "https://github.com/akhudek/zip-visit"
+)

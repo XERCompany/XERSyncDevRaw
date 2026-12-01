@@ -1,0 +1,7 @@
+(
+"target" -> "libvistaio-dev"
+"deps" -> { "libvistaio14" }
+"mode" -> "apt"
+"version" -> "1.2.19-3"
+"url" -> "http://mia.sourceforge.net"
+)

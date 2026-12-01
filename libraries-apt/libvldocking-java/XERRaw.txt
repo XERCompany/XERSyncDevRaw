@@ -1,0 +1,7 @@
+(
+"target" -> "libvldocking-java"
+"deps" -> { "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "3.0.5-3"
+"url" -> "https://github.com/cmadsen/vldocking"
+)

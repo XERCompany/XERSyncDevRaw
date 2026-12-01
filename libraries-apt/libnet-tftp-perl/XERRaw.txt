@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-tftp-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1901-1.1"
+"url" -> "https://metacpan.org/release/Net-TFTP"
+)

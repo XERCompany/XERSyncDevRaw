@@ -1,0 +1,6 @@
+(
+"target" -> "libtotem-plparser-dev"
+"deps" -> { "libtotem-plparser18"; "libarchive-dev"; "libglib2.0-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "3.26.6-1build1"
+)

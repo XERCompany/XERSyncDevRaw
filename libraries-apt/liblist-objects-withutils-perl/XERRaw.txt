@@ -1,0 +1,7 @@
+(
+"target" -> "liblist-objects-withutils-perl"
+"deps" -> { "libclass-method-modifiers-perl"; "liblist-utilsby-perl"; "libmodule-runtime-perl"; "librole-tiny-perl"; "libtype-tie-perl"; "libautobox-perl"; "libstrictures-perl" }
+"mode" -> "apt"
+"version" -> "2.028003-2"
+"url" -> "https://metacpan.org/release/List-Objects-WithUtils"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-uchardet"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.0.8-2"
+"url" -> "https://www.freedesktop.org/wiki/Software/uchardet/"
+)

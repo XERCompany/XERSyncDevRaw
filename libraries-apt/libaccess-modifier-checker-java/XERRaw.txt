@@ -1,0 +1,7 @@
+(
+"target" -> "libaccess-modifier-checker-java"
+"deps" -> { "libannotation-indexer-java"; "libasm-java"; "libfindbugs-annotations-java" }
+"mode" -> "apt"
+"version" -> "1.25-1"
+"url" -> "https://github.com/kohsuke/access-modifier"
+)

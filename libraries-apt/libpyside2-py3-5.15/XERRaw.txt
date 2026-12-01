@@ -1,0 +1,7 @@
+(
+"target" -> "libpyside2-py3-5.15"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5qml5"; "libshiboken2-py3-5.15"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.15.2-2build2"
+"url" -> "https://wiki.qt.io/Qt_for_Python"
+)

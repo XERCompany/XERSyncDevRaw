@@ -1,0 +1,7 @@
+(
+"target" -> "libgps-point-perl"
+"deps" -> { "libtest-number-delta-perl" }
+"mode" -> "apt"
+"version" -> "0.20-2.1"
+"url" -> "https://metacpan.org/release/GPS-Point"
+)

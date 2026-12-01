@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-diagrams-solve-prof"
+"deps" -> { "libghc-diagrams-solve-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2-1build2"
+"url" -> "http://projects.haskell.org/diagrams"
+)

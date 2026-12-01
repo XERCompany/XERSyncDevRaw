@@ -1,0 +1,7 @@
+(
+"target" -> "libacpi-dev"
+"deps" -> { "libacpi0" }
+"mode" -> "apt"
+"version" -> "0.2-7"
+"url" -> "http://www.ngolde.de/libacpi.html"
+)

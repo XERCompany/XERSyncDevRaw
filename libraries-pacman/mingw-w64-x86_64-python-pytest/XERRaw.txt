@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-pytest"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-colorama"; "mingw-w64-x86_64-python-iniconfig"; "mingw-w64-x86_64-python-packaging"; "mingw-w64-x86_64-python-pluggy"; "mingw-w64-x86_64-python-pygments" }
+"mode" -> "pacman"
+"version" -> "9.2.0-1"
+"url" -> "https://pytest.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmrpt-vision-lgpl2.4"
+"deps" -> { "libc6"; "libgcc-s1"; "libmrpt-containers2.4"; "libmrpt-core2.4"; "libmrpt-math2.4"; "libmrpt-poses2.4"; "libmrpt-system2.4"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:2.4.2+ds-2"
+"url" -> "https://www.mrpt.org/"
+)

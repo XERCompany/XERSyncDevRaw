@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-cpr"
+"deps" -> { "mingw-w64-clang-x86_64-curl" }
+"mode" -> "pacman"
+"version" -> "1.15.1-2"
+"url" -> "https://github.com/libcpr/cpr"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnftnl-dev"
+"deps" -> { "libnftnl11" }
+"mode" -> "apt"
+"version" -> "1.2.1-1build1"
+"url" -> "https://git.netfilter.org/libnftnl"
+)

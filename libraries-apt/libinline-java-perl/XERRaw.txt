@@ -1,0 +1,7 @@
+(
+"target" -> "libinline-java-perl"
+"deps" -> { "libinline-perl"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.67-1"
+"url" -> "https://metacpan.org/release/Inline-Java"
+)

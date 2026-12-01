@@ -1,0 +1,7 @@
+(
+"target" -> "librust-packed-simd-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.3-8"
+"url" -> "https://github.com/rust-lang-nursery/packed_simd"
+)

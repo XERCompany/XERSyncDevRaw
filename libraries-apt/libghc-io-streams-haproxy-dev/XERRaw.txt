@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-io-streams-haproxy-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.0.1.0-3build3"
+"url" -> "http://snapframework.com/"
+)

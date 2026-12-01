@@ -1,0 +1,7 @@
+(
+"target" -> "libmeanwhile-dev"
+"deps" -> { "libmeanwhile1"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "1.1.1-2"
+"url" -> "https://github.com/obriencj/meanwhile"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfastinfoset-java"
+"deps" -> { "libstreambuffer-java"; "libxsom-java" }
+"mode" -> "apt"
+"version" -> "1.2.12-3"
+"url" -> "http://fi.java.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libadmesh1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.98.4-1"
+"url" -> "https://github.com/admesh/admesh"
+)

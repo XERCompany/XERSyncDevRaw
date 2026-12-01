@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-commonns-perl"
+"deps" -> { "libxml-namespacefactory-perl" }
+"mode" -> "apt"
+"version" -> "0.06-4.1"
+"url" -> "http://search.cpan.org/dist/XML-CommonNS/"
+)

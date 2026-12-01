@@ -1,0 +1,7 @@
+(
+"target" -> "libjvyamlb-java"
+"deps" -> { "libbytelist-java"; "libjcodings-java"; "libjoda-time-java" }
+"mode" -> "apt"
+"version" -> "0.2.5-2.1"
+"url" -> "http://code.google.com/p/jvyamlb/"
+)

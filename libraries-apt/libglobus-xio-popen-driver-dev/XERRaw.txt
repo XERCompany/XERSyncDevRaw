@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-xio-popen-driver-dev"
+"deps" -> { "libglobus-xio-popen-driver"; "libglobus-common-dev"; "libglobus-xio-dev" }
+"mode" -> "apt"
+"version" -> "4.1-2"
+"url" -> "https://github.com/gridcf/gct/"
+)

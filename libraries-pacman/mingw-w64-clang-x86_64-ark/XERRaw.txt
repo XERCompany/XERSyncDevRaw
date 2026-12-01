@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ark"
+"deps" -> { "mingw-w64-clang-x86_64-breeze-icons"; "mingw-w64-clang-x86_64-kcolorscheme"; "mingw-w64-clang-x86_64-kcompletion"; "mingw-w64-clang-x86_64-kconfig"; "mingw-w64-clang-x86_64-kconfigwidgets"; "mingw-w64-clang-x86_64-kcoreaddons"; "mingw-w64-clang-x86_64-kcrash"; "mingw-w64-clang-x86_64-kdbusaddons"; "mingw-w64-clang-x86_64-kfilemetadata"; "mingw-w64-clang-x86_64-ki18n"; "mingw-w64-clang-x86_64-kio"; "mingw-w64-clang-x86_64-kjobwidgets"; "mingw-w64-clang-x86_64-kparts"; "mingw-w64-clang-x86_64-kservice"; "mingw-w64-clang-x86_64-kwidgetsaddons"; "mingw-w64-clang-x86_64-kwindowsystem"; "mingw-w64-clang-x86_64-kxmlgui"; "mingw-w64-clang-x86_64-libarchive"; "mingw-w64-clang-x86_64-libzip"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "26.08.3-1"
+"url" -> "https://apps.kde.org/ark/"
+)

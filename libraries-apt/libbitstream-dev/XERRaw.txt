@@ -1,0 +1,7 @@
+(
+"target" -> "libbitstream-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5-2"
+"url" -> "https://code.videolan.org/videolan/bitstream"
+)

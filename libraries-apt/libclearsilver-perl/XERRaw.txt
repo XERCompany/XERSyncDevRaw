@@ -1,0 +1,7 @@
+(
+"target" -> "libclearsilver-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.10.5-4build3"
+"url" -> "http://www.clearsilver.net/"
+)

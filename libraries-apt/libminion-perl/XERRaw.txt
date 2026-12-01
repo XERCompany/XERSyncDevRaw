@@ -1,0 +1,7 @@
+(
+"target" -> "libminion-perl"
+"deps" -> { "libjs-bootstrap4"; "libjs-d3"; "libjs-moment"; "libmojolicious-perl"; "libyaml-libyaml-perl" }
+"mode" -> "apt"
+"version" -> "10.23+dfsg-1"
+"url" -> "https://metacpan.org/release/Minion"
+)

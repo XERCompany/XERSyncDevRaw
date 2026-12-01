@@ -1,0 +1,7 @@
+(
+"target" -> "libmojo-executor-java"
+"deps" -> { "libcommons-lang-java"; "libmaven3-core-java"; "libplexus-utils2-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.3.3-1"
+"url" -> "https://github.com/mojo-executor/mojo-executor"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5-ukui-style-dev"
+"deps" -> { "libqt5-ukui-style1" }
+"mode" -> "apt"
+"version" -> "1.0.8-1build1"
+"url" -> "https://www.ukui.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlrpc-c++8v5"
+"deps" -> { "libxmlrpc-core-c3"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.33.14-10"
+"url" -> "http://xmlrpc-c.sourceforge.net"
+)

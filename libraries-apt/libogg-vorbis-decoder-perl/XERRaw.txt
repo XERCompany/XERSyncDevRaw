@@ -1,0 +1,7 @@
+(
+"target" -> "libogg-vorbis-decoder-perl"
+"deps" -> { "libc6"; "libvorbisfile3" }
+"mode" -> "apt"
+"version" -> "0.9-4build1"
+"url" -> "https://metacpan.org/release/Ogg-Vorbis-Decoder"
+)

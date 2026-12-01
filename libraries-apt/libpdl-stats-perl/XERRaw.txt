@@ -1,0 +1,7 @@
+(
+"target" -> "libpdl-stats-perl"
+"deps" -> { "libc6"; "libgsl27" }
+"mode" -> "apt"
+"version" -> "0.81-2build1"
+"url" -> "https://metacpan.org/release/PDL-Stats"
+)

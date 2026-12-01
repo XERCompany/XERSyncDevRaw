@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-thread-perl"
+"deps" -> { "libmail-thread-perl" }
+"mode" -> "apt"
+"version" -> "0.712-2"
+"url" -> "https://metacpan.org/release/Email-Thread"
+)

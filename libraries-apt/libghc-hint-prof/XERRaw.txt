@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hint-prof"
+"deps" -> { "libghc-hint-dev" }
+"mode" -> "apt"
+"version" -> "0.9.0.3-1build4"
+"url" -> "https://github.com/haskell-hint/hint"
+)

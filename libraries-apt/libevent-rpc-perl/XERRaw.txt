@@ -1,0 +1,7 @@
+(
+"target" -> "libevent-rpc-perl"
+"deps" -> { "libcbor-xs-perl"; "libevent-perl"; "libglib-perl"; "libio-socket-ssl-perl" }
+"mode" -> "apt"
+"version" -> "1.10-1"
+"url" -> "https://metacpan.org/release/Event-RPC"
+)

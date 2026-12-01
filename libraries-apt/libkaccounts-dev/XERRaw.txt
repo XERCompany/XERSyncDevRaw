@@ -1,0 +1,7 @@
+(
+"target" -> "libkaccounts-dev"
+"deps" -> { "libaccounts-glib-dev"; "libaccounts-qt5-dev"; "libkaccounts2"; "libkf5coreaddons-dev"; "libsignon-qt5-dev" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/kdenetwork/kaccounts-integration"
+)

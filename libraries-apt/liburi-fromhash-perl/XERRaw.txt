@@ -1,0 +1,7 @@
+(
+"target" -> "liburi-fromhash-perl"
+"deps" -> { "libparams-validate-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.05-1"
+"url" -> "https://metacpan.org/release/URI-FromHash"
+)

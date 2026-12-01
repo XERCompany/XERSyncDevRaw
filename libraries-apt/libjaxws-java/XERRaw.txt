@@ -1,0 +1,7 @@
+(
+"target" -> "libjaxws-java"
+"deps" -> { "libasm-java"; "libfastinfoset-java"; "libgeronimo-annotation-1.3-spec-java"; "libgmbal-java"; "libjaxb-api-java"; "libjaxb-java"; "libjaxws-api-java"; "libjws-api-java"; "libmetro-policy-java"; "libmimepull-java"; "libsaaj-java"; "libsaaj-ri-java"; "libstax-ex-java"; "libstax2-api-java"; "libstreambuffer-java"; "libwoodstox-java"; "libxml-commons-resolver1.1-java" }
+"mode" -> "apt"
+"version" -> "2.3.0.2-2"
+"url" -> "https://javaee.github.io/metro-jax-ws/"
+)

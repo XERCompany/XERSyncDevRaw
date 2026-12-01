@@ -1,0 +1,7 @@
+(
+"target" -> "libpgobject-util-dbchange-perl"
+"deps" -> { "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.050.4-1"
+"url" -> "https://metacpan.org/release/PGObject-Util-DBChange"
+)

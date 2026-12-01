@@ -1,0 +1,7 @@
+(
+"target" -> "libldb-dev"
+"deps" -> { "libc6-dev"; "libldb2"; "libtalloc-dev"; "libtevent-dev"; "libtdb-dev" }
+"mode" -> "apt"
+"version" -> "2:2.4.4-0ubuntu0.22.04.2"
+"url" -> "https://ldb.samba.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-diagrams-gtk-prof"
+"deps" -> { "libghc-diagrams-gtk-dev" }
+"mode" -> "apt"
+"version" -> "1.4-7build5"
+"url" -> "http://projects.haskell.org/diagrams/"
+)

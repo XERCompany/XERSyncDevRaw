@@ -1,0 +1,6 @@
+(
+"target" -> "liboggplay1"
+"deps" -> { "libc6"; "libfishsound1"; "libkate1"; "liboggz2"; "libtheora0" }
+"mode" -> "apt"
+"version" -> "0.2.1~git20091227-5"
+)

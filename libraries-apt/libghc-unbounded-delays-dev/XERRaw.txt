@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-unbounded-delays-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.1.0-4build2"
+"url" -> "https://github.com/basvandijk/unbounded-delays"
+)

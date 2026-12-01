@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ngraph-gtk"
+"deps" -> { "mingw-w64-clang-x86_64-adwaita-icon-theme"; "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gsettings-desktop-schemas"; "mingw-w64-clang-x86_64-gsl"; "mingw-w64-clang-x86_64-gtk4"; "mingw-w64-clang-x86_64-gtksourceview5"; "mingw-w64-clang-x86_64-pango"; "mingw-w64-clang-x86_64-readline"; "mingw-w64-clang-x86_64-minizip"; "mingw-w64-clang-x86_64-expat"; "mingw-w64-clang-x86_64-ruby" }
+"mode" -> "pacman"
+"version" -> "6.10.00-1"
+"url" -> "https://htrb.github.io/ngraph-gtk/"
+)

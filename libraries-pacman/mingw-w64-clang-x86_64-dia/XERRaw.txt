@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-dia"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-graphene"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-libxslt"; "mingw-w64-clang-x86_64-poppler"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "0.97.0.r2610.g9fcced5ed-31"
+"url" -> "https://gitlab.gnome.org/GNOME/dia"
+)

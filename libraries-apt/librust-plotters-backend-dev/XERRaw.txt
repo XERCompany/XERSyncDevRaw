@@ -1,0 +1,7 @@
+(
+"target" -> "librust-plotters-backend-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.2-1"
+"url" -> "https://plotters-rs.github.io"
+)

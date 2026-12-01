@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-inspection-testing-prof"
+"deps" -> { "libghc-inspection-testing-dev" }
+"mode" -> "apt"
+"version" -> "0.4.2.4-1build4"
+"url" -> "https://github.com/nomeata/inspection-testing"
+)

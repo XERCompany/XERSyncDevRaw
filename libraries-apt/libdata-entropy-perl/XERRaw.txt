@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-entropy-perl"
+"deps" -> { "libcrypt-rijndael-perl"; "libdata-float-perl"; "libhttp-lite-perl"; "libparams-classify-perl" }
+"mode" -> "apt"
+"version" -> "0.007-3.1"
+"url" -> "https://metacpan.org/release/Data-Entropy"
+)

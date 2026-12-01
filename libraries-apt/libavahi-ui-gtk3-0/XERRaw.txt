@@ -1,0 +1,7 @@
+(
+"target" -> "libavahi-ui-gtk3-0"
+"deps" -> { "libavahi-client3"; "libavahi-common3"; "libavahi-glib1"; "libc6"; "libgdbm6"; "libglib2.0-0"; "libgtk-3-0" }
+"mode" -> "apt"
+"version" -> "0.8-5ubuntu5.5"
+"url" -> "http://avahi.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libopenmm-dev"
+"deps" -> { "libopenmm7.7"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "7.7.0+dfsg-5"
+"url" -> "https://simtk.org/home/openmm"
+)

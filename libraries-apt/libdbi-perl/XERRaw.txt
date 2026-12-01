@@ -1,0 +1,7 @@
+(
+"target" -> "libdbi-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.643-3ubuntu0.5"
+"url" -> "https://dbi.perl.org/"
+)

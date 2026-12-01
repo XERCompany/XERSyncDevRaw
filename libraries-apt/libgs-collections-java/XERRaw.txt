@@ -1,0 +1,7 @@
+(
+"target" -> "libgs-collections-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.1.0-4"
+"url" -> "https://github.com/goldmansachs/gs-collections"
+)

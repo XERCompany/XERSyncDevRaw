@@ -1,0 +1,7 @@
+(
+"target" -> "liblwpx-paranoidagent-perl"
+"deps" -> { "libcrypt-ssleay-perl"; "libnet-dns-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.12-1"
+"url" -> "https://metacpan.org/release/LWPx-ParanoidAgent"
+)

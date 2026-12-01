@@ -1,0 +1,7 @@
+(
+"target" -> "librobot-state-publisher-dev"
+"deps" -> { "librobot-state-publisher-solver1d"; "libjoint-state-listener1d"; "liborocos-kdl-dev"; "libtf2-kdl-dev"; "libkdl-parser-dev"; "libsensor-msgs-dev" }
+"mode" -> "apt"
+"version" -> "1.15.2-5"
+"url" -> "https://wiki.ros.org/robot_state_publisher"
+)

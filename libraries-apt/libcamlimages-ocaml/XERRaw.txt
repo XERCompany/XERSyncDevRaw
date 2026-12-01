@@ -1,0 +1,7 @@
+(
+"target" -> "libcamlimages-ocaml"
+"deps" -> { "libc6"; "libexif12"; "libfreetype6"; "libgif7"; "libjpeg8"; "libpng16-16"; "libtiff5"; "libxpm4" }
+"mode" -> "apt"
+"version" -> "1:5.0.4-1build2"
+"url" -> "https://gitlab.com/camlspotter/camlimages"
+)

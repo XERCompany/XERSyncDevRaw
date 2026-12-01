@@ -1,0 +1,7 @@
+(
+"target" -> "libogre-1.12-dev"
+"deps" -> { "libogre1.12.10" }
+"mode" -> "apt"
+"version" -> "1.12.10+dfsg2-1.2build1"
+"url" -> "https://ogre3d.org/"
+)

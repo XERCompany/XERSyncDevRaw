@@ -1,0 +1,7 @@
+(
+"target" -> "libcomplete-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.2.5-1"
+"url" -> "https://github.com/ninjudd/clojure-complete"
+)

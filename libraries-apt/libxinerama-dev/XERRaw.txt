@@ -1,0 +1,6 @@
+(
+"target" -> "libxinerama-dev"
+"deps" -> { "libxinerama1"; "libx11-dev"; "libxext-dev" }
+"mode" -> "apt"
+"version" -> "2:1.1.4-3"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libethumb-client1"
+"deps" -> { "libc6"; "libecore1"; "libeina1a"; "libethumb1" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "https://www.enlightenment.org"
+)

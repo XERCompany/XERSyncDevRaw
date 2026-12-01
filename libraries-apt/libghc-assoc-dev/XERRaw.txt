@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-assoc-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.0.2-1build1"
+)

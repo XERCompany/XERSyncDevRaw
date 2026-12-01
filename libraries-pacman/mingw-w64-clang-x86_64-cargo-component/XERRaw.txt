@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-cargo-component"
+"deps" -> { "mingw-w64-clang-x86_64-rust-wasm" }
+"mode" -> "pacman"
+"version" -> "0.21.1-1"
+"url" -> "https://github.com/bytecodealliance/cargo-component"
+)

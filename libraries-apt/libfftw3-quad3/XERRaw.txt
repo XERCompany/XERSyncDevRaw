@@ -1,0 +1,7 @@
+(
+"target" -> "libfftw3-quad3"
+"deps" -> { "libc6"; "libgomp1"; "libquadmath0" }
+"mode" -> "apt"
+"version" -> "3.3.8-2ubuntu8"
+"url" -> "http://fftw.org"
+)

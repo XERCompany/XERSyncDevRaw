@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-flask-cors"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-flask"; "mingw-w64-clang-x86_64-python-werkzeug" }
+"mode" -> "pacman"
+"version" -> "6.0.5-1"
+"url" -> "https://flask-cors.readthedocs.io/en/latest/index.html"
+)

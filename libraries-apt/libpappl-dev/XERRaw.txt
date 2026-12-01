@@ -1,0 +1,7 @@
+(
+"target" -> "libpappl-dev"
+"deps" -> { "libcups2-dev"; "libgnutls28-dev"; "libjpeg-dev"; "libpam0g-dev"; "libpappl1"; "libpng-dev"; "libusb-1.0-0-dev" }
+"mode" -> "apt"
+"version" -> "1.0.3-2"
+"url" -> "https://www.msweet.org/pappl/"
+)

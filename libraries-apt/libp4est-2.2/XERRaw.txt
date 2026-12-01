@@ -1,0 +1,7 @@
+(
+"target" -> "libp4est-2.2"
+"deps" -> { "libc6"; "libopenmpi3"; "libp4est-sc-2.2" }
+"mode" -> "apt"
+"version" -> "2.2-3"
+"url" -> "http://www.p4est.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgpg-error-mingw-w64-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.43-3"
+"url" -> "https://www.gnupg.org/related_software/libgpg-error/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libebur128"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.2.6-2"
+"url" -> "https://github.com/jiixyj/libebur128"
+)

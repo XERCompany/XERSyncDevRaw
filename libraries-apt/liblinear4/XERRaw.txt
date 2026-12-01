@@ -1,0 +1,7 @@
+(
+"target" -> "liblinear4"
+"deps" -> { "libblas3"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.3.0+dfsg-5"
+"url" -> "https://www.csie.ntu.edu.tw/~cjlin/liblinear/"
+)

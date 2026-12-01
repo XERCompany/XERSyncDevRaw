@@ -1,0 +1,7 @@
+(
+"target" -> "libga-dev"
+"deps" -> { "libga2" }
+"mode" -> "apt"
+"version" -> "1:2.4.7-6"
+"url" -> "http://lancet.mit.edu/ga/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvitacilina-perl"
+"deps" -> { "libdatetime-perl"; "libtemplate-perl"; "liburi-perl"; "libwww-perl"; "libxml-feed-perl"; "libyaml-syck-perl" }
+"mode" -> "apt"
+"version" -> "0.2-2"
+"url" -> "https://metacpan.org/release/Vitacilina"
+)

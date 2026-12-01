@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-ansi-util-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.233-1"
+"url" -> "https://metacpan.org/release/Text-ANSI-Util"
+)

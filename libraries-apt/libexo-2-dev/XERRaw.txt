@@ -1,0 +1,7 @@
+(
+"target" -> "libexo-2-dev"
+"deps" -> { "libexo-2-0"; "libgtk-3-dev"; "libxfce4util-dev" }
+"mode" -> "apt"
+"version" -> "4.16.3-1"
+"url" -> "https://docs.xfce.org/xfce/exo/start"
+)

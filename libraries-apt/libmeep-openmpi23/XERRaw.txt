@@ -1,0 +1,7 @@
+(
+"target" -> "libmeep-openmpi23"
+"deps" -> { "libc6"; "libctl7"; "libfftw3-double3"; "libgcc-s1"; "libgdsii0"; "libgsl27"; "libharminv3"; "libhdf5-openmpi-103-1"; "liblapack3"; "libopenmpi3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.17.1-2build1"
+"url" -> "https://meep.readthedocs.i"
+)

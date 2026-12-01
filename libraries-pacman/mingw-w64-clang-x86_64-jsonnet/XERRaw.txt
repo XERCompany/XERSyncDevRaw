@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-jsonnet"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.22.0-1"
+"url" -> "https://jsonnet.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libupnp13"
+"deps" -> { "libc6"; "libixml10" }
+"mode" -> "apt"
+"version" -> "1:1.8.4-2ubuntu2"
+"url" -> "http://pupnp.sourceforge.net/"
+)

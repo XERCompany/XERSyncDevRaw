@@ -1,0 +1,7 @@
+(
+"target" -> "libsv-dev"
+"deps" -> { "libsv1" }
+"mode" -> "apt"
+"version" -> "1.0-2"
+"url" -> "https://github.com/uael/sv"
+)

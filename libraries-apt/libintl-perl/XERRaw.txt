@@ -1,0 +1,7 @@
+(
+"target" -> "libintl-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.26-3build2"
+"url" -> "https://metacpan.org/release/libintl-perl"
+)

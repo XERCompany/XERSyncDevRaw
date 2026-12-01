@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-weaver-plugin-ensureuniquesections-perl"
+"deps" -> { "liblingua-en-inflect-number-perl"; "libmoose-autobox-perl"; "libmoose-perl"; "libmoosex-has-sugar-perl"; "libpod-weaver-perl"; "libtext-trim-perl" }
+"mode" -> "apt"
+"version" -> "0.163250-1.1"
+"url" -> "https://metacpan.org/release/Pod-Weaver-Plugin-EnsureUniqueSections"
+)

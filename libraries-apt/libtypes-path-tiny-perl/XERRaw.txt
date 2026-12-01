@@ -1,0 +1,7 @@
+(
+"target" -> "libtypes-path-tiny-perl"
+"deps" -> { "libpath-tiny-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.006-1"
+"url" -> "https://metacpan.org/release/Types-Path-Tiny"
+)

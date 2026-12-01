@@ -1,0 +1,7 @@
+(
+"target" -> "libsvn-svnlook-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.04-3.1"
+"url" -> "https://metacpan.org/release/SVN-SVNLook"
+)

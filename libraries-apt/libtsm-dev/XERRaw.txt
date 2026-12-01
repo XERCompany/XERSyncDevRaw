@@ -1,0 +1,7 @@
+(
+"target" -> "libtsm-dev"
+"deps" -> { "libtsm3" }
+"mode" -> "apt"
+"version" -> "3-1build1"
+"url" -> "http://www.freedesktop.org/wiki/Software/kmscon/libtsm/"
+)

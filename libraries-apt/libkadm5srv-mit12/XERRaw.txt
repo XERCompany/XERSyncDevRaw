@@ -1,0 +1,7 @@
+(
+"target" -> "libkadm5srv-mit12"
+"deps" -> { "libc6"; "libcom-err2"; "libgssapi-krb5-2"; "libgssrpc4"; "libk5crypto3"; "libkdb5-10"; "libkrb5-3"; "libkrb5support0" }
+"mode" -> "apt"
+"version" -> "1.19.2-2ubuntu0.12"
+"url" -> "http://web.mit.edu/kerberos/"
+)

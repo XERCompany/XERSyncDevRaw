@@ -1,0 +1,7 @@
+(
+"target" -> "libetonyek-0.1-1"
+"deps" -> { "libc6"; "libgcc-s1"; "liblangtag1"; "librevenge-0.0-0"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.1.10-3build1"
+"url" -> "http://www.freedesktop.org/wiki/Software/libetonyek"
+)

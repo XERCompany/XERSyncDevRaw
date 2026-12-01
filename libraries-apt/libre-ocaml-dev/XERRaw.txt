@@ -1,0 +1,7 @@
+(
+"target" -> "libre-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.10.3-1build1"
+"url" -> "https://github.com/ocaml/ocaml-re"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-opensubdiv-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.8.0-1"
+"url" -> "http://graphics.pixar.com/opensubdiv"
+)

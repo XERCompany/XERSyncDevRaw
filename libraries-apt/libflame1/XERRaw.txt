@@ -1,0 +1,7 @@
+(
+"target" -> "libflame1"
+"deps" -> { "libblas3"; "libc6"; "libgomp1" }
+"mode" -> "apt"
+"version" -> "5.2.0-3ubuntu3"
+"url" -> "https://github.com/flame/libflame"
+)

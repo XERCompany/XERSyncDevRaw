@@ -1,0 +1,7 @@
+(
+"target" -> "libapp-cmd-perl"
+"deps" -> { "libcapture-tiny-perl"; "libclass-load-perl"; "libgetopt-long-descriptive-perl"; "libio-tiecombine-perl"; "libmodule-pluggable-perl"; "libstring-rewriteprefix-perl"; "libsub-exporter-perl"; "libsub-install-perl" }
+"mode" -> "apt"
+"version" -> "0.334-1"
+"url" -> "https://metacpan.org/release/App-Cmd"
+)

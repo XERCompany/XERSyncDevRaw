@@ -1,0 +1,7 @@
+(
+"target" -> "libetonyek-dev"
+"deps" -> { "libetonyek-0.1-1"; "liblangtag-dev"; "librevenge-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "0.1.10-3build1"
+"url" -> "http://www.freedesktop.org/wiki/Software/libetonyek"
+)

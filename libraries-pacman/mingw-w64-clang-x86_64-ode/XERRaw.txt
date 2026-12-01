@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ode"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.16.6-2"
+"url" -> "https://bitbucket.org/odedevs/ode"
+)

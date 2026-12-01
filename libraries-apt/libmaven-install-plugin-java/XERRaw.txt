@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-install-plugin-java"
+"deps" -> { "libcommons-codec-java"; "libcommons-io-java"; "libmaven-artifact-transfer-java"; "libmaven-shared-utils-java"; "libmaven3-core-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "2.5.2-4.1"
+"url" -> "http://maven.apache.org/plugins/maven-install-plugin/"
+)

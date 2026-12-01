@@ -1,0 +1,7 @@
+(
+"target" -> "libkreport3-plugin-barcode"
+"deps" -> { "libkreport3-4"; "libc6"; "libkf5coreaddons5"; "libkpropertycore3-4"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libqt5xml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.2.0-3"
+"url" -> "https://community.kde.org/KReport"
+)

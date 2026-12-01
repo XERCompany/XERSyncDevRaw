@@ -1,0 +1,7 @@
+(
+"target" -> "libgudev3.0-cil"
+"deps" -> { "libmono-corlib4.5-cil" }
+"mode" -> "apt"
+"version" -> "3.0.0-1build1"
+"url" -> "https://www.launchpad.net/gudev-sharp"
+)

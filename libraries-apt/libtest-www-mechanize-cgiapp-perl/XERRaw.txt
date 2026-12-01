@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-www-mechanize-cgiapp-perl"
+"deps" -> { "libcgi-application-perl"; "libtest-www-mechanize-perl"; "libhttp-request-ascgi-perl" }
+"mode" -> "apt"
+"version" -> "0.05-4.1"
+"url" -> "https://metacpan.org/release/Test-WWW-Mechanize-CGIApp"
+)

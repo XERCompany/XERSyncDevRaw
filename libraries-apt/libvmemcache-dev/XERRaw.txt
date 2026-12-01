@@ -1,0 +1,7 @@
+(
+"target" -> "libvmemcache-dev"
+"deps" -> { "libvmemcache0" }
+"mode" -> "apt"
+"version" -> "0.8.1-4"
+"url" -> "https://github.com/pmem/vmemcache"
+)

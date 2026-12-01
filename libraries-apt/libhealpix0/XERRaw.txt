@@ -1,0 +1,7 @@
+(
+"target" -> "libhealpix0"
+"deps" -> { "libc6"; "libcfitsio9"; "libgcc-s1"; "libgfortran5"; "libgomp1"; "libsharp0" }
+"mode" -> "apt"
+"version" -> "3.60+ds-1build1"
+"url" -> "http://healpix.sourceforge.net"
+)

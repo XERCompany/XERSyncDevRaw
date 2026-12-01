@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libobjfwtls"
+"deps" -> { "mingw-w64-clang-x86_64-libobjfw"; "mingw-w64-clang-x86_64-libobjfwrt"; "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "1.5.7-2"
+"url" -> "https://objfw.nil.im/"
+)

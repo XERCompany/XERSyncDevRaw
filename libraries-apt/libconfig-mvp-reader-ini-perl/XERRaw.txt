@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-mvp-reader-ini-perl"
+"deps" -> { "libconfig-ini-perl"; "libconfig-mvp-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "2.101463-1.1"
+"url" -> "https://metacpan.org/release/Config-MVP-Reader-INI"
+)

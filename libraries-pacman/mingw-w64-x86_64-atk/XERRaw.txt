@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-atk"
+"deps" -> { "mingw-w64-x86_64-gettext-runtime"; "mingw-w64-x86_64-glib2" }
+"mode" -> "pacman"
+"version" -> "2.62.2-1"
+"url" -> "https://gnome.pages.gitlab.gnome.org/at-spi2-core/atk/"
+)

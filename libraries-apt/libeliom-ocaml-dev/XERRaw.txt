@@ -1,0 +1,7 @@
+(
+"target" -> "libeliom-ocaml-dev"
+"deps" -> { "libppx-deriving-ocaml-dev"; "libc6" }
+"mode" -> "apt"
+"version" -> "9.4.0-1"
+"url" -> "http://ocsigen.org/eliom"
+)

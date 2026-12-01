@@ -1,0 +1,7 @@
+(
+"target" -> "libpstreams-dev"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.0.3-1"
+"url" -> "http://pstreams.sourceforge.net/"
+)

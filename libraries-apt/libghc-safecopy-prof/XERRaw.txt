@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-safecopy-prof"
+"deps" -> { "libghc-safecopy-dev" }
+"mode" -> "apt"
+"version" -> "0.10.3-1build3"
+"url" -> "https://github.com/acid-state/safecopy"
+)

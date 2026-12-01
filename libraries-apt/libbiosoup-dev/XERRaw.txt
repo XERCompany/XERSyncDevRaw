@@ -1,0 +1,7 @@
+(
+"target" -> "libbiosoup-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.10.0-4"
+"url" -> "https://github.com/rvaser/biosoup/"
+)

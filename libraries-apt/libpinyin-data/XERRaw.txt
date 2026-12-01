@@ -1,0 +1,7 @@
+(
+"target" -> "libpinyin-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.6.1-1build1"
+"url" -> "https://github.com/libpinyin/libpinyin"
+)

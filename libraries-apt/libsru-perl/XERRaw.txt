@@ -1,0 +1,7 @@
+(
+"target" -> "libsru-perl"
+"deps" -> { "libcgi-application-perl"; "libclass-accessor-perl"; "libcql-parser-perl"; "liburi-perl"; "libxml-libxml-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "1.01-2.1"
+"url" -> "https://metacpan.org/release/SRU"
+)

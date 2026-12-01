@@ -1,0 +1,7 @@
+(
+"target" -> "libgd-text-perl"
+"deps" -> { "libgd-perl" }
+"mode" -> "apt"
+"version" -> "0.86-10"
+"url" -> "https://metacpan.org/release/GDTextUtil"
+)

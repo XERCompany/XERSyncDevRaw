@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-stripscripts-parser-perl"
+"deps" -> { "libhtml-parser-perl"; "libhtml-stripscripts-perl" }
+"mode" -> "apt"
+"version" -> "1.03-2.1"
+"url" -> "https://metacpan.org/release/HTML-StripScripts-Parser"
+)

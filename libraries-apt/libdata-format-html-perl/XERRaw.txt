@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-format-html-perl"
+"deps" -> { "libhtml-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.5.1-2"
+"url" -> "http://search.cpan.org/dist/Data-Format-HTML/"
+)

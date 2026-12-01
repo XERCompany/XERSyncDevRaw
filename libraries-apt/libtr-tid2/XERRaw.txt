@@ -1,0 +1,7 @@
+(
+"target" -> "libtr-tid2"
+"deps" -> { "libc6"; "libcom-err2"; "libglib2.0-0"; "libgssapi-krb5-2"; "libjansson4"; "libssl3"; "libtalloc2" }
+"mode" -> "apt"
+"version" -> "3.5.4+1ubuntu1"
+"url" -> "http://www.project-moonshot.org/"
+)

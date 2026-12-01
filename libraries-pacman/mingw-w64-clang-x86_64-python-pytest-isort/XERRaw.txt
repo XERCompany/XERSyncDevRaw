@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pytest-isort"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-isort"; "mingw-w64-clang-x86_64-python-pytest" }
+"mode" -> "pacman"
+"version" -> "4.0.0-4"
+"url" -> "https://github.com/stephrdev/pytest-isort"
+)

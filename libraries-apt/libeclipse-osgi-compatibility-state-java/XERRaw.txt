@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-osgi-compatibility-state-java"
+"deps" -> { "libeclipse-osgi-java" }
+"mode" -> "apt"
+"version" -> "1.2.500+eclipse4.21-1"
+"url" -> "http://www.eclipse.org/equinox/framework/"
+)

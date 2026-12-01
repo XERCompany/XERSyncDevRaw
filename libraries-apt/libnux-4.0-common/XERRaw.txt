@@ -1,0 +1,7 @@
+(
+"target" -> "libnux-4.0-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.0.8+18.10.20180623-0ubuntu4"
+"url" -> "http://launchpad.net/nux"
+)

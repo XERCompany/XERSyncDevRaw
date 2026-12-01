@@ -1,0 +1,6 @@
+(
+"target" -> "librust-quote-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.9-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-load-perl"
+"deps" -> { "libdata-optlist-perl"; "libmodule-implementation-perl"; "libmodule-runtime-perl"; "libpackage-stash-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.25-1"
+"url" -> "https://metacpan.org/release/Class-Load"
+)

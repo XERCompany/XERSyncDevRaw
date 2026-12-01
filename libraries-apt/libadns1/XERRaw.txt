@@ -1,0 +1,7 @@
+(
+"target" -> "libadns1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.6.0-2"
+"url" -> "http://www.chiark.greenend.org.uk/~ian/adns/"
+)

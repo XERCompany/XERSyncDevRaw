@@ -1,0 +1,7 @@
+(
+"target" -> "libpapi6.0"
+"deps" -> { "libc6"; "libpfm4" }
+"mode" -> "apt"
+"version" -> "6.0.0~dfsg-2"
+"url" -> "https://icl.utk.edu/papi/software/index.html"
+)

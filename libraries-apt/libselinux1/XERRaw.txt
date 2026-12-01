@@ -1,0 +1,7 @@
+(
+"target" -> "libselinux1"
+"deps" -> { "libc6"; "libpcre2-8-0" }
+"mode" -> "apt"
+"version" -> "3.3-1build2"
+"url" -> "https://selinuxproject.org"
+)

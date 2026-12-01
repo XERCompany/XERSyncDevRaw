@@ -1,0 +1,6 @@
+(
+"target" -> "libjama-dev"
+"deps" -> { "libtnt-dev" }
+"mode" -> "apt"
+"version" -> "1.2.4-2.1"
+)

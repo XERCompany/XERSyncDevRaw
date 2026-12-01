@@ -1,0 +1,7 @@
+(
+"target" -> "libcppnumericalsolvers-dev"
+"deps" -> { "libeigen3-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0-2"
+"url" -> "https://github.com/PatWie/CppNumericalSolvers"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libostree-dev"
+"deps" -> { "libglib2.0-dev"; "libostree-1-1" }
+"mode" -> "apt"
+"version" -> "2022.2-3"
+"url" -> "https://github.com/ostreedev/ostree/"
+)

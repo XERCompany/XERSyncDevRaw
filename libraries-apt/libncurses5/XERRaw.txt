@@ -1,0 +1,7 @@
+(
+"target" -> "libncurses5"
+"deps" -> { "libtinfo5"; "libc6" }
+"mode" -> "apt"
+"version" -> "6.3-2"
+"url" -> "https://invisible-island.net/ncurses/"
+)

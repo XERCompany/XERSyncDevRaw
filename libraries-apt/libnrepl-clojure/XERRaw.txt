@@ -1,0 +1,7 @@
+(
+"target" -> "libnrepl-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.6.0-2"
+"url" -> "https://nrepl.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libspice-client-glib-2.0-dev"
+"deps" -> { "libglib2.0-dev"; "libspice-client-glib-2.0-8"; "libspice-protocol-dev" }
+"mode" -> "apt"
+"version" -> "0.39-3ubuntu1"
+"url" -> "https://www.spice-space.org/"
+)

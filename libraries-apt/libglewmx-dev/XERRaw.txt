@@ -1,0 +1,7 @@
+(
+"target" -> "libglewmx-dev"
+"deps" -> { "libglewmx1.13" }
+"mode" -> "apt"
+"version" -> "1.13.0-5"
+"url" -> "http://glew.sourceforge.net"
+)

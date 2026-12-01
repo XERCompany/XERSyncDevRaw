@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-ui-browser-java"
+"deps" -> { "libeclipse-jface-java"; "libeclipse-ui-workbench-java"; "libeclipse-urischeme-java"; "libeclipse-core-commands-java"; "libeclipse-core-runtime-java"; "libequinox-common-java"; "libequinox-preferences-java"; "libequinox-registry-java"; "libicu4j-java"; "libswt-gtk-4-java" }
+"mode" -> "apt"
+"version" -> "3.7.0+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/eclipse/platform-ui/"
+)

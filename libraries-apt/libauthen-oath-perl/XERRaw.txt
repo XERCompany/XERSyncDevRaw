@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-oath-perl"
+"deps" -> { "libdigest-hmac-perl"; "libmoo-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "2.0.1-1"
+"url" -> "https://metacpan.org/release/Authen-OATH"
+)

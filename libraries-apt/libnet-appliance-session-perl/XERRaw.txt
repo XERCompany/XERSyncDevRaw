@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-appliance-session-perl"
+"deps" -> { "libfile-sharedir-perl"; "libio-prompt-tiny-perl"; "libmoo-perl"; "libmoox-types-mooselike-perl"; "libnet-cli-interact-perl"; "libterm-readpassword-perl"; "libtext-glob-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "4.300005-1"
+"url" -> "https://metacpan.org/release/Net-Appliance-Session"
+)

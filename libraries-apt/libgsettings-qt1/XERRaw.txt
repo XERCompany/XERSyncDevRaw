@@ -1,0 +1,7 @@
+(
+"target" -> "libgsettings-qt1"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.2-4"
+"url" -> "https://gitlab.com/ubports/core/gsettings-qt"
+)

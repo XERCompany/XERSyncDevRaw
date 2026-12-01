@@ -1,0 +1,7 @@
+(
+"target" -> "libmrpt-nanogui-dev"
+"deps" -> { "libmrpt-nanogui2.4"; "libglfw3-dev" }
+"mode" -> "apt"
+"version" -> "1:2.4.2+ds-2"
+"url" -> "https://www.mrpt.org/"
+)

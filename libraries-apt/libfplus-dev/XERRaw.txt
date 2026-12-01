@@ -1,0 +1,7 @@
+(
+"target" -> "libfplus-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.13-1"
+"url" -> "https://github.com/Dobiasd/FunctionalPlus"
+)

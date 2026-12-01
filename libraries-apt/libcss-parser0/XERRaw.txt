@@ -1,0 +1,7 @@
+(
+"target" -> "libcss-parser0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.87-2"
+"url" -> "http://htmlcxx.sourceforge.net/"
+)

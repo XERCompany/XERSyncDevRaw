@@ -1,0 +1,7 @@
+(
+"target" -> "libtachyon-mpi-dev"
+"deps" -> { "libtachyon-openmpi-0-dev" }
+"mode" -> "apt"
+"version" -> "0.99~b6+dsx-10"
+"url" -> "http://jedi.ks.uiuc.edu/~johns/raytracer/"
+)

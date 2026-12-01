@@ -1,0 +1,7 @@
+(
+"target" -> "libgkl-jni"
+"deps" -> { "libc6"; "libgomp1" }
+"mode" -> "apt"
+"version" -> "0.8.9+dfsg-4"
+"url" -> "https://github.com/Intel-HLS/GKL"
+)

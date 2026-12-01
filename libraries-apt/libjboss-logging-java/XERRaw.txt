@@ -1,0 +1,7 @@
+(
+"target" -> "libjboss-logging-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.4.3-1"
+"url" -> "http://www.jboss.org"
+)

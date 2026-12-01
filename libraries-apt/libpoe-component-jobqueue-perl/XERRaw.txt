@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-jobqueue-perl"
+"deps" -> { "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "0.5710-1"
+"url" -> "https://metacpan.org/release/POE-Component-JobQueue"
+)

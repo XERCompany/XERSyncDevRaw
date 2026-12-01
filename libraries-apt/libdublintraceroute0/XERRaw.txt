@@ -1,0 +1,7 @@
+(
+"target" -> "libdublintraceroute0"
+"deps" -> { "libc6"; "libgcc-s1"; "libjsoncpp25"; "libstdc++6"; "libtins4.0" }
+"mode" -> "apt"
+"version" -> "0.4.2-2build3"
+"url" -> "https://dublin-traceroute.net"
+)

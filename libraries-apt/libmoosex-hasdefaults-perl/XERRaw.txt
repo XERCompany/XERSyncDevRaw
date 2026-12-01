@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-hasdefaults-perl"
+"deps" -> { "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.03-2"
+"url" -> "https://metacpan.org/release/MooseX-HasDefaults"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjson4s-java"
+"deps" -> { "libparanamer-java" }
+"mode" -> "apt"
+"version" -> "3.5.1+really3.2.10-1"
+"url" -> "https://github.com/json4s/json4s"
+)

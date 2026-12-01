@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-product-isomorphic-prof"
+"deps" -> { "libghc-product-isomorphic-dev" }
+"mode" -> "apt"
+"version" -> "0.0.3.3-2build2"
+"url" -> "https://github.com/khibino/haskell-product-isomorphic"
+)

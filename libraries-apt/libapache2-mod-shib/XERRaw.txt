@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-shib"
+"deps" -> { "libshibsp-plugins"; "libapr1"; "libaprutil1"; "libc6"; "libgcc-s1"; "libgssapi-krb5-2"; "libshibsp10"; "libstdc++6"; "libxerces-c3.2"; "libxmltooling10" }
+"mode" -> "apt"
+"version" -> "3.3.0+dfsg1-1"
+"url" -> "https://shibboleth.net/"
+)

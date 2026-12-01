@@ -1,0 +1,7 @@
+(
+"target" -> "libefl-all-dev"
+"deps" -> { "libblkid-dev"; "libcurl4-gnutls-dev"; "libdbus-1-dev"; "libecore-audio1"; "libecore-con1"; "libecore-drm2-1"; "libecore-evas1"; "libecore-fb1"; "libecore-file1"; "libecore-imf1"; "libecore-input1"; "libecore-ipc1"; "libecore-wl2-1"; "libecore-x1"; "libecore1"; "libector1"; "libedje-bin"; "libedje1"; "libeet1"; "libeeze1"; "libefreet1a"; "libeina1a"; "libeio1"; "libelementary1"; "libelput1"; "libelua1"; "libembryo1"; "libemile1"; "libemotion1"; "libeolian-bin"; "libeolian1"; "libethumb-client1"; "libethumb1"; "libevas1"; "libfontconfig1-dev"; "libfreetype6-dev"; "libfribidi-dev"; "libgbm-dev"; "libglib2.0-dev"; "libgnutls28-dev"; "libgstreamer-plugins-base1.0-dev"; "libgstreamer1.0-dev"; "libharfbuzz-dev"; "libinput-dev"; "libjpeg-dev"; "libluajit-5.1-dev"; "liblz4-dev"; "libpng-dev"; "libmount-dev"; "libpulse-dev"; "libsystemd-dev"; "libudev-dev"; "libunwind-dev"; "libwayland-dev"; "libx11-dev"; "libx11-xcb-dev"; "libxcb1-dev"; "libxcomposite-dev"; "libxcursor-dev"; "libxdamage-dev"; "libxext-dev"; "libxi-dev"; "libxinerama-dev"; "libxkbcommon-x11-dev"; "libxrandr-dev"; "libxrender-dev"; "libxss-dev"; "libxtst-dev"; "libc6"; "libevas1-engines-wayland" }
+"mode" -> "apt"
+"version" -> "1.26.2-1"
+"url" -> "https://www.enlightenment.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5kdegames7"
+"deps" -> { "libkf5kdegames-data"; "libc6"; "libkf5completion5"; "libkf5configcore5"; "libkf5configgui5"; "libkf5configwidgets5"; "libkf5coreaddons5"; "libkf5declarative5"; "libkf5guiaddons-bin"; "libkf5guiaddons5"; "libkf5i18n5"; "libkf5newstuff5"; "libkf5widgetsaddons5"; "libkf5xmlgui5"; "libopenal1"; "libqt5core5a"; "libqt5gui5"; "libqt5qml5"; "libqt5quick5"; "libqt5quickwidgets5"; "libqt5svg5"; "libqt5widgets5"; "libsndfile1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-1ubuntu1"
+"url" -> "https://games.kde.org/"
+)

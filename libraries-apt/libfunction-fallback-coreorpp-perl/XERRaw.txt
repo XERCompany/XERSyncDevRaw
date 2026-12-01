@@ -1,0 +1,7 @@
+(
+"target" -> "libfunction-fallback-coreorpp-perl"
+"deps" -> { "libclone-pp-perl" }
+"mode" -> "apt"
+"version" -> "0.090-1"
+"url" -> "https://metacpan.org/release/Function-Fallback-CoreOrPP"
+)

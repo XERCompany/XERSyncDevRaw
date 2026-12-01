@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-http-negotiate"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-http-message" }
+"mode" -> "pacman"
+"version" -> "6.01-2"
+"url" -> "https://metacpan.org/dist/HTTP-Negotiate"
+)

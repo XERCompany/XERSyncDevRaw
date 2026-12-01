@@ -1,0 +1,7 @@
+(
+"target" -> "librust-yaml-rust-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.5-1"
+"url" -> "http://chyh1990.github.io/yaml-rust/"
+)

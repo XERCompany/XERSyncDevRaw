@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-pool2-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.10.0-1"
+"url" -> "http://commons.apache.org/pool/"
+)

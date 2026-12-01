@@ -1,0 +1,7 @@
+(
+"target" -> "libcdio-paranoia2"
+"deps" -> { "libc6"; "libcdio-cdda2"; "libcdio19" }
+"mode" -> "apt"
+"version" -> "10.2+2.0.0-1build3"
+"url" -> "https://www.gnu.org/software/libcdio/"
+)

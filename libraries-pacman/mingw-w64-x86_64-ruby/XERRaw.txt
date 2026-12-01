@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-ruby"
+"deps" -> { "mingw-w64-x86_64-gmp"; "mingw-w64-x86_64-libffi"; "mingw-w64-x86_64-libyaml"; "mingw-w64-x86_64-openssl"; "mingw-w64-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "4.0.10-2"
+"url" -> "https://www.ruby-lang.org/en"
+)

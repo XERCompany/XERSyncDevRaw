@@ -1,0 +1,7 @@
+(
+"target" -> "libcrossguid-dev"
+"deps" -> { "libcrossguid0" }
+"mode" -> "apt"
+"version" -> "0.0+git200150803-4build1"
+"url" -> "https://github.com/graeme-hill/crossguid"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcjson-dev"
+"deps" -> { "libcjson1" }
+"mode" -> "apt"
+"version" -> "1.7.15-1"
+"url" -> "https://github.com/DaveGamble/cJSON"
+)

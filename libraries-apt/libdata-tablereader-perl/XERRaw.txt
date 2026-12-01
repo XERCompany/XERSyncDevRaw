@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-tablereader-perl"
+"deps" -> { "liblog-any-perl"; "libmodule-runtime-perl"; "libmoo-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.011-1"
+"url" -> "https://github.com/nrdvana/perl-Data-TableReader"
+)

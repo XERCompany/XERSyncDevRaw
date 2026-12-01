@@ -1,0 +1,7 @@
+(
+"target" -> "libxapp-dev"
+"deps" -> { "libgnomekbd-dev"; "libgtk-3-dev"; "libxapp1"; "libxkbfile-dev" }
+"mode" -> "apt"
+"version" -> "2.2.8-1"
+"url" -> "http://cinnamon.linuxmint.com/"
+)

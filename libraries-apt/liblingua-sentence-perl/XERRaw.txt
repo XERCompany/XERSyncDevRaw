@@ -1,0 +1,7 @@
+(
+"target" -> "liblingua-sentence-perl"
+"deps" -> { "libfile-sharedir-perl"; "libpath-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.100-1.1"
+"url" -> "https://metacpan.org/release/Lingua-Sentence"
+)

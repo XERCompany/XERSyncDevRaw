@@ -1,0 +1,7 @@
+(
+"target" -> "libnux-4.0-dev"
+"deps" -> { "libnux-4.0-0"; "libglib2.0-dev"; "libgdk-pixbuf2.0-dev"; "libboost-dev"; "libcairo2-dev"; "libpng-dev"; "libglewmx-dev"; "libgl1-mesa-dev"; "libglu1-mesa-dev"; "libgeis-dev"; "libsigc++-2.0-dev"; "libpcre3-dev"; "libx11-dev"; "libxext-dev"; "libxinerama-dev"; "libxxf86vm-dev" }
+"mode" -> "apt"
+"version" -> "4.0.8+18.10.20180623-0ubuntu4"
+"url" -> "http://launchpad.net/nux"
+)

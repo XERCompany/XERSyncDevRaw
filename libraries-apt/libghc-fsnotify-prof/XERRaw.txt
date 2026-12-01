@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-fsnotify-prof"
+"deps" -> { "libghc-fsnotify-dev" }
+"mode" -> "apt"
+"version" -> "0.3.0.1-3build3"
+"url" -> "https://github.com/haskell-fswatch/hfsnotify"
+)

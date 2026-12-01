@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-node-forge"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.1~dfsg-2"
+"url" -> "https://github.com/digitalbazaar/forge"
+)

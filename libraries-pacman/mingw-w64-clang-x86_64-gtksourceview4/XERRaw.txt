@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gtksourceview4"
+"deps" -> { "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-libxml2" }
+"mode" -> "pacman"
+"version" -> "4.8.4-3"
+"url" -> "https://wiki.gnome.org/Projects/GtkSourceView"
+)

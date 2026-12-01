@@ -1,0 +1,7 @@
+(
+"target" -> "libqglviewer2-qt5"
+"deps" -> { "libc6"; "libgcc-s1"; "libgl1"; "libglu1-mesa"; "libqt5core5a"; "libqt5gui5"; "libqt5opengl5"; "libqt5widgets5"; "libqt5xml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.6.3+dfsg2-9"
+"url" -> "http://www.libqglviewer.com/"
+)

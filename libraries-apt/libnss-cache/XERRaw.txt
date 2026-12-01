@@ -1,0 +1,7 @@
+(
+"target" -> "libnss-cache"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.18-2"
+"url" -> "https://github.com/google/libnss-cache"
+)

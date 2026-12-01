@@ -1,0 +1,7 @@
+(
+"target" -> "libvirt-dev"
+"deps" -> { "libvirt0"; "libxen-dev" }
+"mode" -> "apt"
+"version" -> "8.0.0-1ubuntu7"
+"url" -> "https://libvirt.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libunicode-string-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.10-1build5"
+"url" -> "https://metacpan.org/release/Unicode-String"
+)

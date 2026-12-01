@@ -1,0 +1,7 @@
+(
+"target" -> "libmorsmall-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.0-4build3"
+"url" -> "https://github.com/colis-anr/morsmall"
+)

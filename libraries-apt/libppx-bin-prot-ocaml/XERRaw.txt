@@ -1,0 +1,7 @@
+(
+"target" -> "libppx-bin-prot-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14.0-1build5"
+"url" -> "https://github.com/janestreet/ppx_bin_prot"
+)

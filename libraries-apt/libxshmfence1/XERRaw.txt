@@ -1,0 +1,6 @@
+(
+"target" -> "libxshmfence1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.3-1build4"
+)

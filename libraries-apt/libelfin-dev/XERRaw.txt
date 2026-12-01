@@ -1,0 +1,7 @@
+(
+"target" -> "libelfin-dev"
+"deps" -> { "libdwarf++0" }
+"mode" -> "apt"
+"version" -> "0.3-2.1"
+"url" -> "https://github.com/aclements/libelfin"
+)

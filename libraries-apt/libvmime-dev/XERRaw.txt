@@ -1,0 +1,7 @@
+(
+"target" -> "libvmime-dev"
+"deps" -> { "libgnutls28-dev"; "libgsasl7-dev"; "libvmime1" }
+"mode" -> "apt"
+"version" -> "0.9.2-8build1"
+"url" -> "http://www.vmime.org/"
+)

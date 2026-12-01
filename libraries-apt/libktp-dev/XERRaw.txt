@@ -1,0 +1,7 @@
+(
+"target" -> "libktp-dev"
+"deps" -> { "libkf5wallet-dev"; "libktpcommoninternals9"; "libktplogger9"; "libktpmodels9"; "libktpotr9"; "libktpwidgets9"; "libtelepathy-logger-qt-dev" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/extragear/network/telepathy/ktp-common-internals"
+)

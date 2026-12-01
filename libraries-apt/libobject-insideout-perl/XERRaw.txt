@@ -1,0 +1,7 @@
+(
+"target" -> "libobject-insideout-perl"
+"deps" -> { "libexception-class-perl" }
+"mode" -> "apt"
+"version" -> "4.05-1"
+"url" -> "https://metacpan.org/release/Object-InsideOut"
+)

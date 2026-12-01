@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-digest-sha"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "6.04-7"
+"url" -> "https://metacpan.org/dist/Digest-SHA"
+)

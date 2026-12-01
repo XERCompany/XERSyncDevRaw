@@ -1,0 +1,7 @@
+(
+"target" -> "libdislocker0.7"
+"deps" -> { "libc6"; "libmbedcrypto7"; "libruby3.0" }
+"mode" -> "apt"
+"version" -> "0.7.3-2ubuntu2"
+"url" -> "https://github.com/Aorimn/dislocker"
+)

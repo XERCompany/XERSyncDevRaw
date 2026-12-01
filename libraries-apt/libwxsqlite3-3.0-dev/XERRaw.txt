@@ -1,0 +1,7 @@
+(
+"target" -> "libwxsqlite3-3.0-dev"
+"deps" -> { "libsqlite3-dev"; "libwxbase3.0-dev"; "libwxgtk3.0-gtk3-dev"; "libwxsqlite3-3.0-0" }
+"mode" -> "apt"
+"version" -> "3.4.1~dfsg-5build1"
+"url" -> "https://utelle.github.io/wxsqlite3/"
+)

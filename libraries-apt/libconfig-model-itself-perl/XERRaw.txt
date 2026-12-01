@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-model-itself-perl"
+"deps" -> { "libconfig-model-perl"; "libconfig-model-tkui-perl"; "libdata-compare-perl"; "liblog-log4perl-perl"; "libpath-tiny-perl"; "libpod-pom-perl"; "libyaml-libyaml-perl" }
+"mode" -> "apt"
+"version" -> "2.023-1"
+"url" -> "https://github.com/dod38fr/config-model/wiki"
+)

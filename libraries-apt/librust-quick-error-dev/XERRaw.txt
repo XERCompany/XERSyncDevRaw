@@ -1,0 +1,7 @@
+(
+"target" -> "librust-quick-error-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.3-1"
+"url" -> "http://github.com/tailhook/quick-error"
+)

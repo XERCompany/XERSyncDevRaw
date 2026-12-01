@@ -1,0 +1,7 @@
+(
+"target" -> "libboost-filesystem1.74.0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.74.0-14ubuntu3"
+"url" -> "http://boost.org/libs/filesystem/"
+)

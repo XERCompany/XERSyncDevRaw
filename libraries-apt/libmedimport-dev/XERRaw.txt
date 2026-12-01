@@ -1,0 +1,7 @@
+(
+"target" -> "libmedimport-dev"
+"deps" -> { "libmedc-dev"; "libmedimport0v5" }
+"mode" -> "apt"
+"version" -> "4.1.0+repack-3build1"
+"url" -> "http://www.salome-platform.org/user-section/about/med"
+)

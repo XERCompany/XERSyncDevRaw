@@ -1,0 +1,6 @@
+(
+"target" -> "libaudio2"
+"deps" -> { "libc6"; "libxau6"; "libxt6" }
+"mode" -> "apt"
+"version" -> "1.9.4-7build1"
+)

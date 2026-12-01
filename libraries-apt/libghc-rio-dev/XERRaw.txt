@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-rio-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.18.0-1build1"
+"url" -> "https://github.com/commercialhaskell/rio"
+)

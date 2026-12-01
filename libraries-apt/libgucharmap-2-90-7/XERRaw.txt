@@ -1,0 +1,7 @@
+(
+"target" -> "libgucharmap-2-90-7"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo2"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpcre2-8-0" }
+"mode" -> "apt"
+"version" -> "1:14.0.3-1"
+"url" -> "https://wiki.gnome.org/Apps/Gucharmap"
+)

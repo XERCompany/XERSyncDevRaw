@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-frame-device-perl"
+"deps" -> { "libclass-gomor-perl"; "libnet-frame-dump-perl"; "libnet-frame-layer-icmpv6-perl"; "libnet-frame-layer-ipv6-perl"; "libnet-frame-perl"; "libnet-frame-simple-perl"; "libnet-ipv6addr-perl"; "libnet-libdnet-perl"; "libnet-libdnet6-perl"; "libnet-pcap-perl"; "libnet-write-perl"; "libnetwork-ipv4addr-perl" }
+"mode" -> "apt"
+"version" -> "1.11-1.1"
+"url" -> "https://metacpan.org/release/Net-Frame-Device"
+)

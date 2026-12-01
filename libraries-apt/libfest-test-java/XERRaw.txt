@@ -1,0 +1,7 @@
+(
+"target" -> "libfest-test-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.0-1.1"
+"url" -> "https://github.com/alexruiz/fest-test"
+)

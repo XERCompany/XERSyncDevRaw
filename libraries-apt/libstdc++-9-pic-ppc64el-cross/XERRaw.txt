@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++-9-pic-ppc64el-cross"
+"deps" -> { "libstdc++6-ppc64el-cross"; "libstdc++-9-dev-ppc64el-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

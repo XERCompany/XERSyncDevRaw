@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cprng-aes-prof"
+"deps" -> { "libghc-cprng-aes-dev" }
+"mode" -> "apt"
+"version" -> "0.6.1-8build2"
+"url" -> "https://github.com/vincenthz/hs-cprng-aes"
+)

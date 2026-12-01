@@ -1,0 +1,7 @@
+(
+"target" -> "libdsfmt-dev"
+"deps" -> { "libdsfmt-521-1"; "libdsfmt-1279-1"; "libdsfmt-2203-1"; "libdsfmt-4253-1"; "libdsfmt-11213-1"; "libdsfmt-19937-1"; "libdsfmt-44497-1"; "libdsfmt-86243-1"; "libdsfmt-132049-1"; "libdsfmt-216091-1" }
+"mode" -> "apt"
+"version" -> "2.2.3+dfsg-5"
+"url" -> "http://www.math.sci.hiroshima-u.ac.jp/~m-mat/MT/SFMT/"
+)

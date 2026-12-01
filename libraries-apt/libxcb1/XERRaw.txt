@@ -1,0 +1,7 @@
+(
+"target" -> "libxcb1"
+"deps" -> { "libc6"; "libxau6"; "libxdmcp6" }
+"mode" -> "apt"
+"version" -> "1.14-3ubuntu3"
+"url" -> "https://xcb.freedesktop.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libuniconf4.6"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libwvstreams4.6-base"; "libwvstreams4.6-extras" }
+"mode" -> "apt"
+"version" -> "4.6.1-15build1"
+"url" -> "https://github.com/apenwarr/wvstreams/"
+)

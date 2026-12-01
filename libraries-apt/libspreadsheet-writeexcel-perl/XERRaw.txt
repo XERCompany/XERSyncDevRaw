@@ -1,0 +1,7 @@
+(
+"target" -> "libspreadsheet-writeexcel-perl"
+"deps" -> { "libparse-recdescent-perl" }
+"mode" -> "apt"
+"version" -> "2.40-1.1"
+"url" -> "https://metacpan.org/release/Spreadsheet-WriteExcel/"
+)

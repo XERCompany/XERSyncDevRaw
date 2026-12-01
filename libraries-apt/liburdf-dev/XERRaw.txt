@@ -1,0 +1,7 @@
+(
+"target" -> "liburdf-dev"
+"deps" -> { "liburdf1d"; "librosconsole-bridge-dev"; "libroscpp-dev"; "liburdfdom-headers-dev"; "liburdfdom-dev"; "libtinyxml2-dev" }
+"mode" -> "apt"
+"version" -> "1.13.2-8"
+"url" -> "http://wiki.ros.org/urdf"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgtk2-gst"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgtk2.0-0"; "libcairo2" }
+"mode" -> "apt"
+"version" -> "3.2.5-1.3ubuntu1"
+"url" -> "http://smalltalk.gnu.org"
+)

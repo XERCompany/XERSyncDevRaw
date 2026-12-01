@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bindings-dsl-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.0.25-3build2"
+"url" -> "https://github.com/jwiegley/bindings-dsl/wiki"
+)

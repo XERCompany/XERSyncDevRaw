@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-d3"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.5.17-4"
+"url" -> "https://d3js.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-xs-perl"
+"deps" -> { "libc6"; "libcommon-sense-perl"; "libtypes-serialiser-perl" }
+"mode" -> "apt"
+"version" -> "4.040-0ubuntu0.22.04.1"
+"url" -> "https://metacpan.org/release/JSON-XS"
+)

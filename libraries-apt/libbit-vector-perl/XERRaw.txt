@@ -1,0 +1,7 @@
+(
+"target" -> "libbit-vector-perl"
+"deps" -> { "libc6"; "libcarp-clan-perl" }
+"mode" -> "apt"
+"version" -> "7.4-1build8"
+"url" -> "https://metacpan.org/release/Bit-Vector"
+)

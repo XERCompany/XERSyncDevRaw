@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-qt6-static"
+"deps" -> { "mingw-w64-clang-x86_64-vulkan-loader" }
+"mode" -> "pacman"
+"version" -> "6.12.0-2"
+"url" -> "https://www.qt.io"
+)

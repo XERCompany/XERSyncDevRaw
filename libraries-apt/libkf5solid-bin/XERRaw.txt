@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5solid-bin"
+"deps" -> { "libc6"; "libkf5solid5"; "libqt5core5a"; "libqt5dbus5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/solid"
+)

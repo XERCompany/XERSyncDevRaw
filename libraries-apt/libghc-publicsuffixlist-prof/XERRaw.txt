@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-publicsuffixlist-prof"
+"deps" -> { "libghc-publicsuffixlist-dev" }
+"mode" -> "apt"
+"version" -> "0.1-13build6"
+"url" -> "https://github.com/litherum/publicsuffixlist"
+)

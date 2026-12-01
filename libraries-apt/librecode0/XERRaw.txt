@@ -1,0 +1,6 @@
+(
+"target" -> "librecode0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.6-24build2"
+)

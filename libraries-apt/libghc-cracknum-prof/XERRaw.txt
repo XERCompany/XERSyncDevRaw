@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cracknum-prof"
+"deps" -> { "libghc-cracknum-dev" }
+"mode" -> "apt"
+"version" -> "2.3-2build3.1"
+"url" -> "https://github.com/LeventErkok/CrackNum"
+)

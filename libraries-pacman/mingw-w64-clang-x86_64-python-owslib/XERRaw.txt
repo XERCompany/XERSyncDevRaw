@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-owslib"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-dateutil"; "mingw-w64-clang-x86_64-python-lxml"; "mingw-w64-clang-x86_64-python-pytz"; "mingw-w64-clang-x86_64-python-requests"; "mingw-w64-clang-x86_64-python-yaml" }
+"mode" -> "pacman"
+"version" -> "0.36.0-1"
+"url" -> "https://owslib.readthedocs.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjnr-enxio-java"
+"deps" -> { "libjnr-constants-java"; "libjnr-ffi-java" }
+"mode" -> "apt"
+"version" -> "0.32.3-2"
+"url" -> "https://github.com/jnr/jnr-enxio"
+)

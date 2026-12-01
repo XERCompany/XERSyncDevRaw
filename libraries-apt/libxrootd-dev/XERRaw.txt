@@ -1,0 +1,7 @@
+(
+"target" -> "libxrootd-dev"
+"deps" -> { "libxrdapputils2"; "libxrdcrypto2"; "libxrdcryptolite2"; "libxrdutils3"; "libxrdxml3" }
+"mode" -> "apt"
+"version" -> "5.4.1-1"
+"url" -> "http://xrootd.org/"
+)

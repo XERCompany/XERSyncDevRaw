@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libslirp"
+"deps" -> { "mingw-w64-clang-x86_64-glib2" }
+"mode" -> "pacman"
+"version" -> "4.9.7-2"
+"url" -> "https://gitlab.freedesktop.org/slirp/libslirp"
+)

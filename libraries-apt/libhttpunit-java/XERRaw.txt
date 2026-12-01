@@ -1,0 +1,7 @@
+(
+"target" -> "libhttpunit-java"
+"deps" -> { "libjtidy-java"; "libnekohtml-java"; "libservlet3.1-java"; "libxerces2-java" }
+"mode" -> "apt"
+"version" -> "1.7+dfsg-14"
+"url" -> "http://httpunit.org"
+)

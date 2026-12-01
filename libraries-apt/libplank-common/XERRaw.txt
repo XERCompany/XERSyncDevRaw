@@ -1,0 +1,7 @@
+(
+"target" -> "libplank-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.11.89-4"
+"url" -> "https://launchpad.net/plank"
+)

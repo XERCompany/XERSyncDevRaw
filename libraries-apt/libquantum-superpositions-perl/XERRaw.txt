@@ -1,0 +1,7 @@
+(
+"target" -> "libquantum-superpositions-perl"
+"deps" -> { "libclass-multimethods-perl" }
+"mode" -> "apt"
+"version" -> "2.03-1"
+"url" -> "https://metacpan.org/release/Quantum-Superpositions"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hashtables-prof"
+"deps" -> { "libghc-hashtables-dev" }
+"mode" -> "apt"
+"version" -> "1.2.3.4-1build2"
+"url" -> "http://github.com/gregorycollins/hashtables"
+)

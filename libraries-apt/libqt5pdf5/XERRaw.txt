@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5pdf5"
+"deps" -> { "libc6"; "libfreetype6"; "libjpeg8"; "liblcms2-2"; "libqt5core5a"; "libqt5gui5"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.15.9+dfsg-1"
+"url" -> "https://doc.qt.io/qt-5/qtwebengine-index.html"
+)

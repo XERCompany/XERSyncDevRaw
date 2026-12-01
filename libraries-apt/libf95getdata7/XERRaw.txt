@@ -1,0 +1,7 @@
+(
+"target" -> "libf95getdata7"
+"deps" -> { "libgetdata8"; "libfgetdata6"; "libc6"; "libgfortran5" }
+"mode" -> "apt"
+"version" -> "0.11.0-3ubuntu1"
+"url" -> "https://getdata.sourceforge.net/"
+)

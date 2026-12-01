@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libserdes"
+"deps" -> { "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-jansson"; "mingw-w64-clang-x86_64-libavro" }
+"mode" -> "pacman"
+"version" -> "8.0.0-4"
+"url" -> "https://github.com/confluentinc/libserdes"
+)

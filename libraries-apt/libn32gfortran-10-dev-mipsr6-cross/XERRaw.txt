@@ -1,0 +1,7 @@
+(
+"target" -> "libn32gfortran-10-dev-mipsr6-cross"
+"deps" -> { "libn32gcc-10-dev-mipsr6-cross"; "libn32gfortran5-mipsr6-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-1ubuntu1cross2"
+"url" -> "http://gcc.gnu.org/"
+)

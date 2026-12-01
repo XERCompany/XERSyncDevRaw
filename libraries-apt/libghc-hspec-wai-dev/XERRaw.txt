@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hspec-wai-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.10.1-1build5"
+"url" -> "https://github.com/hspec/hspec-wai#readme"
+)

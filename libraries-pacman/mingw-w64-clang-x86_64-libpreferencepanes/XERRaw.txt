@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libpreferencepanes"
+"deps" -> { "mingw-w64-clang-x86_64-gnustep-gui" }
+"mode" -> "pacman"
+"version" -> "1.2.1-9"
+"url" -> "https://gnustep.github.org/"
+)

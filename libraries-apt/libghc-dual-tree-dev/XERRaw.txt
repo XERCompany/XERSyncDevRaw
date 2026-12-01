@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-dual-tree-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.2.1-1build2"
+"url" -> "https://hackage.haskell.org/package/dual-tree"
+)

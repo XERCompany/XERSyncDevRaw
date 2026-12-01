@@ -1,0 +1,7 @@
+(
+"target" -> "libstrictures-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.000006-1"
+"url" -> "https://metacpan.org/release/strictures"
+)

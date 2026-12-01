@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-google-mapobject-perl"
+"deps" -> { "libhtml-parser-perl"; "libjson-perl" }
+"mode" -> "apt"
+"version" -> "0.06-3"
+"url" -> "https://metacpan.org/release/Geo-Google-MapObject"
+)

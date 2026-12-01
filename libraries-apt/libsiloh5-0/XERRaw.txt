@@ -1,0 +1,7 @@
+(
+"target" -> "libsiloh5-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libhdf5-openmpi-103-1"; "libopenmpi3" }
+"mode" -> "apt"
+"version" -> "4.11-2build1"
+"url" -> "https://wci.llnl.gov/simulation/computer-codes/silo/"
+)

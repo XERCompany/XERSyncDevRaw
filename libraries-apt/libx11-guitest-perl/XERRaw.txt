@@ -1,0 +1,7 @@
+(
+"target" -> "libx11-guitest-perl"
+"deps" -> { "libc6"; "libx11-6"; "libxtst6" }
+"mode" -> "apt"
+"version" -> "0.28-2build4"
+"url" -> "https://metacpan.org/release/X11-GUITest"
+)

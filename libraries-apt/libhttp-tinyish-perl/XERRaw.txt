@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-tinyish-perl"
+"deps" -> { "libfile-which-perl"; "libhttp-tiny-perl"; "libipc-run3-perl" }
+"mode" -> "apt"
+"version" -> "0.17-1"
+"url" -> "https://metacpan.org/release/HTTP-Tinyish"
+)

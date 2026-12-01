@@ -1,0 +1,7 @@
+(
+"target" -> "libcaf-openmpi-3"
+"deps" -> { "libc6"; "libopenmpi3" }
+"mode" -> "apt"
+"version" -> "2.9.2-3"
+"url" -> "https://www.opencoarrays.org/"
+)

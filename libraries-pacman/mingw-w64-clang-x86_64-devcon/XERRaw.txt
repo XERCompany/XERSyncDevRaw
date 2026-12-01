@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-devcon"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "r540.f0adcda0-3"
+"url" -> "https://github.com/Microsoft/Windows-driver-samples/tree/master/setup/devcon"
+)

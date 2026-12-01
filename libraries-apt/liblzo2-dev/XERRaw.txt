@@ -1,0 +1,7 @@
+(
+"target" -> "liblzo2-dev"
+"deps" -> { "liblzo2-2" }
+"mode" -> "apt"
+"version" -> "2.10-2build3"
+"url" -> "https://www.oberhumer.com/opensource/lzo/"
+)

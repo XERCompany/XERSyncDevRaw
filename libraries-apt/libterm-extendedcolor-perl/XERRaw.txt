@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-extendedcolor-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.504-1"
+"url" -> "https://metacpan.org/release/Term-ExtendedColor"
+)

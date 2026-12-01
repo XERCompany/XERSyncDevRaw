@@ -1,0 +1,7 @@
+(
+"target" -> "libsaga-api-7.3.0"
+"deps" -> { "libc6"; "libgcc-s1"; "libgomp1"; "libstdc++6"; "libwxbase3.0-0v5" }
+"mode" -> "apt"
+"version" -> "7.3.0+dfsg-7"
+"url" -> "http://www.saga-gis.org/"
+)

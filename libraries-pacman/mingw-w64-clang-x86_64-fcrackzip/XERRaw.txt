@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-fcrackzip"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.0-2"
+"url" -> "http://oldhome.schmorp.de/marc/fcrackzip.html"
+)

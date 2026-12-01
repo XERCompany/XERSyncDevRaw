@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-common-615-server"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "615.71.09-0ubuntu0.22.04.1"
+"url" -> "http://www.nvidia.com"
+)

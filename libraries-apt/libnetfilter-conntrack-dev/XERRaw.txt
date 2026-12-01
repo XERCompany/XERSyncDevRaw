@@ -1,0 +1,7 @@
+(
+"target" -> "libnetfilter-conntrack-dev"
+"deps" -> { "libnetfilter-conntrack3"; "libnfnetlink-dev" }
+"mode" -> "apt"
+"version" -> "1.0.9-1"
+"url" -> "https://www.netfilter.org/projects/libnetfilter_conntrack/"
+)

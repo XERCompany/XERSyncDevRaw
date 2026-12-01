@@ -1,0 +1,7 @@
+(
+"target" -> "libhfst-dev"
+"deps" -> { "libhfst53" }
+"mode" -> "apt"
+"version" -> "3.15.4-2"
+"url" -> "https://hfst.github.io/"
+)

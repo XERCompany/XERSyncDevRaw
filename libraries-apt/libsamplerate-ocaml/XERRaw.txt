@@ -1,0 +1,7 @@
+(
+"target" -> "libsamplerate-ocaml"
+"deps" -> { "libc6"; "libsamplerate0" }
+"mode" -> "apt"
+"version" -> "0.1.6-1build1"
+"url" -> "https://github.com/savonet/ocaml-samplerate"
+)

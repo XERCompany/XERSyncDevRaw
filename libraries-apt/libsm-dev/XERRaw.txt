@@ -1,0 +1,7 @@
+(
+"target" -> "libsm-dev"
+"deps" -> { "libsm6"; "libice-dev" }
+"mode" -> "apt"
+"version" -> "2:1.2.3-1build2"
+"url" -> "https://www.x.org"
+)

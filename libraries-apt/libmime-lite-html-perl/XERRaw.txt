@@ -1,0 +1,7 @@
+(
+"target" -> "libmime-lite-html-perl"
+"deps" -> { "libwww-perl"; "libhtml-parser-perl"; "liburi-perl"; "libmime-lite-perl" }
+"mode" -> "apt"
+"version" -> "1.24-3.1"
+"url" -> "https://metacpan.org/release/MIME-Lite-HTML"
+)

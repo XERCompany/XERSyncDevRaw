@@ -1,0 +1,7 @@
+(
+"target" -> "libmikmod-dev"
+"deps" -> { "libc6-dev"; "libmikmod3" }
+"mode" -> "apt"
+"version" -> "3.3.11.1-6"
+"url" -> "http://mikmod.sf.net/"
+)

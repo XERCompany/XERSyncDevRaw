@@ -1,0 +1,7 @@
+(
+"target" -> "libnss-nis"
+"deps" -> { "libc6"; "libnsl2" }
+"mode" -> "apt"
+"version" -> "3.1-0ubuntu6"
+"url" -> "https://github.com/thkukuk/libnss_nis"
+)

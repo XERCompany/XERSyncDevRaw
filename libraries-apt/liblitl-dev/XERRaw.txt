@@ -1,0 +1,7 @@
+(
+"target" -> "liblitl-dev"
+"deps" -> { "liblitl0" }
+"mode" -> "apt"
+"version" -> "0.1.9-12build1"
+"url" -> "https://github.com/trahay/LiTL"
+)

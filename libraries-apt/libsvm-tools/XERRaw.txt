@@ -1,0 +1,7 @@
+(
+"target" -> "libsvm-tools"
+"deps" -> { "libc6"; "libsvm3" }
+"mode" -> "apt"
+"version" -> "3.24+ds-6"
+"url" -> "https://www.csie.ntu.edu.tw/~cjlin/libsvm/"
+)

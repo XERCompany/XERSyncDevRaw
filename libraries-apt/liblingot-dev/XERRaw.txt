@@ -1,0 +1,7 @@
+(
+"target" -> "liblingot-dev"
+"deps" -> { "liblingot0" }
+"mode" -> "apt"
+"version" -> "1.1.1-2"
+"url" -> "https://www.nongnu.org/lingot"
+)

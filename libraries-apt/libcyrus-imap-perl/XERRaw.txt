@@ -1,0 +1,7 @@
+(
+"target" -> "libcyrus-imap-perl"
+"deps" -> { "libc6"; "libpcre3"; "libpq5"; "libsasl2-2"; "libsqlite3-0"; "libssl3" }
+"mode" -> "apt"
+"version" -> "3.4.3-3build2"
+"url" -> "https://www.cyrusimap.org/"
+)

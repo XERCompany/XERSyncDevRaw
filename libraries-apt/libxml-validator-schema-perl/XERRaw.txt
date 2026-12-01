@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-validator-schema-perl"
+"deps" -> { "libtree-dagnode-perl"; "libxml-sax-perl"; "libxml-filter-buffertext-perl" }
+"mode" -> "apt"
+"version" -> "1.10-2.1"
+"url" -> "https://metacpan.org/release/XML-Validator-Schema"
+)

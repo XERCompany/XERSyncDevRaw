@@ -1,0 +1,7 @@
+(
+"target" -> "libstatistics-test-sequence-perl"
+"deps" -> { "libparams-util-perl" }
+"mode" -> "apt"
+"version" -> "0.01-2"
+"url" -> "https://metacpan.org/release/Statistics-Test-Sequence"
+)

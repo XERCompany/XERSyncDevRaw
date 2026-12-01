@@ -1,0 +1,7 @@
+(
+"target" -> "libsecret-tools"
+"deps" -> { "libc6"; "libglib2.0-0"; "libsecret-1-0" }
+"mode" -> "apt"
+"version" -> "0.20.5-2"
+"url" -> "https://wiki.gnome.org/Projects/Libsecret"
+)

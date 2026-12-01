@@ -1,0 +1,7 @@
+(
+"target" -> "libmeryl-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0~20150903+r2013-8build2"
+"url" -> "http://kmer.sourceforge.net"
+)

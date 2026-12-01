@@ -1,0 +1,6 @@
+(
+"target" -> "libtwofish-dev"
+"deps" -> { "libc6-dev"; "libtwofish0" }
+"mode" -> "apt"
+"version" -> "0.3-5"
+)

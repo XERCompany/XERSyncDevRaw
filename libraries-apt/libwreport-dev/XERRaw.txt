@@ -1,0 +1,7 @@
+(
+"target" -> "libwreport-dev"
+"deps" -> { "libwreport3"; "liblua5.1-0-dev" }
+"mode" -> "apt"
+"version" -> "3.23-2ubuntu1"
+"url" -> "https://github.com/ARPA-SIMC/wreport"
+)

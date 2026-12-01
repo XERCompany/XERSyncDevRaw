@@ -1,0 +1,7 @@
+(
+"target" -> "libjamm-java"
+"deps" -> { "libmaven-compiler-plugin-java"; "libmaven-jar-plugin-java" }
+"mode" -> "apt"
+"version" -> "0.3.3-3"
+"url" -> "https://github.com/jbellis/jamm/"
+)

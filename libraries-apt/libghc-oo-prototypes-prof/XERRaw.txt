@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-oo-prototypes-prof"
+"deps" -> { "libghc-oo-prototypes-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.0-8build2"
+"url" -> "https://github.com/yi-editor/oo-prototypes"
+)

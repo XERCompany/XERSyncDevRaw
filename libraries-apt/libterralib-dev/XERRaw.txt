@@ -1,0 +1,7 @@
+(
+"target" -> "libterralib-dev"
+"deps" -> { "libterralib3" }
+"mode" -> "apt"
+"version" -> "4.3.0+dfsg.2-12.1build2"
+"url" -> "http://www.terralib.org/"
+)

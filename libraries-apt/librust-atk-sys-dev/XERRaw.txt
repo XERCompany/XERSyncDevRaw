@@ -1,0 +1,7 @@
+(
+"target" -> "librust-atk-sys-dev"
+"deps" -> { "libatk1.0-dev" }
+"mode" -> "apt"
+"version" -> "0.14.0-1"
+"url" -> "http://gtk-rs.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-retrying"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-six" }
+"mode" -> "pacman"
+"version" -> "1.4.2-3"
+"url" -> "https://github.com/groodt/retrying"
+)

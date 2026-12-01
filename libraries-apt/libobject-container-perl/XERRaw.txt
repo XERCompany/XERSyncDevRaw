@@ -1,0 +1,7 @@
+(
+"target" -> "libobject-container-perl"
+"deps" -> { "libclass-accessor-perl" }
+"mode" -> "apt"
+"version" -> "0.14-1.1"
+"url" -> "https://metacpan.org/release/Object-Container"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-util-perl"
+"deps" -> { "libdata-guid-perl"; "libmoose-perl"; "libsub-exporter-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "0.11-3.1"
+"url" -> "http://search.cpan.org/dist/Crypt-Util/"
+)

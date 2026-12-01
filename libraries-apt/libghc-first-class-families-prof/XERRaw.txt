@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-first-class-families-prof"
+"deps" -> { "libghc-first-class-families-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0.0-1build1"
+"url" -> "https://github.com/Lysxia/first-class-families"
+)

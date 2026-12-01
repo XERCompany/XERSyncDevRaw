@@ -1,0 +1,7 @@
+(
+"target" -> "libplist3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.2.0-6build2"
+"url" -> "https://www.libimobiledevice.org/"
+)

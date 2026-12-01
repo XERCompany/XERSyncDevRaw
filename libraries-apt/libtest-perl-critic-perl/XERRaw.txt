@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-perl-critic-perl"
+"deps" -> { "libmce-perl"; "libperl-critic-perl" }
+"mode" -> "apt"
+"version" -> "1.04-1"
+"url" -> "https://metacpan.org/release/Test-Perl-Critic"
+)

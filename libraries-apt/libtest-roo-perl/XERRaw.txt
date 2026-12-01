@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-roo-perl"
+"deps" -> { "libmoo-perl"; "libmoox-types-mooselike-perl"; "libstrictures-perl"; "libsub-install-perl" }
+"mode" -> "apt"
+"version" -> "1.004-1.1"
+"url" -> "https://metacpan.org/release/Test-Roo"
+)

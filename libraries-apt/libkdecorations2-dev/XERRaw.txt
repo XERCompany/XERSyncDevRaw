@@ -1,0 +1,7 @@
+(
+"target" -> "libkdecorations2-dev"
+"deps" -> { "libkdecorations2-5v5"; "libkdecorations2private9" }
+"mode" -> "apt"
+"version" -> "4:5.24.4-0ubuntu1"
+"url" -> "https://invent.kde.org/plasma/kdecoration"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-from-sum-prof"
+"deps" -> { "libghc-from-sum-dev" }
+"mode" -> "apt"
+"version" -> "0.2.3.0-1build2"
+"url" -> "https://github.com/cdepillabout/from-sum"
+)

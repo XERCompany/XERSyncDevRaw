@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-encode-575"
+"deps" -> { "libnvidia-encode-580" }
+"mode" -> "apt"
+"version" -> "575.64.03-0ubuntu0.22.04.3"
+"url" -> "http://www.nvidia.com"
+)

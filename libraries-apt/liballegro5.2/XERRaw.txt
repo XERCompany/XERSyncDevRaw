@@ -1,0 +1,7 @@
+(
+"target" -> "liballegro5.2"
+"deps" -> { "libc6"; "libglx0"; "libopengl0"; "libx11-6"; "libxcursor1"; "libxi6"; "libxinerama1"; "libxpm4"; "libxrandr2" }
+"mode" -> "apt"
+"version" -> "2:5.2.7.0-1build1"
+"url" -> "http://liballeg.org/"
+)

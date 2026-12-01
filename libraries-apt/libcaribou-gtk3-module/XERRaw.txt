@@ -1,0 +1,7 @@
+(
+"target" -> "libcaribou-gtk3-module"
+"deps" -> { "libatk1.0-0"; "libc6"; "libglib2.0-0"; "libgtk-3-0" }
+"mode" -> "apt"
+"version" -> "0.4.21-7.2"
+"url" -> "https://wiki.gnome.org/Projects/Caribou"
+)

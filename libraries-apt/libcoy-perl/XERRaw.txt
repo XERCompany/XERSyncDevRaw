@@ -1,0 +1,7 @@
+(
+"target" -> "libcoy-perl"
+"deps" -> { "liblingua-en-inflect-perl" }
+"mode" -> "apt"
+"version" -> "0.06-9"
+"url" -> "https://metacpan.org/release/Coy"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsugarext-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.118-3"
+"url" -> "http://wiki.sugarlabs.org/go/Sugar"
+)

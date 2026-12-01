@@ -1,0 +1,7 @@
+(
+"target" -> "libhyperscan-dev"
+"deps" -> { "libhyperscan5" }
+"mode" -> "apt"
+"version" -> "5.4.0-2"
+"url" -> "https://01.org/hyperscan"
+)

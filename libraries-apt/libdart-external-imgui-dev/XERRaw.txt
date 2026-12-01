@@ -1,0 +1,7 @@
+(
+"target" -> "libdart-external-imgui-dev"
+"deps" -> { "libdart-dev"; "libdart-external-imgui6.12" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-gdb-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.02-4"
+"url" -> "https://metacpan.org/release/Devel-GDB"
+)

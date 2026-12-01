@@ -1,0 +1,7 @@
+(
+"target" -> "libqrencode-dev"
+"deps" -> { "libqrencode4" }
+"mode" -> "apt"
+"version" -> "4.1.1-1"
+"url" -> "https://fukuchi.org/works/qrencode/index.html.en"
+)

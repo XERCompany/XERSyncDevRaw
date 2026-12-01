@@ -1,0 +1,6 @@
+(
+"target" -> "librust-proc-macro-crate-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1.0-1"
+)

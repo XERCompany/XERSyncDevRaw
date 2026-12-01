@@ -1,0 +1,7 @@
+(
+"target" -> "libregexp-debugger-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.002006-1"
+"url" -> "https://metacpan.org/release/Regexp-Debugger"
+)

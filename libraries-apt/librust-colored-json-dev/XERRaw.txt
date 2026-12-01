@@ -1,0 +1,7 @@
+(
+"target" -> "librust-colored-json-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.0-1"
+"url" -> "https://github.com/ctron/colored_json"
+)

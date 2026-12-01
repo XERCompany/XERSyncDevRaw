@@ -1,0 +1,7 @@
+(
+"target" -> "libglibd-2.0-dev"
+"deps" -> { "libglibd-2.0-0" }
+"mode" -> "apt"
+"version" -> "2.3.0-2build1"
+"url" -> "https://github.com/gtkd-developers/GlibD"
+)

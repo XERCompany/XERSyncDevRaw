@@ -1,0 +1,7 @@
+(
+"target" -> "lib64asan5-powerpc-cross"
+"deps" -> { "lib64gcc-s1-powerpc-cross"; "libc6-ppc64-powerpc-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

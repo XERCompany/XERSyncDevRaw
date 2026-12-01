@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphics-color-perl"
+"deps" -> { "libmoosex-aliases-perl"; "libmoosex-storage-perl"; "libcolor-library-perl"; "libmoose-perl"; "libmoosex-types-perl"; "libmoosex-clone-perl" }
+"mode" -> "apt"
+"version" -> "0.31-1.1"
+"url" -> "https://metacpan.org/release/Graphics-Color"
+)

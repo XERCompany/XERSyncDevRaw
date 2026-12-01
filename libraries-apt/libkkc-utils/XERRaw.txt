@@ -1,0 +1,7 @@
+(
+"target" -> "libkkc-utils"
+"deps" -> { "libkkc-data"; "libkkc2"; "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "0.3.5-7build1"
+"url" -> "https://github.com/ueno/libkkc"
+)

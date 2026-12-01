@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-markdown-math"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-markdown" }
+"mode" -> "pacman"
+"version" -> "0.9-3"
+"url" -> "https://github.com/mitya57/python-markdown-math"
+)

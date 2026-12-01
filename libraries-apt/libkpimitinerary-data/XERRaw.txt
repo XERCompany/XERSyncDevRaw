@@ -1,0 +1,7 @@
+(
+"target" -> "libkpimitinerary-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu2"
+"url" -> "https://projects.kde.org/projects/kde/pim/kitinerary/"
+)

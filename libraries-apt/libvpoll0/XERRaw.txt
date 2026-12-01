@@ -1,0 +1,7 @@
+(
+"target" -> "libvpoll0"
+"deps" -> { "libc6"; "libfduserdata0" }
+"mode" -> "apt"
+"version" -> "0.1-2"
+"url" -> "http://www.virtualsquare.org/"
+)

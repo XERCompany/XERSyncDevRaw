@@ -1,0 +1,7 @@
+(
+"target" -> "libxbae4m"
+"deps" -> { "libc6"; "libx11-6"; "libxm4"; "libxt6" }
+"mode" -> "apt"
+"version" -> "4.60.4-9"
+"url" -> "http://xbae.sourceforge.net/"
+)

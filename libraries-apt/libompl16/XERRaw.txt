@@ -1,0 +1,7 @@
+(
+"target" -> "libompl16"
+"deps" -> { "libboost-filesystem1.74.0"; "libboost-serialization1.74.0"; "libc6"; "libgcc-s1"; "libode8"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.5.2+ds1-1"
+"url" -> "https://ompl.kavrakilab.org"
+)

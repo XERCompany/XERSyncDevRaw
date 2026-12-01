@@ -1,0 +1,7 @@
+(
+"target" -> "libitext-rtf-java"
+"deps" -> { "libitext-java"; "libdom4j-java"; "libpdfrenderer-java" }
+"mode" -> "apt"
+"version" -> "2.1.7-12"
+"url" -> "http://www.lowagie.com/iText/"
+)

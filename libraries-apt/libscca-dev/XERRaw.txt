@@ -1,0 +1,7 @@
+(
+"target" -> "libscca-dev"
+"deps" -> { "libscca1" }
+"mode" -> "apt"
+"version" -> "20200717-1build1"
+"url" -> "https://github.com/libyal/libscca"
+)

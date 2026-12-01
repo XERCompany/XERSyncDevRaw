@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-multivalueordered-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.006-1"
+"url" -> "https://metacpan.org/release/JSON-MultiValueOrdered"
+)

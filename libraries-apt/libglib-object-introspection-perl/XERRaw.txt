@@ -1,0 +1,7 @@
+(
+"target" -> "libglib-object-introspection-perl"
+"deps" -> { "libc6"; "libffi8"; "libgirepository-1.0-1"; "libglib2.0-0"; "libglib-perl" }
+"mode" -> "apt"
+"version" -> "0.049-1+build2"
+"url" -> "https://metacpan.org/release/Glib-Object-Introspection"
+)

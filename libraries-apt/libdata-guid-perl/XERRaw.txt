@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-guid-perl"
+"deps" -> { "libossp-uuid-perl"; "libsub-exporter-perl"; "libsub-install-perl" }
+"mode" -> "apt"
+"version" -> "0.049-1"
+"url" -> "https://github.com/rjbs/Data-GUID"
+)

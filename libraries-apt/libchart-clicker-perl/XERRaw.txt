@@ -1,0 +1,7 @@
+(
+"target" -> "libchart-clicker-perl"
+"deps" -> { "libclass-load-perl"; "libcolor-scheme-perl"; "libdatetime-perl"; "libdatetime-set-perl"; "libgeometry-primitive-perl"; "libgraphics-color-perl"; "libgraphics-primitive-driver-cairo-perl"; "libgraphics-primitive-perl"; "liblayout-manager-perl"; "libmath-gradient-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "2.90-1"
+"url" -> "https://metacpan.org/release/Chart-Clicker"
+)

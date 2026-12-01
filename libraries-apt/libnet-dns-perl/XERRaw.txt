@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-dns-perl"
+"deps" -> { "libdigest-hmac-perl"; "libdigest-sha-perl"; "libencode-perl"; "libio-socket-ip-perl"; "libnet-ip-perl"; "libscalar-list-utils-perl"; "libtest-simple-perl" }
+"mode" -> "apt"
+"version" -> "1.33-1"
+"url" -> "https://www.net-dns.org/"
+)

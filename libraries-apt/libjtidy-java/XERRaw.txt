@@ -1,0 +1,7 @@
+(
+"target" -> "libjtidy-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "7+svn20110807-5"
+"url" -> "http://jtidy.sourceforge.net/"
+)

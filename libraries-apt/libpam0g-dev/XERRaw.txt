@@ -1,0 +1,7 @@
+(
+"target" -> "libpam0g-dev"
+"deps" -> { "libpam0g"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "1.4.0-11ubuntu2.8"
+"url" -> "http://www.linux-pam.org/"
+)

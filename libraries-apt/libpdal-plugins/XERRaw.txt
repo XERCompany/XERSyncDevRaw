@@ -1,0 +1,7 @@
+(
+"target" -> "libpdal-plugins"
+"deps" -> { "libpdal-plugin-draco"; "libpdal-plugin-e57"; "libpdal-plugin-faux"; "libpdal-plugin-hdf"; "libpdal-plugin-i3s"; "libpdal-plugin-icebridge"; "libpdal-plugin-pgpointcloud" }
+"mode" -> "apt"
+"version" -> "2.3.0+ds-2ubuntu4"
+"url" -> "http://pdal.io/"
+)

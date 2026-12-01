@@ -1,0 +1,7 @@
+(
+"target" -> "libqhull-dev"
+"deps" -> { "libqhull8.0"; "libqhull-r8.0"; "libqhullcpp8.0" }
+"mode" -> "apt"
+"version" -> "2020.2-4"
+"url" -> "https://www.qhull.org"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-markup5ever-rcdom-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.0-1build1"
+)

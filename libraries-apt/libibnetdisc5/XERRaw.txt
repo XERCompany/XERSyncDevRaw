@@ -1,0 +1,7 @@
+(
+"target" -> "libibnetdisc5"
+"deps" -> { "libc6"; "libibmad5"; "libibumad3" }
+"mode" -> "apt"
+"version" -> "39.0-1"
+"url" -> "https://github.com/linux-rdma/rdma-core"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnats3.2"
+"deps" -> { "libc6"; "libprotobuf-c1"; "libssl3" }
+"mode" -> "apt"
+"version" -> "3.2.0-1"
+"url" -> "https://github.com/nats-io/nats.c/"
+)

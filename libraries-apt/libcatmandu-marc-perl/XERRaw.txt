@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-marc-perl"
+"deps" -> { "libcatmandu-perl"; "libjson-xs-perl"; "libmarc-file-marcmaker-perl"; "libmarc-file-mij-perl"; "libmarc-lint-perl"; "libmarc-parser-raw-perl"; "libmarc-record-perl"; "libmarc-schema-perl"; "libmarc-spec-perl"; "libmarc-xml-perl"; "libmoo-perl"; "libmoox-singleton-perl"; "libnamespace-clean-perl"; "libyaml-libyaml-perl" }
+"mode" -> "apt"
+"version" -> "1.271-1"
+"url" -> "https://github.com/LibreCat/Catmandu-MARC"
+)

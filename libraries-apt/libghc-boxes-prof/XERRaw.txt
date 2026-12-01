@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-boxes-prof"
+"deps" -> { "libghc-boxes-dev" }
+"mode" -> "apt"
+"version" -> "0.1.5-3build2"
+"url" -> "https://hackage.haskell.org/package/boxes"
+)

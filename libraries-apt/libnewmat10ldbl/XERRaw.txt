@@ -1,0 +1,7 @@
+(
+"target" -> "libnewmat10ldbl"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.10.4-8build1"
+"url" -> "http://www.robertnz.net/nm_intro.htm"
+)

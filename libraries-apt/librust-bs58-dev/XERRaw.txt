@@ -1,0 +1,6 @@
+(
+"target" -> "librust-bs58-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.0-1"
+)

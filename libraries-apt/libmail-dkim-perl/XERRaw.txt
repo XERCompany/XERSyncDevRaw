@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-dkim-perl"
+"deps" -> { "libcrypt-openssl-rsa-perl"; "libdigest-sha-perl"; "liberror-perl"; "libmail-authenticationresults-perl"; "libmailtools-perl"; "libnet-dns-perl" }
+"mode" -> "apt"
+"version" -> "1.20200907-1"
+"url" -> "http://dkimproxy.sourceforge.net"
+)

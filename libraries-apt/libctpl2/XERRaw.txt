@@ -1,0 +1,7 @@
+(
+"target" -> "libctpl2"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "0.3.4+dfsg-1.1"
+"url" -> "http://ctpl.tuxfamily.org/"
+)

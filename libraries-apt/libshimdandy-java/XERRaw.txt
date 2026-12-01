@@ -1,0 +1,7 @@
+(
+"target" -> "libshimdandy-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.1-1.1"
+"url" -> "https://github.com/projectodd/shimdandy"
+)

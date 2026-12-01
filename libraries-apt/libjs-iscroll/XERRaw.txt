@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-iscroll"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.2.0+dfsg1-2"
+"url" -> "http://iscrolljs.com/"
+)

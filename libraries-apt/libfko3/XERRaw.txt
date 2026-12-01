@@ -1,0 +1,7 @@
+(
+"target" -> "libfko3"
+"deps" -> { "libc6"; "libgpgme11" }
+"mode" -> "apt"
+"version" -> "2.6.10-13build1"
+"url" -> "https://www.cipherdyne.com/fwknop/"
+)

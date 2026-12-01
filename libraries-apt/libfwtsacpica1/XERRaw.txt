@@ -1,0 +1,7 @@
+(
+"target" -> "libfwtsacpica1"
+"deps" -> { "libc6"; "libfwts1" }
+"mode" -> "apt"
+"version" -> "22.03.00-0ubuntu1"
+"url" -> "https://wiki.ubuntu.com/FirmwareTestSuite"
+)

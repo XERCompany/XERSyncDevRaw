@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libaacs"
+"deps" -> { "mingw-w64-clang-x86_64-libgcrypt" }
+"mode" -> "pacman"
+"version" -> "0.12.0-1"
+"url" -> "https://www.videolan.org/developers/libaacs.html"
+)

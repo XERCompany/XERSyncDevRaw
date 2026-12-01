@@ -1,0 +1,7 @@
+(
+"target" -> "libgtkspellmm-3.0-dev"
+"deps" -> { "libgtkmm-3.0-dev"; "libgtkspell3-3-dev"; "libgtkspellmm-3.0-0v5" }
+"mode" -> "apt"
+"version" -> "3.0.5+dfsg-4"
+"url" -> "http://gtkspell.sourceforge.net"
+)

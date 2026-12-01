@@ -1,0 +1,7 @@
+(
+"target" -> "libcljx-clojure"
+"deps" -> { "libclojure-java"; "libcore-match-clojure"; "libsjacket-clojure"; "libwatchtower-clojure"; "libnrepl-clojure"; "libcomplete-clojure" }
+"mode" -> "apt"
+"version" -> "0.6.0-3"
+"url" -> "https://github.com/lynaghk/cljx"
+)

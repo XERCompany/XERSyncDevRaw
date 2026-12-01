@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-pbkdf2-perl"
+"deps" -> { "libdigest-hmac-perl"; "libdigest-sha3-perl"; "libmodule-runtime-perl"; "libmoo-perl"; "libnamespace-autoclean-perl"; "libstrictures-perl"; "libtry-tiny-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.161520-1"
+"url" -> "https://metacpan.org/release/Crypt-PBKDF2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-gym"
+"deps" -> { "mingw-w64-clang-x86_64-python-cloudpickle"; "mingw-w64-clang-x86_64-python-gym-notices"; "mingw-w64-clang-x86_64-python-numpy" }
+"mode" -> "pacman"
+"version" -> "0.26.2-6"
+"url" -> "https://gym.openai.com/"
+)

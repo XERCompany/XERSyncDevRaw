@@ -1,0 +1,7 @@
+(
+"target" -> "libcolpack-dev"
+"deps" -> { "libcolpack0v5" }
+"mode" -> "apt"
+"version" -> "1.0.10-6"
+"url" -> "https://cscapes.cs.purdue.edu/coloringpage/"
+)

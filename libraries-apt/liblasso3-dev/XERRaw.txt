@@ -1,0 +1,7 @@
+(
+"target" -> "liblasso3-dev"
+"deps" -> { "liblasso3"; "libxml2-dev"; "libxmlsec1-dev"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "2.7.0-2ubuntu0.1"
+"url" -> "http://lasso.entrouvert.org"
+)

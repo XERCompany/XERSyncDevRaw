@@ -1,0 +1,7 @@
+(
+"target" -> "liblbfgsb-examples"
+"deps" -> { "libc6"; "libgfortran5"; "liblbfgsb0" }
+"mode" -> "apt"
+"version" -> "3.0+dfsg.3-10"
+"url" -> "http://users.iems.northwestern.edu/~nocedal/lbfgsb.html"
+)

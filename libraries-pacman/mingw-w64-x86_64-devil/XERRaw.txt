@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-devil"
+"deps" -> { "mingw-w64-x86_64-freeglut"; "mingw-w64-x86_64-jasper"; "mingw-w64-x86_64-lcms2"; "mingw-w64-x86_64-libmng"; "mingw-w64-x86_64-libpng"; "mingw-w64-x86_64-libsquish"; "mingw-w64-x86_64-libtiff"; "mingw-w64-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.8.0-12"
+"url" -> "https://openil.sourceforge.io/"
+)

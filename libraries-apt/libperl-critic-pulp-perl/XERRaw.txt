@@ -1,0 +1,7 @@
+(
+"target" -> "libperl-critic-pulp-perl"
+"deps" -> { "libio-string-perl"; "liblist-moreutils-perl"; "libperl-critic-perl"; "libpod-minimumversion-perl"; "libpod-parser-perl"; "libppi-perl" }
+"mode" -> "apt"
+"version" -> "99-1"
+"url" -> "https://metacpan.org/release/Perl-Critic-Pulp"
+)

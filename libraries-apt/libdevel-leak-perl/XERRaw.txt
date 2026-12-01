@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-leak-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.03-3build8"
+"url" -> "https://metacpan.org/release/Devel-Leak"
+)

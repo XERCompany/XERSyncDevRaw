@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-purl"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-six" }
+"mode" -> "pacman"
+"version" -> "1.6-8"
+"url" -> "https://github.com/codeinthehole/purl"
+)

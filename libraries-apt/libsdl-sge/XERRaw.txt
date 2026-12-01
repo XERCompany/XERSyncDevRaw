@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl-sge"
+"deps" -> { "libc6"; "libfreetype6"; "libgcc-s1"; "libsdl-image1.2"; "libsdl1.2debian"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "030809dfsg-11"
+"url" -> "http://www.digitalfanatics.org/cal/sge/"
+)

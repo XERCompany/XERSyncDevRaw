@@ -1,0 +1,7 @@
+(
+"target" -> "libacme-poe-knee-perl"
+"deps" -> { "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "1.12-2"
+"url" -> "https://metacpan.org/release/Acme-POE-Knee"
+)

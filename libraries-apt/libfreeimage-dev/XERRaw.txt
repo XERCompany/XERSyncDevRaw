@@ -1,0 +1,7 @@
+(
+"target" -> "libfreeimage-dev"
+"deps" -> { "libfreeimage3" }
+"mode" -> "apt"
+"version" -> "3.18.0+ds2-6ubuntu5"
+"url" -> "http://freeimage.sourceforge.net/"
+)

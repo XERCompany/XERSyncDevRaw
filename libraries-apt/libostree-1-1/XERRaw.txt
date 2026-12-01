@@ -1,0 +1,7 @@
+(
+"target" -> "libostree-1-1"
+"deps" -> { "libarchive13"; "libavahi-client3"; "libavahi-common3"; "libavahi-glib1"; "libc6"; "libglib2.0-0"; "libgpg-error0"; "libgpgme11"; "liblzma5"; "libselinux1"; "libsoup2.4-1"; "libsystemd0" }
+"mode" -> "apt"
+"version" -> "2022.2-3"
+"url" -> "https://github.com/ostreedev/ostree/"
+)

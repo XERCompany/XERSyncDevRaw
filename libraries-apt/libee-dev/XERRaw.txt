@@ -1,0 +1,7 @@
+(
+"target" -> "libee-dev"
+"deps" -> { "libee0" }
+"mode" -> "apt"
+"version" -> "0.4.1-2"
+"url" -> "http://libee.sourceforge.net/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "lib32readline-dev"
+"deps" -> { "lib32readline8"; "lib32ncurses-dev"; "libc6-dev-i386" }
+"mode" -> "apt"
+"version" -> "8.1.2-1"
+)

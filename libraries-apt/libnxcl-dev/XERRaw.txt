@@ -1,0 +1,6 @@
+(
+"target" -> "libnxcl-dev"
+"deps" -> { "libnxcl1v5" }
+"mode" -> "apt"
+"version" -> "0.9-3.1ubuntu4"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libknet1"
+"deps" -> { "libbz2-1.0"; "libc6"; "liblz4-1"; "liblzma5"; "liblzo2-2"; "libnspr4"; "libnss3"; "libssl3"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "1.23-2build1"
+"url" -> "https://kronosnet.org/"
+)

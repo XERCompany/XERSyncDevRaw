@@ -1,0 +1,7 @@
+(
+"target" -> "libhowardhinnant-date-dev"
+"deps" -> { "libhowardhinnant-date-tz3" }
+"mode" -> "apt"
+"version" -> "3.0.1-4"
+"url" -> "https://github.com/HowardHinnant/date"
+)

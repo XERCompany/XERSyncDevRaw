@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-mustache-prof"
+"deps" -> { "libghc-mustache-dev" }
+"mode" -> "apt"
+"version" -> "2.3.1-1build4"
+"url" -> "https://github.com/JustusAdam/mustache"
+)

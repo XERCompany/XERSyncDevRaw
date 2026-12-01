@@ -1,0 +1,7 @@
+(
+"target" -> "libulfius-dev"
+"deps" -> { "libulfius2.7"; "libmicrohttpd-dev"; "libcurl4-gnutls-dev"; "libgnutls28-dev"; "libjansson-dev"; "liborcania-dev"; "libyder-dev"; "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "2.7.7-1"
+"url" -> "https://github.com/babelouest/ulfius"
+)

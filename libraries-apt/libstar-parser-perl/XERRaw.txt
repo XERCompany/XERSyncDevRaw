@@ -1,0 +1,7 @@
+(
+"target" -> "libstar-parser-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.59-4"
+"url" -> "http://pdb.sdsc.edu/STAR/"
+)

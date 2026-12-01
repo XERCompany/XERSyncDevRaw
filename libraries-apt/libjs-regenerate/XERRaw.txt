@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-regenerate"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.2-3"
+"url" -> "https://mths.be/regenerate"
+)

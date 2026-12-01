@@ -1,0 +1,7 @@
+(
+"target" -> "libserialdv-dev"
+"deps" -> { "libserialdv1" }
+"mode" -> "apt"
+"version" -> "1.1.4-2"
+"url" -> "https://github.com/f4exb/serialDV"
+)

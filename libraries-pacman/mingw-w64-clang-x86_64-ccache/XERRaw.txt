@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ccache"
+"deps" -> { "mingw-w64-clang-x86_64-fmt"; "mingw-w64-clang-x86_64-hiredis"; "mingw-w64-clang-x86_64-libblake3"; "mingw-w64-clang-x86_64-xxhash"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "4.14.3-2"
+"url" -> "https://ccache.dev/"
+)

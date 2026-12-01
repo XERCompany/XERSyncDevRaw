@@ -1,0 +1,7 @@
+(
+"target" -> "libjinput-jni"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "20100502+dfsg-11"
+"url" -> "https://jinput.github.io/jinput/"
+)

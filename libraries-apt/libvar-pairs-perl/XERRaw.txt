@@ -1,0 +1,7 @@
+(
+"target" -> "libvar-pairs-perl"
+"deps" -> { "libdevel-callsite-perl"; "libpadwalker-perl"; "libscope-upper-perl" }
+"mode" -> "apt"
+"version" -> "0.004001-1"
+"url" -> "https://metacpan.org/release/Var-Pairs"
+)

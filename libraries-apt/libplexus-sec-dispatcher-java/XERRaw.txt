@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-sec-dispatcher-java"
+"deps" -> { "libplexus-cipher-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "1.4-4"
+"url" -> "https://github.com/codehaus-plexus/plexus-sec-dispatcher"
+)

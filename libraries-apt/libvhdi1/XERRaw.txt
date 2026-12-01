@@ -1,0 +1,7 @@
+(
+"target" -> "libvhdi1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "20210425-1build1"
+"url" -> "https://github.com/libyal/libvhdi"
+)

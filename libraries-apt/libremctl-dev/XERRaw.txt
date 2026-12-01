@@ -1,0 +1,7 @@
+(
+"target" -> "libremctl-dev"
+"deps" -> { "libremctl1" }
+"mode" -> "apt"
+"version" -> "3.17-1build7"
+"url" -> "https://www.eyrie.org/~eagle/software/remctl/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpomp2-dev"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.0.6-2"
+"url" -> "http://www.vi-hps.org/Tools/OPARI2.html"
+)

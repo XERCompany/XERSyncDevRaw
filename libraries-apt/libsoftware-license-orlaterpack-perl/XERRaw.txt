@@ -1,0 +1,7 @@
+(
+"target" -> "libsoftware-license-orlaterpack-perl"
+"deps" -> { "libsoftware-license-perl"; "libversion-perl" }
+"mode" -> "apt"
+"version" -> "0.10.2-2"
+"url" -> "https://metacpan.org/release/Software-License-OrLaterPack"
+)

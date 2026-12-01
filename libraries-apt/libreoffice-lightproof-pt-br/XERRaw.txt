@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-lightproof-pt-br"
+"deps" -> { "libreoffice-core" }
+"mode" -> "apt"
+"version" -> "1:7.2.0-2"
+"url" -> "https://wiki.documentfoundation.org/Language_support_of_LibreOffice"
+)

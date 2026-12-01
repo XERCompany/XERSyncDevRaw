@@ -1,0 +1,7 @@
+(
+"target" -> "libodpic4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "4.3.0-3"
+"url" -> "https://oracle.github.io/odpi/"
+)

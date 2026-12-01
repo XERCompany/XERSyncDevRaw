@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-dev"
+"deps" -> { "libconfig9" }
+"mode" -> "apt"
+"version" -> "1.5-0.4build1"
+"url" -> "http://www.hyperrealm.com/libconfig/"
+)

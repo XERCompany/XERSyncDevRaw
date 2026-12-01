@@ -1,0 +1,7 @@
+(
+"target" -> "liburi-db-perl"
+"deps" -> { "liburi-nested-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.19-1.1"
+"url" -> "https://metacpan.org/release/URI-db"
+)

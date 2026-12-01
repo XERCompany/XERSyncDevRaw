@@ -1,0 +1,7 @@
+(
+"target" -> "libpicocontainer-java"
+"deps" -> { "libparanamer-java" }
+"mode" -> "apt"
+"version" -> "2.15+repack-3"
+"url" -> "http://picocontainer.com"
+)

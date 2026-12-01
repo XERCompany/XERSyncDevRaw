@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphicsmagick++-q16-12"
+"deps" -> { "libc6"; "libgcc-s1"; "libgraphicsmagick-q16-3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.4+really1.3.38-1"
+"url" -> "http://www.graphicsmagick.org/"
+)

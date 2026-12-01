@@ -1,0 +1,7 @@
+(
+"target" -> "libpkgconf"
+"deps" -> { "libpkgconf-dev" }
+"mode" -> "apt"
+"version" -> "1.8.0-1"
+"url" -> "http://pkgconf.org/"
+)

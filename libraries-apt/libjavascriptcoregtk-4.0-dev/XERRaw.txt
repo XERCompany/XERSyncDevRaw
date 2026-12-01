@@ -1,0 +1,7 @@
+(
+"target" -> "libjavascriptcoregtk-4.0-dev"
+"deps" -> { "libjavascriptcoregtk-4.0-18"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "2.50.4-0ubuntu0.22.04.1"
+"url" -> "https://webkitgtk.org/"
+)

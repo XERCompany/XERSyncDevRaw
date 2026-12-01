@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-happstack-authenticate-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.4.0.3-1build6"
+"url" -> "http://www.happstack.com/"
+)

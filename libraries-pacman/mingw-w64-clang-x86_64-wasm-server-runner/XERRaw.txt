@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-wasm-server-runner"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.0.1-19"
+"url" -> "https://crates.io/crates/wasm-server-runner"
+)

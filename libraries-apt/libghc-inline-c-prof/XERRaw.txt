@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-inline-c-prof"
+"deps" -> { "libghc-inline-c-dev" }
+"mode" -> "apt"
+"version" -> "0.9.1.0-2build4"
+)

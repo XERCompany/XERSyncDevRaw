@@ -1,0 +1,7 @@
+(
+"target" -> "libfilter-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.60-3build1"
+"url" -> "https://metacpan.org/release/Filter/"
+)

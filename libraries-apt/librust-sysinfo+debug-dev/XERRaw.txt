@@ -1,0 +1,6 @@
+(
+"target" -> "librust-sysinfo+debug-dev"
+"deps" -> { "librust-sysinfo-dev" }
+"mode" -> "apt"
+"version" -> "0.13.2-3"
+)

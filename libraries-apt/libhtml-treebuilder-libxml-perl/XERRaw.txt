@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-treebuilder-libxml-perl"
+"deps" -> { "libhtml-treebuilder-xpath-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.26-2"
+"url" -> "https://github.com/tokuhirom/HTML-TreeBuilder-LibXML"
+)

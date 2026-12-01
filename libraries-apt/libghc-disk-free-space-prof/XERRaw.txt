@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-disk-free-space-prof"
+"deps" -> { "libghc-disk-free-space-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.1-6build2"
+"url" -> "https://github.com/redneb/disk-free-space"
+)

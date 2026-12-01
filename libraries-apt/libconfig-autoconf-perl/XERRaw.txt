@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-autoconf-perl"
+"deps" -> { "libcapture-tiny-perl"; "libfile-slurper-perl" }
+"mode" -> "apt"
+"version" -> "0.320-1"
+"url" -> "https://metacpan.org/release/Config-AutoConf"
+)

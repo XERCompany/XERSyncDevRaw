@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-dyre-prof"
+"deps" -> { "libghc-dyre-dev" }
+"mode" -> "apt"
+"version" -> "0.8.12-6build2"
+"url" -> "https://github.com/willdonnelly/dyre"
+)

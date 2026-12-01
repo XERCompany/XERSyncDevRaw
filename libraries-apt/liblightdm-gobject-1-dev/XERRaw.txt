@@ -1,0 +1,7 @@
+(
+"target" -> "liblightdm-gobject-1-dev"
+"deps" -> { "liblightdm-gobject-1-0"; "libdbus-glib-1-dev"; "libglib2.0-dev"; "libxklavier-dev" }
+"mode" -> "apt"
+"version" -> "1.30.0-0ubuntu5"
+"url" -> "https://github.com/canonical/lightdm"
+)

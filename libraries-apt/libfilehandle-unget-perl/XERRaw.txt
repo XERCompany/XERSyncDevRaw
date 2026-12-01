@@ -1,0 +1,7 @@
+(
+"target" -> "libfilehandle-unget-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1634-2"
+"url" -> "https://metacpan.org/release/FileHandle-Unget"
+)

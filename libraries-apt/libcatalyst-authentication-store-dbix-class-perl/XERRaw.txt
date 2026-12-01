@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-authentication-store-dbix-class-perl"
+"deps" -> { "libcatalyst-perl"; "libcatalyst-plugin-authentication-perl"; "libcatalyst-model-dbic-schema-perl"; "libdbix-class-perl"; "liblist-moreutils-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.1506-4"
+"url" -> "https://metacpan.org/release/Catalyst-Authentication-Store-DBIx-Class"
+)

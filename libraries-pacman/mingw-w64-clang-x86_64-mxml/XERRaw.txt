@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mxml"
+"deps" -> { "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "3.3.1-4"
+"url" -> "https://www.msweet.org/mxml/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfreecontact-dev"
+"deps" -> { "libfreecontact0v5" }
+"mode" -> "apt"
+"version" -> "1.0.21-12"
+"url" -> "https://rostlab.org/"
+)

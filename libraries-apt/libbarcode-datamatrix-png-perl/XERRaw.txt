@@ -1,0 +1,7 @@
+(
+"target" -> "libbarcode-datamatrix-png-perl"
+"deps" -> { "libbarcode-datamatrix-perl"; "libgd-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2"
+"url" -> "https://metacpan.org/release/Barcode-DataMatrix-PNG"
+)

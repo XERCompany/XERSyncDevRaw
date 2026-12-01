@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-xavs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.1.55-4"
+"url" -> "https://xavs.sourceforge.io/"
+)

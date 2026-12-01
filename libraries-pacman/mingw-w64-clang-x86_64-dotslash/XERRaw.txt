@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-dotslash"
+"deps" -> { "mingw-w64-clang-x86_64-bzip2"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "0.5.9-2"
+"url" -> "https://github.com/facebook/dotslash"
+)

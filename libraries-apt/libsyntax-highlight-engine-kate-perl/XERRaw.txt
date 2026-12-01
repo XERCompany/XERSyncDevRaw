@@ -1,0 +1,7 @@
+(
+"target" -> "libsyntax-highlight-engine-kate-perl"
+"deps" -> { "libpath-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.14+dfsg-1ubuntu2"
+"url" -> "https://metacpan.org/release/Syntax-Highlight-Engine-Kate"
+)

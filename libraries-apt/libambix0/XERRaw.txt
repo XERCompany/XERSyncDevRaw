@@ -1,0 +1,7 @@
+(
+"target" -> "libambix0"
+"deps" -> { "libc6"; "libsndfile1" }
+"mode" -> "apt"
+"version" -> "0.1.1-3"
+"url" -> "https://ambisonics.iem.at/xchange/format"
+)

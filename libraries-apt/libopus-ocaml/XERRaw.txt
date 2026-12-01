@@ -1,0 +1,7 @@
+(
+"target" -> "libopus-ocaml"
+"deps" -> { "libc6"; "libogg0"; "libopus0" }
+"mode" -> "apt"
+"version" -> "0.2.1-1build1"
+"url" -> "http://savonet.sourceforge.net/"
+)

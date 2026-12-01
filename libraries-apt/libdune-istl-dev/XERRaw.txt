@@ -1,0 +1,7 @@
+(
+"target" -> "libdune-istl-dev"
+"deps" -> { "libdune-common-dev"; "libsuitesparse-dev"; "libsuperlu-dev" }
+"mode" -> "apt"
+"version" -> "2.8.0-2ubuntu2"
+"url" -> "https://www.dune-project.org/"
+)

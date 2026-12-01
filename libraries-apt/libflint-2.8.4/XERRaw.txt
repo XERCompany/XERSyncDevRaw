@@ -1,0 +1,7 @@
+(
+"target" -> "libflint-2.8.4"
+"deps" -> { "libc6"; "libgcc-s1"; "libgmp10"; "libmpfr6"; "libntl44"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.8.4-2build1"
+"url" -> "http://www.flintlib.org/"
+)

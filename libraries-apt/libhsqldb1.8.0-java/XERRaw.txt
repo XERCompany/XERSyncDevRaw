@@ -1,0 +1,6 @@
+(
+"target" -> "libhsqldb1.8.0-java"
+"deps" -> { "libservlet3.1-java" }
+"mode" -> "apt"
+"version" -> "1.8.0.10+dfsg-11"
+)

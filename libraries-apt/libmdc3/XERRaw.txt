@@ -1,0 +1,7 @@
+(
+"target" -> "libmdc3"
+"deps" -> { "libc6"; "libglib2.0-0"; "libniftiio2"; "libpng16-16"; "libznz3" }
+"mode" -> "apt"
+"version" -> "0.21.2+dfsg-1"
+"url" -> "http://xmedcon.sourceforge.net/"
+)

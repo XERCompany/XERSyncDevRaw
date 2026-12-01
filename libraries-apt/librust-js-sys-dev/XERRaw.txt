@@ -1,0 +1,7 @@
+(
+"target" -> "librust-js-sys-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.55-1"
+"url" -> "https://rustwasm.github.io/wasm-bindgen/"
+)

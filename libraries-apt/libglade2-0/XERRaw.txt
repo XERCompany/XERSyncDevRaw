@@ -1,0 +1,6 @@
+(
+"target" -> "libglade2-0"
+"deps" -> { "libatk1.0-0"; "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk2.0-0"; "libpango-1.0-0"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1:2.6.4-2.4"
+)

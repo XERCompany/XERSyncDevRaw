@@ -1,0 +1,7 @@
+(
+"target" -> "libotpw-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5-2"
+"url" -> "https://www.cl.cam.ac.uk/~mgk25/otpw.html"
+)

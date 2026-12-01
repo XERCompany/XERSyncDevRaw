@@ -1,0 +1,7 @@
+(
+"target" -> "libheimbase1-heimdal"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "7.7.0+dfsg-3ubuntu1"
+"url" -> "http://www.h5l.org/"
+)

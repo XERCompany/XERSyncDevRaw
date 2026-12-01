@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tixi"
+"deps" -> { "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-libxslt" }
+"mode" -> "pacman"
+"version" -> "3.3.0-5"
+"url" -> "https://github.com/DLR-SC/tixi"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbrotli1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.0.9-2ubuntu0.1"
+"url" -> "https://github.com/google/brotli"
+)

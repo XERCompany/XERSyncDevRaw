@@ -1,0 +1,7 @@
+(
+"target" -> "libmojo-jwt-perl"
+"deps" -> { "libcrypt-openssl-rsa-perl"; "libmojolicious-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1"
+"url" -> "https://metacpan.org/release/Mojo-JWT"
+)

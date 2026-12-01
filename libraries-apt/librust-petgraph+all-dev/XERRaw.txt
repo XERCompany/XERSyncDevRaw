@@ -1,0 +1,6 @@
+(
+"target" -> "librust-petgraph+all-dev"
+"deps" -> { "librust-petgraph-dev" }
+"mode" -> "apt"
+"version" -> "0.5.1-2"
+)

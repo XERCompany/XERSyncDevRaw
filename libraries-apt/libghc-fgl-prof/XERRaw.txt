@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-fgl-prof"
+"deps" -> { "libghc-fgl-dev" }
+"mode" -> "apt"
+"version" -> "5.7.0.3-1build1"
+"url" -> "http://hackage.haskell.org/package/fgl"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-file-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.1-1build1"
+"url" -> "https://github.com/MisterDA/config-file"
+)

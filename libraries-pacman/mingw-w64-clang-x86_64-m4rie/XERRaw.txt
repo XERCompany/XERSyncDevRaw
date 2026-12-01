@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-m4rie"
+"deps" -> { "mingw-w64-clang-x86_64-m4ri" }
+"mode" -> "pacman"
+"version" -> "20250128-2"
+"url" -> "https://github.com/malb/m4rie"
+)

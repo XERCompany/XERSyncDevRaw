@@ -1,0 +1,7 @@
+(
+"target" -> "libwpewebkit-1.0-3"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo2"; "libepoxy0"; "libfontconfig1"; "libfreetype6"; "libgcc-s1"; "libgcrypt20"; "libglib2.0-0"; "libgstreamer-gl1.0-0"; "libgstreamer-plugins-base1.0-0"; "libgstreamer1.0-0"; "libharfbuzz-icu0"; "libharfbuzz0b"; "libicu70"; "libjpeg8"; "liblcms2-2"; "libopenjp2-7"; "libpng16-16"; "libseccomp2"; "libsoup2.4-1"; "libsqlite3-0"; "libstdc++6"; "libsystemd0"; "libtasn1-6"; "libwebp7"; "libwebpdemux2"; "libwoff1"; "libwpe-1.0-1"; "libwpebackend-fdo-1.0-1"; "libxml2"; "libxslt1.1" }
+"mode" -> "apt"
+"version" -> "2.36.0-2ubuntu3"
+"url" -> "https://wpewebkit.org/"
+)

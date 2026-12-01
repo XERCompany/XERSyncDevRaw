@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-dbcp-java"
+"deps" -> { "libcommons-pool-java" }
+"mode" -> "apt"
+"version" -> "1.4-7"
+"url" -> "http://commons.apache.org/dbcp/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfcgi-async-perl"
+"deps" -> { "libnet-async-fastcgi-perl" }
+"mode" -> "apt"
+"version" -> "0.22-1.1"
+"url" -> "https://metacpan.org/release/FCGI-Async"
+)

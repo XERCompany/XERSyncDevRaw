@@ -1,0 +1,7 @@
+(
+"target" -> "libfindbugs-java"
+"deps" -> { "libasm-java"; "libcommons-lang-java"; "libbcel-java"; "libdom4j-java"; "libjaxen-java"; "libjcip-annotations-java"; "libjsr305-java"; "libjformatstring-java" }
+"mode" -> "apt"
+"version" -> "3.1.0~preview2-3"
+"url" -> "http://findbugs.sourceforge.net"
+)

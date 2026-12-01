@@ -1,0 +1,7 @@
+(
+"target" -> "librust-rpassword-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.0.0-2"
+"url" -> "https://github.com/conradkleinespel/rpassword"
+)

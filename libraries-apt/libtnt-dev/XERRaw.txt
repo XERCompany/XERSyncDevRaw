@@ -1,0 +1,7 @@
+(
+"target" -> "libtnt-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.6-1.1"
+"url" -> "https://math.nist.gov/tnt/"
+)

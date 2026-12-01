@@ -1,0 +1,7 @@
+(
+"target" -> "libshell-perl-perl"
+"deps" -> { "libclass-accessor-perl"; "libfile-homedir-perl"; "libpath-class-perl" }
+"mode" -> "apt"
+"version" -> "0.0026-1"
+"url" -> "https://metacpan.org/release/Shell-Perl"
+)

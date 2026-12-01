@@ -1,0 +1,7 @@
+(
+"target" -> "libnative-platform-jni"
+"deps" -> { "libc6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "0.14-5build1"
+"url" -> "https://github.com/adammurdoch/native-platform"
+)

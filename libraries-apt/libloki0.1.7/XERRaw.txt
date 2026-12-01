@@ -1,0 +1,7 @@
+(
+"target" -> "libloki0.1.7"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.1.7-5ubuntu1"
+"url" -> "https://loki-lib.sourceforge.net/"
+)

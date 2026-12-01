@@ -1,0 +1,7 @@
+(
+"target" -> "libfbclient2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libtommath1" }
+"mode" -> "apt"
+"version" -> "3.0.8.33535.ds4-1ubuntu2"
+"url" -> "https://firebirdsql.org/"
+)

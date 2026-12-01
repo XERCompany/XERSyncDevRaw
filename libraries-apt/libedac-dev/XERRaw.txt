@@ -1,0 +1,7 @@
+(
+"target" -> "libedac-dev"
+"deps" -> { "libedac1" }
+"mode" -> "apt"
+"version" -> "0.18+git12-gd98769e-1"
+"url" -> "http://sourceforge.net/projects/edac-utils"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libperl-version-perl"
+"deps" -> { "libfile-slurp-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.013-2"
+"url" -> "https://metacpan.org/release/Perl-Version"
+)

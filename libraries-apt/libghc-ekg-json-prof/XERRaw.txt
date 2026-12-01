@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ekg-json-prof"
+"deps" -> { "libghc-ekg-json-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.6-7build3"
+"url" -> "https://github.com/tibbe/ekg-json"
+)

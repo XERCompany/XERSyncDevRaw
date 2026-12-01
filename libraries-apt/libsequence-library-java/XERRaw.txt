@@ -1,0 +1,7 @@
+(
+"target" -> "libsequence-library-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.3-1.1"
+"url" -> "http://svn.svnkit.com/repos/3rdparty/de.regnis.q.sequence/"
+)

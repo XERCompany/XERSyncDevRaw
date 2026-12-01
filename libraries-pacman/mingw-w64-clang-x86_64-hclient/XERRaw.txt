@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-hclient"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "540.f0adcda0-2"
+"url" -> "https://github.com/Microsoft/Windows-driver-samples/tree/master/hid/hclient"
+)

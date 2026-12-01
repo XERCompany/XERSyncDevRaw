@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mupdf-gl"
+"deps" -> { "mingw-w64-clang-x86_64-libmupdf"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-freeglut" }
+"mode" -> "pacman"
+"version" -> "1.28.7-1"
+"url" -> "https://mupdf.com/"
+)

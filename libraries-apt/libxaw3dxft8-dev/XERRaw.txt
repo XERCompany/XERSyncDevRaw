@@ -1,0 +1,7 @@
+(
+"target" -> "libxaw3dxft8-dev"
+"deps" -> { "libxaw3dxft8"; "libxmu-dev"; "libxt-dev"; "libx11-dev" }
+"mode" -> "apt"
+"version" -> "1.6.2h-1"
+"url" -> "http://sourceforge.net/projects/sf-xpaint/files/libxaw3dxft/"
+)

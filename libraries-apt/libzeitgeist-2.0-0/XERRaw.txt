@@ -1,0 +1,7 @@
+(
+"target" -> "libzeitgeist-2.0-0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "1.0.3-4ubuntu1"
+"url" -> "https://zeitgeist.freedesktop.org/"
+)

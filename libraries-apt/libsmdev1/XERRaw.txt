@@ -1,0 +1,7 @@
+(
+"target" -> "libsmdev1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "20190315-2build1"
+"url" -> "https://github.com/libyal/libsmdev"
+)

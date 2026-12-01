@@ -1,0 +1,7 @@
+(
+"target" -> "libsyslog-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.2-1build1"
+"url" -> "https://github.com/geneanet/ocaml-syslog"
+)

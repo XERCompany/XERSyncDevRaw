@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-qrcode-perl"
+"deps" -> { "libc6"; "libqrencode4" }
+"mode" -> "apt"
+"version" -> "0.05-1build6"
+"url" -> "https://metacpan.org/release/Text-QRCode"
+)

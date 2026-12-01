@@ -1,0 +1,7 @@
+(
+"target" -> "libgamemodeauto0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.6.1-1build2"
+"url" -> "https://github.com/FeralInteractive/gamemode"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libtext-kakasi-perl"
+"deps" -> { "libc6"; "libkakasi2" }
+"mode" -> "apt"
+"version" -> "2.04-5build1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pydub"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-ffmpeg" }
+"mode" -> "pacman"
+"version" -> "0.25.1-7"
+"url" -> "https://pydub.com/"
+)

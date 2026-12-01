@@ -1,0 +1,7 @@
+(
+"target" -> "libjoint-state-listener1d"
+"deps" -> { "libc6"; "libgcc-s1"; "liborocos-kdl1.5"; "librobot-state-publisher-solver1d"; "librosconsole3d"; "libroscpp-serialization0d"; "libroscpp4d"; "librostime1d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.15.2-5"
+"url" -> "https://wiki.ros.org/robot_state_publisher"
+)

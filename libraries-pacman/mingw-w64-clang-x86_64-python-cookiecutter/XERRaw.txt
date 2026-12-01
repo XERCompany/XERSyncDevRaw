@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-cookiecutter"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-arrow"; "mingw-w64-clang-x86_64-python-binaryornot"; "mingw-w64-clang-x86_64-python-jinja"; "mingw-w64-clang-x86_64-python-click"; "mingw-w64-clang-x86_64-python-yaml"; "mingw-w64-clang-x86_64-python-slugify"; "mingw-w64-clang-x86_64-python-requests"; "mingw-w64-clang-x86_64-python-rich" }
+"mode" -> "pacman"
+"version" -> "2.7.1-1"
+"url" -> "https://github.com/cookiecutter/cookiecutter"
+)

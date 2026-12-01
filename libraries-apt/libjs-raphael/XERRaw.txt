@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-raphael"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.0-3"
+"url" -> "https://raphaeljs.com/"
+)

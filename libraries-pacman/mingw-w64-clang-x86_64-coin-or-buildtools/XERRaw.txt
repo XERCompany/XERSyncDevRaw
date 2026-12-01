@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-coin-or-buildtools"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.8.11-1"
+"url" -> "https://github.com/coin-or-tools/Buildtools"
+)

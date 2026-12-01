@@ -1,0 +1,7 @@
+(
+"target" -> "libpar-packer-perl"
+"deps" -> { "libc6"; "libperl5.34"; "libarchive-zip-perl"; "libdigest-sha-perl"; "libgetopt-argvfile-perl"; "libmodule-scandeps-perl"; "libpar-dist-perl"; "libpar-perl" }
+"mode" -> "apt"
+"version" -> "1.054-1build1"
+"url" -> "https://metacpan.org/release/PAR-Packer"
+)

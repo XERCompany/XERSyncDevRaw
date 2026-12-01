@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-physics5-5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.1.0+ds1-4ubuntu1"
+"url" -> "http://ignitionrobotics.org/libs/physics"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcotp-dev"
+"deps" -> { "libcotp12" }
+"mode" -> "apt"
+"version" -> "1.2.4-1"
+"url" -> "https://github.com/paolostivanin/libcotp"
+)

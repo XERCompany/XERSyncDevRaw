@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-dbi-perl"
+"deps" -> { "libapache2-mod-perl2"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "1.12-2"
+"url" -> "https://metacpan.org/release/Apache-DBI"
+)

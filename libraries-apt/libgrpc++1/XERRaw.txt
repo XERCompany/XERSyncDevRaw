@@ -1,0 +1,7 @@
+(
+"target" -> "libgrpc++1"
+"deps" -> { "libabsl20210324"; "libc6"; "libgcc-s1"; "libgrpc10"; "libprotobuf23"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.30.2-3build6"
+"url" -> "https://www.grpc.io/"
+)

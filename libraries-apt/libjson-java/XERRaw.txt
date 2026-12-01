@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-java"
+"deps" -> { "libcommons-beanutils-java"; "libcommons-collections3-java"; "libcommons-lang-java"; "libcommons-logging-java"; "libezmorph-java"; "liboro-java"; "libxom-java" }
+"mode" -> "apt"
+"version" -> "2.4-3.1"
+"url" -> "http://json-lib.sourceforge.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpackage-locator-perl"
+"deps" -> { "libcpan-distnameinfo-perl"; "libmoose-perl"; "libmoosex-markasmethods-perl"; "libmoosex-types-path-class-perl"; "libmoosex-types-uri-perl"; "libpath-class-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.10-2.1"
+"url" -> "https://metacpan.org/release/Package-Locator"
+)

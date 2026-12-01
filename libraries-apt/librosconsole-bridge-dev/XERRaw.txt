@@ -1,0 +1,7 @@
+(
+"target" -> "librosconsole-bridge-dev"
+"deps" -> { "librosconsole-bridge0d"; "libconsole-bridge-dev"; "librosconsole-dev" }
+"mode" -> "apt"
+"version" -> "0.5.4-4build1"
+"url" -> "https://wiki.ros.org/rosconsole_bridge"
+)

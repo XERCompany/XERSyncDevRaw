@@ -1,0 +1,7 @@
+(
+"target" -> "libswingx-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:1.6.2-4"
+"url" -> "https://swingx.java.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-uuid-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.226-1build2"
+"url" -> "https://metacpan.org/release/Data-UUID"
+)

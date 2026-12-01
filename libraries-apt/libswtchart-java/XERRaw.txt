@@ -1,0 +1,7 @@
+(
+"target" -> "libswtchart-java"
+"deps" -> { "libswt-gtk-4-java" }
+"mode" -> "apt"
+"version" -> "0.10.0-4"
+"url" -> "http://www.swtchart.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcolor-rgb-util-perl"
+"deps" -> { "libdigest-sha-perl" }
+"mode" -> "apt"
+"version" -> "0.606-1"
+"url" -> "https://metacpan.org/release/Color-RGB-Util"
+)

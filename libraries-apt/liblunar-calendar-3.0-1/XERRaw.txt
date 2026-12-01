@@ -1,0 +1,7 @@
+(
+"target" -> "liblunar-calendar-3.0-1"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgtk-3-0"; "liblunar-date-3.0-1"; "libpango-1.0-0" }
+"mode" -> "apt"
+"version" -> "3.0.1-2"
+"url" -> "https://github.com/yetist/lunar-calendar"
+)

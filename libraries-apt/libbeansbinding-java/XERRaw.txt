@@ -1,0 +1,7 @@
+(
+"target" -> "libbeansbinding-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.1-4"
+"url" -> "https://github.com/JFormDesigner/swing-beansbinding"
+)

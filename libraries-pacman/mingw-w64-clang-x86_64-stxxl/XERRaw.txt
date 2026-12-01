@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-stxxl"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.4.1.387.gb9e44f0e-2"
+"url" -> "https://stxxl.sourceforge.io/"
+)

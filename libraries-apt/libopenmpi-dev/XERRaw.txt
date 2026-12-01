@@ -1,0 +1,7 @@
+(
+"target" -> "libopenmpi-dev"
+"deps" -> { "libopenmpi3"; "libibverbs-dev"; "libhwloc-dev"; "libevent-dev"; "libpmix-dev"; "libjs-jquery"; "libjs-jquery-ui" }
+"mode" -> "apt"
+"version" -> "4.1.2-2ubuntu1"
+"url" -> "https://www.open-mpi.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblvm2-dev"
+"deps" -> { "liblvm2cmd2.03"; "libdevmapper-dev" }
+"mode" -> "apt"
+"version" -> "2.03.11-2.1ubuntu5"
+"url" -> "https://sourceware.org/lvm2/"
+)

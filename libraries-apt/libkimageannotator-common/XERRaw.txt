@@ -1,0 +1,7 @@
+(
+"target" -> "libkimageannotator-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.3-1"
+"url" -> "https://github.com/ksnip/kImageAnnotator"
+)

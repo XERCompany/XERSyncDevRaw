@@ -1,0 +1,7 @@
+(
+"target" -> "libz-mingw-w64-dev"
+"deps" -> { "libz-mingw-w64" }
+"mode" -> "apt"
+"version" -> "1.2.11+dfsg-4"
+"url" -> "https://zlib.net/"
+)

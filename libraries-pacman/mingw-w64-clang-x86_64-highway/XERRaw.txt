@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-highway"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.4.0-3"
+"url" -> "https://github.com/google/highway"
+)

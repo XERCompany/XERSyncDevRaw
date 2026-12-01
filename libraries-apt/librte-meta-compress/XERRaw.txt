@@ -1,0 +1,7 @@
+(
+"target" -> "librte-meta-compress"
+"deps" -> { "librte-compress-isal22"; "librte-compress-mlx5-22"; "librte-compress-octeontx22"; "librte-compress-zlib22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://www.dpdk.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-kbinxml"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-lxml" }
+"mode" -> "pacman"
+"version" -> "2.2-1"
+"url" -> "https://github.com/mon/kbinxml"
+)

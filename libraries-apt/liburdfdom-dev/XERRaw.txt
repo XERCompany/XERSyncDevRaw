@@ -1,0 +1,7 @@
+(
+"target" -> "liburdfdom-dev"
+"deps" -> { "libtinyxml-dev"; "libconsole-bridge-dev"; "liburdfdom-headers-dev"; "liburdfdom-model3.0"; "liburdfdom-model-state3.0"; "liburdfdom-sensor3.0"; "liburdfdom-world3.0" }
+"mode" -> "apt"
+"version" -> "3.0.1-1"
+"url" -> "https://github.com/ros/urdfdom"
+)

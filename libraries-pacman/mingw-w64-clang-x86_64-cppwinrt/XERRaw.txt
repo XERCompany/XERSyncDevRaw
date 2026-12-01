@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-cppwinrt"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.0.260818.1-3"
+"url" -> "https://aka.ms/cppwinrt"
+)

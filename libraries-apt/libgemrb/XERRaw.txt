@@ -1,0 +1,7 @@
+(
+"target" -> "libgemrb"
+"deps" -> { "libc6"; "libfreetype6"; "libgcc-s1"; "libopenal1"; "libpng16-16"; "libpython3.10"; "libsdl2-2.0-0"; "libsdl2-mixer-2.0-0"; "libstdc++6"; "libvlc5"; "libvorbisfile3" }
+"mode" -> "apt"
+"version" -> "0.9.0+dfsg-1build1"
+"url" -> "http://www.gemrb.org/"
+)

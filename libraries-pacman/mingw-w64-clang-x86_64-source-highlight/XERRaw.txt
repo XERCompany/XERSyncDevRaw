@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-source-highlight"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.1.9-6"
+"url" -> "https://www.gnu.org/software/src-highlite/"
+)

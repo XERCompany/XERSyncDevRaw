@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-asciimathml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.2-4"
+"url" -> "http://asciimathml.sourceforge.net/"
+)

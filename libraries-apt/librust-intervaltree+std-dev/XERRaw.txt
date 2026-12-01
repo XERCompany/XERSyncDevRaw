@@ -1,0 +1,6 @@
+(
+"target" -> "librust-intervaltree+std-dev"
+"deps" -> { "librust-intervaltree-dev" }
+"mode" -> "apt"
+"version" -> "0.2.4-2"
+)

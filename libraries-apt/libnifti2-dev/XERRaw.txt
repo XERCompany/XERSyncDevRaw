@@ -1,0 +1,7 @@
+(
+"target" -> "libnifti2-dev"
+"deps" -> { "libnifti2-2"; "libnifticdf-dev"; "libniftiio-dev"; "libznz-dev" }
+"mode" -> "apt"
+"version" -> "3.0.1-8"
+"url" -> "https://github.com/NIFTI-Imaging/nifti_clib"
+)

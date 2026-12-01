@@ -1,0 +1,7 @@
+(
+"target" -> "libvirt-daemon-system"
+"deps" -> { "libvirt-clients"; "libvirt-daemon"; "libvirt-daemon-config-network"; "libvirt-daemon-config-nwfilter"; "libvirt-daemon-system-systemd" }
+"mode" -> "apt"
+"version" -> "8.0.0-1ubuntu7.21"
+"url" -> "https://libvirt.org/"
+)

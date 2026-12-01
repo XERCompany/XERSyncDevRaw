@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven3-core-java"
+"deps" -> { "libatinject-jsr330-api-java"; "libcommons-cli-java"; "libcommons-lang3-java"; "libgeronimo-annotation-1.3-spec-java"; "libguice-java"; "libmaven-parent-java"; "libmaven-resolver-java"; "libmaven-shared-utils-java"; "libplexus-cipher-java"; "libplexus-classworlds-java"; "libplexus-component-annotations-java"; "libplexus-interpolation-java"; "libplexus-sec-dispatcher-java"; "libplexus-utils2-java"; "libsisu-inject-java"; "libsisu-plexus-java"; "libslf4j-java"; "libwagon-provider-api-java" }
+"mode" -> "apt"
+"version" -> "3.6.3-5"
+"url" -> "http://maven.apache.org"
+)

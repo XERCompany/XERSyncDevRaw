@@ -1,0 +1,7 @@
+(
+"target" -> "libklibc"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.10-4ubuntu0.2"
+"url" -> "https://git.kernel.org/cgit/libs/klibc/klibc.git"
+)

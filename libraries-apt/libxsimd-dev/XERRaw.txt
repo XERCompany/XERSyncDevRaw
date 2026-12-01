@@ -1,0 +1,7 @@
+(
+"target" -> "libxsimd-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "7.6.0-2"
+"url" -> "https://github.com/xtensor-stack/xsimd"
+)

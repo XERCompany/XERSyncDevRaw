@@ -1,0 +1,7 @@
+(
+"target" -> "libgtk2.0-bin"
+"deps" -> { "libgtk2.0-0"; "libgtk2.0-common" }
+"mode" -> "apt"
+"version" -> "2.24.33-2ubuntu2.1"
+"url" -> "http://www.gtk.org/"
+)

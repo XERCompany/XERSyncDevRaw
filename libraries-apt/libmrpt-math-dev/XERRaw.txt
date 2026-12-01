@@ -1,0 +1,7 @@
+(
+"target" -> "libmrpt-math-dev"
+"deps" -> { "libmrpt-math2.4"; "libsuitesparse-dev"; "libeigen3-dev"; "libmrpt-serialization-dev"; "libmrpt-random-dev"; "libmrpt-system-dev"; "libnanoflann-dev"; "libmrpt-common-dev" }
+"mode" -> "apt"
+"version" -> "1:2.4.2+ds-2"
+"url" -> "https://www.mrpt.org/"
+)

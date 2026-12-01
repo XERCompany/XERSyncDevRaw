@@ -1,0 +1,7 @@
+(
+"target" -> "libicns1"
+"deps" -> { "libc6"; "libopenjp2-7"; "libpng16-16" }
+"mode" -> "apt"
+"version" -> "0.8.1-3.1"
+"url" -> "http://icns.sourceforge.net/"
+)

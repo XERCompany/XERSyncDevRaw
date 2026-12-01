@@ -1,0 +1,7 @@
+(
+"target" -> "libfilesys-smbclient-perl"
+"deps" -> { "libc6"; "libsmbclient" }
+"mode" -> "apt"
+"version" -> "3.2-3build4"
+"url" -> "https://metacpan.org/release/Filesys-SmbClient"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwvstreams4.6-base"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.6.1-15build1"
+"url" -> "https://github.com/apenwarr/wvstreams/"
+)

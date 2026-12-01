@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-hunspell"
+"deps" -> { "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-readline" }
+"mode" -> "pacman"
+"version" -> "1.7.5-3"
+"url" -> "https://hunspell.github.io/"
+)

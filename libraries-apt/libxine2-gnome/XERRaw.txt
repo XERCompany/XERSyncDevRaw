@@ -1,0 +1,7 @@
+(
+"target" -> "libxine2-gnome"
+"deps" -> { "libxine2-bin"; "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "1.2.11-2"
+"url" -> "https://xine-project.org/"
+)

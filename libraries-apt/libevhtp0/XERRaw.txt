@@ -1,0 +1,7 @@
+(
+"target" -> "libevhtp0"
+"deps" -> { "libc6"; "libevent-2.1-7"; "libevent-openssl-2.1-7"; "libonig5"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1.2.18-1build1"
+"url" -> "https://github.com/criticalstack/libevhtp"
+)

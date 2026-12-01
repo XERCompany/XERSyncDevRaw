@@ -1,0 +1,7 @@
+(
+"target" -> "libipc-run3-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.048-2"
+"url" -> "https://metacpan.org/release/IPC-Run3"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhbalinux2"
+"deps" -> { "libc6"; "libpciaccess0" }
+"mode" -> "apt"
+"version" -> "1.0.16-2"
+"url" -> "http://www.open-fcoe.org"
+)

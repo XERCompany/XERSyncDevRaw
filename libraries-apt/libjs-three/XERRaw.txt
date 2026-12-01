@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-three"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "111+dfsg1-2"
+"url" -> "https://threejs.org"
+)

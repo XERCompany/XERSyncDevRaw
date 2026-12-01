@@ -1,0 +1,7 @@
+(
+"target" -> "libhtmlparser-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6.20060610.dfsg0-9"
+"url" -> "http://htmlparser.sourceforge.net"
+)

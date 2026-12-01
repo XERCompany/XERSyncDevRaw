@@ -1,0 +1,7 @@
+(
+"target" -> "librust-grep-matcher-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.5-2"
+"url" -> "https://github.com/BurntSushi/ripgrep/tree/master/crates/matcher"
+)

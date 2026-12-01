@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-nslookup-perl"
+"deps" -> { "libnet-dns-perl" }
+"mode" -> "apt"
+"version" -> "2.04-2"
+"url" -> "https://metacpan.org/release/Net-Nslookup"
+)

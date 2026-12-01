@@ -1,0 +1,7 @@
+(
+"target" -> "libhunspell-dev"
+"deps" -> { "libhunspell-1.7-0" }
+"mode" -> "apt"
+"version" -> "1.7.0-4build1"
+"url" -> "https://hunspell.github.io/"
+)

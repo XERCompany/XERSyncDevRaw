@@ -1,0 +1,7 @@
+(
+"target" -> "libsrt-openssl-dev"
+"deps" -> { "libsrt1.4-openssl" }
+"mode" -> "apt"
+"version" -> "1.4.4-4"
+"url" -> "https://github.com/Haivision/srt"
+)

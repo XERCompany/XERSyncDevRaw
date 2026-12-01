@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-daemon-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.15-8"
+"url" -> "http://commons.apache.org/daemon/"
+)

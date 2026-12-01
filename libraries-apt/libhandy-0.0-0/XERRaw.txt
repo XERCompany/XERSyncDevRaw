@@ -1,0 +1,7 @@
+(
+"target" -> "libhandy-0.0-0"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.0.13-3"
+"url" -> "https://source.puri.sm/Librem5/libhandy"
+)

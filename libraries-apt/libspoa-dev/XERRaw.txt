@@ -1,0 +1,7 @@
+(
+"target" -> "libspoa-dev"
+"deps" -> { "libspoa7.0.0"; "libcereal-dev" }
+"mode" -> "apt"
+"version" -> "4.0.7+ds-2"
+"url" -> "https://github.com/rvaser/spoa"
+)

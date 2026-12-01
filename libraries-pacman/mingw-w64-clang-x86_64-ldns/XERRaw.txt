@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ldns"
+"deps" -> { "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "1.9.2-2"
+"url" -> "https://www.nlnetlabs.nl/projects/ldns/"
+)

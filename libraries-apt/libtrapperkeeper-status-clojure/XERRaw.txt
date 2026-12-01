@@ -1,0 +1,7 @@
+(
+"target" -> "libtrapperkeeper-status-clojure"
+"deps" -> { "libclojure-java"; "libcheshire-clojure"; "libprismatic-schema-clojure"; "libslingshot-clojure"; "libversioneer-clojure"; "libring-defaults-clojure"; "libjava-jmx-clojure"; "libtools-logging-clojure"; "libkitchensink-clojure"; "libtrapperkeeper-clojure"; "libtrapperkeeper-scheduler-clojure"; "libpuppetlabs-ring-middleware-clojure"; "libcomidi-clojure"; "libpuppetlabs-i18n-clojure"; "libtrapperkeeper-authorization-clojure" }
+"mode" -> "apt"
+"version" -> "1.1.1-2"
+"url" -> "https://github.com/puppetlabs/trapperkeeper-status"
+)

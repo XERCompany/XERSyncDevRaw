@@ -1,0 +1,7 @@
+(
+"target" -> "libeztrace-dev"
+"deps" -> { "libeztrace0"; "liblitl-dev" }
+"mode" -> "apt"
+"version" -> "1.1-11-2"
+"url" -> "https://eztrace.gitlab.io/eztrace/"
+)

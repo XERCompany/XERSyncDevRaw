@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-fu-perl"
+"deps" -> { "libfile-which-perl"; "libclass-accessor-classy-perl" }
+"mode" -> "apt"
+"version" -> "0.0.8-3"
+"url" -> "https://metacpan.org/release/File-Fu"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-colour-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.3.5-2build2"
+"url" -> "http://www.haskell.org/haskellwiki/Colour"
+)

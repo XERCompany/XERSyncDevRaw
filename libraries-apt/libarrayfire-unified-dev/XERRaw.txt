@@ -1,0 +1,7 @@
+(
+"target" -> "libarrayfire-unified-dev"
+"deps" -> { "libarrayfire-dev"; "libarrayfire-unified3" }
+"mode" -> "apt"
+"version" -> "3.3.2+dfsg1-4ubuntu4"
+"url" -> "http://arrayfire.com/"
+)

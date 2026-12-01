@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-qt-installer-framework"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.10.0-1"
+"url" -> "https://wiki.qt.io/Qt-Installer-Framework"
+)

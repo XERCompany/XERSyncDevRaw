@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-xmlhtml-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.5.2-9build3"
+"url" -> "https://github.com/snapframework/xmlhtml"
+)

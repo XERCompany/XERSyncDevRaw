@@ -1,0 +1,7 @@
+(
+"target" -> "libsbt-launcher-interface-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.1-2"
+"url" -> "https://www.scala-sbt.org"
+)

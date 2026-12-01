@@ -1,0 +1,7 @@
+(
+"target" -> "libthread-serialize-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.02-1"
+"url" -> "https://metacpan.org/release/Thread-Serialize"
+)

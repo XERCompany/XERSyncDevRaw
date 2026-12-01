@@ -1,0 +1,7 @@
+(
+"target" -> "libwebservice-validator-html-w3c-perl"
+"deps" -> { "libclass-accessor-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.28-2.1"
+"url" -> "https://metacpan.org/release/WebService-Validator-HTML-W3C"
+)

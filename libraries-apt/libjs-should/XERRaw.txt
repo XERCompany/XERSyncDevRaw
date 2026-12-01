@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-should"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "13.2.3~dfsg-5"
+"url" -> "https://github.com/shouldjs/should.js"
+)

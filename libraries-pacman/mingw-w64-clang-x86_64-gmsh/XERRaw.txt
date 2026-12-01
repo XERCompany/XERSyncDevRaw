@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gmsh"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-fltk"; "mingw-w64-clang-x86_64-gmp"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-med"; "mingw-w64-clang-x86_64-opencascade"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "4.15.2-2"
+"url" -> "https://gmsh.info"
+)

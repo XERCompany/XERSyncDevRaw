@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-types-netaddr-ip-perl"
+"deps" -> { "libmodule-runtime-perl"; "libmoose-perl"; "libmoosex-types-perl"; "libnamespace-clean-perl"; "libnetaddr-ip-perl" }
+"mode" -> "apt"
+"version" -> "0.07-2"
+"url" -> "https://metacpan.org/release/MooseX-Types-NetAddr-IP"
+)

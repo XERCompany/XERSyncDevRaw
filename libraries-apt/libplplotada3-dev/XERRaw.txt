@@ -1,0 +1,7 @@
+(
+"target" -> "libplplotada3-dev"
+"deps" -> { "libfreetype6-dev"; "libplplot17"; "libplplotada4.1"; "libqhull-dev"; "libqsastime-dev" }
+"mode" -> "apt"
+"version" -> "5.15.0+dfsg-24build2"
+"url" -> "http://www.plplot.org"
+)

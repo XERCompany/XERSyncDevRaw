@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-attributeshortcuts-perl"
+"deps" -> { "libaliased-perl"; "libmoose-perl"; "libmoosex-meta-typeconstraint-mooish-perl"; "libmoosex-role-parameterized-perl"; "libmoosex-types-common-perl"; "libmoosex-types-perl"; "libmoosex-util-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.037-1"
+"url" -> "https://metacpan.org/release/MooseX-AttributeShortcuts"
+)

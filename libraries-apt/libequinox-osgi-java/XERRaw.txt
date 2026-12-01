@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-osgi-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.9.1-6"
+"url" -> "https://www.eclipse.org/equinox/"
+)

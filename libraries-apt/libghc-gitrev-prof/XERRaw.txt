@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gitrev-prof"
+"deps" -> { "libghc-gitrev-dev" }
+"mode" -> "apt"
+"version" -> "1.3.1-4build2"
+"url" -> "https://github.com/acfoltzer/gitrev"
+)

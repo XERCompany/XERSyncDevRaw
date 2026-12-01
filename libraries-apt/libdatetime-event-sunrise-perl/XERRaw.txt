@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-event-sunrise-perl"
+"deps" -> { "libdatetime-perl"; "libdatetime-set-perl"; "libparams-validate-perl"; "libset-infinite-perl" }
+"mode" -> "apt"
+"version" -> "0.0506-1"
+"url" -> "https://metacpan.org/release/DateTime-Event-Sunrise"
+)

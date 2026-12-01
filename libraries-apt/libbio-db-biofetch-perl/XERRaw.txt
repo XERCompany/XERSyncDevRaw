@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-db-biofetch-perl"
+"deps" -> { "libbio-perl-perl"; "libhttp-message-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.7.3-4"
+"url" -> "https://metacpan.org/release/Bio-DB-BioFetch"
+)

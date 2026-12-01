@@ -1,0 +1,7 @@
+(
+"target" -> "libnetpbm10-dev"
+"deps" -> { "libnetpbm10" }
+"mode" -> "apt"
+"version" -> "2:10.0-15.4"
+"url" -> "http://netpbm.alioth.debian.org"
+)

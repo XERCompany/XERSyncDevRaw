@@ -1,0 +1,7 @@
+(
+"target" -> "libgudhi-examples"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.5.0+dfsg-1ubuntu2"
+"url" -> "https://gudhi.inria.fr/"
+)

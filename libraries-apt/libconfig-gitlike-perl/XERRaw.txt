@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-gitlike-perl"
+"deps" -> { "libmoo-perl"; "libmoox-types-mooselike-perl" }
+"mode" -> "apt"
+"version" -> "1.18-1"
+"url" -> "https://metacpan.org/release/Config-GitLike"
+)

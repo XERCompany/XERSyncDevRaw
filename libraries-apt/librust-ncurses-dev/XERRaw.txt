@@ -1,0 +1,7 @@
+(
+"target" -> "librust-ncurses-dev"
+"deps" -> { "libncurses5-dev" }
+"mode" -> "apt"
+"version" -> "5.99.0-3"
+"url" -> "https://github.com/jeaye/ncurses-rs"
+)

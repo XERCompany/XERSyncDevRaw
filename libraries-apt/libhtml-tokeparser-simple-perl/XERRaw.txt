@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-tokeparser-simple-perl"
+"deps" -> { "libhtml-parser-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "3.16-4"
+"url" -> "https://metacpan.org/release/HTML-TokeParser-Simple"
+)

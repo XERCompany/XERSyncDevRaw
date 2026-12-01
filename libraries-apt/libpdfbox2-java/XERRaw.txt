@@ -1,0 +1,7 @@
+(
+"target" -> "libpdfbox2-java"
+"deps" -> { "libfontbox2-java"; "libcommons-logging-java" }
+"mode" -> "apt"
+"version" -> "2.0.25-1"
+"url" -> "http://pdfbox.apache.org"
+)

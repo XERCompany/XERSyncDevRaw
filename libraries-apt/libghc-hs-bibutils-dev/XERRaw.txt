@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hs-bibutils-dev"
+"deps" -> { "libbibutils-dev"; "libbibutils8"; "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "6.10.0.0-3build3"
+"url" -> "https://github.com/wilx/hs-bibutils"
+)

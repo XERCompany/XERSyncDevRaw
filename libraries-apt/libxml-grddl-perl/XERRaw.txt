@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-grddl-perl"
+"deps" -> { "libcss-perl"; "libossp-uuid-perl"; "librdf-rdfa-parser-perl"; "librdf-trine-perl"; "liburi-perl"; "libxml-libxml-perl"; "libxml-libxslt-perl" }
+"mode" -> "apt"
+"version" -> "0.004-4"
+"url" -> "https://metacpan.org/release/XML-GRDDL"
+)

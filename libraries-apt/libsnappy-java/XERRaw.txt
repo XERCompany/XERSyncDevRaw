@@ -1,0 +1,7 @@
+(
+"target" -> "libsnappy-java"
+"deps" -> { "libsnappy-jni" }
+"mode" -> "apt"
+"version" -> "1.1.8.3-1"
+"url" -> "https://github.com/xerial/snappy-java"
+)

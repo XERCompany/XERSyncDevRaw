@@ -1,0 +1,7 @@
+(
+"target" -> "liblocale-msgfmt-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.15-2"
+"url" -> "https://metacpan.org/release/Locale-Msgfmt"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libopencore-amrwb0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.1.5-1"
+"url" -> "https://sourceforge.net/projects/opencore-amr/"
+)

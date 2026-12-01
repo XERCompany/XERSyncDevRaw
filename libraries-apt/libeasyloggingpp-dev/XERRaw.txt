@@ -1,0 +1,7 @@
+(
+"target" -> "libeasyloggingpp-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "9.97.0+dfsg-1"
+"url" -> "https://ghdl.amrayn.com/easyloggingpp/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-branca"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-jinja" }
+"mode" -> "pacman"
+"version" -> "0.8.2-2"
+"url" -> "https://github.com/python-visualization/branca"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libax25"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.0.12-rc5+git20190411+b17ff36-4"
+"url" -> "http://www.linux-ax25.org/wiki/Libax25"
+)

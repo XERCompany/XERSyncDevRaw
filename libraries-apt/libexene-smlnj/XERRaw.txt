@@ -1,0 +1,7 @@
+(
+"target" -> "libexene-smlnj"
+"deps" -> { "libcml-smlnj"; "libcmlutil-smlnj" }
+"mode" -> "apt"
+"version" -> "110.79-6"
+"url" -> "http://www.smlnj.org/"
+)

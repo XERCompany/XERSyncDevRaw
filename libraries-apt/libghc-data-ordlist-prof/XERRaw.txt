@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-data-ordlist-prof"
+"deps" -> { "libghc-data-ordlist-dev" }
+"mode" -> "apt"
+"version" -> "0.4.7.0-8build2"
+"url" -> "http://hackage.haskell.org/package/data-ordlist"
+)

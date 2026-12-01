@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-form-perl"
+"deps" -> { "libhtml-parser-perl"; "libhttp-message-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "6.07-1"
+"url" -> "https://metacpan.org/release/HTML-Form"
+)

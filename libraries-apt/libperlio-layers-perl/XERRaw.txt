@@ -1,0 +1,7 @@
+(
+"target" -> "libperlio-layers-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.012-2build1"
+"url" -> "https://metacpan.org/release/PerlIO-Layers"
+)

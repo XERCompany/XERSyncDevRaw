@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-cycle-perl"
+"deps" -> { "libparams-util-perl"; "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "1.06-1.1"
+"url" -> "http://search.cpan.org/dist/Template-Plugin-Cycle/"
+)

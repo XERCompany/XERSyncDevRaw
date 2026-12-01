@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libkqueue"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.6.2-3"
+"url" -> "https://github.com/mheily/libkqueue"
+)

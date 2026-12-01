@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-clazy"
+"deps" -> { "mingw-w64-clang-x86_64-clang-libs"; "mingw-w64-clang-x86_64-llvm-libs" }
+"mode" -> "pacman"
+"version" -> "1.17.1-2"
+"url" -> "https://www.kdab.com/"
+)

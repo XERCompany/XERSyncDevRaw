@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-type-level-numbers-prof"
+"deps" -> { "libghc-type-level-numbers-dev" }
+"mode" -> "apt"
+"version" -> "0.1.1.1-6build2"
+"url" -> "https://hackage.haskell.org/package/type-level-numbers"
+)

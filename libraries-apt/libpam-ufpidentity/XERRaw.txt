@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-ufpidentity"
+"deps" -> { "libc6"; "libpam0g"; "libufpidentity1" }
+"mode" -> "apt"
+"version" -> "1.0-1"
+"url" -> "https://github.com/ufpidentity/pam_ufpidentity"
+)

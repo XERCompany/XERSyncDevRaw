@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-compute-440"
+"deps" -> { "libnvidia-compute-450" }
+"mode" -> "apt"
+"version" -> "450.119.03-0ubuntu1"
+"url" -> "http://www.nvidia.com"
+)

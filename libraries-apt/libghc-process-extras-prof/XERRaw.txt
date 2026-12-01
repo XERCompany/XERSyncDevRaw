@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-process-extras-prof"
+"deps" -> { "libghc-process-extras-dev" }
+"mode" -> "apt"
+"version" -> "0.7.4-4build3"
+"url" -> "https://github.com/seereason/process-extras"
+)

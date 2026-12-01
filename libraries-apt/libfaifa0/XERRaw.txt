@@ -1,0 +1,7 @@
+(
+"target" -> "libfaifa0"
+"deps" -> { "libc6"; "libpcap0.8"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.2~svn82-2build1"
+"url" -> "https://dev.open-plc.org/"
+)

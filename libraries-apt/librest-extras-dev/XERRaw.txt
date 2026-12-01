@@ -1,0 +1,7 @@
+(
+"target" -> "librest-extras-dev"
+"deps" -> { "librest-dev"; "librest-extras-0.7-0" }
+"mode" -> "apt"
+"version" -> "0.8.1-1.1build2"
+"url" -> "https://wiki.gnome.org/Projects/Librest"
+)

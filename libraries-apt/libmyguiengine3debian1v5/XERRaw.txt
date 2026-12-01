@@ -1,0 +1,7 @@
+(
+"target" -> "libmyguiengine3debian1v5"
+"deps" -> { "libc6"; "libfreetype6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.4.1+dfsg-1"
+"url" -> "http://www.ogre3d.org/tikiwiki/MyGUI"
+)

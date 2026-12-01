@@ -1,0 +1,6 @@
+(
+"target" -> "libofapi0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0git20070620-9"
+)

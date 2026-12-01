@@ -1,0 +1,7 @@
+(
+"target" -> "libweb-scraper-perl"
+"deps" -> { "libhtml-parser-perl"; "libhtml-selector-xpath-perl"; "libhtml-tagset-perl"; "libhtml-tree-perl"; "libhtml-treebuilder-xpath-perl"; "libuniversal-require-perl"; "liburi-perl"; "libwww-perl"; "libxml-xpathengine-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.38-1.1"
+"url" -> "https://metacpan.org/release/Web-Scraper"
+)

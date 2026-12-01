@@ -1,0 +1,7 @@
+(
+"target" -> "liboxli-dev"
+"deps" -> { "liboxli1" }
+"mode" -> "apt"
+"version" -> "2.1.2+dfsg-10"
+"url" -> "https://khmer.readthedocs.org"
+)

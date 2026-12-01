@@ -1,0 +1,7 @@
+(
+"target" -> "libtk-dirselect-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.12-3"
+"url" -> "https://metacpan.org/release/Tk-DirSelect"
+)

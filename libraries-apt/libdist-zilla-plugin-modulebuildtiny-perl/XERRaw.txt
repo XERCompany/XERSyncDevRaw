@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-modulebuildtiny-perl"
+"deps" -> { "libdist-zilla-perl"; "libmodule-build-tiny-perl"; "libmoose-perl"; "libmoosex-types-perl-perl" }
+"mode" -> "apt"
+"version" -> "0.015-1.1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-ModuleBuildTiny"
+)

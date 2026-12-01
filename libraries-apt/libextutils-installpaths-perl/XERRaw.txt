@@ -1,0 +1,7 @@
+(
+"target" -> "libextutils-installpaths-perl"
+"deps" -> { "libextutils-config-perl" }
+"mode" -> "apt"
+"version" -> "0.012-1.1"
+"url" -> "https://metacpan.org/release/ExtUtils-InstallPaths"
+)

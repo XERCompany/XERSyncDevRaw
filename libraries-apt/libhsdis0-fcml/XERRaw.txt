@@ -1,0 +1,7 @@
+(
+"target" -> "libhsdis0-fcml"
+"deps" -> { "libc6"; "libfcml0" }
+"mode" -> "apt"
+"version" -> "1.2.2-2"
+"url" -> "http://www.fcml-lib.com"
+)

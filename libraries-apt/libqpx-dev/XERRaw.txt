@@ -1,0 +1,7 @@
+(
+"target" -> "libqpx-dev"
+"deps" -> { "libqpx0" }
+"mode" -> "apt"
+"version" -> "0.8.1-1"
+"url" -> "https://qpxtool.sourceforge.io/"
+)

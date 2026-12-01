@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-returnvalue-perl"
+"deps" -> { "libdevel-stacktrace-perl" }
+"mode" -> "apt"
+"version" -> "0.55-2.1"
+"url" -> "https://metacpan.org/release/Class-ReturnValue"
+)

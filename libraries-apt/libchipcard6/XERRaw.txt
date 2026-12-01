@@ -1,0 +1,7 @@
+(
+"target" -> "libchipcard6"
+"deps" -> { "libchipcard-data"; "libc6"; "libgwenhywfar79"; "libpcsclite1" }
+"mode" -> "apt"
+"version" -> "5.1.6-1"
+"url" -> "https://www.aquamaniac.de/rdm/projects/libchipcard"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libts-dev"
+"deps" -> { "libts0" }
+"mode" -> "apt"
+"version" -> "1.22-1"
+"url" -> "http://tslib.org"
+)

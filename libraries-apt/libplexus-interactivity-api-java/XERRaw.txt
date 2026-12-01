@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-interactivity-api-java"
+"deps" -> { "libplexus-container-default1.5-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "1.0-alpha-6-8"
+"url" -> "http://codehaus-plexus.github.io/plexus-interactivity/"
+)

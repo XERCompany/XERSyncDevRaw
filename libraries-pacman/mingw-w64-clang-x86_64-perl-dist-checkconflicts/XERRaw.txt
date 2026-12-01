@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-dist-checkconflicts"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-list-moreutils" }
+"mode" -> "pacman"
+"version" -> "0.11-2"
+"url" -> "https://metacpan.org/dist/Dist-CheckConflicts"
+)

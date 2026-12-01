@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-cfg1-615-server"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "615.71.09-0ubuntu0.22.04.1"
+"url" -> "http://www.nvidia.com"
+)

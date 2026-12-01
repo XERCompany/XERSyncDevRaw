@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-docopt"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.6.2-3"
+"url" -> "https://docopt.org"
+)

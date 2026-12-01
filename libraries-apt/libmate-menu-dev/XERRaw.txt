@@ -1,0 +1,7 @@
+(
+"target" -> "libmate-menu-dev"
+"deps" -> { "libglib2.0-dev"; "libmate-menu2" }
+"mode" -> "apt"
+"version" -> "1.26.0-2ubuntu2"
+"url" -> "http://www.mate-desktop.org/"
+)

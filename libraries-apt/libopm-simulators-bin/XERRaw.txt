@@ -1,0 +1,7 @@
+(
+"target" -> "libopm-simulators-bin"
+"deps" -> { "libc6"; "libfmt8"; "libgcc-s1"; "libgomp1"; "libopenmpi3"; "libstdc++6"; "libumfpack5" }
+"mode" -> "apt"
+"version" -> "2021.10-4ubuntu1"
+"url" -> "http://opm-project.org"
+)

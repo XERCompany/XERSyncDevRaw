@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-parsebinary-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.31~dfsg-1.1"
+"url" -> "http://search.cpan.org/dist/Data-ParseBinary/"
+)

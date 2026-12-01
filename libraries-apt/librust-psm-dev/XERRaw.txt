@@ -1,0 +1,6 @@
+(
+"target" -> "librust-psm-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.16-1"
+)

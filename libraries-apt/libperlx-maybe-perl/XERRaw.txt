@@ -1,0 +1,7 @@
+(
+"target" -> "libperlx-maybe-perl"
+"deps" -> { "libmodule-manifest-skip-perl" }
+"mode" -> "apt"
+"version" -> "1.201-1.1"
+"url" -> "https://metacpan.org/release/PerlX-Maybe"
+)

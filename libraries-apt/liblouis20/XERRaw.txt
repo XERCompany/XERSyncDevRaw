@@ -1,0 +1,7 @@
+(
+"target" -> "liblouis20"
+"deps" -> { "libc6"; "liblouis-data" }
+"mode" -> "apt"
+"version" -> "3.20.0-2ubuntu0.2"
+"url" -> "http://liblouis.org/"
+)

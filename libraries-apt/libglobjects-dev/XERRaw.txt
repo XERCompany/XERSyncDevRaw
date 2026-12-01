@@ -1,0 +1,7 @@
+(
+"target" -> "libglobjects-dev"
+"deps" -> { "libglbinding-dev"; "libglobjects1" }
+"mode" -> "apt"
+"version" -> "1.1.0-3build1"
+"url" -> "https://github.com/cginternals/globjects"
+)

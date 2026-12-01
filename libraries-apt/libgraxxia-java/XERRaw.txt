@@ -1,0 +1,7 @@
+(
+"target" -> "libgraxxia-java"
+"deps" -> { "libcommons-math3-java"; "libgroovycsv-java" }
+"mode" -> "apt"
+"version" -> "1.0~20150714-2"
+"url" -> "http://graxxia.org"
+)

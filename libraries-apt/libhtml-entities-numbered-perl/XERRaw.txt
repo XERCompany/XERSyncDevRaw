@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-entities-numbered-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.04-2"
+"url" -> "http://metacpan.org/release/HTML-Entities-Numbered/"
+)

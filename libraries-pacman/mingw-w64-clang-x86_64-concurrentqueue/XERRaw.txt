@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-concurrentqueue"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.0.5-1"
+"url" -> "https://github.com/cameron314/concurrentqueue"
+)

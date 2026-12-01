@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-some-prof"
+"deps" -> { "libghc-some-dev" }
+"mode" -> "apt"
+"version" -> "1.0.1-2build2"
+"url" -> "https://github.com/phadej/some"
+)

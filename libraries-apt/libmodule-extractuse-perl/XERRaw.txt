@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-extractuse-perl"
+"deps" -> { "libparse-recdescent-perl"; "libpod-strip-perl" }
+"mode" -> "apt"
+"version" -> "0.344-1"
+"url" -> "https://metacpan.org/release/Module-ExtractUse"
+)

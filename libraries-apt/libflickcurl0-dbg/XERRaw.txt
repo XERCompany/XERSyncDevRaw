@@ -1,0 +1,7 @@
+(
+"target" -> "libflickcurl0-dbg"
+"deps" -> { "libflickcurl0" }
+"mode" -> "apt"
+"version" -> "1.26-7"
+"url" -> "http://librdf.org/flickcurl/"
+)

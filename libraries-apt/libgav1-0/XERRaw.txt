@@ -1,0 +1,7 @@
+(
+"target" -> "libgav1-0"
+"deps" -> { "libabsl20210324"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.17.0-1build1"
+"url" -> "https://chromium.googlesource.com/codecs/libgav1/"
+)

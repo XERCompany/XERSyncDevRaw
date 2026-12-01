@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-xql-perl"
+"deps" -> { "libdate-manip-perl"; "libparse-yapp-perl"; "libxml-dom-perl"; "libxml-regexp-perl" }
+"mode" -> "apt"
+"version" -> "0.68-8ubuntu1"
+"url" -> "https://metacpan.org/release/XML-XQL"
+)

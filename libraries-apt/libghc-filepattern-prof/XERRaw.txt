@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-filepattern-prof"
+"deps" -> { "libghc-filepattern-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2-1build3"
+"url" -> "https://github.com/ndmitchell/filepattern#readme"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-dechpwd-perl"
+"deps" -> { "libc6"; "libdata-integer-perl"; "libdigest-crc-perl"; "libscalar-string-perl" }
+"mode" -> "apt"
+"version" -> "2.007-1~1build4"
+"url" -> "https://metacpan.org/release/Authen-DecHpwd"
+)

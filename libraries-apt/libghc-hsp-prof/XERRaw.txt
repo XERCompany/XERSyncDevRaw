@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hsp-prof"
+"deps" -> { "libghc-hsp-dev" }
+"mode" -> "apt"
+"version" -> "0.10.0-9build2"
+"url" -> "http://hub.darcs.net/nibro/hsp"
+)

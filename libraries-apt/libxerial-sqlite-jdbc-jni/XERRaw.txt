@@ -1,0 +1,7 @@
+(
+"target" -> "libxerial-sqlite-jdbc-jni"
+"deps" -> { "libc6"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "3.36.0.3+dfsg1-3"
+"url" -> "https://github.com/xerial/sqlite-jdbc"
+)

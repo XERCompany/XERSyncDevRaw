@@ -1,0 +1,7 @@
+(
+"target" -> "libskypat3"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.1.1-5"
+"url" -> "https://github.com/skymizer/SkyPat"
+)

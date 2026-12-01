@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-zxing-cpp"
+"deps" -> { "mingw-w64-clang-x86_64-zint" }
+"mode" -> "pacman"
+"version" -> "3.2.0-1"
+"url" -> "https://github.com/zxing-cpp/zxing-cpp"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmime-charset-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.012.2-1"
+"url" -> "https://metacpan.org/release/MIME-Charset"
+)

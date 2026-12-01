@@ -1,0 +1,7 @@
+(
+"target" -> "libdart-gui6.12"
+"deps" -> { "libassimp5"; "libc6"; "libdart-external-lodepng6.12"; "libdart-utils6.12"; "libdart6.12"; "libgcc-s1"; "libglu1-mesa"; "libglx0"; "libopengl0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

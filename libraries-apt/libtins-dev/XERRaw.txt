@@ -1,0 +1,7 @@
+(
+"target" -> "libtins-dev"
+"deps" -> { "libtins4.0"; "libpcap-dev" }
+"mode" -> "apt"
+"version" -> "4.0-1build2"
+"url" -> "https://libtins.github.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librime1"
+"deps" -> { "libboost-filesystem1.74.0"; "libc6"; "libcapnp-0.8.0"; "libgcc-s1"; "libgoogle-glog0v5"; "libleveldb1d"; "libmarisa0"; "libopencc1.1"; "libstdc++6"; "libyaml-cpp0.7" }
+"mode" -> "apt"
+"version" -> "1.7.3+dfsg3-2build2"
+"url" -> "https://github.com/rime/librime"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtasn1-6"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "4.18.0-4ubuntu0.2"
+"url" -> "https://www.gnu.org/software/libtasn1/"
+)

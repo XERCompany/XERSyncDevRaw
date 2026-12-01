@@ -1,0 +1,7 @@
+(
+"target" -> "libtumbler-1-dev"
+"deps" -> { "libglib2.0-dev"; "libtumbler-1-0" }
+"mode" -> "apt"
+"version" -> "4.16.0-1"
+"url" -> "https://docs.xfce.org/xfce/thunar/tumbler"
+)

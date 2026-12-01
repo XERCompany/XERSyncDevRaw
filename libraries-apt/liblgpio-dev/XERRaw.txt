@@ -1,0 +1,7 @@
+(
+"target" -> "liblgpio-dev"
+"deps" -> { "liblgpio1" }
+"mode" -> "apt"
+"version" -> "0.1.6.1-0ubuntu3"
+"url" -> "https://abyz.me.uk/lg"
+)

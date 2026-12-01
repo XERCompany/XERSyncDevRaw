@@ -1,0 +1,7 @@
+(
+"target" -> "libscram-java"
+"deps" -> { "libstringprep-java" }
+"mode" -> "apt"
+"version" -> "2.1-1"
+"url" -> "https://github.com/ongres/scram"
+)

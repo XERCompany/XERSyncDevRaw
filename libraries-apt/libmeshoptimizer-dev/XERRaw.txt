@@ -1,0 +1,7 @@
+(
+"target" -> "libmeshoptimizer-dev"
+"deps" -> { "libmeshoptimizer1d" }
+"mode" -> "apt"
+"version" -> "0.17+dfsg-1"
+"url" -> "https://github.com/zeux/meshoptimizer"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libangstrom-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.15.0-1build1"
+"url" -> "https://github.com/inhabitedtype/angstrom"
+)

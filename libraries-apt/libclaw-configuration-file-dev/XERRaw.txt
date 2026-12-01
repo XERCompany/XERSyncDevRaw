@@ -1,0 +1,7 @@
+(
+"target" -> "libclaw-configuration-file-dev"
+"deps" -> { "libclaw-configuration-file1v5"; "libclaw-dev" }
+"mode" -> "apt"
+"version" -> "1.7.4-2build1"
+"url" -> "http://libclaw.sourceforge.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnginx-mod-http-ndk"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.18.0-6ubuntu14"
+"url" -> "https://nginx.net"
+)

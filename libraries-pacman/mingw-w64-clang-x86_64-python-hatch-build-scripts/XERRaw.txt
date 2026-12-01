@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-hatch-build-scripts"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-hatchling"; "mingw-w64-clang-x86_64-python-pathspec" }
+"mode" -> "pacman"
+"version" -> "1.0.0-1"
+"url" -> "https://github.com/rmorshea/hatch-build-scripts"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libzopfli-dev"
+"deps" -> { "libzopfli1" }
+"mode" -> "apt"
+"version" -> "1.0.3-1build1"
+"url" -> "https://github.com/google/zopfli"
+)

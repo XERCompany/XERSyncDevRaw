@@ -1,0 +1,7 @@
+(
+"target" -> "libxtensor-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.23.10-15"
+"url" -> "https://github.com/xtensor-stack/xtensor"
+)

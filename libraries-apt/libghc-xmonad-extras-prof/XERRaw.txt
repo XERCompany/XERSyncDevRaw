@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-xmonad-extras-prof"
+"deps" -> { "libghc-xmonad-extras-dev" }
+"mode" -> "apt"
+"version" -> "0.15.2-1build2"
+"url" -> "https://github.com/xmonad/xmonad-extras"
+)

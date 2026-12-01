@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-cjose"
+"deps" -> { "mingw-w64-clang-x86_64-jansson"; "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "0.6.2.8-2"
+"url" -> "https://github.com/OpenIDC/cjose"
+)

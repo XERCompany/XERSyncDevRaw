@@ -1,0 +1,6 @@
+(
+"target" -> "librust-proc-macro-nested-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.3-2"
+)

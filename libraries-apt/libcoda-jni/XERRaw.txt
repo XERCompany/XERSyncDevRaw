@@ -1,0 +1,7 @@
+(
+"target" -> "libcoda-jni"
+"deps" -> { "libcoda-dev"; "libc6"; "libcoda15" }
+"mode" -> "apt"
+"version" -> "2.23.1-1"
+"url" -> "https://github.com/stcorp/coda"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libharfbuzz-gobject0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libharfbuzz0b" }
+"mode" -> "apt"
+"version" -> "2.7.4-1ubuntu3.2"
+"url" -> "https://www.freedesktop.org/wiki/Software/HarfBuzz"
+)

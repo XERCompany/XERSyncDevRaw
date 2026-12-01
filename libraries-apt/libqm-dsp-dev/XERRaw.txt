@@ -1,0 +1,7 @@
+(
+"target" -> "libqm-dsp-dev"
+"deps" -> { "libqm-dsp0" }
+"mode" -> "apt"
+"version" -> "1.7.1-5"
+"url" -> "https://code.soundsoftware.ac.uk/projects/qm-dsp"
+)

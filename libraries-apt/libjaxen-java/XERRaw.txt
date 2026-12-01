@@ -1,0 +1,7 @@
+(
+"target" -> "libjaxen-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1.6-4"
+"url" -> "https://github.com/codehaus/jaxen"
+)

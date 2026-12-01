@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-jdt-junit-core-java"
+"deps" -> { "libeclipse-jdt-junit-runtime-java"; "libeclipse-core-expressions-java"; "libeclipse-core-jobs-java"; "libeclipse-core-resources-java"; "libeclipse-core-runtime-java"; "libeclipse-debug-core-java"; "libeclipse-jdt-core-java"; "libeclipse-jdt-launching-java"; "libequinox-common-java"; "libequinox-frameworkadmin-java"; "libequinox-preferences-java"; "libequinox-registry-java"; "libequinox-simpleconfigurator-manipulator-java" }
+"mode" -> "apt"
+"version" -> "3.11.0+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/jdt/ui/"
+)

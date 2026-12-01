@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gitit-prof"
+"deps" -> { "libghc-gitit-dev" }
+"mode" -> "apt"
+"version" -> "0.13.0.0+dfsg-2build5"
+"url" -> "https://hackage.haskell.org/package/gitit"
+)

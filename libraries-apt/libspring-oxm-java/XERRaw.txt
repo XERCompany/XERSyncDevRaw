@@ -1,0 +1,7 @@
+(
+"target" -> "libspring-oxm-java"
+"deps" -> { "libspring-beans-java"; "libspring-context-java"; "libspring-core-java" }
+"mode" -> "apt"
+"version" -> "4.3.30-1"
+"url" -> "https://spring.io/projects/spring-framework"
+)

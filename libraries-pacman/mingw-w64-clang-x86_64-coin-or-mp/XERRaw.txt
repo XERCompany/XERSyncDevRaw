@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-coin-or-mp"
+"deps" -> { "mingw-w64-clang-x86_64-coin-or-cbc"; "mingw-w64-clang-x86_64-coin-or-cgl"; "mingw-w64-clang-x86_64-coin-or-clp"; "mingw-w64-clang-x86_64-coin-or-coinutils" }
+"mode" -> "pacman"
+"version" -> "1.8.4-3"
+"url" -> "https://github.com/coin-or/CoinMP"
+)

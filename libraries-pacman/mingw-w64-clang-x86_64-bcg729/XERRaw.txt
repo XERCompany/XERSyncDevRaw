@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-bcg729"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.1.2-2"
+"url" -> "https://www.linphone.org/technical-corner/bcg729/overview"
+)

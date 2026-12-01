@@ -1,0 +1,7 @@
+(
+"target" -> "libi2c-dev"
+"deps" -> { "libi2c0" }
+"mode" -> "apt"
+"version" -> "4.3-2build1"
+"url" -> "https://www.kernel.org/pub/software/utils/i2c-tools/"
+)

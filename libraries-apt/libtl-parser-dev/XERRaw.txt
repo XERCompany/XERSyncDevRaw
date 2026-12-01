@@ -1,0 +1,7 @@
+(
+"target" -> "libtl-parser-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.0+git20180215.f49077de-4.1"
+"url" -> "https://github.com/vysheng/tl-parser"
+)

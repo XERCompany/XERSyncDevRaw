@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-perl"
+"deps" -> { "libfilter-perl"; "libio-pipely-perl" }
+"mode" -> "apt"
+"version" -> "2:1.3680-1"
+"url" -> "https://metacpan.org/release/POE"
+)

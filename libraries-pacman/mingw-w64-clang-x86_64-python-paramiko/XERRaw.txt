@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-paramiko"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-bcrypt"; "mingw-w64-clang-x86_64-python-cryptography"; "mingw-w64-clang-x86_64-python-invoke"; "mingw-w64-clang-x86_64-python-pynacl" }
+"mode" -> "pacman"
+"version" -> "5.1.0-1"
+"url" -> "https://www.paramiko.org/"
+)

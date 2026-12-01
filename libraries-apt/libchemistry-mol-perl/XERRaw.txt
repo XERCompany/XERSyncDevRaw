@@ -1,0 +1,7 @@
+(
+"target" -> "libchemistry-mol-perl"
+"deps" -> { "libio-string-perl"; "libmath-vectorreal-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.38-2"
+"url" -> "https://metacpan.org/release/Chemistry-Mol"
+)

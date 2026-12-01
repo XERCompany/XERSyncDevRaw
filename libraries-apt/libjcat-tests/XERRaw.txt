@@ -1,0 +1,7 @@
+(
+"target" -> "libjcat-tests"
+"deps" -> { "libjcat1"; "libc6"; "libglib2.0-0"; "libgnutls30"; "libgpg-error0"; "libgpgme11"; "libjson-glib-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.1.9-1"
+"url" -> "https://github.com/hughsie/libjcat"
+)

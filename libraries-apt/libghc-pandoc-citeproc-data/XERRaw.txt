@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pandoc-citeproc-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.17.0.1-1build5"
+"url" -> "https://github.com/jgm/pandoc-citeproc"
+)

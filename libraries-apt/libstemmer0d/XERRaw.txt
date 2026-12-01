@@ -1,0 +1,7 @@
+(
+"target" -> "libstemmer0d"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.2.0-1build1"
+"url" -> "https://snowballstem.org/"
+)

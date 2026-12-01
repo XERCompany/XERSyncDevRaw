@@ -1,0 +1,7 @@
+(
+"target" -> "libnginx-mod-http-geoip2"
+"deps" -> { "libc6"; "libmaxminddb0" }
+"mode" -> "apt"
+"version" -> "1.18.0-6ubuntu14.24"
+"url" -> "https://nginx.net"
+)

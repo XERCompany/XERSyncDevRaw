@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-here-prof"
+"deps" -> { "libghc-here-dev" }
+"mode" -> "apt"
+"version" -> "1.2.13-5build4"
+"url" -> "https://github.com/tmhedberg/here"
+)

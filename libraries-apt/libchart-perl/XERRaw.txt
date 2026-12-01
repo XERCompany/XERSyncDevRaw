@@ -1,0 +1,7 @@
+(
+"target" -> "libchart-perl"
+"deps" -> { "libgd-perl" }
+"mode" -> "apt"
+"version" -> "2.4.10ds1-2.1"
+"url" -> "https://metacpan.org/release/Chart"
+)

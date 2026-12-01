@@ -1,0 +1,7 @@
+(
+"target" -> "libfennec-lite-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4-2.1"
+"url" -> "https://metacpan.org/release/Fennec-Lite"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnormaliz3"
+"deps" -> { "libc6"; "libflint-2.8.4"; "libgcc-s1"; "libgmp10"; "libgmpxx4ldbl"; "libgomp1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.8.9+ds-1"
+"url" -> "https://www.normaliz.uni-osnabrueck.de/"
+)

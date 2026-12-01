@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ansi-terminal-prof"
+"deps" -> { "libghc-ansi-terminal-dev" }
+"mode" -> "apt"
+"version" -> "0.10.3-1build2"
+"url" -> "https://github.com/feuerbach/ansi-terminal"
+)

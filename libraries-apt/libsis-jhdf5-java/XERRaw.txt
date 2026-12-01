@@ -1,0 +1,7 @@
+(
+"target" -> "libsis-jhdf5-java"
+"deps" -> { "libargs4j-java"; "libcommons-io-java"; "libcommons-lang3-java"; "libsis-base-java"; "libsis-jhdf5-jni" }
+"mode" -> "apt"
+"version" -> "19.04.0+dfsg-4"
+"url" -> "https://sissource.ethz.ch/sispub/jhdf5"
+)

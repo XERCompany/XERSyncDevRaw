@@ -1,0 +1,7 @@
+(
+"target" -> "libcoin80c"
+"deps" -> { "libc6"; "libexpat1"; "libgcc-s1"; "libglx0"; "libopengl0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.0.0+ds-2"
+"url" -> "https://github.com/coin3d"
+)

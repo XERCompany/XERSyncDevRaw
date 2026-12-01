@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-locale-passthrough-perl"
+"deps" -> { "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.001-1.1"
+"url" -> "https://metacpan.org/release/MooX-Locale-Passthrough"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libreactor-core-java"
+"deps" -> { "libdisruptor-java"; "libgs-collections-java"; "libnetty-java"; "libreactive-streams-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.0.8-1"
+"url" -> "http://projectreactor.io"
+)

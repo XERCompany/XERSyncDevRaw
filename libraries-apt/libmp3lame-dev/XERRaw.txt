@@ -1,0 +1,7 @@
+(
+"target" -> "libmp3lame-dev"
+"deps" -> { "libmp3lame0" }
+"mode" -> "apt"
+"version" -> "3.100-3build2"
+"url" -> "http://lame.sourceforge.net/"
+)

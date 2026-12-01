@@ -1,0 +1,7 @@
+(
+"target" -> "libsasl2-modules-kdexoauth2"
+"deps" -> { "libkpimgapi-data"; "libc6" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/libkgapi"
+)

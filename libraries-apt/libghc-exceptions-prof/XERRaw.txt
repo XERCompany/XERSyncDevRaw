@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-exceptions-prof"
+"deps" -> { "libghc-exceptions-dev" }
+"mode" -> "apt"
+"version" -> "0.10.4-1build2"
+"url" -> "http://github.com/ekmett/exceptions/"
+)

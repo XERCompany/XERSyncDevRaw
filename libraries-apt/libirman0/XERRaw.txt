@@ -1,0 +1,7 @@
+(
+"target" -> "libirman0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.5.2-5"
+"url" -> "https://sourceforge.net/projects/libirman/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liboglappth2"
+"deps" -> { "libc6"; "libgcc-s1"; "libgl1"; "libglu1-mesa"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.0-2ubuntu2"
+"url" -> "http://bioinformatics.org/ghemical/ghemical/"
+)

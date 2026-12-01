@@ -1,0 +1,7 @@
+(
+"target" -> "libvecmath-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5.2-7"
+"url" -> "https://tracker.debian.org/pkg/vecmath"
+)

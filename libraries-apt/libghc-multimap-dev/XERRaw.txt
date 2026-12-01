@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-multimap-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.2.1-3build2"
+"url" -> "http://hub.darcs.net/scravy/multimap"
+)

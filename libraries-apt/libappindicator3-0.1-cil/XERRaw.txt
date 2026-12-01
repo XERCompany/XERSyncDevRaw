@@ -1,0 +1,7 @@
+(
+"target" -> "libappindicator3-0.1-cil"
+"deps" -> { "libayatana-appindicator3-1"; "libglib3.0-cil"; "libgtk3.0-cil"; "libmono-corlib4.5-cil" }
+"mode" -> "apt"
+"version" -> "12.10.0+git20151221-5.1"
+"url" -> "https://github.com/stsundermann/appindicator-sharp/"
+)

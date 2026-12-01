@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-easing"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "12-3"
+"url" -> "http://gsgd.co.uk/sandbox/jquery/easing"
+)

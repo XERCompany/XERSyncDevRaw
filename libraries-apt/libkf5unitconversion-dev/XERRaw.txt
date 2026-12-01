@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5unitconversion-dev"
+"deps" -> { "libkf5i18n-dev"; "libkf5unitconversion5" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kunitconversion"
+)

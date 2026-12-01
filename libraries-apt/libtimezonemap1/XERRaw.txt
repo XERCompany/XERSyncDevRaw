@@ -1,0 +1,7 @@
+(
+"target" -> "libtimezonemap1"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libjson-glib-1.0-0"; "libsoup2.4-1"; "libtimezonemap-data" }
+"mode" -> "apt"
+"version" -> "0.4.6-2build2"
+"url" -> "https://launchpad.net/timezonemap"
+)

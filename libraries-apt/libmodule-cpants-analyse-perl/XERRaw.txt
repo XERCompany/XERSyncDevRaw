@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-cpants-analyse-perl"
+"deps" -> { "libarchive-any-lite-perl"; "libarray-diff-perl"; "libclass-accessor-perl"; "libcpan-distnameinfo-perl"; "libcpan-meta-yaml-perl"; "libdata-binary-perl"; "libfile-find-object-perl"; "libmodule-extractuse-perl"; "libmodule-find-perl"; "libmodule-pluggable-perl"; "libperl-prereqscanner-notquitelite-perl"; "libreadonly-perl"; "libscalar-list-utils-perl"; "libsoftware-license-perl" }
+"mode" -> "apt"
+"version" -> "1.01-1"
+"url" -> "https://metacpan.org/release/Module-CPANTS-Analyse"
+)

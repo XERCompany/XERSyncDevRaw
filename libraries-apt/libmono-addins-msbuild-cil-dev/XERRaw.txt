@@ -1,0 +1,7 @@
+(
+"target" -> "libmono-addins-msbuild-cil-dev"
+"deps" -> { "libmono-addins-msbuild0.2-cil"; "libmono-addins-cil-dev" }
+"mode" -> "apt"
+"version" -> "1.0+git20130406.adcd75b-4"
+"url" -> "http://www.mono-project.com/Mono.Addins"
+)

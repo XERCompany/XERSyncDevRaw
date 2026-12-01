@@ -1,0 +1,7 @@
+(
+"target" -> "libmptcpd3-dev"
+"deps" -> { "libmptcpd3" }
+"mode" -> "apt"
+"version" -> "0.9-1"
+"url" -> "https://github.com/intel/mptcpd"
+)

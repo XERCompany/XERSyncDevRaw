@@ -1,0 +1,7 @@
+(
+"target" -> "libgfal2-dev"
+"deps" -> { "libgfal2-2"; "libgfal-transfer2"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "2.20.3-1"
+"url" -> "https://dmc-docs.web.cern.ch/dmc-docs/gfal2/gfal2.html"
+)

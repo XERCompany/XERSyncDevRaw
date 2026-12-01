@@ -1,0 +1,7 @@
+(
+"target" -> "libpfs-dev"
+"deps" -> { "libpfs2" }
+"mode" -> "apt"
+"version" -> "2.2.0-2"
+"url" -> "http://pfstools.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-duo"
+"deps" -> { "libc6"; "libduo3"; "libpam0g"; "libpam-runtime" }
+"mode" -> "apt"
+"version" -> "1.11.3-1build1"
+"url" -> "https://github.com/duosecurity/duo_unix"
+)

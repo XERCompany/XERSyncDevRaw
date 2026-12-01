@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-src-exts-util-prof"
+"deps" -> { "libghc-src-exts-util-dev" }
+"mode" -> "apt"
+"version" -> "0.2.5-2build4"
+"url" -> "https://github.com/pepeiborra/haskell-src-exts-util"
+)

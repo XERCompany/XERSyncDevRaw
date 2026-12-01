@@ -1,0 +1,7 @@
+(
+"target" -> "libjgraph-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.12.4.2+dfsg-5.1"
+"url" -> "https://github.com/jgraph/jgraphx"
+)

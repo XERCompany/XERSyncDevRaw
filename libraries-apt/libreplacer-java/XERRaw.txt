@@ -1,0 +1,7 @@
+(
+"target" -> "libreplacer-java"
+"deps" -> { "libcommons-io-java"; "libcommons-lang-java"; "libmaven3-core-java"; "libxerces2-java" }
+"mode" -> "apt"
+"version" -> "1.5.3-3"
+"url" -> "http://code.google.com/p/maven-replacer-plugin"
+)

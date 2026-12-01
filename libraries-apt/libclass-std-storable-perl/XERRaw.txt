@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-std-storable-perl"
+"deps" -> { "libclass-std-perl" }
+"mode" -> "apt"
+"version" -> "0.0.1-2.1"
+"url" -> "https://metacpan.org/release/Class-Std-Storable"
+)

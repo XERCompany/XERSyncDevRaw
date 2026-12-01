@@ -1,0 +1,7 @@
+(
+"target" -> "libarray-iterator-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.131-1"
+"url" -> "https://metacpan.org/release/Array-Iterator"
+)

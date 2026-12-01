@@ -1,0 +1,6 @@
+(
+"target" -> "libcmtspeechdata0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.1.1+git20160721~8efc468-2.1"
+)

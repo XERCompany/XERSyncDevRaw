@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-angularjs-smart-table"
+"deps" -> { "libjs-angularjs" }
+"mode" -> "apt"
+"version" -> "1.4.13-2"
+"url" -> "https://github.com/lorenzofox3/Smart-Table"
+)

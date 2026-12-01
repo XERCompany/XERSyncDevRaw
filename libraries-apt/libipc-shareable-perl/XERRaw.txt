@@ -1,0 +1,7 @@
+(
+"target" -> "libipc-shareable-perl"
+"deps" -> { "libjson-perl"; "libstring-crc32-perl" }
+"mode" -> "apt"
+"version" -> "1.06-2"
+"url" -> "https://metacpan.org/release/IPC-Shareable"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libatk1.0-dev"
+"deps" -> { "libatk1.0-0"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "2.36.0-3build1"
+"url" -> "https://wiki.gnome.org/Accessibility"
+)

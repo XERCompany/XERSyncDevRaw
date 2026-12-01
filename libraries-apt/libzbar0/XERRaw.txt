@@ -1,0 +1,7 @@
+(
+"target" -> "libzbar0"
+"deps" -> { "libc6"; "libdbus-1-3"; "libjpeg8"; "libv4l-0"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "0.23.92-4build2"
+"url" -> "https://github.com/mchehab/zbar"
+)

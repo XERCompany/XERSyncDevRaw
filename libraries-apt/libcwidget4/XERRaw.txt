@@ -1,0 +1,7 @@
+(
+"target" -> "libcwidget4"
+"deps" -> { "libc6"; "libgcc-s1"; "libncursesw6"; "libsigc++-2.0-0v5"; "libstdc++6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "0.5.18-5build1"
+"url" -> "https://salsa.debian.org/cwidget-team/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libogre-1.9-dev"
+"deps" -> { "libogre-1.9.0v5"; "libboost-dev"; "libboost-thread-dev" }
+"mode" -> "apt"
+"version" -> "1.9.0+dfsg1-12.1ubuntu1"
+"url" -> "https://ogre3d.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libliggghts3"
+"deps" -> { "libc6"; "libgcc-s1"; "libjpeg8"; "libopenmpi3"; "libstdc++6"; "libvtk9.1" }
+"mode" -> "apt"
+"version" -> "3.8.0+repack1-9build1"
+"url" -> "http://www.liggghts.com/"
+)

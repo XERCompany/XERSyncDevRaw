@@ -1,0 +1,7 @@
+(
+"target" -> "libavdevice58"
+"deps" -> { "libasound2"; "libavc1394-0"; "libavcodec58"; "libavfilter7"; "libavformat58"; "libavutil56"; "libc6"; "libcaca0"; "libcdio-cdda2"; "libcdio-paranoia2"; "libdc1394-25"; "libdrm2"; "libgl1"; "libiec61883-0"; "libjack-jackd2-0"; "libopenal1"; "libpulse0"; "libraw1394-11"; "libsdl2-2.0-0"; "libsndio7.0"; "libx11-6"; "libxcb-shape0"; "libxcb-shm0"; "libxcb-xfixes0"; "libxcb1"; "libxext6"; "libxv1" }
+"mode" -> "apt"
+"version" -> "7:4.4.1-3ubuntu5"
+"url" -> "https://ffmpeg.org/"
+)

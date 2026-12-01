@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-olm"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.2.10~dfsg-6ubuntu1"
+"url" -> "https://gitlab.matrix.org/matrix-org/olm/"
+)

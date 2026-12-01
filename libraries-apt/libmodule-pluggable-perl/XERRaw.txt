@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-pluggable-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.2-1"
+"url" -> "https://metacpan.org/release/Module-Pluggable"
+)

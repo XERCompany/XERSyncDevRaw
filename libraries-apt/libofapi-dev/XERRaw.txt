@@ -1,0 +1,6 @@
+(
+"target" -> "libofapi-dev"
+"deps" -> { "libofapi0" }
+"mode" -> "apt"
+"version" -> "0git20070620-9"
+)

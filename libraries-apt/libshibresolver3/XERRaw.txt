@@ -1,0 +1,6 @@
+(
+"target" -> "libshibresolver3"
+"deps" -> { "libc6"; "libgcc-s1"; "libgssapi-krb5-2"; "liblog4shib2"; "libsaml12"; "libshibsp10"; "libstdc++6"; "libxerces-c3.2"; "libxmltooling10" }
+"mode" -> "apt"
+"version" -> "3.1.0-3ubuntu1"
+)

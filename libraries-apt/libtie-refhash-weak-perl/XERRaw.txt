@@ -1,0 +1,7 @@
+(
+"target" -> "libtie-refhash-weak-perl"
+"deps" -> { "libtask-weaken-perl"; "libvariable-magic-perl" }
+"mode" -> "apt"
+"version" -> "0.09-2.1"
+"url" -> "https://metacpan.org/release/Tie-RefHash-Weak"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-talkatu"
+"deps" -> { "mingw-w64-clang-x86_64-gtk4"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gumbo-parser"; "mingw-w64-clang-x86_64-cmark"; "mingw-w64-clang-x86_64-gspell" }
+"mode" -> "pacman"
+"version" -> "0.2.1.r509.42ce88fc5ee3-3"
+"url" -> "https://keep.imfreedom.org/talkatu/talkatu"
+)

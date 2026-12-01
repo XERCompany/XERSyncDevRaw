@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-validator-java"
+"deps" -> { "libcommons-beanutils-java"; "libcommons-collections3-java"; "libcommons-digester-java"; "libcommons-logging-java" }
+"mode" -> "apt"
+"version" -> "1:1.6-2"
+"url" -> "http://commons.apache.org/validator/"
+)

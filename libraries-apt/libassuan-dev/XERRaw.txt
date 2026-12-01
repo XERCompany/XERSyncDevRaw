@@ -1,0 +1,7 @@
+(
+"target" -> "libassuan-dev"
+"deps" -> { "libassuan0"; "libgpg-error-dev" }
+"mode" -> "apt"
+"version" -> "2.5.5-1build1"
+"url" -> "https://www.gnupg.org/related_software/libassuan/index.html"
+)

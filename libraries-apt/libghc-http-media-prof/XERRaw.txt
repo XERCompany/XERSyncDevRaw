@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-http-media-prof"
+"deps" -> { "libghc-http-media-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0.0-2build2"
+"url" -> "https://github.com/zmthy/http-media"
+)

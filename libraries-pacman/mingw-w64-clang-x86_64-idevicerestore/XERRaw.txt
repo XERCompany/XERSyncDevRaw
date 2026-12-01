@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-idevicerestore"
+"deps" -> { "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-libimobiledevice"; "mingw-w64-clang-x86_64-libirecovery"; "mingw-w64-clang-x86_64-libzip"; "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "1.0.0-6"
+"url" -> "https://www.libimobiledevice.org/"
+)

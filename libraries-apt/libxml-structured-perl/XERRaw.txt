@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-structured-perl"
+"deps" -> { "libxml-parser-perl" }
+"mode" -> "apt"
+"version" -> "1.01-3"
+"url" -> "https://metacpan.org/release/XML-Structured"
+)

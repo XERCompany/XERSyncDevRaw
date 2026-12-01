@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-dbh-perl"
+"deps" -> { "libcgi-application-perl"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "4.04-2"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-DBH"
+)

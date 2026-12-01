@@ -1,0 +1,7 @@
+(
+"target" -> "libdde-network-utils-dev"
+"deps" -> { "libdde-network-utils1" }
+"mode" -> "apt"
+"version" -> "5.4.13-1"
+"url" -> "https://github.com/linuxdeepin/dde-network-utils"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libucto5"
+"deps" -> { "libc6"; "libexttextcat-2.0-0"; "libfolia14"; "libgcc-s1"; "libgomp1"; "libicu70"; "libstdc++6"; "libticcutils8" }
+"mode" -> "apt"
+"version" -> "0.21.1-2build2"
+"url" -> "http://languagemachines.github.io/ucto/"
+)

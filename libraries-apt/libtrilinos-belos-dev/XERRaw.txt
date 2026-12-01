@@ -1,0 +1,7 @@
+(
+"target" -> "libtrilinos-belos-dev"
+"deps" -> { "libtrilinos-belos-13.2" }
+"mode" -> "apt"
+"version" -> "13.2.0-1ubuntu1"
+"url" -> "https://trilinos.github.io/"
+)

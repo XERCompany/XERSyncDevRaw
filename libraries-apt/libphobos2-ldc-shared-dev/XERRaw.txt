@@ -1,0 +1,7 @@
+(
+"target" -> "libphobos2-ldc-shared-dev"
+"deps" -> { "libphobos2-ldc-shared98"; "libc6"; "libgcc-s1" }
+"mode" -> "apt"
+"version" -> "1:1.28.0-1ubuntu1"
+"url" -> "https://github.com/ldc-developers/ldc"
+)

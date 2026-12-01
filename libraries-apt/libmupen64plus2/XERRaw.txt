@@ -1,0 +1,7 @@
+(
+"target" -> "libmupen64plus2"
+"deps" -> { "libc6"; "libfreetype6"; "libgcc-s1"; "libgl1"; "libglu1-mesa"; "libminizip1"; "libpng16-16"; "libsdl2-2.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.5-8"
+"url" -> "http://mupen64plus.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdirectfb-extra"
+"deps" -> { "libdirectfb-1.7-7"; "libc6"; "libdrm2"; "libegl1"; "libfreetype6"; "libgbm1"; "libgl1"; "libgles2"; "libjpeg8"; "libpng16-16"; "libx11-6"; "libxext6" }
+"mode" -> "apt"
+"version" -> "1.7.7-9build1"
+"url" -> "http://www.directfb.net"
+)

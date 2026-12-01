@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5scxml5-dev"
+"deps" -> { "libqt5scxml5"; "libqt5scxml5-bin" }
+"mode" -> "apt"
+"version" -> "5.15.3-1"
+"url" -> "https://doc.qt.io/qt-5/qtscxml-index.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libappmenu-gtk-parser-dev-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.6-2"
+"url" -> "https://github.com/rilian-la-te/vala-panel-appmenu/tree/master/subprojects/appmenu-gtk-module"
+)

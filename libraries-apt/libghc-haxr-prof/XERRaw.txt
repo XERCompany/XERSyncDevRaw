@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-haxr-prof"
+"deps" -> { "libghc-haxr-dev" }
+"mode" -> "apt"
+"version" -> "3000.11.4.1-1build4"
+"url" -> "http://www.haskell.org/haskellwiki/HaXR"
+)

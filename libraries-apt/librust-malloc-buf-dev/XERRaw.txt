@@ -1,0 +1,6 @@
+(
+"target" -> "librust-malloc-buf-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-2"
+)

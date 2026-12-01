@@ -1,0 +1,7 @@
+(
+"target" -> "libx32stdc++-9-dev"
+"deps" -> { "libx32gcc-9-dev"; "libx32stdc++6"; "libstdc++-9-dev" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

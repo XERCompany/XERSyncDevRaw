@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-scikit-build"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-distro"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-setuptools"; "mingw-w64-clang-x86_64-python-wheel"; "mingw-w64-clang-x86_64-cmake" }
+"mode" -> "pacman"
+"version" -> "0.19.1-1"
+"url" -> "https://github.com/scikit-build/scikit-build"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-effects-perl"
+"deps" -> { "libtest-trap-perl" }
+"mode" -> "apt"
+"version" -> "0.001005-2"
+"url" -> "https://metacpan.org/release/Test-Effects"
+)

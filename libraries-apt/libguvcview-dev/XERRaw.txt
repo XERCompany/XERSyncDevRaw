@@ -1,0 +1,7 @@
+(
+"target" -> "libguvcview-dev"
+"deps" -> { "libguvcview-2.0-2" }
+"mode" -> "apt"
+"version" -> "2.0.7-2-1"
+"url" -> "http://guvcview.sourceforge.net/"
+)

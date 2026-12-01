@@ -1,0 +1,7 @@
+(
+"target" -> "libcache-historical-perl"
+"deps" -> { "libdbd-sqlite3-perl"; "libdbi-perl"; "liblog-log4perl-perl"; "librose-db-object-perl"; "librose-db-perl" }
+"mode" -> "apt"
+"version" -> "0.05-2.1"
+"url" -> "https://metacpan.org/release/Cache-Historical"
+)

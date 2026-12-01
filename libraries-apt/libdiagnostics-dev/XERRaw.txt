@@ -1,0 +1,7 @@
+(
+"target" -> "libdiagnostics-dev"
+"deps" -> { "libdiagnostics0" }
+"mode" -> "apt"
+"version" -> "0.3.3-12.2build1"
+"url" -> "http://forsyte.at/software/diagnostics"
+)

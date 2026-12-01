@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-termkey-perl"
+"deps" -> { "libc6"; "libtermkey1" }
+"mode" -> "apt"
+"version" -> "0.17-1build3"
+"url" -> "https://metacpan.org/release/Term-TermKey"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-chai"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.3.6~ds1+~cs9.7.12-2"
+"url" -> "https://chaijs.com"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librtf-document-perl"
+"deps" -> { "libconvert-units-perl" }
+"mode" -> "apt"
+"version" -> "0.64-11.1"
+"url" -> "http://backpan.perl.org/modules/by-authors/id/R/RR/RRWO/"
+)

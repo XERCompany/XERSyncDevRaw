@@ -1,0 +1,7 @@
+(
+"target" -> "libsub-exporter-globexporter-perl"
+"deps" -> { "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.005-1"
+"url" -> "https://metacpan.org/release/Sub-Exporter-GlobExporter"
+)

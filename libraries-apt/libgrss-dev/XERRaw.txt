@@ -1,0 +1,6 @@
+(
+"target" -> "libgrss-dev"
+"deps" -> { "libgrss0"; "libxml2-dev"; "libsoup2.4-dev" }
+"mode" -> "apt"
+"version" -> "0.7.0-2"
+)

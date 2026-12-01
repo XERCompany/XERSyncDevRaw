@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-conduit-extra-prof"
+"deps" -> { "libghc-conduit-extra-dev" }
+"mode" -> "apt"
+"version" -> "1.3.5-1build4"
+"url" -> "http://github.com/snoyberg/conduit"
+)

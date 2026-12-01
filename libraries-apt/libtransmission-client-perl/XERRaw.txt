@@ -1,0 +1,7 @@
+(
+"target" -> "libtransmission-client-perl"
+"deps" -> { "libdatetime-perl"; "libjson-maybexs-perl"; "libjson-perl"; "liblist-moreutils-perl"; "libmoose-perl"; "libmoosex-types-perl"; "libsub-exporter-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.0806-1"
+"url" -> "https://metacpan.org/release/Transmission-Client"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnng-dev"
+"deps" -> { "libnng1"; "libmbedtls-dev" }
+"mode" -> "apt"
+"version" -> "1.5.2-1build1"
+"url" -> "https://nng.nanomsg.org/"
+)

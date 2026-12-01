@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-ipaddr-perl"
+"deps" -> { "libnetaddr-ip-perl"; "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "0.03-1.1"
+"url" -> "https://metacpan.org/release/Template-Plugin-IPAddr"
+)

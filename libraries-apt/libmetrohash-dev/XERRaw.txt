@@ -1,0 +1,7 @@
+(
+"target" -> "libmetrohash-dev"
+"deps" -> { "libmetrohash1" }
+"mode" -> "apt"
+"version" -> "1.1.3-4build1"
+"url" -> "https://github.com/jandrewrogers/MetroHash"
+)

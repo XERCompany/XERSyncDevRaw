@@ -1,0 +1,7 @@
+(
+"target" -> "libusbauth-configparser1"
+"deps" -> { "libc6"; "libudev1" }
+"mode" -> "apt"
+"version" -> "1.0.3-1"
+"url" -> "https://github.com/kochstefan/usbauth-all/tree/master/libusbauth-configparser"
+)

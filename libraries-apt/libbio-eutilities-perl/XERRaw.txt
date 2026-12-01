@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-eutilities-perl"
+"deps" -> { "libbio-asn1-entrezgene-perl"; "libbio-perl-perl"; "libhttp-message-perl"; "libtext-csv-perl"; "liburi-perl"; "libwww-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "1.77-1"
+"url" -> "https://metacpan.org/release/Bio-EUtilities"
+)

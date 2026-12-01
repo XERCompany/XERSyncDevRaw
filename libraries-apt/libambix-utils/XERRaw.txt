@@ -1,0 +1,7 @@
+(
+"target" -> "libambix-utils"
+"deps" -> { "libambix0"; "libc6"; "libjack-jackd2-0"; "libsamplerate0"; "libsndfile1" }
+"mode" -> "apt"
+"version" -> "0.1.1-3"
+"url" -> "https://ambisonics.iem.at/xchange/format"
+)

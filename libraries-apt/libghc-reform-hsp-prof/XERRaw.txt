@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-reform-hsp-prof"
+"deps" -> { "libghc-reform-hsp-dev" }
+"mode" -> "apt"
+"version" -> "0.2.7.2-1build4"
+"url" -> "http://www.happstack.com/"
+)

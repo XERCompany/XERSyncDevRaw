@@ -1,0 +1,7 @@
+(
+"target" -> "libcpg4"
+"deps" -> { "libc6"; "libcorosync-common4"; "libqb100" }
+"mode" -> "apt"
+"version" -> "3.1.6-1ubuntu1.2"
+"url" -> "https://corosync.github.io/corosync/"
+)

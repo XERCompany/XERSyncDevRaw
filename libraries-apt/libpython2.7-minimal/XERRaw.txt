@@ -1,0 +1,6 @@
+(
+"target" -> "libpython2.7-minimal"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.7.18-13ubuntu1"
+)

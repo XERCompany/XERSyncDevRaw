@@ -1,0 +1,6 @@
+(
+"target" -> "librust-data-encoding-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.2-1"
+)

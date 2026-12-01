@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-captcha-perl"
+"deps" -> { "libcatalyst-plugin-session-perl"; "libcatalyst-perl"; "libgd-securityimage-perl"; "libhttp-date-perl" }
+"mode" -> "apt"
+"version" -> "0.04-3"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Captcha"
+)

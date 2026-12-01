@@ -1,0 +1,7 @@
+(
+"target" -> "libmathic-dev"
+"deps" -> { "libmathic0v5" }
+"mode" -> "apt"
+"version" -> "1.0~git20220218-1"
+"url" -> "https://github.com/Macaulay2/mathic"
+)

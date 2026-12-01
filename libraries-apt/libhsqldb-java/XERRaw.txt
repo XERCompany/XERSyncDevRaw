@@ -1,0 +1,7 @@
+(
+"target" -> "libhsqldb-java"
+"deps" -> { "libservlet-api-java" }
+"mode" -> "apt"
+"version" -> "2.6.1-1"
+"url" -> "http://hsqldb.org/"
+)

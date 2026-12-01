@@ -1,0 +1,7 @@
+(
+"target" -> "libwin32-exe-perl"
+"deps" -> { "libparse-binary-perl"; "libxml-parser-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.17-2"
+"url" -> "https://metacpan.org/release/Win32-Exe"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libustr-dev"
+"deps" -> { "libustr-1.0-1"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "1.0.4-6"
+"url" -> "http://www.and.org/ustr/"
+)

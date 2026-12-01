@@ -1,0 +1,7 @@
+(
+"target" -> "libopenlibm3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.7.0+dfsg-2"
+"url" -> "https://github.com/JuliaMath/openlibm"
+)

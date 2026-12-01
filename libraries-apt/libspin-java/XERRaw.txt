@@ -1,0 +1,7 @@
+(
+"target" -> "libspin-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5+dfsg-8.1"
+"url" -> "http://spin.sourceforge.net"
+)

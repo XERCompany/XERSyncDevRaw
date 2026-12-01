@@ -1,0 +1,6 @@
+(
+"target" -> "librust-libgit2-sys-dev"
+"deps" -> { "libgit2-dev" }
+"mode" -> "apt"
+"version" -> "0.12.24-3"
+)

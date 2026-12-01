@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gst-plugin-opencv"
+"deps" -> { "mingw-w64-clang-x86_64-gst-plugins-base"; "mingw-w64-clang-x86_64-opencv" }
+"mode" -> "pacman"
+"version" -> "1.28.9-2"
+"url" -> "https://gstreamer.freedesktop.org/"
+)

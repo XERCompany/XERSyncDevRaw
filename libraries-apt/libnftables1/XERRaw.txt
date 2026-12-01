@@ -1,0 +1,7 @@
+(
+"target" -> "libnftables1"
+"deps" -> { "libc6"; "libgmp10"; "libjansson4"; "libmnl0"; "libnftnl11"; "libxtables12" }
+"mode" -> "apt"
+"version" -> "1.0.2-1ubuntu3.1"
+"url" -> "https://www.netfilter.org/"
+)

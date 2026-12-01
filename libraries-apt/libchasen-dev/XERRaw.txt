@@ -1,0 +1,7 @@
+(
+"target" -> "libchasen-dev"
+"deps" -> { "libchasen2"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "2.4.5-44build1"
+"url" -> "https://chasen-legacy.osdn.jp/"
+)

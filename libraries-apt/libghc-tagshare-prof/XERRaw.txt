@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-tagshare-prof"
+"deps" -> { "libghc-tagshare-dev" }
+"mode" -> "apt"
+"version" -> "0.0-5build2"
+)

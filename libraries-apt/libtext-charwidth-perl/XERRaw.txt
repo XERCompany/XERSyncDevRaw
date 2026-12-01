@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-charwidth-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.04-10build3"
+"url" -> "https://metacpan.org/release/Text-CharWidth"
+)

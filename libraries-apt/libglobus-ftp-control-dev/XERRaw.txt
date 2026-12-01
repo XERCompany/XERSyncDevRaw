@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-ftp-control-dev"
+"deps" -> { "libglobus-ftp-control1"; "libglobus-common-dev"; "libglobus-gss-assist-dev"; "libglobus-gssapi-gsi-dev"; "libglobus-io-dev"; "libglobus-xio-dev"; "libglobus-gssapi-error-dev" }
+"mode" -> "apt"
+"version" -> "9.7-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

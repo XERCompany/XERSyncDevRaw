@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5calendarutils-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/kcalutils"
+)

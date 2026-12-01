@@ -1,0 +1,7 @@
+(
+"target" -> "libgfal2-2"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libjson-c5"; "libldap-2.5-0"; "libpugixml1v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.20.3-1"
+"url" -> "https://dmc-docs.web.cern.ch/dmc-docs/gfal2/gfal2.html"
+)

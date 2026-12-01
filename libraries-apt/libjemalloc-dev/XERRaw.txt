@@ -1,0 +1,7 @@
+(
+"target" -> "libjemalloc-dev"
+"deps" -> { "libjemalloc2" }
+"mode" -> "apt"
+"version" -> "5.2.1-4ubuntu1"
+"url" -> "http://jemalloc.net/"
+)

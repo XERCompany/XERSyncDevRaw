@@ -1,0 +1,6 @@
+(
+"target" -> "libwebservice-musicbrainz-perl"
+"deps" -> { "libxml-libxml-perl"; "libwww-perl"; "libclass-accessor-perl"; "libmojolicious-perl" }
+"mode" -> "apt"
+"version" -> "1.0.4-2"
+)

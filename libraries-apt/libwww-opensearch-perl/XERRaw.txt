@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-opensearch-perl"
+"deps" -> { "libdata-page-perl"; "liburi-perl"; "liburi-template-perl"; "libwww-perl"; "libxml-feed-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.17-1.2"
+"url" -> "http://search.cpan.org/dist/WWW-OpenSearch/"
+)

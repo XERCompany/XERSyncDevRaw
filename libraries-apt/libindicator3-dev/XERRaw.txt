@@ -1,0 +1,7 @@
+(
+"target" -> "libindicator3-dev"
+"deps" -> { "libgtk-3-dev"; "libindicator3-7" }
+"mode" -> "apt"
+"version" -> "16.10.0+18.04.20180321.1-0ubuntu5"
+"url" -> "https://launchpad.net/libindicator"
+)

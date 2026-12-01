@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-distribution-perl"
+"deps" -> { "libfile-find-rule-perl"; "libtest-pod-perl"; "libtest-pod-coverage-perl"; "libpod-coverage-perl" }
+"mode" -> "apt"
+"version" -> "2.00-5"
+"url" -> "https://metacpan.org/release/Test-Distribution"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-cusp"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.5.1-2"
+"url" -> "https://cusplibrary.github.io/"
+)

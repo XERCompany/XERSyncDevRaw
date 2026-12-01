@@ -1,0 +1,7 @@
+(
+"target" -> "liblowdown-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.10.0-1"
+"url" -> "https://kristaps.bsd.lv/lowdown/"
+)

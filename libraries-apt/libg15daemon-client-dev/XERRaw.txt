@@ -1,0 +1,7 @@
+(
+"target" -> "libg15daemon-client-dev"
+"deps" -> { "libg15daemon-client1" }
+"mode" -> "apt"
+"version" -> "1.9.5.3-12"
+"url" -> "https://sourceforge.net/projects/g15daemon/"
+)

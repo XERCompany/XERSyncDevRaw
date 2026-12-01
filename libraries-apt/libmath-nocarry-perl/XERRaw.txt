@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-nocarry-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.113-1"
+"url" -> "https://metacpan.org/release/Math-NoCarry"
+)

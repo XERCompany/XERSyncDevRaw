@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tmxlite"
+"deps" -> { "mingw-w64-clang-x86_64-pugixml"; "mingw-w64-clang-x86_64-zstd"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.4.5-1"
+"url" -> "https://github.com/fallahn/tmxlite"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libctl-dev"
+"deps" -> { "libctl7"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "4.5.1-1"
+"url" -> "http://ab-initio.mit.edu/wiki/index.php/Libctl"
+)

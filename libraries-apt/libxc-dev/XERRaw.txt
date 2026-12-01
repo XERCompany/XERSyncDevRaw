@@ -1,0 +1,7 @@
+(
+"target" -> "libxc-dev"
+"deps" -> { "libxc9"; "libc6" }
+"mode" -> "apt"
+"version" -> "5.1.7-1ubuntu1"
+"url" -> "http://www.tddft.org/programs/octopus/wiki/index.php/Libxc"
+)

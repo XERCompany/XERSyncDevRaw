@@ -1,0 +1,7 @@
+(
+"target" -> "libcddb2-dev"
+"deps" -> { "libcddb2" }
+"mode" -> "apt"
+"version" -> "1.3.2-7fakesync1"
+"url" -> "http://libcddb.sourceforge.net"
+)

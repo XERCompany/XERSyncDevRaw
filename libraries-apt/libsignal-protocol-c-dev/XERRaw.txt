@@ -1,0 +1,7 @@
+(
+"target" -> "libsignal-protocol-c-dev"
+"deps" -> { "libsignal-protocol-c2.3.2" }
+"mode" -> "apt"
+"version" -> "2.3.3-1"
+"url" -> "https://github.com/WhisperSystems/libsignal-protocol-c"
+)

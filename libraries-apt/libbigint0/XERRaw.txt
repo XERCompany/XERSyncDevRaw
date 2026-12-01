@@ -1,0 +1,7 @@
+(
+"target" -> "libbigint0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2010.04.30-2build1"
+"url" -> "https://mattmccutchen.net/bigint/"
+)

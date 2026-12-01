@@ -1,0 +1,7 @@
+(
+"target" -> "libjwt-gnutls-dev"
+"deps" -> { "libjwt-gnutls0" }
+"mode" -> "apt"
+"version" -> "1.10.2-1build1"
+"url" -> "https://github.com/benmcollins/libjwt"
+)

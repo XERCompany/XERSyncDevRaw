@@ -1,0 +1,7 @@
+(
+"target" -> "libclutter-1.0-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.26.4+dfsg-4build1"
+"url" -> "https://blogs.gnome.org/clutter/"
+)

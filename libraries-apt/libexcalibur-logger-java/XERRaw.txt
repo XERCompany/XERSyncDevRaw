@@ -1,0 +1,7 @@
+(
+"target" -> "libexcalibur-logger-java"
+"deps" -> { "libavalon-framework-java"; "libexcalibur-logkit-java"; "liblog4j1.2-java" }
+"mode" -> "apt"
+"version" -> "2.1-7"
+"url" -> "http://excalibur.apache.org/logger.html"
+)

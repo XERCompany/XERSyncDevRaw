@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-curl-winssl"
+"deps" -> { "mingw-w64-clang-x86_64-brotli"; "mingw-w64-clang-x86_64-libidn2"; "mingw-w64-clang-x86_64-libpsl"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-zstd"; "mingw-w64-clang-x86_64-libssh2-wincng" }
+"mode" -> "pacman"
+"version" -> "8.23.0-3"
+"url" -> "https://curl.se/"
+)

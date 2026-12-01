@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-run-perl"
+"deps" -> { "libdist-zilla-perl"; "libjson-pp-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libpath-tiny-perl"; "libscalar-list-utils-perl"; "libstring-formatter-perl" }
+"mode" -> "apt"
+"version" -> "0.048-1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-Run"
+)

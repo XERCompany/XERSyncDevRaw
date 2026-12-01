@@ -1,0 +1,7 @@
+(
+"target" -> "libzulucrypt-plugins"
+"deps" -> { "libblkid1"; "libc6"; "libgcc-s1"; "libgcrypt20"; "libqt5core5a"; "libqt5gui5"; "libqt5network5"; "libqt5widgets5"; "libsecret-1-0"; "libstdc++6"; "libzulucryptpluginmanager1.0.0" }
+"mode" -> "apt"
+"version" -> "5.7.1-2"
+"url" -> "http://mhogomchungu.github.io/zuluCrypt"
+)

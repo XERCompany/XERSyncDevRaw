@@ -1,0 +1,7 @@
+(
+"target" -> "libocamlodbc-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.15-7build2"
+"url" -> "http://download.gna.org/ocamlodbc/"
+)

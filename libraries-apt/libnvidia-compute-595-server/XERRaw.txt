@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-compute-595-server"
+"deps" -> { "libc6"; "libgcc-s1"; "libssl3" }
+"mode" -> "apt"
+"version" -> "595.91.07-0ubuntu0.22.04.1"
+"url" -> "http://www.nvidia.com"
+)

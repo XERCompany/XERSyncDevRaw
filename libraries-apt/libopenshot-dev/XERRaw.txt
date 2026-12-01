@@ -1,0 +1,7 @@
+(
+"target" -> "libopenshot-dev"
+"deps" -> { "libopenshot19" }
+"mode" -> "apt"
+"version" -> "0.2.5+dfsg1-6build2"
+"url" -> "https://www.openshot.org/"
+)

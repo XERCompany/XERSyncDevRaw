@@ -1,0 +1,7 @@
+(
+"target" -> "libmotif-dev"
+"deps" -> { "libmrm4"; "libuil4"; "libx11-dev"; "libxft-dev"; "libxm4"; "libxt-dev" }
+"mode" -> "apt"
+"version" -> "2.3.8-3"
+"url" -> "https://motif.ics.com/"
+)

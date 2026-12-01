@@ -1,0 +1,7 @@
+(
+"target" -> "libsubunit-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.0-3"
+"url" -> "https://code.launchpad.net/subunit"
+)

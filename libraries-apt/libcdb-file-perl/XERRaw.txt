@@ -1,0 +1,7 @@
+(
+"target" -> "libcdb-file-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.05-1build1"
+"url" -> "https://metacpan.org/release/CDB_File"
+)

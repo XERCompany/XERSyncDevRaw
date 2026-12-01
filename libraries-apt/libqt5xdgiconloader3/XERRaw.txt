@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5xdgiconloader3"
+"deps" -> { "libc6"; "libqt5core5a"; "libqt5gui5"; "libqt5svg5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.7.1-0ubuntu2"
+"url" -> "https://github.com/lxqt/libqtxdg"
+)

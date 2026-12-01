@@ -1,0 +1,7 @@
+(
+"target" -> "libsejda-eventstudio-java"
+"deps" -> { "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "3.0.4-1"
+"url" -> "https://www.sejda.com/"
+)

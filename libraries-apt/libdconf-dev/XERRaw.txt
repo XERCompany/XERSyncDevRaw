@@ -1,0 +1,7 @@
+(
+"target" -> "libdconf-dev"
+"deps" -> { "libdconf1"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.40.0-3ubuntu0.1"
+"url" -> "https://wiki.gnome.org/Projects/dconf"
+)

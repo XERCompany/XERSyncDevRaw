@@ -1,0 +1,7 @@
+(
+"target" -> "libnx-x11-6"
+"deps" -> { "libx11-data"; "libxcomp3"; "libc6"; "libxdmcp6" }
+"mode" -> "apt"
+"version" -> "2:3.5.99.26-5"
+"url" -> "https://github.com/ArcticaProject/nx-libs/"
+)

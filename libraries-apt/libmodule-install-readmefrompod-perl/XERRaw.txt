@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-install-readmefrompod-perl"
+"deps" -> { "libcapture-tiny-perl"; "libio-all-perl"; "libmodule-install-perl"; "libpod-markdown-perl" }
+"mode" -> "apt"
+"version" -> "0.30-3"
+"url" -> "https://metacpan.org/release/Module-Install-ReadmeFromPod"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libxau6"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:1.0.9-1build5"
+)

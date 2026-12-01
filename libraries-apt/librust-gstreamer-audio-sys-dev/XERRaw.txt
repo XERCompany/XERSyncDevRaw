@@ -1,0 +1,7 @@
+(
+"target" -> "librust-gstreamer-audio-sys-dev"
+"deps" -> { "libgstreamer-plugins-base1.0-dev" }
+"mode" -> "apt"
+"version" -> "0.17.0-1"
+"url" -> "https://gstreamer.freedesktop.org"
+)

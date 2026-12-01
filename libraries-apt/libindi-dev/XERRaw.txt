@@ -1,0 +1,7 @@
+(
+"target" -> "libindi-dev"
+"deps" -> { "libcfitsio-dev"; "libusb-1.0-0-dev"; "libindialignmentdriver1"; "libindidriver1"; "libindilx200-1" }
+"mode" -> "apt"
+"version" -> "1.9.4+dfsg-1"
+"url" -> "https://www.indilib.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-traits-perl"
+"deps" -> { "libclass-load-perl"; "libmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.13-2"
+"url" -> "https://metacpan.org/release/MooseX-Traits"
+)

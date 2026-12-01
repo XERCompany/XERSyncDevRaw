@@ -1,0 +1,7 @@
+(
+"target" -> "librust-gtk-rs-lgpl-docs-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.12-2"
+"url" -> "http://gtk-rs.org/"
+)

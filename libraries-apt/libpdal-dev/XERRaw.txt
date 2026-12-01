@@ -1,0 +1,7 @@
+(
+"target" -> "libpdal-dev"
+"deps" -> { "libpdal-base13"; "libpdal-util13"; "libboost-filesystem-dev"; "libboost-iostreams-dev"; "libboost-program-options-dev"; "libboost-system-dev"; "libboost-thread-dev"; "libgdal-dev"; "libgeos++-dev"; "libgeotiff-dev"; "liblaszip-dev"; "libproj-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "2.3.0+ds-2ubuntu4"
+"url" -> "http://pdal.io/"
+)

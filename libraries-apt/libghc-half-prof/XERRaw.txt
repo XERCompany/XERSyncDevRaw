@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-half-prof"
+"deps" -> { "libghc-half-dev" }
+"mode" -> "apt"
+"version" -> "0.3-2build2"
+"url" -> "https://github.com/ekmett/half"
+)

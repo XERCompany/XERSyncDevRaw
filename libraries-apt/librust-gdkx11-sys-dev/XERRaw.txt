@@ -1,0 +1,7 @@
+(
+"target" -> "librust-gdkx11-sys-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14.0-1"
+"url" -> "http://gtk-rs.org/"
+)

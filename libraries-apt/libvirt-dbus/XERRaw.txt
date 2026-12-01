@@ -1,0 +1,7 @@
+(
+"target" -> "libvirt-dbus"
+"deps" -> { "libvirt-daemon"; "libvirt-daemon-system"; "libc6"; "libgcc-s1"; "libglib2.0-0"; "libvirt-glib-1.0-0"; "libvirt0" }
+"mode" -> "apt"
+"version" -> "1.4.1-1ubuntu1"
+"url" -> "https://libvirt.org/"
+)

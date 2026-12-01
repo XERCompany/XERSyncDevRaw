@@ -1,0 +1,7 @@
+(
+"target" -> "libfshfs-utils"
+"deps" -> { "libbfio1"; "libc6"; "libfshfs1" }
+"mode" -> "apt"
+"version" -> "20201104-1build1"
+"url" -> "https://github.com/libyal/libfshfs"
+)

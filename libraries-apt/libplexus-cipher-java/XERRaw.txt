@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-cipher-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.8-2"
+"url" -> "https://github.com/codehaus-plexus/plexus-cipher"
+)

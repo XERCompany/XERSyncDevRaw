@@ -1,0 +1,7 @@
+(
+"target" -> "libavformat-dev"
+"deps" -> { "libavcodec-dev"; "libavformat58"; "libavutil-dev"; "libswresample-dev" }
+"mode" -> "apt"
+"version" -> "7:4.4.1-3ubuntu5"
+"url" -> "https://ffmpeg.org/"
+)

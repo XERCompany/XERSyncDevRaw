@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-nettle-prof"
+"deps" -> { "libghc-nettle-dev" }
+"mode" -> "apt"
+"version" -> "0.3.0-4build3"
+"url" -> "https://github.com/stbuehler/haskell-nettle"
+)

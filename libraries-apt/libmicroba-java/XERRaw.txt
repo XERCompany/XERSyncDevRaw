@@ -1,0 +1,7 @@
+(
+"target" -> "libmicroba-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:0.4.4.3-5.1"
+"url" -> "https://github.com/tdbear/microba"
+)

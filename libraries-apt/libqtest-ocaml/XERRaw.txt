@@ -1,0 +1,7 @@
+(
+"target" -> "libqtest-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.11.2-1"
+"url" -> "https://github.com/vincent-hugot/qtest"
+)

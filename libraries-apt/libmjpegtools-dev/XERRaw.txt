@@ -1,0 +1,7 @@
+(
+"target" -> "libmjpegtools-dev"
+"deps" -> { "liblavfile-2.1-0"; "liblavjpeg-2.1-0"; "liblavplay-2.1-0"; "libmjpegutils-2.1-0"; "libmpeg2encpp-2.1-0"; "libmplex2-2.1-0" }
+"mode" -> "apt"
+"version" -> "1:2.1.0+debian-6build1"
+"url" -> "http://mjpeg.sourceforge.net/"
+)

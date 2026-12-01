@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-starter-smart-perl"
+"deps" -> { "libmodule-starter-perl" }
+"mode" -> "apt"
+"version" -> "0.0.9-1"
+"url" -> "https://metacpan.org/release/Module-Starter-Smart"
+)

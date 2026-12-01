@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-mpfr-perl"
+"deps" -> { "libc6"; "libgmp10"; "libmpfr6" }
+"mode" -> "apt"
+"version" -> "4.19-1"
+"url" -> "https://metacpan.org/release/Math-MPFR"
+)

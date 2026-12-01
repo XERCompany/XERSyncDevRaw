@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-dbstag-perl"
+"deps" -> { "libdata-stag-perl"; "libdbd-pg-perl"; "libdbi-perl"; "libdbix-dbschema-perl"; "libparse-recdescent-perl"; "libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.12-2"
+"url" -> "https://metacpan.org/release/DBIx-DBStag"
+)

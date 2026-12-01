@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-callout-dev"
+"deps" -> { "libglobus-callout0"; "libglobus-common-dev" }
+"mode" -> "apt"
+"version" -> "4.3-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

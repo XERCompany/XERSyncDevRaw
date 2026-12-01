@@ -1,0 +1,7 @@
+(
+"target" -> "libparse-mediawikidump-perl"
+"deps" -> { "libdevel-cycle-perl"; "libpadwalker-perl"; "libscalar-list-utils-perl"; "libxml-parser-perl" }
+"mode" -> "apt"
+"version" -> "1.0.6-2"
+"url" -> "https://metacpan.org/release/Parse-MediaWikiDump"
+)

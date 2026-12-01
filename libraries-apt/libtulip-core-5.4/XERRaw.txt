@@ -1,0 +1,7 @@
+(
+"target" -> "libtulip-core-5.4"
+"deps" -> { "libc6"; "libgcc-s1"; "libgomp1"; "libgzstream0"; "libqhull8.0"; "libstdc++6"; "libyajl2" }
+"mode" -> "apt"
+"version" -> "5.4.0+dfsg-3build2"
+"url" -> "http://tulip.labri.fr/"
+)

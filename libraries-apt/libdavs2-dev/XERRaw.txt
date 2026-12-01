@@ -1,0 +1,7 @@
+(
+"target" -> "libdavs2-dev"
+"deps" -> { "libdavs2-16" }
+"mode" -> "apt"
+"version" -> "1.6-1"
+"url" -> "https://github.com/pkuvcl/davs2"
+)

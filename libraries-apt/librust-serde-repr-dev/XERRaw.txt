@@ -1,0 +1,6 @@
+(
+"target" -> "librust-serde-repr-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.6-2"
+)

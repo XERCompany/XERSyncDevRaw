@@ -1,0 +1,7 @@
+(
+"target" -> "libfuse2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.9.9-5ubuntu3"
+"url" -> "https://github.com/libfuse/libfuse/wiki"
+)

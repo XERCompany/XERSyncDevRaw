@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-cli-java"
+"deps" -> { "libcommons-cli-java"; "libplexus-container-default1.5-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "1.2-7"
+"url" -> "https://codehaus-plexus.github.io/plexus-cli/"
+)

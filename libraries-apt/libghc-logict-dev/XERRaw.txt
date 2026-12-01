@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-logict-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.7.0.2-1build2"
+"url" -> "https://github.com/Bodigrim/logict#readme"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdbi1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.9.0-6build2"
+"url" -> "https://libdbi.sourceforge.net/"
+)

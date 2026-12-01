@@ -1,0 +1,7 @@
+(
+"target" -> "libevdocument3-4"
+"deps" -> { "libarchive13"; "libc6"; "libcairo2"; "libdjvulibre21"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libgxps2"; "libkpathsea6"; "libpango-1.0-0"; "libpoppler-glib8"; "libspectre1"; "libsynctex2"; "libtiff5"; "libxml2" }
+"mode" -> "apt"
+"version" -> "42.3-0ubuntu3.2"
+"url" -> "https://wiki.gnome.org/Apps/Evince"
+)

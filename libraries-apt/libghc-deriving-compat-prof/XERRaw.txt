@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-deriving-compat-prof"
+"deps" -> { "libghc-deriving-compat-dev" }
+"mode" -> "apt"
+"version" -> "0.5.9-1build1"
+"url" -> "https://github.com/haskell-compat/deriving-compat"
+)

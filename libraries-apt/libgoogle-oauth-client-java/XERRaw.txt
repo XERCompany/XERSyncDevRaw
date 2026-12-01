@@ -1,0 +1,7 @@
+(
+"target" -> "libgoogle-oauth-client-java"
+"deps" -> { "libgoogle-http-client-java"; "libguava-java"; "libjsr305-java" }
+"mode" -> "apt"
+"version" -> "1.28.0-2"
+"url" -> "https://github.com/googleapis/google-oauth-java-client"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libclfft-dev"
+"deps" -> { "libclfft2" }
+"mode" -> "apt"
+"version" -> "2.12.2-3.2"
+"url" -> "https://github.com/clMathLibraries/clFFT"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pipes-attoparsec-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.5.1.5-5build3"
+"url" -> "https://github.com/k0001/pipes-attoparsec"
+)

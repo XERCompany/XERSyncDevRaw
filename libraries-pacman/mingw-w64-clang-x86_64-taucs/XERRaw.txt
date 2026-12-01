@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-taucs"
+"deps" -> { "mingw-w64-clang-x86_64-metis"; "mingw-w64-clang-x86_64-openblas" }
+"mode" -> "pacman"
+"version" -> "2.2.1-2"
+"url" -> "https://www.tau.ac.il/~stoledo/taucs/"
+)

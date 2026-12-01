@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-focuslist-prof"
+"deps" -> { "libghc-focuslist-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.2-2build3"
+"url" -> "https://github.com/cdepillabout/focuslist"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5webchannel5-dev"
+"deps" -> { "libqt5webchannel5" }
+"mode" -> "apt"
+"version" -> "5.15.3-1"
+"url" -> "https://doc.qt.io/qt-5/qtwebchannel-index.html"
+)

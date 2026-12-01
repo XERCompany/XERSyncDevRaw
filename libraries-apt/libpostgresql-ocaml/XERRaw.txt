@@ -1,0 +1,7 @@
+(
+"target" -> "libpostgresql-ocaml"
+"deps" -> { "libc6"; "libpq5" }
+"mode" -> "apt"
+"version" -> "5.0.0-1build2"
+"url" -> "https://mmottl.github.io/postgresql-ocaml/"
+)

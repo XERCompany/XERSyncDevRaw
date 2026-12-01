@@ -1,0 +1,7 @@
+(
+"target" -> "libupsclient4"
+"deps" -> { "libc6"; "libnspr4"; "libnss3" }
+"mode" -> "apt"
+"version" -> "2.7.4-14ubuntu2"
+"url" -> "https://networkupstools.org/"
+)

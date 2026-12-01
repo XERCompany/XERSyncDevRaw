@@ -1,0 +1,7 @@
+(
+"target" -> "libjssc-java"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.8.0-3"
+"url" -> "https://github.com/scream3r/java-simple-serial-connector"
+)

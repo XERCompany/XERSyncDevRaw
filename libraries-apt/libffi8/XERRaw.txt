@@ -1,0 +1,7 @@
+(
+"target" -> "libffi8"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.4.2-4"
+"url" -> "https://sourceware.org/libffi/"
+)

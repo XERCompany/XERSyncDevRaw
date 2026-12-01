@@ -1,0 +1,7 @@
+(
+"target" -> "libvnlog-dev"
+"deps" -> { "libvnlog0"; "libstring-shellquote-perl" }
+"mode" -> "apt"
+"version" -> "1.32-1.1"
+"url" -> "https://github.com/dkogan/vnlog/"
+)

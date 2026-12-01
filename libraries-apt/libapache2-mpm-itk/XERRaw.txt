@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mpm-itk"
+"deps" -> { "libc6"; "libcap2" }
+"mode" -> "apt"
+"version" -> "2.4.7-04-1"
+"url" -> "http://mpm-itk.sesse.net/"
+)

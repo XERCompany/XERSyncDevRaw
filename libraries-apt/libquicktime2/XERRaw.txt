@@ -1,0 +1,7 @@
+(
+"target" -> "libquicktime2"
+"deps" -> { "libavcodec58"; "libc6"; "libdv4"; "libjpeg8"; "libmp3lame0"; "libpng16-16"; "libswscale5"; "libvorbis0a"; "libvorbisenc2"; "libx264-163" }
+"mode" -> "apt"
+"version" -> "2:1.2.4-12build5"
+"url" -> "http://libquicktime.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-yaml-perl"
+"deps" -> { "libtemplate-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "1.23-2"
+"url" -> "https://metacpan.org/release/Template-Plugin-YAML"
+)

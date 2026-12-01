@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bzlib-prof"
+"deps" -> { "libghc-bzlib-dev" }
+"mode" -> "apt"
+"version" -> "0.5.1.0-1build2"
+"url" -> "https://hackage.haskell.org/package/bzlib"
+)

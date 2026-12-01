@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-parsers-prof"
+"deps" -> { "libghc-parsers-dev" }
+"mode" -> "apt"
+"version" -> "0.12.10-2build2"
+"url" -> "https://github.com/ekmett/parsers/"
+)

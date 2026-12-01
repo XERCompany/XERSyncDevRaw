@@ -1,0 +1,7 @@
+(
+"target" -> "libflickcurl-dev"
+"deps" -> { "libflickcurl0"; "libxml2-dev"; "libraptor2-dev" }
+"mode" -> "apt"
+"version" -> "1.26-7"
+"url" -> "http://librdf.org/flickcurl/"
+)

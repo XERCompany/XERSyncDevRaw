@@ -1,0 +1,7 @@
+(
+"target" -> "libwildmagic-examples"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libwildmagic5" }
+"mode" -> "apt"
+"version" -> "5.17+cleaned1-6ubuntu1"
+"url" -> "http://www.geometrictools.com/"
+)

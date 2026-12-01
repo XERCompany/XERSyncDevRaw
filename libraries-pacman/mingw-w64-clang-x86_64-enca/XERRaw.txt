@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-enca"
+"deps" -> { "mingw-w64-clang-x86_64-recode" }
+"mode" -> "pacman"
+"version" -> "1.19-4"
+"url" -> "https://cihar.com/software/enca/"
+)

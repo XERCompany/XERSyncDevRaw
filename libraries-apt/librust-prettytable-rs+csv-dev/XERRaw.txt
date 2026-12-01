@@ -1,0 +1,7 @@
+(
+"target" -> "librust-prettytable-rs+csv-dev"
+"deps" -> { "librust-prettytable-rs-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0-2"
+"url" -> "https://github.com/phsym/prettytable-rs"
+)

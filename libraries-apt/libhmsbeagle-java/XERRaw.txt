@@ -1,0 +1,7 @@
+(
+"target" -> "libhmsbeagle-java"
+"deps" -> { "libhmsbeagle1v5" }
+"mode" -> "apt"
+"version" -> "3.1.2+dfsg-12ubuntu1"
+"url" -> "https://github.com/beagle-dev/beagle-lib"
+)

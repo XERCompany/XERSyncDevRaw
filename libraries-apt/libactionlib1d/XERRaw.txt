@@ -1,0 +1,7 @@
+(
+"target" -> "libactionlib1d"
+"deps" -> { "libboost-thread1.74.0"; "libc6"; "libgcc-s1"; "librosconsole3d"; "libroscpp4d"; "librostime1d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.13.2-10"
+"url" -> "https://wiki.ros.org/actionlib"
+)

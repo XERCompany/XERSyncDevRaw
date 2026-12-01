@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-datetime"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-datetime-locale"; "mingw-w64-clang-x86_64-perl-datetime-timezone"; "mingw-w64-clang-x86_64-perl-eval-closure"; "mingw-w64-clang-x86_64-perl-math-round"; "mingw-w64-clang-x86_64-perl-namespace-autoclean"; "mingw-w64-clang-x86_64-perl-params-validationcompiler"; "mingw-w64-clang-x86_64-perl-specio" }
+"mode" -> "pacman"
+"version" -> "1.68-1"
+"url" -> "https://metacpan.org/dist/DateTime"
+)

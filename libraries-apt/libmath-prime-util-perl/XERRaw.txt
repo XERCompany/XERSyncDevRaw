@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-prime-util-perl"
+"deps" -> { "libc6"; "libmath-prime-util-gmp-perl" }
+"mode" -> "apt"
+"version" -> "0.73-2build1"
+"url" -> "https://metacpan.org/release/Math-Prime-Util"
+)

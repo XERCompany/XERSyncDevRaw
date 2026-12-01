@@ -1,0 +1,7 @@
+(
+"target" -> "libchewing3-dev"
+"deps" -> { "libchewing3" }
+"mode" -> "apt"
+"version" -> "0.5.1-4build2"
+"url" -> "http://chewing.im"
+)

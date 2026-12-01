@@ -1,0 +1,6 @@
+(
+"target" -> "librust-zbus-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.9.2-1"
+)

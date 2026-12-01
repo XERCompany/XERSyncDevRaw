@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5waylandcompositor5"
+"deps" -> { "libc6"; "libgl1"; "libqt5core5a"; "libqt5gui5"; "libqt5qml5"; "libqt5quick5"; "libstdc++6"; "libwayland-server0"; "libxkbcommon0" }
+"mode" -> "apt"
+"version" -> "5.15.3-1"
+"url" -> "http://qt-project.org/"
+)

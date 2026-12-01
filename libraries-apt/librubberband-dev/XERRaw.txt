@@ -1,0 +1,7 @@
+(
+"target" -> "librubberband-dev"
+"deps" -> { "librubberband2"; "libsamplerate0-dev" }
+"mode" -> "apt"
+"version" -> "2.0.0-2"
+"url" -> "https://www.breakfastquay.com/rubberband/"
+)

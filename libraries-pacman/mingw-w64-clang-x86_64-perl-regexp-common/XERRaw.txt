@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-regexp-common"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "2024080801-2"
+"url" -> "https://metacpan.org/dist/Regexp-Common"
+)

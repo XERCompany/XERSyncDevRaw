@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-wizards-prof"
+"deps" -> { "libghc-wizards-dev" }
+"mode" -> "apt"
+"version" -> "1.0.3-2build2"
+"url" -> "https://hackage.haskell.org/package/wizards"
+)

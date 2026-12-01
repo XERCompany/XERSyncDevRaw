@@ -1,0 +1,7 @@
+(
+"target" -> "libgstreamer-plugins-good1.0-0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgstreamer-plugins-base1.0-0"; "libgstreamer1.0-0" }
+"mode" -> "apt"
+"version" -> "1.20.3-0ubuntu1.11"
+"url" -> "https://gstreamer.freedesktop.org"
+)

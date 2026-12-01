@@ -1,0 +1,7 @@
+(
+"target" -> "librte-crypto-dpaa2-sec22"
+"deps" -> { "libbsd0"; "libc6"; "libfdt1"; "libnuma1"; "librte-bus-fslmc22"; "librte-common-dpaax22"; "librte-cryptodev22"; "librte-eal22"; "librte-ethdev22"; "librte-eventdev22"; "librte-hash22"; "librte-kvargs22"; "librte-mbuf22"; "librte-mempool-dpaa2-22"; "librte-mempool22"; "librte-meter22"; "librte-net22"; "librte-rcu22"; "librte-ring22"; "librte-security22"; "librte-telemetry22"; "librte-timer22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://dpdk.org/doc/guides/nics/dpaa2.html"
+)

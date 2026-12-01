@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-alreadyloggedin"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.3-10"
+"url" -> "http://ilya-evseev.narod.ru/posix/pam_alreadyloggedin/"
+)

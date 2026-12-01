@@ -1,0 +1,7 @@
+(
+"target" -> "libinterimap"
+"deps" -> { "libconfig-tiny-perl"; "libnet-ssleay-perl" }
+"mode" -> "apt"
+"version" -> "0.5.6-1ubuntu1"
+"url" -> "https://guilhem.org/interimap"
+)

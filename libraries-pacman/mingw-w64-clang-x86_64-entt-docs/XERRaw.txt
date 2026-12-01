@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-entt-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.16.0-1"
+"url" -> "https://github.com/skypjack/entt"
+)

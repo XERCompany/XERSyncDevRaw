@@ -1,0 +1,7 @@
+(
+"target" -> "liblaxjson-dev"
+"deps" -> { "liblaxjson1" }
+"mode" -> "apt"
+"version" -> "1.0.5-3build1"
+"url" -> "https://github.com/andrewrk/liblaxjson"
+)

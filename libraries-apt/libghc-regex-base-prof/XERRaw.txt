@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-regex-base-prof"
+"deps" -> { "libghc-regex-base-dev" }
+"mode" -> "apt"
+"version" -> "0.94.0.0-1build2"
+"url" -> "https://wiki.haskell.org/Regular_expressions"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdebian-package-html-perl"
+"deps" -> { "libhtml-template-perl" }
+"mode" -> "apt"
+"version" -> "0.1-3"
+"url" -> "https://metacpan.org/dist/Debian-Package-HTML"
+)

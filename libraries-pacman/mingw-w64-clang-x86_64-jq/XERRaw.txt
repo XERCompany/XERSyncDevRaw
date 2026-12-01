@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-jq"
+"deps" -> { "mingw-w64-clang-x86_64-oniguruma"; "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "1.8.2-1"
+"url" -> "https://jqlang.github.io/jq/"
+)

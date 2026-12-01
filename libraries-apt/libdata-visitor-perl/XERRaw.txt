@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-visitor-perl"
+"deps" -> { "libmoose-perl"; "libnamespace-clean-perl"; "libscalar-list-utils-perl"; "libsub-name-perl"; "libtie-toobject-perl" }
+"mode" -> "apt"
+"version" -> "0.31-1"
+"url" -> "https://metacpan.org/release/Data-Visitor"
+)

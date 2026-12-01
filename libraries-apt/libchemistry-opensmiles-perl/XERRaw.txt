@@ -1,0 +1,7 @@
+(
+"target" -> "libchemistry-opensmiles-perl"
+"deps" -> { "libgraph-perl"; "libparse-yapp-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.7.0-1"
+"url" -> "https://metacpan.org/release/Chemistry-OpenSMILES"
+)

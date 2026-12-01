@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-mysql"
+"deps" -> { "libc6"; "libcrypt1"; "libmysqlclient21"; "libpam0g"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.8.1-5build1"
+"url" -> "https://github.com/NigelCunningham/pam-MySQL"
+)

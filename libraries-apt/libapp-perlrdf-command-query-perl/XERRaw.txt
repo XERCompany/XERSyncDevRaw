@@ -1,0 +1,7 @@
+(
+"target" -> "libapp-perlrdf-command-query-perl"
+"deps" -> { "libjson-perl"; "librdf-query-perl"; "libspreadsheet-wright-perl"; "libyaml-libyaml-perl"; "libany-moose-perl"; "librdf-query-client-perl" }
+"mode" -> "apt"
+"version" -> "0.004-2"
+"url" -> "https://metacpan.org/release/App-perlrdf-Command-Query"
+)

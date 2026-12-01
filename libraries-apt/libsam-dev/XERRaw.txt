@@ -1,0 +1,7 @@
+(
+"target" -> "libsam-dev"
+"deps" -> { "libcorosync-common-dev"; "libsam4" }
+"mode" -> "apt"
+"version" -> "3.1.6-1ubuntu1.2"
+"url" -> "https://corosync.github.io/corosync/"
+)

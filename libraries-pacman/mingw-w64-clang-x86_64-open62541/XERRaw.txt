@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-open62541"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.5.10-1"
+"url" -> "http://open62541.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-flickcurl"
+"deps" -> { "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "1.26-9"
+"url" -> "https://librdf.org/flickcurl/"
+)

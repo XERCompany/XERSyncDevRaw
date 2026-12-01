@@ -1,0 +1,7 @@
+(
+"target" -> "libbzrtp-dev"
+"deps" -> { "libbzrtp0"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "4.4.13-2"
+"url" -> "https://www.linphone.org/"
+)

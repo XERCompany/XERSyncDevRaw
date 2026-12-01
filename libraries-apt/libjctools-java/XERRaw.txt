@@ -1,0 +1,7 @@
+(
+"target" -> "libjctools-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.2-1"
+"url" -> "http://jctools.github.io/JCTools/"
+)

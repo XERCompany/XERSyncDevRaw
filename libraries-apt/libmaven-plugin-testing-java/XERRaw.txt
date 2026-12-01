@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-plugin-testing-java"
+"deps" -> { "libcommons-io-java"; "libeasymock-java"; "libmaven-invoker-java"; "libmaven3-core-java"; "libplexus-archiver-java" }
+"mode" -> "apt"
+"version" -> "3.3.0-1"
+"url" -> "http://maven.apache.org/plugin-testing/"
+)

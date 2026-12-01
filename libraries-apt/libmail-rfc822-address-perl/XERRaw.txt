@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-rfc822-address-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4-1.1"
+"url" -> "http://www.ex-parrot.com/~pdw/Mail-RFC822-Address.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnjb-dev"
+"deps" -> { "libnjb5"; "libusb-dev" }
+"mode" -> "apt"
+"version" -> "2.2.7~dfsg0-4.1"
+"url" -> "http://libnjb.sourceforge.net/"
+)

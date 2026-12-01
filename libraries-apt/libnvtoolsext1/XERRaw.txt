@@ -1,0 +1,7 @@
+(
+"target" -> "libnvtoolsext1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "11.5.114~11.5.1-1ubuntu1"
+"url" -> "https://docs.nvidia.com/gameworks/content/gameworkslibrary/nvtx/nvidia_tools_extension_library_nvtx.htm"
+)

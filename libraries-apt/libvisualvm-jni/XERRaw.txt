@@ -1,0 +1,7 @@
+(
+"target" -> "libvisualvm-jni"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.0.6+dfsg-1"
+"url" -> "https://visualvm.github.io"
+)

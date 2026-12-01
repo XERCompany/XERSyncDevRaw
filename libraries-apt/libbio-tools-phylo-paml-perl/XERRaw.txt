@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-tools-phylo-paml-perl"
+"deps" -> { "libbio-perl-perl"; "libbio-perl-run-perl"; "libio-string-perl" }
+"mode" -> "apt"
+"version" -> "1.7.3-3"
+"url" -> "https://metacpan.org/release/Bio-Tools-Phylo-PAML"
+)

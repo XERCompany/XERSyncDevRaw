@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-amazon-s3-tools-perl"
+"deps" -> { "libfile-homedir-perl"; "libgetopt-argvfile-perl"; "libnet-amazon-s3-perl"; "libxml-writer-perl" }
+"mode" -> "apt"
+"version" -> "0.08-2.1"
+"url" -> "https://metacpan.org/release/Net-Amazon-S3-Tools"
+)

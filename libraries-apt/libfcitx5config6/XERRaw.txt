@@ -1,0 +1,7 @@
+(
+"target" -> "libfcitx5config6"
+"deps" -> { "libc6"; "libfcitx5utils2"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.0.14-1"
+"url" -> "https://github.com/fcitx/fcitx5"
+)

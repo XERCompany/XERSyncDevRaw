@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-semigroups-prof"
+"deps" -> { "libghc-semigroups-dev" }
+"mode" -> "apt"
+"version" -> "0.19.1-2build2"
+"url" -> "https://github.com/ekmett/semigroups/"
+)

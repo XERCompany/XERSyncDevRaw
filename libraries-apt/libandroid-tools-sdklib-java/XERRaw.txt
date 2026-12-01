@@ -1,0 +1,7 @@
+(
+"target" -> "libandroid-tools-sdklib-java"
+"deps" -> { "libandroid-layoutlib-api-java"; "libandroid-tools-dvlib-java"; "libandroid-tools-repository-java"; "libcommons-compress-java"; "libgoogle-gson-java"; "libhttpclient-java"; "libhttpmime-java"; "libjimfs-java" }
+"mode" -> "apt"
+"version" -> "2.2.2-3"
+"url" -> "https://android.googlesource.com/platform/tools/base/"
+)

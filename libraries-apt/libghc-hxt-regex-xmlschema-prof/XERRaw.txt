@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hxt-regex-xmlschema-prof"
+"deps" -> { "libghc-hxt-regex-xmlschema-dev" }
+"mode" -> "apt"
+"version" -> "9.2.0.3-7build3"
+"url" -> "http://www.haskell.org/haskellwiki/Regular_expressions_for_XML_Schema"
+)

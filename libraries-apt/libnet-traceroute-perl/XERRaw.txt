@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-traceroute-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.15-3"
+"url" -> "https://metacpan.org/release/Net-Traceroute"
+)

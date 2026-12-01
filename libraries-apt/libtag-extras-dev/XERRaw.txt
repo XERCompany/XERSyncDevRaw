@@ -1,0 +1,6 @@
+(
+"target" -> "libtag-extras-dev"
+"deps" -> { "libtag-extras1" }
+"mode" -> "apt"
+"version" -> "1.0.1-5"
+)

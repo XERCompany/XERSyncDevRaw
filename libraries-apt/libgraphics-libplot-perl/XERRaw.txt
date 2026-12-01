@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphics-libplot-perl"
+"deps" -> { "libc6"; "libplot2c2" }
+"mode" -> "apt"
+"version" -> "2.2.3-1build1"
+"url" -> "https://metacpan.org/release/Graphics-Libplot"
+)

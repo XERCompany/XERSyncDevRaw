@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-make-ls"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.1.25-2"
+"url" -> "https://github.com/owenrumney/make-ls"
+)

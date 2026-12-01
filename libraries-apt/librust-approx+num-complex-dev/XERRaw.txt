@@ -1,0 +1,7 @@
+(
+"target" -> "librust-approx+num-complex-dev"
+"deps" -> { "librust-approx-dev" }
+"mode" -> "apt"
+"version" -> "0.5.0-1"
+"url" -> "https://github.com/brendanzab/approx"
+)

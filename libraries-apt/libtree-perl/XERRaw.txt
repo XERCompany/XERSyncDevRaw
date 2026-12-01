@@ -1,0 +1,7 @@
+(
+"target" -> "libtree-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.10-0ubuntu1"
+"url" -> "http://search.cpan.org/dist/Tree/"
+)

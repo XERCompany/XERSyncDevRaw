@@ -1,0 +1,7 @@
+(
+"target" -> "libgit-wrapper-perl"
+"deps" -> { "libfile-chdir-perl"; "libsort-versions-perl" }
+"mode" -> "apt"
+"version" -> "0.048-1"
+"url" -> "https://metacpan.org/release/Git-Wrapper"
+)

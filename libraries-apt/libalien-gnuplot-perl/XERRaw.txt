@@ -1,0 +1,7 @@
+(
+"target" -> "libalien-gnuplot-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.033-1"
+"url" -> "https://metacpan.org/release/Alien-Gnuplot"
+)

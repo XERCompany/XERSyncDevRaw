@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-ipv6addr-perl"
+"deps" -> { "libmath-bigint-perl" }
+"mode" -> "apt"
+"version" -> "1.02-1"
+"url" -> "https://metacpan.org/release/Net-IPv6Addr"
+)

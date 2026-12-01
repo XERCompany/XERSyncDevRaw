@@ -1,0 +1,7 @@
+(
+"target" -> "libmsoffice-word-html-writer-perl"
+"deps" -> { "libmime-types-perl"; "libparams-validate-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "1.07-1"
+"url" -> "https://metacpan.org/release/MsOffice-Word-HTML-Writer"
+)

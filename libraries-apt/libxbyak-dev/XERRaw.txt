@@ -1,0 +1,7 @@
+(
+"target" -> "libxbyak-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6.02-1"
+"url" -> "https://github.com/herumi/xbyak"
+)

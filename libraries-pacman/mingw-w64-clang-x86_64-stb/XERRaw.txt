@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-stb"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "r2216.f1c79c0-2"
+"url" -> "https://github.com/nothings/stb"
+)

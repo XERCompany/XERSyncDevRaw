@@ -1,0 +1,7 @@
+(
+"target" -> "libmcpp0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.7.2-5"
+"url" -> "http://mcpp.sourceforge.net/"
+)

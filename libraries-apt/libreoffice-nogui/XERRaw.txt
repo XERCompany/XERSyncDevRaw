@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-nogui"
+"deps" -> { "libreoffice-base-nogui"; "libreoffice-calc-nogui"; "libreoffice-core-nogui"; "libreoffice-draw-nogui"; "libreoffice-impress-nogui"; "libreoffice-math-nogui"; "libreoffice-report-builder-bin-nogui"; "libreoffice-writer-nogui" }
+"mode" -> "apt"
+"version" -> "1:7.3.2-0ubuntu2"
+"url" -> "http://www.libreoffice.org"
+)

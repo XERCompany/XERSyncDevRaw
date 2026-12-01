@@ -1,0 +1,7 @@
+(
+"target" -> "libhwloc-dev"
+"deps" -> { "libhwloc15"; "libnuma-dev"; "libltdl-dev" }
+"mode" -> "apt"
+"version" -> "2.7.0-2"
+"url" -> "https://www.open-mpi.org/projects/hwloc/"
+)

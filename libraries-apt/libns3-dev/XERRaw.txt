@@ -1,0 +1,7 @@
+(
+"target" -> "libns3-dev"
+"deps" -> { "libns3-3v5"; "libopenmpi-dev" }
+"mode" -> "apt"
+"version" -> "3.35+dfsg-1ubuntu1"
+"url" -> "https://www.nsnam.org/"
+)

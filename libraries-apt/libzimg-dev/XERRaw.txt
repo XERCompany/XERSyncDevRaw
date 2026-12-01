@@ -1,0 +1,7 @@
+(
+"target" -> "libzimg-dev"
+"deps" -> { "libzimg2" }
+"mode" -> "apt"
+"version" -> "3.0.3+ds1-1"
+"url" -> "https://github.com/sekrit-twc/zimg"
+)

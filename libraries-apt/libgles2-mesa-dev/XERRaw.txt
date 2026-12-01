@@ -1,0 +1,7 @@
+(
+"target" -> "libgles2-mesa-dev"
+"deps" -> { "libgles-dev"; "libglvnd-dev" }
+"mode" -> "apt"
+"version" -> "23.2.1-1ubuntu3.1~22.04.4"
+"url" -> "https://mesa3d.org/"
+)

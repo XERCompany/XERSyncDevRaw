@@ -1,0 +1,7 @@
+(
+"target" -> "libjmol-java"
+"deps" -> { "libcommons-cli-java"; "libjni-inchi-java"; "libnaga-java" }
+"mode" -> "apt"
+"version" -> "14.32.3+dfsg1-1"
+"url" -> "http://jmol.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbot-basicbot-perl"
+"deps" -> { "libirc-utils-perl"; "libpoe-component-irc-perl"; "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "0.93-1"
+"url" -> "https://metacpan.org/release/Bot-BasicBot"
+)

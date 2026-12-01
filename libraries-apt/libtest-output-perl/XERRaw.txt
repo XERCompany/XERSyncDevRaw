@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-output-perl"
+"deps" -> { "libcapture-tiny-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "1.033-1"
+"url" -> "https://metacpan.org/release/Test-Output"
+)

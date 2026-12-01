@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-assert-failure-prof"
+"deps" -> { "libghc-assert-failure-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2.3-1build1"
+"url" -> "https://github.com/Mikolaj/assert-failure"
+)

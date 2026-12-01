@@ -1,0 +1,7 @@
+(
+"target" -> "libkmc-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.2.1+dfsg-1"
+"url" -> "http://sun.aei.polsl.pl/kmc"
+)

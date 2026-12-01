@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-db-hts-perl"
+"deps" -> { "libc6"; "libhts3"; "libbio-perl-perl" }
+"mode" -> "apt"
+"version" -> "3.01-3build2"
+"url" -> "https://metacpan.org/release/Bio-DB-HTS"
+)

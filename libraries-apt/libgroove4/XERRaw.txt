@@ -1,0 +1,7 @@
+(
+"target" -> "libgroove4"
+"deps" -> { "libavcodec58"; "libavfilter7"; "libavformat58"; "libavutil56"; "libc6" }
+"mode" -> "apt"
+"version" -> "4.3.0-5"
+"url" -> "https://github.com/andrewrk/libgroove"
+)

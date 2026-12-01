@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-taffybar-dev"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo-gobject2"; "libcairo2"; "libdbusmenu-glib4"; "libdbusmenu-gtk3-4"; "libgdk-pixbuf-2.0-0"; "libgirepository-1.0-1"; "libglib2.0-0"; "libgmp10"; "libgtk-3-0"; "libharfbuzz-gobject0"; "libharfbuzz0b"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libx11-6"; "libxext6"; "libxinerama1"; "libxrandr2"; "libxss1" }
+"mode" -> "apt"
+"version" -> "3.2.2-2build1.1"
+"url" -> "https://github.com/taffybar/taffybar"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libarb-dev"
+"deps" -> { "libarb" }
+"mode" -> "apt"
+"version" -> "6.0.6-5"
+"url" -> "http://www.arb-home.de/"
+)

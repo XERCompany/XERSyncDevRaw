@@ -1,0 +1,7 @@
+(
+"target" -> "libmodello-maven-plugin-java"
+"deps" -> { "libmaven3-core-java"; "libmodello-java"; "libplexus-build-api-java"; "libplexus-container-default-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "1.11-1"
+"url" -> "http://codehaus-plexus.github.io/modello/modello-maven-plugin/"
+)

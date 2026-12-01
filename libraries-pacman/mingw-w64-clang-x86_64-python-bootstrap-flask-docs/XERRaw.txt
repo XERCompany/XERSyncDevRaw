@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-bootstrap-flask-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.6.0-1"
+"url" -> "https://bootstrap-flask.readthedocs.io/"
+)

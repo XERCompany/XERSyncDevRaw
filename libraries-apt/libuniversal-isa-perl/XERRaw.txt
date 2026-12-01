@@ -1,0 +1,7 @@
+(
+"target" -> "libuniversal-isa-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.20171012-1.1"
+"url" -> "https://metacpan.org/release/UNIVERSAL-isa"
+)

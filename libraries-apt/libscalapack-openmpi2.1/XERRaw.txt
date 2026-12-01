@@ -1,0 +1,7 @@
+(
+"target" -> "libscalapack-openmpi2.1"
+"deps" -> { "libblas3"; "libc6"; "libgcc-s1"; "libgfortran5"; "liblapack3"; "libopenmpi3" }
+"mode" -> "apt"
+"version" -> "2.1.0-4"
+"url" -> "http://www.netlib.org/scalapack/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmariadb-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.7.4-1"
+"url" -> "https://mariadb.com/kb/en/mariadb/about-mariadb-connector-j/"
+)

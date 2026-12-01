@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-blaze-markup-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.8.2.7-1build1"
+"url" -> "http://jaspervdj.be/blaze"
+)

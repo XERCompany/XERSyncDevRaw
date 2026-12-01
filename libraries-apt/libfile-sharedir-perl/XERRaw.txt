@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-sharedir-perl"
+"deps" -> { "libclass-inspector-perl" }
+"mode" -> "apt"
+"version" -> "1.118-1"
+"url" -> "https://metacpan.org/release/File-ShareDir"
+)

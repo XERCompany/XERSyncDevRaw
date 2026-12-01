@@ -1,0 +1,7 @@
+(
+"target" -> "libtypes-xsd-lite-perl"
+"deps" -> { "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.006-1"
+"url" -> "https://metacpan.org/release/Types-XSD-Lite"
+)

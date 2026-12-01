@@ -1,0 +1,7 @@
+(
+"target" -> "libx11-keyboard-perl"
+"deps" -> { "libx11-protocol-perl" }
+"mode" -> "apt"
+"version" -> "1.4-7"
+"url" -> "https://metacpan.org/release/X11-Keyboard"
+)

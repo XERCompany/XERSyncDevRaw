@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-treebuilder-xpath-perl"
+"deps" -> { "libhtml-tree-perl"; "libxml-xpathengine-perl" }
+"mode" -> "apt"
+"version" -> "0.14-1.1"
+"url" -> "http://search.cpan.org/dist/HTML-TreeBuilder-XPath/"
+)

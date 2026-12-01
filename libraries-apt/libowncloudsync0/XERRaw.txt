@@ -1,0 +1,7 @@
+(
+"target" -> "libowncloudsync0"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5keychain1"; "libqt5network5"; "libqt5widgets5"; "libsqlite3-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.6.3.14058+dfsg-1"
+"url" -> "https://owncloud.org/sync-clients/"
+)

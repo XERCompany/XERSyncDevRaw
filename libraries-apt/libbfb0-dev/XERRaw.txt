@@ -1,0 +1,7 @@
+(
+"target" -> "libbfb0-dev"
+"deps" -> { "libbfb0" }
+"mode" -> "apt"
+"version" -> "0.24-6build5"
+"url" -> "http://triq.net/obex"
+)

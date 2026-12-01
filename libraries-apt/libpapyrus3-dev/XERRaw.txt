@@ -1,0 +1,7 @@
+(
+"target" -> "libpapyrus3-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.7.1+dfsg-4"
+"url" -> "https://web.archive.org/web/20021003015549/http://www.expasy.ch/UIN/html1/projects/papyrus/papyrus.html"
+)

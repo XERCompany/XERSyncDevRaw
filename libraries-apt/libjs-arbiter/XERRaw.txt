@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-arbiter"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.0-4"
+"url" -> "https://arbiterjs.com"
+)

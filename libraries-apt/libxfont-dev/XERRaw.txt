@@ -1,0 +1,6 @@
+(
+"target" -> "libxfont-dev"
+"deps" -> { "libxfont2"; "libx11-dev"; "libfreetype6-dev"; "libfontenc-dev" }
+"mode" -> "apt"
+"version" -> "1:2.0.5-1ubuntu0.2"
+)

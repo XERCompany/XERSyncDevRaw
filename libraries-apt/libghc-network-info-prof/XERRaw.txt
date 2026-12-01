@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-network-info-prof"
+"deps" -> { "libghc-network-info-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0.10-3build2"
+"url" -> "https://github.com/jystic/network-info"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libart-2.0-dev"
+"deps" -> { "libart-2.0-2" }
+"mode" -> "apt"
+"version" -> "2.3.21-4"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-build-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.423100-1"
+"url" -> "https://metacpan.org/release/Module-Build"
+)

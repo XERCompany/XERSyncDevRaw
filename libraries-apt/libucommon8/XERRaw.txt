@@ -1,0 +1,7 @@
+(
+"target" -> "libucommon8"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnutls30"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "7.0.0-20ubuntu2"
+"url" -> "http://www.gnu.org/software/commoncpp/"
+)

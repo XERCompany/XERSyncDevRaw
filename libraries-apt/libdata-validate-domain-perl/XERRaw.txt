@@ -1,0 +1,6 @@
+(
+"target" -> "libdata-validate-domain-perl"
+"deps" -> { "libnet-domain-tld-perl" }
+"mode" -> "apt"
+"version" -> "0.10-1.1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-iconv-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.4.1.3-8build2"
+"url" -> "http://hackage.haskell.org/package/iconv"
+)

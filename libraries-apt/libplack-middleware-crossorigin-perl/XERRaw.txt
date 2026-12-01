@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-middleware-crossorigin-perl"
+"deps" -> { "libplack-perl" }
+"mode" -> "apt"
+"version" -> "0.014-1"
+"url" -> "https://metacpan.org/release/Plack-Middleware-CrossOrigin"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-compile-dumper-perl"
+"deps" -> { "libdata-dump-streamer-perl"; "liblog-report-perl"; "libxml-compile-perl"; "libxml-compile-tester-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.14-1.1"
+"url" -> "https://metacpan.org/release/XML-Compile-Dumper/"
+)

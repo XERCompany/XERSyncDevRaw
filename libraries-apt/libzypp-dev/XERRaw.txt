@@ -1,0 +1,7 @@
+(
+"target" -> "libzypp-dev"
+"deps" -> { "librpm-dev"; "libboost-dev"; "libboost-program-options-dev"; "libboost-test-dev"; "libboost-thread-dev"; "libgpgme-dev"; "libssl-dev"; "libcurl4-openssl-dev"; "libudev-dev"; "libxml2-dev"; "libsolv-dev"; "libpopt-dev"; "libproxy-dev"; "libzypp1722" }
+"mode" -> "apt"
+"version" -> "17.25.7-2.1"
+"url" -> "https://github.com/openSUSE/libzypp"
+)

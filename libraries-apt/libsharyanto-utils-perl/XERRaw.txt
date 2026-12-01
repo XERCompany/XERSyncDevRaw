@@ -1,0 +1,7 @@
+(
+"target" -> "libsharyanto-utils-perl"
+"deps" -> { "libfile-slurp-tiny-perl"; "libhtml-parser-perl"; "libperinci-sub-util-perl"; "libtemplate-tiny-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.77-1"
+"url" -> "https://metacpan.org/release/SHARYANTO-Utils"
+)

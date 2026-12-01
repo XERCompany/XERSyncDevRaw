@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-yesod-newsfeed-prof"
+"deps" -> { "libghc-yesod-newsfeed-dev" }
+"mode" -> "apt"
+"version" -> "1.7.0.0-1build6"
+"url" -> "http://www.yesodweb.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjsonrpccpp-common0-dbg"
+"deps" -> { "libjsonrpccpp-common0" }
+"mode" -> "apt"
+"version" -> "0.7.0-1.1build2"
+"url" -> "https://github.com/cinemast/libjson-rpc-cpp"
+)

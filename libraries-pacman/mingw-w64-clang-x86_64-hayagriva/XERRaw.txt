@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-hayagriva"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.10.1-2"
+"url" -> "https://github.com/typst/hayagriva"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-prettyprinter-perl"
+"deps" -> { "libhtml-tree-perl"; "libhtml-tagset-perl"; "libhtml-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.03-3.1"
+"url" -> "https://metacpan.org/release/HTML-PrettyPrinter"
+)

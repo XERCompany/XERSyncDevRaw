@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-language-python-prof"
+"deps" -> { "libghc-language-python-dev" }
+"mode" -> "apt"
+"version" -> "0.5.8-1build2"
+"url" -> "https://github.com/bjpop/language-python"
+)

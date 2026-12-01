@@ -1,0 +1,7 @@
+(
+"target" -> "libdevice-gsm-perl"
+"deps" -> { "libdevice-modem-perl" }
+"mode" -> "apt"
+"version" -> "1.61-3"
+"url" -> "https://metacpan.org/release/Device-Gsm"
+)

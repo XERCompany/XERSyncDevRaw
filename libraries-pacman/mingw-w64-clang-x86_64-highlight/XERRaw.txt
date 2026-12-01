@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-highlight"
+"deps" -> { "mingw-w64-clang-x86_64-lua" }
+"mode" -> "pacman"
+"version" -> "4.19-1"
+"url" -> "http://www.andre-simon.de/doku/highlight/highlight.html"
+)

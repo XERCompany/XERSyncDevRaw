@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-c3-xs-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.15-1build2"
+"url" -> "https://metacpan.org/release/Class-C3-XS"
+)

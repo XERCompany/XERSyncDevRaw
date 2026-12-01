@@ -1,0 +1,6 @@
+(
+"target" -> "libgphobos-dev"
+"deps" -> { "libgphobos-11-dev" }
+"mode" -> "apt"
+"version" -> "11.2.0-1ubuntu1"
+)

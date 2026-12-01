@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-apr-util"
+"deps" -> { "mingw-w64-clang-x86_64-apr"; "mingw-w64-clang-x86_64-expat"; "mingw-w64-clang-x86_64-libmariadbclient"; "mingw-w64-clang-x86_64-sqlite"; "mingw-w64-clang-x86_64-unixodbc"; "mingw-w64-clang-x86_64-postgresql"; "mingw-w64-clang-x86_64-openldap"; "mingw-w64-clang-x86_64-nss"; "mingw-w64-clang-x86_64-gdbm"; "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "1.6.6-2"
+"url" -> "https://apr.apache.org/"
+)

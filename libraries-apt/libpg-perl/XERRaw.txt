@@ -1,0 +1,6 @@
+(
+"target" -> "libpg-perl"
+"deps" -> { "libc6"; "libpq5" }
+"mode" -> "apt"
+"version" -> "1:2.1.1-10build1"
+)

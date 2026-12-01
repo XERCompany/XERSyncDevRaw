@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-inspector-perl"
+"deps" -> { "libppi-perl"; "libfile-find-rule-perl"; "libyaml-tiny-perl"; "libfile-find-rule-perl-perl"; "libfile-find-rule-vcs-perl"; "libparams-util-perl"; "libmodule-extract-perl"; "libmodule-manifest-perl"; "libmodule-math-depends-perl" }
+"mode" -> "apt"
+"version" -> "1.05-2.1"
+"url" -> "https://metacpan.org/release/Module-Inspector/"
+)

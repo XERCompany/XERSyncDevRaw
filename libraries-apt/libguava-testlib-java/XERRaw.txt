@@ -1,0 +1,7 @@
+(
+"target" -> "libguava-testlib-java"
+"deps" -> { "libguava-java" }
+"mode" -> "apt"
+"version" -> "29.0-6"
+"url" -> "https://github.com/google/guava"
+)

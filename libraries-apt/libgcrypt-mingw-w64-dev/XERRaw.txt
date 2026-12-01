@@ -1,0 +1,7 @@
+(
+"target" -> "libgcrypt-mingw-w64-dev"
+"deps" -> { "libgpg-error-mingw-w64-dev" }
+"mode" -> "apt"
+"version" -> "1.9.4-3ubuntu3"
+"url" -> "https://directory.fsf.org/project/libgcrypt/"
+)

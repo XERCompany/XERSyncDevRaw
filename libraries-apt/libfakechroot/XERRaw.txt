@@ -1,0 +1,7 @@
+(
+"target" -> "libfakechroot"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.20.1+ds-2"
+"url" -> "https://github.com/dex4er/fakechroot"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-accessor-named-perl"
+"deps" -> { "libclass-accessor-perl"; "libhook-lexwrap-perl"; "libsub-name-perl"; "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "0.009-1"
+"url" -> "https://metacpan.org/release/Class-Accessor-Named"
+)

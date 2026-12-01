@@ -1,0 +1,7 @@
+(
+"target" -> "libunity-core-6.0-9"
+"deps" -> { "libc6"; "libdee-1.0-4"; "libgcc-s1"; "libglib2.0-0"; "libnux-4.0-0"; "libsigc++-2.0-0v5"; "libstdc++6"; "libunity-protocol-private0" }
+"mode" -> "apt"
+"version" -> "7.5.1+22.04.20211026.2-0ubuntu1"
+"url" -> "https://launchpad.net/unity"
+)

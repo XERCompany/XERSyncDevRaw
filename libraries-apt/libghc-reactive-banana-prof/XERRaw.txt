@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-reactive-banana-prof"
+"deps" -> { "libghc-reactive-banana-dev" }
+"mode" -> "apt"
+"version" -> "1.2.1.0-2build3"
+"url" -> "http://wiki.haskell.org/Reactive-banana"
+)

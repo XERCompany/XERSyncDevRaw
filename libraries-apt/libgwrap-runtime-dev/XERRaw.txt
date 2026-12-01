@@ -1,0 +1,7 @@
+(
+"target" -> "libgwrap-runtime-dev"
+"deps" -> { "libgwrap-runtime2"; "libffi-dev"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "1.9.15-3.1build1"
+"url" -> "http://www.nongnu.org/g-wrap/"
+)

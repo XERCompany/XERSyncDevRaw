@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-widgets-navmenu-perl"
+"deps" -> { "libclass-xsaccessor-perl"; "libio-stringy-perl" }
+"mode" -> "apt"
+"version" -> "1.0900-1"
+"url" -> "https://metacpan.org/release/HTML-Widgets-NavMenu"
+)

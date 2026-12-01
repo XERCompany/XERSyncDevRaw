@@ -1,0 +1,7 @@
+(
+"target" -> "libglobjects1"
+"deps" -> { "libc6"; "libgcc-s1"; "libglbinding2"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.1.0-3build1"
+"url" -> "https://github.com/cginternals/globjects"
+)

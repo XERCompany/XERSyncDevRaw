@@ -1,0 +1,7 @@
+(
+"target" -> "libgammu8"
+"deps" -> { "libbluetooth3"; "libc6"; "libglib2.0-0"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.42.0-5"
+"url" -> "https://wammu.eu/gammu/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5x11extras5"
+"deps" -> { "libc6"; "libqt5core5a"; "libqt5gui5" }
+"mode" -> "apt"
+"version" -> "5.15.3-1"
+"url" -> "https://doc.qt.io/qt-5/qtx11extras-index.html"
+)

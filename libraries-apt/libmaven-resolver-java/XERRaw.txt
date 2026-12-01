@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-resolver-java"
+"deps" -> { "libwagon-provider-api-java" }
+"mode" -> "apt"
+"version" -> "1.4.2-3build1"
+"url" -> "https://maven.apache.org/resolver/index.html"
+)

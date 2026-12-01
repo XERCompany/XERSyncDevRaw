@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pantry-prof"
+"deps" -> { "libghc-pantry-dev" }
+"mode" -> "apt"
+"version" -> "0.4.0.2-1build2"
+"url" -> "https://github.com/commercialhaskell/pantry#readme"
+)

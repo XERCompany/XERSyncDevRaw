@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-fastapi"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-annotated-doc"; "mingw-w64-clang-x86_64-python-anyio"; "mingw-w64-clang-x86_64-python-opentelemetry-api"; "mingw-w64-clang-x86_64-python-pydantic"; "mingw-w64-clang-x86_64-python-starlette"; "mingw-w64-clang-x86_64-python-typing-inspection" }
+"mode" -> "pacman"
+"version" -> "0.165.0-1"
+"url" -> "https://github.com/fastapi/fastapi"
+)

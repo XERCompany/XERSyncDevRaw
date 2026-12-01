@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-vector-real-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.18-1"
+"url" -> "https://metacpan.org/release/Math-Vector-Real"
+)

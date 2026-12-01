@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-microstache-prof"
+"deps" -> { "libghc-microstache-dev" }
+"mode" -> "apt"
+"version" -> "1.0.1.1-7build4"
+"url" -> "https://github.com/phadej/microstache"
+)

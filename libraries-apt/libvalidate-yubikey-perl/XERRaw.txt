@@ -1,0 +1,7 @@
+(
+"target" -> "libvalidate-yubikey-perl"
+"deps" -> { "libcrypt-rijndael-perl" }
+"mode" -> "apt"
+"version" -> "0.03-1"
+"url" -> "https://metacpan.org/release/Validate-Yubikey"
+)

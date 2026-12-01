@@ -1,0 +1,6 @@
+(
+"target" -> "librust-byte-slice-cast-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.5-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbraiding-dev"
+"deps" -> { "libbraiding0" }
+"mode" -> "apt"
+"version" -> "1.0-1build1"
+"url" -> "https://github.com/miguelmarco/libbraiding"
+)

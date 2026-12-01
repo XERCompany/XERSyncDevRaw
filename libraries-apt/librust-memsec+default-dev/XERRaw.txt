@@ -1,0 +1,6 @@
+(
+"target" -> "librust-memsec+default-dev"
+"deps" -> { "librust-memsec-dev"; "librust-memsec+use-os-dev"; "librust-memsec+alloc-dev" }
+"mode" -> "apt"
+"version" -> "0.5.7-4"
+)

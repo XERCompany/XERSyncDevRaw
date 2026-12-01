@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-db-ace-perl"
+"deps" -> { "libace-perl"; "libbio-perl-perl"; "libbio-db-gff-perl" }
+"mode" -> "apt"
+"version" -> "1.7.3-2"
+"url" -> "https://metacpan.org/release/Bio-DB-Ace"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgtkmm-2.4-1v5"
+"deps" -> { "libatkmm-1.6-1v5"; "libc6"; "libcairomm-1.0-1v5"; "libgcc-s1"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libglibmm-2.4-1v5"; "libgtk2.0-0"; "libpangomm-1.4-1v5"; "libsigc++-2.0-0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:2.24.5-4ubuntu3"
+"url" -> "https://www.gtkmm.org/"
+)

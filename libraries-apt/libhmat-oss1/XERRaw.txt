@@ -1,0 +1,7 @@
+(
+"target" -> "libhmat-oss1"
+"deps" -> { "libblas3"; "libc6"; "libgcc-s1"; "libgomp1"; "liblapack3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.2.0-2.2"
+"url" -> "https://github.com/jeromerobert/hmat-oss"
+)

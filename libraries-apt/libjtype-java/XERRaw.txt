@@ -1,0 +1,7 @@
+(
+"target" -> "libjtype-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.3-4.1"
+"url" -> "http://jtype.googlecode.com"
+)

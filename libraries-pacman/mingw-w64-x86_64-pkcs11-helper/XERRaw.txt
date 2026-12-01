@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-pkcs11-helper"
+"deps" -> { "mingw-w64-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "1.31.0-3"
+"url" -> "https://github.com/OpenSC/pkcs11-helper/"
+)

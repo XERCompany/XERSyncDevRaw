@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-el-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0-10"
+"url" -> "https://commons.apache.org/el/"
+)

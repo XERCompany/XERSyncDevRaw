@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-spdlog"
+"deps" -> { "mingw-w64-x86_64-fmt" }
+"mode" -> "pacman"
+"version" -> "1.17.0-3"
+"url" -> "https://github.com/gabime/spdlog"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libimdb-film-perl"
+"deps" -> { "libcache-cache-perl"; "liberror-perl"; "libhtml-parser-perl"; "libtext-unidecode-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.53-1.1"
+"url" -> "http://search.cpan.org/dist/IMDB-Film/"
+)

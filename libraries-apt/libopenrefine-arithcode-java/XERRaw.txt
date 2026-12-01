@@ -1,0 +1,7 @@
+(
+"target" -> "libopenrefine-arithcode-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2-2"
+"url" -> "https://github.com/bob-carpenter/java-arithcode"
+)

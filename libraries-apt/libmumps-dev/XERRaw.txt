@@ -1,0 +1,7 @@
+(
+"target" -> "libmumps-dev"
+"deps" -> { "libmumps-headers-dev"; "libmumps-5.4"; "libscalapack-mpi-dev" }
+"mode" -> "apt"
+"version" -> "5.4.1-2"
+"url" -> "http://mumps-solver.org/"
+)

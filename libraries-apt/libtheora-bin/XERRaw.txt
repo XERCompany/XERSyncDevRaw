@@ -1,0 +1,7 @@
+(
+"target" -> "libtheora-bin"
+"deps" -> { "libc6"; "libogg0"; "libpng16-16"; "libsdl1.2debian"; "libtheora0"; "libvorbis0a"; "libvorbisenc2" }
+"mode" -> "apt"
+"version" -> "1.1.1+dfsg.1-15ubuntu4"
+"url" -> "https://www.theora.org/"
+)

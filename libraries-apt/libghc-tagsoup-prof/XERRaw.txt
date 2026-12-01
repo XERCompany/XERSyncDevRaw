@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tagsoup-prof"
+"deps" -> { "libghc-tagsoup-dev" }
+"mode" -> "apt"
+"version" -> "0.14.8-2build2"
+"url" -> "http://community.haskell.org/~ndm/tagsoup/"
+)

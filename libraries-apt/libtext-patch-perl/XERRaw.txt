@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-patch-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.8-2"
+"url" -> "https://metacpan.org/release/Text-Patch"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjdom2-intellij-java"
+"deps" -> { "libjaxen-java" }
+"mode" -> "apt"
+"version" -> "2.0.6+git20180529-2"
+"url" -> "https://github.com/JetBrains/intellij-deps-jdom"
+)

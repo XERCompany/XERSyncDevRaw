@@ -1,0 +1,7 @@
+(
+"target" -> "libmatthew-io-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.1-1.1"
+"url" -> "http://www.matthew.ath.cx/projects/java/"
+)

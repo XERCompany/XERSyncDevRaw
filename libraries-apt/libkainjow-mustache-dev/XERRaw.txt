@@ -1,0 +1,7 @@
+(
+"target" -> "libkainjow-mustache-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.1+ds-2"
+"url" -> "https://github.com/kainjow/Mustache"
+)

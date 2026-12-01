@@ -1,0 +1,7 @@
+(
+"target" -> "librtimulib-utils"
+"deps" -> { "libc6"; "libgcc-s1"; "librtimulib7"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "7.2.1-0ubuntu2"
+"url" -> "https://github.com/RPi-Distro/RTIMULib"
+)

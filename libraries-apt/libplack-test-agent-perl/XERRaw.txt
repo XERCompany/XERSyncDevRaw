@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-test-agent-perl"
+"deps" -> { "libhttp-cookies-perl"; "libhttp-message-perl"; "libplack-perl"; "libtest-tcp-perl"; "libtest-www-mechanize-perl" }
+"mode" -> "apt"
+"version" -> "1.5-1"
+"url" -> "https://metacpan.org/release/Plack-Test-Agent"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxm4"
+"deps" -> { "libmotif-common"; "libc6"; "libfontconfig1"; "libjpeg8"; "libpng16-16"; "libx11-6"; "libxext6"; "libxft2"; "libxmu6"; "libxt6" }
+"mode" -> "apt"
+"version" -> "2.3.8-3"
+"url" -> "https://motif.ics.com/"
+)

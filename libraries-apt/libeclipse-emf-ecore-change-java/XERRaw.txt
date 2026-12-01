@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-emf-ecore-change-java"
+"deps" -> { "libeclipse-emf-common-java"; "libeclipse-emf-ecore-java"; "libeclipse-core-runtime-java" }
+"mode" -> "apt"
+"version" -> "2.14.0+eclipse2.28.0+dfsg-1"
+"url" -> "http://www.eclipse.org/emf"
+)

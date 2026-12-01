@@ -1,0 +1,7 @@
+(
+"target" -> "libbiococoa2"
+"deps" -> { "libc6"; "libgnustep-base1.28"; "libobjc4" }
+"mode" -> "apt"
+"version" -> "2.2.2-5build1"
+"url" -> "http://bioinformatics.org/biococoa/"
+)

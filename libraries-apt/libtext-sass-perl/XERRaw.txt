@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-sass-perl"
+"deps" -> { "libconvert-color-perl"; "libreadonly-perl" }
+"mode" -> "apt"
+"version" -> "1.0.4-2"
+"url" -> "https://metacpan.org/release/Text-Sass"
+)

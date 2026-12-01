@@ -1,0 +1,7 @@
+(
+"target" -> "librust-hexyl-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.0-2"
+"url" -> "https://github.com/sharkdp/hexyl"
+)

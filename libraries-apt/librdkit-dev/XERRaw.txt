@@ -1,0 +1,7 @@
+(
+"target" -> "librdkit-dev"
+"deps" -> { "librdkit1" }
+"mode" -> "apt"
+"version" -> "202109.2-1build1"
+"url" -> "http://www.rdkit.org"
+)

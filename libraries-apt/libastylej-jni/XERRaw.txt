@@ -1,0 +1,7 @@
+(
+"target" -> "libastylej-jni"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.1-2build1"
+"url" -> "http://astyle.sourceforge.net/"
+)

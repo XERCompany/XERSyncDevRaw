@@ -1,0 +1,7 @@
+(
+"target" -> "libjarjar-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4+svn142-10"
+"url" -> "http://code.google.com/p/jarjar/"
+)

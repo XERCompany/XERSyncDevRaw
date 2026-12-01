@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl2-2.0-0"
+"deps" -> { "libasound2"; "libc6"; "libdecor-0-0"; "libdrm2"; "libgbm1"; "libpulse0"; "libwayland-client0"; "libwayland-cursor0"; "libwayland-egl1"; "libx11-6"; "libxcursor1"; "libxext6"; "libxfixes3"; "libxi6"; "libxinerama1"; "libxkbcommon0"; "libxrandr2"; "libxss1"; "libxxf86vm1" }
+"mode" -> "apt"
+"version" -> "2.0.20+dfsg-2ubuntu1.22.04.2"
+"url" -> "https://www.libsdl.org/"
+)

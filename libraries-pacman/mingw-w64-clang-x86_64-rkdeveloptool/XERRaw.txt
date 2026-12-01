@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-rkdeveloptool"
+"deps" -> { "mingw-w64-clang-x86_64-libusb" }
+"mode" -> "pacman"
+"version" -> "r83.304f073-2"
+"url" -> "http://opensource.rock-chips.com/wiki_Rkdeveloptool"
+)

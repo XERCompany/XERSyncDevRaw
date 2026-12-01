@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-utf8cpp"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.2.1-1"
+"url" -> "https://github.com/nemtrif/utfcpp"
+)

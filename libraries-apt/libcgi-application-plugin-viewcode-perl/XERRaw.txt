@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-viewcode-perl"
+"deps" -> { "libcgi-application-perl"; "libpod-xhtml-perl"; "libsyntax-highlight-perl-improved-perl" }
+"mode" -> "apt"
+"version" -> "1.02-5"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-ViewCode"
+)

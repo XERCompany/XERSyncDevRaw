@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-any-adapter-log4perl-perl"
+"deps" -> { "liblog-any-perl"; "liblog-log4perl-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1"
+"url" -> "https://metacpan.org/release/Log-Any-Adapter-Log4perl"
+)

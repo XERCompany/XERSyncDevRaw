@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bindings-sane-dev"
+"deps" -> { "libc6"; "libgmp10"; "libsane1" }
+"mode" -> "apt"
+"version" -> "0.0.1-13build3"
+"url" -> "http://floss.scru.org/bindings-sane"
+)

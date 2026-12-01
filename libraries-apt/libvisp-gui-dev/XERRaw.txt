@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-gui-dev"
+"deps" -> { "libvisp-core-dev"; "libvisp-gui3.5"; "libx11-dev" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

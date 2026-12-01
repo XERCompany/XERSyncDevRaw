@@ -1,0 +1,7 @@
+(
+"target" -> "libxir-utils"
+"deps" -> { "libc6"; "libgcc-s1"; "libprotobuf23"; "libssl3"; "libstdc++6"; "libunilog1"; "libunwind8"; "libxir1" }
+"mode" -> "apt"
+"version" -> "1.4-2ubuntu1"
+"url" -> "https://github.com/Xilinx/Vitis-AI"
+)

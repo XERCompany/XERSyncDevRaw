@@ -1,0 +1,7 @@
+(
+"target" -> "libjpgalleg4-dev"
+"deps" -> { "libjpgalleg4.4"; "liballegro4-dev" }
+"mode" -> "apt"
+"version" -> "2:4.4.3.1-2"
+"url" -> "http://www.liballeg.org"
+)

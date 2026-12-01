@@ -1,0 +1,6 @@
+(
+"target" -> "libxmuu-dev"
+"deps" -> { "libxmuu1"; "libxmu-headers" }
+"mode" -> "apt"
+"version" -> "2:1.1.3-3"
+)

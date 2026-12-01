@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-messageid-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.406-1"
+"url" -> "https://metacpan.org/release/Email-MessageID"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwikidata-toolkit-java"
+"deps" -> { "libcommons-compress-java"; "libcommons-lang3-java"; "libjackson2-annotations-java"; "libjackson2-core-java"; "libjackson2-databind-java"; "libokhttp-java"; "libokhttp-signpost-java"; "libslf4j-java"; "libthreeten-extra-java" }
+"mode" -> "apt"
+"version" -> "0.12.1-2"
+"url" -> "https://www.mediawiki.org/wiki/Wikidata_Toolkit"
+)

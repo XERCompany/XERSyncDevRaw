@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-authnz-external"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.3.2-0.2"
+"url" -> "http://code.google.com/p/mod-auth-external"
+)

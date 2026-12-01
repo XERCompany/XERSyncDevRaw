@@ -1,0 +1,7 @@
+(
+"target" -> "libnodeletlib-tools"
+"deps" -> { "libbondcpp1d"; "libc6"; "libgcc-s1"; "libnodeletlib1d"; "librosconsole3d"; "libroscpp-serialization0d"; "libroscpp4d"; "librostime1d"; "libstdc++6"; "libuuid1"; "libxmlrpcpp3d" }
+"mode" -> "apt"
+"version" -> "1.10.2-1build3"
+"url" -> "https://wiki.ros.org/nodelet_core"
+)

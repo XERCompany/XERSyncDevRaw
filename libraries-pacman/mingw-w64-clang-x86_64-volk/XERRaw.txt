@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-volk"
+"deps" -> { "mingw-w64-clang-x86_64-orc" }
+"mode" -> "pacman"
+"version" -> "3.1.2-10"
+"url" -> "https://github.com/gnuradio/volk"
+)

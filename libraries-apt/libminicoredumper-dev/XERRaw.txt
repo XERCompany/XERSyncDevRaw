@@ -1,0 +1,7 @@
+(
+"target" -> "libminicoredumper-dev"
+"deps" -> { "libminicoredumper2" }
+"mode" -> "apt"
+"version" -> "2.0.1-1build2"
+"url" -> "https://www.linutronix.de/minicoredumper"
+)

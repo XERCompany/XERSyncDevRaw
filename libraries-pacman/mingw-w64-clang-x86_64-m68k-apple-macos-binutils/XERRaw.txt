@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-m68k-apple-macos-binutils"
+"deps" -> { "mingw-w64-clang-x86_64-isl" }
+"mode" -> "pacman"
+"version" -> "r808.8d32c583ae-3"
+"url" -> "https://github.com/autc04/Retro68"
+)

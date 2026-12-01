@@ -1,0 +1,6 @@
+(
+"target" -> "librust-blake3-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.0-3"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "lib64objc-10-dev-mipsr6el-cross"
+"deps" -> { "lib64gcc-10-dev-mipsr6el-cross"; "lib64objc4-mipsr6el-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-1ubuntu1cross2"
+"url" -> "http://gcc.gnu.org/"
+)

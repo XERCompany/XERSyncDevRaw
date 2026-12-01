@@ -1,0 +1,7 @@
+(
+"target" -> "librpm9"
+"deps" -> { "libc6"; "libcap2"; "libpopt0"; "librpmio9"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "4.17.0+dfsg1-4build1"
+"url" -> "https://rpm.org/"
+)

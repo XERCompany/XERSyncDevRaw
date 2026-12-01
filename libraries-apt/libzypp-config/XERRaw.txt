@@ -1,0 +1,7 @@
+(
+"target" -> "libzypp-config"
+"deps" -> { "libzypp-common" }
+"mode" -> "apt"
+"version" -> "17.25.7-2.1"
+"url" -> "https://github.com/openSUSE/libzypp"
+)

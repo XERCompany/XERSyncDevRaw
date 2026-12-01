@@ -1,0 +1,7 @@
+(
+"target" -> "liblorene-export-debian0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.0.0~cvs20161116+dfsg-1ubuntu9"
+"url" -> "http://www.lorene.obspm.fr/"
+)

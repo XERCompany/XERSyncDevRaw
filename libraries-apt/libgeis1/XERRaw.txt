@@ -1,0 +1,7 @@
+(
+"target" -> "libgeis1"
+"deps" -> { "libc6"; "libdbus-1-3"; "libframe6"; "libgrail6"; "libx11-6"; "libxext6"; "libxi6" }
+"mode" -> "apt"
+"version" -> "2.2.17+16.04.20160126-0ubuntu8"
+"url" -> "https://launchpad.net/geis"
+)

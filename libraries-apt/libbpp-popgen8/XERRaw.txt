@@ -1,0 +1,7 @@
+(
+"target" -> "libbpp-popgen8"
+"deps" -> { "libbpp-core4"; "libbpp-seq12"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.4.1-6"
+"url" -> "http://biopp.univ-montp2.fr/wiki/index.php/Main_Page"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-error-chain+backtrace-dev"
+"deps" -> { "librust-error-chain-dev" }
+"mode" -> "apt"
+"version" -> "0.12.4-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-middleware-session-perl"
+"deps" -> { "libcookie-baker-perl"; "libdigest-hmac-perl"; "libplack-perl" }
+"mode" -> "apt"
+"version" -> "0.33-1"
+"url" -> "https://metacpan.org/release/Plack-Middleware-Session"
+)

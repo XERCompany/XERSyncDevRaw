@@ -1,0 +1,7 @@
+(
+"target" -> "libparsley-clojure"
+"deps" -> { "libclojure-java"; "libregex-clojure" }
+"mode" -> "apt"
+"version" -> "0.9.3-2"
+"url" -> "https://github.com/cgrand/parsley"
+)

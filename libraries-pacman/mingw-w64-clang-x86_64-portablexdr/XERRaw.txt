@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-portablexdr"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.9.2.r27.94fb83c-6"
+"url" -> "https://github.com/Alexpux/portablexdr"
+)

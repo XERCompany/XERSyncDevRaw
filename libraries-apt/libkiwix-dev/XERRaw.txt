@@ -1,0 +1,7 @@
+(
+"target" -> "libkiwix-dev"
+"deps" -> { "libkiwix10"; "libzim-dev"; "libicu-dev"; "libpugixml-dev"; "libcurl4-gnutls-dev"; "libmicrohttpd-dev" }
+"mode" -> "apt"
+"version" -> "10.0.0+dfsg-2build1"
+"url" -> "https://github.com/kiwix/libkiwix"
+)

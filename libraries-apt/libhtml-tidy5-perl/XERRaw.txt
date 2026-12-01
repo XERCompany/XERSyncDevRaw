@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-tidy5-perl"
+"deps" -> { "libc6"; "libtidy5deb1" }
+"mode" -> "apt"
+"version" -> "1.06-1build2"
+"url" -> "https://metacpan.org/release/HTML-Tidy5"
+)

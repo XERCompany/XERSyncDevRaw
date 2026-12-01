@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-issn-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.005-1"
+"url" -> "https://metacpan.org/release/Business-ISSN"
+)

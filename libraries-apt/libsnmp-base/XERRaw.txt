@@ -1,0 +1,7 @@
+(
+"target" -> "libsnmp-base"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.9.1+dfsg-1ubuntu2.10"
+"url" -> "http://net-snmp.sourceforge.net/"
+)

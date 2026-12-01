@@ -1,0 +1,7 @@
+(
+"target" -> "libpandoc-elements-perl"
+"deps" -> { "libhash-multivalue-perl"; "libipc-run3-perl"; "libjson-perl"; "libpandoc-wrapper-perl" }
+"mode" -> "apt"
+"version" -> "0.38-3"
+"url" -> "https://github.com/nichtich/Pandoc-Elements"
+)

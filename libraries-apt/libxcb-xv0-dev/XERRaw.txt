@@ -1,0 +1,7 @@
+(
+"target" -> "libxcb-xv0-dev"
+"deps" -> { "libxcb-xv0"; "libxcb1-dev"; "libxcb-shm0-dev" }
+"mode" -> "apt"
+"version" -> "1.14-3ubuntu3"
+"url" -> "https://xcb.freedesktop.org"
+)

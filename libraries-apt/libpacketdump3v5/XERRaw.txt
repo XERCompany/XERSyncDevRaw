@@ -1,0 +1,7 @@
+(
+"target" -> "libpacketdump3v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libtrace3" }
+"mode" -> "apt"
+"version" -> "3.0.21-1ubuntu5"
+"url" -> "http://research.wand.net.nz/software/libtrace.php"
+)

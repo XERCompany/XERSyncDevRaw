@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-http-servlet-java"
+"deps" -> { "libeclipse-osgi-services-java"; "libosgi-annotation-java" }
+"mode" -> "apt"
+"version" -> "1.7.0+eclipse4.19-1"
+"url" -> "http://www.eclipse.org/equinox/bundles/"
+)

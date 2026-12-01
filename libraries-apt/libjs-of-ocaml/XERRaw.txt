@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-of-ocaml"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.11.0-1build3"
+"url" -> "https://ocsigen.org/js_of_ocaml"
+)

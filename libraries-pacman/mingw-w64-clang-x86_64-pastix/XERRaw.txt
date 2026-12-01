@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-pastix"
+"deps" -> { "mingw-w64-clang-x86_64-hwloc"; "mingw-w64-clang-x86_64-metis"; "mingw-w64-clang-x86_64-openblas"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-scotch"; "mingw-w64-clang-x86_64-starpu" }
+"mode" -> "pacman"
+"version" -> "6.4.0-7"
+"url" -> "https://gitlab.inria.fr/solverstack/pastix"
+)

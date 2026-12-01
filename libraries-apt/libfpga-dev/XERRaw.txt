@@ -1,0 +1,7 @@
+(
+"target" -> "libfpga-dev"
+"deps" -> { "libfpga0" }
+"mode" -> "apt"
+"version" -> "0.0+201212-1build1"
+"url" -> "https://github.com/Wolfgang-Spraul/fpgatools"
+)

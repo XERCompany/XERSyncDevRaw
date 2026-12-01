@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-declare-perl"
+"deps" -> { "libclass-accessor-perl"; "libclass-data-inheritable-perl"; "libclass-isa-perl"; "libstring-bufferstack-perl" }
+"mode" -> "apt"
+"version" -> "0.47-2"
+"url" -> "https://metacpan.org/release/Template-Declare"
+)

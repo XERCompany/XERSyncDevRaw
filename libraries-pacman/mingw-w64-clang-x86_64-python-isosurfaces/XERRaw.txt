@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-isosurfaces"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-numpy" }
+"mode" -> "pacman"
+"version" -> "0.1.2-5"
+"url" -> "https://github.com/jared-hughes/isosurfaces"
+)

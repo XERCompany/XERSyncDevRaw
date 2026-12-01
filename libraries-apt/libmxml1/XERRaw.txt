@@ -1,0 +1,7 @@
+(
+"target" -> "libmxml1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.3-1"
+"url" -> "https://www.msweet.org/mxml/"
+)

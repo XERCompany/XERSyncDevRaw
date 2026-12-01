@@ -1,0 +1,7 @@
+(
+"target" -> "libwget0"
+"deps" -> { "libbrotli1"; "libbz2-1.0"; "libc6"; "libgnutls30"; "libidn2-0"; "liblzma5"; "libnghttp2-14"; "libpsl5" }
+"mode" -> "apt"
+"version" -> "1.99.1-2.2"
+"url" -> "https://gitlab.com/gnuwget/wget2"
+)

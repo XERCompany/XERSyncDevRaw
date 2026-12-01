@@ -1,0 +1,6 @@
+(
+"target" -> "libreadline-dev"
+"deps" -> { "libreadline8"; "libncurses-dev" }
+"mode" -> "apt"
+"version" -> "8.1.2-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpuppetlabs-http-client-clojure"
+"deps" -> { "libclojure-java"; "libcommons-io-java"; "libdropwizard-metrics-java"; "libhttpasyncclient-java"; "libprismatic-schema-clojure"; "libpuppetlabs-i18n-clojure"; "libslf4j-java"; "libssl-utils-clojure" }
+"mode" -> "apt"
+"version" -> "1.2.0-2"
+"url" -> "https://github.com/puppetlabs/clj-http-client"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-textcomplete"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.8.5+dfsg-7"
+"url" -> "https://github.com/yuku-t/jquery-textcomplete"
+)

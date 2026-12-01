@@ -1,0 +1,7 @@
+(
+"target" -> "libmr-tarantool-perl"
+"deps" -> { "libanyevent-perl"; "libclass-singleton-perl"; "libdigest-crc-perl"; "liblist-moreutils-perl"; "libmouse-perl"; "libmro-compat-perl" }
+"mode" -> "apt"
+"version" -> "0.0.24-2"
+"url" -> "https://metacpan.org/release/MR-Tarantool"
+)

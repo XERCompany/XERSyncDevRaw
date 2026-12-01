@@ -1,0 +1,7 @@
+(
+"target" -> "libwaffle-1-0"
+"deps" -> { "libc6"; "libudev1"; "libx11-6"; "libx11-xcb1"; "libxcb1" }
+"mode" -> "apt"
+"version" -> "1.7.0-2"
+"url" -> "https://waffle.freedesktop.org/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-zvariant-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.10.0-1"
+)

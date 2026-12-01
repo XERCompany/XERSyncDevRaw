@@ -1,0 +1,7 @@
+(
+"target" -> "libjersey1-atom-java"
+"deps" -> { "libjersey1-core-java"; "librome-java"; "libjdom1-java" }
+"mode" -> "apt"
+"version" -> "1.19.3-7"
+"url" -> "https://jersey.java.net"
+)

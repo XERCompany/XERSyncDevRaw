@@ -1,0 +1,7 @@
+(
+"target" -> "libgoocanvas2-perl"
+"deps" -> { "libgoocanvas-2.0-9"; "libgtk3-perl" }
+"mode" -> "apt"
+"version" -> "0.06-2"
+"url" -> "https://metacpan.org/release/GooCanvas2"
+)

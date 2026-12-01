@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-microsoft-gsl"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "5.0.1-1"
+"url" -> "https://github.com/Microsoft/GSL"
+)

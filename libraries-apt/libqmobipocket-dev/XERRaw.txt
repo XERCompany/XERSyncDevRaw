@@ -1,0 +1,7 @@
+(
+"target" -> "libqmobipocket-dev"
+"deps" -> { "libkf5i18n-dev"; "libqmobipocket2" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://invent.kde.org/graphics/kdegraphics-mobipocket"
+)

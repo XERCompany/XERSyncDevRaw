@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-winloop"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-libuv" }
+"mode" -> "pacman"
+"version" -> "0.2.3-3"
+"url" -> "https://github.com/Vizonex/Winloop"
+)

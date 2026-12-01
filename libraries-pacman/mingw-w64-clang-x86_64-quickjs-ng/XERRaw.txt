@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-quickjs-ng"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.18.0-1"
+"url" -> "https://quickjs-ng.github.io/quickjs"
+)

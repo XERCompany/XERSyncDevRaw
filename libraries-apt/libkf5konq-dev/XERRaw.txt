@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5konq-dev"
+"deps" -> { "libkf5konq6"; "libkf5xmlgui-dev" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://apps.kde.org/en/konqueror"
+)

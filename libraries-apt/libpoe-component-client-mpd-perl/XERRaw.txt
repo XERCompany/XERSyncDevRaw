@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-client-mpd-perl"
+"deps" -> { "libaudio-mpd-common-perl"; "liblist-allutils-perl"; "libmoose-perl"; "libmoosex-has-sugar-perl"; "libmoosex-poe-perl"; "libmoosex-semiaffordanceaccessor-perl"; "libmoosex-types-perl"; "libpoe-perl"; "libreadonly-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "2.001-3"
+"url" -> "https://metacpan.org/release/POE-Component-Client-MPD"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-pretty-assertions-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.1-3"
+)

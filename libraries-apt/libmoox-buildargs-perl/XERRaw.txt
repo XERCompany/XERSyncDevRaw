@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-buildargs-perl"
+"deps" -> { "libclass-method-modifiers-perl"; "libdata-methodproxy-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libstrictures-perl" }
+"mode" -> "apt"
+"version" -> "0.08-2"
+"url" -> "https://metacpan.org/release/MooX-BuildArgs"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libosd-dev"
+"deps" -> { "libosdcpu3.4.4"; "libosdgpu3.4.4" }
+"mode" -> "apt"
+"version" -> "3.4.4-2ubuntu1"
+"url" -> "http://graphics.pixar.com/opensubdiv/"
+)

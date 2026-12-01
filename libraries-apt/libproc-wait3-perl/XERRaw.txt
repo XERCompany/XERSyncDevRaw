@@ -1,0 +1,7 @@
+(
+"target" -> "libproc-wait3-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.05-1build7"
+"url" -> "https://metacpan.org/release/Proc-Wait3"
+)

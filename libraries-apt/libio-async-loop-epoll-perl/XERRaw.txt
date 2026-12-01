@@ -1,0 +1,7 @@
+(
+"target" -> "libio-async-loop-epoll-perl"
+"deps" -> { "libio-async-perl"; "liblinux-epoll-perl"; "libstruct-dumb-perl" }
+"mode" -> "apt"
+"version" -> "0.22-1"
+"url" -> "https://metacpan.org/release/IO-Async-Loop-Epoll"
+)

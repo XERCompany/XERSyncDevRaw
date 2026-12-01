@@ -1,0 +1,6 @@
+(
+"target" -> "libdime-dev"
+"deps" -> { "libdime1" }
+"mode" -> "apt"
+"version" -> "0.20111205-2.1build1"
+)

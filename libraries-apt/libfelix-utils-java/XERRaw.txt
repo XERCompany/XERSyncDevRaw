@@ -1,0 +1,7 @@
+(
+"target" -> "libfelix-utils-java"
+"deps" -> { "libosgi-compendium-java"; "libosgi-core-java" }
+"mode" -> "apt"
+"version" -> "1.8.6-1.1"
+"url" -> "http://felix.apache.org"
+)

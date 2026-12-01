@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-live-photo-conv"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gexiv2"; "mingw-w64-clang-x86_64-gtk4"; "mingw-w64-clang-x86_64-libadwaita"; "mingw-w64-clang-x86_64-gstreamer"; "mingw-w64-clang-x86_64-gst-plugins-base"; "mingw-w64-clang-x86_64-gst-plugins-good"; "mingw-w64-clang-x86_64-gst-plugins-bad"; "mingw-w64-clang-x86_64-gdk-pixbuf2" }
+"mode" -> "pacman"
+"version" -> "0.51.0-1"
+"url" -> "https://github.com/wszqkzqk/live-photo-conv"
+)

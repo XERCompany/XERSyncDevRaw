@@ -1,0 +1,6 @@
+(
+"target" -> "librust-encode-unicode+ascii-dev"
+"deps" -> { "librust-encode-unicode-dev" }
+"mode" -> "apt"
+"version" -> "0.3.6-1"
+)

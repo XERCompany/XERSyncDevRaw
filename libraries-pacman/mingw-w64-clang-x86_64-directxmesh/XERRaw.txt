@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-directxmesh"
+"deps" -> { "mingw-w64-clang-x86_64-directxmath"; "mingw-w64-clang-x86_64-directx-headers" }
+"mode" -> "pacman"
+"version" -> "1.6.9-1"
+"url" -> "http://go.microsoft.com/fwlink/?LinkID=324981"
+)

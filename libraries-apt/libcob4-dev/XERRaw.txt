@@ -1,0 +1,7 @@
+(
+"target" -> "libcob4-dev"
+"deps" -> { "libcob4" }
+"mode" -> "apt"
+"version" -> "3.1.2-5"
+"url" -> "https://www.gnu.org/software/gnucobol/"
+)

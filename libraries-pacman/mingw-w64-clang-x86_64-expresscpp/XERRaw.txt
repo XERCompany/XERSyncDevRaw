@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-expresscpp"
+"deps" -> { "mingw-w64-clang-x86_64-fmt"; "mingw-w64-clang-x86_64-nlohmann-json"; "mingw-w64-clang-x86_64-boost" }
+"mode" -> "pacman"
+"version" -> "0.20.0-7"
+"url" -> "https://github.com/expresscpp/expresscpp"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfixbuf9"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.4.1+ds-1"
+"url" -> "http://tools.netsa.cert.org/fixbuf/index.html"
+)

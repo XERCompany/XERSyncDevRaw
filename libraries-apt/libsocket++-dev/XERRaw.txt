@@ -1,0 +1,7 @@
+(
+"target" -> "libsocket++-dev"
+"deps" -> { "libsocket++1" }
+"mode" -> "apt"
+"version" -> "1.12.13+git20131030.5d039ba-1"
+"url" -> "https://github.com/malaterre/socketxx-1"
+)

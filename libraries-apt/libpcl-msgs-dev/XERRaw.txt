@@ -1,0 +1,7 @@
+(
+"target" -> "libpcl-msgs-dev"
+"deps" -> { "libsensor-msgs-dev" }
+"mode" -> "apt"
+"version" -> "0.3.0-2"
+"url" -> "https://wiki.ros.org/pcl_msgs"
+)

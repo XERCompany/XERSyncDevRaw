@@ -1,0 +1,7 @@
+(
+"target" -> "libzltext0.13"
+"deps" -> { "libc6"; "libfribidi0"; "libstdc++6"; "libunibreak1"; "libzlcore0.13"; "libzltext-data" }
+"mode" -> "apt"
+"version" -> "0.12.10dfsg2-6"
+"url" -> "http://www.fbreader.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gi-gdkpixbuf-prof"
+"deps" -> { "libghc-gi-gdkpixbuf-dev" }
+"mode" -> "apt"
+"version" -> "2.0.24-1build1"
+"url" -> "https://github.com/haskell-gi/haskell-gi"
+)

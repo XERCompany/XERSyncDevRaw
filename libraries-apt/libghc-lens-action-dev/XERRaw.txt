@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-lens-action-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.4-1build3"
+"url" -> "http://github.com/ekmett/lens-action/"
+)

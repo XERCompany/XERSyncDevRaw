@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-googleearth-pluggable-perl"
+"deps" -> { "libarchive-zip-perl"; "libio-stringy-perl"; "libmethod-autoload-perl"; "libmodule-pluggable-perl"; "libpackage-new-perl"; "libxml-libxml-lazybuilder-perl" }
+"mode" -> "apt"
+"version" -> "0.17-1"
+"url" -> "https://metacpan.org/release/Geo-GoogleEarth-Pluggable"
+)

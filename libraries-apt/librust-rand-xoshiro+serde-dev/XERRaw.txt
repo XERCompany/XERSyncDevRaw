@@ -1,0 +1,7 @@
+(
+"target" -> "librust-rand-xoshiro+serde-dev"
+"deps" -> { "librust-rand-xoshiro-dev" }
+"mode" -> "apt"
+"version" -> "0.6.0-2"
+"url" -> "https://rust-random.github.io/book"
+)

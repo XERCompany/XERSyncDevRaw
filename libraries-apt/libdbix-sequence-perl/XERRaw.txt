@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-sequence-perl"
+"deps" -> { "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "1.5-3"
+"url" -> "https://metacpan.org/release/DBIx-Sequence"
+)

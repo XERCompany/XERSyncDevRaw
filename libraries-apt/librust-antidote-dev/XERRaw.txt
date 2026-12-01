@@ -1,0 +1,6 @@
+(
+"target" -> "librust-antidote-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-3"
+)

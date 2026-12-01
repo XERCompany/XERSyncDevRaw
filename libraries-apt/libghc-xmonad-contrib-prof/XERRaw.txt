@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-xmonad-contrib-prof"
+"deps" -> { "libghc-xmonad-contrib-dev" }
+"mode" -> "apt"
+"version" -> "0.16-1build1"
+"url" -> "https://xmonad.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-fluidsynth"
+"deps" -> { "mingw-w64-clang-x86_64-libsndfile"; "mingw-w64-clang-x86_64-portaudio"; "mingw-w64-clang-x86_64-readline"; "mingw-w64-clang-x86_64-sdl3" }
+"mode" -> "pacman"
+"version" -> "2.6.3-1"
+"url" -> "https://www.fluidsynth.org/"
+)

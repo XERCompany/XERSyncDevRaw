@@ -1,0 +1,7 @@
+(
+"target" -> "libpangomm-1.4-1v5"
+"deps" -> { "libc6"; "libcairomm-1.0-1v5"; "libgcc-s1"; "libglib2.0-0"; "libglibmm-2.4-1v5"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libsigc++-2.0-0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.46.2-1"
+"url" -> "http://gtkmm.org"
+)

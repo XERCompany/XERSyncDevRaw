@@ -1,0 +1,7 @@
+(
+"target" -> "libunrar-dev"
+"deps" -> { "libunrar5"; "libunrar-headers" }
+"mode" -> "apt"
+"version" -> "1:6.1.5-1ubuntu0.1"
+"url" -> "https://www.rarlab.com/"
+)

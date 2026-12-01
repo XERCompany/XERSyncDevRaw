@@ -1,0 +1,7 @@
+(
+"target" -> "libsoapysdr-dev"
+"deps" -> { "libsoapysdr0.8" }
+"mode" -> "apt"
+"version" -> "0.8.1-2build1"
+"url" -> "https://github.com/pothosware/SoapySDR/wiki"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ldap-prof"
+"deps" -> { "libghc-ldap-dev" }
+"mode" -> "apt"
+"version" -> "0.6.11-4build3"
+"url" -> "http://software.complete.org/ldap-haskell"
+)

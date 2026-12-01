@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-plotly"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-narwhals"; "mingw-w64-clang-x86_64-python-packaging" }
+"mode" -> "pacman"
+"version" -> "7.2.0-1"
+"url" -> "https://plotly.com/python/"
+)

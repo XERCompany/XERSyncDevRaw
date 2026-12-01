@@ -1,0 +1,7 @@
+(
+"target" -> "libibatis-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.4.726-6.1"
+"url" -> "http://ibatis.apache.org"
+)

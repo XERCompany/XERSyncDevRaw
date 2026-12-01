@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-r"
+"deps" -> { "mingw-w64-clang-x86_64-bzip2"; "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-icu"; "mingw-w64-clang-x86_64-libdeflate"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-pcre2"; "mingw-w64-clang-x86_64-tk"; "mingw-w64-clang-x86_64-winpty"; "mingw-w64-clang-x86_64-xz"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "4.6.2-1"
+"url" -> "https://www.r-project.org/"
+)

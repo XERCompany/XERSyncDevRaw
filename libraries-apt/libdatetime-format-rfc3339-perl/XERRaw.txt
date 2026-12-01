@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-format-rfc3339-perl"
+"deps" -> { "libdatetime-perl" }
+"mode" -> "apt"
+"version" -> "1.2.0-1"
+"url" -> "https://metacpan.org/release/DateTime-Format-RFC3339"
+)

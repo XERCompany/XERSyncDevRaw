@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-security-c-dev"
+"deps" -> { "libssl-dev"; "libxalan-c-dev"; "libxerces-c-dev"; "libxml-security-c20" }
+"mode" -> "apt"
+"version" -> "2.0.4-1build1"
+"url" -> "https://santuario.apache.org/cindex.html"
+)

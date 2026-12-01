@@ -1,0 +1,7 @@
+(
+"target" -> "libtbb2-dev"
+"deps" -> { "libtbb2" }
+"mode" -> "apt"
+"version" -> "2020.3-1ubuntu3"
+"url" -> "https://www.threadingbuildingblocks.org/"
+)

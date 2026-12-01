@@ -1,0 +1,7 @@
+(
+"target" -> "libssm-dev"
+"deps" -> { "libmmdb2-dev"; "libssm2" }
+"mode" -> "apt"
+"version" -> "1.4.0-2"
+"url" -> "http://www.ccp4.ac.uk/"
+)

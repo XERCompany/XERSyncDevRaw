@@ -1,0 +1,7 @@
+(
+"target" -> "libtaktuk3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.7.7-2"
+"url" -> "http://taktuk.gforge.inria.fr/"
+)

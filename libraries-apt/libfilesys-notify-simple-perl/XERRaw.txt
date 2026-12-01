@@ -1,0 +1,7 @@
+(
+"target" -> "libfilesys-notify-simple-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14-1"
+"url" -> "https://metacpan.org/release/Filesys-Notify-Simple"
+)

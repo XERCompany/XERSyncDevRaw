@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-indistdir-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.112071-1.1"
+"url" -> "http://search.cpan.org/dist/Test-InDistDir/"
+)

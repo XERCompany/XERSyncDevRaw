@@ -1,0 +1,7 @@
+(
+"target" -> "libvotca-tools2021"
+"deps" -> { "libboost-filesystem1.74.0"; "libboost-program-options1.74.0"; "libc6"; "libexpat1"; "libfftw3-double3"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2021.2-1"
+"url" -> "http://www.votca.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-jupyter_client"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-jupyter_core"; "mingw-w64-clang-x86_64-python-dateutil"; "mingw-w64-clang-x86_64-python-pyzmq"; "mingw-w64-clang-x86_64-python-tornado"; "mingw-w64-clang-x86_64-python-traitlets"; "mingw-w64-clang-x86_64-python-typing_extensions" }
+"mode" -> "pacman"
+"version" -> "8.10.0-1"
+"url" -> "https://jupyter-client.readthedocs.io/"
+)

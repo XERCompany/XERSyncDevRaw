@@ -1,0 +1,7 @@
+(
+"target" -> "libasan6-armel-cross"
+"deps" -> { "libc6-armel-cross"; "libgcc-s1-armel-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-17ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5kdelibs4support-dev"
+"deps" -> { "libkf5archive-dev"; "libkf5auth-dev"; "libkf5configwidgets-dev"; "libkf5coreaddons-dev"; "libkf5crash-dev"; "libkf5dbusaddons-dev"; "libkf5doctools-dev"; "libkf5emoticons-dev"; "libkf5globalaccel-dev"; "libkf5guiaddons-dev"; "libkf5iconthemes-dev"; "libkf5itemmodels-dev"; "libkf5kdelibs4support5"; "libkf5kdelibs4support5-bin"; "libkf5notifications-dev"; "libkf5parts-dev"; "libkf5textwidgets-dev"; "libkf5unitconversion-dev"; "libkf5windowsystem-dev"; "libqt5svg5-dev"; "libqt5x11extras5-dev"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kdelibs4support"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librobot-state-publisher-solver1d"
+"deps" -> { "libc6"; "libgcc-s1"; "liborocos-kdl1.5"; "librosconsole3d"; "libroscpp4d"; "librostime1d"; "libstdc++6"; "libtf2-ros1d" }
+"mode" -> "apt"
+"version" -> "1.15.2-5"
+"url" -> "https://wiki.ros.org/robot_state_publisher"
+)

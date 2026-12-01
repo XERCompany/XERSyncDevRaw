@@ -1,0 +1,7 @@
+(
+"target" -> "libjide-oss-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.7.6+dfsg-2"
+"url" -> "http://www.jidesoft.com/products/oss.htm"
+)

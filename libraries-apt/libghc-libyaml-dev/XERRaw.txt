@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-libyaml-dev"
+"deps" -> { "libc6"; "libgmp10"; "libyaml-0-2"; "libyaml-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2-1build3"
+"url" -> "https://github.com/snoyberg/yaml#readme"
+)

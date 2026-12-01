@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-wintab-sdk"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.4-3"
+"url" -> "https://developer.wacom.com"
+)

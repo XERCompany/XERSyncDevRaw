@@ -1,0 +1,7 @@
+(
+"target" -> "libuniversal-exports-perl"
+"deps" -> { "libexporter-lite-perl"; "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "0.05-3.1"
+"url" -> "https://metacpan.org/release/UNIVERSAL-exports"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libopendbx1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.4.6-16"
+"url" -> "http://www.linuxnetworks.de/doc/index.php/OpenDBX"
+)

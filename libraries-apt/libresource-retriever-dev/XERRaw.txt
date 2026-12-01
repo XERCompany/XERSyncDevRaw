@@ -1,0 +1,7 @@
+(
+"target" -> "libresource-retriever-dev"
+"deps" -> { "libresource-retriever0d"; "libboost-thread-dev"; "librosconsole-dev"; "libroslib-dev" }
+"mode" -> "apt"
+"version" -> "1.12.7-2"
+"url" -> "https://wiki.ros.org/resource_retriever"
+)

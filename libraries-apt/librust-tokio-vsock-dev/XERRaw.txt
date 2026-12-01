@@ -1,0 +1,7 @@
+(
+"target" -> "librust-tokio-vsock-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.1-2"
+"url" -> "https://github.com/rust-vsock/tokio-vsock"
+)

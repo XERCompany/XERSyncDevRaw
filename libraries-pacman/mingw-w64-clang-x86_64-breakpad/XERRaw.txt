@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-breakpad"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "r2267.79099fdf-1"
+"url" -> "https://code.google.com/p/google-breakpad"
+)

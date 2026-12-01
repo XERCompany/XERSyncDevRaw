@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-abstract-par-prof"
+"deps" -> { "libghc-abstract-par-dev" }
+"mode" -> "apt"
+"version" -> "0.3.3-10build2"
+"url" -> "https://github.com/simonmar/monad-par"
+)

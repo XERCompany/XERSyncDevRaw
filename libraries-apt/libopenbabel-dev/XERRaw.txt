@@ -1,0 +1,7 @@
+(
+"target" -> "libopenbabel-dev"
+"deps" -> { "libopenbabel7" }
+"mode" -> "apt"
+"version" -> "3.1.1+dfsg-6ubuntu5"
+"url" -> "http://openbabel.sourceforge.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcanl-c-examples"
+"deps" -> { "libcanl-c4"; "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "3.0.0-3.1build1"
+"url" -> "https://github.com/CESNET/canl-c"
+)

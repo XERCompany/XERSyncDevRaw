@@ -1,0 +1,7 @@
+(
+"target" -> "libbam-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.19+dfsg-5"
+"url" -> "https://www.htslib.org/"
+)

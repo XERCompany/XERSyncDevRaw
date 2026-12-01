@@ -1,0 +1,7 @@
+(
+"target" -> "libtinygltf-dev"
+"deps" -> { "libtinygltf1d" }
+"mode" -> "apt"
+"version" -> "2.5.0+dfsg-4"
+"url" -> "https://github.com/syoyo/tinygltf"
+)

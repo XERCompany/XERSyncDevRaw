@@ -1,0 +1,7 @@
+(
+"target" -> "libjansi-native-java"
+"deps" -> { "libhawtjni-runtime-java" }
+"mode" -> "apt"
+"version" -> "1.8-1"
+"url" -> "http://jansi.fusesource.org/"
+)

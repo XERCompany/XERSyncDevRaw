@@ -1,0 +1,7 @@
+(
+"target" -> "libsql-abstract-perl"
+"deps" -> { "libhash-merge-perl"; "libmoo-perl"; "libsub-quote-perl" }
+"mode" -> "apt"
+"version" -> "2.000001-2"
+"url" -> "https://metacpan.org/release/SQL-Abstract"
+)

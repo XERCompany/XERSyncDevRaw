@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-fossil"
+"deps" -> { "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-readline"; "mingw-w64-clang-x86_64-sqlite"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "2.28-2"
+"url" -> "https://www.fossil-scm.org/"
+)

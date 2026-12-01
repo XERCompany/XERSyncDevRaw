@@ -1,0 +1,7 @@
+(
+"target" -> "libgeometric-shapes5d"
+"deps" -> { "libassimp5"; "libc6"; "libconsole-bridge1.0"; "libgcc-s1"; "libqhull-r8.0"; "libresource-retriever0d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.7.3-5build1"
+"url" -> "https://wiki.ros.org/geometric_shapes"
+)

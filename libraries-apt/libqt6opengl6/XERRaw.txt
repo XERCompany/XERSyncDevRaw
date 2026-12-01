@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6opengl6"
+"deps" -> { "libc6"; "libopengl0"; "libqt6core6"; "libqt6gui6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.2.4+dfsg-2ubuntu1"
+"url" -> "https://www.qt.io/developers/"
+)

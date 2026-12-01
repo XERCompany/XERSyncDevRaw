@@ -1,0 +1,7 @@
+(
+"target" -> "libnetfilter-acct-dev"
+"deps" -> { "libmnl-dev"; "libnetfilter-acct1"; "libnfnetlink-dev" }
+"mode" -> "apt"
+"version" -> "1.0.3-3"
+"url" -> "https://www.netfilter.org/projects/libnetfilter_acct/"
+)

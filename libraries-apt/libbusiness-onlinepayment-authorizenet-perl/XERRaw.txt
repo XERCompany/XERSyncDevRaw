@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-onlinepayment-authorizenet-perl"
+"deps" -> { "libbusiness-onlinepayment-perl"; "libtext-csv-xs-perl"; "libxml-simple-perl"; "libxml-writer-perl" }
+"mode" -> "apt"
+"version" -> "3.23-1"
+"url" -> "https://metacpan.org/release/Business-OnlinePayment-AuthorizeNet"
+)

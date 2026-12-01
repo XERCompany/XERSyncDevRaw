@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-dumper-compact-perl"
+"deps" -> { "libclass-method-modifiers-perl"; "libjson-maybexs-perl"; "libmu-tiny-perl"; "libstrictures-perl" }
+"mode" -> "apt"
+"version" -> "0.005002-1"
+"url" -> "https://metacpan.org/release/Data-Dumper-Compact"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-i18n-properties"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.7+dfsg1-3"
+"url" -> "https://github.com/jquery-i18n-properties/jquery-i18n-properties"
+)

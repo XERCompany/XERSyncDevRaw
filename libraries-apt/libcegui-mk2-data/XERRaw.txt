@@ -1,0 +1,7 @@
+(
+"target" -> "libcegui-mk2-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.7-9build4"
+"url" -> "https://www.cegui.org.uk/"
+)

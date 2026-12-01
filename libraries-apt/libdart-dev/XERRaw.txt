@@ -1,0 +1,7 @@
+(
+"target" -> "libdart-dev"
+"deps" -> { "libdart6.12"; "libeigen3-dev"; "libassimp-dev"; "libfcl-dev"; "libbullet-dev"; "libboost-all-dev"; "libdart-external-odelcpsolver-dev"; "libdart-external-convhull-3d-dev" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

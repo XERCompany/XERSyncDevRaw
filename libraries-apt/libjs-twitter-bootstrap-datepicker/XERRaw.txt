@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-twitter-bootstrap-datepicker"
+"deps" -> { "libjs-bootstrap" }
+"mode" -> "apt"
+"version" -> "1.3.1+dfsg1-4.1"
+"url" -> "https://github.com/n9/bootstrap-datepicker"
+)

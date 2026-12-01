@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-ui-perl"
+"deps" -> { "liblog-message-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.50-1"
+"url" -> "https://metacpan.org/release/Term-UI"
+)

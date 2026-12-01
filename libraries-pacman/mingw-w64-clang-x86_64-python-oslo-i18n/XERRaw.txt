@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-oslo-i18n"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-pbr" }
+"mode" -> "pacman"
+"version" -> "6.9.0-1"
+"url" -> "https://docs.openstack.org/oslo.i18n/latest"
+)

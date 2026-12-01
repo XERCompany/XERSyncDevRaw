@@ -1,0 +1,7 @@
+(
+"target" -> "libmmmulti-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1-2"
+"url" -> "https://github.com/ekg/mmmulti"
+)

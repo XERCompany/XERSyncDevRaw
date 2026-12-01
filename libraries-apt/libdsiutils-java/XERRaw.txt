@@ -1,0 +1,7 @@
+(
+"target" -> "libdsiutils-java"
+"deps" -> { "libcommons-io-java"; "libcommons-math3-java"; "libfastutil-java"; "libguava-java"; "libjsap-java"; "liblogback-java"; "libslf4j-java"; "libcommons-configuration-java"; "libcommons-collections3-java" }
+"mode" -> "apt"
+"version" -> "2.6.17+dfsg-1"
+"url" -> "https://dsiutils.di.unimi.it"
+)

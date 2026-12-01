@@ -1,0 +1,7 @@
+(
+"target" -> "libgo-9-dev-sh4-cross"
+"deps" -> { "libgcc-9-dev-sh4-cross"; "libgo14-sh4-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

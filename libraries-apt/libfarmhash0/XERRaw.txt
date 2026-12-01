@@ -1,0 +1,7 @@
+(
+"target" -> "libfarmhash0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0~git20190513.0d859a8-2"
+"url" -> "https://github.com/google/farmhash"
+)

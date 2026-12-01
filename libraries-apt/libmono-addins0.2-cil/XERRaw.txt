@@ -1,0 +1,7 @@
+(
+"target" -> "libmono-addins0.2-cil"
+"deps" -> { "libc6"; "libmono-corlib4.5-cil"; "libmono-sharpzip4.84-cil"; "libmono-system-core4.0-cil"; "libmono-system-xml4.0-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "1.0+git20130406.adcd75b-4"
+"url" -> "http://www.mono-project.com/Mono.Addins"
+)

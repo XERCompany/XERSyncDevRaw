@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-wrapi18n-perl"
+"deps" -> { "libtext-charwidth-perl" }
+"mode" -> "apt"
+"version" -> "0.06-9"
+"url" -> "https://metacpan.org/release/Text-WrapI18N"
+)

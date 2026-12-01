@@ -1,0 +1,7 @@
+(
+"target" -> "libintellij-jps-model-java"
+"deps" -> { "libintellij-utils-java"; "libjdom2-intellij-java"; "libjetbrains-annotations-java" }
+"mode" -> "apt"
+"version" -> "183.5153.4-2"
+"url" -> "https://github.com/JetBrains/intellij-community"
+)

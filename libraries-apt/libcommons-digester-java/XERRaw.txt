@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-digester-java"
+"deps" -> { "libcommons-beanutils-java"; "libcommons-logging-java" }
+"mode" -> "apt"
+"version" -> "1.8.1-5"
+"url" -> "http://commons.apache.org/digester/"
+)

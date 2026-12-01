@@ -1,0 +1,7 @@
+(
+"target" -> "libclojure-maven-plugin-java"
+"deps" -> { "libcommons-exec-java"; "libcommons-io-java"; "libcommons-lang-java"; "libmaven-plugin-tools-java"; "libmaven3-core-java"; "libplexus-compiler-java" }
+"mode" -> "apt"
+"version" -> "1.7.1-2"
+"url" -> "http://github.com/talios/clojure-maven-plugin"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-convexhull-monotonechain-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.1-1build9"
+"url" -> "https://metacpan.org/release/Math-ConvexHull-MonotoneChain/"
+)

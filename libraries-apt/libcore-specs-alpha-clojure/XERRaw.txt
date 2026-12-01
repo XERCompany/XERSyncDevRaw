@@ -1,0 +1,7 @@
+(
+"target" -> "libcore-specs-alpha-clojure"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.56-1"
+"url" -> "https://github.com/clojure/core.specs.alpha"
+)

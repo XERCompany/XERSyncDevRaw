@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libb64"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.2.1-1"
+"url" -> "http://libb64.sourceforge.net/"
+)

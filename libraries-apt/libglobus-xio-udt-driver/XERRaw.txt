@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-xio-udt-driver"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libglobus-common0"; "libglobus-xio0"; "libnice10"; "libstdc++6"; "libudt0v5" }
+"mode" -> "apt"
+"version" -> "2.3-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

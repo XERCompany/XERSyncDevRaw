@@ -1,0 +1,7 @@
+(
+"target" -> "libiptc0"
+"deps" -> { "libip4tc2" }
+"mode" -> "apt"
+"version" -> "1.8.7-1ubuntu5"
+"url" -> "https://www.netfilter.org/"
+)

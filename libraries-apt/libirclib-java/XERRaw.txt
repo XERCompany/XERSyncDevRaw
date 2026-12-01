@@ -1,0 +1,7 @@
+(
+"target" -> "libirclib-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.10-4"
+"url" -> "http://moepii.sourceforge.net/"
+)

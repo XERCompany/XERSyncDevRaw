@@ -1,0 +1,7 @@
+(
+"target" -> "libmediastreamer11"
+"deps" -> { "libasound2"; "libavcodec58"; "libavutil56"; "libbctoolbox1"; "libbzrtp0"; "libc6"; "libgcc-s1"; "libgl1"; "libglew2.2"; "libgsm1"; "libopus0"; "libortp15"; "libpulse0"; "libspeex1"; "libspeexdsp1"; "libsrtp2-1"; "libstdc++6"; "libswscale5"; "libtheora0"; "libturbojpeg"; "libvpx7"; "libx11-6"; "libxv1" }
+"mode" -> "apt"
+"version" -> "1:4.4.21-3.1build1"
+"url" -> "https://www.linphone.org/technical-corner/mediastreamer2/overview"
+)

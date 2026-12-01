@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-otpw"
+"deps" -> { "libc6"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "1.5-2"
+"url" -> "https://www.cl.cam.ac.uk/~mgk25/otpw.html"
+)

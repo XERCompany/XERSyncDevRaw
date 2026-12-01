@@ -1,0 +1,7 @@
+(
+"target" -> "libasedrive-serial"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.7-8"
+"url" -> "https://www.athena-scs.com/"
+)

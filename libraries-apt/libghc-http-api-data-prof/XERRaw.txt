@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-http-api-data-prof"
+"deps" -> { "libghc-http-api-data-dev" }
+"mode" -> "apt"
+"version" -> "0.4.1.1-2build2"
+"url" -> "https://github.com/fizruk/http-api-data"
+)

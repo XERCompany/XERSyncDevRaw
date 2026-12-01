@@ -1,0 +1,7 @@
+(
+"target" -> "librust-rgb-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.11-1"
+"url" -> "https://crates.rs/crates/rgb"
+)

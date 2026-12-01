@@ -1,0 +1,7 @@
+(
+"target" -> "libmhash2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.9.9.9-9build2"
+"url" -> "http://mhash.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libzxingcore1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.2.0-1"
+"url" -> "https://github.com/nu-book/zxing-cpp"
+)

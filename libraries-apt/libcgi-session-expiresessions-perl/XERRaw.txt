@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-session-expiresessions-perl"
+"deps" -> { "libcgi-session-perl" }
+"mode" -> "apt"
+"version" -> "1.14-1"
+"url" -> "https://metacpan.org/release/CGI-Session-ExpireSessions"
+)

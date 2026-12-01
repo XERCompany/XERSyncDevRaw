@@ -1,0 +1,6 @@
+(
+"target" -> "libxfixes-dev"
+"deps" -> { "libxfixes3"; "libx11-dev" }
+"mode" -> "apt"
+"version" -> "1:6.0.0-1"
+)

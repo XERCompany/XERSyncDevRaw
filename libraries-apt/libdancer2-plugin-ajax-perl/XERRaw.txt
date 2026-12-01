@@ -1,0 +1,7 @@
+(
+"target" -> "libdancer2-plugin-ajax-perl"
+"deps" -> { "libdancer2-perl" }
+"mode" -> "apt"
+"version" -> "0.400000-1.1"
+"url" -> "https://metacpan.org/release/Dancer2-Plugin-Ajax"
+)

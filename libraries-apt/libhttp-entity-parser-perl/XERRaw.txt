@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-entity-parser-perl"
+"deps" -> { "libhash-multivalue-perl"; "libhttp-multipartparser-perl"; "libjson-maybexs-perl"; "libstream-buffered-perl"; "libwww-form-urlencoded-perl" }
+"mode" -> "apt"
+"version" -> "0.25-1"
+"url" -> "https://metacpan.org/release/HTTP-Entity-Parser"
+)

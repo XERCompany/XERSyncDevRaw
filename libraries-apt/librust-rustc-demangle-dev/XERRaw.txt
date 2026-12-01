@@ -1,0 +1,7 @@
+(
+"target" -> "librust-rustc-demangle-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.16-4"
+"url" -> "https://github.com/alexcrichton/rustc-demangle"
+)

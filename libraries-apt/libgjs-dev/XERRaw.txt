@@ -1,0 +1,7 @@
+(
+"target" -> "libgjs-dev"
+"deps" -> { "libgjs0g"; "libgirepository1.0-dev"; "libcairo2-dev"; "libmozjs-91-dev" }
+"mode" -> "apt"
+"version" -> "1.72.4-0ubuntu0.22.04.4"
+"url" -> "https://gitlab.gnome.org/GNOME/gjs/wikis"
+)

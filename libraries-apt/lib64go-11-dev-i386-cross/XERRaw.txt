@@ -1,0 +1,7 @@
+(
+"target" -> "lib64go-11-dev-i386-cross"
+"deps" -> { "lib64gcc-11-dev-i386-cross"; "lib64go19-i386-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-17ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

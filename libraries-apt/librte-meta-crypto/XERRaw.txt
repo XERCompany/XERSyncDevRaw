@@ -1,0 +1,7 @@
+(
+"target" -> "librte-meta-crypto"
+"deps" -> { "librte-crypto-bcmfs22"; "librte-crypto-caam-jr22"; "librte-crypto-ccp22"; "librte-crypto-cnxk22"; "librte-crypto-dpaa-sec22"; "librte-crypto-dpaa2-sec22"; "librte-crypto-ipsec-mb22"; "librte-crypto-mlx5-22"; "librte-crypto-nitrox22"; "librte-crypto-null22"; "librte-crypto-octeontx2-22"; "librte-crypto-octeontx22"; "librte-crypto-openssl22"; "librte-crypto-scheduler22"; "librte-crypto-virtio22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://www.dpdk.org"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libllvm-ocaml-dev"
+"deps" -> { "libllvm-14-ocaml-dev" }
+"mode" -> "apt"
+"version" -> "1:14.0-55~exp2"
+)

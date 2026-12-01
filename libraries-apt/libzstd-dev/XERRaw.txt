@@ -1,0 +1,7 @@
+(
+"target" -> "libzstd-dev"
+"deps" -> { "libzstd1" }
+"mode" -> "apt"
+"version" -> "1.4.8+dfsg-3build1"
+"url" -> "https://github.com/facebook/zstd"
+)

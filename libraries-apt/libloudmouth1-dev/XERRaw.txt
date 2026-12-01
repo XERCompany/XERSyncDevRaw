@@ -1,0 +1,7 @@
+(
+"target" -> "libloudmouth1-dev"
+"deps" -> { "libloudmouth1-0"; "libglib2.0-dev"; "libgnutls28-dev"; "libidn11-dev" }
+"mode" -> "apt"
+"version" -> "1.5.4-1"
+"url" -> "https://mcabber.com/"
+)

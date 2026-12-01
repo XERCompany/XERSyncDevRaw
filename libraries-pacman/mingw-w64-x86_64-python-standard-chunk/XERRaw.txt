@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-standard-chunk"
+"deps" -> { "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "3.13.0-2"
+"url" -> "https://github.com/youknowone/python-deadlib/tree/main/chunk"
+)

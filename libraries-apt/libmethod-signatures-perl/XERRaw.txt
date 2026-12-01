@@ -1,0 +1,7 @@
+(
+"target" -> "libmethod-signatures-perl"
+"deps" -> { "libany-moose-perl"; "libconst-fast-perl"; "libdevel-declare-perl"; "liblexical-sealrequirehints-perl"; "libmouse-perl"; "libppi-perl"; "libsub-name-perl" }
+"mode" -> "apt"
+"version" -> "20170211-2"
+"url" -> "https://metacpan.org/release/Method-Signatures"
+)

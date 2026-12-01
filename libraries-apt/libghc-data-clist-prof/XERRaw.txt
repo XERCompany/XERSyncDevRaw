@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-data-clist-prof"
+"deps" -> { "libghc-data-clist-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2.3-1build4"
+"url" -> "https://github.com/sw17ch/data-clist"
+)

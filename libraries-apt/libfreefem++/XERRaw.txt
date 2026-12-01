@@ -1,0 +1,7 @@
+(
+"target" -> "libfreefem++"
+"deps" -> { "libblas3"; "libc6"; "libcholmod3"; "libfftw3-double3"; "libgcc-s1"; "libgfortran5"; "libgsl27"; "liblapack3"; "libmetis5"; "libmumps-seq-5.4"; "libopenmpi3"; "libptscotch-6.1"; "libstdc++6"; "libsuperlu5"; "libtet1.5"; "libumfpack5" }
+"mode" -> "apt"
+"version" -> "4.9+dfsg1-2build1"
+"url" -> "http://www.freefem.org/ff++/"
+)

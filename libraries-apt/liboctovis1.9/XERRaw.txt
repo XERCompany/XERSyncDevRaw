@@ -1,0 +1,7 @@
+(
+"target" -> "liboctovis1.9"
+"deps" -> { "libc6"; "libgcc-s1"; "libgl1"; "libglu1-mesa"; "liboctomap1.9"; "libqglviewer2-qt5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.9.7+dfsg-3"
+"url" -> "https://octomap.github.io"
+)

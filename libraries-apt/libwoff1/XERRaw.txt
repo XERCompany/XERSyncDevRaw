@@ -1,0 +1,7 @@
+(
+"target" -> "libwoff1"
+"deps" -> { "libbrotli1"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.2-1build4"
+"url" -> "https://github.com/google/woff2"
+)

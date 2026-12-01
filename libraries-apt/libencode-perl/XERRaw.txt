@@ -1,0 +1,7 @@
+(
+"target" -> "libencode-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.16-1build1"
+"url" -> "https://metacpan.org/release/Encode"
+)

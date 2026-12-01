@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-backbone-deep-model"
+"deps" -> { "libjs-backbone" }
+"mode" -> "apt"
+"version" -> "0.10.4-3.1"
+"url" -> "https://github.com/powmedia/backbone-deep-model"
+)

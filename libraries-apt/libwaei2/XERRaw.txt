@@ -1,0 +1,7 @@
+(
+"target" -> "libwaei2"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libglib2.0-0"; "libmecab2" }
+"mode" -> "apt"
+"version" -> "3.6.2-9build1"
+"url" -> "http://www.zacharydovel.com/software/gwaei"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-double-conversion-dev"
+"deps" -> { "libdouble-conversion-dev"; "libc6"; "libdouble-conversion3"; "libgcc-s1"; "libgmp10"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.0.2.0+ds1-5build2"
+"url" -> "https://github.com/bos/double-conversion"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmojolicious-plugin-mailexception-perl"
+"deps" -> { "libmime-lite-perl"; "libmime-tools-perl"; "libmojolicious-perl" }
+"mode" -> "apt"
+"version" -> "0.20-1.1"
+"url" -> "http://search.cpan.org/dist/Mojolicious-Plugin-MailException/"
+)

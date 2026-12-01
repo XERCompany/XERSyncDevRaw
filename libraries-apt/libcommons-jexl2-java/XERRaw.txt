@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-jexl2-java"
+"deps" -> { "libcommons-logging-java" }
+"mode" -> "apt"
+"version" -> "2.1.1-5"
+"url" -> "https://commons.apache.org/jexl"
+)

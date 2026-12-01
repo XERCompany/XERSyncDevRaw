@@ -1,0 +1,7 @@
+(
+"target" -> "libstrongswan"
+"deps" -> { "libc6"; "libcap2"; "libgmp10"; "libsystemd0" }
+"mode" -> "apt"
+"version" -> "5.9.5-2ubuntu2.8"
+"url" -> "http://www.strongswan.org"
+)

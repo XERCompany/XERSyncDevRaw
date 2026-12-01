@@ -1,0 +1,7 @@
+(
+"target" -> "libmemcached-dbg"
+"deps" -> { "libhashkit2"; "libmemcached11"; "libmemcachedutil2" }
+"mode" -> "apt"
+"version" -> "1.0.18-4.2ubuntu4"
+"url" -> "http://libmemcached.org/libMemcached.html"
+)

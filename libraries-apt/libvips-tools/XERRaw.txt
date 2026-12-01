@@ -1,0 +1,7 @@
+(
+"target" -> "libvips-tools"
+"deps" -> { "libc6"; "libglib2.0-0"; "libvips42" }
+"mode" -> "apt"
+"version" -> "8.12.1-1build1"
+"url" -> "https://libvips.github.io/libvips/"
+)

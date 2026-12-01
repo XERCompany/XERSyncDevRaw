@@ -1,0 +1,7 @@
+(
+"target" -> "libcsmith-dev"
+"deps" -> { "libcsmith0" }
+"mode" -> "apt"
+"version" -> "2.3.0-6build1"
+"url" -> "https://embed.cs.utah.edu/csmith/"
+)

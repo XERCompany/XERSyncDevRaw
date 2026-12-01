@@ -1,0 +1,7 @@
+(
+"target" -> "libcqrlib2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.1.4-1"
+"url" -> "https://github.com/yayahjb/cqrlib"
+)

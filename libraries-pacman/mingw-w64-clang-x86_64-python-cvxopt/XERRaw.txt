@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-cvxopt"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-openblas"; "mingw-w64-clang-x86_64-suitesparse" }
+"mode" -> "pacman"
+"version" -> "1.3.3-1"
+"url" -> "https://cvxopt.org/"
+)

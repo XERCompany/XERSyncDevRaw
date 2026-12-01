@@ -1,0 +1,7 @@
+(
+"target" -> "libradcli4"
+"deps" -> { "libc6"; "libgnutls30"; "libnettle8" }
+"mode" -> "apt"
+"version" -> "1.2.11-1build1"
+"url" -> "http://radcli.github.io/radcli/"
+)

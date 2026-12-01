@@ -1,0 +1,7 @@
+(
+"target" -> "libiceoryx-posh-dev"
+"deps" -> { "libiceoryx-utils-dev"; "libiceoryx-posh1"; "libiceoryx-posh-config1"; "libiceoryx-posh-gateway1"; "libiceoryx-posh-roudi1" }
+"mode" -> "apt"
+"version" -> "1.0.1+dfsg-6"
+"url" -> "https://projects.eclipse.org/proposals/eclipse-iceoryx"
+)

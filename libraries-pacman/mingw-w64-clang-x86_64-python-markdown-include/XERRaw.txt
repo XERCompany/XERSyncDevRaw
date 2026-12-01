@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-markdown-include"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-markdown" }
+"mode" -> "pacman"
+"version" -> "0.8.1-7"
+"url" -> "https://github.com/cmacmackin/markdown-include"
+)

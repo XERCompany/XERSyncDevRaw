@@ -1,0 +1,7 @@
+(
+"target" -> "libgcab-dev"
+"deps" -> { "libgcab-1.0-0"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "1.4-3build2"
+"url" -> "https://wiki.gnome.org/msitools"
+)

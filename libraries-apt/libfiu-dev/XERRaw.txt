@@ -1,0 +1,7 @@
+(
+"target" -> "libfiu-dev"
+"deps" -> { "libfiu0" }
+"mode" -> "apt"
+"version" -> "1.00-7ubuntu3"
+"url" -> "https://blitiri.com.ar/p/libfiu/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libopenoffice-oodoc-perl"
+"deps" -> { "libarchive-zip-perl"; "libxml-twig-perl" }
+"mode" -> "apt"
+"version" -> "2.125-3.1"
+"url" -> "https://metacpan.org/release/OpenOffice-OODoc"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjsoncpp-dev"
+"deps" -> { "libjsoncpp25" }
+"mode" -> "apt"
+"version" -> "1.9.5-3"
+"url" -> "https://github.com/open-source-parsers/jsoncpp"
+)

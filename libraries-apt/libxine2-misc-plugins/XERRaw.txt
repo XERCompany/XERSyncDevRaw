@@ -1,0 +1,7 @@
+(
+"target" -> "libxine2-misc-plugins"
+"deps" -> { "libxine2-bin"; "libaom3"; "libasound2"; "libavcodec58"; "libavutil56"; "libbluray2"; "libc6"; "libcdio19"; "libdav1d5"; "libdvdnav4"; "libdvdread8"; "libflac8"; "libgraphicsmagick-q16-3"; "libjack-jackd2-0"; "libjpeg8"; "libmng2"; "libmodplug1"; "libmpcdec6"; "libogg0"; "libpng16-16"; "libpulse0"; "libsmbclient"; "libspeex1"; "libtheora0"; "libv4l-0"; "libvcdinfo0"; "libvorbis0a"; "libvpx7"; "libwavpack1"; "libx11-6"; "libxinerama1" }
+"mode" -> "apt"
+"version" -> "1.2.11-2"
+"url" -> "https://xine-project.org/"
+)

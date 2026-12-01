@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-numtype-dk-prof"
+"deps" -> { "libghc-numtype-dk-dev" }
+"mode" -> "apt"
+"version" -> "0.5.0.2-2build2"
+"url" -> "https://github.com/bjornbm/numtype-dk"
+)

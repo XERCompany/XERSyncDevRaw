@@ -1,0 +1,7 @@
+(
+"target" -> "liblayershellqtinterface-dev"
+"deps" -> { "liblayershellqtinterface5" }
+"mode" -> "apt"
+"version" -> "5.24.4-0ubuntu1"
+"url" -> "http://www.kde.org/"
+)

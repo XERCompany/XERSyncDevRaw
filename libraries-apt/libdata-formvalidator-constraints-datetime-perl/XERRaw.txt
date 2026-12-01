@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-formvalidator-constraints-datetime-perl"
+"deps" -> { "libdata-formvalidator-perl"; "libdatetime-format-strptime-perl"; "libdatetime-perl" }
+"mode" -> "apt"
+"version" -> "1.11-3.1"
+"url" -> "https://metacpan.org/release/Data-FormValidator-Constraints-DateTime"
+)

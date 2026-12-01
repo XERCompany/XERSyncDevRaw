@@ -1,0 +1,7 @@
+(
+"target" -> "libtelepathy-farstream3-dbg"
+"deps" -> { "libtelepathy-farstream3" }
+"mode" -> "apt"
+"version" -> "0.6.2-1.1"
+"url" -> "http://telepathy.freedesktop.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-smart-java"
+"deps" -> { "libasm-java" }
+"mode" -> "apt"
+"version" -> "2.2-2"
+"url" -> "http://netplex.github.io/json-smart/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libev-libevent-dev"
+"deps" -> { "libev-dev"; "libev4" }
+"mode" -> "apt"
+"version" -> "1:4.33-1"
+"url" -> "http://software.schmorp.de/pkg/libev.html"
+)

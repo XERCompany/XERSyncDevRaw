@@ -1,0 +1,7 @@
+(
+"target" -> "libspooles-dev"
+"deps" -> { "libspooles2.2" }
+"mode" -> "apt"
+"version" -> "2.2-14"
+"url" -> "http://www.netlib.org/linalg/spooles/"
+)

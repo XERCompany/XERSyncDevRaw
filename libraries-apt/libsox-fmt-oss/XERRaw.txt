@@ -1,0 +1,7 @@
+(
+"target" -> "libsox-fmt-oss"
+"deps" -> { "libc6"; "libsox3" }
+"mode" -> "apt"
+"version" -> "14.4.2+git20190427-2"
+"url" -> "https://sox.sourceforge.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjakarta-servlet-api-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.0.0-2"
+"url" -> "https://projects.eclipse.org/projects/ee4j.servlet"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfcgi-bin"
+"deps" -> { "libc6"; "libfcgi0ldbl" }
+"mode" -> "apt"
+"version" -> "2.4.2-2ubuntu0.1"
+"url" -> "https://github.com/FastCGI-Archives"
+)

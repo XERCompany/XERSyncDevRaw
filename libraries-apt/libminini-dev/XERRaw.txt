@@ -1,0 +1,7 @@
+(
+"target" -> "libminini-dev"
+"deps" -> { "libminini1" }
+"mode" -> "apt"
+"version" -> "1.3+ds-1"
+"url" -> "https://www.compuphase.com/minini.htm"
+)

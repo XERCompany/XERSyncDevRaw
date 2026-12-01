@@ -1,0 +1,7 @@
+(
+"target" -> "libatlas-base-dev"
+"deps" -> { "libatlas3-base" }
+"mode" -> "apt"
+"version" -> "3.10.3-12ubuntu1"
+"url" -> "http://math-atlas.sourceforge.net/"
+)

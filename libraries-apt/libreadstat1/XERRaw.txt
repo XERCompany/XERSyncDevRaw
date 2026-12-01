@@ -1,0 +1,7 @@
+(
+"target" -> "libreadstat1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.1.7-3"
+"url" -> "https://github.com/WizardMac/ReadStat"
+)

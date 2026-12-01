@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-connect"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.106-1"
+"url" -> "https://github.com/gotoh/ssh-connect"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhealpix-dev"
+"deps" -> { "libhealpix0" }
+"mode" -> "apt"
+"version" -> "3.60+ds-1build1"
+"url" -> "http://healpix.sourceforge.net"
+)

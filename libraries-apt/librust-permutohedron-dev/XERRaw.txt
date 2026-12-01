@@ -1,0 +1,6 @@
+(
+"target" -> "librust-permutohedron-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.4-3"
+)

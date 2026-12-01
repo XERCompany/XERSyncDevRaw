@@ -1,0 +1,7 @@
+(
+"target" -> "libgladeui-dev"
+"deps" -> { "libgladeui-2-13"; "libgtk-3-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "3.38.2-7"
+"url" -> "https://glade.gnome.org/"
+)

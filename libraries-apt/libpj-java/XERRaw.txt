@@ -1,0 +1,7 @@
+(
+"target" -> "libpj-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0~20150107+dfsg-4"
+"url" -> "https://www.cs.rit.edu/~ark/pj.shtml"
+)

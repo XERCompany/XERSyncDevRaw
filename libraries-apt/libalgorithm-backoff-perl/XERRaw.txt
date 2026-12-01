@@ -1,0 +1,7 @@
+(
+"target" -> "libalgorithm-backoff-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.009-2"
+"url" -> "https://metacpan.org/release/Algorithm-Backoff"
+)

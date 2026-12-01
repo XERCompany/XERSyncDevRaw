@@ -1,0 +1,6 @@
+(
+"target" -> "libfakekey0"
+"deps" -> { "libc6"; "libx11-6"; "libxtst6" }
+"mode" -> "apt"
+"version" -> "0.3+git20170516-2build2"
+)

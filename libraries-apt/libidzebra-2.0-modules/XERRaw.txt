@@ -1,0 +1,7 @@
+(
+"target" -> "libidzebra-2.0-modules"
+"deps" -> { "libidzebra-2.0-mod-alvis"; "libidzebra-2.0-mod-dom"; "libidzebra-2.0-mod-grs-marc"; "libidzebra-2.0-mod-grs-regx"; "libidzebra-2.0-mod-grs-xml"; "libidzebra-2.0-mod-safari"; "libidzebra-2.0-mod-text" }
+"mode" -> "apt"
+"version" -> "2.2.3-1"
+"url" -> "https://www.indexdata.com/resources/software/zebra/"
+)

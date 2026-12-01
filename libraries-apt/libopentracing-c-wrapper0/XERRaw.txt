@@ -1,0 +1,7 @@
+(
+"target" -> "libopentracing-c-wrapper0"
+"deps" -> { "libc6"; "libgcc-s1"; "libopentracing1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.1.3-3"
+"url" -> "https://github.com/haproxytech/opentracing-c-wrapper/"
+)

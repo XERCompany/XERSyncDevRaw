@@ -1,0 +1,7 @@
+(
+"target" -> "librole-identifiable-perl"
+"deps" -> { "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.007-1"
+"url" -> "https://metacpan.org/release/Role-Identifiable"
+)

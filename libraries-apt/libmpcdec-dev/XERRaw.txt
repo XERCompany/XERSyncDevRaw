@@ -1,0 +1,7 @@
+(
+"target" -> "libmpcdec-dev"
+"deps" -> { "libmpcdec6" }
+"mode" -> "apt"
+"version" -> "2:0.1~r495-2"
+"url" -> "http://www.musepack.net"
+)

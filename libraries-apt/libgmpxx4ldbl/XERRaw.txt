@@ -1,0 +1,7 @@
+(
+"target" -> "libgmpxx4ldbl"
+"deps" -> { "libc6"; "libgcc-s1"; "libgmp10"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2:6.2.1+dfsg-3ubuntu1"
+"url" -> "https://gmplib.org/"
+)

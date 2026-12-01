@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-dispatch-dir-perl"
+"deps" -> { "libfile-slurper-perl"; "liblog-dispatch-perl"; "libparams-validate-perl"; "libprobe-perl-perl" }
+"mode" -> "apt"
+"version" -> "0.160-1"
+"url" -> "https://metacpan.org/release/Log-Dispatch-Dir"
+)

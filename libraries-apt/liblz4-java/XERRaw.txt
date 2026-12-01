@@ -1,0 +1,7 @@
+(
+"target" -> "liblz4-java"
+"deps" -> { "liblz4-jni" }
+"mode" -> "apt"
+"version" -> "1.5.1-3build1"
+"url" -> "https://github.com/lz4/lz4-java"
+)

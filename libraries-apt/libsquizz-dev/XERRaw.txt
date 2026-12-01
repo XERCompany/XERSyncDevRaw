@@ -1,0 +1,7 @@
+(
+"target" -> "libsquizz-dev"
+"deps" -> { "libsquizz" }
+"mode" -> "apt"
+"version" -> "0.99d+dfsg-3"
+"url" -> "ftp://ftp.pasteur.fr/pub/gensoft/projects/squizz/"
+)

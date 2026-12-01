@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalystx-leakchecker-perl"
+"deps" -> { "libcatalyst-perl"; "libdevel-cycle-perl"; "libmoose-perl"; "libmoosex-types-perl"; "libnamespace-autoclean-perl"; "libnamespace-clean-perl"; "libtask-weaken-perl"; "libpadwalker-perl"; "libtext-simpletable-perl" }
+"mode" -> "apt"
+"version" -> "0.06-2.1"
+"url" -> "https://metacpan.org/release/CatalystX-LeakChecker"
+)

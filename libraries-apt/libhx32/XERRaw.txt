@@ -1,0 +1,7 @@
+(
+"target" -> "libhx32"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.25-2build2"
+"url" -> "https://inai.de/projects/libhx/"
+)

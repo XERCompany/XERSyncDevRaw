@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-rbl-perl"
+"deps" -> { "libnet-dns-perl"; "libnetaddr-ip-perl" }
+"mode" -> "apt"
+"version" -> "1.10-2"
+"url" -> "https://metacpan.org/release/Mail-RBL"
+)

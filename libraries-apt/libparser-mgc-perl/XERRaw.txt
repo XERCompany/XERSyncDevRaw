@@ -1,0 +1,7 @@
+(
+"target" -> "libparser-mgc-perl"
+"deps" -> { "libfile-slurp-tiny-perl"; "libsyntax-keyword-try-perl" }
+"mode" -> "apt"
+"version" -> "0.19-1"
+"url" -> "https://metacpan.org/release/Parser-MGC"
+)

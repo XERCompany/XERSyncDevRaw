@@ -1,0 +1,7 @@
+(
+"target" -> "librdmacm-dev"
+"deps" -> { "libibverbs-dev"; "librdmacm1" }
+"mode" -> "apt"
+"version" -> "39.0-1"
+"url" -> "https://github.com/linux-rdma/rdma-core"
+)

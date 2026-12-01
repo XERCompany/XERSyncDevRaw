@@ -1,0 +1,7 @@
+(
+"target" -> "libdataquay0"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "librdf0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.9.1-1build1"
+"url" -> "http://breakfastquay.com/dataquay/"
+)

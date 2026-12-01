@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-any-perl"
+"deps" -> { "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "1.710-1"
+"url" -> "https://metacpan.org/release/Log-Any"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-emojify"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1.0+dfsg-2"
+"url" -> "https://github.com/emojione/emojify.js"
+)

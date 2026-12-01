@@ -1,0 +1,7 @@
+(
+"target" -> "libkdb3-dev"
+"deps" -> { "libkdb3-4abi1"; "libkf5coreaddons-dev" }
+"mode" -> "apt"
+"version" -> "3.2.0-5build1"
+"url" -> "https://community.kde.org/KDb"
+)

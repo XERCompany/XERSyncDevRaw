@@ -1,0 +1,7 @@
+(
+"target" -> "libseqlib2"
+"deps" -> { "libc6"; "libfml0"; "libgcc-s1"; "libhts3"; "libjsoncpp25"; "libssw0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.2.0+dfsg-8build1"
+"url" -> "https://github.com/walaj/SeqLib"
+)

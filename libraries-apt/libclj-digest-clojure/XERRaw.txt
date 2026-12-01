@@ -1,0 +1,7 @@
+(
+"target" -> "libclj-digest-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "1.4.9+dfsg-1"
+"url" -> "https://github.com/tebeka/clj-digest"
+)

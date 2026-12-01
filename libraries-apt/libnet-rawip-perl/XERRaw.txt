@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-rawip-perl"
+"deps" -> { "libc6"; "libpcap0.8" }
+"mode" -> "apt"
+"version" -> "0.25-2build9"
+"url" -> "https://metacpan.org/release/Net-RawIP/"
+)

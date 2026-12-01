@@ -1,0 +1,6 @@
+(
+"target" -> "libinifiles-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2-5build2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libasmjit0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.0~git20201108.4b13f71-1"
+"url" -> "https://github.com/asmjit/asmjit"
+)

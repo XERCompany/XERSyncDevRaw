@@ -1,0 +1,7 @@
+(
+"target" -> "libglusterfs0"
+"deps" -> { "libc6"; "libssl3"; "libuuid1" }
+"mode" -> "apt"
+"version" -> "10.1-1ubuntu0.2"
+"url" -> "https://www.gluster.org/"
+)

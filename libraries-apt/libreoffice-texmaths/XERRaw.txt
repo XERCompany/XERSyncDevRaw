@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-texmaths"
+"deps" -> { "libreoffice-draw" }
+"mode" -> "apt"
+"version" -> "0.43-2.1"
+"url" -> "http://roland65.free.fr/texmaths/"
+)

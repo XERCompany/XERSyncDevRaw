@@ -1,0 +1,7 @@
+(
+"target" -> "libgulkan-utils"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglfw3"; "libglib2.0-0"; "libgraphene-1.0-0"; "libgulkan-0.15-0"; "libvulkan1" }
+"mode" -> "apt"
+"version" -> "0.15.1-2.1"
+"url" -> "https://gitlab.freedesktop.org/xrdesktop/gulkan"
+)

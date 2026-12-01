@@ -1,0 +1,7 @@
+(
+"target" -> "libubsan1-amd64-cross"
+"deps" -> { "libc6"; "libgcc-s1-amd64-cross"; "libstdc++6-amd64-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

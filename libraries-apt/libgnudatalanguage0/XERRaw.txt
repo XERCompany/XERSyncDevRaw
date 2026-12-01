@@ -1,0 +1,7 @@
+(
+"target" -> "libgnudatalanguage0"
+"deps" -> { "libc6"; "libeccodes0"; "libexpat1"; "libfftw3-double3"; "libfftw3-single3"; "libgcc-s1"; "libgeotiff5"; "libglpk40"; "libgomp1"; "libgraphicsmagick++-q16-12"; "libgsl27"; "libhdf4-0-alt"; "libnetcdf19"; "libplplot17"; "libplplotcxx15"; "libpng16-16"; "libproj22"; "libpython3.10"; "libreadline8"; "libshp2"; "libstdc++6"; "libtiff5"; "libtirpc3"; "libudunits2-0"; "libwxbase3.0-0v5"; "libwxgtk3.0-gtk3-0v5" }
+"mode" -> "apt"
+"version" -> "1.0.1-3build1"
+"url" -> "https://github.com/gnudatalanguage/gdl"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librresult-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.0-1build1"
+"url" -> "http://erratique.ch/software/rresult"
+)

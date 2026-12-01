@@ -1,0 +1,7 @@
+(
+"target" -> "libtap-formatter-html-perl"
+"deps" -> { "libaccessors-perl"; "libtemplate-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.11+dfsg-2.1"
+"url" -> "https://metacpan.org/release/TAP-Formatter-HTML"
+)

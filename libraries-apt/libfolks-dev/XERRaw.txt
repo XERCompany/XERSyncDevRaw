@@ -1,0 +1,7 @@
+(
+"target" -> "libfolks-dev"
+"deps" -> { "libfolks26"; "libgee-0.8-dev"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.15.5-2"
+"url" -> "https://wiki.gnome.org/Projects/Folks"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtesseract-dev"
+"deps" -> { "libtesseract4"; "libleptonica-dev"; "libarchive-dev" }
+"mode" -> "apt"
+"version" -> "4.1.1-2.1build1"
+"url" -> "https://github.com/tesseract-ocr/"
+)

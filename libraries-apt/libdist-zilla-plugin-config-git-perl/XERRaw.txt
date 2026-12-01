@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-config-git-perl"
+"deps" -> { "libdist-zilla-perl"; "libmoose-perl"; "libmoosex-types-perl"; "libnamespace-clean-perl"; "libstring-errf-perl" }
+"mode" -> "apt"
+"version" -> "0.92-1.1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-Config-Git"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvdeplug-pcap"
+"deps" -> { "libc6"; "libpcap0.8"; "libvdeplug2" }
+"mode" -> "apt"
+"version" -> "0.1.0-2"
+"url" -> "http://www.virtualsquare.org/"
+)

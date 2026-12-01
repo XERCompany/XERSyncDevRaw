@@ -1,0 +1,7 @@
+(
+"target" -> "libamazon-sqs-simple-perl"
+"deps" -> { "libaws-signature4-perl"; "libdigest-hmac-perl"; "liburi-perl"; "libwww-perl"; "libvm-ec2-security-credentialcache-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "2.07-1.1"
+"url" -> "https://metacpan.org/release/Amazon-SQS-Simple"
+)

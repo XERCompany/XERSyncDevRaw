@@ -1,0 +1,7 @@
+(
+"target" -> "libcauchyxunit0.0v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.9.0-0ubuntu4"
+"url" -> "https://bitbucket.org/cyrille/cauchy"
+)

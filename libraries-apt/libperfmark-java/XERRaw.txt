@@ -1,0 +1,7 @@
+(
+"target" -> "libperfmark-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.21.0+ds-2"
+"url" -> "https://github.com/perfmark/perfmark"
+)

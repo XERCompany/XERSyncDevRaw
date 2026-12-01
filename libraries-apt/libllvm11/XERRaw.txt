@@ -1,0 +1,7 @@
+(
+"target" -> "libllvm11"
+"deps" -> { "libc6"; "libedit2"; "libffi8"; "libgcc-s1"; "libstdc++6"; "libtinfo6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1:11.1.0-6"
+"url" -> "https://www.llvm.org/"
+)

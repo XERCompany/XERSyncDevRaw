@@ -1,0 +1,7 @@
+(
+"target" -> "libopengl-image-perl"
+"deps" -> { "libopengl-perl" }
+"mode" -> "apt"
+"version" -> "1.03-1.1"
+"url" -> "https://metacpan.org/release/OpenGL-Image"
+)

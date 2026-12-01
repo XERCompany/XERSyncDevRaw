@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-setuptools-git-versioning"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-setuptools" }
+"mode" -> "pacman"
+"version" -> "3.2.2-1"
+"url" -> "https://setuptools-git-versioning.readthedocs.io"
+)

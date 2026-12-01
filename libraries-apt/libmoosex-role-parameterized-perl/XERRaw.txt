@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-role-parameterized-perl"
+"deps" -> { "libmodule-runtime-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "1.11-1"
+"url" -> "https://metacpan.org/release/MooseX-Role-Parameterized"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-term-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.2-3"
+"url" -> "https://github.com/Stebalien/term"
+)

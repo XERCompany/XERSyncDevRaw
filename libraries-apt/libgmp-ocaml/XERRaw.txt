@@ -1,0 +1,7 @@
+(
+"target" -> "libgmp-ocaml"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "20021123-21build2"
+"url" -> "http://www-verimag.imag.fr/~monniaux/download/"
+)

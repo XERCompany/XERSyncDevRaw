@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-search-perl"
+"deps" -> { "libcgi-pm-perl"; "libdate-manip-perl"; "libfile-slurp-perl"; "libhtml-form-perl"; "libhtml-parser-perl"; "libhtml-tree-perl"; "liburi-perl"; "libuser-perl"; "libwww-perl"; "libxml-dom-perl" }
+"mode" -> "apt"
+"version" -> "2.51.90+~cs6.78-2"
+"url" -> "https://metacpan.org/release/WWW-Search"
+)

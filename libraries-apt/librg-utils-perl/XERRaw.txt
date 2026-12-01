@@ -1,0 +1,7 @@
+(
+"target" -> "librg-utils-perl"
+"deps" -> { "liblist-moreutils-perl" }
+"mode" -> "apt"
+"version" -> "1.0.43-8"
+"url" -> "https://predictprotein.org/"
+)

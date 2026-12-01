@@ -1,0 +1,7 @@
+(
+"target" -> "libgnat-9-armhf-cross"
+"deps" -> { "libc6-armhf-cross"; "libgcc-s1-armhf-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-bcunit"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "5.4.126-1"
+"url" -> "https://github.com/BelledonneCommunications/bcunit"
+)

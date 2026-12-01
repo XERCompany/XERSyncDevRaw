@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-mediaelement"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.15.1+dfsg-3"
+"url" -> "https://mediaelementjs.com/"
+)

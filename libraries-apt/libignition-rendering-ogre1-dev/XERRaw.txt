@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-rendering-ogre1-dev"
+"deps" -> { "libignition-cmake-dev"; "libignition-common-dev"; "libignition-math-dev"; "libogre-1.9-dev"; "libignition-rendering-core-dev"; "libignition-rendering6-ogre1-6" }
+"mode" -> "apt"
+"version" -> "6.1.0+ds-0ubuntu2"
+"url" -> "https://ignitionrobotics.org/libs/rendering"
+)

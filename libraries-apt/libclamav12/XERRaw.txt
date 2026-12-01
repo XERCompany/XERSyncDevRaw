@@ -1,0 +1,7 @@
+(
+"target" -> "libclamav12"
+"deps" -> { "libbz2-1.0"; "libc6"; "libcurl4"; "libgcc-s1"; "libjson-c5"; "libmspack0"; "libpcre2-8-0"; "libssl3"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1.5.4+dfsg-0ubuntu0.22.04.1"
+"url" -> "https://www.clamav.net/"
+)

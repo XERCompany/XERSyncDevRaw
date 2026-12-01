@@ -1,0 +1,7 @@
+(
+"target" -> "libstxxl-dev"
+"deps" -> { "libstxxl1v5" }
+"mode" -> "apt"
+"version" -> "1.4.1-3build1"
+"url" -> "http://stxxl.sourceforge.net"
+)

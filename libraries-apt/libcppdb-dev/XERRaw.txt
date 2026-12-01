@@ -1,0 +1,7 @@
+(
+"target" -> "libcppdb-dev"
+"deps" -> { "libcppdb-mysql0"; "libcppdb-odbc0"; "libcppdb-postgresql0"; "libcppdb-sqlite3-0"; "libcppdb0" }
+"mode" -> "apt"
+"version" -> "0.3.1+dfsg-8ubuntu2"
+"url" -> "http://cppcms.com/wikipp/en/page/sql_connectivity"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libredberry-pipe-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0~alpha0-2"
+"url" -> "http://redberry.cc"
+)

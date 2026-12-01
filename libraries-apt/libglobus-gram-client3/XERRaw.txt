@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gram-client3"
+"deps" -> { "libc6"; "libglobus-common0"; "libglobus-gram-protocol3"; "libglobus-gss-assist3"; "libglobus-io3"; "libglobus-rsl2" }
+"mode" -> "apt"
+"version" -> "14.4-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

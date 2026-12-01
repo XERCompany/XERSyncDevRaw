@@ -1,0 +1,7 @@
+(
+"target" -> "liblwipv6-2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.5a-9"
+"url" -> "http://wiki.virtualsquare.org/index.php/LWIPV6"
+)

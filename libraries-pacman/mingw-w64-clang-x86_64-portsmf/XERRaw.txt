@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-portsmf"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.1.r264.9e44200-2"
+"url" -> "https://github.com/rbdannenberg/portsmf"
+)

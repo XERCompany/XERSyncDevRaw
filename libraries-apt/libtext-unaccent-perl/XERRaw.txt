@@ -1,0 +1,6 @@
+(
+"target" -> "libtext-unaccent-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.08-1.3build5"
+)

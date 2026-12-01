@@ -1,0 +1,7 @@
+(
+"target" -> "libfwts1"
+"deps" -> { "libbsd0"; "libc6"; "libfdt1"; "libfwtsiasl1"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "22.03.00-0ubuntu1"
+"url" -> "https://wiki.ubuntu.com/FirmwareTestSuite"
+)

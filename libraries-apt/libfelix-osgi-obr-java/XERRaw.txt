@@ -1,0 +1,7 @@
+(
+"target" -> "libfelix-osgi-obr-java"
+"deps" -> { "libosgi-core-java" }
+"mode" -> "apt"
+"version" -> "1.0.2-5fakesync1"
+"url" -> "http://felix.apache.org/site/apache-felix-osgi-bundle-repository.html"
+)

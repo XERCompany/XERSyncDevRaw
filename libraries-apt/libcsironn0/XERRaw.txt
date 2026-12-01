@@ -1,0 +1,7 @@
+(
+"target" -> "libcsironn0"
+"deps" -> { "libc6"; "libqhull-r8.0" }
+"mode" -> "apt"
+"version" -> "5.15.0+dfsg-24build2"
+"url" -> "http://www.plplot.org"
+)

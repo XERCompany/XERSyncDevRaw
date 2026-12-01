@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-clone-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.004-2build4"
+"url" -> "https://metacpan.org/release/Data-Clone"
+)

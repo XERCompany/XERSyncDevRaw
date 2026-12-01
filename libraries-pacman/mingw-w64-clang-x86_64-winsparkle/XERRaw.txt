@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-winsparkle"
+"deps" -> { "mingw-w64-clang-x86_64-expat"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-wxwidgets3.2-msw-libs" }
+"mode" -> "pacman"
+"version" -> "0.7.0-8"
+"url" -> "https://winsparkle.org/"
+)

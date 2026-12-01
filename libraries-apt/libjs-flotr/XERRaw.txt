@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-flotr"
+"deps" -> { "libjs-prototype"; "libjs-excanvas" }
+"mode" -> "apt"
+"version" -> "0.2.1~r301-1.1"
+"url" -> "http://code.google.com/p/flotr/"
+)

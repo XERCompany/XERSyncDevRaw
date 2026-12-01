@@ -1,0 +1,7 @@
+(
+"target" -> "libstring-tt-perl"
+"deps" -> { "libtemplate-perl"; "libpadwalker-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.3-2"
+"url" -> "https://metacpan.org/release/String-TT"
+)

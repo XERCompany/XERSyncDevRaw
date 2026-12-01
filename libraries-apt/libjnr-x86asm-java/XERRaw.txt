@@ -1,0 +1,7 @@
+(
+"target" -> "libjnr-x86asm-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.2-5.1"
+"url" -> "https://github.com/jnr/jnr-x86asm"
+)

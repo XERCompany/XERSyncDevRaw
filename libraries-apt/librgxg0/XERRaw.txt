@@ -1,0 +1,7 @@
+(
+"target" -> "librgxg0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.1.2-4"
+"url" -> "https://rgxg.github.io"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libio-string-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.08-3.1"
+"url" -> "https://metacpan.org/release/IO-String/"
+)

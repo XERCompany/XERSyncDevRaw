@@ -1,0 +1,6 @@
+(
+"target" -> "libsciplot1"
+"deps" -> { "libc6"; "libx11-6"; "libxm4"; "libxt6" }
+"mode" -> "apt"
+"version" -> "1.36-18"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "liblayout-java"
+"deps" -> { "libbase-java"; "libcommons-logging-java"; "libflute-java"; "libfonts-java"; "libitext-java"; "libjcommon-java"; "libloader-java"; "librepository-java"; "libsac-java"; "libxml-java" }
+"mode" -> "apt"
+"version" -> "0.2.10-5"
+)

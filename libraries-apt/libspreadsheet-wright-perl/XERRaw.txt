@@ -1,0 +1,7 @@
+(
+"target" -> "libspreadsheet-wright-perl"
+"deps" -> { "libtext-csv-perl" }
+"mode" -> "apt"
+"version" -> "0.107-3"
+"url" -> "https://metacpan.org/release/Spreadsheet-Wright"
+)

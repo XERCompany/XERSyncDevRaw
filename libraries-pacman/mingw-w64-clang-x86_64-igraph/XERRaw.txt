@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-igraph"
+"deps" -> { "mingw-w64-clang-x86_64-glpk"; "mingw-w64-clang-x86_64-gmp"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-plfit"; "mingw-w64-clang-x86_64-openblas"; "mingw-w64-clang-x86_64-arpack" }
+"mode" -> "pacman"
+"version" -> "1.0.1-1"
+"url" -> "https://igraph.org/c/"
+)

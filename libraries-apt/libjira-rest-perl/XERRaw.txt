@@ -1,0 +1,7 @@
+(
+"target" -> "libjira-rest-perl"
+"deps" -> { "libconfig-identity-perl"; "libhtml-tree-perl"; "libhttp-cookiejar-perl"; "libhttp-message-perl"; "libjson-perl"; "librest-client-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.022-1"
+"url" -> "https://metacpan.org/release/JIRA-REST"
+)

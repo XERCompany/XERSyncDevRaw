@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hdbc-sqlite3-prof"
+"deps" -> { "libsqlite3-dev"; "libghc-hdbc-sqlite3-dev" }
+"mode" -> "apt"
+"version" -> "2.3.3.1-8build2"
+"url" -> "https://github.com/hdbc/hdbc-sqlite3"
+)

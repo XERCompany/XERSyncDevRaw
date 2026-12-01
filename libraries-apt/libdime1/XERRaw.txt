@@ -1,0 +1,6 @@
+(
+"target" -> "libdime1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.20111205-2.1build1"
+)

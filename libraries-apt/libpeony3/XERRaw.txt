@@ -1,0 +1,7 @@
+(
+"target" -> "libpeony3"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libgsettings-qt1"; "libkf5windowsystem5"; "libnotify4"; "libpoppler-qt5-1"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libqt5network5"; "libqt5widgets5"; "libqt5xml5"; "libssl3"; "libstdc++6"; "libudisks2-0" }
+"mode" -> "apt"
+"version" -> "3.2.4-1"
+"url" -> "https://www.ukui.org/"
+)

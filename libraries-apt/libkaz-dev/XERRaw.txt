@@ -1,0 +1,7 @@
+(
+"target" -> "libkaz-dev"
+"deps" -> { "libkaz1" }
+"mode" -> "apt"
+"version" -> "1.21-2"
+"url" -> "http://savannah.nongnu.org/projects/kazlib"
+)

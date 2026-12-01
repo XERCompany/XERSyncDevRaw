@@ -1,0 +1,6 @@
+(
+"target" -> "libapache2-mod-encoding"
+"deps" -> { "libc6"; "libiconv-hook1" }
+"mode" -> "apt"
+"version" -> "20040616-7"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libicapapi-dev"
+"deps" -> { "libicapapi5" }
+"mode" -> "apt"
+"version" -> "1:0.5.6-2build1"
+"url" -> "http://c-icap.sourceforge.net/"
+)

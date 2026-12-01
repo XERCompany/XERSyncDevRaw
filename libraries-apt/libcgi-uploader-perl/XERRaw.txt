@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-uploader-perl"
+"deps" -> { "libcarp-assert-perl"; "libcgi-pm-perl"; "libhttp-browserdetect-perl"; "libimage-size-perl"; "libmime-types-perl"; "libparams-validate-perl"; "libsql-abstract-perl" }
+"mode" -> "apt"
+"version" -> "2.18-2.1"
+"url" -> "https://metacpan.org/release/CGI-Uploader"
+)

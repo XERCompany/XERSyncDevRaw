@@ -1,0 +1,7 @@
+(
+"target" -> "libkeepalive0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.3-2"
+"url" -> "http://libkeepalive.sourceforge.net/"
+)

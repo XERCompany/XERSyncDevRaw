@@ -1,0 +1,7 @@
+(
+"target" -> "libj2ssh-java"
+"deps" -> { "libcommons-logging-java" }
+"mode" -> "apt"
+"version" -> "0.2.9-5"
+"url" -> "http://sshtools.sourceforge.net"
+)

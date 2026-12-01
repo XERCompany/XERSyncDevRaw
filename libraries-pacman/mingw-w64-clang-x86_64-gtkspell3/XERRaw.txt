@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gtkspell3"
+"deps" -> { "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-enchant" }
+"mode" -> "pacman"
+"version" -> "3.0.10-4"
+"url" -> "https://gtkspell.sourceforge.io/"
+)

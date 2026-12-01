@@ -1,0 +1,7 @@
+(
+"target" -> "libva-glx2"
+"deps" -> { "libc6"; "libgl1"; "libva-x11-2"; "libva2"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "2.14.0-1"
+"url" -> "https://01.org/linuxmedia/vaapi"
+)

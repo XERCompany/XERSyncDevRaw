@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-ifr1-390"
+"deps" -> { "libnvidia-gl-390"; "libx11-6"; "libc6"; "libgl1" }
+"mode" -> "apt"
+"version" -> "390.147-0ubuntu1"
+"url" -> "http://www.nvidia.com"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libgtop2-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.40.0-2build3"
+)

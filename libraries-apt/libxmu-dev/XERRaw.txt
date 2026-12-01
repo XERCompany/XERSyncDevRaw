@@ -1,0 +1,6 @@
+(
+"target" -> "libxmu-dev"
+"deps" -> { "libxext-dev"; "libxt-dev"; "libxmu6"; "libxmu-headers" }
+"mode" -> "apt"
+"version" -> "2:1.1.3-3"
+)

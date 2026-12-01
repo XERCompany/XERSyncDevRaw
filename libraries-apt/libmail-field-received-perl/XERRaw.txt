@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-field-received-perl"
+"deps" -> { "libmailtools-perl" }
+"mode" -> "apt"
+"version" -> "0.26-1.1"
+"url" -> "http://search.cpan.org/dist/Mail-Field-Received/"
+)

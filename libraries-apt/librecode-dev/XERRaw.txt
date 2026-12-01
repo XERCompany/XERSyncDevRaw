@@ -1,0 +1,6 @@
+(
+"target" -> "librecode-dev"
+"deps" -> { "librecode0" }
+"mode" -> "apt"
+"version" -> "3.6-24build2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnkf-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:2.1.5-1build3"
+"url" -> "https://osdn.net/projects/nkf/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbigwig-dev"
+"deps" -> { "libbigwig0" }
+"mode" -> "apt"
+"version" -> "0.4.6+dfsg-1"
+"url" -> "https://github.com/dpryan79/libBigWig/"
+)

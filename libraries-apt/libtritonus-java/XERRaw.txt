@@ -1,0 +1,7 @@
+(
+"target" -> "libtritonus-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20070428-14.1build1"
+"url" -> "http://tritonus.org"
+)

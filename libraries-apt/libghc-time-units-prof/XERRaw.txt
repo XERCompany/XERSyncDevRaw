@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-time-units-prof"
+"deps" -> { "libghc-time-units-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0-3build2"
+"url" -> "https://github.com/acw/time-units"
+)

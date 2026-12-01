@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-openssl-rsa-perl"
+"deps" -> { "libc6"; "libssl3"; "libcrypt-openssl-bignum-perl"; "libcrypt-openssl-random-perl" }
+"mode" -> "apt"
+"version" -> "0.32-1ubuntu2"
+"url" -> "http://perl-openssl.sourceforge.net/"
+)

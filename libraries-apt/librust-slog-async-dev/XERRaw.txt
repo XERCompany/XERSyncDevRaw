@@ -1,0 +1,7 @@
+(
+"target" -> "librust-slog-async-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.5.0-1"
+"url" -> "https://github.com/slog-rs/slog"
+)

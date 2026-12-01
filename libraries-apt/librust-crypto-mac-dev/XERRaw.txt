@@ -1,0 +1,6 @@
+(
+"target" -> "librust-crypto-mac-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.10.0-2"
+)

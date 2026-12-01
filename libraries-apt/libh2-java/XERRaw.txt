@@ -1,0 +1,7 @@
+(
+"target" -> "libh2-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.210+really1.4.197-1"
+"url" -> "http://www.h2database.com"
+)

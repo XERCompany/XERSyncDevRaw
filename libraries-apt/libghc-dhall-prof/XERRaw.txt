@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-dhall-prof"
+"deps" -> { "libghc-dhall-dev" }
+"mode" -> "apt"
+"version" -> "1.32.0-1build1.1"
+)

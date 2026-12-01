@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5ldap-dev"
+"deps" -> { "libkf5ldap5abi1"; "libldap2-dev"; "libsasl2-dev" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/kldap"
+)

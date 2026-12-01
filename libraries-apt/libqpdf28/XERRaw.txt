@@ -1,0 +1,7 @@
+(
+"target" -> "libqpdf28"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnutls30"; "libjpeg8"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "10.6.3-1ubuntu0.1"
+"url" -> "http://qpdf.sourceforge.net"
+)

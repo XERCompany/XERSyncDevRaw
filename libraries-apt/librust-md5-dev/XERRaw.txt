@@ -1,0 +1,7 @@
+(
+"target" -> "librust-md5-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.0-2"
+"url" -> "https://github.com/stainless-steel/md5"
+)

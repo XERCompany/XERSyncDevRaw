@@ -1,0 +1,6 @@
+(
+"target" -> "libgtop-2.0-11"
+"deps" -> { "libc6"; "libglib2.0-0"; "libxau6"; "libgtop2-common" }
+"mode" -> "apt"
+"version" -> "2.40.0-2build3"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libparse-http-useragent-perl"
+"deps" -> { "libjson-perl"; "libxml-simple-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.42-1"
+"url" -> "https://metacpan.org/release/Parse-HTTP-UserAgent"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gd-prof"
+"deps" -> { "libghc-gd-dev" }
+"mode" -> "apt"
+"version" -> "3000.7.3-13build2"
+"url" -> "http://hackage.haskell.org/package/gd"
+)

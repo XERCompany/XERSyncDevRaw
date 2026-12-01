@@ -1,0 +1,7 @@
+(
+"target" -> "libmagic-mime-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.0-1build1"
+"url" -> "https://github.com/mirage/ocaml-magic-mime"
+)

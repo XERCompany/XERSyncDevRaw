@@ -1,0 +1,7 @@
+(
+"target" -> "libwings-dev"
+"deps" -> { "libc6-dev"; "libfontconfig1-dev"; "libwings3"; "libwraster-dev"; "libwutil5"; "libx11-dev"; "libxext-dev"; "libxft-dev" }
+"mode" -> "apt"
+"version" -> "0.95.9-3"
+"url" -> "https://www.windowmaker.org/"
+)

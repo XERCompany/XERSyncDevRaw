@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-alignio-stockholm-perl"
+"deps" -> { "libbio-perl-perl" }
+"mode" -> "apt"
+"version" -> "1.7.3-2"
+"url" -> "https://metacpan.org/release/Bio-AlignIO-stockholm"
+)

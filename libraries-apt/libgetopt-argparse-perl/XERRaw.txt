@@ -1,0 +1,7 @@
+(
+"target" -> "libgetopt-argparse-perl"
+"deps" -> { "libmoo-perl"; "libtest-exception-perl" }
+"mode" -> "apt"
+"version" -> "1.0.6-1.1"
+"url" -> "https://metacpan.org/release/Getopt-ArgParse"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libknet-dev"
+"deps" -> { "libknet1" }
+"mode" -> "apt"
+"version" -> "1.23-2build1"
+"url" -> "https://kronosnet.org/"
+)

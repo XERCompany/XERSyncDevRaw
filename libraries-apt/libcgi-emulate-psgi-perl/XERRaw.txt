@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-emulate-psgi-perl"
+"deps" -> { "libcgi-pm-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.23-1"
+"url" -> "https://metacpan.org/release/CGI-Emulate-PSGI"
+)

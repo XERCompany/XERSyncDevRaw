@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-wl-pprint-annotated-prof"
+"deps" -> { "libghc-wl-pprint-annotated-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.1-3build2"
+"url" -> "https://github.com/minad/wl-pprint-annotated#readme"
+)

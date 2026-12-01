@@ -1,0 +1,7 @@
+(
+"target" -> "libtickit-widget-scroller-perl"
+"deps" -> { "libobject-pad-perl"; "libstring-tagged-perl"; "libtickit-perl"; "libtickit-widgets-perl" }
+"mode" -> "apt"
+"version" -> "0.27-1"
+"url" -> "https://metacpan.org/release/Tickit-Widget-Scroller"
+)

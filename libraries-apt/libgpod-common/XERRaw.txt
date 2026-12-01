@@ -1,0 +1,7 @@
+(
+"target" -> "libgpod-common"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgpod4"; "libimobiledevice6"; "libplist3"; "libsgutils2-2"; "libusb-1.0-0"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.8.3-16build2"
+"url" -> "http://www.gtkpod.org/wiki/Libgpod"
+)

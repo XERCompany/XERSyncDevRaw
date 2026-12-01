@@ -1,0 +1,7 @@
+(
+"target" -> "libpsi3-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.4.0-6ubuntu1"
+"url" -> "http://www.psicode.org/"
+)

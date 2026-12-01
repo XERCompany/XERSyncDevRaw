@@ -1,0 +1,7 @@
+(
+"target" -> "librapidcheck-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0~1033-08b5058-2"
+"url" -> "https://github.com/emil-e/rapidcheck"
+)

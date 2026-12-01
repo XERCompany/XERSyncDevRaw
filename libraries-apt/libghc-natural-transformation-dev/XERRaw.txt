@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-natural-transformation-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.4-6build2"
+"url" -> "https://github.com/ku-fpg/natural-transformation"
+)

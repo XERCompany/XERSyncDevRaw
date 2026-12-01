@@ -1,0 +1,7 @@
+(
+"target" -> "libgio-cil"
+"deps" -> { "libglib2.0-0"; "libglib2.0-cil"; "libmono-corlib4.5-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "2.22.3-3.1"
+"url" -> "http://gitorious.org/gio-sharp"
+)

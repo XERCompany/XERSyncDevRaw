@@ -1,0 +1,7 @@
+(
+"target" -> "librsyntaxtextarea-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.5.8-1"
+"url" -> "http://fifesoft.com/rsyntaxtextarea/"
+)

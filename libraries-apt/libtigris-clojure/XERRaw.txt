@@ -1,0 +1,7 @@
+(
+"target" -> "libtigris-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.1.1-3"
+"url" -> "https://github.com/dakrone/tigris"
+)

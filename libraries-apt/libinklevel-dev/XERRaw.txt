@@ -1,0 +1,7 @@
+(
+"target" -> "libinklevel-dev"
+"deps" -> { "libinklevel5" }
+"mode" -> "apt"
+"version" -> "0.9.3-3"
+"url" -> "http://libinklevel.sourceforge.net/"
+)

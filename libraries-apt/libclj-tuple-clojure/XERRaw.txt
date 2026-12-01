@@ -1,0 +1,7 @@
+(
+"target" -> "libclj-tuple-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.2.2-2.1"
+"url" -> "http://github.com/ztellman/clj-tuple"
+)

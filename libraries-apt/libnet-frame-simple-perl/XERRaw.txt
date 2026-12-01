@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-frame-simple-perl"
+"deps" -> { "libclass-gomor-perl"; "libnet-frame-perl" }
+"mode" -> "apt"
+"version" -> "1.09-1.1"
+"url" -> "https://metacpan.org/release/Net-Frame-Simple"
+)

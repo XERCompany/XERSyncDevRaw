@@ -1,0 +1,7 @@
+(
+"target" -> "libavogadro-dev"
+"deps" -> { "libavogadro2-1"; "libeigen3-dev"; "libglew-dev"; "libglvnd-dev" }
+"mode" -> "apt"
+"version" -> "1.95.1-8"
+"url" -> "http://avogadro.cc/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgnomecanvasmm-2.6-dev"
+"deps" -> { "libgnomecanvasmm-2.6-1v5"; "libgnomecanvas2-dev"; "libgtkmm-2.4-dev" }
+"mode" -> "apt"
+"version" -> "2.26.0-3.1build1"
+"url" -> "http://www.gtkmm.org/"
+)

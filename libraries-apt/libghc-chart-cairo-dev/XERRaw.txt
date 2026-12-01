@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-chart-cairo-dev"
+"deps" -> { "libc6"; "libcairo2"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.9.3-1build3"
+"url" -> "https://github.com/timbod7/haskell-chart/wiki"
+)

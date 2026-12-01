@@ -1,0 +1,7 @@
+(
+"target" -> "libsleef3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.5.1-1"
+"url" -> "https://sleef.org/"
+)

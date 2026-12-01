@@ -1,0 +1,7 @@
+(
+"target" -> "libpixelmed-java"
+"deps" -> { "libcommons-codec-java"; "libcommons-net-java"; "libhsqldb-java"; "libjaxb-api-java"; "libjmdns-java"; "libjsonp-java"; "libslf4j-java"; "libvecmath-java" }
+"mode" -> "apt"
+"version" -> "20210920+dfsg-1"
+"url" -> "http://www.pixelmed.com"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-servo-arc+serde-dev"
+"deps" -> { "librust-servo-arc-dev" }
+"mode" -> "apt"
+"version" -> "0.1.1-1"
+)

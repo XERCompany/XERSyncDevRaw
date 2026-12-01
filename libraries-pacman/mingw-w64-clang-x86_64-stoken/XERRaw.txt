@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-stoken"
+"deps" -> { "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-nettle" }
+"mode" -> "pacman"
+"version" -> "0.92-5"
+"url" -> "https://stoken.sf.net"
+)

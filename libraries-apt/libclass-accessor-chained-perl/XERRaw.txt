@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-accessor-chained-perl"
+"deps" -> { "libclass-accessor-perl" }
+"mode" -> "apt"
+"version" -> "0.01.1~debian-4"
+"url" -> "https://metacpan.org/release/Class-Accessor-Chained"
+)

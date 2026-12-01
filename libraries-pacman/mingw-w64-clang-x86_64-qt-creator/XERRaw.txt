@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-qt-creator"
+"deps" -> { "mingw-w64-clang-x86_64-libarchive"; "mingw-w64-clang-x86_64-litehtml"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-qt6-declarative"; "mingw-w64-clang-x86_64-qt6-quick3d"; "mingw-w64-clang-x86_64-qt6-serialport"; "mingw-w64-clang-x86_64-qt6-svg"; "mingw-w64-clang-x86_64-qt6-tools"; "mingw-w64-clang-x86_64-qt6-translations"; "mingw-w64-clang-x86_64-yaml-cpp"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "21.0.0-2"
+"url" -> "https://www.qt.io/product/development-tools"
+)

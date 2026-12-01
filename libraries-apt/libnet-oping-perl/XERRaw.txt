@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-oping-perl"
+"deps" -> { "libc6"; "liboping0" }
+"mode" -> "apt"
+"version" -> "1.10.0-1.21-5"
+"url" -> "https://noping.cc"
+)

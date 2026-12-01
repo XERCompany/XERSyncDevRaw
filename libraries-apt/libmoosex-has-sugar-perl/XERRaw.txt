@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-has-sugar-perl"
+"deps" -> { "libnamespace-clean-perl"; "libsub-exporter-progressive-perl" }
+"mode" -> "apt"
+"version" -> "1.000006-1"
+"url" -> "https://metacpan.org/release/MooseX-Has-Sugar"
+)

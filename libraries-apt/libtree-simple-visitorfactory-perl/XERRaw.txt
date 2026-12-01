@@ -1,0 +1,7 @@
+(
+"target" -> "libtree-simple-visitorfactory-perl"
+"deps" -> { "libtree-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.16-1"
+"url" -> "https://metacpan.org/release/Tree-Simple-VisitorFactory"
+)

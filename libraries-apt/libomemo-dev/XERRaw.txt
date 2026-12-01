@@ -1,0 +1,7 @@
+(
+"target" -> "libomemo-dev"
+"deps" -> { "libglib2.0-dev"; "libomemo0" }
+"mode" -> "apt"
+"version" -> "0.7.0-2"
+"url" -> "https://github.com/gkdr/libomemo"
+)

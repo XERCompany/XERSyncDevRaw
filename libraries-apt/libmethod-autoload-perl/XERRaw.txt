@@ -1,0 +1,7 @@
+(
+"target" -> "libmethod-autoload-perl"
+"deps" -> { "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "0.02-2.1"
+"url" -> "http://search.cpan.org/dist/Method-Autoload/"
+)

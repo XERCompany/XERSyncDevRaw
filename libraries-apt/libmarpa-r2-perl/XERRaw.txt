@@ -1,0 +1,7 @@
+(
+"target" -> "libmarpa-r2-perl"
+"deps" -> { "libhtml-parser-perl"; "libc6" }
+"mode" -> "apt"
+"version" -> "2.086000~dfsg-7build1"
+"url" -> "https://metacpan.org/release/Marpa-R2"
+)

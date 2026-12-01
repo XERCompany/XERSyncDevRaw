@@ -1,0 +1,7 @@
+(
+"target" -> "libwebcam0-dev"
+"deps" -> { "libwebcam0" }
+"mode" -> "apt"
+"version" -> "0.2.4-1.1ubuntu2"
+"url" -> "http://www.quickcamteam.net/software/libwebcam"
+)

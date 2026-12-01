@@ -1,0 +1,7 @@
+(
+"target" -> "libcasa-scimath6"
+"deps" -> { "libc6"; "libcasa-casa6"; "libcasa-scimath-f6"; "libfftw3-double3"; "libfftw3-single3"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.4.0-2build1"
+"url" -> "https://casacore.github.io/casacore"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-elastic-transport"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-certifi"; "mingw-w64-clang-x86_64-python-sniffio"; "mingw-w64-clang-x86_64-python-urllib3" }
+"mode" -> "pacman"
+"version" -> "9.4.3-1"
+"url" -> "https://elastic-transport-python.readthedocs.io/"
+)

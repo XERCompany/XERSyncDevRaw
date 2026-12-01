@@ -1,0 +1,7 @@
+(
+"target" -> "liblexical-sealrequirehints-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.011-4build3"
+"url" -> "https://metacpan.org/release/Lexical-SealRequireHints"
+)

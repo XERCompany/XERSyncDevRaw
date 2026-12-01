@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-ssi-parser-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.01-2"
+"url" -> "https://metacpan.org/pod/CGI::SSI_Parser"
+)

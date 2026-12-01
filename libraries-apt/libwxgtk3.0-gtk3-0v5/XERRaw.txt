@@ -1,0 +1,7 @@
+(
+"target" -> "libwxgtk3.0-gtk3-0v5"
+"deps" -> { "libc6"; "libcairo2"; "libgcc-s1"; "libgdk-pixbuf-2.0-0"; "libgl1"; "libglib2.0-0"; "libgtk-3-0"; "libjpeg8"; "libnotify4"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpng16-16"; "libsm6"; "libstdc++6"; "libtiff5"; "libwxbase3.0-0v5"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "3.0.5.1+dfsg-4"
+"url" -> "https://www.wxwidgets.org/"
+)

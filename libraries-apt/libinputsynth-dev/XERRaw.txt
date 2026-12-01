@@ -1,0 +1,7 @@
+(
+"target" -> "libinputsynth-dev"
+"deps" -> { "libinputsynth-0.15-0" }
+"mode" -> "apt"
+"version" -> "0.15.0-2"
+"url" -> "https://gitlab.freedesktop.org/xrdesktop/libinputsynth"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libssh2-1"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1.10.0-3"
+"url" -> "https://libssh2.org/"
+)

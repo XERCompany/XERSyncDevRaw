@@ -1,0 +1,6 @@
+(
+"target" -> "libfinance-yahooquote-perl"
+"deps" -> { "libwww-perl"; "libhtml-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.25"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-storable-record-prof"
+"deps" -> { "libghc-storable-record-dev" }
+"mode" -> "apt"
+"version" -> "0.0.5-1build2"
+"url" -> "http://code.haskell.org/~thielema/storable-record/"
+)

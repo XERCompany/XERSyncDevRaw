@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-shellui-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.92-4"
+"url" -> "https://metacpan.org/pod/Term::ShellUI"
+)

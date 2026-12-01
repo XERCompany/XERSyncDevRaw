@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-passphrase-perl"
+"deps" -> { "libauthen-dechpwd-perl"; "libcrypt-des-perl"; "libcrypt-eksblowfish-perl"; "libcrypt-mysql-perl"; "libcrypt-passwdmd5-perl"; "libcrypt-unixcrypt-xs-perl"; "libdata-entropy-perl"; "libdigest-md4-perl"; "libmodule-runtime-perl"; "libparams-classify-perl" }
+"mode" -> "apt"
+"version" -> "0.008-2.1"
+"url" -> "https://metacpan.org/release/Authen-Passphrase"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-timepicker"
+"deps" -> { "libjs-jquery"; "libjs-jquery-ui" }
+"mode" -> "apt"
+"version" -> "1.6.3-1"
+"url" -> "https://trentrichardson.com/examples/timepicker/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvalapanel-dev"
+"deps" -> { "libvalapanel0" }
+"mode" -> "apt"
+"version" -> "0.5.0-2"
+"url" -> "https://github.com/rilian-la-te/vala-panel"
+)

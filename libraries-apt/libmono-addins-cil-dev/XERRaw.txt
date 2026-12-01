@@ -1,0 +1,7 @@
+(
+"target" -> "libmono-addins-cil-dev"
+"deps" -> { "libmono-addins0.2-cil" }
+"mode" -> "apt"
+"version" -> "1.0+git20130406.adcd75b-4"
+"url" -> "http://www.mono-project.com/Mono.Addins"
+)

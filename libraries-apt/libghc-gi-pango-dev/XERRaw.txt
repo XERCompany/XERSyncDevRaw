@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gi-pango-dev"
+"deps" -> { "libc6"; "libgirepository-1.0-1"; "libglib2.0-0"; "libgmp10"; "libharfbuzz-gobject0"; "libharfbuzz0b"; "libpango-1.0-0"; "libpango1.0-dev" }
+"mode" -> "apt"
+"version" -> "1.0.23-1build1"
+"url" -> "https://github.com/haskell-gi/haskell-gi"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkmlbase1"
+"deps" -> { "libc6"; "libexpat1"; "libgcc-s1"; "libminizip1"; "libstdc++6"; "liburiparser1" }
+"mode" -> "apt"
+"version" -> "1.3.0-9"
+"url" -> "https://github.com/libkml/libkml"
+)

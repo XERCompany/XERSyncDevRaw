@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-devel-perl"
+"deps" -> { "libcatalyst-perl"; "libconfig-general-perl"; "libfile-changenotify-perl"; "libfile-copy-recursive-perl"; "libfile-sharedir-perl"; "libmoose-perl"; "libmoosex-emulate-class-accessor-fast-perl"; "libnamespace-autoclean-perl"; "libnamespace-clean-perl"; "libpath-class-perl"; "libtemplate-perl"; "libyaml-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.42-1"
+"url" -> "https://metacpan.org/release/Catalyst-Devel"
+)

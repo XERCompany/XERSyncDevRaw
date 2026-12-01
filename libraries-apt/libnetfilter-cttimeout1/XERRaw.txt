@@ -1,0 +1,7 @@
+(
+"target" -> "libnetfilter-cttimeout1"
+"deps" -> { "libc6"; "libmnl0" }
+"mode" -> "apt"
+"version" -> "1.0.0-4"
+"url" -> "https://www.netfilter.org/projects/libnetfilter_cttimeout"
+)

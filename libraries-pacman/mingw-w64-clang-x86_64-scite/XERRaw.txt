@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-scite"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gtk3" }
+"mode" -> "pacman"
+"version" -> "5.6.9-1"
+"url" -> "https://www.scintilla.org/SciTE.html"
+)

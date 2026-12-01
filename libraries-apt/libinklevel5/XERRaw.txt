@@ -1,0 +1,7 @@
+(
+"target" -> "libinklevel5"
+"deps" -> { "libc6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.9.3-3"
+"url" -> "http://libinklevel.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libprocess-cpp3"
+"deps" -> { "libboost-iostreams1.74.0"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.0.1-9"
+"url" -> "https://gitlab.com/ubports/core/lib-cpp/process-cpp"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-serde-test-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.112-1"
+"url" -> "https://serde.rs"
+)

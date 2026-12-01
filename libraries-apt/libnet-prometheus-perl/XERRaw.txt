@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-prometheus-perl"
+"deps" -> { "libc6"; "libref-util-perl"; "libscalar-list-utils-perl"; "libstruct-dumb-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.12-1build1"
+"url" -> "https://metacpan.org/release/Net-Prometheus"
+)

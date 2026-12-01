@@ -1,0 +1,7 @@
+(
+"target" -> "libuuid-tiny-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0400-2"
+"url" -> "https://metacpan.org/release/UUID-Tiny"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-rendering6-ogre1-6"
+"deps" -> { "libc6"; "libgcc-s1"; "libgl1"; "libignition-common4-4"; "libignition-common4-events4"; "libignition-common4-graphics4"; "libignition-math6-6"; "libignition-rendering6-6"; "libogre-1.9.0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.1.0+ds-0ubuntu2"
+"url" -> "https://ignitionrobotics.org/libs/rendering"
+)

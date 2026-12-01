@@ -1,0 +1,7 @@
+(
+"target" -> "liblexical-failure-perl"
+"deps" -> { "libkeyword-simple-perl"; "libscope-upper-perl" }
+"mode" -> "apt"
+"version" -> "0.000007-2.1"
+"url" -> "https://metacpan.org/release/Lexical-Failure"
+)

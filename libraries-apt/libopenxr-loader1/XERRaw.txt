@@ -1,0 +1,7 @@
+(
+"target" -> "libopenxr-loader1"
+"deps" -> { "libc6"; "libgcc-s1"; "libjsoncpp25"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.20~dfsg1-1build1"
+"url" -> "https://github.com/KhronosGroup/OpenXR-SDK-Source"
+)

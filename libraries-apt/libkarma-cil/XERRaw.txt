@@ -1,0 +1,7 @@
+(
+"target" -> "libkarma-cil"
+"deps" -> { "libkarma0"; "libmono-corlib4.5-cil"; "libmono-posix4.0-cil" }
+"mode" -> "apt"
+"version" -> "0.1.2-6"
+"url" -> "https://www.freakysoft.de/libkarma/"
+)

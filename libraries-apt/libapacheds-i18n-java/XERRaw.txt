@@ -1,0 +1,7 @@
+(
+"target" -> "libapacheds-i18n-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.0~M24-4"
+"url" -> "http://directory.apache.org"
+)

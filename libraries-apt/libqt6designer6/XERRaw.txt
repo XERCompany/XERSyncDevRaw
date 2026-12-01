@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6designer6"
+"deps" -> { "libc6"; "libgl1"; "libqt6core6"; "libqt6gui6"; "libqt6openglwidgets6"; "libqt6widgets6"; "libqt6xml6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.2.4-1"
+"url" -> "https://www.qt.io/developers/"
+)

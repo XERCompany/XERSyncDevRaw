@@ -1,0 +1,7 @@
+(
+"target" -> "libmldbm-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.05-2.1"
+"url" -> "https://metacpan.org/release/MLDBM"
+)

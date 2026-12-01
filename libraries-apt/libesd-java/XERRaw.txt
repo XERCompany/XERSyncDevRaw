@@ -1,0 +1,7 @@
+(
+"target" -> "libesd-java"
+"deps" -> { "libjorbis-java" }
+"mode" -> "apt"
+"version" -> "0.0.7-5"
+"url" -> "http://www.jcraft.com/jesd/"
+)

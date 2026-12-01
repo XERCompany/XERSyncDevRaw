@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-middleware-debug-perl"
+"deps" -> { "libclass-method-modifiers-perl"; "libdata-dump-perl"; "libdata-dumper-concise-perl"; "libfile-sharedir-perl"; "libjs-jquery"; "libjs-jquery-cookie"; "libplack-perl"; "libtext-microtemplate-perl" }
+"mode" -> "apt"
+"version" -> "0.18+dfsg-1"
+"url" -> "https://metacpan.org/release/Plack-Middleware-Debug"
+)

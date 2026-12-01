@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-google-auth-httplib2"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-google-auth"; "mingw-w64-clang-x86_64-python-httplib2" }
+"mode" -> "pacman"
+"version" -> "0.4.4-1"
+"url" -> "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth-httplib2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libb-hooks-op-annotation-perl"
+"deps" -> { "libc6"; "libextutils-depends-perl" }
+"mode" -> "apt"
+"version" -> "0.44-2build9"
+"url" -> "https://metacpan.org/release/B-Hooks-OP-Annotation"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfsverity-dev"
+"deps" -> { "libfsverity0" }
+"mode" -> "apt"
+"version" -> "1.4-1~exp1build1"
+"url" -> "https://git.kernel.org/pub/scm/linux/kernel/git/ebiggers/fsverity-utils.git"
+)

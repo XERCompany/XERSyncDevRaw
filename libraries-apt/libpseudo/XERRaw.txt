@@ -1,0 +1,7 @@
+(
+"target" -> "libpseudo"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.9.0+git20211111+300d7570720b-2"
+"url" -> "https://www.yoctoproject.org/software-item/pseudo/"
+)

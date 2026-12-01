@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-insideout-perl"
+"deps" -> { "libclass-isa-perl" }
+"mode" -> "apt"
+"version" -> "1.14-2"
+"url" -> "https://metacpan.org/release/Class-InsideOut"
+)

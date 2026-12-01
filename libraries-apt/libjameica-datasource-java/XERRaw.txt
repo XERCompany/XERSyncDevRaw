@@ -1,0 +1,7 @@
+(
+"target" -> "libjameica-datasource-java"
+"deps" -> { "libjameica-util-java"; "libmckoisqldb-java" }
+"mode" -> "apt"
+"version" -> "2.8.1+dfsg-4"
+"url" -> "https://github.com/willuhn/datasource"
+)

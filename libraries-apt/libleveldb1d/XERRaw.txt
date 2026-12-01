@@ -1,0 +1,7 @@
+(
+"target" -> "libleveldb1d"
+"deps" -> { "libc6"; "libsnappy1v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.23-3build1"
+"url" -> "https://github.com/google/leveldb"
+)

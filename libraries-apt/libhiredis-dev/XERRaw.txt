@@ -1,0 +1,7 @@
+(
+"target" -> "libhiredis-dev"
+"deps" -> { "libhiredis0.14" }
+"mode" -> "apt"
+"version" -> "0.14.1-2"
+"url" -> "https://github.com/redis/hiredis"
+)

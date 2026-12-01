@@ -1,0 +1,7 @@
+(
+"target" -> "libio-handle-util-perl"
+"deps" -> { "libsub-exporter-perl"; "libasa-perl"; "libio-string-perl" }
+"mode" -> "apt"
+"version" -> "0.01-2.1"
+"url" -> "https://metacpan.org/release/IO-Handle-Util"
+)

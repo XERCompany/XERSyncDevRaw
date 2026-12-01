@@ -1,0 +1,7 @@
+(
+"target" -> "libmuscle1"
+"deps" -> { "libc6"; "libgcc-s1"; "libgomp1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.7+4565-7ubuntu1"
+"url" -> "http://sourceforge.net/p/mauve/code/HEAD/tree/muscle/trunk/"
+)

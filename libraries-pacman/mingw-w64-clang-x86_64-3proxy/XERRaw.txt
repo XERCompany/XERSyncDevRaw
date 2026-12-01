@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-3proxy"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.9.5-1"
+"url" -> "https://github.com/z3APA3A/3proxy"
+)

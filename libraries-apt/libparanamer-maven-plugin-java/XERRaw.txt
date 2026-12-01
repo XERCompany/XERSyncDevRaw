@@ -1,0 +1,7 @@
+(
+"target" -> "libparanamer-maven-plugin-java"
+"deps" -> { "libasm-java"; "libparanamer-java"; "libqdox2-java" }
+"mode" -> "apt"
+"version" -> "2.8-6"
+"url" -> "https://github.com/paul-hammant/paranamer"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-monads-tf-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.0.3-6build2"
+"url" -> "http://hackage.haskell.org/package/monads-tf"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkrb5-3"
+"deps" -> { "libc6"; "libcom-err2"; "libk5crypto3"; "libkeyutils1"; "libkrb5support0"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1.19.2-2ubuntu0.12"
+"url" -> "http://web.mit.edu/kerberos/"
+)

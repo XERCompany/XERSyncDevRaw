@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-actionrole-requiressl-perl"
+"deps" -> { "libcatalyst-action-renderview-perl"; "libcatalyst-controller-actionrole-perl"; "libcatalyst-perl"; "libmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "1.00-1"
+"url" -> "https://metacpan.org/release/Catalyst-ActionRole-RequireSSL"
+)

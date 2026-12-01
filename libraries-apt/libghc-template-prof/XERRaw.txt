@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-template-prof"
+"deps" -> { "libghc-template-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0.10-10build2"
+"url" -> "http://hackage.haskell.org/package/template"
+)

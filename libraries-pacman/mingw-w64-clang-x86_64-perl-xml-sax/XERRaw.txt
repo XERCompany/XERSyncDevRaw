@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-xml-sax"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-xml-namespacesupport"; "mingw-w64-clang-x86_64-perl-xml-sax-base" }
+"mode" -> "pacman"
+"version" -> "1.02-2"
+"url" -> "https://metacpan.org/dist/XML-SAX"
+)

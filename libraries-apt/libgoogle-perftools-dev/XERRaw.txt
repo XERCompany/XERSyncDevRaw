@@ -1,0 +1,7 @@
+(
+"target" -> "libgoogle-perftools-dev"
+"deps" -> { "libgoogle-perftools4"; "libtcmalloc-minimal4"; "libunwind-dev" }
+"mode" -> "apt"
+"version" -> "2.9.1-0ubuntu3"
+"url" -> "https://github.com/gperftools/gperftools"
+)

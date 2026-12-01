@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-bdd-cucumber-perl"
+"deps" -> { "libfile-find-rule-perl"; "libjson-maybexs-perl"; "libmodule-runtime-perl"; "libmoo-perl"; "libmoox-handlesvia-perl"; "libpath-class-perl"; "libscalar-list-utils-perl"; "libtest-simple-perl"; "libtest2-suite-perl"; "libtype-tiny-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.82-1"
+"url" -> "https://metacpan.org/release/Test-BDD-Cucumber"
+)

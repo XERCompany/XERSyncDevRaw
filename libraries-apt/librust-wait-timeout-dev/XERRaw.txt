@@ -1,0 +1,7 @@
+(
+"target" -> "librust-wait-timeout-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.5-1"
+"url" -> "https://github.com/alexcrichton/wait-timeout"
+)

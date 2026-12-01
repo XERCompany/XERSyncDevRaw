@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bifunctors-prof"
+"deps" -> { "libghc-bifunctors-dev" }
+"mode" -> "apt"
+"version" -> "5.5.7-1build2"
+"url" -> "http://github.com/ekmett/bifunctors/"
+)

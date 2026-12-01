@@ -1,0 +1,7 @@
+(
+"target" -> "libmigrate-parsetree-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.0-2"
+"url" -> "https://github.com/ocaml-ppx/ocaml-migrate-parsetree"
+)

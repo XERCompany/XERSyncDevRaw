@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-address-list-perl"
+"deps" -> { "libemail-address-perl" }
+"mode" -> "apt"
+"version" -> "0.06-1"
+"url" -> "https://metacpan.org/release/Email-Address-List"
+)

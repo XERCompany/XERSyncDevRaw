@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sequoia-sq"
+"deps" -> { "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-sqlite" }
+"mode" -> "pacman"
+"version" -> "1.5.0-3"
+"url" -> "https://sequoia-pgp.org/"
+)

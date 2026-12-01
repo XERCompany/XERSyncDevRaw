@@ -1,0 +1,7 @@
+(
+"target" -> "libsmithwaterman-dev"
+"deps" -> { "libsmithwaterman0"; "libdisorder-dev" }
+"mode" -> "apt"
+"version" -> "0.0+git20160702.2610e25-12"
+"url" -> "https://github.com/ekg/smithwaterman"
+)

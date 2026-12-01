@@ -1,0 +1,7 @@
+(
+"target" -> "libcodesize-java"
+"deps" -> { "libbcel-java" }
+"mode" -> "apt"
+"version" -> "1.2-2"
+"url" -> "http://www.robowiki.net/wiki/Code_Size"
+)

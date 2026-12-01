@@ -1,0 +1,7 @@
+(
+"target" -> "libmmdb2-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.0.20-1"
+"url" -> "http://www.ccp4.ac.uk/"
+)

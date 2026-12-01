@@ -1,0 +1,7 @@
+(
+"target" -> "liblaszip-dev"
+"deps" -> { "liblaszip8"; "liblaszip-api8" }
+"mode" -> "apt"
+"version" -> "3.4.3-2"
+"url" -> "https://laszip.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librope-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.2-3build2"
+"url" -> "https://chris00.github.io/ocaml-rope/doc/rope/Rope/"
+)

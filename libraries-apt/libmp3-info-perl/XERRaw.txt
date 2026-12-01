@@ -1,0 +1,7 @@
+(
+"target" -> "libmp3-info-perl"
+"deps" -> { "libunicode-string-perl" }
+"mode" -> "apt"
+"version" -> "1.26-1"
+"url" -> "https://metacpan.org/release/MP3-Info"
+)

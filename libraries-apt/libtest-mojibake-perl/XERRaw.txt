@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-mojibake-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.3-1"
+"url" -> "https://metacpan.org/release/Test-Mojibake"
+)

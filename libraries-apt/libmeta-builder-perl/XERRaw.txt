@@ -1,0 +1,7 @@
+(
+"target" -> "libmeta-builder-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.004-1"
+"url" -> "https://metacpan.org/release/Meta-Builder"
+)

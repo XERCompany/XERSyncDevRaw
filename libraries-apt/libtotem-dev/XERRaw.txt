@@ -1,0 +1,7 @@
+(
+"target" -> "libtotem-dev"
+"deps" -> { "libtotem0"; "libglib2.0-dev"; "libgtk-3-dev"; "libtotem-plparser-dev" }
+"mode" -> "apt"
+"version" -> "42.0-1ubuntu1"
+"url" -> "https://wiki.gnome.org/Apps/Videos"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libspirv-cross-c-shared-dev"
+"deps" -> { "libspirv-cross-c-shared0" }
+"mode" -> "apt"
+"version" -> "2021.01.15-5"
+"url" -> "https://github.com/KhronosGroup/SPIRV-Cross"
+)

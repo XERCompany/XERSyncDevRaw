@@ -1,0 +1,6 @@
+(
+"target" -> "librust-libsodium-sys-dev"
+"deps" -> { "libsodium-dev" }
+"mode" -> "apt"
+"version" -> "0.2.5-2"
+)

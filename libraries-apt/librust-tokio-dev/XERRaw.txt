@@ -1,0 +1,7 @@
+(
+"target" -> "librust-tokio-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.15.0-1"
+"url" -> "https://tokio.rs"
+)

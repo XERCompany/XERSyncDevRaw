@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-libm-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.0-1build9"
+"url" -> "http://search.cpan.org/dist/Math-Libm/"
+)

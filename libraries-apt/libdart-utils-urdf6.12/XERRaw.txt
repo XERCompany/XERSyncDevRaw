@@ -1,0 +1,7 @@
+(
+"target" -> "libdart-utils-urdf6.12"
+"deps" -> { "libc6"; "libdart-utils6.12"; "libdart6.12"; "libgcc-s1"; "libstdc++6"; "libtinyxml2-9"; "liburdfdom-model3.0" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

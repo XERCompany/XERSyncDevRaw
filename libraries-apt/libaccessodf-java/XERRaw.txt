@@ -1,0 +1,7 @@
+(
+"target" -> "libaccessodf-java"
+"deps" -> { "libcommons-collections3-java"; "libridl-java"; "libjurt-java"; "libjuh-java"; "libunoil-java"; "libreoffice-java-common"; "libreoffice-writer" }
+"mode" -> "apt"
+"version" -> "0.1.1~b-2"
+"url" -> "http://sourceforge.net/p/accessodf"
+)

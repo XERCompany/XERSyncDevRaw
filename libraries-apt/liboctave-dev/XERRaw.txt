@@ -1,0 +1,7 @@
+(
+"target" -> "liboctave-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6.4.0-2"
+"url" -> "https://www.octave.org/"
+)

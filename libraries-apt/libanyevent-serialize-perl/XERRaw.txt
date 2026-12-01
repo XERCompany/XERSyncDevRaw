@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-serialize-perl"
+"deps" -> { "libanyevent-perl"; "libdata-streamdeserializer-perl"; "libdata-streamserializer-perl"; "libanyevent-aggressiveidle-perl" }
+"mode" -> "apt"
+"version" -> "0.04-1.1"
+"url" -> "http://search.cpan.org/~unera/AnyEvent-Serialize/"
+)

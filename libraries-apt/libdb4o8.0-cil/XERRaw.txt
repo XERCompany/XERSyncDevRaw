@@ -1,0 +1,7 @@
+(
+"target" -> "libdb4o8.0-cil"
+"deps" -> { "libmono-corlib4.5-cil"; "libmono-system-core4.0-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "8.0.184.15484+dfsg2-3.1"
+"url" -> "http://www.db4o.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gridftp-server-dev"
+"deps" -> { "libglobus-gridftp-server6"; "libglobus-common-dev"; "libglobus-xio-dev"; "libglobus-xio-gsi-driver-dev"; "libglobus-gfork-dev"; "libglobus-gridftp-server-control-dev"; "libglobus-ftp-control-dev"; "libglobus-authz-dev"; "libglobus-gssapi-gsi-dev"; "libglobus-gss-assist-dev"; "libglobus-gsi-credential-dev"; "libglobus-gsi-sysconfig-dev"; "libglobus-io-dev"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "13.22-1build1"
+"url" -> "https://github.com/gridcf/gct/"
+)

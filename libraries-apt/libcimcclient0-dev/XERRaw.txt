@@ -1,0 +1,7 @@
+(
+"target" -> "libcimcclient0-dev"
+"deps" -> { "libcimcclient0" }
+"mode" -> "apt"
+"version" -> "2.2.8-0ubuntu2"
+"url" -> "http://sblim.sourceforge.net/wiki/index.php/Sfcc"
+)

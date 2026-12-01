@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-djinn-lib-prof"
+"deps" -> { "libghc-djinn-lib-dev" }
+"mode" -> "apt"
+"version" -> "0.0.1.3-4build2"
+"url" -> "http://www.augustsson.net/Darcs/Djinn/"
+)

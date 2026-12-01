@@ -1,0 +1,7 @@
+(
+"target" -> "libjinput-java"
+"deps" -> { "libjinput-jni"; "libjutils-java" }
+"mode" -> "apt"
+"version" -> "20100502+dfsg-11"
+"url" -> "https://jinput.github.io/jinput/"
+)

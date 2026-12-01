@@ -1,0 +1,7 @@
+(
+"target" -> "libhtsjdk-java"
+"deps" -> { "libcommons-compress-java"; "libcommons-jexl2-java"; "libjson-simple-java"; "libngs-java"; "libsnappy-java" }
+"mode" -> "apt"
+"version" -> "2.24.1+dfsg-1"
+"url" -> "https://samtools.github.io/htsjdk/"
+)

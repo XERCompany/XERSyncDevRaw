@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-session-store-delegate-perl"
+"deps" -> { "libcatalyst-plugin-session-perl"; "libmoose-perl"; "libmoosex-emulate-class-accessor-fast-perl"; "libmro-compat-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "0.06-2.1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Session-Store-Delegate"
+)

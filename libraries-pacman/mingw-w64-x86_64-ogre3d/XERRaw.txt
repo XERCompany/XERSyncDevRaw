@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-ogre3d"
+"deps" -> { "mingw-w64-x86_64-bullet"; "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-freetype"; "mingw-w64-x86_64-glsl-optimizer"; "mingw-w64-x86_64-hlsl2glsl"; "mingw-w64-x86_64-tinyxml"; "mingw-w64-x86_64-winpthreads"; "mingw-w64-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "14.6.3-2"
+"url" -> "https://www.ogre3d.org/"
+)

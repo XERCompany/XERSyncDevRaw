@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hashmap-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.3.3-3build2"
+"url" -> "http://git.auryn.cz/haskell/hashmap/"
+)

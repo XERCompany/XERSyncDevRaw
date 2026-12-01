@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-model-systemd-perl"
+"deps" -> { "libconfig-model-perl"; "liblog-log4perl-perl"; "libmouse-perl"; "libpath-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.249.1-1"
+"url" -> "https://metacpan.org/release/Config-Model-Systemd"
+)

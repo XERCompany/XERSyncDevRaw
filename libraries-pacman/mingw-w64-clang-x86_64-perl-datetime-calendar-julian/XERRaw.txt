@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-datetime-calendar-julian"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-datetime" }
+"mode" -> "pacman"
+"version" -> "0.108-2"
+"url" -> "https://metacpan.org/dist/DateTime-Calendar-Julian"
+)

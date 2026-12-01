@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl-net1.2-dev"
+"deps" -> { "libc6-dev"; "libsdl-net1.2"; "libsdl1.2-dev" }
+"mode" -> "apt"
+"version" -> "1.2.8-6"
+"url" -> "https://www.libsdl.org/projects/SDL_net/"
+)

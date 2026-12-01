@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-types-path-tiny-perl"
+"deps" -> { "libmoose-perl"; "libmoosex-getopt-perl"; "libmoosex-types-perl"; "libmoosex-types-stringlike-perl"; "libnamespace-autoclean-perl"; "libpath-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.012-1"
+"url" -> "https://metacpan.org/release/MooseX-Types-Path-Tiny"
+)

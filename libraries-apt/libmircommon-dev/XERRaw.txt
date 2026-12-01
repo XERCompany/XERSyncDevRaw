@@ -1,0 +1,7 @@
+(
+"target" -> "libmircommon-dev"
+"deps" -> { "libmircommon8"; "libmircore-dev"; "libprotobuf-dev"; "libxkbcommon-dev" }
+"mode" -> "apt"
+"version" -> "2.7.0-0ubuntu3"
+"url" -> "https://mir-server.io/"
+)

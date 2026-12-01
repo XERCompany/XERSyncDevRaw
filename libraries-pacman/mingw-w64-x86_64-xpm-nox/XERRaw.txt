@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-xpm-nox"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.2.0-9"
+"url" -> "ftp://koala.inria.fr/pub/xpm"
+)

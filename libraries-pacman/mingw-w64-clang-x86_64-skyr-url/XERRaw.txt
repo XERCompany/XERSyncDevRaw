@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-skyr-url"
+"deps" -> { "mingw-w64-clang-x86_64-tl-expected" }
+"mode" -> "pacman"
+"version" -> "1.13.0-4"
+"url" -> "https://github.com/cpp-netlib/url"
+)

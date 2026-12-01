@@ -1,0 +1,7 @@
+(
+"target" -> "libmodern-perl-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.20200211-1"
+"url" -> "https://metacpan.org/release/Modern-Perl"
+)

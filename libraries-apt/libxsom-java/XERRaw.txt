@@ -1,0 +1,7 @@
+(
+"target" -> "libxsom-java"
+"deps" -> { "librelaxng-datatype-java" }
+"mode" -> "apt"
+"version" -> "2.3.0.1-10"
+"url" -> "https://javaee.github.io/jaxb-v2/"
+)

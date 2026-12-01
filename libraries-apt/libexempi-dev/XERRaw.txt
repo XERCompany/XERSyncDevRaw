@@ -1,0 +1,7 @@
+(
+"target" -> "libexempi-dev"
+"deps" -> { "libexempi8" }
+"mode" -> "apt"
+"version" -> "2.5.2-1ubuntu0.22.04.1"
+"url" -> "https://libopenraw.freedesktop.org/wiki/Exempi"
+)

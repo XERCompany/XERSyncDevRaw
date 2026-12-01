@@ -1,0 +1,6 @@
+(
+"target" -> "libapreq2-3"
+"deps" -> { "libapr1"; "libaprutil1"; "libc6" }
+"mode" -> "apt"
+"version" -> "2.13-7build2"
+)

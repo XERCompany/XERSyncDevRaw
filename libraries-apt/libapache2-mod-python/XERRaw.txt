@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-python"
+"deps" -> { "libc6"; "libpython3.10" }
+"mode" -> "apt"
+"version" -> "3.5.0+git20211031-0ubuntu1"
+"url" -> "http://www.modpython.org/"
+)

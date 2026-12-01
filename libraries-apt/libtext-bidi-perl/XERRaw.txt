@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-bidi-perl"
+"deps" -> { "libc6"; "libfribidi0" }
+"mode" -> "apt"
+"version" -> "2.15-3build1"
+"url" -> "https://metacpan.org/release/Text-Bidi"
+)

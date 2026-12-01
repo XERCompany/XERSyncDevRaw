@@ -1,0 +1,7 @@
+(
+"target" -> "libvisio-dev"
+"deps" -> { "libvisio-0.1-1"; "librevenge-dev"; "libicu-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "0.1.7-1build5"
+"url" -> "http://freedesktop.org/wiki/Software/libvisio"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-xml-types-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.3.8-1build1"
+"url" -> "https://git.singpolyma.net/xml-types-haskell"
+)

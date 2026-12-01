@@ -1,0 +1,7 @@
+(
+"target" -> "libwxsmithlib0"
+"deps" -> { "libcodeblocks0"; "libc6"; "libgcc-s1"; "libstdc++6"; "libtinyxml2.6.2v5"; "libwxbase3.0-0v5"; "libwxgtk3.0-gtk3-0v5" }
+"mode" -> "apt"
+"version" -> "20.03-3.1"
+"url" -> "http://codeblocks.org"
+)

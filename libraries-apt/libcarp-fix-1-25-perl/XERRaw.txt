@@ -1,0 +1,7 @@
+(
+"target" -> "libcarp-fix-1-25-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.000001-2.1"
+"url" -> "https://metacpan.org/release/Carp-Fix-1_25"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-parity-wasm-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.41.0-1"
+"url" -> "https://github.com/paritytech/parity-wasm"
+)

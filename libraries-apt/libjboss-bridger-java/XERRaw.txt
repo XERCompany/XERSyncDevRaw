@@ -1,0 +1,7 @@
+(
+"target" -> "libjboss-bridger-java"
+"deps" -> { "libasm-java"; "libmaven-filtering-java"; "libmaven-plugin-tools-java"; "libmaven3-core-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "1.6-1"
+"url" -> "https://github.com/dmlloyd/bridger"
+)

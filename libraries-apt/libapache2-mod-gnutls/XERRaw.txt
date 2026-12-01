@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-gnutls"
+"deps" -> { "libc6"; "libgnutls30"; "libmsv1" }
+"mode" -> "apt"
+"version" -> "0.9.0-1.1ubuntu1"
+"url" -> "https://mod.gnutls.org/"
+)

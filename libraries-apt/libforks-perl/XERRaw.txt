@@ -1,0 +1,7 @@
+(
+"target" -> "libforks-perl"
+"deps" -> { "libc6"; "libacme-damn-perl"; "liblist-moreutils-perl"; "libsys-sigaction-perl" }
+"mode" -> "apt"
+"version" -> "0.36-2build7"
+"url" -> "https://metacpan.org/release/forks"
+)

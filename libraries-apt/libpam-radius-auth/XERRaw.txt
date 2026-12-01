@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-radius-auth"
+"deps" -> { "libc6"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "2.0.0-1"
+"url" -> "https://www.freeradius.org/pam_radius_auth/"
+)

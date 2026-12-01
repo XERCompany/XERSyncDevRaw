@@ -1,0 +1,6 @@
+(
+"target" -> "librust-addr2line+default-dev"
+"deps" -> { "librust-addr2line-dev"; "librust-addr2line+std-object-dev" }
+"mode" -> "apt"
+"version" -> "0.10.0-3"
+)

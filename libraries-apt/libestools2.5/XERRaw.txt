@@ -1,0 +1,7 @@
+(
+"target" -> "libestools2.5"
+"deps" -> { "libasound2"; "libc6"; "libgcc-s1"; "libgomp1"; "libpulse0"; "libstdc++6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "1:2.5.0-12"
+"url" -> "http://festvox.org/packed/festival/"
+)

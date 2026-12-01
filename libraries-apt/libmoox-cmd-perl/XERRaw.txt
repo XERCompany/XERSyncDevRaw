@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-cmd-perl"
+"deps" -> { "libcapture-tiny-perl"; "liblist-moreutils-perl"; "libmodule-runtime-perl"; "libmoo-perl"; "libpackage-stash-perl"; "libparams-util-perl"; "libregexp-common-perl" }
+"mode" -> "apt"
+"version" -> "0.017-1"
+"url" -> "https://metacpan.org/pod/MooX::Cmd"
+)

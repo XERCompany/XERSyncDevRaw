@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-encfs"
+"deps" -> { "libpam-runtime"; "libc6"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "0.1.4.4-14"
+"url" -> "https://github.com/tinti/pam-encfs"
+)

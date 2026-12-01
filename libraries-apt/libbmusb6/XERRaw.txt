@@ -1,0 +1,6 @@
+(
+"target" -> "libbmusb6"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.7.5-1"
+)

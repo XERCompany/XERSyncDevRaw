@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-p2-core-java"
+"deps" -> { "libeclipse-osgi-java"; "libequinox-common-java"; "libbcpg-java" }
+"mode" -> "apt"
+"version" -> "2.8.0+eclipse4.21-1"
+"url" -> "http://www.eclipse.org/equinox/p2/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gxml"
+"deps" -> { "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-libgee"; "mingw-w64-clang-x86_64-libxml2" }
+"mode" -> "pacman"
+"version" -> "0.20.4-5"
+"url" -> "https://wiki.gnome.org/GXml"
+)

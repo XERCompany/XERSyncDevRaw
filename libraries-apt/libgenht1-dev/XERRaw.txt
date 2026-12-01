@@ -1,0 +1,7 @@
+(
+"target" -> "libgenht1-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1.2-1"
+"url" -> "http://repo.hu/projects/genht"
+)

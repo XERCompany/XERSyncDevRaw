@@ -1,0 +1,7 @@
+(
+"target" -> "libagrep-ocaml-dev"
+"deps" -> { "libagrep-ocaml" }
+"mode" -> "apt"
+"version" -> "1.0-13build3"
+"url" -> "http://forge.ocamlcore.org/projects/ocamlagrep/"
+)

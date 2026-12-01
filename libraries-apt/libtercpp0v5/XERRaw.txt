@@ -1,0 +1,7 @@
+(
+"target" -> "libtercpp0v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libtinyxml2.6.2v5" }
+"mode" -> "apt"
+"version" -> "0.6.2+svn46-1.1build2"
+"url" -> "http://sourceforge.net/projects/tercpp/"
+)

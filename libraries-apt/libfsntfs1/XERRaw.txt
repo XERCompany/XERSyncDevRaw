@@ -1,0 +1,7 @@
+(
+"target" -> "libfsntfs1"
+"deps" -> { "libbfio1"; "libc6" }
+"mode" -> "apt"
+"version" -> "20200921-2build1"
+"url" -> "https://github.com/libyal/libfsntfs"
+)

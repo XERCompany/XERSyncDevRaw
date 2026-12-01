@@ -1,0 +1,6 @@
+(
+"target" -> "libwpd-0.10-10"
+"deps" -> { "libc6"; "libgcc-s1"; "librevenge-0.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.10.3-2build1"
+)

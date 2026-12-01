@@ -1,0 +1,7 @@
+(
+"target" -> "libpcl-ros-surface0d"
+"deps" -> { "libc6"; "libclass-loader1d"; "libconsole-bridge1.0"; "libdynamic-reconfigure-config-init-mutex0d"; "libgcc-s1"; "libmessage-filters1d"; "libnodeletlib1d"; "libpcl-common1.12"; "libpcl-search1.12"; "libpcl-surface1.12"; "librosconsole3d"; "libroscpp-serialization0d"; "libroscpp4d"; "librostime1d"; "libstdc++6"; "libtf1d" }
+"mode" -> "apt"
+"version" -> "1.7.4-1"
+"url" -> "http://wiki.ros.org/perception_pcl"
+)

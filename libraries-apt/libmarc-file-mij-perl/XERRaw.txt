@@ -1,0 +1,7 @@
+(
+"target" -> "libmarc-file-mij-perl"
+"deps" -> { "libjson-perl"; "libmarc-record-perl"; "libex-monkeypatched-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2.1"
+"url" -> "https://metacpan.org/release/MARC-File-MiJ"
+)

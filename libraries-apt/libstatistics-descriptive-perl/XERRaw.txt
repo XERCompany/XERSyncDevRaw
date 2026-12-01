@@ -1,0 +1,7 @@
+(
+"target" -> "libstatistics-descriptive-perl"
+"deps" -> { "liblist-moreutils-perl" }
+"mode" -> "apt"
+"version" -> "3.0800-1"
+"url" -> "https://metacpan.org/release/Statistics-Descriptive"
+)

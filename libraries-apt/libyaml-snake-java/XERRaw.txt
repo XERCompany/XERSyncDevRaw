@@ -1,0 +1,7 @@
+(
+"target" -> "libyaml-snake-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.29-1"
+"url" -> "https://bitbucket.org/asomov/snakeyaml"
+)

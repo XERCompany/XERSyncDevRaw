@@ -1,0 +1,7 @@
+(
+"target" -> "libplanarity-dev"
+"deps" -> { "libplanarity0" }
+"mode" -> "apt"
+"version" -> "3.0.1.1-1"
+"url" -> "https://github.com/graph-algorithms/edge-addition-planarity-suite"
+)

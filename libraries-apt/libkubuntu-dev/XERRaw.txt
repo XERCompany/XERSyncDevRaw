@@ -1,0 +1,6 @@
+(
+"target" -> "libkubuntu-dev"
+"deps" -> { "libkubuntu1" }
+"mode" -> "apt"
+"version" -> "18.04ubuntu2"
+)

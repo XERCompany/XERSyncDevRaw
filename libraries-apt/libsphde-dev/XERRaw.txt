@@ -1,0 +1,7 @@
+(
+"target" -> "libsphde-dev"
+"deps" -> { "libsphde1" }
+"mode" -> "apt"
+"version" -> "1.4.0-2build1"
+"url" -> "https://github.com/sphde/sphde"
+)

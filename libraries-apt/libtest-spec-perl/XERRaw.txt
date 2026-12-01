@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-spec-perl"
+"deps" -> { "libpackage-stash-perl"; "libtest-deep-perl"; "libtest-trap-perl"; "libtie-ixhash-perl" }
+"mode" -> "apt"
+"version" -> "0.54-1"
+"url" -> "https://metacpan.org/release/Test-Spec"
+)

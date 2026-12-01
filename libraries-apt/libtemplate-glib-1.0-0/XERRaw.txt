@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-glib-1.0-0"
+"deps" -> { "libc6"; "libgirepository-1.0-1"; "libglib2.0-0"; "libtemplate-glib-common" }
+"mode" -> "apt"
+"version" -> "3.34.1-1"
+"url" -> "https://people.gnome.org/~chergert/docs/template-glib/"
+)

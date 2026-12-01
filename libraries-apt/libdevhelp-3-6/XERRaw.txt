@@ -1,0 +1,7 @@
+(
+"target" -> "libdevhelp-3-6"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0"; "libwebkit2gtk-4.0-37" }
+"mode" -> "apt"
+"version" -> "41.2-2"
+"url" -> "https://wiki.gnome.org/Apps/Devhelp"
+)

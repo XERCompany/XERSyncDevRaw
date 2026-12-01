@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-wikiconverter-dokuwiki-perl"
+"deps" -> { "libhtml-wikiconverter-perl" }
+"mode" -> "apt"
+"version" -> "0.53-2.1"
+"url" -> "http://search.cpan.org/dist/HTML-WikiConverter-DokuWiki/"
+)

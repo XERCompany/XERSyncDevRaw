@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ldap-dev"
+"deps" -> { "libldap2-dev"; "libc6"; "libgmp10"; "libldap-2.5-0" }
+"mode" -> "apt"
+"version" -> "0.6.11-4build3"
+"url" -> "http://software.complete.org/ldap-haskell"
+)

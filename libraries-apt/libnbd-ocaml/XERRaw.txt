@@ -1,0 +1,7 @@
+(
+"target" -> "libnbd-ocaml"
+"deps" -> { "libc6"; "libnbd0" }
+"mode" -> "apt"
+"version" -> "1.10.5-1"
+"url" -> "https://github.com/libguestfs/libnbd"
+)

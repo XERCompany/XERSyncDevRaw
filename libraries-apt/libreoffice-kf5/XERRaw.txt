@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-kf5"
+"deps" -> { "libreoffice-core"; "libreoffice-qt5"; "libc6"; "libgcc-s1"; "libkf5kiofilewidgets5"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6"; "libuno-cppu3"; "libuno-cppuhelpergcc3-3"; "libuno-sal3" }
+"mode" -> "apt"
+"version" -> "1:7.3.2-0ubuntu2"
+"url" -> "http://www.libreoffice.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-bignumber"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "9.0.1+ds-2"
+"url" -> "https://github.com/MikeMcl/bignumber.js/"
+)

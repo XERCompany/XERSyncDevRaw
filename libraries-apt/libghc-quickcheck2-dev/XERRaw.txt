@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-quickcheck2-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.13.2-1build3"
+"url" -> "https://github.com/nick8325/quickcheck"
+)

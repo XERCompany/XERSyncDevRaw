@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6hunspellinputmethod6"
+"deps" -> { "libc6"; "libhunspell-1.7-0"; "libqt6core6"; "libqt6virtualkeyboard6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.2.4+dfsg-1"
+"url" -> "https://www.qt.io/developers/"
+)

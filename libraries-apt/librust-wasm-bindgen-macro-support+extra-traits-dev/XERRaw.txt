@@ -1,0 +1,7 @@
+(
+"target" -> "librust-wasm-bindgen-macro-support+extra-traits-dev"
+"deps" -> { "librust-wasm-bindgen-macro-support-dev" }
+"mode" -> "apt"
+"version" -> "0.2.78-1"
+"url" -> "https://rustwasm.github.io/wasm-bindgen/"
+)

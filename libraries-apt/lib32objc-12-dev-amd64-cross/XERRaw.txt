@@ -1,0 +1,7 @@
+(
+"target" -> "lib32objc-12-dev-amd64-cross"
+"deps" -> { "lib32gcc-12-dev-amd64-cross"; "lib32objc4-amd64-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

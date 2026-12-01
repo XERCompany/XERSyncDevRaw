@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-makemaker-fallback-perl"
+"deps" -> { "libdist-zilla-perl"; "libdist-zilla-plugin-makemaker-awesome-perl"; "libmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.030-1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-MakeMaker-Fallback"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-dom-perl"
+"deps" -> { "libwww-perl"; "libxml-parser-perl"; "libxml-perl"; "libxml-regexp-perl" }
+"mode" -> "apt"
+"version" -> "1.46-1"
+"url" -> "https://metacpan.org/release/XML-DOM"
+)

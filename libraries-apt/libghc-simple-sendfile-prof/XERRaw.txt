@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-simple-sendfile-prof"
+"deps" -> { "libghc-simple-sendfile-dev" }
+"mode" -> "apt"
+"version" -> "0.2.30-1build2"
+"url" -> "http://hackage.haskell.org/package/simple-sendfile"
+)

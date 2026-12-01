@@ -1,0 +1,7 @@
+(
+"target" -> "libfltk1.1"
+"deps" -> { "libc6"; "libfontconfig1"; "libgcc-s1"; "libgl1"; "libjpeg8"; "libpng16-16"; "libstdc++6"; "libx11-6"; "libxft2"; "libxinerama1" }
+"mode" -> "apt"
+"version" -> "1.1.10-29ubuntu1"
+"url" -> "https://www.fltk.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcassie-dev"
+"deps" -> { "libcassie1v5" }
+"mode" -> "apt"
+"version" -> "1.0.9-3build1"
+"url" -> "https://github.com/osallou/cassiopee-c"
+)

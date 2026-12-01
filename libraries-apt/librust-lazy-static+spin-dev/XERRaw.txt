@@ -1,0 +1,6 @@
+(
+"target" -> "librust-lazy-static+spin-dev"
+"deps" -> { "librust-lazy-static-dev" }
+"mode" -> "apt"
+"version" -> "1.4.0-1"
+)

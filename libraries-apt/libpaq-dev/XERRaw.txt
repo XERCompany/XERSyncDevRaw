@@ -1,0 +1,7 @@
+(
+"target" -> "libpaq-dev"
+"deps" -> { "libgtkmm-2.4-dev"; "libpaq0" }
+"mode" -> "apt"
+"version" -> "1.0.5-4build2"
+"url" -> "http://ll-plugins.nongnu.org/hacking.html"
+)

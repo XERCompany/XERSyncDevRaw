@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libvips"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-cfitsio"; "mingw-w64-clang-x86_64-expat"; "mingw-w64-clang-x86_64-fftw"; "mingw-w64-clang-x86_64-fontconfig"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-highway"; "mingw-w64-clang-x86_64-lcms2"; "mingw-w64-clang-x86_64-libarchive"; "mingw-w64-clang-x86_64-libexif"; "mingw-w64-clang-x86_64-libimagequant"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libraw"; "mingw-w64-clang-x86_64-librsvg"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-libultrahdr"; "mingw-w64-clang-x86_64-libwebp"; "mingw-w64-clang-x86_64-matio"; "mingw-w64-clang-x86_64-openexr"; "mingw-w64-clang-x86_64-openjpeg2"; "mingw-w64-clang-x86_64-pango"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "8.19.0-1"
+"url" -> "https://libvips.org/"
+)

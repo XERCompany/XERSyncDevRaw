@@ -1,0 +1,7 @@
+(
+"target" -> "libfyba-dev"
+"deps" -> { "libfyba0" }
+"mode" -> "apt"
+"version" -> "4.1.1-7"
+"url" -> "https://github.com/kartverket/fyba"
+)

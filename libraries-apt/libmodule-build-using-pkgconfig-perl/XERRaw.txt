@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-build-using-pkgconfig-perl"
+"deps" -> { "libextutils-pkgconfig-perl"; "libmodule-build-perl" }
+"mode" -> "apt"
+"version" -> "0.03-1"
+"url" -> "https://metacpan.org/release/Module-Build-Using-PkgConfig"
+)

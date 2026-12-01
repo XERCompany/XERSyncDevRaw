@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-persistable-record-prof"
+"deps" -> { "libghc-persistable-record-dev" }
+"mode" -> "apt"
+"version" -> "0.6.0.5-1build1"
+"url" -> "https://khibino.github.io/haskell-relational-record/"
+)

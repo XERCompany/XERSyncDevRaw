@@ -1,0 +1,6 @@
+(
+"target" -> "librust-cbindgen+clap-dev"
+"deps" -> { "librust-cbindgen-dev" }
+"mode" -> "apt"
+"version" -> "0.20.0-1"
+)

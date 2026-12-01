@@ -1,0 +1,7 @@
+(
+"target" -> "libgme-dev"
+"deps" -> { "libgme0" }
+"mode" -> "apt"
+"version" -> "0.6.3-2"
+"url" -> "https://bitbucket.org/mpyne/game-music-emu/wiki/Home"
+)

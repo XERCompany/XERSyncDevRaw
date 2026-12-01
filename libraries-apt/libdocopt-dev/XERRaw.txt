@@ -1,0 +1,7 @@
+(
+"target" -> "libdocopt-dev"
+"deps" -> { "libdocopt0" }
+"mode" -> "apt"
+"version" -> "0.6.2-2.3"
+"url" -> "https://github.com/docopt/docopt.cpp"
+)

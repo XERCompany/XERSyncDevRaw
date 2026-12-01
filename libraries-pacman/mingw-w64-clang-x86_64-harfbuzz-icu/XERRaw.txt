@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-harfbuzz-icu"
+"deps" -> { "mingw-w64-clang-x86_64-harfbuzz"; "mingw-w64-clang-x86_64-icu" }
+"mode" -> "pacman"
+"version" -> "15.2.0-1"
+"url" -> "https://harfbuzz.github.io/"
+)

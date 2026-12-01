@@ -1,0 +1,7 @@
+(
+"target" -> "libcub-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.15.0-3"
+"url" -> "https://github.com/NVIDIA/cub"
+)

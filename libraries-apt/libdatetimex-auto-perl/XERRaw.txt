@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetimex-auto-perl"
+"deps" -> { "libdatetime-format-strptime-perl"; "libdatetime-perl"; "libexporter-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.009-1"
+"url" -> "https://metacpan.org/release/DateTimeX-Auto"
+)

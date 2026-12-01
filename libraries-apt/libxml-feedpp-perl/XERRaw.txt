@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-feedpp-perl"
+"deps" -> { "libxml-treepp-perl" }
+"mode" -> "apt"
+"version" -> "0.95-1"
+"url" -> "https://metacpan.org/release/XML-FeedPP"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtwolame-dev"
+"deps" -> { "libtwolame0" }
+"mode" -> "apt"
+"version" -> "0.4.0-2build2"
+"url" -> "http://www.twolame.org"
+)

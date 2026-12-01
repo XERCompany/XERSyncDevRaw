@@ -1,0 +1,7 @@
+(
+"target" -> "libautopilot-gtk"
+"deps" -> { "libatk1.0-0"; "libc6"; "libgcc-s1"; "libglib2.0-0"; "libgtk-3-0"; "libstdc++6"; "libxpathselect1.4v5" }
+"mode" -> "apt"
+"version" -> "1.6.1"
+"url" -> "https://launchpad.net/autopilot-gtk"
+)

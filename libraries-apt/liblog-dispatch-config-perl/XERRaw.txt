@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-dispatch-config-perl"
+"deps" -> { "libappconfig-perl"; "libio-stringy-perl"; "liblog-dispatch-perl" }
+"mode" -> "apt"
+"version" -> "1.04-2"
+"url" -> "https://metacpan.org/release/Log-Dispatch-Config"
+)

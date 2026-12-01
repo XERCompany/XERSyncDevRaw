@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-javascript-anon-perl"
+"deps" -> { "libparams-util-perl"; "libclass-default-perl" }
+"mode" -> "apt"
+"version" -> "1.03-2.2"
+"url" -> "http://search.cpan.org/dist/Data-JavaScript-Anon/"
+)

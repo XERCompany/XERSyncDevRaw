@@ -1,0 +1,7 @@
+(
+"target" -> "libio-event-perl"
+"deps" -> { "liblist-moreutils-perl" }
+"mode" -> "apt"
+"version" -> "0.813-2"
+"url" -> "http://search.cpan.org/dist/IO-Event/"
+)

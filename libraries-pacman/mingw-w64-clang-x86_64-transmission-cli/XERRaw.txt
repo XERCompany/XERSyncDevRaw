@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-transmission-cli"
+"deps" -> { "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-libb64"; "mingw-w64-clang-x86_64-libdeflate"; "mingw-w64-clang-x86_64-libevent"; "mingw-w64-clang-x86_64-libnatpmp"; "mingw-w64-clang-x86_64-libpsl"; "mingw-w64-clang-x86_64-libutp"; "mingw-w64-clang-x86_64-miniupnpc"; "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "4.1.4-4"
+"url" -> "https://www.transmissionbt.com/"
+)

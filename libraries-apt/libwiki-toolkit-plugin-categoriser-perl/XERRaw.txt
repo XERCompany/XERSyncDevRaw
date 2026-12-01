@@ -1,0 +1,7 @@
+(
+"target" -> "libwiki-toolkit-plugin-categoriser-perl"
+"deps" -> { "libwiki-toolkit-perl" }
+"mode" -> "apt"
+"version" -> "0.08-2"
+"url" -> "https://metacpan.org/release/Wiki-Toolkit-Plugin-Categoriser"
+)

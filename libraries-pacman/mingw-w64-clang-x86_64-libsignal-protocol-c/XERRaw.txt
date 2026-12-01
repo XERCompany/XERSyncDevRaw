@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libsignal-protocol-c"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.3.3-4"
+"url" -> "https://github.com/signalapp/libsignal-protocol-c"
+)

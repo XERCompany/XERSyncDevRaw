@@ -1,0 +1,7 @@
+(
+"target" -> "libbson-xs-perl"
+"deps" -> { "libc6"; "libboolean-perl"; "libbson-perl" }
+"mode" -> "apt"
+"version" -> "0.8.4-1build2"
+"url" -> "https://metacpan.org/release/BSON-XS"
+)

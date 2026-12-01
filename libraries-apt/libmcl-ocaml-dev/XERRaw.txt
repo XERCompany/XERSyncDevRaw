@@ -1,0 +1,7 @@
+(
+"target" -> "libmcl-ocaml-dev"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:14-137+ds-9build2"
+"url" -> "https://micans.org/mcl/"
+)

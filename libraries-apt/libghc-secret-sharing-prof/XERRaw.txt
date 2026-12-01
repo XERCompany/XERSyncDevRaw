@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-secret-sharing-prof"
+"deps" -> { "libghc-secret-sharing-dev" }
+"mode" -> "apt"
+"version" -> "1.0.1.2-1build3"
+"url" -> "https://github.com/pwrobinson/secret-sharing#readme"
+)

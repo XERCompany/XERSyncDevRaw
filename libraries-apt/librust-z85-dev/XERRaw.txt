@@ -1,0 +1,6 @@
+(
+"target" -> "librust-z85-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0.4-1"
+)

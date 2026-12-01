@@ -1,0 +1,7 @@
+(
+"target" -> "libvdpau-va-gl1"
+"deps" -> { "libc6"; "libgcc-s1"; "libgl1"; "libstdc++6"; "libva-x11-2"; "libva2"; "libx11-6"; "libvdpau1" }
+"mode" -> "apt"
+"version" -> "0.4.2-1build2"
+"url" -> "https://github.com/i-rinat/libvdpau-va-gl"
+)

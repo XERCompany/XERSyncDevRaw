@@ -1,0 +1,7 @@
+(
+"target" -> "libebook-contacts1.2-dev"
+"deps" -> { "libebook-contacts-1.2-3"; "libedataserver1.2-dev"; "libcamel1.2-dev" }
+"mode" -> "apt"
+"version" -> "3.44.4-0ubuntu1.2"
+"url" -> "https://wiki.gnome.org/Apps/Evolution"
+)

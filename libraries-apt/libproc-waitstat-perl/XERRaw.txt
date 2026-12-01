@@ -1,0 +1,7 @@
+(
+"target" -> "libproc-waitstat-perl"
+"deps" -> { "libipc-signal-perl" }
+"mode" -> "apt"
+"version" -> "1.00-5"
+"url" -> "https://metacpan.org/release/Proc-WaitStat"
+)

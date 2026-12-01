@@ -1,0 +1,7 @@
+(
+"target" -> "libtravel-routing-de-vrr-perl"
+"deps" -> { "libclass-accessor-perl"; "libexception-class-perl"; "libwww-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "2.19-1"
+"url" -> "https://metacpan.org/release/Travel-Routing-DE-VRR"
+)

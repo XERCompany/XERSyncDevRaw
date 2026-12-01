@@ -1,0 +1,7 @@
+(
+"target" -> "libgrammatica-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6+ds-4"
+"url" -> "https://grammatica.percederberg.net"
+)

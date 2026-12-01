@@ -1,0 +1,7 @@
+(
+"target" -> "libngram-tools"
+"deps" -> { "libngram2"; "libc6"; "libfst8"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.3.2-3build1"
+"url" -> "http://www.openfst.org/twiki/bin/view/GRM/NGramLibrary"
+)

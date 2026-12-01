@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-libksba"
+"deps" -> { "mingw-w64-x86_64-libgpg-error" }
+"mode" -> "pacman"
+"version" -> "1.9.1-1"
+"url" -> "https://www.gnupg.org/related_software/libksba/"
+)

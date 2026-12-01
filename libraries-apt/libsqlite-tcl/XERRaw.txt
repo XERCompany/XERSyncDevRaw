@@ -1,0 +1,6 @@
+(
+"target" -> "libsqlite-tcl"
+"deps" -> { "libc6"; "libsqlite0" }
+"mode" -> "apt"
+"version" -> "2.8.17-15fakesync1build1"
+)

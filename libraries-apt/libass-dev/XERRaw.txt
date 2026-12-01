@@ -1,0 +1,7 @@
+(
+"target" -> "libass-dev"
+"deps" -> { "libass9"; "libfontconfig1-dev"; "libfreetype-dev"; "libfribidi-dev"; "libharfbuzz-dev" }
+"mode" -> "apt"
+"version" -> "1:0.15.2-1"
+"url" -> "https://github.com/libass/libass"
+)

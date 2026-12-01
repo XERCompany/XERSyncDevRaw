@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-doxia-tools-java"
+"deps" -> { "libcommons-io-java"; "libdoxia-core-java"; "libdoxia-sitetools-java"; "libmaven-reporting-api-java"; "libmaven3-core-java"; "libplexus-container-default-java"; "libplexus-i18n-java"; "libplexus-interpolation-java" }
+"mode" -> "apt"
+"version" -> "1.4-4"
+"url" -> "http://maven.apache.org/shared/maven-doxia-tools/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-fast_float"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "8.4.0-1"
+"url" -> "https://github.com/fastfloat/fast_float"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-users+default-dev"
+"deps" -> { "librust-users-dev" }
+"mode" -> "apt"
+"version" -> "0.11.0-1"
+)

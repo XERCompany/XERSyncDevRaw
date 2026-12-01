@@ -1,0 +1,7 @@
+(
+"target" -> "liblatex-table-perl"
+"deps" -> { "liblatex-driver-perl"; "liblatex-encode-perl"; "libmodule-pluggable-perl"; "libmoose-perl"; "libmoosex-followpbp-perl"; "libnumber-format-perl"; "libreadonly-perl"; "libtemplate-perl"; "libtext-csv-perl" }
+"mode" -> "apt"
+"version" -> "1.0.6-3.1"
+"url" -> "https://metacpan.org/release/LaTeX-Table"
+)

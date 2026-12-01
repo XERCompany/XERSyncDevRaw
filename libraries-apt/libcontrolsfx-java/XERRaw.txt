@@ -1,0 +1,7 @@
+(
+"target" -> "libcontrolsfx-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "9.0.0+hg20181001-1"
+"url" -> "https://bitbucket.org/controlsfx/controlsfx"
+)

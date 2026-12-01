@@ -1,0 +1,7 @@
+(
+"target" -> "libaribb24-0"
+"deps" -> { "libc6"; "libpng16-16" }
+"mode" -> "apt"
+"version" -> "1.0.3-2"
+"url" -> "https://github.com/nkoriyama/aribb24"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5ksieve-dev"
+"deps" -> { "libkf5akonadi-dev"; "libkf5kmanagesieve5"; "libkf5ksieve5"; "libkf5ksieveui5"; "libkf5pimcommon-dev"; "libkf5syntaxhighlighting-dev" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

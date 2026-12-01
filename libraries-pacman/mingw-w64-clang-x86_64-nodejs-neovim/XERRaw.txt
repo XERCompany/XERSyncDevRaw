@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-nodejs-neovim"
+"deps" -> { "mingw-w64-clang-x86_64-nodejs" }
+"mode" -> "pacman"
+"version" -> "5.4.0-1"
+"url" -> "https://neovim.io/node-client/"
+)

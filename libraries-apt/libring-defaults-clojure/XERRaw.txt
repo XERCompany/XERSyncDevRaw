@@ -1,0 +1,7 @@
+(
+"target" -> "libring-defaults-clojure"
+"deps" -> { "libclojure-java"; "libring-anti-forgery-clojure"; "libring-core-clojure"; "libring-headers-clojure"; "libring-ssl-clojure"; "libservlet-api-java" }
+"mode" -> "apt"
+"version" -> "0.3.1-1.1"
+"url" -> "https://github.com/ring-clojure/ring-defaults"
+)

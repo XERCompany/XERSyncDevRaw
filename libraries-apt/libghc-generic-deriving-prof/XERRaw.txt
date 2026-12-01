@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-generic-deriving-prof"
+"deps" -> { "libghc-generic-deriving-dev" }
+"mode" -> "apt"
+"version" -> "1.13.1-1build2"
+"url" -> "http://hackage.haskell.org/package/generic-deriving"
+)

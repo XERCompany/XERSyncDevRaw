@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sidplayfp"
+"deps" -> { "mingw-w64-clang-x86_64-libsidplayfp" }
+"mode" -> "pacman"
+"version" -> "2.16.2-1"
+"url" -> "https://github.com/libsidplayfp/sidplayfp"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-yaml-perl"
+"deps" -> { "libmoosex-blessed-reconstruct-perl"; "libnamespace-clean-perl"; "libsub-exporter-perl"; "libyaml-libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.05-1"
+"url" -> "https://metacpan.org/release/MooseX-YAML"
+)

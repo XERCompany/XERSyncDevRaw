@@ -1,0 +1,7 @@
+(
+"target" -> "libfreexl1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.0.6-1"
+"url" -> "https://www.gaia-gis.it/fossil/freexl/"
+)

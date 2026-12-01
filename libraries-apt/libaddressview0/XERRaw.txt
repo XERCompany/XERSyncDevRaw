@@ -1,0 +1,7 @@
+(
+"target" -> "libaddressview0"
+"deps" -> { "libaddresses0"; "libc6"; "libgnustep-base1.28"; "libgnustep-gui0.29"; "libobjc4" }
+"mode" -> "apt"
+"version" -> "0.4.8-3build4"
+"url" -> "http://www.nongnu.org/gap/addresses"
+)

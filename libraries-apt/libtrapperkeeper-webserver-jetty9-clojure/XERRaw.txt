@@ -1,0 +1,7 @@
+(
+"target" -> "libtrapperkeeper-webserver-jetty9-clojure"
+"deps" -> { "libclojure-java"; "libjanino-java"; "libjava-jmx-clojure"; "libjetty9-extra-java"; "libjetty9-java"; "libkitchensink-clojure"; "libprismatic-schema-clojure"; "libpuppetlabs-i18n-clojure"; "libring-codec-clojure"; "libring-servlet-clojure"; "libservlet-api-java"; "libslf4j-java"; "libssl-utils-clojure"; "libtools-logging-clojure"; "libtrapperkeeper-clojure"; "libtrapperkeeper-filesystem-watcher-clojure"; "libordered-clojure" }
+"mode" -> "apt"
+"version" -> "4.1.0-4"
+"url" -> "https://github.com/puppetlabs/trapperkeeper-webserver-jetty9"
+)

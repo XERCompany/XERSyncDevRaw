@@ -1,0 +1,6 @@
+(
+"target" -> "libgdl-3-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.40.0-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsox-fmt-all"
+"deps" -> { "libsox-fmt-alsa"; "libsox-fmt-ao"; "libsox-fmt-base"; "libsox-fmt-mp3"; "libsox-fmt-oss"; "libsox-fmt-pulse" }
+"mode" -> "apt"
+"version" -> "14.4.2+git20190427-2"
+"url" -> "https://sox.sourceforge.io/"
+)

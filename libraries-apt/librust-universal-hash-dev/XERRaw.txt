@@ -1,0 +1,6 @@
+(
+"target" -> "librust-universal-hash-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.0-3"
+)

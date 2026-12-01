@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-ns-perl"
+"deps" -> { "libfile-sharedir-perl" }
+"mode" -> "apt"
+"version" -> "20190227-1"
+"url" -> "https://metacpan.org/release/RDF-NS"
+)

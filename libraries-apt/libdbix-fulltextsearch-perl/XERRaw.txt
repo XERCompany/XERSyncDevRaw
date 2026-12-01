@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-fulltextsearch-perl"
+"deps" -> { "libparse-recdescent-perl"; "libdbd-mysql-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.73-12"
+"url" -> "https://metacpan.org/release/DBIx-FullTextSearch"
+)

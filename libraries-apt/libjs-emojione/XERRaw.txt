@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-emojione"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.2.6-7"
+"url" -> "https://github.com/Ranks/emojione"
+)

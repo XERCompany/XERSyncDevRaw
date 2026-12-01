@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gridmap-callout-error-dev"
+"deps" -> { "libglobus-gridmap-callout-error0"; "libglobus-common-dev"; "libglobus-gssapi-error-dev" }
+"mode" -> "apt"
+"version" -> "3.2-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

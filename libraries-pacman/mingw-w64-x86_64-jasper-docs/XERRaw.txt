@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-jasper-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.2.9-3"
+"url" -> "https://www.ece.uvic.ca/~mdadams/jasper"
+)

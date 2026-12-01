@@ -1,0 +1,7 @@
+(
+"target" -> "libaccounts-glib-dev"
+"deps" -> { "libaccounts-glib0"; "libglib2.0-dev"; "libsqlite3-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "1.25-1"
+"url" -> "https://gitlab.com/accounts-sso/libaccounts-glib"
+)

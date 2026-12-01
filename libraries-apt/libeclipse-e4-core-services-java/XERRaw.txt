@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-e4-core-services-java"
+"deps" -> { "libatinject-jsr330-api-java"; "libeclipse-osgi-services-java"; "libequinox-common-java"; "libequinox-preferences-java" }
+"mode" -> "apt"
+"version" -> "2.2.600+eclipse4.19-1"
+"url" -> "http://www.eclipse.org/eclipse/platform-core/"
+)

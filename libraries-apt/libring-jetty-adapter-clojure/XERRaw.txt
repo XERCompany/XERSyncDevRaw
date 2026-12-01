@@ -1,0 +1,7 @@
+(
+"target" -> "libring-jetty-adapter-clojure"
+"deps" -> { "libring-core-clojure"; "libring-servlet-clojure"; "libclj-http-clojure"; "libclojure-java"; "libjetty9-java" }
+"mode" -> "apt"
+"version" -> "1.6.2-4ubuntu2"
+"url" -> "https://github.com/ring-clojure/ring"
+)

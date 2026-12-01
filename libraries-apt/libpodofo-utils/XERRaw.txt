@@ -1,0 +1,7 @@
+(
+"target" -> "libpodofo-utils"
+"deps" -> { "libpodofo0.9.7"; "libc6"; "libgcc-s1"; "liblua5.1-0"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.9.7+dfsg-3"
+"url" -> "http://podofo.sourceforge.net"
+)

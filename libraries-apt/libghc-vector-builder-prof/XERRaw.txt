@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-vector-builder-prof"
+"deps" -> { "libghc-vector-builder-dev" }
+"mode" -> "apt"
+"version" -> "0.3.8-1build2"
+"url" -> "https://github.com/nikita-volkov/vector-builder"
+)

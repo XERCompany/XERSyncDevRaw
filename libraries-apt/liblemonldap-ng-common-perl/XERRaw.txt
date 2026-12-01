@@ -1,0 +1,7 @@
+(
+"target" -> "liblemonldap-ng-common-perl"
+"deps" -> { "libapache-session-perl"; "libcache-cache-perl"; "libconfig-inifiles-perl"; "libcrypt-openssl-rsa-perl"; "libcrypt-openssl-x509-perl"; "libcrypt-urandom-perl"; "libcrypt-rijndael-perl"; "libhtml-template-perl"; "libjson-perl"; "libjson-xs-perl"; "libmouse-perl"; "libplack-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "2.0.13+ds-3ubuntu1"
+"url" -> "https://lemonldap-ng.org/"
+)

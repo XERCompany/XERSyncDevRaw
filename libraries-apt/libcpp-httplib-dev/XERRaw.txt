@@ -1,0 +1,7 @@
+(
+"target" -> "libcpp-httplib-dev"
+"deps" -> { "libbrotli-dev"; "libcpp-httplib0"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "0.10.3+ds-1"
+"url" -> "https://github.com/yhirose/cpp-httplib"
+)

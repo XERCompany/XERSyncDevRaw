@@ -1,0 +1,6 @@
+(
+"target" -> "libgdl-3-5"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libxml2"; "libgdl-3-common" }
+"mode" -> "apt"
+"version" -> "3.40.0-1"
+)

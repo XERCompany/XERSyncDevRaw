@@ -1,0 +1,7 @@
+(
+"target" -> "libhdf5-mpich-fortran-102"
+"deps" -> { "libc6"; "libgfortran5"; "libhdf5-mpich-103-1" }
+"mode" -> "apt"
+"version" -> "1.10.7+repack-4ubuntu2"
+"url" -> "http://hdfgroup.org/HDF5/"
+)

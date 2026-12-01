@@ -1,0 +1,7 @@
+(
+"target" -> "libandroid-databinding-java"
+"deps" -> { "libcommons-io-java"; "libguava-java"; "libjaxb-api-java"; "libjuniversalchardet-java" }
+"mode" -> "apt"
+"version" -> "2.2.2-5"
+"url" -> "https://android.googlesource.com/platform/frameworks/data-binding"
+)

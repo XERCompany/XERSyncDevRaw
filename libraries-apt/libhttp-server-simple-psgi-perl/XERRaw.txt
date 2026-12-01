@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-server-simple-psgi-perl"
+"deps" -> { "libhttp-server-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.16-2.1"
+"url" -> "https://metacpan.org/release/HTTP-Server-Simple-PSGI/"
+)

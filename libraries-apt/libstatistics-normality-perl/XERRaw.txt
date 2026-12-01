@@ -1,0 +1,7 @@
+(
+"target" -> "libstatistics-normality-perl"
+"deps" -> { "libstatistics-distributions-perl" }
+"mode" -> "apt"
+"version" -> "0.01-1.1"
+"url" -> "https://metacpan.org/release/Statistics-Normality"
+)

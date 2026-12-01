@@ -1,0 +1,7 @@
+(
+"target" -> "libimecore0"
+"deps" -> { "libime-data"; "libc6"; "libdouble-conversion3"; "libfcitx5utils2"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.11-1build1"
+"url" -> "https://github.com/fcitx/libime"
+)

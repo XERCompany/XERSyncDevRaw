@@ -1,0 +1,7 @@
+(
+"target" -> "libmobi-dev"
+"deps" -> { "libmobi0" }
+"mode" -> "apt"
+"version" -> "0.9+dfsg1-1"
+"url" -> "https://github.com/bfabiszewski/libmobi"
+)

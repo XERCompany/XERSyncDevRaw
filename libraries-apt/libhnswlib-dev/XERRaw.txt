@@ -1,0 +1,7 @@
+(
+"target" -> "libhnswlib-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.2-1build1"
+"url" -> "https://github.com/nmslib/hnswlib"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gcab"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.6-3"
+"url" -> "https://wiki.gnome.org/msitools"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-poldi"
+"deps" -> { "libc6"; "libgcrypt20"; "libgpg-error0"; "libksba8" }
+"mode" -> "apt"
+"version" -> "0.4.2+git20161115.553060d-1"
+"url" -> "http://www.g10code.com/p-poldi.html"
+)

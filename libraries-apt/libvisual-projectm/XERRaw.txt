@@ -1,0 +1,7 @@
+(
+"target" -> "libvisual-projectm"
+"deps" -> { "libc6"; "libgcc-s1"; "libprojectm2v5"; "libstdc++6"; "libvisual-0.4-0" }
+"mode" -> "apt"
+"version" -> "2.1.0+dfsg-4ubuntu2"
+"url" -> "http://projectm.sf.net"
+)

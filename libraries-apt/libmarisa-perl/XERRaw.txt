@@ -1,0 +1,7 @@
+(
+"target" -> "libmarisa-perl"
+"deps" -> { "libmarisa0"; "libc6"; "libgcc-s1" }
+"mode" -> "apt"
+"version" -> "0.2.6-9build1"
+"url" -> "https://github.com/s-yata/marisa-trie"
+)

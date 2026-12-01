@@ -1,0 +1,7 @@
+(
+"target" -> "libhawknl-dbg"
+"deps" -> { "libhawknl" }
+"mode" -> "apt"
+"version" -> "1.6.8+dfsg2-1"
+"url" -> "http://hawksoft.com/hawknl/"
+)

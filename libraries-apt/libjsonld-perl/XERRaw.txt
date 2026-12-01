@@ -1,0 +1,7 @@
+(
+"target" -> "libjsonld-perl"
+"deps" -> { "libclone-perl"; "libiri-perl"; "libjson-perl"; "liblwp-protocol-https-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.005-1"
+"url" -> "https://metacpan.org/release/JSONLD"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libadios-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.13.1-30build2"
+"url" -> "https://www.olcf.ornl.gov/center-projects/adios/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtrapperkeeper-filesystem-watcher-clojure"
+"deps" -> { "libclojure-java"; "libkitchensink-clojure"; "libprismatic-schema-clojure"; "libpuppetlabs-i18n-clojure"; "libraynes-fs-clojure"; "libtools-logging-clojure"; "libtrapperkeeper-clojure" }
+"mode" -> "apt"
+"version" -> "1.2.2-2"
+"url" -> "https://github.com/puppetlabs/trapperkeeper-filesystem-watcher"
+)

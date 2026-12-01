@@ -1,0 +1,7 @@
+(
+"target" -> "libmusicbrainz5cc2v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libneon27-gnutls"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "5.1.0+git20150707-10"
+"url" -> "https://musicbrainz.org/doc/libmusicbrainz"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libantlr3-gunit-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.5.2-9"
+"url" -> "http://www.antlr3.org"
+)

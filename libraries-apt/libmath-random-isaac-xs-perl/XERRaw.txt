@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-random-isaac-xs-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.004-2build7"
+"url" -> "https://metacpan.org/release/Math-Random-ISAAC-XS"
+)

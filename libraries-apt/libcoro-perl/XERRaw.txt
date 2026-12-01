@@ -1,0 +1,7 @@
+(
+"target" -> "libcoro-perl"
+"deps" -> { "libc6"; "libanyevent-perl"; "libcommon-sense-perl"; "libguard-perl" }
+"mode" -> "apt"
+"version" -> "6.570-2build1"
+"url" -> "https://metacpan.org/release/Coro"
+)

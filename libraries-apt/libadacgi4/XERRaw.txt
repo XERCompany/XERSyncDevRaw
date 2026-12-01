@@ -1,0 +1,7 @@
+(
+"target" -> "libadacgi4"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnat-10" }
+"mode" -> "apt"
+"version" -> "1.6-26"
+"url" -> "http://www.dwheeler.com/adacgi"
+)

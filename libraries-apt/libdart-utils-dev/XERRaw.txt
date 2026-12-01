@@ -1,0 +1,7 @@
+(
+"target" -> "libdart-utils-dev"
+"deps" -> { "libdart-dev"; "libdart-utils6.12"; "libtinyxml-dev"; "libtinyxml2-dev"; "liburdfdom-dev" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

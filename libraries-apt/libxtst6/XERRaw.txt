@@ -1,0 +1,6 @@
+(
+"target" -> "libxtst6"
+"deps" -> { "libc6"; "libx11-6"; "libxext6" }
+"mode" -> "apt"
+"version" -> "2:1.2.3-1ubuntu0.22.04.1"
+)

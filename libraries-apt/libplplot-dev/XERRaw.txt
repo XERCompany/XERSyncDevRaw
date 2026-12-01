@@ -1,0 +1,7 @@
+(
+"target" -> "libplplot-dev"
+"deps" -> { "libfreetype6-dev"; "libcsironn0"; "libcsirocsa0"; "libplplot17"; "libplplotcxx15"; "libplplotfortran0"; "libplplotqt2"; "libplplotwxwidgets1"; "libqhull-dev"; "libqsastime-dev"; "libshp-dev" }
+"mode" -> "apt"
+"version" -> "5.15.0+dfsg-24build2"
+"url" -> "http://www.plplot.org"
+)

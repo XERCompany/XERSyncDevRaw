@@ -1,0 +1,7 @@
+(
+"target" -> "libuchardet-dev"
+"deps" -> { "libuchardet0" }
+"mode" -> "apt"
+"version" -> "0.0.7-1build2"
+"url" -> "https://www.freedesktop.org/wiki/Software/uchardet/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libarchive"
+"deps" -> { "mingw-w64-clang-x86_64-bzip2"; "mingw-w64-clang-x86_64-expat"; "mingw-w64-clang-x86_64-libb2"; "mingw-w64-clang-x86_64-libiconv"; "mingw-w64-clang-x86_64-lz4"; "mingw-w64-clang-x86_64-pcre2"; "mingw-w64-clang-x86_64-xz"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "3.8.11-3"
+"url" -> "https://www.libarchive.org/"
+)

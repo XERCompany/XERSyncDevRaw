@@ -1,0 +1,7 @@
+(
+"target" -> "libtut-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.20070706-3"
+"url" -> "http://tut-framework.sourceforge.net/"
+)

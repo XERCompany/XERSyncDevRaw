@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-syndicator-perl"
+"deps" -> { "libobject-pluggable-perl"; "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "0.06-1.1"
+"url" -> "http://search.cpan.org/dist/POE-Component-Syndicator/"
+)

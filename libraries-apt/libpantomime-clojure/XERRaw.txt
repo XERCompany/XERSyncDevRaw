@@ -1,0 +1,7 @@
+(
+"target" -> "libpantomime-clojure"
+"deps" -> { "libclojure-java"; "libtika-java" }
+"mode" -> "apt"
+"version" -> "2.1.0+dfsg-2"
+"url" -> "https://github.com/michaelklishin/pantomime"
+)

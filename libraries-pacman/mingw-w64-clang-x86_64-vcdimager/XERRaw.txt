@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-vcdimager"
+"deps" -> { "mingw-w64-clang-x86_64-libcdio"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-popt" }
+"mode" -> "pacman"
+"version" -> "2.0.1-8"
+"url" -> "http://www.vcdimager.org/"
+)

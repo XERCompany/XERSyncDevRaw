@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-e4-ui-css-core-java"
+"deps" -> { "libequinox-common-java"; "libequinox-registry-java"; "libxml-commons-external-java" }
+"mode" -> "apt"
+"version" -> "0.13.100+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/eclipse/platform-ui/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gsi-proxy-ssl-dev"
+"deps" -> { "libglobus-gsi-proxy-ssl1"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "6.5-1build1"
+"url" -> "https://github.com/gridcf/gct/"
+)

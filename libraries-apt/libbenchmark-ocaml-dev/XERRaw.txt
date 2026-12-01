@@ -1,0 +1,7 @@
+(
+"target" -> "libbenchmark-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6-2build1"
+"url" -> "https://github.com/Chris00/ocaml-benchmark"
+)

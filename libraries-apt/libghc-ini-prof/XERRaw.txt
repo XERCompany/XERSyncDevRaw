@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ini-prof"
+"deps" -> { "libghc-ini-dev" }
+"mode" -> "apt"
+"version" -> "0.4.1-1build2"
+"url" -> "https://github.com/chrisdone/ini"
+)

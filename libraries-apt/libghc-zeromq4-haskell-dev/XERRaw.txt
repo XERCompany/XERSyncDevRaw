@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-zeromq4-haskell-dev"
+"deps" -> { "libzmq3-dev"; "libc6"; "libgmp10"; "libzmq5" }
+"mode" -> "apt"
+"version" -> "0.8.0-1build2"
+"url" -> "https://gitlab.com/twittner/zeromq-haskell/"
+)

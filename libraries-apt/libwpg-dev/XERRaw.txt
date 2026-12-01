@@ -1,0 +1,6 @@
+(
+"target" -> "libwpg-dev"
+"deps" -> { "libwpg-0.3-3"; "libwpd-dev"; "librevenge-dev" }
+"mode" -> "apt"
+"version" -> "0.3.3-1build3"
+)

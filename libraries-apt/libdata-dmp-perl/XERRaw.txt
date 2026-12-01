@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-dmp-perl"
+"deps" -> { "libregexp-stringify-perl" }
+"mode" -> "apt"
+"version" -> "0.241-1"
+"url" -> "https://metacpan.org/release/Data-Dmp"
+)

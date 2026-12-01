@@ -1,0 +1,6 @@
+(
+"target" -> "librust-async-trait-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.24-1"
+)

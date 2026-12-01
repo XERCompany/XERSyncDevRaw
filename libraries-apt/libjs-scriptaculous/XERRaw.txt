@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-scriptaculous"
+"deps" -> { "libjs-prototype" }
+"mode" -> "apt"
+"version" -> "1.9.0-2.1"
+"url" -> "http://script.aculo.us/"
+)

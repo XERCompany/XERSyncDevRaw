@@ -1,0 +1,7 @@
+(
+"target" -> "libtet1.5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.5.0-5build1"
+"url" -> "http://www.tetgen.org/"
+)

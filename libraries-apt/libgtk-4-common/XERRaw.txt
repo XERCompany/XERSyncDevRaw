@@ -1,0 +1,7 @@
+(
+"target" -> "libgtk-4-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.6.9+ds-0ubuntu0.22.04.2"
+"url" -> "https://www.gtk.org/"
+)

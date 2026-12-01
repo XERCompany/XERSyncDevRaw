@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hdbc-postgresql-prof"
+"deps" -> { "libghc-hdbc-postgresql-dev" }
+"mode" -> "apt"
+"version" -> "2.3.2.7-1build2"
+"url" -> "http://hackage.haskell.org/package/HDBC-postgresql"
+)

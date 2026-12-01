@@ -1,0 +1,7 @@
+(
+"target" -> "liblorene-dev"
+"deps" -> { "libfftw3-dev"; "liblapack-dev"; "libx11-dev"; "liblorene-debian1"; "liblorenef77-debian1"; "liblorene-export-debian0" }
+"mode" -> "apt"
+"version" -> "0.0.0~cvs20161116+dfsg-1ubuntu9"
+"url" -> "http://www.lorene.obspm.fr/"
+)

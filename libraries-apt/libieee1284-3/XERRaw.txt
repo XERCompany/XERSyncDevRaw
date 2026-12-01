@@ -1,0 +1,7 @@
+(
+"target" -> "libieee1284-3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.2.11-14build2"
+"url" -> "http://cyberelk.net/tim/software/libieee1284/"
+)

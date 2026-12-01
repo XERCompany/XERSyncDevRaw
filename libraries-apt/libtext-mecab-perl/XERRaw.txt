@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-mecab-perl"
+"deps" -> { "libc6"; "libmecab2"; "libclass-accessor-perl" }
+"mode" -> "apt"
+"version" -> "0.20016-2build5"
+"url" -> "https://metacpan.org/release/Text-MeCab"
+)

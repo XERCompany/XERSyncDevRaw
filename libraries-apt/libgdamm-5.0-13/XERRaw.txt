@@ -1,0 +1,7 @@
+(
+"target" -> "libgdamm-5.0-13"
+"deps" -> { "libc6"; "libgcc-s1"; "libgda-5.0-4"; "libglib2.0-0"; "libglibmm-2.4-1v5"; "libsigc++-2.0-0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.99.11-3build1"
+"url" -> "http://www.gtkmm.org/"
+)

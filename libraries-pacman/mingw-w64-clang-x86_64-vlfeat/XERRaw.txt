@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-vlfeat"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.9.21-4"
+"url" -> "https://www.vlfeat.org/"
+)

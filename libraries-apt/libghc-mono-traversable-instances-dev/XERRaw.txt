@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-mono-traversable-instances-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.1.0-1build1"
+"url" -> "https://github.com/snoyberg/mono-traversable"
+)

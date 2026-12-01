@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-atom-microformats-perl"
+"deps" -> { "libhtml-microformats-perl"; "libjson-perl"; "librdf-query-perl"; "librdf-trine-perl"; "libxml-atom-owl-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.004-4"
+"url" -> "https://metacpan.org/release/XML-Atom-Microformats"
+)

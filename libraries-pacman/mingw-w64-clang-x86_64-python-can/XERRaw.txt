@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-can"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-pywin32"; "mingw-w64-clang-x86_64-python-typing_extensions"; "mingw-w64-clang-x86_64-python-wrapt" }
+"mode" -> "pacman"
+"version" -> "4.6.1-5"
+"url" -> "https://github.com/hardbyte/python-can"
+)

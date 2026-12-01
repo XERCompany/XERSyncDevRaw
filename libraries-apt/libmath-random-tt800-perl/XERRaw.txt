@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-random-tt800-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.01-3build8"
+"url" -> "https://metacpan.org/release/Math-Random-TT800/"
+)

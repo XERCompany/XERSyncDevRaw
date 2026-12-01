@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-debian-prof"
+"deps" -> { "libghc-debian-dev" }
+"mode" -> "apt"
+"version" -> "4.0.2-1build4.1"
+"url" -> "https://github.com/clinty/debian-haskell"
+)

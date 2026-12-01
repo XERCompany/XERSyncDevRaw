@@ -1,0 +1,7 @@
+(
+"target" -> "libimage-view0d"
+"deps" -> { "libboost-thread1.74.0"; "libc6"; "libclass-loader1d"; "libconsole-bridge1.0"; "libcv-bridge2d"; "libdynamic-reconfigure-config-init-mutex0d"; "libgcc-s1"; "libimage-transport0d"; "libnodeletlib1d"; "libopencv-core4.5d"; "libopencv-highgui4.5d"; "libopencv-imgcodecs4.5d"; "librosconsole3d"; "libroscpp-serialization0d"; "libroscpp4d"; "librostime1d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.16.0-2"
+"url" -> "https://wiki.ros.org/image_pipeline"
+)

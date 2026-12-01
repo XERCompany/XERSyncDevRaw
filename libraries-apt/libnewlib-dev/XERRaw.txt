@@ -1,0 +1,7 @@
+(
+"target" -> "libnewlib-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.3.0-1.3"
+"url" -> "https://sourceware.org/newlib/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libstatistics-regression-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.53+ds-2"
+"url" -> "https://metacpan.org/release/Statistics-Regression"
+)

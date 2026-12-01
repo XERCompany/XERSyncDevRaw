@@ -1,0 +1,7 @@
+(
+"target" -> "libvc0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "011-1"
+"url" -> "http://rolo.sourceforge.net/"
+)

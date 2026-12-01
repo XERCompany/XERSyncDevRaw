@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-simple-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.59-6.1"
+"url" -> "http://search.cpan.org/dist/Config-Simple"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-unixcrypt-xs-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.11-1build5"
+"url" -> "https://metacpan.org/release/Crypt-UnixCrypt_XS"
+)

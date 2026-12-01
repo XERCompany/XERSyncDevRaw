@@ -1,0 +1,7 @@
+(
+"target" -> "libfosgra0"
+"deps" -> { "libc6"; "libfosfat0" }
+"mode" -> "apt"
+"version" -> "0.4.0-13-ged091bb-4"
+"url" -> "https://skywalker13.github.io/Fosfat/"
+)

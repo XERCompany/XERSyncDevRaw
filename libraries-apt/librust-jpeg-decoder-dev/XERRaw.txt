@@ -1,0 +1,6 @@
+(
+"target" -> "librust-jpeg-decoder-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.22-1"
+)

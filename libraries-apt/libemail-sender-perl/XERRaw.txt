@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-sender-perl"
+"deps" -> { "libcapture-tiny-perl"; "libemail-abstract-perl"; "libemail-address-xs-perl"; "libemail-simple-perl"; "libmodule-runtime-perl"; "libmoo-perl"; "libmoox-types-mooselike-perl"; "libscalar-list-utils-perl"; "libsub-exporter-perl"; "libthrowable-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "2.500-1"
+"url" -> "https://metacpan.org/release/Email-Sender"
+)

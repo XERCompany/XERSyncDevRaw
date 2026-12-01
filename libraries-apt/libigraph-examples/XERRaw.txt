@@ -1,0 +1,7 @@
+(
+"target" -> "libigraph-examples"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.6+ds-2ubuntu1"
+"url" -> "https://igraph.org/c/"
+)

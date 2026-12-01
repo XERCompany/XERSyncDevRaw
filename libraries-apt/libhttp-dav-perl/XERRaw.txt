@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-dav-perl"
+"deps" -> { "libpod-parser-perl"; "liburi-perl"; "libwww-perl"; "libxml-dom-perl" }
+"mode" -> "apt"
+"version" -> "0.49-2"
+"url" -> "https://metacpan.org/release/HTTP-DAV"
+)

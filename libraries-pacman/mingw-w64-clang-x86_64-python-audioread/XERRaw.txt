@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-audioread"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-standard-aifc"; "mingw-w64-clang-x86_64-python-standard-sunau" }
+"mode" -> "pacman"
+"version" -> "3.1.0-5"
+"url" -> "https://github.com/beetbox/audioread"
+)

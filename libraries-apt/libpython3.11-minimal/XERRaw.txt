@@ -1,0 +1,6 @@
+(
+"target" -> "libpython3.11-minimal"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "3.11.0~rc1-1~22.04.1"
+)

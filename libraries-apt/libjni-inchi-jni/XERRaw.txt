@@ -1,0 +1,7 @@
+(
+"target" -> "libjni-inchi-jni"
+"deps" -> { "libc6"; "libinchi1" }
+"mode" -> "apt"
+"version" -> "0.8+dfsg-6"
+"url" -> "http://jni-inchi.sourceforge.net"
+)

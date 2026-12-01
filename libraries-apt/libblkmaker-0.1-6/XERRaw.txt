@@ -1,0 +1,7 @@
+(
+"target" -> "libblkmaker-0.1-6"
+"deps" -> { "libbase58-0"; "libc6"; "libjansson4" }
+"mode" -> "apt"
+"version" -> "0.5.3-1"
+"url" -> "https://github.com/bitcoin/libblkmaker"
+)

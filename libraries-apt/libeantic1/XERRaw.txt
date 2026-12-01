@@ -1,0 +1,7 @@
+(
+"target" -> "libeantic1"
+"deps" -> { "libantic0"; "libc6"; "libflint-2.8.4"; "libflint-arb2"; "libgcc-s1"; "libgmp10"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.1.0+ds-1"
+"url" -> "https://github.com/flatsurf/e-antic/"
+)

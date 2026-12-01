@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-xcb-types-prof"
+"deps" -> { "libghc-xcb-types-dev" }
+"mode" -> "apt"
+"version" -> "0.10.0-2build2"
+"url" -> "http://community.haskell.org/~aslatter/code/xcb-types"
+)

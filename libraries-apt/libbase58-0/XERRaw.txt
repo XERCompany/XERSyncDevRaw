@@ -1,0 +1,7 @@
+(
+"target" -> "libbase58-0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.1.4-4"
+"url" -> "https://github.com/luke-jr/libbase58"
+)

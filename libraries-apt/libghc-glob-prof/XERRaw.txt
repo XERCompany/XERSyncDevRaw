@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-glob-prof"
+"deps" -> { "libghc-glob-dev" }
+"mode" -> "apt"
+"version" -> "0.10.1-1build1"
+"url" -> "http://iki.fi/matti.niemenmaa/glob/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpoppler-qt5-1"
+"deps" -> { "libpoppler118"; "libc6"; "libfreetype6"; "liblcms2-2"; "libqt5core5a"; "libqt5gui5"; "libqt5xml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "22.02.0-2"
+"url" -> "https://poppler.freedesktop.org/"
+)

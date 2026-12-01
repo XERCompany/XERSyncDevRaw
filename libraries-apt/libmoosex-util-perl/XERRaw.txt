@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-util-perl"
+"deps" -> { "libmoose-perl"; "libmoosex-traitfor-meta-class-betteranonclassnames-perl"; "libnamespace-autoclean-perl"; "libsub-exporter-progressive-perl" }
+"mode" -> "apt"
+"version" -> "0.006-1.1"
+"url" -> "https://metacpan.org/release/MooseX-Util"
+)

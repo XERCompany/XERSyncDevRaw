@@ -1,0 +1,7 @@
+(
+"target" -> "libtypes-xsd-perl"
+"deps" -> { "libdatetime-incomplete-perl"; "libdatetimex-auto-perl"; "libtype-tiny-perl"; "libtypes-xsd-lite-perl"; "libxml-regexp-perl" }
+"mode" -> "apt"
+"version" -> "0.007-1"
+"url" -> "https://metacpan.org/release/Types-XSD"
+)

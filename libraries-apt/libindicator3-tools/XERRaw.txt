@@ -1,0 +1,7 @@
+(
+"target" -> "libindicator3-tools"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgtk-3-0"; "libido3-0.1-0"; "libindicator3-7" }
+"mode" -> "apt"
+"version" -> "16.10.0+18.04.20180321.1-0ubuntu5"
+"url" -> "https://launchpad.net/libindicator"
+)

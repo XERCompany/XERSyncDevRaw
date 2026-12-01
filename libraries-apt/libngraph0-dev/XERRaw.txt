@@ -1,0 +1,7 @@
+(
+"target" -> "libngraph0-dev"
+"deps" -> { "libngraph0" }
+"mode" -> "apt"
+"version" -> "6.09.05-1"
+"url" -> "http://hito.music.coocan.jp/ngraph/ngraph-gtk.html"
+)

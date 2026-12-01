@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cmark-gfm-prof"
+"deps" -> { "libghc-cmark-gfm-dev" }
+"mode" -> "apt"
+"version" -> "0.2.1+ds1-2build2"
+"url" -> "https://github.com/kivikakk/cmark-gfm-hs"
+)

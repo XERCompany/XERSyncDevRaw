@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5mimetreeparser5abi3"
+"deps" -> { "libc6"; "libgpgmepp6"; "libkf5codecs5"; "libkf5coreaddons5"; "libkf5i18n5"; "libkf5mime5abi2"; "libqgpgme7"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

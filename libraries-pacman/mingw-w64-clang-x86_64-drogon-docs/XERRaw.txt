@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-drogon-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.9.14-5"
+"url" -> "https://drogon.org/"
+)

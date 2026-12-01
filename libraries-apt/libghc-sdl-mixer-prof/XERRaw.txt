@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-sdl-mixer-prof"
+"deps" -> { "libghc-sdl-mixer-dev"; "libghc-sdl-prof" }
+"mode" -> "apt"
+"version" -> "0.6.3.0-2build2"
+"url" -> "https://hackage.haskell.org/package/SDL-mixer"
+)

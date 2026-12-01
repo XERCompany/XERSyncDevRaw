@@ -1,0 +1,7 @@
+(
+"target" -> "libqcheck-core-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.18.1-2build1"
+"url" -> "https://github.com/c-cube/qcheck"
+)

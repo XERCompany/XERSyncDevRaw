@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-mootools"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.5~debian1-3"
+"url" -> "https://www.mootools.net"
+)

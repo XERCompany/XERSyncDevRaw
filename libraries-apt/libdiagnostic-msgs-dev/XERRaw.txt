@@ -1,0 +1,7 @@
+(
+"target" -> "libdiagnostic-msgs-dev"
+"deps" -> { "libstd-msgs-dev" }
+"mode" -> "apt"
+"version" -> "1.13.1-1"
+"url" -> "https://wiki.ros.org/common_msgs"
+)

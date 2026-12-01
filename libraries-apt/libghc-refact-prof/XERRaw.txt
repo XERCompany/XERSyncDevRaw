@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-refact-prof"
+"deps" -> { "libghc-refact-dev" }
+"mode" -> "apt"
+"version" -> "0.3.0.2-6build2"
+"url" -> "https://hackage.haskell.org/package/refact"
+)

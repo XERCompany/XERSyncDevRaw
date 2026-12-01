@@ -1,0 +1,7 @@
+(
+"target" -> "libmavibot-java"
+"deps" -> { "libcommons-collections3-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "1.0.0~M8-1"
+"url" -> "http://directory.apache.org/mavibot"
+)

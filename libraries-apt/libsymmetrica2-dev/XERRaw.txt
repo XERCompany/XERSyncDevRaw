@@ -1,0 +1,7 @@
+(
+"target" -> "libsymmetrica2-dev"
+"deps" -> { "libsymmetrica2" }
+"mode" -> "apt"
+"version" -> "2.0+ds-6"
+"url" -> "http://www.algorithm.uni-bayreuth.de/en/research/SYMMETRICA"
+)

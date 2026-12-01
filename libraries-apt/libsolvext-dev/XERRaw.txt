@@ -1,0 +1,7 @@
+(
+"target" -> "libsolvext-dev"
+"deps" -> { "libsolvext1" }
+"mode" -> "apt"
+"version" -> "0.7.20-1build2"
+"url" -> "https://github.com/openSUSE/libsolv"
+)

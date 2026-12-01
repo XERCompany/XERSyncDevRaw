@@ -1,0 +1,7 @@
+(
+"target" -> "libsonic-dev"
+"deps" -> { "libsonic0" }
+"mode" -> "apt"
+"version" -> "0.2.0-11build1"
+"url" -> "https://github.com/waywardgeek/sonic"
+)

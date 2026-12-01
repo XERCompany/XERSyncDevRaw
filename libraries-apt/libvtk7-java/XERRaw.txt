@@ -1,0 +1,7 @@
+(
+"target" -> "libvtk7-java"
+"deps" -> { "libvtk7-jni"; "libc6" }
+"mode" -> "apt"
+"version" -> "7.1.1+dfsg2-10.1build1"
+"url" -> "http://www.vtk.org/"
+)

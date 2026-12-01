@@ -1,0 +1,7 @@
+(
+"target" -> "libopenimageio-dev"
+"deps" -> { "libilmbase-dev"; "libopenimageio2.2" }
+"mode" -> "apt"
+"version" -> "2.2.18.0+dfsg-1ubuntu2"
+"url" -> "http://www.openimageio.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libzia"
+"deps" -> { "libc6"; "libftdi1-2"; "libglib2.0-0"; "libgnutls30"; "libgtk-3-0"; "libpng16-16"; "libsdl2-2.0-0" }
+"mode" -> "apt"
+"version" -> "4.32-1"
+"url" -> "http://tucnak.nagano.cz"
+)

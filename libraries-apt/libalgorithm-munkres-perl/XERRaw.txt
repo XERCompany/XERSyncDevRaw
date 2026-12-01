@@ -1,0 +1,7 @@
+(
+"target" -> "libalgorithm-munkres-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.08-3"
+"url" -> "https://metacpan.org/release/Algorithm-Munkres"
+)

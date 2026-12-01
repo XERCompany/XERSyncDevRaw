@@ -1,0 +1,7 @@
+(
+"target" -> "libmmblib-dev"
+"deps" -> { "libmmblib3.5" }
+"mode" -> "apt"
+"version" -> "3.5+dfsg-4ubuntu1"
+"url" -> "https://simtk.org/projects/rnatoolbox"
+)

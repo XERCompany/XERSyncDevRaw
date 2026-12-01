@@ -1,0 +1,7 @@
+(
+"target" -> "librss-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.2.2-1build4"
+"url" -> "http://zoggy.github.io/ocamlrss"
+)

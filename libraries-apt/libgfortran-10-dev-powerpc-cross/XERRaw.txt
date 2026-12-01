@@ -1,0 +1,7 @@
+(
+"target" -> "libgfortran-10-dev-powerpc-cross"
+"deps" -> { "libgcc-10-dev-powerpc-cross"; "libgfortran5-powerpc-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-8ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

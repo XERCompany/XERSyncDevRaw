@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-dict-leo-org-perl"
+"deps" -> { "libio-socket-ssl-perl"; "liburi-encode-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "2.02-2"
+"url" -> "https://metacpan.org/release/WWW-Dict-Leo-Org"
+)

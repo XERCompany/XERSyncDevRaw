@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-zlib-bindings-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.1.5-10build3"
+"url" -> "http://github.com/snoyberg/zlib-bindings"
+)

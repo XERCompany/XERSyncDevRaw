@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-us-usps-webtools-perl"
+"deps" -> { "libhash-asobject-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.125-1"
+"url" -> "https://github.com/ssimms/business-us-usps-webtools"
+)

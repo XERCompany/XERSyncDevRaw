@@ -1,0 +1,7 @@
+(
+"target" -> "libtopkg-ocaml-dev"
+"deps" -> { "libfindlib-ocaml-dev" }
+"mode" -> "apt"
+"version" -> "1.0.5-1"
+"url" -> "https://erratique.ch/software/topkg"
+)

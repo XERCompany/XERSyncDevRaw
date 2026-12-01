@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-log-log4perl-perl"
+"deps" -> { "libcatalyst-perl"; "libdata-dump-perl"; "liblog-log4perl-perl"; "libmro-compat-perl"; "libparams-validate-perl" }
+"mode" -> "apt"
+"version" -> "1.06-3.1"
+"url" -> "https://metacpan.org/release/Catalyst-Log-Log4perl"
+)

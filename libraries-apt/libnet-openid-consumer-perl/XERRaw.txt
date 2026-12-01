@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-openid-consumer-perl"
+"deps" -> { "libcrypt-ssleay-perl"; "libjson-perl"; "libnet-openid-common-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.18-1"
+"url" -> "https://metacpan.org/release/Net-OpenID-Consumer"
+)

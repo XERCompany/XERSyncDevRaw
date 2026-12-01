@@ -1,0 +1,6 @@
+(
+"target" -> "libsbigudrv2"
+"deps" -> { "libc6"; "libusb-0.1-4" }
+"mode" -> "apt"
+"version" -> "2.0.0-0ubuntu1"
+)

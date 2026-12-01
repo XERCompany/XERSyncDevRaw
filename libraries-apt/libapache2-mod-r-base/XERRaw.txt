@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-r-base"
+"deps" -> { "libapreq2-3"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.2.10-1"
+"url" -> "https://jeffreyhorner.github.io/rapache"
+)

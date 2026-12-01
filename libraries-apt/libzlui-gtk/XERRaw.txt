@@ -1,0 +1,7 @@
+(
+"target" -> "libzlui-gtk"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk2.0-0"; "libpango-1.0-0"; "libstdc++6"; "libzlcore0.13" }
+"mode" -> "apt"
+"version" -> "0.12.10dfsg2-6"
+"url" -> "http://www.fbreader.org/"
+)

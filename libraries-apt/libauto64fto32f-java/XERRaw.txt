@@ -1,0 +1,7 @@
+(
+"target" -> "libauto64fto32f-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4+ds-2"
+"url" -> "https://github.com/lessthanoptimal/Auto64Fto32F"
+)

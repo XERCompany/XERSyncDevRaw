@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-module-install"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-file-remove"; "mingw-w64-clang-x86_64-perl-json"; "mingw-w64-clang-x86_64-perl-module-build"; "mingw-w64-clang-x86_64-perl-module-scandeps"; "mingw-w64-clang-x86_64-perl-par-dist"; "mingw-w64-clang-x86_64-perl-yaml-tiny" }
+"mode" -> "pacman"
+"version" -> "1.21-2"
+"url" -> "https://metacpan.org/dist/Module-Install"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pytest-black"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-black"; "mingw-w64-clang-x86_64-python-pytest"; "mingw-w64-clang-x86_64-python-toml" }
+"mode" -> "pacman"
+"version" -> "0.6.0-3"
+"url" -> "https://github.com/coherent-oss/pytest-black"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhugs-opengl-bundled"
+"deps" -> { "libc6"; "libgl1"; "libglu1-mesa" }
+"mode" -> "apt"
+"version" -> "98.200609.21-6"
+"url" -> "https://www.haskell.org/hugs/"
+)

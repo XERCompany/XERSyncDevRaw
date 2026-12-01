@@ -1,0 +1,7 @@
+(
+"target" -> "libodb-mysql-2.4"
+"deps" -> { "libc6"; "libgcc-s1"; "libmysqlclient21"; "libodb-2.4"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.4.0-5ubuntu3"
+"url" -> "https://www.codesynthesis.com/products/odb"
+)

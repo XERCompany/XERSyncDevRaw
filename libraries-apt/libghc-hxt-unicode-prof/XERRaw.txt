@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hxt-unicode-prof"
+"deps" -> { "libghc-hxt-unicode-dev" }
+"mode" -> "apt"
+"version" -> "9.0.2.4-9build3"
+"url" -> "https://github.com/UweSchmidt/hxt"
+)

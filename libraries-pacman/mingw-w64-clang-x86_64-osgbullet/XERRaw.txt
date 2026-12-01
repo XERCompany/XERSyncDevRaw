@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-osgbullet"
+"deps" -> { "mingw-w64-clang-x86_64-bullet"; "mingw-w64-clang-x86_64-OpenSceneGraph"; "mingw-w64-clang-x86_64-osgworks" }
+"mode" -> "pacman"
+"version" -> "3.0.0.267-1"
+"url" -> "https://github.com/mccdo/osgbullet/"
+)

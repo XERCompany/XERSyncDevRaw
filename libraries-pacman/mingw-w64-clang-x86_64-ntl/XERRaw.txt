@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ntl"
+"deps" -> { "mingw-w64-clang-x86_64-gf2x"; "mingw-w64-clang-x86_64-gmp" }
+"mode" -> "pacman"
+"version" -> "11.6.0-4"
+"url" -> "https://libntl.org/"
+)

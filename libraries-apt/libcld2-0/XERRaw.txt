@@ -1,0 +1,7 @@
+(
+"target" -> "libcld2-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.0.0-git20150806-9"
+"url" -> "https://github.com/CLD2Owners/cld2/"
+)

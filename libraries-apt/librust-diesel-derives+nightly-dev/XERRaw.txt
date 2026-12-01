@@ -1,0 +1,7 @@
+(
+"target" -> "librust-diesel-derives+nightly-dev"
+"deps" -> { "librust-diesel-derives-dev" }
+"mode" -> "apt"
+"version" -> "1.4.0-3"
+"url" -> "https://diesel.rs"
+)

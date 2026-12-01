@@ -1,0 +1,7 @@
+(
+"target" -> "libtulip-gui-5.4"
+"deps" -> { "libc6"; "libgcc-s1"; "libgl1"; "libglew2.2"; "libqt5core5a"; "libqt5gui5"; "libqt5network5"; "libqt5widgets5"; "libquazip5-1"; "libstdc++6"; "libtulip-core-5.4"; "libtulip-ogl-5.4" }
+"mode" -> "apt"
+"version" -> "5.4.0+dfsg-3build2"
+"url" -> "http://tulip.labri.fr/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblaser-geometry0d"
+"deps" -> { "libc6"; "libgcc-s1"; "librosconsole3d"; "librostime1d"; "libstdc++6"; "libtf1d"; "libtf2-2d" }
+"mode" -> "apt"
+"version" -> "1.6.7-3"
+"url" -> "https://wiki.ros.org/laser_geometry"
+)

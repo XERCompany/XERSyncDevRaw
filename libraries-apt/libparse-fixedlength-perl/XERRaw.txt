@@ -1,0 +1,7 @@
+(
+"target" -> "libparse-fixedlength-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.39-2"
+"url" -> "https://metacpan.org/release/Parse-FixedLength"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjte-dev"
+"deps" -> { "libbz2-dev"; "libjte2" }
+"mode" -> "apt"
+"version" -> "1.22-3build1"
+"url" -> "https://www.einval.com/~steve/software/JTE/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-cargo-leptos"
+"deps" -> { "mingw-w64-clang-x86_64-binaryen"; "mingw-w64-clang-x86_64-cargo-generate"; "mingw-w64-clang-x86_64-rust"; "mingw-w64-clang-x86_64-rust-wasm" }
+"mode" -> "pacman"
+"version" -> "0.3.12-1"
+"url" -> "https://leptos.dev/"
+)

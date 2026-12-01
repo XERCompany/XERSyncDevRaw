@@ -1,0 +1,7 @@
+(
+"target" -> "liboauth2-apache0"
+"deps" -> { "libapr1"; "libaprutil1"; "libc6"; "liboauth2-0" }
+"mode" -> "apt"
+"version" -> "1.4.4-1"
+"url" -> "https://github.com/zmartzone/liboauth2"
+)

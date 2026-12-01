@@ -1,0 +1,6 @@
+(
+"target" -> "librust-indexmap+rayon-dev"
+"deps" -> { "librust-indexmap-dev" }
+"mode" -> "apt"
+"version" -> "1.7.0-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-maxminddb+mmap-dev"
+"deps" -> { "librust-maxminddb-dev" }
+"mode" -> "apt"
+"version" -> "0.13.0-1"
+"url" -> "https://github.com/oschwald/maxminddb-rust"
+)

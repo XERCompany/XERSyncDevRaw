@@ -1,0 +1,7 @@
+(
+"target" -> "libuim-dev"
+"deps" -> { "libuim8"; "libuim-custom2"; "libuim-scm0"; "libgcroots-dev" }
+"mode" -> "apt"
+"version" -> "1:1.8.8-9build1"
+"url" -> "https://github.com/uim/uim/wiki"
+)

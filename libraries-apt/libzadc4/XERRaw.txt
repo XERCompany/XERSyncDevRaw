@@ -1,0 +1,7 @@
+(
+"target" -> "libzadc4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "4.0.18-3.1"
+"url" -> "https://github.com/ibm-genwqe/genwqe-user/releases"
+)

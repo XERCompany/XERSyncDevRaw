@@ -1,0 +1,7 @@
+(
+"target" -> "libdiscid0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.6.2-3"
+"url" -> "https://musicbrainz.org/doc/libdiscid"
+)

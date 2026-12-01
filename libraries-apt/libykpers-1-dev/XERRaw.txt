@@ -1,0 +1,7 @@
+(
+"target" -> "libykpers-1-dev"
+"deps" -> { "libykpers-1-1" }
+"mode" -> "apt"
+"version" -> "1.20.0-3"
+"url" -> "https://developers.yubico.com/yubikey-personalization/"
+)

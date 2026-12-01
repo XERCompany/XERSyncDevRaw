@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-imagecodecs"
+"deps" -> { "mingw-w64-clang-x86_64-blosc"; "mingw-w64-clang-x86_64-blosc2"; "mingw-w64-clang-x86_64-brotli"; "mingw-w64-clang-x86_64-charls"; "mingw-w64-clang-x86_64-isa-l"; "mingw-w64-clang-x86_64-jxrlib"; "mingw-w64-clang-x86_64-lcms2"; "mingw-w64-clang-x86_64-lerc"; "mingw-w64-clang-x86_64-libaec"; "mingw-w64-clang-x86_64-libavif"; "mingw-w64-clang-x86_64-libdeflate"; "mingw-w64-clang-x86_64-libjxl"; "mingw-w64-clang-x86_64-libmng"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-libultrahdr"; "mingw-w64-clang-x86_64-libwebp"; "mingw-w64-clang-x86_64-meshoptimizer"; "mingw-w64-clang-x86_64-openexr"; "mingw-w64-clang-x86_64-openjpeg2"; "mingw-w64-clang-x86_64-openjph"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-snappy"; "mingw-w64-clang-x86_64-wavpack"; "mingw-w64-clang-x86_64-zopfli" }
+"mode" -> "pacman"
+"version" -> "2026.11.11-2"
+"url" -> "https://github.com/cgohlke/imagecodecs"
+)

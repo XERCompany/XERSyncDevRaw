@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-merge"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.1+ds-2"
+"url" -> "https://github.com/yeikos/js.merge"
+)

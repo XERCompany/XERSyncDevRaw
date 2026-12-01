@@ -1,0 +1,7 @@
+(
+"target" -> "libuid-wrapper"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.2.8-1"
+"url" -> "http://cwrap.org/uid_wrapper.html"
+)

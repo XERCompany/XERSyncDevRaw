@@ -1,0 +1,7 @@
+(
+"target" -> "libpolylib64-8"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "5.22.5-4+dfsg"
+"url" -> "http://icps.u-strasbg.fr/polylib/polylib_src"
+)

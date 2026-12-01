@@ -1,0 +1,7 @@
+(
+"target" -> "libglusterfs-dev"
+"deps" -> { "libgfapi0"; "libgfchangelog0"; "libgfrpc0"; "libgfxdr0"; "libglusterfs0"; "libglusterd0"; "libacl1-dev" }
+"mode" -> "apt"
+"version" -> "10.1-1ubuntu0.2"
+"url" -> "https://www.gluster.org/"
+)

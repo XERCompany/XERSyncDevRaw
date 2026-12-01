@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-reflection"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.1-2"
+"url" -> "https://www.digitalia.be/software/reflectionjs-for-jquery"
+)

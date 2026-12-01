@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-edit-distance-vector-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.0.0.4-2build2"
+"url" -> "https://github.com/thsutton/edit-distance-vector"
+)

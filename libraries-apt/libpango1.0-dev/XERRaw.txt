@@ -1,0 +1,7 @@
+(
+"target" -> "libpango1.0-dev"
+"deps" -> { "libcairo2-dev"; "libfontconfig-dev"; "libfreetype-dev"; "libfribidi-dev"; "libglib2.0-dev"; "libharfbuzz-dev"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpangoft2-1.0-0"; "libpangoxft-1.0-0"; "libthai-dev"; "libx11-dev"; "libxft-dev"; "libxrender-dev" }
+"mode" -> "apt"
+"version" -> "1.50.6+ds-2ubuntu1"
+"url" -> "https://www.pango.org/"
+)

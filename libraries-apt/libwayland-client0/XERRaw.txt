@@ -1,0 +1,7 @@
+(
+"target" -> "libwayland-client0"
+"deps" -> { "libc6"; "libffi8" }
+"mode" -> "apt"
+"version" -> "1.20.0-1ubuntu0.1"
+"url" -> "https://wayland.freedesktop.org/"
+)

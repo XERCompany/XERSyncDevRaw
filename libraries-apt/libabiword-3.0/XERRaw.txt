@@ -1,0 +1,7 @@
+(
+"target" -> "libabiword-3.0"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo2"; "libchamplain-0.12-0"; "libchamplain-gtk-0.12-0"; "libclutter-1.0-0"; "libclutter-gtk-1.0-0"; "libebook-contacts-1.2-3"; "libenchant-2-2"; "libfontconfig1"; "libfribidi0"; "libgcc-s1"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgoffice-0.10-10"; "libgsf-1-114"; "libgtk-3-0"; "libical3"; "libjpeg8"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpng16-16"; "librdf0"; "librsvg2-2"; "libstdc++6"; "libwv-1.2-4"; "libx11-6"; "libxml2"; "libxslt1.1" }
+"mode" -> "apt"
+"version" -> "3.0.5~dfsg-1"
+"url" -> "http://www.abisource.com/"
+)

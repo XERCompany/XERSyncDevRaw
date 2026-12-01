@@ -1,0 +1,7 @@
+(
+"target" -> "libinstaparse-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "1.4.7-1.1"
+"url" -> "https://github.com/Engelberg/instaparse"
+)

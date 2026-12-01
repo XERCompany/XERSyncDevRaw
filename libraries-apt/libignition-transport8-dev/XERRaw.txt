@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-transport8-dev"
+"deps" -> { "libignition-transport8-8"; "libzmq3-dev"; "libprotobuf-dev"; "libignition-msgs5-dev"; "libignition-cmake-dev" }
+"mode" -> "apt"
+"version" -> "8.2.1+ds-2"
+"url" -> "https://ignitionrobotics.org/libs/transport"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-exception-perl"
+"deps" -> { "libexception-class-perl"; "libscalar-list-utils-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.04007-1"
+"url" -> "https://metacpan.org/release/HTTP-Exception"
+)

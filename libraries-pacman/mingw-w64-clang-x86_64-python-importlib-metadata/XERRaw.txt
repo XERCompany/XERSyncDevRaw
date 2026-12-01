@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-importlib-metadata"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-lazy-importer"; "mingw-w64-clang-x86_64-python-zipp" }
+"mode" -> "pacman"
+"version" -> "10.2.0-1"
+"url" -> "https://importlib-metadata.readthedocs.io/"
+)

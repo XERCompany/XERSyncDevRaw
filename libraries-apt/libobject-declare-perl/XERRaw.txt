@@ -1,0 +1,7 @@
+(
+"target" -> "libobject-declare-perl"
+"deps" -> { "libsub-override-perl" }
+"mode" -> "apt"
+"version" -> "0.25-1"
+"url" -> "https://metacpan.org/release/Object-Declare"
+)

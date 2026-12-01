@@ -1,0 +1,6 @@
+(
+"target" -> "libmono-cecil-flowanalysis-cil"
+"deps" -> { "libmono-corlib4.5-cil"; "libmono-system-core4.0-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "0.1~vcs20110809.r1.b34edf6-3.1"
+)

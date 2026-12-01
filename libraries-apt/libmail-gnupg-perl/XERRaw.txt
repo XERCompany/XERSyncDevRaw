@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-gnupg-perl"
+"deps" -> { "libgnupg-interface-perl"; "libmailtools-perl"; "libmime-tools-perl" }
+"mode" -> "apt"
+"version" -> "0.23-2"
+"url" -> "https://metacpan.org/release/Mail-GnuPG"
+)

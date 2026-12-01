@@ -1,0 +1,6 @@
+(
+"target" -> "libsoptions-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0~svn141-2"
+)

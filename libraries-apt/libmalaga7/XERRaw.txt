@@ -1,0 +1,6 @@
+(
+"target" -> "libmalaga7"
+"deps" -> { "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "7.12-7.1"
+)

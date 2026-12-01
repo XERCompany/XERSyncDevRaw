@@ -1,0 +1,7 @@
+(
+"target" -> "liblimesuite-dev"
+"deps" -> { "liblimesuite20.10-1" }
+"mode" -> "apt"
+"version" -> "20.10.0+dfsg-5"
+"url" -> "https://myriadrf.org/projects/lime-suite/"
+)

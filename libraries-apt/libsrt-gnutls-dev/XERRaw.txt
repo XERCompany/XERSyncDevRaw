@@ -1,0 +1,7 @@
+(
+"target" -> "libsrt-gnutls-dev"
+"deps" -> { "libsrt1.4-gnutls" }
+"mode" -> "apt"
+"version" -> "1.4.4-4"
+"url" -> "https://github.com/Haivision/srt"
+)

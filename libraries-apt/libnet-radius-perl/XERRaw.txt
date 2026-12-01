@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-radius-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.103+dfsg-1.1"
+"url" -> "https://metacpan.org/release/Net-Radius"
+)

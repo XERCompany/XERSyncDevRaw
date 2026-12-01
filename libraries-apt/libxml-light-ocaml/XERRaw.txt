@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-light-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.4-1build4"
+"url" -> "https://github.com/ncannasse/xml-light"
+)

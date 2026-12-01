@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-diff-match-patch"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "20241021-3"
+"url" -> "https://github.com/diff-match-patch-python/diff-match-patch"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libffms2-5"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libgcc-s1"; "libstdc++6"; "libswresample3"; "libswscale5" }
+"mode" -> "apt"
+"version" -> "2.40+git20211209-2"
+"url" -> "https://github.com/FFMS/ffms2"
+)

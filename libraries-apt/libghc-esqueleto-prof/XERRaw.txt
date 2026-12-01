@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-esqueleto-prof"
+"deps" -> { "libghc-esqueleto-dev" }
+"mode" -> "apt"
+"version" -> "3.3.3.2-2build1"
+"url" -> "https://github.com/bitemyapp/esqueleto"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mypy"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-ast-serialize"; "mingw-w64-clang-x86_64-python-librt"; "mingw-w64-clang-x86_64-python-mypy_extensions"; "mingw-w64-clang-x86_64-python-pathspec"; "mingw-w64-clang-x86_64-python-typing_extensions" }
+"mode" -> "pacman"
+"version" -> "2.4.1-1"
+"url" -> "https://www.mypy-lang.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbos-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.1-1build1"
+"url" -> "http://erratique.ch/software/bos"
+)

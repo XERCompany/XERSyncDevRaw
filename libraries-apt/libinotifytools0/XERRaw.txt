@@ -1,0 +1,7 @@
+(
+"target" -> "libinotifytools0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.22.1.0-2"
+"url" -> "https://github.com/rvoicilas/inotify-tools/wiki/"
+)

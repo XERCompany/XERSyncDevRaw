@@ -1,0 +1,7 @@
+(
+"target" -> "libgpgmepp6"
+"deps" -> { "libc6"; "libgcc-s1"; "libgpgme11"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.16.0-1.2ubuntu4.2"
+"url" -> "https://www.gnupg.org/related_software/gpgme/"
+)

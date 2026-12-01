@@ -1,0 +1,7 @@
+(
+"target" -> "libndpi-bin"
+"deps" -> { "libc6"; "libndpi4.2"; "libpcap0.8" }
+"mode" -> "apt"
+"version" -> "4.2-2"
+"url" -> "http://www.ntop.org/products/ndpi/"
+)

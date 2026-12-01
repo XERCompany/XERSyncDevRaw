@@ -1,0 +1,7 @@
+(
+"target" -> "libforge-dev"
+"deps" -> { "libforge1" }
+"mode" -> "apt"
+"version" -> "1.0.1-3build1"
+"url" -> "https://github.com/arrayfire/forge"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libteam-dev"
+"deps" -> { "libteam5"; "libteamdctl0"; "libnl-3-dev" }
+"mode" -> "apt"
+"version" -> "1.31-1build2"
+"url" -> "http://libteam.org"
+)

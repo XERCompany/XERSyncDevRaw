@@ -1,0 +1,7 @@
+(
+"target" -> "libmarkdown-php"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.2-3"
+"url" -> "https://michelf.com/projects/php-markdown/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libglademm-2.4-1v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libglade2-0"; "libglib2.0-0"; "libglibmm-2.4-1v5"; "libgtkmm-2.4-1v5"; "libsigc++-2.0-0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.6.7-6build1"
+"url" -> "http://www.gtkmm.org/"
+)

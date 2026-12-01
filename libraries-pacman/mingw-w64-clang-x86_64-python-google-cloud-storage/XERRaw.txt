@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-google-cloud-storage"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-google-api-core"; "mingw-w64-clang-x86_64-python-google-auth"; "mingw-w64-clang-x86_64-python-google-cloud-core"; "mingw-w64-clang-x86_64-python-google-crc32c"; "mingw-w64-clang-x86_64-python-google-resumable-media"; "mingw-w64-clang-x86_64-python-requests" }
+"mode" -> "pacman"
+"version" -> "3.17.2-1"
+"url" -> "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-storage"
+)

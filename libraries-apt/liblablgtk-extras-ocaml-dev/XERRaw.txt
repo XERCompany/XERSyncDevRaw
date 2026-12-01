@@ -1,0 +1,7 @@
+(
+"target" -> "liblablgtk-extras-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6-3build2"
+"url" -> "https://github.com/zoggy/lablgtk-extras"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsys-filesystem-perl"
+"deps" -> { "libmodule-pluggable-perl"; "libparams-util-perl" }
+"mode" -> "apt"
+"version" -> "1.408-1"
+"url" -> "https://metacpan.org/release/Sys-Filesystem"
+)

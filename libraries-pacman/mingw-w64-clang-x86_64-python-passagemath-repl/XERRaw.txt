@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-passagemath-repl"
+"deps" -> { "mingw-w64-clang-x86_64-python-ipython"; "mingw-w64-clang-x86_64-python-ipykernel"; "mingw-w64-clang-x86_64-python-ipywidgets"; "mingw-w64-clang-x86_64-python-jupyter_client"; "mingw-w64-clang-x86_64-python-passagemath-environment"; "mingw-w64-clang-x86_64-python-passagemath-objects"; "mingw-w64-clang-x86_64-python-typing_extensions" }
+"mode" -> "pacman"
+"version" -> "10.8.14-1"
+"url" -> "https://github.com/passagemath/passagemath"
+)

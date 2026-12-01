@@ -1,0 +1,6 @@
+(
+"target" -> "libdb++-dev"
+"deps" -> { "libdb5.3++-dev" }
+"mode" -> "apt"
+"version" -> "1:5.3.21~exp1ubuntu4"
+)

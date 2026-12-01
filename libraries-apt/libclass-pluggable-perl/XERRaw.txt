@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-pluggable-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.022-2.2"
+"url" -> "http://search.cpan.org/dist/Class-Pluggable/"
+)

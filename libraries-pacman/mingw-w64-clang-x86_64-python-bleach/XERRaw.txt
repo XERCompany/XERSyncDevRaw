@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-bleach"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-html5lib"; "mingw-w64-clang-x86_64-python-packaging" }
+"mode" -> "pacman"
+"version" -> "6.4.0-1"
+"url" -> "https://bleach.readthedocs.io/"
+)

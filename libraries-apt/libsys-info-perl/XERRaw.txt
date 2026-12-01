@@ -1,0 +1,7 @@
+(
+"target" -> "libsys-info-perl"
+"deps" -> { "libsys-info-base-perl"; "libsys-info-driver-linux-perl" }
+"mode" -> "apt"
+"version" -> "0.7811-2"
+"url" -> "https://metacpan.org/release/Sys-Info"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libguile-ssh13"
+"deps" -> { "libc6"; "libssh-4" }
+"mode" -> "apt"
+"version" -> "0.13.1-6"
+"url" -> "https://github.com/artyom-poptsov/guile-ssh/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jsencrypt"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.0+dfsg2-3"
+"url" -> "https://travistidwell.com/jsencrypt/"
+)

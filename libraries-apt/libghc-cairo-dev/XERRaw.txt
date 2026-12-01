@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cairo-dev"
+"deps" -> { "libcairo2-dev"; "libc6"; "libcairo2"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.13.8.1-1build1"
+"url" -> "http://projects.haskell.org/gtk2hs/"
+)

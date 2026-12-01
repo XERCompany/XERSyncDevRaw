@@ -1,0 +1,7 @@
+(
+"target" -> "libtrue-perl"
+"deps" -> { "libc6"; "libb-hooks-op-annotation-perl"; "libb-hooks-op-check-perl"; "libdevel-stacktrace-perl" }
+"mode" -> "apt"
+"version" -> "1.0.2-1build1"
+"url" -> "https://metacpan.org/release/true"
+)

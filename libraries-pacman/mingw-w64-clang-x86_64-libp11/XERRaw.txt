@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libp11"
+"deps" -> { "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "0.4.21-2"
+"url" -> "https://github.com/OpenSC/libp11"
+)

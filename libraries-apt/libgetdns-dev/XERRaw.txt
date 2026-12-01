@@ -1,0 +1,7 @@
+(
+"target" -> "libgetdns-dev"
+"deps" -> { "libgetdns10" }
+"mode" -> "apt"
+"version" -> "1.6.0-2build1"
+"url" -> "https://getdnsapi.net/"
+)

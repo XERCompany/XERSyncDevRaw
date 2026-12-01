@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-wai-logger-prof"
+"deps" -> { "libghc-wai-logger-dev" }
+"mode" -> "apt"
+"version" -> "2.3.6-1build2"
+"url" -> "https://hackage.haskell.org/package/wai-logger"
+)

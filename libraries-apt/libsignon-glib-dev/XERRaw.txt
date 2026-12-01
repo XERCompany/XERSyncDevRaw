@@ -1,0 +1,7 @@
+(
+"target" -> "libsignon-glib-dev"
+"deps" -> { "libsignon-glib2" }
+"mode" -> "apt"
+"version" -> "2.1-3ubuntu1"
+"url" -> "https://gitlab.com/accounts-sso/libsignon-glib"
+)

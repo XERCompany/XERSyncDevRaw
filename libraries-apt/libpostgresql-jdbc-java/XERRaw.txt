@@ -1,0 +1,7 @@
+(
+"target" -> "libpostgresql-jdbc-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "42.3.3-1"
+"url" -> "https://jdbc.postgresql.org/"
+)

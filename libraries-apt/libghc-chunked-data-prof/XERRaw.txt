@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-chunked-data-prof"
+"deps" -> { "libghc-chunked-data-dev" }
+"mode" -> "apt"
+"version" -> "0.3.1-4build2"
+"url" -> "https://github.com/snoyberg/mono-traversable#readme"
+)

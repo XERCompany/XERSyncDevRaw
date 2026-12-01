@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-check-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "0.9.0-4"
+"url" -> "https://github.com/clojure/test.check"
+)

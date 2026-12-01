@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-db-refseq-perl"
+"deps" -> { "libhttp-message-perl"; "libwww-perl"; "libbio-perl-perl" }
+"mode" -> "apt"
+"version" -> "1.7.4-1"
+"url" -> "https://metacpan.org/release/Bio-DB-RefSeq"
+)

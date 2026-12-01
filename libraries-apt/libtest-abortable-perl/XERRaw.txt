@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-abortable-perl"
+"deps" -> { "libsub-exporter-perl"; "libtest-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.002-1.1"
+"url" -> "https://metacpan.org/release/Test-Abortable"
+)

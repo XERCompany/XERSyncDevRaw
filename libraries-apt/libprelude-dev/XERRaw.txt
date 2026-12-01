@@ -1,0 +1,7 @@
+(
+"target" -> "libprelude-dev"
+"deps" -> { "libprelude28"; "libpreludecpp12"; "libgnutls28-dev"; "libgcrypt20-dev" }
+"mode" -> "apt"
+"version" -> "5.2.0-5build3"
+"url" -> "https://www.prelude-siem.org/"
+)

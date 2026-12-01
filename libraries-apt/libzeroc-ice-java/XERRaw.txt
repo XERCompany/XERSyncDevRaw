@@ -1,0 +1,7 @@
+(
+"target" -> "libzeroc-ice-java"
+"deps" -> { "libzeroc-ice3.7-java" }
+"mode" -> "apt"
+"version" -> "3.7.6-4ubuntu1"
+"url" -> "https://zeroc.com"
+)

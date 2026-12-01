@@ -1,0 +1,7 @@
+(
+"target" -> "libperl6-export-attrs-perl"
+"deps" -> { "libpadwalker-perl" }
+"mode" -> "apt"
+"version" -> "0.000006-1"
+"url" -> "https://metacpan.org/release/Perl6-Export-Attrs"
+)

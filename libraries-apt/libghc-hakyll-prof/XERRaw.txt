@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hakyll-prof"
+"deps" -> { "libghc-hakyll-dev" }
+"mode" -> "apt"
+"version" -> "4.13.4.0-2build5"
+"url" -> "http://jaspervdj.be/hakyll"
+)

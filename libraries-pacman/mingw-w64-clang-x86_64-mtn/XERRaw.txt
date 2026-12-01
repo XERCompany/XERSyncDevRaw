@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mtn"
+"deps" -> { "mingw-w64-clang-x86_64-ffmpeg"; "mingw-w64-clang-x86_64-libgd" }
+"mode" -> "pacman"
+"version" -> "3.5.0-4"
+"url" -> "https://gitlab.com/movie_thumbnailer/mtn"
+)

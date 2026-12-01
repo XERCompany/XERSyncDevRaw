@@ -1,0 +1,7 @@
+(
+"target" -> "libplacebo-dev"
+"deps" -> { "libplacebo192"; "libepoxy-dev"; "liblcms2-dev"; "libvulkan-dev" }
+"mode" -> "apt"
+"version" -> "4.192.1-1"
+"url" -> "https://code.videolan.org/videolan/libplacebo"
+)

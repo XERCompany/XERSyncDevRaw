@@ -1,0 +1,6 @@
+(
+"target" -> "libosp-dev"
+"deps" -> { "libosp5" }
+"mode" -> "apt"
+"version" -> "1.5.2-13ubuntu3"
+)

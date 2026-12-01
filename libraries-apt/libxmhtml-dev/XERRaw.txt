@@ -1,0 +1,7 @@
+(
+"target" -> "libxmhtml-dev"
+"deps" -> { "libc6-dev"; "libmotif-dev"; "libxmhtml1.1" }
+"mode" -> "apt"
+"version" -> "1.1.10-4"
+"url" -> "https://sourceforge.net/projects/xmhtml/"
+)

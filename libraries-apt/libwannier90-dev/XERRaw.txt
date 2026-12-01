@@ -1,0 +1,7 @@
+(
+"target" -> "libwannier90-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.1.0+ds-7"
+"url" -> "http://www.wannier.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-rime-wubi"
+"deps" -> { "mingw-w64-clang-x86_64-rime-pinyin-simp" }
+"mode" -> "pacman"
+"version" -> "0.0.0.20231025-1"
+"url" -> "https://github.com/rime/rime-wubi"
+)

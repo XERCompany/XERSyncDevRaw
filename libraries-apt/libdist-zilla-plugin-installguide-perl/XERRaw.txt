@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-installguide-perl"
+"deps" -> { "libdist-zilla-perl"; "libdist-zilla-role-modulemetadata-perl"; "libmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "1.200014-1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-InstallGuide"
+)

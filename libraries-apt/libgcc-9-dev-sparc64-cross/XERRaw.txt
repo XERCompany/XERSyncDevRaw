@@ -1,0 +1,7 @@
+(
+"target" -> "libgcc-9-dev-sparc64-cross"
+"deps" -> { "libgcc-s1-sparc64-cross"; "libgomp1-sparc64-cross"; "libitm1-sparc64-cross"; "libatomic1-sparc64-cross"; "libasan5-sparc64-cross"; "libubsan1-sparc64-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

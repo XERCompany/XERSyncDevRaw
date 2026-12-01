@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-class-perl"
+"deps" -> { "libcontextual-return-perl"; "libmodule-runtime-perl"; "libmro-compat-perl"; "libtest-exception-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.52-1"
+"url" -> "https://metacpan.org/release/Test-Class"
+)

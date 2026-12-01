@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-format-w3cdtf-perl"
+"deps" -> { "libdatetime-perl"; "libdatetime-timezone-perl" }
+"mode" -> "apt"
+"version" -> "0.08-1"
+"url" -> "https://metacpan.org/release/DateTime-Format-W3CDTF"
+)

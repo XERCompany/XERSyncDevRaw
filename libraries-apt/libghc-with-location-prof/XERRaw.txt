@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-with-location-prof"
+"deps" -> { "libghc-with-location-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0-6build2"
+"url" -> "https://github.com/sol/with-location#readme"
+)

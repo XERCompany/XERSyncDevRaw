@@ -1,0 +1,7 @@
+(
+"target" -> "libdsdp-5.8gf"
+"deps" -> { "libblas3"; "libc6"; "liblapack3" }
+"mode" -> "apt"
+"version" -> "5.8-9.4build1"
+"url" -> "http://www-unix.mcs.anl.gov/DSDP/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libzapojit-dev"
+"deps" -> { "libzapojit-0.0-0"; "libglib2.0-dev"; "libgoa-1.0-dev"; "libjson-glib-dev"; "libsoup2.4-dev"; "librest-dev" }
+"mode" -> "apt"
+"version" -> "0.0.3-5"
+"url" -> "http://git.gnome.org/browse/libzapojit"
+)

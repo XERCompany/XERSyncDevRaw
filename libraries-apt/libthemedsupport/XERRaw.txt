@@ -1,0 +1,7 @@
+(
+"target" -> "libthemedsupport"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "4.2.0-1"
+"url" -> "http://www.iki.fi/tohoyn/theme-d/"
+)

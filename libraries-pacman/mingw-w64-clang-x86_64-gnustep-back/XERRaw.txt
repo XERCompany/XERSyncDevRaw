@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gnustep-back"
+"deps" -> { "mingw-w64-clang-x86_64-gnustep-gui"; "mingw-w64-clang-x86_64-cairo" }
+"mode" -> "pacman"
+"version" -> "0.32.0-6"
+"url" -> "https://gnustep.github.org/"
+)

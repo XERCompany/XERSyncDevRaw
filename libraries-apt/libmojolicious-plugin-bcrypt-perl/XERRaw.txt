@@ -1,0 +1,7 @@
+(
+"target" -> "libmojolicious-plugin-bcrypt-perl"
+"deps" -> { "libcrypt-eksblowfish-perl"; "libmojolicious-perl" }
+"mode" -> "apt"
+"version" -> "0.14-2"
+"url" -> "https://metacpan.org/release/Mojolicious-Plugin-Bcrypt"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sdl-image"
+"deps" -> { "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-libwebp"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.2.12-9"
+"url" -> "https://github.com/libsdl-org/SDL_image"
+)

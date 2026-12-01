@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-simpleconfigurator-manipulator-java"
+"deps" -> { "libequinox-frameworkadmin-java"; "libequinox-frameworkadmin-equinox-java"; "libequinox-simpleconfigurator-java"; "libequinox-common-java" }
+"mode" -> "apt"
+"version" -> "2.2.0+eclipse4.21-1"
+"url" -> "http://www.eclipse.org/equinox/p2/"
+)

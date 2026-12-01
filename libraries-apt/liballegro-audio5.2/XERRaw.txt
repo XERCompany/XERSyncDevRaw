@@ -1,0 +1,7 @@
+(
+"target" -> "liballegro-audio5.2"
+"deps" -> { "liballegro5.2"; "libc6"; "libopenal1"; "libpulse0" }
+"mode" -> "apt"
+"version" -> "2:5.2.7.0-1build1"
+"url" -> "http://liballeg.org/"
+)

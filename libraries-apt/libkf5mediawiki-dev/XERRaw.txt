@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5mediawiki-dev"
+"deps" -> { "libkf5mediawiki5" }
+"mode" -> "apt"
+"version" -> "5.37.0-2"
+"url" -> "https://invent.kde.org/libraries/libmediawiki"
+)

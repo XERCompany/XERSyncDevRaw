@@ -1,0 +1,7 @@
+(
+"target" -> "libarchive-tar-wrapper-perl"
+"deps" -> { "libfile-which-perl"; "libipc-run-perl"; "liblog-log4perl-perl" }
+"mode" -> "apt"
+"version" -> "0.38-1"
+"url" -> "https://metacpan.org/release/Archive-Tar-Wrapper"
+)

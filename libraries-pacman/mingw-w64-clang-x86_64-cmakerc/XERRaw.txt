@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-cmakerc"
+"deps" -> { "mingw-w64-clang-x86_64-cmake" }
+"mode" -> "pacman"
+"version" -> "2.0.1-3"
+"url" -> "https://github.com/vector-of-bool/cmrc"
+)

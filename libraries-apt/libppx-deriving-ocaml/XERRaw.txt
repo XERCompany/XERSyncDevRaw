@@ -1,0 +1,7 @@
+(
+"target" -> "libppx-deriving-ocaml"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "5.2.1-1build1"
+"url" -> "https://github.com/whitequark/ppx_deriving"
+)

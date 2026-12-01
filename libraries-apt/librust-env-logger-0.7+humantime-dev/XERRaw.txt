@@ -1,0 +1,6 @@
+(
+"target" -> "librust-env-logger-0.7+humantime-dev"
+"deps" -> { "librust-env-logger-0.7-dev" }
+"mode" -> "apt"
+"version" -> "0.7.1-3"
+)

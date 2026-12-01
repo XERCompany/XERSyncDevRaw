@@ -1,0 +1,7 @@
+(
+"target" -> "libfdkaac-ocaml-dev"
+"deps" -> { "libfdk-aac-dev"; "libfdkaac-ocaml-dynlink" }
+"mode" -> "apt"
+"version" -> "0.3.2-1build2"
+"url" -> "http://savonet.sourceforge.net/"
+)

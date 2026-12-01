@@ -1,0 +1,7 @@
+(
+"target" -> "libhcrypto4-heimdal"
+"deps" -> { "libasn1-8-heimdal"; "libc6"; "libheimbase1-heimdal"; "libroken18-heimdal" }
+"mode" -> "apt"
+"version" -> "7.7.0+dfsg-3ubuntu1"
+"url" -> "http://www.h5l.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsocket6-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.29-1build4"
+"url" -> "https://metacpan.org/release/Socket6"
+)

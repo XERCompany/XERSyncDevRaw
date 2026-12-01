@@ -1,0 +1,7 @@
+(
+"target" -> "libpasswd-unix-perl"
+"deps" -> { "libcrypt-passwdmd5-perl"; "libstruct-compare-perl" }
+"mode" -> "apt"
+"version" -> "0.700-1.1"
+"url" -> "https://metacpan.org/release/Passwd-Unix"
+)

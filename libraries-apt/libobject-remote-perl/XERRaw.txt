@@ -1,0 +1,7 @@
+(
+"target" -> "libobject-remote-perl"
+"deps" -> { "libclass-c3-perl"; "libdevel-globaldestruction-perl"; "libexporter-declare-perl"; "libfuture-perl"; "libjson-pp-perl"; "liblog-contextual-perl"; "libmodule-runtime-perl"; "libmoo-perl"; "libmro-compat-perl"; "libstrictures-perl"; "libstring-shellquote-perl" }
+"mode" -> "apt"
+"version" -> "0.004001-2"
+"url" -> "https://metacpan.org/release/Object-Remote"
+)

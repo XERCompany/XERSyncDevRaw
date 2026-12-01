@@ -1,0 +1,7 @@
+(
+"target" -> "libphodav-2.0-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.5-1"
+"url" -> "https://wiki.gnome.org/phodav"
+)

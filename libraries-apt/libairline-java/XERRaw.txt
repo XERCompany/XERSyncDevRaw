@@ -1,0 +1,7 @@
+(
+"target" -> "libairline-java"
+"deps" -> { "libatinject-jsr330-api-java"; "libfindbugs-annotations-java"; "libguava-java" }
+"mode" -> "apt"
+"version" -> "0.7-3"
+"url" -> "https://github.com/airlift/airline"
+)

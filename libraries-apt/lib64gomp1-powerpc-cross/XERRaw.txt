@@ -1,0 +1,7 @@
+(
+"target" -> "lib64gomp1-powerpc-cross"
+"deps" -> { "libc6-ppc64-powerpc-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

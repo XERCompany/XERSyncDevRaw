@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-launch5-5"
+"deps" -> { "libc6"; "libgcc-s1"; "libignition-common4-4"; "libignition-common4-graphics4"; "libignition-gazebo6-6"; "libignition-gui6-6"; "libignition-math6-6"; "libignition-plugin1-1"; "libignition-transport11-11"; "libprotobuf23"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libsdformat12-12"; "libstdc++6"; "libtinyxml2-9"; "libwebsockets16" }
+"mode" -> "apt"
+"version" -> "5.0.0+ds-0ubuntu1"
+"url" -> "http://ignitionrobotics.org/libs/launch"
+)

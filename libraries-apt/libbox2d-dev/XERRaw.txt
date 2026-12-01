@@ -1,0 +1,7 @@
+(
+"target" -> "libbox2d-dev"
+"deps" -> { "libbox2d2" }
+"mode" -> "apt"
+"version" -> "2.4.1-2ubuntu1"
+"url" -> "http://www.box2d.org/"
+)

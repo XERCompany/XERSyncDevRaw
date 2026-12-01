@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-jsonrpc-glib-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.44.2-2"
+"url" -> "https://gnome.pages.gitlab.gnome.org/jsonrpc-glib/"
+)

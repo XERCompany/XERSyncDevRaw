@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-exception-transformers-prof"
+"deps" -> { "libghc-exception-transformers-dev" }
+"mode" -> "apt"
+"version" -> "0.4.0.9-1build1"
+"url" -> "https://hackage.haskell.org/package/exception-transformers"
+)

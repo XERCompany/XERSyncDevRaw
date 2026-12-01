@@ -1,0 +1,7 @@
+(
+"target" -> "liblocale-codes-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.69-1"
+"url" -> "https://metacpan.org/release/Locale-Codes"
+)

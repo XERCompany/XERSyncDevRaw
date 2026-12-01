@@ -1,0 +1,7 @@
+(
+"target" -> "libx12-parser-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.80-2"
+"url" -> "https://metacpan.org/release/X12"
+)

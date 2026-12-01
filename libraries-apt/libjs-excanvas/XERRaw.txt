@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-excanvas"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.r4~git20090427.0000000-4"
+"url" -> "https://github.com/arv/explorercanvas"
+)

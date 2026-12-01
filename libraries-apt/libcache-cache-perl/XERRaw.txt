@@ -1,0 +1,7 @@
+(
+"target" -> "libcache-cache-perl"
+"deps" -> { "liberror-perl"; "libipc-sharelite-perl" }
+"mode" -> "apt"
+"version" -> "1.08-2"
+"url" -> "https://metacpan.org/release/Cache-Cache"
+)

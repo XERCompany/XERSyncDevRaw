@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-form-urlencoded-xs-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.26-1build2"
+"url" -> "https://metacpan.org/release/WWW-Form-UrlEncoded-XS"
+)

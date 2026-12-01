@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-rblclient-perl"
+"deps" -> { "libnet-dns-perl" }
+"mode" -> "apt"
+"version" -> "0.5-3"
+"url" -> "http://wildsparx.com/Net-RBLClient/"
+)

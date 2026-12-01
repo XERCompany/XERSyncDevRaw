@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-spice-gtk"
+"deps" -> { "mingw-w64-clang-x86_64-cyrus-sasl"; "mingw-w64-clang-x86_64-dbus-glib"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gst-plugins-base"; "mingw-w64-clang-x86_64-gstreamer"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-json-glib"; "mingw-w64-clang-x86_64-libcacard"; "mingw-w64-clang-x86_64-libepoxy"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libsoup3"; "mingw-w64-clang-x86_64-lz4"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-opus"; "mingw-w64-clang-x86_64-phodav"; "mingw-w64-clang-x86_64-pixman"; "mingw-w64-clang-x86_64-spice-protocol"; "mingw-w64-clang-x86_64-usbredir"; "mingw-w64-clang-x86_64-vala"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "0.43-2"
+"url" -> "https://www.spice-space.org/"
+)

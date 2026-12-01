@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-jsonschema"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-attrs"; "mingw-w64-clang-x86_64-python-jsonschema-specifications"; "mingw-w64-clang-x86_64-python-rpds-py"; "mingw-w64-clang-x86_64-python-referencing" }
+"mode" -> "pacman"
+"version" -> "4.26.0-2"
+"url" -> "https://python-jsonschema.readthedocs.io/"
+)

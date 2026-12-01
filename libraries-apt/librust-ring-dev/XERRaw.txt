@@ -1,0 +1,6 @@
+(
+"target" -> "librust-ring-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.16.9-4"
+)

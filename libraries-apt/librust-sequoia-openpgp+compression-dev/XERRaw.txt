@@ -1,0 +1,7 @@
+(
+"target" -> "librust-sequoia-openpgp+compression-dev"
+"deps" -> { "librust-sequoia-openpgp-dev"; "librust-sequoia-openpgp+compression-deflate-dev"; "librust-sequoia-openpgp+compression-bzip2-dev" }
+"mode" -> "apt"
+"version" -> "1.7.0-6"
+"url" -> "https://sequoia-pgp.org/"
+)

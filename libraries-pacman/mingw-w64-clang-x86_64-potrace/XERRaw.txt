@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-potrace"
+"deps" -> { "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.16-3"
+"url" -> "https://potrace.sourceforge.io/"
+)

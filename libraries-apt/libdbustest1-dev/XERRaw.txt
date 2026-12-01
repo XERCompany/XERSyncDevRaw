@@ -1,0 +1,7 @@
+(
+"target" -> "libdbustest1-dev"
+"deps" -> { "libglib2.0-dev"; "libdbustest1" }
+"mode" -> "apt"
+"version" -> "16.10.0~bzr100+repack1-4.1"
+"url" -> "https://launchpad.net/dbus-test-runner"
+)

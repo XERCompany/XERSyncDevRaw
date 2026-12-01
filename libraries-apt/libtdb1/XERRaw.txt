@@ -1,0 +1,7 @@
+(
+"target" -> "libtdb1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.4.5-2build1"
+"url" -> "https://tdb.samba.org/"
+)

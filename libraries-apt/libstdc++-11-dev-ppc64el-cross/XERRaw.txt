@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++-11-dev-ppc64el-cross"
+"deps" -> { "libgcc-11-dev-ppc64el-cross"; "libstdc++6-ppc64el-cross"; "libc6-dev-ppc64el-cross" }
+"mode" -> "apt"
+"version" -> "11.4.0-1ubuntu1~22.04.3cross1"
+"url" -> "http://gcc.gnu.org/"
+)

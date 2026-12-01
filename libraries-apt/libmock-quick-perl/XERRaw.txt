@@ -1,0 +1,7 @@
+(
+"target" -> "libmock-quick-perl"
+"deps" -> { "libexporter-declare-perl" }
+"mode" -> "apt"
+"version" -> "1.111-1"
+"url" -> "https://metacpan.org/release/Mock-Quick"
+)

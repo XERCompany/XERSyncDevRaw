@@ -1,0 +1,7 @@
+(
+"target" -> "libsmbclient"
+"deps" -> { "libbsd0"; "libc6"; "libtalloc2"; "libtevent0"; "libwbclient0" }
+"mode" -> "apt"
+"version" -> "2:4.15.13+dfsg-0ubuntu1.13"
+"url" -> "http://www.samba.org"
+)

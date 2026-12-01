@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-text-conversions-prof"
+"deps" -> { "libghc-text-conversions-dev" }
+"mode" -> "apt"
+"version" -> "0.3.0-3build3"
+"url" -> "https://github.com/cjdev/text-conversions"
+)

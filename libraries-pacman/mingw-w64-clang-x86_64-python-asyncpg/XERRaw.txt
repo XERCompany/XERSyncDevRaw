@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-asyncpg"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-async-timeout" }
+"mode" -> "pacman"
+"version" -> "0.32.0-1"
+"url" -> "https://github.com/MagicStack/asyncpg"
+)

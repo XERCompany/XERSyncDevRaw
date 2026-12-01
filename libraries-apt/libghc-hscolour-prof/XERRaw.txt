@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hscolour-prof"
+"deps" -> { "libghc-hscolour-dev" }
+"mode" -> "apt"
+"version" -> "1.24.4-3build4.1"
+"url" -> "http://code.haskell.org/~malcolm/hscolour/"
+)

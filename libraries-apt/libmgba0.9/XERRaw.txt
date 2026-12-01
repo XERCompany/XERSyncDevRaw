@@ -1,0 +1,7 @@
+(
+"target" -> "libmgba0.9"
+"deps" -> { "libavcodec58"; "libavfilter7"; "libavformat58"; "libavutil56"; "libc6"; "libedit2"; "libelf1"; "libgl1"; "libinih1"; "libpng16-16"; "libsqlite3-0"; "libswresample3"; "libswscale5"; "libzip4" }
+"mode" -> "apt"
+"version" -> "0.9.3+dfsg-1"
+"url" -> "https://mgba.io/"
+)

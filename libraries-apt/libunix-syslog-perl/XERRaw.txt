@@ -1,0 +1,7 @@
+(
+"target" -> "libunix-syslog-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.1-3build5"
+"url" -> "https://metacpan.org/release/Unix-Syslog"
+)

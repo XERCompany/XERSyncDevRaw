@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-onlinepayment-ippay-perl"
+"deps" -> { "libbusiness-onlinepayment-perl"; "liblocale-codes-perl"; "libtie-ixhash-perl"; "libxml-simple-perl"; "libxml-writer-perl" }
+"mode" -> "apt"
+"version" -> "0.11-1"
+"url" -> "http://420.am/business-onlinepayment/"
+)

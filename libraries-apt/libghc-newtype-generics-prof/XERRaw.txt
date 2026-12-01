@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-newtype-generics-prof"
+"deps" -> { "libghc-newtype-generics-dev" }
+"mode" -> "apt"
+"version" -> "0.5.4-1build2"
+"url" -> "https://github.com/sjakobi/newtype-generics"
+)

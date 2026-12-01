@@ -1,0 +1,7 @@
+(
+"target" -> "libedataserverui-1.2-3"
+"deps" -> { "libc6"; "libcairo2"; "libcamel-1.2-63"; "libecal-2.0-1"; "libedataserver-1.2-26"; "libgcr-base-3-1"; "libgcr-ui-3-1"; "libglib2.0-0"; "libgtk-3-0"; "libical3"; "libpango-1.0-0"; "libsoup2.4-1"; "libwebkit2gtk-4.0-37" }
+"mode" -> "apt"
+"version" -> "3.44.4-0ubuntu1.2"
+"url" -> "https://wiki.gnome.org/Apps/Evolution"
+)

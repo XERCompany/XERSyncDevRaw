@@ -1,0 +1,7 @@
+(
+"target" -> "libgtkada-bin"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnat-10"; "libgtkada20" }
+"mode" -> "apt"
+"version" -> "21.0.0.785f3cf4-3"
+"url" -> "https://github.com/AdaCore/gtkada"
+)

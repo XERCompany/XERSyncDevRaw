@@ -1,0 +1,7 @@
+(
+"target" -> "libsocket-multicast6-perl"
+"deps" -> { "libc6"; "libsocket6-perl" }
+"mode" -> "apt"
+"version" -> "0.04-3build7"
+"url" -> "https://metacpan.org/release/Socket-Multicast6"
+)

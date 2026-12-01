@@ -1,0 +1,7 @@
+(
+"target" -> "libolecf-utils"
+"deps" -> { "libc6"; "libfuse2"; "libolecf1" }
+"mode" -> "apt"
+"version" -> "20181231-2build1"
+"url" -> "https://github.com/libyal/libolecf"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgphoto2-l10n"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.5.27-1ubuntu0.2"
+"url" -> "https://github.com/gphoto/libgphoto2/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libresid-builder-dev"
+"deps" -> { "libresid-builder0c2a" }
+"mode" -> "apt"
+"version" -> "2.1.1-15ubuntu2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgomp-plugin-nvptx1"
+"deps" -> { "libgomp1"; "libc6" }
+"mode" -> "apt"
+"version" -> "12-20220319-1ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

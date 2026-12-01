@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-decode-615"
+"deps" -> { "libnvidia-compute-615"; "libc6"; "libx11-6"; "libxext6" }
+"mode" -> "apt"
+"version" -> "615.71.09-0ubuntu0.22.04.1"
+"url" -> "http://www.nvidia.com"
+)

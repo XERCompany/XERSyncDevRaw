@@ -1,0 +1,7 @@
+(
+"target" -> "libcangjie2-dev-tools"
+"deps" -> { "libcangjie2"; "libc6"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "1.3-4"
+"url" -> "https://gitlab.freedesktop.org/cangjie/libcangjie"
+)

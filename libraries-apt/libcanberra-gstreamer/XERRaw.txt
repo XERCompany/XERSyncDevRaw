@@ -1,0 +1,7 @@
+(
+"target" -> "libcanberra-gstreamer"
+"deps" -> { "libc6"; "libcanberra0"; "libglib2.0-0"; "libgstreamer1.0-0" }
+"mode" -> "apt"
+"version" -> "0.30-10ubuntu1"
+"url" -> "http://0pointer.de/lennart/projects/libcanberra/"
+)

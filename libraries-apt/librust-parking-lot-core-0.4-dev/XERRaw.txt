@@ -1,0 +1,6 @@
+(
+"target" -> "librust-parking-lot-core-0.4-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.0-7"
+)

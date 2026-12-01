@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-dispatch-perl"
+"deps" -> { "libcgi-application-perl"; "libexception-class-perl"; "libhttp-exception-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "3.12-2.1"
+"url" -> "https://metacpan.org/release/CGI-Application-Dispatch"
+)

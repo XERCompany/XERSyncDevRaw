@@ -1,0 +1,7 @@
+(
+"target" -> "libtoml-parser-perl"
+"deps" -> { "libtypes-serialiser-perl" }
+"mode" -> "apt"
+"version" -> "0.91-1"
+"url" -> "https://metacpan.org/release/TOML-Parser"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblouis-bin"
+"deps" -> { "libc6"; "liblouis20"; "libyaml-0-2" }
+"mode" -> "apt"
+"version" -> "3.20.0-2"
+"url" -> "http://liblouis.org/"
+)

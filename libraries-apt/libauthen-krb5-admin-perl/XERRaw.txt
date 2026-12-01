@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-krb5-admin-perl"
+"deps" -> { "libc6"; "libcom-err2"; "libkadm5clnt-mit12"; "libauthen-krb5-perl" }
+"mode" -> "apt"
+"version" -> "0.17-1build13"
+"url" -> "https://metacpan.org/release/Authen-Krb5-Admin/"
+)

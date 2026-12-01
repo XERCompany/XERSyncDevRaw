@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hourglass-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.12-3build2"
+"url" -> "https://github.com/vincenthz/hs-hourglass"
+)

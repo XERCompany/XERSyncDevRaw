@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-only-prof"
+"deps" -> { "libghc-only-dev" }
+"mode" -> "apt"
+"version" -> "0.1-3build2"
+)

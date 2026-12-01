@@ -1,0 +1,7 @@
+(
+"target" -> "libsunflow-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.07.2.svn396+dfsg-18"
+"url" -> "http://sunflow.sourceforge.net/"
+)

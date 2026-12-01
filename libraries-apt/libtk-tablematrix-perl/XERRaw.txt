@@ -1,0 +1,7 @@
+(
+"target" -> "libtk-tablematrix-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.26-2build1"
+"url" -> "https://metacpan.org/release/Tk-TableMatrix"
+)

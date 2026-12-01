@@ -1,0 +1,7 @@
+(
+"target" -> "libproc-fastspawn-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.2-1build4"
+"url" -> "https://metacpan.org/release/Proc-FastSpawn"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbabeltrace-ctf1"
+"deps" -> { "libbabeltrace1" }
+"mode" -> "apt"
+"version" -> "1.5.8-2build1"
+"url" -> "https://www.efficios.com/babeltrace"
+)

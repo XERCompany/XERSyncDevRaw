@@ -1,0 +1,7 @@
+(
+"target" -> "libstream-java"
+"deps" -> { "libfastutil-java" }
+"mode" -> "apt"
+"version" -> "2.9.8-2"
+"url" -> "https://github.com/addthis/stream-lib"
+)

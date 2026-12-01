@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-multiset-comb-prof"
+"deps" -> { "libghc-multiset-comb-dev" }
+"mode" -> "apt"
+"version" -> "0.2.4.1-5build2"
+)

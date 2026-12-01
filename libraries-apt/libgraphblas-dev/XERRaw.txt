@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphblas-dev"
+"deps" -> { "libgraphblas6" }
+"mode" -> "apt"
+"version" -> "6.1.4+dfsg-2"
+"url" -> "https://faculty.cse.tamu.edu/davis/GraphBLAS.html"
+)

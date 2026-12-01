@@ -1,0 +1,7 @@
+(
+"target" -> "libserd-0-0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.30.10-2"
+"url" -> "https://drobilla.net/software/serd/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-mathjax"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.7.9+dfsg-1"
+"url" -> "https://www.mathjax.org"
+)

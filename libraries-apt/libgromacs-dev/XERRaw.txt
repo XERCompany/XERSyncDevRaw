@@ -1,0 +1,7 @@
+(
+"target" -> "libgromacs-dev"
+"deps" -> { "libgromacs6" }
+"mode" -> "apt"
+"version" -> "2021.4-2"
+"url" -> "https://www.gromacs.org/"
+)

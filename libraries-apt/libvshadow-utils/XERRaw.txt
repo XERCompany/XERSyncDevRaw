@@ -1,0 +1,7 @@
+(
+"target" -> "libvshadow-utils"
+"deps" -> { "libbfio1"; "libc6"; "libfuse2"; "libvshadow1" }
+"mode" -> "apt"
+"version" -> "20190323-2build1"
+"url" -> "https://github.com/libyal/libvshadow"
+)

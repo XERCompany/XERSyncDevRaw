@@ -1,0 +1,7 @@
+(
+"target" -> "libcpandb-perl"
+"deps" -> { "libdatetime-perl"; "liborlite-mirror-perl"; "liborlite-perl"; "libparams-util-perl" }
+"mode" -> "apt"
+"version" -> "0.18-2"
+"url" -> "https://metacpan.org/release/CPANDB"
+)

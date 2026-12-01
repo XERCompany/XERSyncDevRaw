@@ -1,0 +1,7 @@
+(
+"target" -> "liboop-dev"
+"deps" -> { "liboop4" }
+"mode" -> "apt"
+"version" -> "1.0.1-2.1"
+"url" -> "http://www.lysator.liu.se/liboop/"
+)

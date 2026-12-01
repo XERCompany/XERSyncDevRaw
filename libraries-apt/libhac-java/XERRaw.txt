@@ -1,0 +1,7 @@
+(
+"target" -> "libhac-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.20110510+git20110510.8b2a326-1"
+"url" -> "http://sape.inf.usi.ch/hac"
+)

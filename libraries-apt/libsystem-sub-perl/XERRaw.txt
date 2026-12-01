@@ -1,0 +1,7 @@
+(
+"target" -> "libsystem-sub-perl"
+"deps" -> { "libfile-which-perl"; "libipc-run-perl"; "libsub-name-perl" }
+"mode" -> "apt"
+"version" -> "0.162800-2.1"
+"url" -> "https://metacpan.org/release/System-Sub"
+)

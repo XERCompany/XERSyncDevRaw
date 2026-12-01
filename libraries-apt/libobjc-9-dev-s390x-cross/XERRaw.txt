@@ -1,0 +1,7 @@
+(
+"target" -> "libobjc-9-dev-s390x-cross"
+"deps" -> { "libgcc-9-dev-s390x-cross"; "libobjc4-s390x-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

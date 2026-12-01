@@ -1,0 +1,7 @@
+(
+"target" -> "libosgi-compendium-java"
+"deps" -> { "libosgi-annotation-java"; "libosgi-core-java" }
+"mode" -> "apt"
+"version" -> "7.0.0-1"
+"url" -> "http://www.osgi.org/Specifications/HomePage"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-torrent-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "10000.1.1-4build2"
+"url" -> "https://hackage.haskell.org/package/torrent"
+)

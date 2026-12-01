@@ -1,0 +1,7 @@
+(
+"target" -> "libgmt-dev"
+"deps" -> { "libgmt6"; "libnetcdf-dev" }
+"mode" -> "apt"
+"version" -> "6.3.0+dfsg-2build1"
+"url" -> "http://gmt.soest.hawaii.edu/"
+)

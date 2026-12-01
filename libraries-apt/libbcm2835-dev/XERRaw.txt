@@ -1,0 +1,7 @@
+(
+"target" -> "libbcm2835-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.71+ds-1"
+"url" -> "http://www.airspayce.com/mikem/bcm2835/"
+)

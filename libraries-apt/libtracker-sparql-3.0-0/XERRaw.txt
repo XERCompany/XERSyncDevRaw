@@ -1,0 +1,7 @@
+(
+"target" -> "libtracker-sparql-3.0-0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libicu70"; "libjson-glib-1.0-0"; "libsoup2.4-1"; "libsqlite3-0"; "libstemmer0d"; "libxml2" }
+"mode" -> "apt"
+"version" -> "3.3.0-1"
+"url" -> "https://wiki.gnome.org/Projects/Tracker"
+)

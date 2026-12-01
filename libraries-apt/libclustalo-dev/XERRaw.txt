@@ -1,0 +1,7 @@
+(
+"target" -> "libclustalo-dev"
+"deps" -> { "libargtable2-dev" }
+"mode" -> "apt"
+"version" -> "1.2.4-7"
+"url" -> "http://www.clustal.org/omega/"
+)

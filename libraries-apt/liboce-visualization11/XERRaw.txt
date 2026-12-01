@@ -1,0 +1,7 @@
+(
+"target" -> "liboce-visualization11"
+"deps" -> { "libc6"; "libfreeimage3"; "libfreetype6"; "libgcc-s1"; "libgl1"; "libgl2ps1.4"; "libglu1-mesa"; "liboce-foundation11"; "liboce-modeling11"; "libstdc++6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "0.18.3-2"
+"url" -> "https://github.com/tpaviot/oce/wiki"
+)

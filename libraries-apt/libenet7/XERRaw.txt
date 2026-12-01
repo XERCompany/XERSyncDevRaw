@@ -1,0 +1,7 @@
+(
+"target" -> "libenet7"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.3.13+ds-1"
+"url" -> "http://enet.bespin.org/"
+)

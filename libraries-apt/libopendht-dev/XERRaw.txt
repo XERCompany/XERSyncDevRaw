@@ -1,0 +1,7 @@
+(
+"target" -> "libopendht-dev"
+"deps" -> { "libgnutls28-dev"; "libmsgpack-dev"; "libncurses5-dev"; "librestinio-dev"; "libasio-dev"; "libjsoncpp-dev"; "libhttp-parser-dev"; "libssl-dev"; "libfmt-dev" }
+"mode" -> "apt"
+"version" -> "2.3.1-1build3"
+"url" -> "https://github.com/savoirfairelinux/opendht"
+)

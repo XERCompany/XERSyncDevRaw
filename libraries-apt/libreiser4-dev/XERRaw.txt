@@ -1,0 +1,7 @@
+(
+"target" -> "libreiser4-dev"
+"deps" -> { "libaal-dev"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "1.2.2-1build1"
+"url" -> "https://reiser4.wiki.kernel.org"
+)

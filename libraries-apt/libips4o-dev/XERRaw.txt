@@ -1,0 +1,7 @@
+(
+"target" -> "libips4o-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0+git20190618.2206938-2"
+"url" -> "https://github.com/vgteam/ips4o"
+)

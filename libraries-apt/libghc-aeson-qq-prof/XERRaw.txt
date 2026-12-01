@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-aeson-qq-prof"
+"deps" -> { "libghc-aeson-qq-dev" }
+"mode" -> "apt"
+"version" -> "0.8.3-1build5"
+"url" -> "https://github.com/sol/aeson-qq#readme"
+)

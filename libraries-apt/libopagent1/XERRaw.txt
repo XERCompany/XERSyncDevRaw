@@ -1,0 +1,7 @@
+(
+"target" -> "libopagent1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.4.0-0ubuntu7"
+"url" -> "http://oprofile.sourceforge.net"
+)

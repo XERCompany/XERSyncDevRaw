@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-jp2-pixbuf-loader"
+"deps" -> { "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-openjpeg2" }
+"mode" -> "pacman"
+"version" -> "0.0.2-3"
+"url" -> "https://notabug.org/necklace/jp2-pixbuf-loader"
+)

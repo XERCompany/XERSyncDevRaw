@@ -1,0 +1,7 @@
+(
+"target" -> "libvavr0-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.10.3-2"
+"url" -> "http://vavr.io"
+)

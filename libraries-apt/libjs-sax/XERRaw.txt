@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-sax"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.4+~1.2.4-1"
+"url" -> "https://github.com/isaacs/sax-js"
+)

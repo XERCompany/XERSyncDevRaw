@@ -1,0 +1,7 @@
+(
+"target" -> "librust-miniz-oxide-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.4-2"
+"url" -> "https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide"
+)

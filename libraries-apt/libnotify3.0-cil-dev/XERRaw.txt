@@ -1,0 +1,7 @@
+(
+"target" -> "libnotify3.0-cil-dev"
+"deps" -> { "libnotify3.0-cil" }
+"mode" -> "apt"
+"version" -> "3.0.3-3"
+"url" -> "https://www.meebey.net/projects/notify-sharp/"
+)

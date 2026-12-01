@@ -1,0 +1,7 @@
+(
+"target" -> "libscope-upper-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.33-1build1"
+"url" -> "https://metacpan.org/release/Scope-Upper"
+)

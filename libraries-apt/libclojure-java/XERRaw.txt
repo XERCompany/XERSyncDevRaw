@@ -1,0 +1,7 @@
+(
+"target" -> "libclojure-java"
+"deps" -> { "libjsr166y-java"; "libcore-specs-alpha-clojure"; "libspec-alpha-clojure" }
+"mode" -> "apt"
+"version" -> "1.10.2-1"
+"url" -> "http://clojure.org"
+)

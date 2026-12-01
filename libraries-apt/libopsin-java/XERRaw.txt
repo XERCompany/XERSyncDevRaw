@@ -1,0 +1,7 @@
+(
+"target" -> "libopsin-java"
+"deps" -> { "libmaven-compiler-plugin-java"; "libmaven-jar-plugin-java"; "libmaven-javadoc-plugin-java"; "libmaven-shade-plugin-java"; "libautomaton-java"; "libcommons-cli-java"; "libcommons-io-java"; "liblog4j2-java"; "libwoodstox-java" }
+"mode" -> "apt"
+"version" -> "2.6.0-2"
+"url" -> "https://opsin.ch.cam.ac.uk"
+)

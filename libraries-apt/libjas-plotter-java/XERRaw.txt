@@ -1,0 +1,7 @@
+(
+"target" -> "libjas-plotter-java"
+"deps" -> { "libtablelayout-java"; "libxerces2-java" }
+"mode" -> "apt"
+"version" -> "2.2.6+dfsg1-4"
+"url" -> "http://java.freehep.org/jas-plotter/"
+)

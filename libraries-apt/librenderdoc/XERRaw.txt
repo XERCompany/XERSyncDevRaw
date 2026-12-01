@@ -1,0 +1,7 @@
+(
+"target" -> "librenderdoc"
+"deps" -> { "libc6"; "libgcc-s1"; "libstb0"; "libstdc++6"; "libx11-6"; "libxcb-keysyms1"; "libxcb1" }
+"mode" -> "apt"
+"version" -> "1.18+dfsg-1"
+"url" -> "https://renderdoc.org/"
+)

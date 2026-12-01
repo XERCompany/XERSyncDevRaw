@@ -1,0 +1,7 @@
+(
+"target" -> "libgroove-dev"
+"deps" -> { "libgroove4" }
+"mode" -> "apt"
+"version" -> "4.3.0-5"
+"url" -> "https://github.com/andrewrk/libgroove"
+)

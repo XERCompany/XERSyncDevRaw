@@ -1,0 +1,7 @@
+(
+"target" -> "libsocketcan2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.0.12-1"
+"url" -> "http://git.pengutronix.de/?p=tools/libsocketcan.git"
+)

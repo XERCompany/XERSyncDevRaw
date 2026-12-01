@@ -1,0 +1,7 @@
+(
+"target" -> "libtinyexr-dev"
+"deps" -> { "libtinyexr1d" }
+"mode" -> "apt"
+"version" -> "1.0.1+dfsg-3"
+"url" -> "https://github.com/syoyo/tinyexr"
+)

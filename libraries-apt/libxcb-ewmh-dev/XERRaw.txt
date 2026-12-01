@@ -1,0 +1,7 @@
+(
+"target" -> "libxcb-ewmh-dev"
+"deps" -> { "libxcb-ewmh2"; "libxcb1-dev" }
+"mode" -> "apt"
+"version" -> "0.4.1-1.1build2"
+"url" -> "https://xcb.freedesktop.org"
+)

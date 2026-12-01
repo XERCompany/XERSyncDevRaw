@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-sifter.js"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.0+dfsg-2"
+"url" -> "https://github.com/brianreavis/sifter.js"
+)

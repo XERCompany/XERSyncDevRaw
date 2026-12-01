@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-dice-entropy-conduit-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.0.0.3-1build3"
+"url" -> "https://github.com/pwrobinson/dice-entropy-conduit#readme"
+)

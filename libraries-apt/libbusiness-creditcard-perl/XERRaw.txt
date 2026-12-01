@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-creditcard-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.36-1"
+"url" -> "https://metacpan.org/release/Business-CreditCard"
+)

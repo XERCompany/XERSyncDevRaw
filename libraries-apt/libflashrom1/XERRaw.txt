@@ -1,0 +1,7 @@
+(
+"target" -> "libflashrom1"
+"deps" -> { "libc6"; "libftdi1-2"; "libpci3"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.2-5build1"
+"url" -> "http://www.flashrom.org"
+)

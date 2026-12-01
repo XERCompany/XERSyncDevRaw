@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-dlib"
+"deps" -> { "mingw-w64-clang-x86_64-giflib"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-openblas"; "mingw-w64-clang-x86_64-fftw" }
+"mode" -> "pacman"
+"version" -> "19.24.9-5"
+"url" -> "http://dlib.net/"
+)

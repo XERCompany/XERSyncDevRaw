@@ -1,0 +1,7 @@
+(
+"target" -> "libapparmor-dev"
+"deps" -> { "libapparmor1" }
+"mode" -> "apt"
+"version" -> "3.0.4-2ubuntu2.5"
+"url" -> "https://apparmor.net/"
+)

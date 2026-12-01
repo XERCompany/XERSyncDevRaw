@@ -1,0 +1,6 @@
+(
+"target" -> "librust-pq-sys+pkg-config-dev"
+"deps" -> { "librust-pq-sys-dev" }
+"mode" -> "apt"
+"version" -> "0.4.6-1"
+)

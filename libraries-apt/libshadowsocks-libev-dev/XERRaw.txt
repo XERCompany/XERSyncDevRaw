@@ -1,0 +1,7 @@
+(
+"target" -> "libshadowsocks-libev-dev"
+"deps" -> { "libshadowsocks-libev2" }
+"mode" -> "apt"
+"version" -> "3.3.5+ds-7build1"
+"url" -> "https://www.shadowsocks.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5prison-dev"
+"deps" -> { "libkf5prison5" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/prison"
+)

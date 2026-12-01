@@ -1,0 +1,7 @@
+(
+"target" -> "libcorona-perl"
+"deps" -> { "libanyevent-perl"; "libcoro-perl"; "libev-perl"; "libnet-server-coro-perl"; "libnet-server-perl"; "libplack-perl" }
+"mode" -> "apt"
+"version" -> "0.1004-4"
+"url" -> "https://metacpan.org/release/Corona"
+)

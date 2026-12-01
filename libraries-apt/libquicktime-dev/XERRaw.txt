@@ -1,0 +1,7 @@
+(
+"target" -> "libquicktime-dev"
+"deps" -> { "libgl1-mesa-dev"; "libquicktime2" }
+"mode" -> "apt"
+"version" -> "2:1.2.4-12build5"
+"url" -> "http://libquicktime.sourceforge.net/"
+)

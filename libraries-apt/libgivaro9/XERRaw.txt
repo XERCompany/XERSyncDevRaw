@@ -1,0 +1,7 @@
+(
+"target" -> "libgivaro9"
+"deps" -> { "libc6"; "libgcc-s1"; "libgmp10"; "libgmpxx4ldbl"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.2.0-1"
+"url" -> "https://casys.gricad-pages.univ-grenoble-alpes.fr/givaro/"
+)

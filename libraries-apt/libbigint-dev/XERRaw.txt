@@ -1,0 +1,7 @@
+(
+"target" -> "libbigint-dev"
+"deps" -> { "libbigint0" }
+"mode" -> "apt"
+"version" -> "2010.04.30-2build1"
+"url" -> "https://mattmccutchen.net/bigint/"
+)

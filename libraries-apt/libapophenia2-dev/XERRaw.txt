@@ -1,0 +1,7 @@
+(
+"target" -> "libapophenia2-dev"
+"deps" -> { "libapophenia2" }
+"mode" -> "apt"
+"version" -> "1.0+ds-8build2"
+"url" -> "http://apophenia.info/"
+)

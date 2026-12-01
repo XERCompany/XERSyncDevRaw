@@ -1,0 +1,7 @@
+(
+"target" -> "libasyncns0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.8-6build2"
+"url" -> "http://0pointer.de/lennart/projects/libasyncns/"
+)

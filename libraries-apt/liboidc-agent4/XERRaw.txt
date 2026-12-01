@@ -1,0 +1,7 @@
+(
+"target" -> "liboidc-agent4"
+"deps" -> { "libc6"; "libcjson1"; "libsodium23" }
+"mode" -> "apt"
+"version" -> "4.2.6-1"
+"url" -> "https://github.com/indigo-dc/oidc-agent/"
+)

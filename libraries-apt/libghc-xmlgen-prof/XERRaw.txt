@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-xmlgen-prof"
+"deps" -> { "libghc-xmlgen-dev" }
+"mode" -> "apt"
+"version" -> "0.6.2.2-4build2"
+)

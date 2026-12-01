@@ -1,0 +1,7 @@
+(
+"target" -> "libmsgpack-java"
+"deps" -> { "libmaven-compiler-plugin-java"; "libmaven-jar-plugin-java"; "libjackson2-databind-java" }
+"mode" -> "apt"
+"version" -> "0.9.0-2"
+"url" -> "https://msgpack.org"
+)

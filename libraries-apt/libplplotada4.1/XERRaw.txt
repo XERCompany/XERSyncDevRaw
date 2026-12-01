@@ -1,0 +1,7 @@
+(
+"target" -> "libplplotada4.1"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnat-10"; "libplplot17" }
+"mode" -> "apt"
+"version" -> "5.15.0+dfsg-24build2"
+"url" -> "http://www.plplot.org"
+)

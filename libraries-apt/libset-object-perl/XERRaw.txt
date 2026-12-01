@@ -1,0 +1,7 @@
+(
+"target" -> "libset-object-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.42-1build1"
+"url" -> "https://metacpan.org/release/Set-Object"
+)

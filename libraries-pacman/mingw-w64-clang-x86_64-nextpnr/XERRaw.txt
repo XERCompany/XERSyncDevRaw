@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-nextpnr"
+"deps" -> { "mingw-w64-clang-x86_64-boost-libs"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-qt5-base" }
+"mode" -> "pacman"
+"version" -> "0.7-9"
+"url" -> "https://github.com/YosysHQ/nextpnr"
+)

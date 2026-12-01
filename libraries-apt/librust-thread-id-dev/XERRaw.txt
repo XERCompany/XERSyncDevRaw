@@ -1,0 +1,6 @@
+(
+"target" -> "librust-thread-id-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.0.0-1"
+)

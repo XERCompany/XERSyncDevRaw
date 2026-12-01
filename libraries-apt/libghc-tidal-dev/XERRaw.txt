@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tidal-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.5.2-1build1"
+"url" -> "http://tidalcycles.org/"
+)

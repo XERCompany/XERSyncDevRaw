@@ -1,0 +1,7 @@
+(
+"target" -> "libweb-machine-perl"
+"deps" -> { "libhttp-headers-actionpack-perl"; "libhttp-message-perl"; "libhash-multivalue-perl"; "libio-handle-util-perl"; "libmodule-runtime-perl"; "libplack-perl"; "libsub-exporter-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.17-1.1"
+"url" -> "https://metacpan.org/pod/Web::Machine"
+)

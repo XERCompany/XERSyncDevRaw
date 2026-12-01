@@ -1,0 +1,7 @@
+(
+"target" -> "libtaglib-cil-dev"
+"deps" -> { "libtaglib2.1-cil" }
+"mode" -> "apt"
+"version" -> "2.1.0.0-5"
+"url" -> "https://github.com/mono/taglib-sharp"
+)

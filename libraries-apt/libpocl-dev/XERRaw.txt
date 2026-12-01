@@ -1,0 +1,7 @@
+(
+"target" -> "libpocl-dev"
+"deps" -> { "libpocl2"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.8-3"
+"url" -> "http://portablecl.org"
+)

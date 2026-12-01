@@ -1,0 +1,7 @@
+(
+"target" -> "libmusicbrainz5-dev"
+"deps" -> { "libmusicbrainz5-2"; "libmusicbrainz5cc2v5"; "libneon27-gnutls-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "5.1.0+git20150707-10"
+"url" -> "https://musicbrainz.org/doc/libmusicbrainz"
+)

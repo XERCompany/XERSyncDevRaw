@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-printer-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.000004-1"
+"url" -> "https://metacpan.org/release/Data-Printer"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-th-constraint-compat-prof"
+"deps" -> { "libghc-th-constraint-compat-dev" }
+"mode" -> "apt"
+"version" -> "0.0.1.0-2build1"
+"url" -> "https://hackage.haskell.org/package/th-constraint-compat"
+)

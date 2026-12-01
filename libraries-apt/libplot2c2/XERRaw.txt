@@ -1,0 +1,7 @@
+(
+"target" -> "libplot2c2"
+"deps" -> { "libc6"; "libgcc-s1"; "libpng16-16"; "libstdc++6"; "libx11-6"; "libxaw7"; "libxext6"; "libxt6" }
+"mode" -> "apt"
+"version" -> "2.6-11"
+"url" -> "https://www.gnu.org/software/plotutils/"
+)

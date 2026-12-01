@@ -1,0 +1,7 @@
+(
+"target" -> "libshadowsocks-libev2"
+"deps" -> { "libbloom1"; "libc6"; "libcork16"; "libcorkipset1"; "libev4"; "libjsonparser1.1"; "libmbedcrypto7"; "libpcre3"; "libsodium23" }
+"mode" -> "apt"
+"version" -> "3.3.5+ds-7build1"
+"url" -> "https://www.shadowsocks.org"
+)

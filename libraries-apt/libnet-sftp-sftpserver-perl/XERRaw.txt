@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-sftp-sftpserver-perl"
+"deps" -> { "libstat-lsmode-perl" }
+"mode" -> "apt"
+"version" -> "1.1.0-6"
+"url" -> "https://metacpan.org/release/Net-SFTP-SftpServer"
+)

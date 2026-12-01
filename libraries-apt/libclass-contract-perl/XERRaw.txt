@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-contract-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.14-8.1"
+"url" -> "https://metacpan.org/release/Class-Contract"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpostgresql-gst"
+"deps" -> { "libpq5" }
+"mode" -> "apt"
+"version" -> "3.2.5-1.3ubuntu1"
+"url" -> "http://smalltalk.gnu.org"
+)

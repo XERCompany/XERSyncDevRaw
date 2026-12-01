@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-set-extra-prof"
+"deps" -> { "libghc-set-extra-dev" }
+"mode" -> "apt"
+"version" -> "1.4.1-4build2"
+"url" -> "https://github.com/ddssff/set-extra"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-gethostname-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.1-1"
+"url" -> "https://github.com/lunaryorn/gethostname.rs"
+)

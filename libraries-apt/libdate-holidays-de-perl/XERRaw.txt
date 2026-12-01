@@ -1,0 +1,7 @@
+(
+"target" -> "libdate-holidays-de-perl"
+"deps" -> { "libdate-calc-perl" }
+"mode" -> "apt"
+"version" -> "2.05-1"
+"url" -> "https://metacpan.org/release/Date-Holidays-DE"
+)

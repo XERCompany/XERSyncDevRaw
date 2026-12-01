@@ -1,0 +1,7 @@
+(
+"target" -> "libtirpc3"
+"deps" -> { "libc6"; "libgssapi-krb5-2"; "libtirpc-common" }
+"mode" -> "apt"
+"version" -> "1.3.2-2ubuntu0.1"
+"url" -> "http://sourceforge.net/projects/libtirpc"
+)

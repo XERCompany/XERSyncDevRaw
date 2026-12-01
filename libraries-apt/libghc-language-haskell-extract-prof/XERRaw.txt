@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-language-haskell-extract-prof"
+"deps" -> { "libghc-language-haskell-extract-dev" }
+"mode" -> "apt"
+"version" -> "0.2.4-10build2"
+"url" -> "https://github.com/finnsson/template-helper"
+)

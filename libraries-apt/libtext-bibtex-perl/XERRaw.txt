@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-bibtex-perl"
+"deps" -> { "libbtparse2"; "libc6"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.88-3build3"
+"url" -> "https://metacpan.org/release/Text-BibTeX"
+)

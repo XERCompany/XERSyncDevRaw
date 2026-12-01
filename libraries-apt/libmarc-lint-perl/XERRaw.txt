@@ -1,0 +1,7 @@
+(
+"target" -> "libmarc-lint-perl"
+"deps" -> { "libbusiness-isbn-perl"; "libmarc-record-perl" }
+"mode" -> "apt"
+"version" -> "1.53-1"
+"url" -> "https://metacpan.org/release/MARC-Lint"
+)

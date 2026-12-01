@@ -1,0 +1,7 @@
+(
+"target" -> "libpdf-api2-simple-perl"
+"deps" -> { "libpdf-api2-perl" }
+"mode" -> "apt"
+"version" -> "1.1.4u-3.1"
+"url" -> "http://search.cpan.org/dist/PDF-API2-Simple/"
+)

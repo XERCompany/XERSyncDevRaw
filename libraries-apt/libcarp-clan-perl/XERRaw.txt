@@ -1,0 +1,7 @@
+(
+"target" -> "libcarp-clan-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6.08-1"
+"url" -> "https://metacpan.org/release/Carp-Clan"
+)

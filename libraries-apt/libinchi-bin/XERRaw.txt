@@ -1,0 +1,7 @@
+(
+"target" -> "libinchi-bin"
+"deps" -> { "libc6"; "libinchi1" }
+"mode" -> "apt"
+"version" -> "1.03+dfsg-4"
+"url" -> "https://www.inchi-trust.org"
+)

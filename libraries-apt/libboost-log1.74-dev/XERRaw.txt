@@ -1,0 +1,7 @@
+(
+"target" -> "libboost-log1.74-dev"
+"deps" -> { "libboost-log1.74.0"; "libboost1.74-dev"; "libboost-atomic1.74-dev"; "libboost-date-time1.74-dev"; "libboost-filesystem1.74-dev"; "libboost-system1.74-dev"; "libboost-regex1.74-dev"; "libboost-thread1.74-dev" }
+"mode" -> "apt"
+"version" -> "1.74.0-14ubuntu3"
+"url" -> "http://www.boost.org/libs/log/"
+)

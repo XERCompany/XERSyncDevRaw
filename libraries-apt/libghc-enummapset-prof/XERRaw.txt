@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-enummapset-prof"
+"deps" -> { "libghc-enummapset-dev" }
+"mode" -> "apt"
+"version" -> "0.6.0.3-1build1"
+"url" -> "https://github.com/Mikolaj/enummapset"
+)

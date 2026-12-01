@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-zeromq4-haskell-prof"
+"deps" -> { "libghc-zeromq4-haskell-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0-1build2"
+"url" -> "https://gitlab.com/twittner/zeromq-haskell/"
+)

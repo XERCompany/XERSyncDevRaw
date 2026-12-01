@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pytest-xdist"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-pytest"; "mingw-w64-clang-x86_64-python-execnet" }
+"mode" -> "pacman"
+"version" -> "3.8.0-3"
+"url" -> "https://pytest-xdist.readthedocs.io/"
+)

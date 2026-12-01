@@ -1,0 +1,7 @@
+(
+"target" -> "libgfortran-9-dev-mips64-cross"
+"deps" -> { "libgcc-9-dev-mips64-cross"; "libgfortran5-mips64-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

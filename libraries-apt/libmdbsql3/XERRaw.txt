@@ -1,0 +1,7 @@
+(
+"target" -> "libmdbsql3"
+"deps" -> { "libmdb3"; "libc6"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "1.0.0+dfsg-1"
+"url" -> "https://github.com/mdbtools/mdbtools"
+)

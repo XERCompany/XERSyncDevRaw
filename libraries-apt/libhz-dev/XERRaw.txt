@@ -1,0 +1,7 @@
+(
+"target" -> "libhz-dev"
+"deps" -> { "libc6-dev"; "libhz0" }
+"mode" -> "apt"
+"version" -> "0.3.16-7"
+"url" -> "https://code.google.com/archive/p/libhz/"
+)

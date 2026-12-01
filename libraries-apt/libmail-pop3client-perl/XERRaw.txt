@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-pop3client-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.19-1.1"
+"url" -> "https://metacpan.org/release/Mail-POP3Client"
+)

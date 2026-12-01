@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-detection-dev"
+"deps" -> { "libvisp-core-dev"; "libvisp-detection3.5"; "libdmtx-dev"; "libopencv-dev"; "libzbar-dev" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libtcd-dev"
+"deps" -> { "libtcd0" }
+"mode" -> "apt"
+"version" -> "2.2.2-2.1"
+)

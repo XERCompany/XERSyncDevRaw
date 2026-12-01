@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-regex-compat-tdfa-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.95.1.4-8build2"
+"url" -> "http://hub.darcs.net/shelarcy/regex-compat-tdfa"
+)

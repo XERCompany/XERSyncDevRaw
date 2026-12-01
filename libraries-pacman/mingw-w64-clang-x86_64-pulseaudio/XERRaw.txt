@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-pulseaudio"
+"deps" -> { "mingw-w64-clang-x86_64-fftw"; "mingw-w64-clang-x86_64-gdbm"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-libiconv"; "mingw-w64-clang-x86_64-libsndfile"; "mingw-w64-clang-x86_64-libsoxr"; "mingw-w64-clang-x86_64-libltdl"; "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-orc"; "mingw-w64-clang-x86_64-pcre2"; "mingw-w64-clang-x86_64-speexdsp" }
+"mode" -> "pacman"
+"version" -> "17.0-5"
+"url" -> "https://www.freedesktop.org/wiki/Software/PulseAudio/"
+)

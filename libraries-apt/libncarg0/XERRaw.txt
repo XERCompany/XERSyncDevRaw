@@ -1,0 +1,7 @@
+(
+"target" -> "libncarg0"
+"deps" -> { "libc6"; "libcairo2"; "libfreetype6"; "libgdal30"; "libgfortran5"; "libgrib2c0d"; "libhdf4-0-alt"; "libhdf5-103-1"; "libhdfeos0"; "libhe5-hdfeos0"; "liblapack3"; "libnetcdf19"; "libpng16-16"; "libsphere0d"; "libudunits2-0"; "libx11-6"; "libncarg-data" }
+"mode" -> "apt"
+"version" -> "6.6.2-10build2"
+"url" -> "https://www.ncl.ucar.edu/"
+)

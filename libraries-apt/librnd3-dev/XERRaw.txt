@@ -1,0 +1,7 @@
+(
+"target" -> "librnd3-dev"
+"deps" -> { "libc6"; "librnd3"; "libfungw-dev"; "libgenht1-dev" }
+"mode" -> "apt"
+"version" -> "3.1.0-3"
+"url" -> "http://repo.hu/projects/librnd"
+)

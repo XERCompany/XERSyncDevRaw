@@ -1,0 +1,6 @@
+(
+"target" -> "libdebhelper-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "13.6ubuntu1"
+)

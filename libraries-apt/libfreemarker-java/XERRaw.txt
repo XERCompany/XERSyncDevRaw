@@ -1,0 +1,7 @@
+(
+"target" -> "libfreemarker-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.23-11"
+"url" -> "https://github.com/apache/freemarker"
+)

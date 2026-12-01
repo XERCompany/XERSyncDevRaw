@@ -1,0 +1,7 @@
+(
+"target" -> "libwxsvg3"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libcairo2"; "libexif12"; "libexpat1"; "libgcc-s1"; "libglib2.0-0"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libstdc++6"; "libswscale5"; "libwxbase3.0-0v5"; "libwxgtk3.0-gtk3-0v5" }
+"mode" -> "apt"
+"version" -> "2:1.5.23+dfsg-1"
+"url" -> "http://wxsvg.sourceforge.net/"
+)

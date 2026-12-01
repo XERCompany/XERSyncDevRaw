@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pipes-bytestring-prof"
+"deps" -> { "libghc-pipes-bytestring-dev" }
+"mode" -> "apt"
+"version" -> "2.1.6-4build3"
+"url" -> "https://hackage.haskell.org/package/pipes-bytestring"
+)

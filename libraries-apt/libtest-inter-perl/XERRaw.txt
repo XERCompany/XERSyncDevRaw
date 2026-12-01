@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-inter-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.09-1"
+"url" -> "https://metacpan.org/release/Test-Inter"
+)

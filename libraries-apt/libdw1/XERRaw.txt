@@ -1,0 +1,7 @@
+(
+"target" -> "libdw1"
+"deps" -> { "libbz2-1.0"; "libc6"; "libelf1"; "liblzma5" }
+"mode" -> "apt"
+"version" -> "0.186-1ubuntu0.2"
+"url" -> "https://sourceware.org/elfutils/"
+)

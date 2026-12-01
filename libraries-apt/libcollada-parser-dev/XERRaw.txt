@@ -1,0 +1,7 @@
+(
+"target" -> "libcollada-parser-dev"
+"deps" -> { "libcollada-parser1d"; "liburdf-parser-plugin-dev"; "libroscpp-dev"; "libclass-loader-dev"; "liburdfdom-headers-dev"; "libcollada-dom-dev" }
+"mode" -> "apt"
+"version" -> "1.12.13-7"
+"url" -> "https://wiki.ros.org/collada_urdf"
+)

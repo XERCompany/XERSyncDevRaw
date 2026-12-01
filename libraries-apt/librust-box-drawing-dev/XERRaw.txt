@@ -1,0 +1,6 @@
+(
+"target" -> "librust-box-drawing-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.2-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqtpropertybrowser-dev"
+"deps" -> { "libqtpropertybrowser5" }
+"mode" -> "apt"
+"version" -> "5.0.2-3"
+"url" -> "https://camitk.imag.fr/"
+)

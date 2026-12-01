@@ -1,0 +1,7 @@
+(
+"target" -> "libobjc-11-dev-riscv64-cross"
+"deps" -> { "libgcc-11-dev-riscv64-cross"; "libobjc4-riscv64-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-16ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

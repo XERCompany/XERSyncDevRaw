@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-desktopentry-perl"
+"deps" -> { "libfile-basedir-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.22-2"
+"url" -> "https://metacpan.org/release/File-DesktopEntry"
+)

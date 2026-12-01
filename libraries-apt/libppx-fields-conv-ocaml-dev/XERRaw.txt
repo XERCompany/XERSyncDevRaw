@@ -1,0 +1,7 @@
+(
+"target" -> "libppx-fields-conv-ocaml-dev"
+"deps" -> { "libfieldslib-ocaml-dev" }
+"mode" -> "apt"
+"version" -> "0.14.2-1build1"
+"url" -> "https://github.com/janestreet/ppx_fields_conv"
+)

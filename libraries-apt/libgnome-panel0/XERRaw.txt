@@ -1,0 +1,7 @@
+(
+"target" -> "libgnome-panel0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgtk-3-0" }
+"mode" -> "apt"
+"version" -> "1:3.44.0-1ubuntu1"
+"url" -> "https://wiki.gnome.org/Projects/GnomePanel"
+)

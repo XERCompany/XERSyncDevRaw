@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-typedarray-to-buffer"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.0.0-2"
+"url" -> "https://github.com/feross/typedarray-to-buffer"
+)

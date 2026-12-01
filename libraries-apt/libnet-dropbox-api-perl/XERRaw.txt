@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-dropbox-api-perl"
+"deps" -> { "libcommon-sense-perl"; "libdata-random-perl"; "libhttp-message-perl"; "libjson-perl"; "libmouse-perl"; "libnet-oauth-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.9-1.1"
+"url" -> "https://metacpan.org/release/Net-Dropbox-API/"
+)

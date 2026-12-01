@@ -1,0 +1,7 @@
+(
+"target" -> "libstring-glob-permute-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.01-3"
+"url" -> "https://metacpan.org/release/String-Glob-Permute"
+)

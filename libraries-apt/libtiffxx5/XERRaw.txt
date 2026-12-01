@@ -1,0 +1,7 @@
+(
+"target" -> "libtiffxx5"
+"deps" -> { "libc6"; "libstdc++6"; "libtiff5" }
+"mode" -> "apt"
+"version" -> "4.3.0-6ubuntu0.14"
+"url" -> "https://libtiff.gitlab.io/libtiff/"
+)

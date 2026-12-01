@@ -1,0 +1,7 @@
+(
+"target" -> "libosdgpu3.4.4"
+"deps" -> { "libc6"; "libgcc-s1"; "libosdcpu3.4.4"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.4.4-2ubuntu1"
+"url" -> "http://graphics.pixar.com/opensubdiv/"
+)

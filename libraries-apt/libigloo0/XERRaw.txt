@@ -1,0 +1,7 @@
+(
+"target" -> "libigloo0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.9.0-1"
+"url" -> "https://gitlab.xiph.org/xiph/icecast-libigloo"
+)

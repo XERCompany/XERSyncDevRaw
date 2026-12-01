@@ -1,0 +1,7 @@
+(
+"target" -> "libclc-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.0+git20190827-8"
+"url" -> "https://libclc.llvm.org"
+)

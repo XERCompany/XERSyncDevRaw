@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-leaflet-markercluster"
+"deps" -> { "libjs-leaflet.markercluster" }
+"mode" -> "apt"
+"version" -> "1.5.3~dfsg-3"
+"url" -> "https://github.com/Leaflet/Leaflet.markercluster"
+)

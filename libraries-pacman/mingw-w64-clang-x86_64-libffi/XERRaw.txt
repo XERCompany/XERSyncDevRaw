@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libffi"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.8.2-1"
+"url" -> "https://sourceware.org/libffi"
+)

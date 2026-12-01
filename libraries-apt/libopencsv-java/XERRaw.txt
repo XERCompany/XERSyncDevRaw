@@ -1,0 +1,7 @@
+(
+"target" -> "libopencsv-java"
+"deps" -> { "libcommons-beanutils-java"; "libcommons-collections4-java"; "libcommons-lang3-java"; "libcommons-text-java" }
+"mode" -> "apt"
+"version" -> "5.2-1"
+"url" -> "http://opencsv.sf.net"
+)

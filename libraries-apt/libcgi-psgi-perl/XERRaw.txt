@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-psgi-perl"
+"deps" -> { "libcgi-pm-perl" }
+"mode" -> "apt"
+"version" -> "0.15-2.1"
+"url" -> "https://metacpan.org/release/CGI-PSGI"
+)

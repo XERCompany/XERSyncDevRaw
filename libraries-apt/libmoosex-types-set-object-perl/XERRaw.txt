@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-types-set-object-perl"
+"deps" -> { "libmoosex-types-perl"; "libset-object-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.05-2"
+"url" -> "https://metacpan.org/release/MooseX-Types-Set-Object"
+)

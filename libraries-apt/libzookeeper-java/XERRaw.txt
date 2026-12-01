@@ -1,0 +1,7 @@
+(
+"target" -> "libzookeeper-java"
+"deps" -> { "libjline-java"; "liblog4j1.2-java"; "libslf4j-java"; "libxerces2-java" }
+"mode" -> "apt"
+"version" -> "3.4.13-6ubuntu4"
+"url" -> "https://zookeeper.apache.org"
+)

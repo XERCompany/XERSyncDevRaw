@@ -1,0 +1,7 @@
+(
+"target" -> "librust-flate2+libz-sys-dev"
+"deps" -> { "librust-flate2-dev" }
+"mode" -> "apt"
+"version" -> "1.0.22-1"
+"url" -> "https://github.com/rust-lang/flate2-rs"
+)

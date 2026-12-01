@@ -1,0 +1,7 @@
+(
+"target" -> "libws-commons-util-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.1-10"
+"url" -> "http://ws.apache.org/commons/util/"
+)

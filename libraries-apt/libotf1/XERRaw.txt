@@ -1,0 +1,7 @@
+(
+"target" -> "libotf1"
+"deps" -> { "libc6"; "libfreetype6" }
+"mode" -> "apt"
+"version" -> "0.9.16-3build1"
+"url" -> "https://www.nongnu.org/m17n/"
+)

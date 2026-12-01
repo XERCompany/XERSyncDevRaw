@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-overloadinfo-perl"
+"deps" -> { "libmro-compat-perl"; "libpackage-stash-perl" }
+"mode" -> "apt"
+"version" -> "0.007-1"
+"url" -> "https://metacpan.org/release/Devel-OverloadInfo"
+)

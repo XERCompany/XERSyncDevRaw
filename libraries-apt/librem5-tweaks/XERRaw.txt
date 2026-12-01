@@ -1,0 +1,7 @@
+(
+"target" -> "librem5-tweaks"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3"
+"url" -> "https://salsa.debian.org/DebianOnMobile-team/mobile-tweaks"
+)

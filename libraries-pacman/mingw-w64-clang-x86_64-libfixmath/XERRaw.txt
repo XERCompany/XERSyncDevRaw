@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libfixmath"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "r154.d308e46-2"
+"url" -> "https://github.com/PetteriAimonen/libfixmath"
+)

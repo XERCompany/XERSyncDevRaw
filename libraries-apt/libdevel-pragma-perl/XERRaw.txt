@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-pragma-perl"
+"deps" -> { "liblexical-sealrequirehints-perl" }
+"mode" -> "apt"
+"version" -> "1.1.0-1build6"
+"url" -> "https://metacpan.org/release/Devel-Pragma"
+)

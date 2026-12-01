@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-inkt-role-test-kwalitee-perl"
+"deps" -> { "libapp-cpants-lint-perl"; "libdist-inkt-role-test-perl"; "libmoose-perl"; "libtype-tiny-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.002-1.1"
+"url" -> "https://metacpan.org/release/Dist-Inkt-Role-Test-Kwalitee"
+)

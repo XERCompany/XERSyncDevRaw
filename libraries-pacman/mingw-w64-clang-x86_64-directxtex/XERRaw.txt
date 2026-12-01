@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-directxtex"
+"deps" -> { "mingw-w64-clang-x86_64-directx-headers"; "mingw-w64-clang-x86_64-directxmath"; "mingw-w64-clang-x86_64-openexr" }
+"mode" -> "pacman"
+"version" -> "2.0.9-2"
+"url" -> "http://go.microsoft.com/fwlink/?LinkId=248926"
+)

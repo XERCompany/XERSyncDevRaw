@@ -1,0 +1,7 @@
+(
+"target" -> "libparse-recdescent-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.967015+dfsg-2"
+"url" -> "https://metacpan.org/release/Parse-RecDescent/"
+)

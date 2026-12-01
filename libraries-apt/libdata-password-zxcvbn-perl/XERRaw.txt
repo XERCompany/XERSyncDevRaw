@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-password-zxcvbn-perl"
+"deps" -> { "libjson-maybexs-perl"; "liblist-allutils-perl"; "libmodule-runtime-perl"; "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "1.0.4-2"
+"url" -> "https://metacpan.org/release/Data-Password-zxcvbn"
+)

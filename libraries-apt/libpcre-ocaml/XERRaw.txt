@@ -1,0 +1,7 @@
+(
+"target" -> "libpcre-ocaml"
+"deps" -> { "libc6"; "libpcre3" }
+"mode" -> "apt"
+"version" -> "7.5.0-1"
+"url" -> "http://mmottl.github.io/pcre-ocaml/"
+)

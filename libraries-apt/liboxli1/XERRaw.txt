@@ -1,0 +1,7 @@
+(
+"target" -> "liboxli1"
+"deps" -> { "libc6"; "libgcc-s1"; "libgomp1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.1.2+dfsg-10"
+"url" -> "https://khmer.readthedocs.org"
+)

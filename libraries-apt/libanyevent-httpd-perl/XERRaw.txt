@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-httpd-perl"
+"deps" -> { "libanyevent-perl"; "libcommon-sense-perl"; "libobject-event-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.93-5"
+"url" -> "https://metacpan.org/release/AnyEvent-HTTPD"
+)

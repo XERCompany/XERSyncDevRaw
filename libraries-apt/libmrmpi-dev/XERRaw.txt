@@ -1,0 +1,7 @@
+(
+"target" -> "libmrmpi-dev"
+"deps" -> { "libmrmpi1" }
+"mode" -> "apt"
+"version" -> "1.0~20140404-3build1"
+"url" -> "http://mapreduce.sandia.gov/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-live-chart-gtk3"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-libgee" }
+"mode" -> "pacman"
+"version" -> "1.9.1-2"
+"url" -> "https://github.com/lcallarec/live-chart"
+)

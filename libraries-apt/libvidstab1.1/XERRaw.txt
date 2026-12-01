@@ -1,0 +1,7 @@
+(
+"target" -> "libvidstab1.1"
+"deps" -> { "libc6"; "libgomp1" }
+"mode" -> "apt"
+"version" -> "1.1.0-2"
+"url" -> "http://public.hronopik.de/vid.stab/"
+)

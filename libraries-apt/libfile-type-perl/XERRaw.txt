@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-type-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.22-3.1"
+"url" -> "https://metacpan.org/release/File-Type"
+)

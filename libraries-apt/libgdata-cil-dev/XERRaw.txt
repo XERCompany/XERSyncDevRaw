@@ -1,0 +1,7 @@
+(
+"target" -> "libgdata-cil-dev"
+"deps" -> { "libgdata2.1-cil" }
+"mode" -> "apt"
+"version" -> "2.2.0.0+dfsg-1"
+"url" -> "http://code.google.com/p/google-gdata/"
+)

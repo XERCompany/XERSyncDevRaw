@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-scf-perl"
+"deps" -> { "libc6"; "libstaden-read14" }
+"mode" -> "apt"
+"version" -> "1.03-5build2"
+"url" -> "https://metacpan.org/release/Bio-SCF"
+)

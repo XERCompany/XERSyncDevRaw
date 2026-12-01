@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-wai-cors-prof"
+"deps" -> { "libghc-wai-cors-dev" }
+"mode" -> "apt"
+"version" -> "0.2.7-1build2"
+"url" -> "https://github.com/larskuhtz/wai-cors"
+)

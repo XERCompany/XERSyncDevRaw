@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-charset-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.3.7.1-10build2"
+"url" -> "https://github.com/ekmett/charset"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libportal-tests-gtk3"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgstreamer1.0-0"; "libgtk-3-0"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libportal-gtk3-1"; "libportal1" }
+"mode" -> "apt"
+"version" -> "0.6-2"
+"url" -> "https://github.com/flatpak/libportal"
+)

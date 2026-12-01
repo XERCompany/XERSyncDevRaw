@@ -1,0 +1,6 @@
+(
+"target" -> "libsnmpkit-dev"
+"deps" -> { "libsnmpkit2v5"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "0.9-16ubuntu2"
+)

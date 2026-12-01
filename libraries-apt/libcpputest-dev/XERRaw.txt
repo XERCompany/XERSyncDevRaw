@@ -1,0 +1,7 @@
+(
+"target" -> "libcpputest-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.0-2"
+"url" -> "http://cpputest.github.io/"
+)

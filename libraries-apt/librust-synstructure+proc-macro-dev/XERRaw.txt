@@ -1,0 +1,6 @@
+(
+"target" -> "librust-synstructure+proc-macro-dev"
+"deps" -> { "librust-synstructure-dev" }
+"mode" -> "apt"
+"version" -> "0.12.3-2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-spectre-docs"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.9-1"
+"url" -> "https://picturepan2.github.io/spectre/"
+)

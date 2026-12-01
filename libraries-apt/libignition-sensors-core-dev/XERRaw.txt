@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-sensors-core-dev"
+"deps" -> { "libignition-cmake-dev"; "libignition-common-dev"; "libignition-math-dev"; "libignition-msgs-dev"; "libignition-plugin-dev"; "libignition-rendering-ogre1-dev"; "libignition-rendering-ogre2-dev"; "libignition-transport-dev"; "libsdformat-dev"; "libignition-sensors6-6" }
+"mode" -> "apt"
+"version" -> "6.1.0+ds-0ubuntu1"
+"url" -> "https://ignitionrobotics.org/libs/sensors"
+)

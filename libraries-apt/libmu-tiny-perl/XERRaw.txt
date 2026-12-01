@@ -1,0 +1,7 @@
+(
+"target" -> "libmu-tiny-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.000002-2"
+"url" -> "https://metacpan.org/release/Mu-Tiny"
+)

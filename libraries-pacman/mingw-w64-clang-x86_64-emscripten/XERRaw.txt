@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-emscripten"
+"deps" -> { "mingw-w64-clang-x86_64-nodejs"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-rolldown"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "7.0.1-1"
+"url" -> "https://emscripten.org"
+)

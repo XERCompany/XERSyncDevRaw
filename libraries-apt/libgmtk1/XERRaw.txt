@@ -1,0 +1,7 @@
+(
+"target" -> "libgmtk1"
+"deps" -> { "libasound2"; "libc6"; "libcairo2"; "libglib2.0-0"; "libgmlib1"; "libgtk-3-0"; "libpulse-mainloop-glib0"; "libpulse0"; "libgmtk1-data" }
+"mode" -> "apt"
+"version" -> "1.0.9-2ubuntu1"
+"url" -> "http://code.google.com/p/gmtk/"
+)

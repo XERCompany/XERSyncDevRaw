@@ -1,0 +1,7 @@
+(
+"target" -> "libscamperfile0-dev"
+"deps" -> { "libscamperfile0" }
+"mode" -> "apt"
+"version" -> "20191102-1"
+"url" -> "https://www.caida.org/tools/measurement/scamper/"
+)

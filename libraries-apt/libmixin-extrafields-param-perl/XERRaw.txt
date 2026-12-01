@@ -1,0 +1,7 @@
+(
+"target" -> "libmixin-extrafields-param-perl"
+"deps" -> { "libmixin-extrafields-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.020-1.1"
+"url" -> "https://metacpan.org/release/Mixin-ExtraFields-Param/"
+)

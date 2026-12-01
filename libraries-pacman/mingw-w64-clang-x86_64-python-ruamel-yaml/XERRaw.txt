@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-ruamel-yaml"
+"deps" -> { "mingw-w64-clang-x86_64-python-ruamel.yaml.clib" }
+"mode" -> "pacman"
+"version" -> "0.19.1-1"
+"url" -> "https://sourceforge.net/projects/ruamel-yaml/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbpp-raa-dev"
+"deps" -> { "libbpp-raa4"; "libbpp-seq-dev" }
+"mode" -> "apt"
+"version" -> "2.4.1-6"
+"url" -> "http://biopp.univ-montp2.fr/wiki/index.php/Main_Page"
+)

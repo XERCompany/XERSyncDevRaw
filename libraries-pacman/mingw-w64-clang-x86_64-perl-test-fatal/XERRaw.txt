@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-test-fatal"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-try-tiny" }
+"mode" -> "pacman"
+"version" -> "0.019-1"
+"url" -> "https://metacpan.org/dist/Test-Fatal"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqdbm-java"
+"deps" -> { "libc6"; "libqdbm14" }
+"mode" -> "apt"
+"version" -> "1.8.78-11build3"
+"url" -> "https://fallabs.com/qdbm/"
+)

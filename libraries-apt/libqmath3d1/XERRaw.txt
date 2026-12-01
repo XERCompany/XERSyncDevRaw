@@ -1,0 +1,7 @@
+(
+"target" -> "libqmath3d1"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0~1.0-4"
+"url" -> "https://github.com/vpicaver/QMath3d"
+)

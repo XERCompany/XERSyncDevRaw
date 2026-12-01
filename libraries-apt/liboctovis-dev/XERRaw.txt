@@ -1,0 +1,7 @@
+(
+"target" -> "liboctovis-dev"
+"deps" -> { "liboctovis1.9"; "liboctomap-dev" }
+"mode" -> "apt"
+"version" -> "1.9.7+dfsg-3"
+"url" -> "https://octomap.github.io"
+)

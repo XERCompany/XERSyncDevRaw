@@ -1,0 +1,6 @@
+(
+"target" -> "libnet-finger-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.06-6.1"
+)

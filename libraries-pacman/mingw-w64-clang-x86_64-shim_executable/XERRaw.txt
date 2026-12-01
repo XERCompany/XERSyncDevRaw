@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-shim_executable"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.3.r1.g65d5d07-1"
+"url" -> "https://github.com/jphilbert/shim_executable"
+)

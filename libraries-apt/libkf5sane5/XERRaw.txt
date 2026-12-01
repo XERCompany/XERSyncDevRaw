@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5sane5"
+"deps" -> { "libkf5sane-data"; "libc6"; "libkf5i18n5"; "libkf5textwidgets5"; "libkf5wallet-bin"; "libkf5wallet5"; "libkf5widgetsaddons5"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libsane1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "21.12.3-0ubuntu1"
+"url" -> "https://invent.kde.org/graphics/libksane"
+)

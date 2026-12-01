@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-ui-theme-vader"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.12.1+dfsg-1"
+"url" -> "http://jqueryui.com/"
+)

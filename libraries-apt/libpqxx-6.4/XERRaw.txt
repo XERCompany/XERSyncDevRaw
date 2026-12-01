@@ -1,0 +1,7 @@
+(
+"target" -> "libpqxx-6.4"
+"deps" -> { "libc6"; "libgcc-s1"; "libpq5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.4.5-2build1"
+"url" -> "https://github.com/jtv/libpqxx/"
+)

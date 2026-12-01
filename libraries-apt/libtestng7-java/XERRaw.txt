@@ -1,0 +1,7 @@
+(
+"target" -> "libtestng7-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "7.5~us1-0ubuntu1~22.04"
+"url" -> "http://testng.org"
+)

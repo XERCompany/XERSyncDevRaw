@@ -1,0 +1,6 @@
+(
+"target" -> "librust-fxhash-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.1-1"
+)

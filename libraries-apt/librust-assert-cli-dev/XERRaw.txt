@@ -1,0 +1,7 @@
+(
+"target" -> "librust-assert-cli-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.3-2build1"
+"url" -> "https://github.com/assert-rs/assert_cli"
+)

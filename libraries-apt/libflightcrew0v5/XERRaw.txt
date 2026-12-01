@@ -1,0 +1,7 @@
+(
+"target" -> "libflightcrew0v5"
+"deps" -> { "libboost-filesystem1.74.0"; "libboost-thread1.74.0"; "libc6"; "libgcc-s1"; "libstdc++6"; "libxerces-c3.2" }
+"mode" -> "apt"
+"version" -> "0.9.3+dfsg-1build7"
+"url" -> "https://github.com/Sigil-Ebook/flightcrew"
+)

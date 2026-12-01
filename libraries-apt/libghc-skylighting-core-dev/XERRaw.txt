@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-skylighting-core-dev"
+"deps" -> { "libc6"; "libgmp10"; "libpcre3" }
+"mode" -> "apt"
+"version" -> "0.8.5-1build1"
+"url" -> "https://github.com/jgm/skylighting"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libiv-unidraw2"
+"deps" -> { "libace-7.0.6"; "libc6"; "libgcc-s1"; "libiv2"; "libstdc++6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "2.0.11d.a1-1build1"
+"url" -> "http://www.ivtools.org"
+)

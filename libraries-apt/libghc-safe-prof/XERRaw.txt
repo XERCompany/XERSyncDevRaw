@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-safe-prof"
+"deps" -> { "libghc-safe-dev" }
+"mode" -> "apt"
+"version" -> "0.3.19-1build1"
+"url" -> "https://github.com/ndmitchell/safe#readme"
+)

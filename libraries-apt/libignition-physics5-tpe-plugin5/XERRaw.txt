@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-physics5-tpe-plugin5"
+"deps" -> { "libc6"; "libgcc-s1"; "libignition-common4-4"; "libignition-common4-profiler4"; "libignition-math6-6"; "libignition-physics5-5"; "libignition-physics5-tpelib5"; "libsdformat12-12"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.1.0+ds1-4ubuntu1"
+"url" -> "http://ignitionrobotics.org/libs/physics"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-mime-encodings-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.315-2"
+"url" -> "https://metacpan.org/release/Email-MIME-Encodings"
+)

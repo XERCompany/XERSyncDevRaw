@@ -1,0 +1,7 @@
+(
+"target" -> "liblog4c3"
+"deps" -> { "libc6"; "libexpat1" }
+"mode" -> "apt"
+"version" -> "1.2.4-2"
+"url" -> "http://log4c.sourceforge.net"
+)

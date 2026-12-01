@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalystx-simplelogin-perl"
+"deps" -> { "libcatalyst-action-renderview-perl"; "libcatalyst-action-rest-perl"; "libcatalyst-actionrole-acl-perl"; "libcatalyst-perl"; "libcatalyst-plugin-authentication-perl"; "libcatalyst-plugin-session-perl"; "libcatalyst-plugin-session-state-cookie-perl"; "libcatalyst-view-tt-perl"; "libcatalystx-component-traits-perl"; "libcatalystx-injectcomponent-perl"; "libhtml-formhandler-perl"; "libmoose-perl"; "libmoosex-methodattributes-perl"; "libmoosex-relatedclassroles-perl"; "libmoosex-types-common-perl"; "libmoosex-types-perl"; "libnamespace-autoclean-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.21-1"
+"url" -> "https://metacpan.org/release/CatalystX-SimpleLogin"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsoap-lite-perl"
+"deps" -> { "libclass-inspector-perl"; "libfcgi-perl"; "libhttp-daemon-perl"; "libio-sessiondata-perl"; "libio-socket-ssl-perl"; "libio-stringy-perl"; "liblwp-protocol-https-perl"; "libmime-tools-perl"; "libossp-uuid-perl"; "libtask-weaken-perl"; "liburi-perl"; "libwww-perl"; "libxml-parser-perl" }
+"mode" -> "apt"
+"version" -> "1.27-1"
+"url" -> "https://sourceforge.net/projects/soaplite/"
+)

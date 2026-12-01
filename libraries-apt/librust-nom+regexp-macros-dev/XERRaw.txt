@@ -1,0 +1,6 @@
+(
+"target" -> "librust-nom+regexp-macros-dev"
+"deps" -> { "librust-nom-dev"; "librust-nom+regexp-dev" }
+"mode" -> "apt"
+"version" -> "5.0.1-4"
+)

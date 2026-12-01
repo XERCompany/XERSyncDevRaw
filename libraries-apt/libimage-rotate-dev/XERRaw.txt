@@ -1,0 +1,7 @@
+(
+"target" -> "libimage-rotate-dev"
+"deps" -> { "libcv-bridge-dev"; "libdynamic-reconfigure-config-init-mutex-dev"; "libimage-rotate0d"; "libimage-transport-dev"; "libnodelet-dev"; "libtf2-geometry-msgs-dev"; "libtf2-ros-dev" }
+"mode" -> "apt"
+"version" -> "1.16.0-2"
+"url" -> "https://wiki.ros.org/image_pipeline"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-nicedump-perl"
+"deps" -> { "libdata-dump-perl"; "libsafe-isa-perl"; "libtest-simple-perl" }
+"mode" -> "apt"
+"version" -> "1.0.1-2"
+"url" -> "https://metacpan.org/release/Test-NiceDump"
+)

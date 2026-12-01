@@ -1,0 +1,7 @@
+(
+"target" -> "libvideo-fourcc-info-perl"
+"deps" -> { "libdatetime-perl"; "libdbd-sqlite3-perl"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "1.005-4"
+"url" -> "https://metacpan.org/release/Video-FourCC-Info"
+)

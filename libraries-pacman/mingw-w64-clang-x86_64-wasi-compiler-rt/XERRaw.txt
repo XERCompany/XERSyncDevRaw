@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-wasi-compiler-rt"
+"deps" -> { "mingw-w64-clang-x86_64-wasi-libc" }
+"mode" -> "pacman"
+"version" -> "23.1.5-2"
+"url" -> "https://compiler-rt.llvm.org/"
+)

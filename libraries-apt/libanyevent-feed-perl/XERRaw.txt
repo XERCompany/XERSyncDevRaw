@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-feed-perl"
+"deps" -> { "libanyevent-http-perl"; "libanyevent-perl"; "libxml-feed-perl" }
+"mode" -> "apt"
+"version" -> "0.3-2"
+"url" -> "https://metacpan.org/release/AnyEvent-Feed"
+)

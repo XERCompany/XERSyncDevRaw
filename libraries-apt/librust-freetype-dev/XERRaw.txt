@@ -1,0 +1,6 @@
+(
+"target" -> "librust-freetype-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.0-4"
+)

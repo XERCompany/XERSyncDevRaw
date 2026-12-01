@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-simile-timeline"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.0+dfsg1-7"
+"url" -> "https://www.simile-widgets.org/"
+)

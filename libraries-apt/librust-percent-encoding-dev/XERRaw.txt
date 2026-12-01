@@ -1,0 +1,6 @@
+(
+"target" -> "librust-percent-encoding-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.0-2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgphoto2-6"
+"deps" -> { "libc6"; "libcurl4"; "libexif12"; "libgd3"; "libgphoto2-port12"; "libjpeg8"; "libltdl7"; "libxml2" }
+"mode" -> "apt"
+"version" -> "2.5.27-1ubuntu0.2"
+"url" -> "https://github.com/gphoto/libgphoto2/"
+)

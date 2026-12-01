@@ -1,0 +1,7 @@
+(
+"target" -> "libdynamite-dev"
+"deps" -> { "libdynamite0" }
+"mode" -> "apt"
+"version" -> "0.1.1-2build1"
+"url" -> "http://sourceforge.net/projects/synce"
+)

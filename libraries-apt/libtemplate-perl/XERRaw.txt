@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-perl"
+"deps" -> { "libc6"; "libappconfig-perl" }
+"mode" -> "apt"
+"version" -> "2.27-1ubuntu0.22.04.1"
+"url" -> "https://metacpan.org/release/Template-Toolkit"
+)

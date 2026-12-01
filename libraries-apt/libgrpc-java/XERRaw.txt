@@ -1,0 +1,7 @@
+(
+"target" -> "libgrpc-java"
+"deps" -> { "libopencensus-java" }
+"mode" -> "apt"
+"version" -> "1.26.0+ds-1"
+"url" -> "https://github.com/grpc/grpc-java"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-tracemessages-perl"
+"deps" -> { "libhtml-fromtext-perl" }
+"mode" -> "apt"
+"version" -> "1.4-5"
+"url" -> "https://metacpan.org/release/Log-TraceMessages"
+)

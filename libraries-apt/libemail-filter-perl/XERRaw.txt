@@ -1,0 +1,7 @@
+(
+"target" -> "libemail-filter-perl"
+"deps" -> { "libclass-trigger-perl"; "libemail-localdelivery-perl"; "libemail-simple-perl"; "libipc-run-perl" }
+"mode" -> "apt"
+"version" -> "1.034-1.1"
+"url" -> "https://metacpan.org/release/Email-Filter"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libt3widget-dev"
+"deps" -> { "libt3widget2"; "libtranscript-dev"; "libunistring-dev"; "libt3key-dev"; "libt3window-dev"; "libpcre2-dev" }
+"mode" -> "apt"
+"version" -> "1.2.0-1build1"
+"url" -> "https://os.ghalkes.nl/t3/libt3widget.html"
+)

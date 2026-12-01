@@ -1,0 +1,7 @@
+(
+"target" -> "libbson-dev"
+"deps" -> { "libbson-1.0-0" }
+"mode" -> "apt"
+"version" -> "1.21.0-1build1"
+"url" -> "https://github.com/mongodb/mongo-c-driver"
+)

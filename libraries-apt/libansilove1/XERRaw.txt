@@ -1,0 +1,7 @@
+(
+"target" -> "libansilove1"
+"deps" -> { "libc6"; "libgd3" }
+"mode" -> "apt"
+"version" -> "1.2.8-1"
+"url" -> "https://github.com/ansilove/libansilove"
+)

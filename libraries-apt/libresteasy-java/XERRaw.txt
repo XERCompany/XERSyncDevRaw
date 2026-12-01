@@ -1,0 +1,7 @@
+(
+"target" -> "libresteasy-java"
+"deps" -> { "libcommons-io-java"; "libgeronimo-validation-1.1-spec-java"; "libhttpclient-java"; "libjackson-json-java"; "libjaxb-api-java"; "libjaxb-java"; "libjaxrs-api-java"; "libjboss-logging-java"; "libjboss-logging-tools-java"; "libjettison-java"; "libreactive-streams-java"; "libservlet3.1-java"; "libyaml-snake-java" }
+"mode" -> "apt"
+"version" -> "3.6.2-2"
+"url" -> "http://rest-easy.org"
+)

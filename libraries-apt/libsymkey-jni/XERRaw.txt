@@ -1,0 +1,7 @@
+(
+"target" -> "libsymkey-jni"
+"deps" -> { "libc6"; "libgcc-s1"; "libnspr4"; "libnss3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "11.0.0-1"
+"url" -> "http://pki.fedoraproject.org"
+)

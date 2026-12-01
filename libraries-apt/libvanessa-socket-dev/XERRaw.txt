@@ -1,0 +1,7 @@
+(
+"target" -> "libvanessa-socket-dev"
+"deps" -> { "libvanessa-socket2"; "libvanessa-logger-dev" }
+"mode" -> "apt"
+"version" -> "0.0.13-1build1"
+"url" -> "http://horms.net/projects/vanessa/"
+)

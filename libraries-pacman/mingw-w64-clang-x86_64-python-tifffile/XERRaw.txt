@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-tifffile"
+"deps" -> { "mingw-w64-clang-x86_64-python-numpy" }
+"mode" -> "pacman"
+"version" -> "2026.11.26-1"
+"url" -> "https://github.com/cgohlke/tifffile"
+)

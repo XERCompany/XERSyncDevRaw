@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-model-lcdproc-perl"
+"deps" -> { "libconfig-model-perl"; "libdpkg-perl"; "libexception-class-perl"; "liblog-log4perl-perl"; "libmouse-perl"; "libmousex-nativetraits-perl" }
+"mode" -> "apt"
+"version" -> "2.053-1"
+"url" -> "https://metacpan.org/release/Config-Model-LcdProc"
+)

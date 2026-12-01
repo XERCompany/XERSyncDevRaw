@@ -1,0 +1,7 @@
+(
+"target" -> "libglew2.2"
+"deps" -> { "libgl1" }
+"mode" -> "apt"
+"version" -> "2.2.0-4"
+"url" -> "http://glew.sourceforge.net"
+)

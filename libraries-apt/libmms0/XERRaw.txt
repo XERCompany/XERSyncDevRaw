@@ -1,0 +1,7 @@
+(
+"target" -> "libmms0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.6.4-3"
+"url" -> "http://libmms.sourceforge.net/"
+)

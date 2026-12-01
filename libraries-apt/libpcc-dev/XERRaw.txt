@@ -1,0 +1,7 @@
+(
+"target" -> "libpcc-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.0~DEVEL+20200614-1"
+"url" -> "http://pcc.ludd.ltu.se/"
+)

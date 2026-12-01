@@ -1,0 +1,7 @@
+(
+"target" -> "liboggkate1"
+"deps" -> { "libc6"; "libkate1" }
+"mode" -> "apt"
+"version" -> "0.4.1-11build1"
+"url" -> "https://code.google.com/p/libkate/"
+)

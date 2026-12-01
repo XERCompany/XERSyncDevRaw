@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-gui3.5"
+"deps" -> { "libc6"; "libgcc-s1"; "libopencv-core4.5d"; "libopencv-highgui4.5d"; "libopencv-imgproc4.5d"; "libstdc++6"; "libvisp-core3.5"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-reflow-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.17-1build5"
+"url" -> "https://metacpan.org/release/Text-Reflow"
+)

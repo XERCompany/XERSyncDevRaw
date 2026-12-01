@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5bluezqt-dev"
+"deps" -> { "libkf5bluezqt6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/bluez-qt"
+)

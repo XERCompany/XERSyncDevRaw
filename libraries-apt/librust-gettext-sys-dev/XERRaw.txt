@@ -1,0 +1,6 @@
+(
+"target" -> "librust-gettext-sys-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.19.8-2"
+)

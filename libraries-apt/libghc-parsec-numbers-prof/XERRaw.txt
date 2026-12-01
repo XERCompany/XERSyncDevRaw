@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-parsec-numbers-prof"
+"deps" -> { "libghc-parsec-numbers-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0-3build2"
+"url" -> "https://hackage.haskell.org/package/parsec-numbers"
+)

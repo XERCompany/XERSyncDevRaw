@@ -1,0 +1,7 @@
+(
+"target" -> "librust-strsim-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.3-1"
+"url" -> "https://github.com/dguo/strsim-rs"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libatasmart-dev"
+"deps" -> { "libatasmart4" }
+"mode" -> "apt"
+"version" -> "0.19-5build2"
+"url" -> "http://0pointer.de/blog/projects/being-smart.html"
+)

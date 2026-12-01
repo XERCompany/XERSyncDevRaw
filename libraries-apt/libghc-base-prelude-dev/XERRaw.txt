@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-base-prelude-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.3-2build2"
+"url" -> "https://github.com/nikita-volkov/base-prelude"
+)

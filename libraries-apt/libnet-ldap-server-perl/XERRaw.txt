@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-ldap-server-perl"
+"deps" -> { "libnet-ldap-perl"; "libconvert-asn1-perl" }
+"mode" -> "apt"
+"version" -> "0.43-1"
+"url" -> "https://metacpan.org/release/Net-LDAP-Server"
+)

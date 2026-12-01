@@ -1,0 +1,7 @@
+(
+"target" -> "librest-application-perl"
+"deps" -> { "libcgi-pm-perl"; "libtie-ixhash-perl" }
+"mode" -> "apt"
+"version" -> "0.992-4"
+"url" -> "https://metacpan.org/release/REST-Application"
+)

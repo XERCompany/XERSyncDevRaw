@@ -1,0 +1,7 @@
+(
+"target" -> "libmecab-dev"
+"deps" -> { "libmecab2" }
+"mode" -> "apt"
+"version" -> "0.996-14build9"
+"url" -> "https://taku910.github.io/mecab/"
+)

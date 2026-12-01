@@ -1,0 +1,7 @@
+(
+"target" -> "librepo0"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libglib2.0-0"; "libgpgme11"; "libssl3"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1.12.1-4build2"
+"url" -> "https://github.com/rpm-software-management/librepo"
+)

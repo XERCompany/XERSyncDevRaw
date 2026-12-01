@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cryptohash-md5-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.11.100.1-6build2"
+"url" -> "https://github.com/hvr/cryptohash-md5"
+)

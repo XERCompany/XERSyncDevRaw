@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-x11-xft-prof"
+"deps" -> { "libghc-x11-xft-dev" }
+"mode" -> "apt"
+"version" -> "0.3.1-14build2"
+"url" -> "https://hackage.haskell.org/package/X11-xft"
+)

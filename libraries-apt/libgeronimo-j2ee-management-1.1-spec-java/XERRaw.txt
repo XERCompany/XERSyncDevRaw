@@ -1,0 +1,7 @@
+(
+"target" -> "libgeronimo-j2ee-management-1.1-spec-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.1-1.1"
+"url" -> "http://geronimo.apache.org"
+)

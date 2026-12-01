@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-br-ids-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0022-1.1"
+"url" -> "http://search.cpan.org/dist/Business-BR-Ids/"
+)

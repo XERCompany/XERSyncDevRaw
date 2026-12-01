@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-avr-libc"
+"deps" -> { "mingw-w64-clang-x86_64-avr-gcc" }
+"mode" -> "pacman"
+"version" -> "2.3.2-1"
+"url" -> "https://github.com/avrdudes/avr-libc"
+)

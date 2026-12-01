@@ -1,0 +1,7 @@
+(
+"target" -> "libtype-tie-perl"
+"deps" -> { "libexporter-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.015-1"
+"url" -> "https://metacpan.org/release/Type-Tie"
+)

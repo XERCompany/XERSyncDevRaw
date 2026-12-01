@@ -1,0 +1,7 @@
+(
+"target" -> "libcsv3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.0.3+dfsg-5"
+"url" -> "https://github.com/rgamble/libcsv"
+)

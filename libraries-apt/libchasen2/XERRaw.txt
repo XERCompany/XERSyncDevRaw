@@ -1,0 +1,7 @@
+(
+"target" -> "libchasen2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.4.5-44build1"
+"url" -> "https://chasen-legacy.osdn.jp/"
+)

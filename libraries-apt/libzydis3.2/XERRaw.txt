@@ -1,0 +1,7 @@
+(
+"target" -> "libzydis3.2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.2.1-5"
+"url" -> "https://zydis.re"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwiki-toolkit-plugin-json-perl"
+"deps" -> { "libjson-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.05-1.1"
+"url" -> "http://search.cpan.org/dist/Wiki-Toolkit-Plugin-JSON/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-ssleay-perl"
+"deps" -> { "libc6"; "libssl3"; "libbytes-random-secure-perl" }
+"mode" -> "apt"
+"version" -> "0.73.06-1build6"
+"url" -> "https://metacpan.org/release/Crypt-SSLeay"
+)

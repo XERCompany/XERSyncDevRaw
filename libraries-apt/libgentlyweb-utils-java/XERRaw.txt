@@ -1,0 +1,7 @@
+(
+"target" -> "libgentlyweb-utils-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.5-2"
+"url" -> "http://josql.sourceforge.net/"
+)

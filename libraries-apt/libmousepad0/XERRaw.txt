@@ -1,0 +1,7 @@
+(
+"target" -> "libmousepad0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgtk-3-0"; "libgtksourceview-4-0"; "libpango-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.5.8-1"
+"url" -> "https://docs.xfce.org/apps/mousepad/start"
+)

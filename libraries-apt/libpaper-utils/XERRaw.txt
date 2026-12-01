@@ -1,0 +1,6 @@
+(
+"target" -> "libpaper-utils"
+"deps" -> { "libc6"; "libpaper1" }
+"mode" -> "apt"
+"version" -> "1.1.28build2"
+)

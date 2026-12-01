@@ -1,0 +1,7 @@
+(
+"target" -> "libmessage-passing-perl"
+"deps" -> { "libanyevent-handle-udp-perl"; "libanyevent-perl"; "libconfig-any-perl"; "libdatetime-perl"; "libjson-maybexs-perl"; "libmodule-runtime-perl"; "libmoo-perl"; "libmoox-options-perl"; "libmoox-types-mooselike-perl"; "libnamespace-clean-perl"; "libpackage-variant-perl"; "libstring-rewriteprefix-perl"; "libsys-hostname-long-perl"; "libtask-weaken-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.117-1"
+"url" -> "https://metacpan.org/release/Message-Passing"
+)

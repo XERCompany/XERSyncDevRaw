@@ -1,0 +1,7 @@
+(
+"target" -> "libmalai-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0+ds1-2"
+"url" -> "http://latexdraw.sourceforge.net/"
+)

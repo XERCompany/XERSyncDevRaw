@@ -1,0 +1,7 @@
+(
+"target" -> "libkpimimportwizard-dev"
+"deps" -> { "libkf5mailtransport-dev"; "libkpimimportwizard5" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

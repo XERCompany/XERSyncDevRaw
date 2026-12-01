@@ -1,0 +1,7 @@
+(
+"target" -> "libxstr-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.1-23build3"
+"url" -> "http://projects.camlcity.org/projects/xstr.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libzck-dev"
+"deps" -> { "libzck1"; "libzstd-dev" }
+"mode" -> "apt"
+"version" -> "1.1.16+ds1-1"
+"url" -> "https://github.com/zchunk/zchunk"
+)

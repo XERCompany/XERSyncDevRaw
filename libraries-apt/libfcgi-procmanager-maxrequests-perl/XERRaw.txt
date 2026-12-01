@@ -1,0 +1,7 @@
+(
+"target" -> "libfcgi-procmanager-maxrequests-perl"
+"deps" -> { "libfcgi-procmanager-perl" }
+"mode" -> "apt"
+"version" -> "0.2-1.1"
+"url" -> "http://search.cpan.org/dist/FCGI-ProcManager-MaxRequests/"
+)

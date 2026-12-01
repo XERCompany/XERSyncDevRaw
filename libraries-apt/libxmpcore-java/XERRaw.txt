@@ -1,0 +1,7 @@
+(
+"target" -> "libxmpcore-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.1.3-1"
+"url" -> "http://www.adobe.com/devnet/xmp.html"
+)

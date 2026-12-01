@@ -1,0 +1,7 @@
+(
+"target" -> "libbiojava5-java"
+"deps" -> { "libactivation-java"; "libciftools-java"; "libcommons-codec-java"; "libcommons-math-java"; "libguava-java"; "libitext5-java"; "libjaxb-api-java"; "libjaxb-java"; "libjgrapht-java"; "libjson-simple-java"; "liblog4j2-java"; "libmmtf-java"; "libslf4j-java"; "libvecmath-java"; "libjmol-java" }
+"mode" -> "apt"
+"version" -> "5.4.0+dfsg-3"
+"url" -> "https://www.biojava.org"
+)

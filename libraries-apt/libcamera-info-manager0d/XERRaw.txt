@@ -1,0 +1,7 @@
+(
+"target" -> "libcamera-info-manager0d"
+"deps" -> { "libc6"; "libcamera-calibration-parsers0d"; "libgcc-s1"; "librosconsole3d"; "libroscpp-serialization0d"; "libroscpp4d"; "libroslib0d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.12.0-9build4"
+"url" -> "https://wiki.ros.org/image_common"
+)

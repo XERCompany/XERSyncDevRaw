@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-metar-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.15-2.1"
+"url" -> "https://metacpan.org/release/Geo-METAR"
+)

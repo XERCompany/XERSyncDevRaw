@@ -1,0 +1,7 @@
+(
+"target" -> "libsharp0"
+"deps" -> { "libc6"; "libgomp1" }
+"mode" -> "apt"
+"version" -> "1.0.0-2"
+"url" -> "https://healpix.sourceforge.net"
+)

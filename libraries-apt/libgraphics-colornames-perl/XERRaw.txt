@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphics-colornames-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.5.0-3"
+"url" -> "https://metacpan.org/release/Graphics-ColorNames"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-jar-plugin-java"
+"deps" -> { "libmaven-archiver-java"; "libmaven-file-management-java"; "libmaven-shared-utils-java"; "libmaven3-core-java"; "libplexus-archiver-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "3.1.2-1"
+"url" -> "http://maven.apache.org/plugins/maven-jar-plugin/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsolvext1"
+"deps" -> { "libbz2-1.0"; "libc6"; "libexpat1"; "liblzma5"; "librpm9"; "librpmio9"; "libsolv1" }
+"mode" -> "apt"
+"version" -> "0.7.20-1build2"
+"url" -> "https://github.com/openSUSE/libsolv"
+)

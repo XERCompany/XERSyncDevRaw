@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-install-extratests-perl"
+"deps" -> { "libmodule-install-perl" }
+"mode" -> "apt"
+"version" -> "0.008-2"
+"url" -> "http://search.cpan.org/dist/Module-Install-ExtraTests/"
+)

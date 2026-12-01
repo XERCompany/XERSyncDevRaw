@@ -1,0 +1,7 @@
+(
+"target" -> "libow-3.2-4"
+"deps" -> { "libavahi-client3"; "libavahi-common3"; "libc6"; "libftdi1-2"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "3.2p4+dfsg1-4build5"
+"url" -> "http://owfs.org/"
+)

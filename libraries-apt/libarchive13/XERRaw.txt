@@ -1,0 +1,7 @@
+(
+"target" -> "libarchive13"
+"deps" -> { "libacl1"; "libbz2-1.0"; "libc6"; "liblz4-1"; "liblzma5"; "libnettle8"; "libxml2"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "3.6.0-1ubuntu1.9"
+"url" -> "https://www.libarchive.org/"
+)

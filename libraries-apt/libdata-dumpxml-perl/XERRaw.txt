@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-dumpxml-perl"
+"deps" -> { "libarray-refelem-perl"; "libxml-parser-perl" }
+"mode" -> "apt"
+"version" -> "1.06-2"
+"url" -> "https://metacpan.org/release/Data-DumpXML"
+)

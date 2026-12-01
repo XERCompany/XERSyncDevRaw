@@ -1,0 +1,7 @@
+(
+"target" -> "libhdfeos-dev"
+"deps" -> { "libhdfeos0" }
+"mode" -> "apt"
+"version" -> "2.20v1.00-1build1"
+"url" -> "http://www.hdfeos.org"
+)

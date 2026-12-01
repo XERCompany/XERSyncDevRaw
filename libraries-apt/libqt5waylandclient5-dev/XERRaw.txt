@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5waylandclient5-dev"
+"deps" -> { "libqt5waylandclient5" }
+"mode" -> "apt"
+"version" -> "5.15.3-1"
+"url" -> "http://qt-project.org/"
+)

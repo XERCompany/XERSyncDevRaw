@@ -1,0 +1,7 @@
+(
+"target" -> "libopenigtlink-dev"
+"deps" -> { "libopenigtlink1.11" }
+"mode" -> "apt"
+"version" -> "1.11.0-4build1"
+"url" -> "http://openigtlink.org"
+)

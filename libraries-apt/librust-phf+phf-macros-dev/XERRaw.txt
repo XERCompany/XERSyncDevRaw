@@ -1,0 +1,6 @@
+(
+"target" -> "librust-phf+phf-macros-dev"
+"deps" -> { "librust-phf-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0-2"
+)

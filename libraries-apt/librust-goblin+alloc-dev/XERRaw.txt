@@ -1,0 +1,6 @@
+(
+"target" -> "librust-goblin+alloc-dev"
+"deps" -> { "librust-goblin-dev" }
+"mode" -> "apt"
+"version" -> "0.2.1-4"
+)

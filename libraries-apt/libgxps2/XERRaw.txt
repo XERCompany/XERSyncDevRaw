@@ -1,0 +1,7 @@
+(
+"target" -> "libgxps2"
+"deps" -> { "libarchive13"; "libc6"; "libcairo2"; "libfreetype6"; "libglib2.0-0"; "libjpeg8"; "liblcms2-2"; "libpng16-16"; "libtiff5" }
+"mode" -> "apt"
+"version" -> "0.3.2-2"
+"url" -> "https://wiki.gnome.org/libgxps"
+)

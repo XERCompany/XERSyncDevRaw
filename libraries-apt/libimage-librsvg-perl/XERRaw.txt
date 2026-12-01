@@ -1,0 +1,7 @@
+(
+"target" -> "libimage-librsvg-perl"
+"deps" -> { "libc6"; "librsvg2-2"; "librsvg2-common" }
+"mode" -> "apt"
+"version" -> "0.07-9build1"
+"url" -> "https://metacpan.org/release/Image-LibRSVG"
+)

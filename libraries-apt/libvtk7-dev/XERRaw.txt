@@ -1,0 +1,7 @@
+(
+"target" -> "libvtk7-dev"
+"deps" -> { "libavcodec-dev"; "libavformat-dev"; "libavutil-dev"; "libc6-dev"; "libeigen3-dev"; "libfreetype6-dev"; "libgdal-dev"; "libgl1-mesa-dev"; "libgl2ps-dev"; "libglew-dev"; "libglu1-mesa-dev"; "libhdf5-mpi-dev"; "libjpeg-dev"; "libjsoncpp-dev"; "libnetcdf-dev"; "libnetcdf-cxx-legacy-dev"; "libogg-dev"; "libpng-dev"; "libpq-dev"; "libproj-dev"; "libpython3-dev"; "libswscale-dev"; "libtheora-dev"; "libtiff-dev"; "libvtk7.1p"; "libvtk7-java"; "libx11-dev"; "libxft-dev"; "libxml2-dev"; "libxss-dev"; "libxt-dev" }
+"mode" -> "apt"
+"version" -> "7.1.1+dfsg2-10.1build1"
+"url" -> "http://www.vtk.org/"
+)

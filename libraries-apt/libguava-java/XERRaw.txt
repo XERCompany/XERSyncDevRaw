@@ -1,0 +1,7 @@
+(
+"target" -> "libguava-java"
+"deps" -> { "libatinject-jsr330-api-java"; "libjsr305-java" }
+"mode" -> "apt"
+"version" -> "29.0-6"
+"url" -> "https://github.com/google/guava"
+)

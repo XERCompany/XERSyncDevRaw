@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-record-perl"
+"deps" -> { "libsub-uplevel-perl" }
+"mode" -> "apt"
+"version" -> "0.02-4.1"
+"url" -> "http://search.cpan.org/dist/Data-Record/"
+)

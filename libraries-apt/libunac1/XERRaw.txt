@@ -1,0 +1,6 @@
+(
+"target" -> "libunac1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.8.0-10"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtruffle-dsl-processor-java"
+"deps" -> { "libtruffle-java" }
+"mode" -> "apt"
+"version" -> "0.6-2.1"
+"url" -> "http://openjdk.java.net/projects/graal"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsnmp-mib-compiler-perl"
+"deps" -> { "libdata-compare-perl" }
+"mode" -> "apt"
+"version" -> "0.06-3"
+"url" -> "https://metacpan.org/release/SNMP-MIB-Compiler"
+)

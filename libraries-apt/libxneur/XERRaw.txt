@@ -1,0 +1,7 @@
+(
+"target" -> "libxneur"
+"deps" -> { "libc6"; "libenchant-2-2"; "libglib2.0-0"; "libgstreamer1.0-0"; "libnotify4"; "libpcre3"; "libx11-6"; "libxi6"; "libxosd2"; "libxtst6" }
+"mode" -> "apt"
+"version" -> "0.20.0-3"
+"url" -> "https://xneur.ru"
+)

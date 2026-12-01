@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-downsample-largesttrianglethreebuckets-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.00-2.1"
+"url" -> "https://metacpan.org/release/Data-DownSample-LargestTriangleThreeBuckets"
+)

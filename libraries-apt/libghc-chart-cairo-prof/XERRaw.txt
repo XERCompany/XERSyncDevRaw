@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-chart-cairo-prof"
+"deps" -> { "libghc-chart-cairo-dev" }
+"mode" -> "apt"
+"version" -> "1.9.3-1build3"
+"url" -> "https://github.com/timbod7/haskell-chart/wiki"
+)

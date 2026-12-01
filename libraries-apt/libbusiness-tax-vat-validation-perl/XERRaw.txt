@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-tax-vat-validation-perl"
+"deps" -> { "libhttp-message-perl"; "libjson-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.21-1"
+"url" -> "https://metacpan.org/release/Business-Tax-VAT-Validation"
+)

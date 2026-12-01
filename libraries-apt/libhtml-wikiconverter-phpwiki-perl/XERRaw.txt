@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-wikiconverter-phpwiki-perl"
+"deps" -> { "libhtml-wikiconverter-perl" }
+"mode" -> "apt"
+"version" -> "0.51-3"
+"url" -> "https://metacpan.org/release/HTML-WikiConverter-PhpWiki"
+)

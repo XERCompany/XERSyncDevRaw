@@ -1,0 +1,7 @@
+(
+"target" -> "libgrengine-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0.0+dfsg-2"
+"url" -> "https://www.artecat.ch/grengine/"
+)

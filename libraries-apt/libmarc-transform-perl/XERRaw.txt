@@ -1,0 +1,7 @@
+(
+"target" -> "libmarc-transform-perl"
+"deps" -> { "libmarc-record-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.003009-1"
+"url" -> "https://metacpan.org/release/MARC-Transform"
+)

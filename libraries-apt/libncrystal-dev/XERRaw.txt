@@ -1,0 +1,7 @@
+(
+"target" -> "libncrystal-dev"
+"deps" -> { "libncrystal1" }
+"mode" -> "apt"
+"version" -> "2.7.3+ds1-4"
+"url" -> "https://mctools.github.io/ncrystal/"
+)

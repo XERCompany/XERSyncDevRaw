@@ -1,0 +1,7 @@
+(
+"target" -> "libgo-10-dev-arm64-cross"
+"deps" -> { "libgcc-10-dev-arm64-cross"; "libgo16-arm64-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-8ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-negotiate-perl"
+"deps" -> { "libhttp-message-perl" }
+"mode" -> "apt"
+"version" -> "6.01-1"
+"url" -> "https://metacpan.org/release/HTTP-Negotiate"
+)

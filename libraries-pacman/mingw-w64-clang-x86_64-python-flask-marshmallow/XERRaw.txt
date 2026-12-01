@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-flask-marshmallow"
+"deps" -> { "mingw-w64-clang-x86_64-python-flask-sqlalchemy"; "mingw-w64-clang-x86_64-python-marshmallow-sqlalchemy" }
+"mode" -> "pacman"
+"version" -> "1.6.0-1"
+"url" -> "https://github.com/marshmallow-code/flask-marshmallow"
+)

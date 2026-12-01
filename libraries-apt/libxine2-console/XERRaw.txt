@@ -1,0 +1,7 @@
+(
+"target" -> "libxine2-console"
+"deps" -> { "libxine2-bin"; "libaa1"; "libc6"; "libcaca0"; "libdirectfb-1.7-7" }
+"mode" -> "apt"
+"version" -> "1.2.11-2"
+"url" -> "https://xine-project.org/"
+)

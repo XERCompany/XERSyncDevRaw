@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-dmaths"
+"deps" -> { "libreoffice-writer" }
+"mode" -> "apt"
+"version" -> "4.4.0.0+dfsg1-1"
+"url" -> "http://www.dmaths.org"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-term-grid-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.7-1"
+)

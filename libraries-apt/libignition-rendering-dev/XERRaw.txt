@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-rendering-dev"
+"deps" -> { "libignition-rendering-core-dev"; "libignition-rendering-ogre1-dev"; "libignition-rendering-ogre2-dev"; "libignition-rendering6-6" }
+"mode" -> "apt"
+"version" -> "6.1.0+ds-0ubuntu2"
+"url" -> "https://ignitionrobotics.org/libs/rendering"
+)

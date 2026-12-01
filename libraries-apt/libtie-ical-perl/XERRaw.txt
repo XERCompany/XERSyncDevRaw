@@ -1,0 +1,7 @@
+(
+"target" -> "libtie-ical-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.15-2.1"
+"url" -> "https://metacpan.org/release/Tie-iCal"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mpg123"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.33.7-2"
+"url" -> "https://www.mpg123.com/"
+)

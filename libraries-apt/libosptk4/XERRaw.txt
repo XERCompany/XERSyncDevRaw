@@ -1,0 +1,7 @@
+(
+"target" -> "libosptk4"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "4.13.0-1build2"
+"url" -> "https://sourceforge.net/projects/osp-toolkit"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ttyd"
+"deps" -> { "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-libwebsockets"; "mingw-w64-clang-x86_64-libuv"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-json-c" }
+"mode" -> "pacman"
+"version" -> "1.7.7-2"
+"url" -> "https://tsl0922.github.io/ttyd/"
+)

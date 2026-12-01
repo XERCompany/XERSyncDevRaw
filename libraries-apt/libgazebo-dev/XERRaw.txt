@@ -1,0 +1,7 @@
+(
+"target" -> "libgazebo-dev"
+"deps" -> { "libtbb-dev"; "libxml2-dev"; "libqwt-qt5-dev"; "libprotoc-dev"; "libfreeimage-dev"; "libprotobuf-dev"; "libboost-dev"; "libogre-1.9-dev"; "libtar-dev"; "libcurl4-openssl-dev"; "libgdal-dev"; "libavformat-dev"; "libavcodec-dev"; "libswscale-dev"; "libignition-math-dev"; "libignition-transport8-dev"; "libignition-msgs5-dev"; "libignition-common3-dev"; "libignition-fuel-tools4-dev"; "libsdformat9-dev"; "libbullet-dev"; "libsimbody-dev"; "libdart-dev"; "libdart-external-convhull-3d-dev"; "libgazebo11" }
+"mode" -> "apt"
+"version" -> "11.10.2+dfsg-1"
+"url" -> "http://gazebosim.org/"
+)

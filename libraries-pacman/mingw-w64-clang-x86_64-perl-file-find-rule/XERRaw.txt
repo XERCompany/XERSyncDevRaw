@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-file-find-rule"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-number-compare"; "mingw-w64-clang-x86_64-perl-text-glob" }
+"mode" -> "pacman"
+"version" -> "0.35-2"
+"url" -> "https://metacpan.org/dist/File-Find-Rule"
+)

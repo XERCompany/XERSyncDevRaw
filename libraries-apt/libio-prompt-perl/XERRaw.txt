@@ -1,0 +1,7 @@
+(
+"target" -> "libio-prompt-perl"
+"deps" -> { "libterm-readkey-perl"; "libwant-perl" }
+"mode" -> "apt"
+"version" -> "0.997004-1"
+"url" -> "https://metacpan.org/release/IO-Prompt"
+)

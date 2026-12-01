@@ -1,0 +1,7 @@
+(
+"target" -> "lib32asan6-sparc64-cross"
+"deps" -> { "lib32gcc-s1-sparc64-cross"; "lib32stdc++6-sparc64-cross"; "libc6-sparc-sparc64-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-16ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

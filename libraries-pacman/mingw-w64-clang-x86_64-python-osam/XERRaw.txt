@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-osam"
+"deps" -> { "mingw-w64-clang-x86_64-gdown"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-click"; "mingw-w64-clang-x86_64-python-fastapi"; "mingw-w64-clang-x86_64-python-imgviz"; "mingw-w64-clang-x86_64-python-loguru"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-onnxruntime"; "mingw-w64-clang-x86_64-python-pillow"; "mingw-w64-clang-x86_64-python-pydantic"; "mingw-w64-clang-x86_64-python-typing_extensions"; "mingw-w64-clang-x86_64-uvicorn" }
+"mode" -> "pacman"
+"version" -> "0.12.1-1"
+"url" -> "https://github.com/wkentaro/osam"
+)

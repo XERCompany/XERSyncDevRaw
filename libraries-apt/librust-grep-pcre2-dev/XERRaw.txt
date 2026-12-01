@@ -1,0 +1,7 @@
+(
+"target" -> "librust-grep-pcre2-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.5-1"
+"url" -> "https://github.com/BurntSushi/ripgrep/tree/master/crates/pcre2"
+)

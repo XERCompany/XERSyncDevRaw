@@ -1,0 +1,7 @@
+(
+"target" -> "libwoff-dev"
+"deps" -> { "libbrotli-dev"; "libwoff1" }
+"mode" -> "apt"
+"version" -> "1.0.2-1build4"
+"url" -> "https://github.com/google/woff2"
+)

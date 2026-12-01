@@ -1,0 +1,7 @@
+(
+"target" -> "libxcomp3"
+"deps" -> { "libc6"; "libgcc-s1"; "libjpeg8"; "libpng16-16"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2:3.5.99.26-5"
+"url" -> "https://github.com/ArcticaProject/nx-libs/"
+)

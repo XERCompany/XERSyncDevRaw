@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-artifact-transfer-java"
+"deps" -> { "libcommons-codec-java"; "libmaven-common-artifact-filters-java"; "libmaven-resolver-java"; "libmaven3-core-java"; "libplexus-component-annotations-java"; "libplexus-utils2-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "0.9.1-4"
+"url" -> "http://maven.apache.org/shared/maven-artifact-transfer/"
+)

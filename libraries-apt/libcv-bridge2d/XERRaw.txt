@@ -1,0 +1,7 @@
+(
+"target" -> "libcv-bridge2d"
+"deps" -> { "libc6"; "libgcc-s1"; "libopencv-core4.5d"; "libopencv-imgcodecs4.5d"; "libopencv-imgproc4.5d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.16.0+ds-1build3"
+"url" -> "https://wiki.ros.org/vision_opencv"
+)

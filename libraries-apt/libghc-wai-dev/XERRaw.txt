@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-wai-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "3.2.2.1-2build2"
+"url" -> "https://github.com/yesodweb/wai"
+)

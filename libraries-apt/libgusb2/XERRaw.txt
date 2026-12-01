@@ -1,0 +1,7 @@
+(
+"target" -> "libgusb2"
+"deps" -> { "libc6"; "libglib2.0-0"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.3.10-1"
+"url" -> "http://www.hughski.com/downloads.html"
+)

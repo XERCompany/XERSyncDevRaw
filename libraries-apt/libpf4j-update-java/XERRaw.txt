@@ -1,0 +1,7 @@
+(
+"target" -> "libpf4j-update-java"
+"deps" -> { "libcommons-codec-java"; "libgoogle-gson-java"; "libpf4j-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.3.0+dfsg-3"
+"url" -> "http://www.pf4j.org/"
+)

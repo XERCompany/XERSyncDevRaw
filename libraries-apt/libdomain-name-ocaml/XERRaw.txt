@@ -1,0 +1,7 @@
+(
+"target" -> "libdomain-name-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.1-1build1"
+"url" -> "https://github.com/hannesm/domain-name"
+)

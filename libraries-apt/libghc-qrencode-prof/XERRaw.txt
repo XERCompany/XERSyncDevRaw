@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-qrencode-prof"
+"deps" -> { "libghc-qrencode-dev" }
+"mode" -> "apt"
+"version" -> "1.0.4-11build2"
+"url" -> "https://github.com/jamessanders/haskell-qrencode"
+)

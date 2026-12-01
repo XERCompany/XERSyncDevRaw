@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-compacttree-perl"
+"deps" -> { "libxml-libxml-perl"; "libxml-sax-perl"; "libxml-namespacesupport-perl"; "libxml-sax-base-perl" }
+"mode" -> "apt"
+"version" -> "0.03-1.1"
+"url" -> "https://metacpan.org/release/XML-CompactTree"
+)

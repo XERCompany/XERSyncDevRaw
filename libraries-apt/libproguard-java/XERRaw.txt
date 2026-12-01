@@ -1,0 +1,7 @@
+(
+"target" -> "libproguard-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6.2.0-1"
+"url" -> "http://proguard.sourceforge.net"
+)

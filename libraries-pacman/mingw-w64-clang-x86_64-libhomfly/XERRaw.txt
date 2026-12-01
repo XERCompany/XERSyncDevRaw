@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libhomfly"
+"deps" -> { "mingw-w64-clang-x86_64-gc" }
+"mode" -> "pacman"
+"version" -> "1.05-1"
+"url" -> "https://github.com/miguelmarco/libhomfly"
+)

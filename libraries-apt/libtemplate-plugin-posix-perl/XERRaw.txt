@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-posix-perl"
+"deps" -> { "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "0.05-1.1"
+"url" -> "https://metacpan.org/release/Template-Plugin-POSIX/"
+)

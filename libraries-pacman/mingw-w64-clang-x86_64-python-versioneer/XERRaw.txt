@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-versioneer"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.29-6"
+"url" -> "https://github.com/python-versioneer/python-versioneer"
+)

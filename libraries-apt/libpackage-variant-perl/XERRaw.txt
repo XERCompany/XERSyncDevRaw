@@ -1,0 +1,7 @@
+(
+"target" -> "libpackage-variant-perl"
+"deps" -> { "libimport-into-perl"; "libmodule-runtime-perl"; "libstrictures-perl" }
+"mode" -> "apt"
+"version" -> "1.003002-1.1"
+"url" -> "http://git.shadowcat.co.uk/gitweb/gitweb.cgi?p=p5sagit/Package-Variant.git"
+)

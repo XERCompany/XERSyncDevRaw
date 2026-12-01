@@ -1,0 +1,7 @@
+(
+"target" -> "libmojolicious-plugin-authentication-perl"
+"deps" -> { "libmojolicious-perl" }
+"mode" -> "apt"
+"version" -> "1.37-1"
+"url" -> "https://metacpan.org/release/Mojolicious-Plugin-Authentication"
+)

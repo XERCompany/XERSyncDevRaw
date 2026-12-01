@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-common-450"
+"deps" -> { "libnvidia-common-460" }
+"mode" -> "apt"
+"version" -> "460.91.03-0ubuntu1"
+"url" -> "http://www.nvidia.com"
+)

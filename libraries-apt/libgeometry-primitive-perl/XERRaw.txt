@@ -1,0 +1,7 @@
+(
+"target" -> "libgeometry-primitive-perl"
+"deps" -> { "libcheck-isa-perl"; "libmoose-perl"; "libmoosex-clone-perl"; "libmoosex-storage-perl" }
+"mode" -> "apt"
+"version" -> "0.24-2"
+"url" -> "https://metacpan.org/release/Geometry-Primitive"
+)

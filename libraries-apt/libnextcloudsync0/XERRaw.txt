@@ -1,0 +1,7 @@
+(
+"target" -> "libnextcloudsync0"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5keychain1"; "libqt5network5"; "libqt5svg5"; "libqt5websockets5"; "libqt5widgets5"; "libsqlite3-0"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.4.2-1ubuntu1"
+"url" -> "https://nextcloud.com/install/#install-clients"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libyaml-pp-perl"
+"deps" -> { "libencode-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.031-1"
+"url" -> "https://metacpan.org/release/YAML-PP"
+)

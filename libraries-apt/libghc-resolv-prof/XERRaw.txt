@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-resolv-prof"
+"deps" -> { "libghc-resolv-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2.0-2build3"
+"url" -> "https://hackage.haskell.org/package/resolv"
+)

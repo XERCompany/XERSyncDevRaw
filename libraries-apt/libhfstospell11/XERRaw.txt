@@ -1,0 +1,7 @@
+(
+"target" -> "libhfstospell11"
+"deps" -> { "libarchive13"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.5.2-1build3"
+"url" -> "https://github.com/hfst/hfst-ospell"
+)

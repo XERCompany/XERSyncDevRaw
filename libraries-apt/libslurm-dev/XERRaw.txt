@@ -1,0 +1,7 @@
+(
+"target" -> "libslurm-dev"
+"deps" -> { "libslurm37" }
+"mode" -> "apt"
+"version" -> "21.08.5-2ubuntu1"
+"url" -> "http://slurm.schedmd.com"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-p11"
+"deps" -> { "libc6"; "libp11-3"; "libpam0g"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.3.1-1ubuntu2"
+"url" -> "https://github.com/OpenSC/pam_p11"
+)

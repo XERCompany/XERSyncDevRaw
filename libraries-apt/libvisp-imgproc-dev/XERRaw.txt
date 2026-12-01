@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-imgproc-dev"
+"deps" -> { "libvisp-core-dev"; "libvisp-imgproc3.5" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

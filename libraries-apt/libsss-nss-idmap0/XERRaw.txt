@@ -1,0 +1,7 @@
+(
+"target" -> "libsss-nss-idmap0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.6.3-1ubuntu3.9"
+"url" -> "https://github.com/SSSD/sssd"
+)

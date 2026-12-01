@@ -1,0 +1,7 @@
+(
+"target" -> "libchecker-framework-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0.1+ds2-3"
+"url" -> "https://github.com/typetools/checker-framework"
+)

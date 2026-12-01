@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5people-dev"
+"deps" -> { "libkf5people5"; "libkf5peoplebackend5"; "libkf5peoplewidgets5" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kpeople"
+)

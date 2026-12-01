@@ -1,0 +1,7 @@
+(
+"target" -> "libomniorb4-2"
+"deps" -> { "libc6"; "libgcc-s1"; "libomnithread4"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.2.5-1"
+"url" -> "http://omniorb.sourceforge.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-untaint-email-perl"
+"deps" -> { "libcgi-untaint-perl"; "libemail-valid-perl"; "libmailtools-perl" }
+"mode" -> "apt"
+"version" -> "0.03-3.1"
+"url" -> "https://metacpan.org/release/CGI-Untaint-email"
+)

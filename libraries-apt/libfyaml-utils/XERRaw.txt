@@ -1,0 +1,7 @@
+(
+"target" -> "libfyaml-utils"
+"deps" -> { "libc6"; "libfyaml0" }
+"mode" -> "apt"
+"version" -> "0.7.12-1"
+"url" -> "https://github.com/pantoniou/libfyaml"
+)

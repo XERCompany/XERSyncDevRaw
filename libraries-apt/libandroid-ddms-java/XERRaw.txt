@@ -1,0 +1,7 @@
+(
+"target" -> "libandroid-ddms-java"
+"deps" -> { "libandroid-tools-common-java"; "libkxml2-java" }
+"mode" -> "apt"
+"version" -> "2.2.2-3"
+"url" -> "https://android.googlesource.com/platform/tools/base/"
+)

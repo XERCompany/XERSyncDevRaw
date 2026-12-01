@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mathgl"
+"deps" -> { "mingw-w64-clang-x86_64-fltk"; "mingw-w64-clang-x86_64-freeglut"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-giflib"; "mingw-w64-clang-x86_64-gsl"; "mingw-w64-clang-x86_64-hdf5"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-qt6-5compat"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "8.0.3-5"
+"url" -> "https://mathgl.sourceforge.io/"
+)

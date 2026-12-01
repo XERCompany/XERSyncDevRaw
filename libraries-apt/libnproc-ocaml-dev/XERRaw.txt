@@ -1,0 +1,7 @@
+(
+"target" -> "libnproc-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.1-3build6"
+"url" -> "https://github.com/MyLifeLabs/nproc"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpri-dev"
+"deps" -> { "libpri1.4" }
+"mode" -> "apt"
+"version" -> "1.6.0-2"
+"url" -> "http://www.asterisk.org/"
+)

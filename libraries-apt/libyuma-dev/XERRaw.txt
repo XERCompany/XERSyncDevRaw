@@ -1,0 +1,7 @@
+(
+"target" -> "libyuma-dev"
+"deps" -> { "libyuma2" }
+"mode" -> "apt"
+"version" -> "2.12-1build1"
+"url" -> "https://yuma123.org"
+)

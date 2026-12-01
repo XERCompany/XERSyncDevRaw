@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-zimg"
+"deps" -> { "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "3.0.6-3"
+"url" -> "https://github.com/sekrit-twc/zimg"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libaudio-moosic-perl"
+"deps" -> { "librpc-xml-perl" }
+"mode" -> "apt"
+"version" -> "0.10-3"
+"url" -> "https://metacpan.org/release/Audio-Moosic"
+)

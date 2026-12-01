@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphite2-dev"
+"deps" -> { "libgraphite2-3" }
+"mode" -> "apt"
+"version" -> "1.3.14-1ubuntu0.1"
+"url" -> "http://graphite.sil.org/"
+)

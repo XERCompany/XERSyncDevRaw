@@ -1,0 +1,7 @@
+(
+"target" -> "libarchive-ar-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.02-2"
+"url" -> "https://metacpan.org/release/Archive-Ar"
+)

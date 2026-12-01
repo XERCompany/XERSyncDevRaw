@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-transport-dev"
+"deps" -> { "libignition-transport11-11"; "libzmq3-dev"; "libprotobuf-dev"; "libignition-msgs-dev"; "libignition-cmake-dev"; "libignition-utils-dev" }
+"mode" -> "apt"
+"version" -> "11.0.0+ds-3"
+"url" -> "https://ignitionrobotics.org/libs/transport"
+)

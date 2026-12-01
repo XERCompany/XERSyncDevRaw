@@ -1,0 +1,7 @@
+(
+"target" -> "libwolfssl-dev"
+"deps" -> { "libwolfssl32" }
+"mode" -> "apt"
+"version" -> "5.2.0-2"
+"url" -> "https://www.wolfssl.com/products/wolfssl/"
+)

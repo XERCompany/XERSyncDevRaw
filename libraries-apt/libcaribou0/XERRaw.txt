@@ -1,0 +1,7 @@
+(
+"target" -> "libcaribou0"
+"deps" -> { "libc6"; "libgee-0.8-2"; "libglib2.0-0"; "libgtk-3-0"; "libx11-6"; "libxklavier16"; "libxml2"; "libxtst6"; "libcaribou-common" }
+"mode" -> "apt"
+"version" -> "0.4.21-7.2"
+"url" -> "https://wiki.gnome.org/Projects/Caribou"
+)

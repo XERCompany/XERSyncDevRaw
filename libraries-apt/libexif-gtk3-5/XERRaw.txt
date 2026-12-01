@@ -1,0 +1,7 @@
+(
+"target" -> "libexif-gtk3-5"
+"deps" -> { "libc6"; "libexif12"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0" }
+"mode" -> "apt"
+"version" -> "0.5.0-2build1"
+"url" -> "https://libexif.github.io/"
+)

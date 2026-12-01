@@ -1,0 +1,7 @@
+(
+"target" -> "libcdr-tools"
+"deps" -> { "libc6"; "libcdr-0.1-1"; "libgcc-s1"; "librevenge-0.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.1.6-2build2"
+"url" -> "http://freedesktop.org/wiki/Software/libcdr"
+)

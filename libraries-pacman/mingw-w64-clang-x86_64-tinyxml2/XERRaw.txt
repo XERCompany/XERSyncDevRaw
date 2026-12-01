@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tinyxml2"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "11.0.0-2"
+"url" -> "https://github.com/leethomason/tinyxml2"
+)

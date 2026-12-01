@@ -1,0 +1,7 @@
+(
+"target" -> "libcutl-1.10"
+"deps" -> { "libc6"; "libexpat1"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.10.0+ds1-5build1"
+"url" -> "https://www.codesynthesis.com/projects/libcutl/"
+)

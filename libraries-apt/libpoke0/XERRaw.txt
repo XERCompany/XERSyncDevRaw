@@ -1,0 +1,7 @@
+(
+"target" -> "libpoke0"
+"deps" -> { "libc6"; "libgc1"; "libnbd0" }
+"mode" -> "apt"
+"version" -> "2.1+dfsg-2"
+"url" -> "https://www.gnu.org/software/poke/"
+)

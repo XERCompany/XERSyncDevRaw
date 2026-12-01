@@ -1,0 +1,7 @@
+(
+"target" -> "libgmsh4.8"
+"deps" -> { "libalglib3.18"; "libc6"; "libfltk-gl1.3"; "libfltk-images1.3"; "libfltk1.3"; "libgcc-s1"; "libgl1"; "libgl2ps1.4"; "libglu1-mesa"; "libgmp10"; "libgomp1"; "libjpeg8"; "libmetis5"; "libocct-data-exchange-7.5"; "libocct-foundation-7.5"; "libocct-modeling-algorithms-7.5"; "libocct-modeling-data-7.5"; "libocct-ocaf-7.5"; "libpng16-16"; "libstdc++6"; "libvoro++1"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "4.8.4+ds2-2build1"
+"url" -> "https://gmsh.info"
+)

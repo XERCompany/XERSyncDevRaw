@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-flask-login"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-flask"; "mingw-w64-clang-x86_64-python-werkzeug" }
+"mode" -> "pacman"
+"version" -> "0.6.3-5"
+"url" -> "https://github.com/maxcountryman/flask-login"
+)

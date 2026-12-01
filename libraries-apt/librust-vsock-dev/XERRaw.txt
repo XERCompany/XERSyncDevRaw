@@ -1,0 +1,7 @@
+(
+"target" -> "librust-vsock-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.4-2"
+"url" -> "https://github.com/rust-vsock/vsock-rs"
+)

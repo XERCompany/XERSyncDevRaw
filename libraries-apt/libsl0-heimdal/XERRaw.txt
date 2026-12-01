@@ -1,0 +1,7 @@
+(
+"target" -> "libsl0-heimdal"
+"deps" -> { "libc6"; "libedit2" }
+"mode" -> "apt"
+"version" -> "7.7.0+dfsg-3ubuntu1"
+"url" -> "http://www.h5l.org/"
+)

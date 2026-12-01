@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-smbhash-perl"
+"deps" -> { "libdigest-md4-perl" }
+"mode" -> "apt"
+"version" -> "0.12-4.1"
+"url" -> "http://www.cpan.org/authors/id/B/BJ/BJKUIT/"
+)

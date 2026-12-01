@@ -1,0 +1,7 @@
+(
+"target" -> "libpackage-new-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.09-1"
+"url" -> "https://metacpan.org/release/Package-New"
+)

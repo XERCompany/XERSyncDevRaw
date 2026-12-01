@@ -1,0 +1,7 @@
+(
+"target" -> "libhackrf0"
+"deps" -> { "libc6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "2021.03.1-2"
+"url" -> "http://greatscottgadgets.com/hackrf/"
+)

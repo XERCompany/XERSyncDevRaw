@@ -1,0 +1,7 @@
+(
+"target" -> "libmrpt-io-dev"
+"deps" -> { "libmrpt-io2.4"; "libmrpt-common-dev"; "libmrpt-system-dev" }
+"mode" -> "apt"
+"version" -> "1:2.4.2+ds-2"
+"url" -> "https://www.mrpt.org/"
+)

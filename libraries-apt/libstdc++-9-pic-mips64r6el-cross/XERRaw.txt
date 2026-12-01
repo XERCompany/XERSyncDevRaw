@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++-9-pic-mips64r6el-cross"
+"deps" -> { "libstdc++6-mips64r6el-cross"; "libstdc++-9-dev-mips64r6el-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

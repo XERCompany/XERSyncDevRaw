@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gass-cache-dev"
+"deps" -> { "libglobus-gass-cache5"; "libglobus-common-dev"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "10.3-1build1"
+"url" -> "https://github.com/gridcf/gct/"
+)

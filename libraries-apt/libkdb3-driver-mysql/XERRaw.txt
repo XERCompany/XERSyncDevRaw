@@ -1,0 +1,7 @@
+(
+"target" -> "libkdb3-driver-mysql"
+"deps" -> { "libkdb3-4abi1"; "libc6"; "libkf5coreaddons5"; "libmysqlclient21"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.2.0-5build1"
+"url" -> "https://community.kde.org/KDb"
+)

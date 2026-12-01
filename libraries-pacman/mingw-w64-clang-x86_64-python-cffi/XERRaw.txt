@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-cffi"
+"deps" -> { "mingw-w64-clang-x86_64-libffi"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-pycparser" }
+"mode" -> "pacman"
+"version" -> "2.1.1-1"
+"url" -> "https://cffi.readthedocs.io/"
+)

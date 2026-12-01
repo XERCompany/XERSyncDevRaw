@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-html5-outline-perl"
+"deps" -> { "libhtml-html5-parser-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.006-3"
+"url" -> "https://metacpan.org/release/HTML-HTML5-Outline"
+)

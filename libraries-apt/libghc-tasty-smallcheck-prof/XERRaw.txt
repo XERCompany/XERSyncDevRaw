@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tasty-smallcheck-prof"
+"deps" -> { "libghc-tasty-smallcheck-dev" }
+"mode" -> "apt"
+"version" -> "0.8.1-5.1build5"
+"url" -> "http://documentup.com/feuerbach/tasty"
+)

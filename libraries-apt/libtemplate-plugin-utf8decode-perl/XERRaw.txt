@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-utf8decode-perl"
+"deps" -> { "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "0.01-1.1"
+"url" -> "http://search.cpan.org/dist/Template-Plugin-UTF8Decode/"
+)

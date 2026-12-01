@@ -1,0 +1,7 @@
+(
+"target" -> "libarmadillo10"
+"deps" -> { "libarpack2"; "libblas3"; "libc6"; "libgcc-s1"; "liblapack3"; "libstdc++6"; "libsuperlu5" }
+"mode" -> "apt"
+"version" -> "1:10.8.2+dfsg-1"
+"url" -> "http://arma.sourceforge.net/"
+)

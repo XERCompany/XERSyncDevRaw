@@ -1,0 +1,7 @@
+(
+"target" -> "libkmlframework-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.git20150825.a2e0518-1"
+"url" -> "https://github.com/deinlandel/kmlframework"
+)

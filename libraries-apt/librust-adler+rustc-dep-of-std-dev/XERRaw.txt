@@ -1,0 +1,6 @@
+(
+"target" -> "librust-adler+rustc-dep-of-std-dev"
+"deps" -> { "librust-adler-dev"; "librust-adler+core-dev"; "librust-adler+compiler-builtins-dev" }
+"mode" -> "apt"
+"version" -> "1.0.2-2"
+)

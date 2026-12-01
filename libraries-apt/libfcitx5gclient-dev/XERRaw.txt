@@ -1,0 +1,7 @@
+(
+"target" -> "libfcitx5gclient-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.0.12-1"
+"url" -> "https://github.com/fcitx/fcitx5-gtk"
+)

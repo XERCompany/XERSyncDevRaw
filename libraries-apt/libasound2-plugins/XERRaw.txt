@@ -1,0 +1,7 @@
+(
+"target" -> "libasound2-plugins"
+"deps" -> { "libasound2"; "libc6"; "libjack-jackd2-0"; "libpulse0"; "libsamplerate0" }
+"mode" -> "apt"
+"version" -> "1.2.6-1"
+"url" -> "https://www.alsa-project.org/"
+)

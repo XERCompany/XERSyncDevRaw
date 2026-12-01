@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-bcrypt-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.007-1build1"
+"url" -> "https://metacpan.org/release/Crypt-Bcrypt"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdbd-excel-perl"
+"deps" -> { "libdbi-perl"; "libsql-statement-perl"; "libspreadsheet-parseexcel-perl"; "libspreadsheet-writeexcel-perl" }
+"mode" -> "apt"
+"version" -> "0.06-7.1"
+"url" -> "https://metacpan.org/release/DBD-Excel"
+)

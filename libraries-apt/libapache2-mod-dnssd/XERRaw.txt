@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-dnssd"
+"deps" -> { "libapr1"; "libavahi-client3"; "libavahi-common3"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.6-3.2"
+"url" -> "http://0pointer.de/lennart/projects/mod_dnssd/"
+)

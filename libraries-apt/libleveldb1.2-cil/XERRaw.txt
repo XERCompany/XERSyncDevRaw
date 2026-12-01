@@ -1,0 +1,7 @@
+(
+"target" -> "libleveldb1.2-cil"
+"deps" -> { "libleveldb1d"; "libmono-corlib4.5-cil" }
+"mode" -> "apt"
+"version" -> "1.9.1-1.2"
+"url" -> "https://www.meebey.net/projects/leveldb-sharp/"
+)

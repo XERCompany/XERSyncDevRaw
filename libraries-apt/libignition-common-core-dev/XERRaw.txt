@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-common-core-dev"
+"deps" -> { "libignition-cmake-dev"; "libignition-common4-4"; "libtinyobjloader-dev" }
+"mode" -> "apt"
+"version" -> "4.5.0+ds-1"
+"url" -> "https://ignitionrobotics.org/libs/common"
+)

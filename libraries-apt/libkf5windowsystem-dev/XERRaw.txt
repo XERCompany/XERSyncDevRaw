@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5windowsystem-dev"
+"deps" -> { "libkf5windowsystem5" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kwindowsystem"
+)

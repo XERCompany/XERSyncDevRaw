@@ -1,0 +1,7 @@
+(
+"target" -> "libperl-critic-perl"
+"deps" -> { "libb-keywords-perl"; "libconfig-tiny-perl"; "libexception-class-perl"; "libfile-which-perl"; "libio-string-perl"; "liblist-moreutils-perl"; "libmodule-pluggable-perl"; "libpod-parser-perl"; "libpod-spell-perl"; "libppi-perl"; "libppix-quotelike-perl"; "libppix-regexp-perl"; "libppix-utilities-perl"; "libreadonly-perl"; "libstring-format-perl"; "libtask-weaken-perl" }
+"mode" -> "apt"
+"version" -> "1.140-1"
+"url" -> "https://metacpan.org/release/Perl-Critic"
+)

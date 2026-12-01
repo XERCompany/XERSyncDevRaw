@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-wst-common-core-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.3.0+eclipse3.18-5"
+"url" -> "https://www.eclipse.org/webtools/"
+)

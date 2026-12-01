@@ -1,0 +1,7 @@
+(
+"target" -> "libkeyutils-dev"
+"deps" -> { "libkeyutils1" }
+"mode" -> "apt"
+"version" -> "1.6.1-2ubuntu3"
+"url" -> "https://people.redhat.com/~dhowells/keyutils/"
+)

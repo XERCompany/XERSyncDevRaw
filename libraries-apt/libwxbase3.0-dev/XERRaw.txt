@@ -1,0 +1,7 @@
+(
+"target" -> "libwxbase3.0-dev"
+"deps" -> { "libwxbase3.0-0v5"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "3.0.5.1+dfsg-4"
+"url" -> "https://www.wxwidgets.org/"
+)

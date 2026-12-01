@@ -1,0 +1,7 @@
+(
+"target" -> "libmagickcore-6.q16-6"
+"deps" -> { "libbz2-1.0"; "libc6"; "libfftw3-double3"; "libfontconfig1"; "libfreetype6"; "libgcc-s1"; "libgomp1"; "libheif1"; "libjbig0"; "libjpeg8"; "liblcms2-2"; "liblqr-1-0"; "libltdl7"; "liblzma5"; "libopenjp2-7"; "libpng16-16"; "libtiff5"; "libwebp7"; "libwebpdemux2"; "libwebpmux3"; "libx11-6"; "libxext6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "8:6.9.11.60+dfsg-1.3build2"
+"url" -> "https://www.imagemagick.org/"
+)

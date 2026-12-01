@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-data-binary-ieee754-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.4.4-10build2"
+"url" -> "https://john-millikin.com/software/data-binary-ieee754/"
+)

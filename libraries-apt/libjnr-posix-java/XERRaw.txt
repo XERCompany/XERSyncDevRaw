@@ -1,0 +1,7 @@
+(
+"target" -> "libjnr-posix-java"
+"deps" -> { "libjnr-constants-java"; "libjnr-ffi-java" }
+"mode" -> "apt"
+"version" -> "3.1.10-1"
+"url" -> "https://github.com/jnr/jnr-posix"
+)

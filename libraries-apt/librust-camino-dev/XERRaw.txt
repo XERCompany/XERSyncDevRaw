@@ -1,0 +1,6 @@
+(
+"target" -> "librust-camino-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.5-1"
+)

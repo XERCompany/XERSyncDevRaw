@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-math6-6"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.10.0+ds3-7"
+"url" -> "https://ignitionrobotics.org/libs/math"
+)

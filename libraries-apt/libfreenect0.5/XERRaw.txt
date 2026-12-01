@@ -1,0 +1,7 @@
+(
+"target" -> "libfreenect0.5"
+"deps" -> { "libc6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "1:0.5.3-2"
+"url" -> "http://openkinect.org/"
+)

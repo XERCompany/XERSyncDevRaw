@@ -1,0 +1,7 @@
+(
+"target" -> "libpolled-camera0d"
+"deps" -> { "libc6"; "libgcc-s1"; "libimage-transport0d"; "librosconsole3d"; "libroscpp-serialization0d"; "libroscpp4d"; "librostime1d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.12.0-9build4"
+"url" -> "https://wiki.ros.org/image_common"
+)

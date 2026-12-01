@@ -1,0 +1,7 @@
+(
+"target" -> "libparmetis-dev"
+"deps" -> { "libparmetis4.0"; "libmetis-dev" }
+"mode" -> "apt"
+"version" -> "4.0.3-5build1"
+"url" -> "http://glaros.dtc.umn.edu/gkhome/metis/parmetis/overview"
+)

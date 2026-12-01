@@ -1,0 +1,7 @@
+(
+"target" -> "libopenrawgnome7"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libopenraw7" }
+"mode" -> "apt"
+"version" -> "0.1.2-0.2build2"
+"url" -> "http://libopenraw.freedesktop.org/"
+)

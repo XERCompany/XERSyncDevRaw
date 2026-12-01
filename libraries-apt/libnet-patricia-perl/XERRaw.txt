@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-patricia-perl"
+"deps" -> { "libc6"; "libsocket6-perl"; "libnet-cidr-lite-perl" }
+"mode" -> "apt"
+"version" -> "1.22-1build9"
+"url" -> "https://metacpan.org/release/Net-Patricia/"
+)

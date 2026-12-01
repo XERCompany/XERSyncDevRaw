@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cassava-prof"
+"deps" -> { "libghc-cassava-dev" }
+"mode" -> "apt"
+"version" -> "0.5.2.0-1build3"
+"url" -> "https://github.com/hvr/cassava"
+)

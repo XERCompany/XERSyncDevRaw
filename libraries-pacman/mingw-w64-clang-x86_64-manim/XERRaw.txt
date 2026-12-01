@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-manim"
+"deps" -> { "mingw-w64-clang-x86_64-ffmpeg"; "mingw-w64-clang-x86_64-mapbox-earcut"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-audioop-lts"; "mingw-w64-clang-x86_64-python-av"; "mingw-w64-clang-x86_64-python-beautifulsoup4"; "mingw-w64-clang-x86_64-python-cairo"; "mingw-w64-clang-x86_64-python-click"; "mingw-w64-clang-x86_64-python-cloup"; "mingw-w64-clang-x86_64-python-decorator"; "mingw-w64-clang-x86_64-python-isosurfaces"; "mingw-w64-clang-x86_64-python-manimpango"; "mingw-w64-clang-x86_64-python-moderngl"; "mingw-w64-clang-x86_64-python-moderngl-window"; "mingw-w64-clang-x86_64-python-networkx"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-pillow"; "mingw-w64-clang-x86_64-python-pydub"; "mingw-w64-clang-x86_64-python-pygments"; "mingw-w64-clang-x86_64-python-rich"; "mingw-w64-clang-x86_64-python-scipy"; "mingw-w64-clang-x86_64-python-screeninfo"; "mingw-w64-clang-x86_64-python-skia-pathops"; "mingw-w64-clang-x86_64-python-srt"; "mingw-w64-clang-x86_64-python-svgelements"; "mingw-w64-clang-x86_64-python-tqdm"; "mingw-w64-clang-x86_64-python-typing_extensions"; "mingw-w64-clang-x86_64-python-watchdog" }
+"mode" -> "pacman"
+"version" -> "0.22.1-1"
+"url" -> "https://www.manim.community"
+)

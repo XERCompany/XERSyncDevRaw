@@ -1,0 +1,7 @@
+(
+"target" -> "libopamgt-dev"
+"deps" -> { "libopamgt0" }
+"mode" -> "apt"
+"version" -> "10.10.3.0.11-1ubuntu1"
+"url" -> "https://github.com/intel/opa-ff"
+)

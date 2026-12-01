@@ -1,0 +1,7 @@
+(
+"target" -> "libnih-dbus-dev"
+"deps" -> { "libnih-dbus1"; "libnih-dev" }
+"mode" -> "apt"
+"version" -> "1.0.3-12build1"
+"url" -> "https://launchpad.net/libnih"
+)

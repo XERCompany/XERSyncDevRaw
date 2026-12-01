@@ -1,0 +1,7 @@
+(
+"target" -> "libflickr-upload-perl"
+"deps" -> { "libflickr-api-perl"; "libnet-oauth-perl"; "libwww-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "1.60-1.1"
+"url" -> "https://metacpan.org/release/Flickr-Upload"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvisa-dev"
+"deps" -> { "libvisa0" }
+"mode" -> "apt"
+"version" -> "0.0.20130812-2.2build1"
+"url" -> "http://www.librevisa.org/"
+)

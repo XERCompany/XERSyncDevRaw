@@ -1,0 +1,7 @@
+(
+"target" -> "libopensm9"
+"deps" -> { "libc6"; "libosmcomp5" }
+"mode" -> "apt"
+"version" -> "3.3.23-2"
+"url" -> "https://github.com/linux-rdma/opensm"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgdome2-cpp-smart0v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libgdome2-0"; "libglib2.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.2.6-7build5"
+"url" -> "http://gmetadom.sourceforge.net/"
+)

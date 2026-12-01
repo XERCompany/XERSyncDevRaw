@@ -1,0 +1,7 @@
+(
+"target" -> "libcoap3-dev"
+"deps" -> { "libc6-dev"; "libcoap3" }
+"mode" -> "apt"
+"version" -> "4.3.0-2build1"
+"url" -> "https://libcoap.net/"
+)

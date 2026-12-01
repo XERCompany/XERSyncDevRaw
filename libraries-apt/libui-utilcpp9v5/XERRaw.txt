@@ -1,0 +1,7 @@
+(
+"target" -> "libui-utilcpp9v5"
+"deps" -> { "libboost-test1.74.0"; "libc6"; "libcap2"; "libgcc-s1"; "libidn12"; "libreadline8"; "librecode0"; "libstdc++6"; "libtirpc3"; "libucommon8" }
+"mode" -> "apt"
+"version" -> "1.10.0-1.1build1"
+"url" -> "http://ui-utilcpp.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-wikidata-perl"
+"deps" -> { "libcatmandu-importer-getjson-perl"; "libmoo-perl"; "liburi-template-perl" }
+"mode" -> "apt"
+"version" -> "0.06-1.1"
+"url" -> "https://github.com/nichtich/Catmandu-Wikidata"
+)

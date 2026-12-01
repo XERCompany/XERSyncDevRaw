@@ -1,0 +1,7 @@
+(
+"target" -> "libtest2-suite-perl"
+"deps" -> { "libimporter-perl"; "libmodule-pluggable-perl"; "libscope-guard-perl"; "libsub-info-perl"; "libterm-table-perl"; "libtest-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.000144-1"
+"url" -> "https://metacpan.org/release/Test2-Suite"
+)

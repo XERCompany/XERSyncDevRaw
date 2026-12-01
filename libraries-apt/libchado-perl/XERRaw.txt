@@ -1,0 +1,7 @@
+(
+"target" -> "libchado-perl"
+"deps" -> { "libbio-chado-schema-perl"; "libclass-dbi-pg-perl"; "libxml-libxslt-perl"; "liblog-log4perl-perl"; "libgo-perl"; "libdbd-pg-perl"; "libdbi-perl"; "libdigest-md5-file-perl"; "libgraph-perl"; "libdata-stag-perl"; "libxml-perl"; "libclass-dbi-perl"; "libclass-dbi-pager-perl"; "libxml-simple-perl"; "libwww-perl"; "libtemplate-perl"; "libcgi-session-perl"; "libsql-translator-perl"; "libdbix-dbstag-perl"; "libmodule-build-perl" }
+"mode" -> "apt"
+"version" -> "1.31-6"
+"url" -> "http://gmod.org/wiki/Chado"
+)

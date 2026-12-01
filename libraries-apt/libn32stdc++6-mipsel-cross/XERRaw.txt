@@ -1,0 +1,7 @@
+(
+"target" -> "libn32stdc++6-mipsel-cross"
+"deps" -> { "libn32gcc-s1-mipsel-cross"; "libc6-mipsn32-mipsel-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-1ubuntu1cross2"
+"url" -> "http://gcc.gnu.org/"
+)

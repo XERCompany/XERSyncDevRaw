@@ -1,0 +1,7 @@
+(
+"target" -> "libjheaps-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14-2"
+"url" -> "https://github.com/d-michail/jheaps"
+)

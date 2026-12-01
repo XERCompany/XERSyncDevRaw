@@ -1,0 +1,7 @@
+(
+"target" -> "libpkgconfig-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.25026-1"
+"url" -> "https://metacpan.org/release/PkgConfig"
+)

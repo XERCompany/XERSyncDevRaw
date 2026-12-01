@@ -1,0 +1,7 @@
+(
+"target" -> "libpath-isdev-perl"
+"deps" -> { "libclass-tiny-perl"; "libfile-homedir-perl"; "libmodule-runtime-perl"; "libpath-tiny-perl"; "librole-tiny-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "1.001003-1"
+"url" -> "https://metacpan.org/release/Path-IsDev"
+)

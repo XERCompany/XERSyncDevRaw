@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-oath"
+"deps" -> { "libpam-runtime"; "libc6"; "liboath0"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "2.6.7-3build1"
+"url" -> "https://www.nongnu.org/oath-toolkit/"
+)

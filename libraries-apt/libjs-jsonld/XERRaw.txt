@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jsonld"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.0.1-1"
+"url" -> "https://github.com/digitalbazaar/jsonld.js"
+)

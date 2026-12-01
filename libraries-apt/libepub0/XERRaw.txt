@@ -1,0 +1,7 @@
+(
+"target" -> "libepub0"
+"deps" -> { "libc6"; "libxml2"; "libzip4" }
+"mode" -> "apt"
+"version" -> "0.2.2-4ubuntu3"
+"url" -> "http://sourceforge.net/projects/ebook-tools"
+)

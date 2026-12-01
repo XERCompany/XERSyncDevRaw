@@ -1,0 +1,7 @@
+(
+"target" -> "libffi-checklib-perl"
+"deps" -> { "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.28-1"
+"url" -> "https://metacpan.org/release/FFI-CheckLib"
+)

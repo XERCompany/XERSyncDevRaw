@@ -1,0 +1,7 @@
+(
+"target" -> "libphat-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6-2build2"
+"url" -> "https://bitbucket.org/phat-code/phat"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgadap-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0-14"
+"url" -> "http://cola.gmu.edu/grads/grads.php"
+)

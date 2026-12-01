@@ -1,0 +1,7 @@
+(
+"target" -> "libspooles2.2"
+"deps" -> { "libc6"; "libopenmpi3" }
+"mode" -> "apt"
+"version" -> "2.2-14"
+"url" -> "http://www.netlib.org/linalg/spooles/"
+)

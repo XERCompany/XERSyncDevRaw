@@ -1,0 +1,7 @@
+(
+"target" -> "libtap-harness-archive-perl"
+"deps" -> { "libyaml-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.18-1"
+"url" -> "https://metacpan.org/release/TAP-Harness-Archive"
+)

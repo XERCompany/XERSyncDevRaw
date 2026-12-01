@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-os-win"
+"deps" -> { "mingw-w64-clang-x86_64-python-pbr"; "mingw-w64-clang-x86_64-python-eventlet"; "mingw-w64-clang-x86_64-python-oslo-concurrency"; "mingw-w64-clang-x86_64-python-oslo-config"; "mingw-w64-clang-x86_64-python-oslo-log"; "mingw-w64-clang-x86_64-python-oslo-utils"; "mingw-w64-clang-x86_64-python-oslo-i18n"; "mingw-w64-clang-x86_64-python-pymi"; "mingw-w64-clang-x86_64-python-wmi" }
+"mode" -> "pacman"
+"version" -> "5.9.0-5"
+"url" -> "https://opendev.org/openstack/os-win"
+)

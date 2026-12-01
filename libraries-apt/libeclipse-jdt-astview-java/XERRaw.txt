@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-jdt-astview-java"
+"deps" -> { "libeclipse-jdt-ui-java"; "libeclipse-jdt-core-manipulation-java"; "libeclipse-core-commands-java"; "libeclipse-core-filebuffers-java"; "libeclipse-core-resources-java"; "libeclipse-core-runtime-java"; "libeclipse-jdt-core-java"; "libeclipse-jface-java"; "libeclipse-jface-text-java"; "libeclipse-text-java"; "libeclipse-ui-editors-java"; "libeclipse-ui-workbench-java"; "libeclipse-ui-workbench-texteditor-java"; "libequinox-common-java"; "libequinox-registry-java"; "libswt-gtk-4-java" }
+"mode" -> "apt"
+"version" -> "1.5.0+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/jdt/ui/"
+)

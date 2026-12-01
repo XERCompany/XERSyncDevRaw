@@ -1,0 +1,7 @@
+(
+"target" -> "libfreehep-io-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.2-6"
+"url" -> "http://java.freehep.org/"
+)

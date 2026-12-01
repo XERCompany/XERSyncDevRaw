@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-bw"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.92-12"
+"url" -> "https://wp.ivn.cl/es/apache-bandwidth-mod-es/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-openssl-sys-dev"
+"deps" -> { "libssl-dev" }
+"mode" -> "apt"
+"version" -> "0.9.67-1"
+)

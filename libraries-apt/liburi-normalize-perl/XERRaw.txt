@@ -1,0 +1,7 @@
+(
+"target" -> "liburi-normalize-perl"
+"deps" -> { "libscalar-list-utils-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.002-2"
+"url" -> "https://metacpan.org/release/URI-Normalize"
+)

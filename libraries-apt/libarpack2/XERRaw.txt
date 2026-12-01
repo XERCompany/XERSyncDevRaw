@@ -1,0 +1,7 @@
+(
+"target" -> "libarpack2"
+"deps" -> { "libblas3"; "libc6"; "libgfortran5"; "liblapack3" }
+"mode" -> "apt"
+"version" -> "3.8.0-1"
+"url" -> "https://github.com/opencollab/arpack-ng"
+)

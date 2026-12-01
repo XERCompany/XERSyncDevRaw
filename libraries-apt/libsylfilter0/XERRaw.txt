@@ -1,0 +1,7 @@
+(
+"target" -> "libsylfilter0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libqdbm14"; "libsqlite3-0"; "libsylph1" }
+"mode" -> "apt"
+"version" -> "0.8-7"
+"url" -> "https://sylpheed.sraoss.jp/sylfilter/"
+)

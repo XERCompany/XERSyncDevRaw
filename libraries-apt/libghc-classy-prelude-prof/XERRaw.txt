@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-classy-prelude-prof"
+"deps" -> { "libghc-classy-prelude-dev" }
+"mode" -> "apt"
+"version" -> "1.5.0-2build3"
+"url" -> "https://github.com/snoyberg/mono-traversable#readme"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-stringprep-prof"
+"deps" -> { "libghc-stringprep-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0-11build6"
+"url" -> "http://hackage.haskell.org/package/stringprep"
+)

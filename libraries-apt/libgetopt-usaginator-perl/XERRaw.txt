@@ -1,0 +1,7 @@
+(
+"target" -> "libgetopt-usaginator-perl"
+"deps" -> { "libpackage-pkg-perl" }
+"mode" -> "apt"
+"version" -> "0.0012-2.1"
+"url" -> "https://metacpan.org/release/Getopt-Usaginator"
+)

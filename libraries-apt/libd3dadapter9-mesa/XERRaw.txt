@@ -1,0 +1,7 @@
+(
+"target" -> "libd3dadapter9-mesa"
+"deps" -> { "libc6"; "libdrm-amdgpu1"; "libdrm-intel1"; "libdrm-nouveau2"; "libdrm-radeon1"; "libdrm2"; "libelf1"; "libexpat1"; "libgcc-s1"; "libllvm15"; "libsensors5"; "libstdc++6"; "libzstd1"; "libudev1" }
+"mode" -> "apt"
+"version" -> "23.2.1-1ubuntu3.1~22.04.4"
+"url" -> "https://mesa3d.org/"
+)

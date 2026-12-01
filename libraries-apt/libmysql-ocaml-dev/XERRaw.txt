@@ -1,0 +1,7 @@
+(
+"target" -> "libmysql-ocaml-dev"
+"deps" -> { "libc6"; "libmysqlclient21" }
+"mode" -> "apt"
+"version" -> "1.2.4-1ubuntu3"
+"url" -> "https://ygrek.org/p/ocaml-mysql/"
+)

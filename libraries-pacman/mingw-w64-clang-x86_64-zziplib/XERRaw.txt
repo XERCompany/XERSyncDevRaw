@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-zziplib"
+"deps" -> { "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "0.13.80-2"
+"url" -> "https://zziplib.sourceforge.net/"
+)

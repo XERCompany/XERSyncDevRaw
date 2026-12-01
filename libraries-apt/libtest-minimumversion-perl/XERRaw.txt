@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-minimumversion-perl"
+"deps" -> { "libfile-find-rule-perl"; "libfile-find-rule-perl-perl"; "libperl-minimumversion-perl" }
+"mode" -> "apt"
+"version" -> "0.101082-2"
+"url" -> "https://metacpan.org/release/Test-MinimumVersion"
+)

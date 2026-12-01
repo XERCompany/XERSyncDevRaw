@@ -1,0 +1,7 @@
+(
+"target" -> "libgmic1"
+"deps" -> { "libc6"; "libcurl4"; "libfftw3-double3"; "libgcc-s1"; "libgomp1"; "libgraphicsmagick++-q16-12"; "libilmbase25"; "libjpeg8"; "libopencv-core4.5d"; "libopencv-videoio4.5d"; "libopenexr25"; "libpng16-16"; "libstdc++6"; "libtiff5"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "2.9.4-4build1"
+"url" -> "http://gmic.sourceforge.net/"
+)

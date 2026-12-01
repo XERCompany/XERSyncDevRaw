@@ -1,0 +1,7 @@
+(
+"target" -> "libsort-key-top-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.08-4build1"
+"url" -> "https://metacpan.org/release/Sort-Key-Top"
+)

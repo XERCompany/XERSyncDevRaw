@@ -1,0 +1,6 @@
+(
+"target" -> "libgeocode-glib0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libjson-glib-1.0-0"; "libsoup2.4-1" }
+"mode" -> "apt"
+"version" -> "3.26.2-2build2"
+)

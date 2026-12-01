@@ -1,0 +1,7 @@
+(
+"target" -> "libshishi0"
+"deps" -> { "libc6"; "libgcrypt20"; "libgnutls30"; "libgpg-error0"; "libidn12"; "libtasn1-6" }
+"mode" -> "apt"
+"version" -> "1.0.2-11"
+"url" -> "https://www.gnu.org/software/shishi/"
+)

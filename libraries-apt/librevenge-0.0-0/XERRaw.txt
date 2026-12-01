@@ -1,0 +1,7 @@
+(
+"target" -> "librevenge-0.0-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.0.4-6ubuntu7"
+"url" -> "http://sourceforge.net/p/libwpd/wiki/librevenge/"
+)

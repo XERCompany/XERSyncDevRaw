@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-tests-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.20-1"
+"url" -> "https://metacpan.org/release/Pod-Tests/"
+)

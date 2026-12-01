@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-metadata-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.000037-1"
+"url" -> "https://metacpan.org/release/Module-Metadata"
+)

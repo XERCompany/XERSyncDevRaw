@@ -1,0 +1,7 @@
+(
+"target" -> "libgtp6"
+"deps" -> { "libc6"; "libosmocore18"; "libtalloc2" }
+"mode" -> "apt"
+"version" -> "1.6.0-2build2"
+"url" -> "https://projects.osmocom.org/projects/openggsn"
+)

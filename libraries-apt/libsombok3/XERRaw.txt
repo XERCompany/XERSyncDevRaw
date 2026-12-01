@@ -1,0 +1,7 @@
+(
+"target" -> "libsombok3"
+"deps" -> { "libthai0"; "libc6" }
+"mode" -> "apt"
+"version" -> "2.4.0-2"
+"url" -> "https://github.com/hatukanezumi/sombok"
+)

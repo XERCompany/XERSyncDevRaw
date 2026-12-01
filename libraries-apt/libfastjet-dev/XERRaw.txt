@@ -1,0 +1,7 @@
+(
+"target" -> "libfastjet-dev"
+"deps" -> { "libfastjet0v5" }
+"mode" -> "apt"
+"version" -> "3.4.0-1"
+"url" -> "http://fastjet.fr/"
+)

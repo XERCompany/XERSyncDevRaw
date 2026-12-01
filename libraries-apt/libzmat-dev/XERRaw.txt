@@ -1,0 +1,7 @@
+(
+"target" -> "libzmat-dev"
+"deps" -> { "libzmat1" }
+"mode" -> "apt"
+"version" -> "0.9.8+ds-6"
+"url" -> "https://github.com/fangq/zmat"
+)

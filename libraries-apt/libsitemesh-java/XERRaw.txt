@@ -1,0 +1,7 @@
+(
+"target" -> "libsitemesh-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.4.1+dfsg-7"
+"url" -> "http://www.sitemesh.org"
+)

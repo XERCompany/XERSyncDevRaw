@@ -1,0 +1,7 @@
+(
+"target" -> "liboar-perl"
+"deps" -> { "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "2.5.9-1"
+"url" -> "http://oar.imag.fr/"
+)

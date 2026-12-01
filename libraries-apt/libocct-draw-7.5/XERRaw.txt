@@ -1,0 +1,7 @@
+(
+"target" -> "libocct-draw-7.5"
+"deps" -> { "libfreetype6-dev"; "libx11-dev"; "libc6"; "libgcc-s1"; "libgl1"; "libocct-data-exchange-7.5"; "libocct-foundation-7.5"; "libocct-modeling-algorithms-7.5"; "libocct-modeling-data-7.5"; "libocct-ocaf-7.5"; "libocct-visualization-7.5"; "libstdc++6"; "libtbb2"; "libtcl8.6"; "libtk8.6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "7.5.1+dfsg1-2ubuntu1"
+"url" -> "https://www.opencascade.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-sortable"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.14.0+ds-1"
+"url" -> "https://sortablejs.github.io/Sortable/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-directory-jdbm-java"
+"deps" -> { "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.0.0~M2-2"
+"url" -> "http://directory.apache.org/jdbm"
+)

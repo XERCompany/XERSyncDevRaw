@@ -1,0 +1,7 @@
+(
+"target" -> "libtk8.6"
+"deps" -> { "libtcl8.6"; "libc6"; "libfontconfig1"; "libx11-6"; "libxft2"; "libxss1" }
+"mode" -> "apt"
+"version" -> "8.6.12-1build1"
+"url" -> "http://www.tcl.tk/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmsgpackc2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.3.0-4"
+"url" -> "https://github.com/msgpack/msgpack-c/"
+)

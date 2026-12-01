@@ -1,0 +1,7 @@
+(
+"target" -> "libswe0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.80.00.0002-1.1"
+"url" -> "http://swissephauto.blackpatchpanel.com/"
+)

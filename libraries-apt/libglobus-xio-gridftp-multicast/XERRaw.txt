@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-xio-gridftp-multicast"
+"deps" -> { "libc6"; "libglobus-common0"; "libglobus-ftp-client2"; "libglobus-xio0" }
+"mode" -> "apt"
+"version" -> "2.1-2"
+"url" -> "https://github.com/gridcf/gct/"
+)

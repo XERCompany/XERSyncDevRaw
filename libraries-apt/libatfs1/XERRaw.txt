@@ -1,0 +1,7 @@
+(
+"target" -> "libatfs1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.4pl6-15"
+"url" -> "http://swt.cs.tu-berlin.de/~shape/index.html"
+)

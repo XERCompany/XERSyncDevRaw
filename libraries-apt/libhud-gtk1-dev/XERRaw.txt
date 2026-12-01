@@ -1,0 +1,7 @@
+(
+"target" -> "libhud-gtk1-dev"
+"deps" -> { "libhud-gtk1"; "libhud2-dev"; "libgtk-3-dev" }
+"mode" -> "apt"
+"version" -> "14.10+17.10.20170619-0ubuntu4"
+"url" -> "http://launchpad.net/hud"
+)

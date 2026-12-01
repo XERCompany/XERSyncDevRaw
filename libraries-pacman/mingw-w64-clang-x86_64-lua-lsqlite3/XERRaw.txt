@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-lua-lsqlite3"
+"deps" -> { "mingw-w64-clang-x86_64-lua" }
+"mode" -> "pacman"
+"version" -> "0.9.7-2"
+"url" -> "https://lua.sqlite.org"
+)

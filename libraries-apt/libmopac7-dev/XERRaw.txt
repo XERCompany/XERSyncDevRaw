@@ -1,0 +1,7 @@
+(
+"target" -> "libmopac7-dev"
+"deps" -> { "libmopac7-1gf" }
+"mode" -> "apt"
+"version" -> "1.15-6ubuntu4"
+"url" -> "http://sourceforge.net/projects/mopac7"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqsopt-ex-dev"
+"deps" -> { "libqsopt-ex2" }
+"mode" -> "apt"
+"version" -> "2.5.10.3-2"
+"url" -> "http://www.dii.uchile.cl/~daespino/ESolver_doc/main.html"
+)

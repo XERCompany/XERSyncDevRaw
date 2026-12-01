@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-types-varianttable-perl"
+"deps" -> { "libmoosex-clone-perl"; "libmoosex-types-structured-perl"; "libsub-exporter-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.04-3"
+"url" -> "https://metacpan.org/release/MooseX-Types-VariantTable"
+)

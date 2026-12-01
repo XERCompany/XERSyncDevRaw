@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-message-perl"
+"deps" -> { "libio-stringy-perl"; "libmailtools-perl"; "libmime-types-perl"; "libtimedate-perl"; "liburi-perl"; "libuser-identity-perl" }
+"mode" -> "apt"
+"version" -> "3.012-1"
+"url" -> "https://metacpan.org/release/Mail-Message"
+)

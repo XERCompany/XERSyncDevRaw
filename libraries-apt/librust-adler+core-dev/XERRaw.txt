@@ -1,0 +1,6 @@
+(
+"target" -> "librust-adler+core-dev"
+"deps" -> { "librust-adler-dev" }
+"mode" -> "apt"
+"version" -> "1.0.2-2"
+)

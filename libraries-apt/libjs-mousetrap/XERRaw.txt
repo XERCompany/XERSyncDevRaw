@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-mousetrap"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6.0+dfsg1-4"
+"url" -> "https://github.com/ccampbell/mousetrap"
+)

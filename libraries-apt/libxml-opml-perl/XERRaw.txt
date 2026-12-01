@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-opml-perl"
+"deps" -> { "libxml-parser-perl"; "libxml-simpleobject-perl" }
+"mode" -> "apt"
+"version" -> "0.26-3.1"
+"url" -> "https://metacpan.org/release/XML-OPML"
+)

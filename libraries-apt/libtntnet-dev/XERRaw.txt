@@ -1,0 +1,7 @@
+(
+"target" -> "libtntnet-dev"
+"deps" -> { "libc6"; "libcxxtools9v5"; "libgcc-s1"; "libstdc++6"; "libtntnet12v5"; "libcxxtools-dev" }
+"mode" -> "apt"
+"version" -> "2.2.1-4build2"
+"url" -> "http://www.tntnet.org/"
+)

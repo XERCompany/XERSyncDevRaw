@@ -1,0 +1,7 @@
+(
+"target" -> "liblablgtk2-ocaml-dev"
+"deps" -> { "libgtk2.0-dev"; "libgtkspell-dev" }
+"mode" -> "apt"
+"version" -> "2.18.12-1"
+"url" -> "http://garrigue.github.io/lablgtk/"
+)

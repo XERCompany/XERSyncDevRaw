@@ -1,0 +1,7 @@
+(
+"target" -> "libpdl-io-hdf5-perl"
+"deps" -> { "libc6"; "libhdf5-103-1" }
+"mode" -> "apt"
+"version" -> "1:0.75-4build1"
+"url" -> "https://metacpan.org/release/PDL-IO-HDF5"
+)

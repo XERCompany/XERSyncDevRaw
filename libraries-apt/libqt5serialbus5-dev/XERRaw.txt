@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5serialbus5-dev"
+"deps" -> { "libqt5serialbus5"; "libqt5serialbus5-plugins" }
+"mode" -> "apt"
+"version" -> "5.15.3-1"
+"url" -> "https://doc.qt.io/qt-5/qtserialbus-index.html"
+)

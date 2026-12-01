@@ -1,0 +1,7 @@
+(
+"target" -> "libsbc-dev"
+"deps" -> { "libsbc1" }
+"mode" -> "apt"
+"version" -> "1.5-3build2"
+"url" -> "https://www.bluez.org/"
+)

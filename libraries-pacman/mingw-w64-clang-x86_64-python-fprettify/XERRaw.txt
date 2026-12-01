@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-fprettify"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-configargparse" }
+"mode" -> "pacman"
+"version" -> "0.3.7-8"
+"url" -> "https://github.com/pseewald/fprettify"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-http-scopedclient-perl"
+"deps" -> { "libanyevent-http-perl"; "libmoose-perl"; "liburi-perl"; "libhttp-message-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.0.5-2"
+"url" -> "https://metacpan.org/release/AnyEvent-HTTP-ScopedClient"
+)

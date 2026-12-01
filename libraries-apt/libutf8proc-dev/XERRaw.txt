@@ -1,0 +1,7 @@
+(
+"target" -> "libutf8proc-dev"
+"deps" -> { "libutf8proc2" }
+"mode" -> "apt"
+"version" -> "2.7.0-3"
+"url" -> "https://github.com/JuliaStrings/utf8proc"
+)

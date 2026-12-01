@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-tmpl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0~beta+dfsg-3"
+"url" -> "https://github.com/BorisMoore/jquery-tmpl"
+)

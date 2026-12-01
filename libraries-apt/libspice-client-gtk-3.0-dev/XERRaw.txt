@@ -1,0 +1,7 @@
+(
+"target" -> "libspice-client-gtk-3.0-dev"
+"deps" -> { "libglib2.0-dev"; "libgtk-3-dev"; "libspice-client-glib-2.0-dev"; "libspice-client-gtk-3.0-5" }
+"mode" -> "apt"
+"version" -> "0.39-3ubuntu1"
+"url" -> "https://www.spice-space.org/"
+)

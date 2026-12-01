@@ -1,0 +1,7 @@
+(
+"target" -> "libperinci-cmdline-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.000.0-1"
+"url" -> "https://metacpan.org/release/Perinci-CmdLine"
+)

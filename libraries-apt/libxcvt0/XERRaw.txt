@@ -1,0 +1,6 @@
+(
+"target" -> "libxcvt0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.1.1-3"
+)

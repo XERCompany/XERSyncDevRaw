@@ -1,0 +1,7 @@
+(
+"target" -> "libskk-dev"
+"deps" -> { "libgee-0.8-dev"; "libjson-glib-dev"; "libskk0" }
+"mode" -> "apt"
+"version" -> "1.0.5-2"
+"url" -> "https://github.com/ueno/libskk"
+)

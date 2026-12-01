@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-csv-java"
+"deps" -> { "libcommons-parent-java" }
+"mode" -> "apt"
+"version" -> "1.9.0-1"
+"url" -> "http://commons.apache.org/csv/"
+)

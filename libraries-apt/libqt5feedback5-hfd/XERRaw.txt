@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5feedback5-hfd"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5dbus5"; "libqt5feedback5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.1.0-4"
+"url" -> "https://github.com/ubports/hfd-service"
+)

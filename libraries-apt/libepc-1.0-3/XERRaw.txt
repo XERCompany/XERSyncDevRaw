@@ -1,0 +1,7 @@
+(
+"target" -> "libepc-1.0-3"
+"deps" -> { "libavahi-client3"; "libavahi-common3"; "libavahi-glib1"; "libc6"; "libglib2.0-0"; "libgnutls30"; "libsoup2.4-1"; "libuuid1"; "libepc-common" }
+"mode" -> "apt"
+"version" -> "0.4.6-2"
+"url" -> "https://wiki.gnome.org/Projects/libepc"
+)

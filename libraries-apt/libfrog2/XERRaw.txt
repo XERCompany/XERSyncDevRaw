@@ -1,0 +1,7 @@
+(
+"target" -> "libfrog2"
+"deps" -> { "libc6"; "libfolia14"; "libgcc-s1"; "libgomp1"; "libicu70"; "libmbt1"; "libstdc++6"; "libticcutils8"; "libtimbl4"; "libucto5"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.20-2build2"
+"url" -> "https://languagemachines.github.io/frog/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmono-cecil-vb0.9-cil"
+"deps" -> { "libmono-corlib4.5-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "4.0.1-3"
+"url" -> "http://www.mono-project.com/Visual_Basic"
+)

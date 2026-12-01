@@ -1,0 +1,7 @@
+(
+"target" -> "libspatialite-dev"
+"deps" -> { "libspatialite7"; "libfreexl-dev"; "libgeos-dev"; "libminizip-dev"; "libproj-dev"; "libsqlite3-dev"; "librttopo-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "5.0.1-2build2"
+"url" -> "https://www.gaia-gis.it/fossil/libspatialite"
+)

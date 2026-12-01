@@ -1,0 +1,7 @@
+(
+"target" -> "libplfit0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.9.3+ds-1ubuntu1"
+"url" -> "https://github.com/ntamas/plfit"
+)

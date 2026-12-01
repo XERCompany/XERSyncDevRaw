@@ -1,0 +1,7 @@
+(
+"target" -> "libhime"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgtk2.0-0"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "0.9.11+dfsg-2build1"
+"url" -> "http://hime-ime.github.io"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libblimps3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.9+ds-1"
+"url" -> "https://web.archive.org/web/20170606235903/http://blocks.fhcrc.org/blocks/uploads/blimps/"
+)

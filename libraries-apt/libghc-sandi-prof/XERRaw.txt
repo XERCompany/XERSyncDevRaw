@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-sandi-prof"
+"deps" -> { "libghc-sandi-dev" }
+"mode" -> "apt"
+"version" -> "0.5-3build3"
+"url" -> "https://hackage.haskell.org/package/sandi"
+)

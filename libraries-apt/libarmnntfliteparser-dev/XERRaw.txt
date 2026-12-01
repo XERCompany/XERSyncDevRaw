@@ -1,0 +1,6 @@
+(
+"target" -> "libarmnntfliteparser-dev"
+"deps" -> { "libarmnn-dev"; "libarmnntfliteparser22" }
+"mode" -> "apt"
+"version" -> "20.08-10build1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libastcenc-dev"
+"deps" -> { "libastcenc1d" }
+"mode" -> "apt"
+"version" -> "3.3+ds-1"
+"url" -> "https://github.com/ARM-software/astc-encoder"
+)

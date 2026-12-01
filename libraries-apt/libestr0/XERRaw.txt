@@ -1,0 +1,7 @@
+(
+"target" -> "libestr0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.1.10-2.1build3"
+"url" -> "http://libestr.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgegl-0.4-0"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libbabl-0.1-0"; "libc6"; "libcairo2"; "libgcc-s1"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libjpeg8"; "libjson-glib-1.0-0"; "liblcms2-2"; "libopenexr25"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpng16-16"; "libpoppler-glib8"; "libraw20"; "librsvg2-2"; "libstdc++6"; "libswscale5"; "libtiff5"; "libumfpack5"; "libwebp7"; "libgegl-common" }
+"mode" -> "apt"
+"version" -> "1:0.4.34-1build1"
+"url" -> "https://gegl.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libx11-xcb-perl"
+"deps" -> { "libc6"; "libxcb-xinerama0"; "libxcb1"; "libdata-dump-perl"; "libmouse-perl"; "libmousex-nativetraits-perl"; "libtry-tiny-perl"; "libxml-descent-perl"; "libxml-simple-perl"; "libxs-object-magic-perl" }
+"mode" -> "apt"
+"version" -> "0.19-1build1"
+"url" -> "https://metacpan.org/release/X11-XCB"
+)

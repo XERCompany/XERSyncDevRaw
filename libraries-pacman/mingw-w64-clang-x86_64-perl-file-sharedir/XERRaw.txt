@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-file-sharedir"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-class-inspector" }
+"mode" -> "pacman"
+"version" -> "1.118-3"
+"url" -> "https://metacpan.org/dist/File-ShareDir"
+)

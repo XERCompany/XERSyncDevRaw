@@ -1,0 +1,7 @@
+(
+"target" -> "libanet0.4.3"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnat-10" }
+"mode" -> "apt"
+"version" -> "0.4.2-4"
+"url" -> "https://www.codelabs.ch/anet/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgvm-dev"
+"deps" -> { "libglib2.0-dev"; "libgnutls28-dev"; "libgpgme-dev"; "libhiredis-dev"; "libksba-dev"; "libgvm21"; "libpcap-dev"; "libssh-dev"; "libsnmp-dev" }
+"mode" -> "apt"
+"version" -> "21.4.3-1"
+"url" -> "https://www.greenbone.net/"
+)

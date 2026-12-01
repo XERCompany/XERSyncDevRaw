@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-phrasebook-loader-yaml-perl"
+"deps" -> { "libdata-phrasebook-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.13-2"
+"url" -> "https://metacpan.org/release/Data-Phrasebook-Loader-YAML"
+)

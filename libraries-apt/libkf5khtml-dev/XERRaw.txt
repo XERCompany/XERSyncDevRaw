@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5khtml-dev"
+"deps" -> { "libkf5archive-dev"; "libkf5globalaccel-dev"; "libkf5i18n-dev"; "libkf5iconthemes-dev"; "libkf5khtml5"; "libkf5kio-dev"; "libkf5kjs-dev"; "libkf5notifications-dev"; "libkf5parts-dev"; "libkf5sonnet-dev"; "libkf5wallet-dev"; "libkf5widgetsaddons-dev"; "libkf5windowsystem-dev" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/khtml"
+)

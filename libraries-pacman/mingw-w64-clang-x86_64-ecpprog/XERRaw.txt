@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ecpprog"
+"deps" -> { "mingw-w64-clang-x86_64-libftdi" }
+"mode" -> "pacman"
+"version" -> "0.0.r54.8af8863-1"
+"url" -> "https://github.com/gregdavill/ecpprog"
+)

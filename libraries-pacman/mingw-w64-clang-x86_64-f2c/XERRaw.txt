@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-f2c"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "20250303-1"
+"url" -> "https://www.netlib.org/f2c/index.html"
+)

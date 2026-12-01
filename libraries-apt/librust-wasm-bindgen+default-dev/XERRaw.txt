@@ -1,0 +1,7 @@
+(
+"target" -> "librust-wasm-bindgen+default-dev"
+"deps" -> { "librust-wasm-bindgen-dev"; "librust-wasm-bindgen+spans-dev" }
+"mode" -> "apt"
+"version" -> "0.2.78-1"
+"url" -> "https://rustwasm.github.io/"
+)

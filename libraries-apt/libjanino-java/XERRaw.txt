@@ -1,0 +1,7 @@
+(
+"target" -> "libjanino-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.7.0-2.1"
+"url" -> "http://janino.net"
+)

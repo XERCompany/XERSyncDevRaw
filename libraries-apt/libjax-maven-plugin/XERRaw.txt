@@ -1,0 +1,7 @@
+(
+"target" -> "libjax-maven-plugin"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.8+dfsg-1"
+"url" -> "https://github.com/davidmoten/jax-maven-plugin/"
+)

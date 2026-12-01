@@ -1,0 +1,7 @@
+(
+"target" -> "libbind-confparser-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.95-5"
+"url" -> "https://metacpan.org/release/BIND-Conf_Parser"
+)

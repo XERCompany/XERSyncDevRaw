@@ -1,0 +1,7 @@
+(
+"target" -> "libdictzip-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.2-3"
+"url" -> "https://github.com/dictzip/dictzip-java"
+)

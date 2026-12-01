@@ -1,0 +1,7 @@
+(
+"target" -> "libpinyin13"
+"deps" -> { "libpinyin-data"; "libc6"; "libdb5.3"; "libgcc-s1"; "libglib2.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.6.1-1build1"
+"url" -> "https://github.com/libpinyin/libpinyin"
+)

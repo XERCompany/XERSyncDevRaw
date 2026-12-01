@@ -1,0 +1,7 @@
+(
+"target" -> "libmpv1"
+"deps" -> { "libarchive13"; "libasound2"; "libass9"; "libavcodec58"; "libavdevice58"; "libavfilter7"; "libavformat58"; "libavutil56"; "libbluray2"; "libc6"; "libcaca0"; "libcdio-cdda2"; "libcdio-paranoia2"; "libcdio19"; "libdrm2"; "libdvdnav4"; "libegl1"; "libgbm1"; "libjack-jackd2-0"; "libjpeg8"; "liblcms2-2"; "liblua5.2-0"; "libmujs1"; "libplacebo192"; "libpulse0"; "librubberband2"; "libsdl2-2.0-0"; "libsixel1"; "libswresample3"; "libswscale5"; "libuchardet0"; "libva-drm2"; "libva-wayland2"; "libva-x11-2"; "libva2"; "libvdpau1"; "libvulkan1"; "libwayland-client0"; "libwayland-cursor0"; "libwayland-egl1"; "libx11-6"; "libxext6"; "libxinerama1"; "libxkbcommon0"; "libxrandr2"; "libxss1"; "libxv1"; "libzimg2" }
+"mode" -> "apt"
+"version" -> "0.34.1-1ubuntu3"
+"url" -> "https://mpv.io/"
+)

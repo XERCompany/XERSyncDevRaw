@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-google-safebrowsing2-perl"
+"deps" -> { "libtext-trim-perl"; "libnet-ipaddress-perl"; "libmime-base64-urlsafe-perl"; "libtext-string-hexconvert-perl"; "libwww-perl"; "liburi-perl"; "libdigest-hmac-perl"; "libfile-slurp-perl" }
+"mode" -> "apt"
+"version" -> "1.07-6.1"
+"url" -> "http://search.cpan.org/~jsobrier/Net-Google-SafeBrowsing2/"
+)

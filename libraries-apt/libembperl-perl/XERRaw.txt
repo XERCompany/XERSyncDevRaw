@@ -1,0 +1,7 @@
+(
+"target" -> "libembperl-perl"
+"deps" -> { "libc6"; "libxml2"; "libxslt1.1"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "2.5.0-16build1"
+"url" -> "https://metacpan.org/release/Embperl"
+)

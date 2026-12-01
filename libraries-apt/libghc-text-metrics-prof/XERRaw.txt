@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-text-metrics-prof"
+"deps" -> { "libghc-text-metrics-dev" }
+"mode" -> "apt"
+"version" -> "0.3.0-6build2"
+"url" -> "https://github.com/mrkkrp/text-metrics"
+)

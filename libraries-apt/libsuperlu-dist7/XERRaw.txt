@@ -1,0 +1,7 @@
+(
+"target" -> "libsuperlu-dist7"
+"deps" -> { "libblas3"; "libc6"; "libcombblas1.16.0"; "libgcc-s1"; "libgomp1"; "liblapack3"; "libmetis5"; "libopenmpi3"; "libptscotch-6.1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "7.2.0+dfsg1-2"
+"url" -> "https://github.com/xiaoyeli/superlu_dist"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-ordermap+serde-dev"
+"deps" -> { "librust-ordermap-dev" }
+"mode" -> "apt"
+"version" -> "0.4.2-1"
+)

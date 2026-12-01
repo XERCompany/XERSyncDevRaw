@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-neon"
+"deps" -> { "mingw-w64-clang-x86_64-ca-certificates"; "mingw-w64-clang-x86_64-expat"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "0.37.1-2"
+"url" -> "https://notroj.github.io/neon/"
+)

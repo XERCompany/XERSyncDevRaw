@@ -1,0 +1,6 @@
+(
+"target" -> "libaudiomask-dev"
+"deps" -> { "libfftw3-dev"; "libaudiomask1" }
+"mode" -> "apt"
+"version" -> "1.0-3build1"
+)

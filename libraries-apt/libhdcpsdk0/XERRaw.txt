@@ -1,0 +1,7 @@
+(
+"target" -> "libhdcpsdk0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "20.3.0-1build1"
+"url" -> "https://github.com/intel/hdcp"
+)

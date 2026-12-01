@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-glut-dev"
+"deps" -> { "libice-dev"; "libsm-dev"; "libxi-dev"; "libxmu-dev"; "libc6"; "libgl1"; "libglu1-mesa"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.7.0.15-2build3"
+"url" -> "https://www.haskell.org/haskellwiki/Opengl"
+)

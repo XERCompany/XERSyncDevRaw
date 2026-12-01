@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-sympy"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-mpmath" }
+"mode" -> "pacman"
+"version" -> "1.14.0-3"
+"url" -> "https://www.sympy.org/en/index.html"
+)

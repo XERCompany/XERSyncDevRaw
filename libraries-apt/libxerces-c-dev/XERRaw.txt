@@ -1,0 +1,7 @@
+(
+"target" -> "libxerces-c-dev"
+"deps" -> { "libc6-dev"; "libicu-dev"; "libxerces-c3.2" }
+"mode" -> "apt"
+"version" -> "3.2.3+debian-3build1"
+"url" -> "https://xerces.apache.org/xerces-c/"
+)

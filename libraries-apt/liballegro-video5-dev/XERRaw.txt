@@ -1,0 +1,7 @@
+(
+"target" -> "liballegro-video5-dev"
+"deps" -> { "liballegro-video5.2"; "liballegro5-dev"; "liballegro-audio5-dev"; "libtheora-dev" }
+"mode" -> "apt"
+"version" -> "2:5.2.7.0-1build1"
+"url" -> "http://liballeg.org/"
+)

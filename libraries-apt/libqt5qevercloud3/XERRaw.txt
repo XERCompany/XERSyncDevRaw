@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5qevercloud3"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5network5"; "libqt5webkit5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.0.3+ds-6"
+"url" -> "https://github.com/d1vanov/QEverCloud"
+)

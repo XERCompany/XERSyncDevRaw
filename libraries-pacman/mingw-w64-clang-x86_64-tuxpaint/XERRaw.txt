@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tuxpaint"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-fontconfig"; "mingw-w64-clang-x86_64-pango"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-fribidi"; "mingw-w64-clang-x86_64-librsvg"; "mingw-w64-clang-x86_64-libimagequant"; "mingw-w64-clang-x86_64-sdl2-image"; "mingw-w64-clang-x86_64-sdl2-gfx"; "mingw-w64-clang-x86_64-sdl2-mixer"; "mingw-w64-clang-x86_64-sdl2-pango"; "mingw-w64-clang-x86_64-sdl2-ttf" }
+"mode" -> "pacman"
+"version" -> "0.9.35-5"
+"url" -> "https://tuxpaint.org/"
+)

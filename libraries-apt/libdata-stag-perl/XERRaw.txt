@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-stag-perl"
+"deps" -> { "libio-string-perl" }
+"mode" -> "apt"
+"version" -> "0.14-2"
+"url" -> "http://stag.sourceforge.net/"
+)

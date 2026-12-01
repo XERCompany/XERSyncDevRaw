@@ -1,0 +1,7 @@
+(
+"target" -> "librdf4j-java"
+"deps" -> { "libcommons-text-java"; "libguava-java"; "libhttpclient-java"; "libjackson2-annotations-java"; "libjackson2-core-java"; "libjackson2-databind-java"; "libjaxb-api-java"; "libjsonld-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "3.7.4+ds-1"
+"url" -> "https://rdf4j.org"
+)

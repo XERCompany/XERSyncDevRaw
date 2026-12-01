@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ruby-rdiscount"
+"deps" -> { "mingw-w64-clang-x86_64-ruby" }
+"mode" -> "pacman"
+"version" -> "2.2.7.5-2"
+"url" -> "https://dafoster.net/projects/rdiscount/"
+)

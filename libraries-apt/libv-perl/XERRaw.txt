@@ -1,0 +1,7 @@
+(
+"target" -> "libv-perl"
+"deps" -> { "libversion-perl" }
+"mode" -> "apt"
+"version" -> "0.15-1"
+"url" -> "https://metacpan.org/release/V"
+)

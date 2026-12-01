@@ -1,0 +1,7 @@
+(
+"target" -> "libsigrokcxx-dev"
+"deps" -> { "libsigrokcxx4"; "libsigrok-dev" }
+"mode" -> "apt"
+"version" -> "0.5.2-3build1"
+"url" -> "http://sigrok.org/wiki/Libsigrok"
+)

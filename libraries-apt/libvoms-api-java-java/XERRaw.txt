@@ -1,0 +1,7 @@
+(
+"target" -> "libvoms-api-java-java"
+"deps" -> { "libbcpkix-java"; "libbcprov-java"; "libcanl-java" }
+"mode" -> "apt"
+"version" -> "3.3.2-1"
+"url" -> "https://wiki.italiangrid.it/VOMS"
+)

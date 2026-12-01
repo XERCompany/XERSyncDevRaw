@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-readme-perl"
+"deps" -> { "libclass-method-modifiers-perl"; "libcpan-changes-perl"; "libfile-slurp-perl"; "libgetopt-long-descriptive-perl"; "libmoo-perl"; "libmoox-handlesvia-perl"; "libnamespace-autoclean-perl"; "libpath-tiny-perl"; "librole-tiny-perl"; "libtry-tiny-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.2.3-1"
+"url" -> "https://metacpan.org/release/Pod-Readme"
+)

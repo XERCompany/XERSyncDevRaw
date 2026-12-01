@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6shadertools6-dev"
+"deps" -> { "libqt6shadertools6" }
+"mode" -> "apt"
+"version" -> "6.2.4-2"
+"url" -> "https://www.qt.io/developers/"
+)

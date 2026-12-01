@@ -1,0 +1,7 @@
+(
+"target" -> "libquota-perl"
+"deps" -> { "libc6"; "libtirpc3" }
+"mode" -> "apt"
+"version" -> "1.8.2+dfsg-1build1"
+"url" -> "https://metacpan.org/release/Quota"
+)

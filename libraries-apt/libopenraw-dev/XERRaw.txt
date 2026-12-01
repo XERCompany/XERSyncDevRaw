@@ -1,0 +1,7 @@
+(
+"target" -> "libopenraw-dev"
+"deps" -> { "libopenraw7" }
+"mode" -> "apt"
+"version" -> "0.1.2-0.2build2"
+"url" -> "http://libopenraw.freedesktop.org/"
+)

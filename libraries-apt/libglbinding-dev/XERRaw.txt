@@ -1,0 +1,7 @@
+(
+"target" -> "libglbinding-dev"
+"deps" -> { "libgl1-mesa-dev"; "libglbinding2" }
+"mode" -> "apt"
+"version" -> "2.1.1-2build1"
+"url" -> "https://github.com/cginternals/glbinding"
+)

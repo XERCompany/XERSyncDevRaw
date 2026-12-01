@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gnustep-gui"
+"deps" -> { "mingw-w64-clang-x86_64-gnustep-base"; "mingw-w64-clang-x86_64-libffi"; "mingw-w64-clang-x86_64-giflib"; "mingw-w64-clang-x86_64-icu"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libtiff" }
+"mode" -> "pacman"
+"version" -> "0.32.0-7"
+"url" -> "https://gnustep.github.io/"
+)

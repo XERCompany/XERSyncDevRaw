@@ -1,0 +1,7 @@
+(
+"target" -> "libgavl-ocaml-dev"
+"deps" -> { "libgavl-dev"; "libgavl-ocaml" }
+"mode" -> "apt"
+"version" -> "0.1.6-1build3"
+"url" -> "https://github.com/savonet/ocaml-gavl"
+)

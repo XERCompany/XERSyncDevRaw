@@ -1,0 +1,7 @@
+(
+"target" -> "libqtav1"
+"deps" -> { "libass9"; "libavcodec58"; "libavdevice58"; "libavfilter7"; "libavformat58"; "libavutil56"; "libc6"; "libgcc-s1"; "libgl1"; "libopenal1"; "libpulse0"; "libqt5core5a"; "libqt5gui5"; "libstdc++6"; "libswresample3"; "libswscale5"; "libuchardet0"; "libva2"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "1.13.0+ds-4build1"
+"url" -> "http://qtav.org"
+)

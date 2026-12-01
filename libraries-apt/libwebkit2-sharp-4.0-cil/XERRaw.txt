@@ -1,0 +1,7 @@
+(
+"target" -> "libwebkit2-sharp-4.0-cil"
+"deps" -> { "libglib3.0-cil"; "libgtk3.0-cil"; "libmono-corlib4.5-cil"; "libwebkit2gtk-4.0-37"; "libc6" }
+"mode" -> "apt"
+"version" -> "2.10.9+git20160917-1.1"
+"url" -> "https://github.com/hbons/webkit2-sharp"
+)

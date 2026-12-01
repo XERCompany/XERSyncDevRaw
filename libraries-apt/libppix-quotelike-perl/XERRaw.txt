@@ -1,0 +1,7 @@
+(
+"target" -> "libppix-quotelike-perl"
+"deps" -> { "libencode-perl"; "libppi-perl"; "libreadonly-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.019-1"
+"url" -> "https://metacpan.org/release/PPIx-QuoteLike"
+)

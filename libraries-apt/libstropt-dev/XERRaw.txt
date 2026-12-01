@@ -1,0 +1,7 @@
+(
+"target" -> "libstropt-dev"
+"deps" -> { "libstropt0" }
+"mode" -> "apt"
+"version" -> "0.1.2-1"
+"url" -> "http://www.virtualsquare.org/"
+)

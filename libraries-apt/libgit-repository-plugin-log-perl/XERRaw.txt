@@ -1,0 +1,7 @@
+(
+"target" -> "libgit-repository-plugin-log-perl"
+"deps" -> { "libgit-repository-perl" }
+"mode" -> "apt"
+"version" -> "1.314-1"
+"url" -> "https://metacpan.org/release/Git-Repository-Plugin-Log"
+)

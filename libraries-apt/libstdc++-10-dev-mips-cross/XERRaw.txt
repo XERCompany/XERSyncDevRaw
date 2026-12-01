@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++-10-dev-mips-cross"
+"deps" -> { "libgcc-10-dev-mips-cross"; "libstdc++6-mips-cross"; "libc6-dev-mips-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-1ubuntu1cross2"
+"url" -> "http://gcc.gnu.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-iso8601-time-prof"
+"deps" -> { "libghc-iso8601-time-dev" }
+"mode" -> "apt"
+"version" -> "0.1.5-3build2"
+"url" -> "https://github.com/nh2/iso8601-time"
+)

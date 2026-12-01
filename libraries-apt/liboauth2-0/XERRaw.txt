@@ -1,0 +1,7 @@
+(
+"target" -> "liboauth2-0"
+"deps" -> { "libc6"; "libcjose0"; "libcurl4"; "libhiredis0.14"; "libjansson4"; "libmemcached11"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1.4.4-1"
+"url" -> "https://github.com/zmartzone/liboauth2"
+)

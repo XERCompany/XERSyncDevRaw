@@ -1,0 +1,6 @@
+(
+"target" -> "libfilesystem-ruby1.9"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5-5.2build2"
+)

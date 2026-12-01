@@ -1,0 +1,7 @@
+(
+"target" -> "libresample1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.1.3-5"
+"url" -> "https://github.com/minorninth/libresample"
+)

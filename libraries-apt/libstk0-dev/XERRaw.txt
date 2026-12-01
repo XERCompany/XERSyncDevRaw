@@ -1,0 +1,7 @@
+(
+"target" -> "libstk0-dev"
+"deps" -> { "libstk-dev" }
+"mode" -> "apt"
+"version" -> "4.6.1+dfsg-3build2"
+"url" -> "https://ccrma.stanford.edu/software/stk/"
+)

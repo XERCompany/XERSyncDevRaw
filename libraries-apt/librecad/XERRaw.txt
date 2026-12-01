@@ -1,0 +1,7 @@
+(
+"target" -> "librecad"
+"deps" -> { "libc6"; "libgcc-s1"; "libmuparser2v5"; "libqt5core5a"; "libqt5gui5"; "libqt5printsupport5"; "libqt5svg5"; "libqt5widgets5"; "libstdc++6"; "librecad-data" }
+"mode" -> "apt"
+"version" -> "2.1.3-3"
+"url" -> "http://www.librecad.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgnuradio-iqbalance3.9.0"
+"deps" -> { "libc6"; "libfftw3-single3"; "libgcc-s1"; "libgnuradio-pmt3.10.1"; "libgnuradio-runtime3.10.1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.38.2-2build2"
+"url" -> "https://git.osmocom.org/gr-iqbal"
+)

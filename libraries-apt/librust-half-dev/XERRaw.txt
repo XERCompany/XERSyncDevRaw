@@ -1,0 +1,6 @@
+(
+"target" -> "librust-half-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6.0-2"
+)

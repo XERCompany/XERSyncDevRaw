@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-launch-dev"
+"deps" -> { "libignition-cmake-dev"; "libignition-common-dev"; "libignition-gazebo-dev"; "libignition-gui-dev"; "libignition-msgs-dev"; "libignition-plugin-dev"; "libignition-transport-dev"; "libsdformat-dev"; "libtinyxml2-dev"; "libwebsockets-dev"; "libqt5core5a"; "libignition-launch5-5" }
+"mode" -> "apt"
+"version" -> "5.0.0+ds-0ubuntu1"
+"url" -> "http://ignitionrobotics.org/libs/launch"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libexcel-writer-xlsx-perl"
+"deps" -> { "libarchive-zip-perl" }
+"mode" -> "apt"
+"version" -> "1.09-1"
+"url" -> "http://jmcnamara.github.com/excel-writer-xlsx/"
+)

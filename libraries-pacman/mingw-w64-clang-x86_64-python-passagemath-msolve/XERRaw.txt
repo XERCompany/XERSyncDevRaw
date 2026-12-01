@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-passagemath-msolve"
+"deps" -> { "mingw-w64-clang-x86_64-gmp"; "mingw-w64-clang-x86_64-mpc"; "mingw-w64-clang-x86_64-mpfr"; "mingw-w64-clang-x86_64-msolve"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-cysignals"; "mingw-w64-clang-x86_64-python-passagemath-categories"; "mingw-w64-clang-x86_64-python-passagemath-flint"; "mingw-w64-clang-x86_64-python-passagemath-modules"; "mingw-w64-clang-x86_64-python-passagemath-repl" }
+"mode" -> "pacman"
+"version" -> "10.8.14-1"
+"url" -> "https://github.com/passagemath/passagemath"
+)

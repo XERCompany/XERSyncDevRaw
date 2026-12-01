@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-flexible-defaults-prof"
+"deps" -> { "libghc-flexible-defaults-dev" }
+"mode" -> "apt"
+"version" -> "0.0.3-1build2"
+"url" -> "https://github.com/peti/flexible-defaults"
+)

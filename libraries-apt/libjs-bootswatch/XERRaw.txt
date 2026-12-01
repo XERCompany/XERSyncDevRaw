@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-bootswatch"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.3.7+dfsg2-1.1"
+"url" -> "http://bootswatch.com/"
+)

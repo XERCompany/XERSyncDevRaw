@@ -1,0 +1,7 @@
+(
+"target" -> "libkyotocabinet-dev"
+"deps" -> { "libkyotocabinet16v5"; "liblzma-dev"; "liblzo2-dev" }
+"mode" -> "apt"
+"version" -> "1.2.79-1"
+"url" -> "https://dbmx.net/kyotocabinet/"
+)

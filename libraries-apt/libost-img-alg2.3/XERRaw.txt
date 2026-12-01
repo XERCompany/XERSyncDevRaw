@@ -1,0 +1,7 @@
+(
+"target" -> "libost-img-alg2.3"
+"deps" -> { "libc6"; "libfftw3-single3"; "libgcc-s1"; "libost-base2.3"; "libost-geom2.3"; "libost-img2.3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.3.1-2build1"
+"url" -> "https://www.openstructure.org"
+)

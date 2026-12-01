@@ -1,0 +1,7 @@
+(
+"target" -> "libncbi6-dev"
+"deps" -> { "libncbi6" }
+"mode" -> "apt"
+"version" -> "6.1.20170106+dfsg1-9"
+"url" -> "https://www.ncbi.nlm.nih.gov/IEB/ToolBox/"
+)

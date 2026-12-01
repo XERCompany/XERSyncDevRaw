@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-wcag-contrast-ratio"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.9-7"
+"url" -> "https://github.com/gsnedders/wcag-contrast-ratio"
+)

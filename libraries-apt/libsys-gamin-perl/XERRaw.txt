@@ -1,0 +1,7 @@
+(
+"target" -> "libsys-gamin-perl"
+"deps" -> { "libc6"; "libgamin0" }
+"mode" -> "apt"
+"version" -> "0.1-2build8"
+"url" -> "https://metacpan.org/release/Sys-Gamin/"
+)

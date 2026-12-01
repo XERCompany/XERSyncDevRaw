@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-server-simple-recorder-perl"
+"deps" -> { "libhttp-server-simple-perl"; "libio-tee-perl"; "libtest-http-server-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.03-2"
+"url" -> "https://metacpan.org/release/HTTP-Server-Simple-Recorder"
+)

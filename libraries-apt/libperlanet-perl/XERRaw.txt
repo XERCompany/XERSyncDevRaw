@@ -1,0 +1,7 @@
+(
+"target" -> "libperlanet-perl"
+"deps" -> { "libdatetime-perl"; "libdatetime-format-strptime-perl"; "libhtml-scrubber-perl"; "libhtml-tidy-perl"; "libmoose-perl"; "libmoosex-traits-perl"; "libnamespace-autoclean-perl"; "libtemplate-perl"; "libtry-tiny-perl"; "liburi-fetch-perl"; "libxml-feed-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "2.0.5-1"
+"url" -> "https://perlanet.mag-sol.com/"
+)

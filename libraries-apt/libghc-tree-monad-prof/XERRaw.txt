@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tree-monad-prof"
+"deps" -> { "libghc-tree-monad-dev" }
+"mode" -> "apt"
+"version" -> "0.3.1-1"
+"url" -> "https://github.com/nbun/tree-monad/"
+)

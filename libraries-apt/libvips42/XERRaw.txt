@@ -1,0 +1,7 @@
+(
+"target" -> "libvips42"
+"deps" -> { "libc6"; "libcairo2"; "libcfitsio9"; "libcgif0"; "libexif12"; "libexpat1"; "libfftw3-double3"; "libfontconfig1"; "libgcc-s1"; "libglib2.0-0"; "libgsf-1-114"; "libheif1"; "libimagequant0"; "libjpeg8"; "liblcms2-2"; "libmagickcore-6.q16-6"; "libmatio11"; "libopenexr25"; "libopenjp2-7"; "libopenslide0"; "liborc-0.4-0"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpng16-16"; "libpoppler-glib8"; "librsvg2-2"; "libstdc++6"; "libtiff5"; "libwebp7"; "libwebpdemux2"; "libwebpmux3" }
+"mode" -> "apt"
+"version" -> "8.12.1-1build1"
+"url" -> "https://libvips.github.io/libvips/"
+)

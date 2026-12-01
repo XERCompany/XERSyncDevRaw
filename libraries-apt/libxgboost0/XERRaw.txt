@@ -1,0 +1,7 @@
+(
+"target" -> "libxgboost0"
+"deps" -> { "libc6"; "libdmlc0"; "libgcc-s1"; "libgomp1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.5.2-1"
+"url" -> "https://xgboost.ai/"
+)

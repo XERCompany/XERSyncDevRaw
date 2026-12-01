@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-wreq-prof"
+"deps" -> { "libghc-wreq-dev" }
+"mode" -> "apt"
+"version" -> "0.5.3.2-2build3"
+"url" -> "http://www.serpentine.com/wreq"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libratbag-tools"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.16-1"
+"url" -> "https://github.com/libratbag/libratbag/"
+)

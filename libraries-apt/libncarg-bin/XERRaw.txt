@@ -1,0 +1,7 @@
+(
+"target" -> "libncarg-bin"
+"deps" -> { "libncarg-dev"; "libc6"; "libfl2"; "libgfortran5"; "libncarg0" }
+"mode" -> "apt"
+"version" -> "6.6.2-10build2"
+"url" -> "https://www.ncl.ucar.edu/"
+)

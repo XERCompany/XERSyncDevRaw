@@ -1,0 +1,7 @@
+(
+"target" -> "librust-base-x-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.3-1"
+"url" -> "https://github.com/OrKoN/base-x-rs"
+)

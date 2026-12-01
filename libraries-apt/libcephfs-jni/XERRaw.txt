@@ -1,0 +1,7 @@
+(
+"target" -> "libcephfs-jni"
+"deps" -> { "libcephfs2"; "libc6"; "libgcc-s1"; "librados2"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "17.1.0-0ubuntu3"
+"url" -> "http://ceph.com/"
+)

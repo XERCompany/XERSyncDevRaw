@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hxt-prof"
+"deps" -> { "libghc-hxt-dev" }
+"mode" -> "apt"
+"version" -> "9.3.1.18-2build3"
+"url" -> "https://github.com/UweSchmidt/hxt"
+)

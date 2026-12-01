@@ -1,0 +1,7 @@
+(
+"target" -> "libx32gcc-9-dev-i386-cross"
+"deps" -> { "lib64gcc-s1-i386-cross"; "libx32gcc-s1-i386-cross"; "lib64gomp1-i386-cross"; "libx32gomp1-i386-cross"; "lib64itm1-i386-cross"; "libx32itm1-i386-cross"; "lib64atomic1-i386-cross"; "libx32atomic1-i386-cross"; "lib64asan5-i386-cross"; "libx32asan5-i386-cross"; "lib64ubsan1-i386-cross"; "libx32ubsan1-i386-cross"; "lib64quadmath0-i386-cross"; "libx32quadmath0-i386-cross" }
+"mode" -> "apt"
+"version" -> "9.4.0-5ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

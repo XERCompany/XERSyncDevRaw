@@ -1,0 +1,7 @@
+(
+"target" -> "libopencv-flann4.5d"
+"deps" -> { "libc6"; "libgcc-s1"; "libopencv-core4.5d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.5.4+dfsg-9ubuntu4"
+"url" -> "https://opencv.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-openssh-compat-perl"
+"deps" -> { "libnet-openssh-perl"; "libnet-sftp-foreign-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1"
+"url" -> "https://metacpan.org/release/Net-OpenSSH-Compat"
+)

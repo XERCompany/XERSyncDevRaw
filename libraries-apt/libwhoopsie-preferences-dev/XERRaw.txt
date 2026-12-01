@@ -1,0 +1,7 @@
+(
+"target" -> "libwhoopsie-preferences-dev"
+"deps" -> { "libwhoopsie-preferences0" }
+"mode" -> "apt"
+"version" -> "23"
+"url" -> "http://launchpad.net/whoopsie-preferences"
+)

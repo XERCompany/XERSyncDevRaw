@@ -1,0 +1,7 @@
+(
+"target" -> "libdbd-mysql-perl"
+"deps" -> { "libc6"; "libmysqlclient21"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "4.050-5"
+"url" -> "https://dbi.perl.org/"
+)

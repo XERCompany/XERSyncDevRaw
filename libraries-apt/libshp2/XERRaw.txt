@@ -1,0 +1,7 @@
+(
+"target" -> "libshp2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.5.0-2"
+"url" -> "http://shapelib.maptools.org/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-onig+print-debug-dev"
+"deps" -> { "librust-onig-dev" }
+"mode" -> "apt"
+"version" -> "6.1.0-1"
+)

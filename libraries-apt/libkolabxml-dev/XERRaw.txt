@@ -1,0 +1,7 @@
+(
+"target" -> "libkolabxml-dev"
+"deps" -> { "libboost-dev"; "libboost-thread-dev"; "libcurl4-gnutls-dev"; "libkolabxml1v5"; "libxerces-c-dev" }
+"mode" -> "apt"
+"version" -> "1.2.1-1build1"
+"url" -> "https://git.kolab.org/diffusion/LKX/"
+)

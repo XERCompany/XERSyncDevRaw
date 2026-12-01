@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-oqsprovider"
+"deps" -> { "mingw-w64-clang-x86_64-liboqs"; "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "0.12.0-2"
+"url" -> "https://openquantumsafe.org/applications/tls.html#oqs-openssl-provider"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-geocode-glib"
+"deps" -> { "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-json-glib"; "mingw-w64-clang-x86_64-gtk-update-icon-cache"; "mingw-w64-clang-x86_64-libsoup3" }
+"mode" -> "pacman"
+"version" -> "3.26.4-3"
+"url" -> "https://gitlab.gnome.org/GNOME/geocode-glib"
+)

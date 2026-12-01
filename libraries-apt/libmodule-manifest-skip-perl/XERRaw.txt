@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-manifest-skip-perl"
+"deps" -> { "libmoo-perl"; "libfile-sharedir-perl" }
+"mode" -> "apt"
+"version" -> "0.23-2"
+"url" -> "https://metacpan.org/release/Module-Manifest-Skip"
+)

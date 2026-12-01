@@ -1,0 +1,7 @@
+(
+"target" -> "libcw7"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.6.0-5"
+"url" -> "http://unixcw.sourceforge.net/"
+)

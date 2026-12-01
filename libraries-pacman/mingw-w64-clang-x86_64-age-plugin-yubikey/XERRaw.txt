@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-age-plugin-yubikey"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.5.1-1"
+"url" -> "https://github.com/str4d/age-plugin-yubikey"
+)

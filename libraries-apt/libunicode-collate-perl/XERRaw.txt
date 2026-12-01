@@ -1,0 +1,7 @@
+(
+"target" -> "libunicode-collate-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.31-1build1"
+"url" -> "https://metacpan.org/release/Unicode-Collate"
+)

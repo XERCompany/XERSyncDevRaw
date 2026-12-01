@@ -1,0 +1,7 @@
+(
+"target" -> "libxcb-imdkit1"
+"deps" -> { "libc6"; "libxcb-util1"; "libxcb1" }
+"mode" -> "apt"
+"version" -> "1.0.3-1"
+"url" -> "https://github.com/fcitx/xcb-imdkit"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libosmonetif8"
+"deps" -> { "libc6"; "libosmocore18"; "libosmogsm17"; "libsctp1"; "libtalloc2" }
+"mode" -> "apt"
+"version" -> "1.0.0-4build2"
+"url" -> "http://git.osmocom.org/libosmo-netif/"
+)

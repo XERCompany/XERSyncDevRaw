@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-neko"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.0-1build3"
+"url" -> "https://nekovm.org"
+)

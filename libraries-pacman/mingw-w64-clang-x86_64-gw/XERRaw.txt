@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gw"
+"deps" -> { "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-glfw"; "mingw-w64-clang-x86_64-htslib"; "mingw-w64-clang-x86_64-skia"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.2.6-5"
+"url" -> "https://github.com/kcleal/gw"
+)

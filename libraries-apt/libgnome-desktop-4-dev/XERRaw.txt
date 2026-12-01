@@ -1,0 +1,6 @@
+(
+"target" -> "libgnome-desktop-4-dev"
+"deps" -> { "libgdk-pixbuf-2.0-dev"; "libgnome-desktop-4-1"; "libseccomp-dev"; "libsystemd-dev"; "libudev-dev"; "libxkbregistry-dev" }
+"mode" -> "apt"
+"version" -> "42.9-0ubuntu1"
+)

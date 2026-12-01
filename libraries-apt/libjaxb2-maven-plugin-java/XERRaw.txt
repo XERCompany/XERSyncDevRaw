@@ -1,0 +1,7 @@
+(
+"target" -> "libjaxb2-maven-plugin-java"
+"deps" -> { "libistack-commons-java"; "libjaxb-java"; "libmaven3-core-java"; "libplexus-build-api-java"; "libplexus-compiler-java"; "libplexus-utils2-java"; "libqdox2-java" }
+"mode" -> "apt"
+"version" -> "2.5.0-1"
+"url" -> "https://github.com/mojohaus/jaxb2-maven-plugin/"
+)

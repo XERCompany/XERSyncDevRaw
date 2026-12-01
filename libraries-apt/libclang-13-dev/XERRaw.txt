@@ -1,0 +1,7 @@
+(
+"target" -> "libclang-13-dev"
+"deps" -> { "libstdc++-11-dev"; "libgcc-11-dev"; "libobjc-11-dev"; "libclang1-13"; "libclang-common-13-dev" }
+"mode" -> "apt"
+"version" -> "1:13.0.1-2ubuntu2"
+"url" -> "https://www.llvm.org/"
+)

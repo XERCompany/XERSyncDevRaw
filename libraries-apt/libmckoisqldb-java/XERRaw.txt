@@ -1,0 +1,7 @@
+(
+"target" -> "libmckoisqldb-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.6-4"
+"url" -> "http://www.mckoi.com/database/"
+)

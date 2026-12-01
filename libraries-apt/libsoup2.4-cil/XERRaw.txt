@@ -1,0 +1,7 @@
+(
+"target" -> "libsoup2.4-cil"
+"deps" -> { "libglib3.0-cil"; "libmono-corlib4.5-cil"; "libsoup2.4-1"; "libc6" }
+"mode" -> "apt"
+"version" -> "2.42.2+git20151219-3"
+"url" -> "https://github.com/stsundermann/soup-sharp"
+)

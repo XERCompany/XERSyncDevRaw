@@ -1,0 +1,7 @@
+(
+"target" -> "libusb-libusb-perl"
+"deps" -> { "libc6"; "libusb-1.0-0"; "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.09-2build2"
+"url" -> "https://metacpan.org/release/USB-LibUSB"
+)

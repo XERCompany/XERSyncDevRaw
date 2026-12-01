@@ -1,0 +1,7 @@
+(
+"target" -> "libtickit-widget-floatbox-perl"
+"deps" -> { "libobject-pad-perl"; "libtickit-widgets-perl" }
+"mode" -> "apt"
+"version" -> "0.10-1"
+"url" -> "https://metacpan.org/release/Tickit-Widget-FloatBox"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-html5-sanity-perl"
+"deps" -> { "liblocale-codes-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.105-4"
+"url" -> "https://metacpan.org/release/HTML-HTML5-Sanity"
+)

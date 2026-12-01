@@ -1,0 +1,7 @@
+(
+"target" -> "libmpfrc++-dev"
+"deps" -> { "libmpfr-dev" }
+"mode" -> "apt"
+"version" -> "3.6.9+ds-1"
+"url" -> "http://www.holoborodko.com/pavel/mpfr"
+)

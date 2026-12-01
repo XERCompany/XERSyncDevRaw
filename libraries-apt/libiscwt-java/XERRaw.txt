@@ -1,0 +1,7 @@
+(
+"target" -> "libiscwt-java"
+"deps" -> { "libisfreetype-java"; "libisnativec-java"; "libisrt-java"; "libswt-gtk-4-java" }
+"mode" -> "apt"
+"version" -> "5.3.20100629-4.1"
+"url" -> "http://opensource.intarsys.de/home/en/index.php?n=OpenSource.IsCWT"
+)

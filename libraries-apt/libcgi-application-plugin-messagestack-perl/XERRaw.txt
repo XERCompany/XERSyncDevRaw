@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-messagestack-perl"
+"deps" -> { "libcgi-application-perl" }
+"mode" -> "apt"
+"version" -> "0.34-4ubuntu3"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-MessageStack"
+)

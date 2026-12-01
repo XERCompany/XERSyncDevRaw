@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-p2-ui-sdk-scheduler-java"
+"deps" -> { "libequinox-p2-core-java"; "libequinox-p2-engine-java"; "libequinox-p2-operations-java"; "libequinox-p2-garbagecollector-java"; "libequinox-p2-metadata-java"; "libequinox-p2-updatechecker-java"; "libequinox-p2-ui-java"; "libequinox-p2-touchpoint-eclipse-java"; "libequinox-p2-repository-java"; "libeclipse-jface-java"; "libeclipse-ui-workbench-java"; "libequinox-common-java"; "libeclipse-core-runtime-java"; "libswt-gtk-4-java"; "libeclipse-core-jobs-java"; "libicu4j-java"; "libequinox-preferences-java"; "libeclipse-core-commands-java" }
+"mode" -> "apt"
+"version" -> "1.5.200+eclipse4.21-1"
+"url" -> "http://www.eclipse.org/equinox/p2/"
+)

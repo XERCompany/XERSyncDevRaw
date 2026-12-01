@@ -1,0 +1,7 @@
+(
+"target" -> "libsensors5"
+"deps" -> { "libsensors-config"; "libc6" }
+"mode" -> "apt"
+"version" -> "1:3.6.0-7ubuntu1"
+"url" -> "https://hwmon.wiki.kernel.org/lm_sensors"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libchipmunk-dev"
+"deps" -> { "libchipmunk7" }
+"mode" -> "apt"
+"version" -> "7.0.3-4"
+"url" -> "https://chipmunk-physics.net/"
+)

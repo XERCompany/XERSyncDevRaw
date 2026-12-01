@@ -1,0 +1,7 @@
+(
+"target" -> "libgit-annex-perl"
+"deps" -> { "libdata-compare-perl"; "libdigest-md5-file-perl"; "libfile-chdir-perl"; "libfile-chmod-perl"; "libgit-repository-perl"; "libgit-wrapper-perl"; "libipc-system-simple-perl"; "libscalar-list-utils-perl"; "libterm-readkey-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.007-1"
+"url" -> "https://metacpan.org/release/Git-Annex"
+)

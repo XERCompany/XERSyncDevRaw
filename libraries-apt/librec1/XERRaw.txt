@@ -1,0 +1,7 @@
+(
+"target" -> "librec1"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libgcrypt20"; "libselinux1"; "libuuid1" }
+"mode" -> "apt"
+"version" -> "1.8-1"
+"url" -> "https://www.gnu.org/software/recutils/"
+)

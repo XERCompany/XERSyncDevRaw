@@ -1,0 +1,7 @@
+(
+"target" -> "libcharon-extra-plugins"
+"deps" -> { "libstrongswan"; "libc6"; "libip4tc2"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "5.9.5-2ubuntu2"
+"url" -> "http://www.strongswan.org"
+)

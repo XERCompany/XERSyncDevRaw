@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-compile-wsdl11-perl"
+"deps" -> { "liblog-report-perl"; "libxml-compile-cache-perl"; "libxml-compile-perl"; "libxml-compile-soap-perl" }
+"mode" -> "apt"
+"version" -> "3.08-2"
+"url" -> "https://metacpan.org/release/XML-Compile-WSDL11"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libopengl-perl"
+"deps" -> { "libc6"; "libgl1"; "libglu1-mesa"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "0.7000+dfsg-6build1"
+"url" -> "https://metacpan.org/release/OpenGL"
+)

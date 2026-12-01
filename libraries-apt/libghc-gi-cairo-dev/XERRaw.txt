@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gi-cairo-dev"
+"deps" -> { "libc6"; "libcairo-gobject2"; "libcairo2"; "libgirepository-1.0-1"; "libglib2.0-0"; "libgmp10"; "libcairo2-dev" }
+"mode" -> "apt"
+"version" -> "1.0.24-1build1"
+"url" -> "https://github.com/haskell-gi/haskell-gi"
+)

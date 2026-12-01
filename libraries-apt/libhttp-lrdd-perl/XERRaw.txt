@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-lrdd-perl"
+"deps" -> { "libhtml-html5-parser-perl"; "libhtml-html5-sanity-perl"; "libhttp-link-parser-perl"; "librdf-query-perl"; "librdf-rdfa-parser-perl"; "librdf-trinex-functions-perl"; "librole-commons-perl"; "liburi-perl"; "libwww-perl"; "libxml-atom-owl-perl"; "libxrd-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.106-3"
+"url" -> "https://metacpan.org/release/HTTP-LRDD"
+)

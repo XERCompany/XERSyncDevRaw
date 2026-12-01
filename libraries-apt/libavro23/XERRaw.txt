@@ -1,0 +1,7 @@
+(
+"target" -> "libavro23"
+"deps" -> { "libc6"; "libjansson4"; "liblzma5"; "libsnappy1v5" }
+"mode" -> "apt"
+"version" -> "1.9.0-1"
+"url" -> "https://avro.apache.org"
+)

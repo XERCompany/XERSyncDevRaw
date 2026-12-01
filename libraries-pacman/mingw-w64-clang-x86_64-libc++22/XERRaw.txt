@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libc++22"
+"deps" -> { "mingw-w64-clang-x86_64-libunwind22" }
+"mode" -> "pacman"
+"version" -> "22.1.8-2"
+"url" -> "https://libcxx.llvm.org/"
+)

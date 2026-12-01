@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-perl"
+"deps" -> { "libencode-locale-perl"; "libfile-listing-perl"; "libhtml-parser-perl"; "libhtml-tagset-perl"; "libhtml-tree-perl"; "libhttp-cookies-perl"; "libhttp-date-perl"; "libhttp-message-perl"; "libhttp-negotiate-perl"; "liblwp-mediatypes-perl"; "liblwp-protocol-https-perl"; "libnet-http-perl"; "libtry-tiny-perl"; "liburi-perl"; "libwww-robotrules-perl" }
+"mode" -> "apt"
+"version" -> "6.61-1ubuntu0.1"
+"url" -> "https://metacpan.org/release/libwww-perl"
+)

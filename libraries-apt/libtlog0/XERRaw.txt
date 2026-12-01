@@ -1,0 +1,7 @@
+(
+"target" -> "libtlog0"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libjson-c5"; "libsystemd0"; "libutempter0" }
+"mode" -> "apt"
+"version" -> "12-1"
+"url" -> "http://scribery.github.io/tlog/"
+)

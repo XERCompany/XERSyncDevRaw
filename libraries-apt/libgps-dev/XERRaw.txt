@@ -1,0 +1,7 @@
+(
+"target" -> "libgps-dev"
+"deps" -> { "libgps28" }
+"mode" -> "apt"
+"version" -> "3.22-4ubuntu2.1"
+"url" -> "http://www.catb.org/gpsd/"
+)

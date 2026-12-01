@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-config-value-prof"
+"deps" -> { "libghc-config-value-dev" }
+"mode" -> "apt"
+"version" -> "0.7.0.1-2build2"
+"url" -> "https://github.com/glguy/config-value"
+)

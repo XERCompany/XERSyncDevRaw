@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-nauty"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.9.3-1"
+"url" -> "https://pallini.di.uniroma1.it/"
+)

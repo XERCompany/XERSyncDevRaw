@@ -1,0 +1,7 @@
+(
+"target" -> "librime-plugin-charcode"
+"deps" -> { "libboost-locale1.74.0"; "libc6"; "libgcc-s1"; "librime1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.7.3+dfsg3-2build2"
+"url" -> "https://github.com/rime/librime-charcode"
+)

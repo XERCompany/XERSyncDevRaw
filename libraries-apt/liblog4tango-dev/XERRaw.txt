@@ -1,0 +1,7 @@
+(
+"target" -> "liblog4tango-dev"
+"deps" -> { "liblog4tango5v5" }
+"mode" -> "apt"
+"version" -> "9.2.5a+dfsg1-2ubuntu1"
+"url" -> "http://www.tango-controls.org"
+)

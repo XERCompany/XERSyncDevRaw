@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-posix-pty-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.2-1build1"
+"url" -> "https://bitbucket.org/merijnv/posix-pty"
+)

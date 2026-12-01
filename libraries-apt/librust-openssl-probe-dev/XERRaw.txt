@@ -1,0 +1,7 @@
+(
+"target" -> "librust-openssl-probe-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.2-1"
+"url" -> "https://github.com/alexcrichton/openssl-probe"
+)

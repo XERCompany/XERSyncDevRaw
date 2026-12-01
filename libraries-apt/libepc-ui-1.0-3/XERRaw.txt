@@ -1,0 +1,7 @@
+(
+"target" -> "libepc-ui-1.0-3"
+"deps" -> { "libc6"; "libepc-1.0-3"; "libglib2.0-0"; "libgtk-3-0" }
+"mode" -> "apt"
+"version" -> "0.4.6-2"
+"url" -> "https://wiki.gnome.org/Projects/libepc"
+)

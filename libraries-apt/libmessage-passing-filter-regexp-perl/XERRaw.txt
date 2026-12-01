@@ -1,0 +1,7 @@
+(
+"target" -> "libmessage-passing-filter-regexp-perl"
+"deps" -> { "libconfig-tiny-perl"; "libjson-types-perl"; "libmessage-passing-perl"; "libregexp-log-perl" }
+"mode" -> "apt"
+"version" -> "0.05-2"
+"url" -> "http://search.cpan.org/dist/Message-Passing-Filter-Regexp/"
+)

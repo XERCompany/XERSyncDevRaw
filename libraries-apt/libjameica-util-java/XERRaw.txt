@@ -1,0 +1,7 @@
+(
+"target" -> "libjameica-util-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.8-3"
+"url" -> "https://github.com/willuhn/util"
+)

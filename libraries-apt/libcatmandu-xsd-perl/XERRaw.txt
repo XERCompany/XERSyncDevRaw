@@ -1,0 +1,7 @@
+(
+"target" -> "libcatmandu-xsd-perl"
+"deps" -> { "libcatmandu-perl"; "libcatmandu-template-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "libxml-compile-cache-perl"; "libxml-compile-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.05-1"
+"url" -> "https://github.com/LibreCat/Catmandu-XSD"
+)

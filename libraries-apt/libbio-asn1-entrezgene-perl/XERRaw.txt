@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-asn1-entrezgene-perl"
+"deps" -> { "libbio-cluster-perl"; "libbio-perl-perl" }
+"mode" -> "apt"
+"version" -> "1.730-2"
+"url" -> "https://metacpan.org/release/Bio-ASN1-EntrezGene"
+)

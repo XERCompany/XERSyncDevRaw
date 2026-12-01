@@ -1,0 +1,7 @@
+(
+"target" -> "libfm-qt9"
+"deps" -> { "libglib2.0-bin"; "libc6"; "libexif12"; "libglib2.0-0"; "libmenu-cache3"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libqt5x11extras5"; "libstdc++6"; "libxcb1" }
+"mode" -> "apt"
+"version" -> "0.17.1-0ubuntu2"
+"url" -> "https://github.com/lxqt/libfm-qt"
+)

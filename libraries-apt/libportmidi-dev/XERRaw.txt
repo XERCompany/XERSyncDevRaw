@@ -1,0 +1,7 @@
+(
+"target" -> "libportmidi-dev"
+"deps" -> { "libportmidi0" }
+"mode" -> "apt"
+"version" -> "1:217-6"
+"url" -> "http://portmedia.sourceforge.net/"
+)

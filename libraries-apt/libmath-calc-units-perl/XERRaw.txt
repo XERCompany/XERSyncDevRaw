@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-calc-units-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.07-2.1"
+"url" -> "https://metacpan.org/release/Math-Calc-Units"
+)

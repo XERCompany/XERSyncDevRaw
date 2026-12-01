@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-twiddle-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.73-2.1"
+"url" -> "https://metacpan.org/release/Term-Twiddle"
+)

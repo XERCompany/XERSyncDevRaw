@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-language-c-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.9.0.1-1"
+"url" -> "http://visq.github.io/language-c/"
+)

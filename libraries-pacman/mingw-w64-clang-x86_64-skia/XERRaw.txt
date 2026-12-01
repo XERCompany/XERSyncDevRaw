@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-skia"
+"deps" -> { "mingw-w64-clang-x86_64-expat"; "mingw-w64-clang-x86_64-harfbuzz"; "mingw-w64-clang-x86_64-icu"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libwebp"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "143.r77119.da51f0d6-5"
+"url" -> "https://skia.org"
+)

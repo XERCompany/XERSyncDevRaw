@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-persistent-template-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.8.2.3-1build6"
+"url" -> "https://www.yesodweb.com/book/persistent"
+)

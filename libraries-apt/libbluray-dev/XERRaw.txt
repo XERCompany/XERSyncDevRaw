@@ -1,0 +1,7 @@
+(
+"target" -> "libbluray-dev"
+"deps" -> { "libbluray2"; "libfreetype-dev"; "libfontconfig-dev"; "libudfread-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "1:1.3.1-1"
+"url" -> "https://www.videolan.org/developers/libbluray.html"
+)

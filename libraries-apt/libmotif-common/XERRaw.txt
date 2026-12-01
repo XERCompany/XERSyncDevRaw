@@ -1,0 +1,7 @@
+(
+"target" -> "libmotif-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.8-3"
+"url" -> "https://motif.ics.com/"
+)

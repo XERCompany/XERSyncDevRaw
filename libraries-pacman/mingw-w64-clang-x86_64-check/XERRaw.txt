@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-check"
+"deps" -> { "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "0.15.2-4"
+"url" -> "https://libcheck.github.io/check/"
+)

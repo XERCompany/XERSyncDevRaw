@@ -1,0 +1,6 @@
+(
+"target" -> "librust-md-5+std-dev"
+"deps" -> { "librust-md-5-dev" }
+"mode" -> "apt"
+"version" -> "0.9.1-1"
+)

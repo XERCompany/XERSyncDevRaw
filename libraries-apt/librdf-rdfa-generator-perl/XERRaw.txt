@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-rdfa-generator-perl"
+"deps" -> { "libicon-famfamfam-silk-perl"; "librdf-ns-curated-perl"; "liburi-namespacemap-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.200-1"
+"url" -> "https://metacpan.org/release/RDF-RDFa-Generator"
+)

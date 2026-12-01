@@ -1,0 +1,7 @@
+(
+"target" -> "libmimalloc-dev"
+"deps" -> { "libmimalloc2.0" }
+"mode" -> "apt"
+"version" -> "2.0.5+ds-2"
+"url" -> "https://github.com/microsoft/mimalloc"
+)

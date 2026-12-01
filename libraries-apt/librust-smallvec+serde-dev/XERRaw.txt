@@ -1,0 +1,6 @@
+(
+"target" -> "librust-smallvec+serde-dev"
+"deps" -> { "librust-smallvec-dev" }
+"mode" -> "apt"
+"version" -> "1.7.0-1"
+)

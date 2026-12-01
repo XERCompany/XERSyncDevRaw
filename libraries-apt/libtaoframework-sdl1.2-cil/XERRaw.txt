@@ -1,0 +1,7 @@
+(
+"target" -> "libtaoframework-sdl1.2-cil"
+"deps" -> { "libmono-corlib4.5-cil"; "libnunit-framework2.6.3-cil"; "libsdl-gfx1.2-5"; "libsdl-image1.2"; "libsdl-mixer1.2"; "libsdl-net1.2"; "libsdl-ttf2.0-0"; "libsdl1.2debian"; "libsmpeg0" }
+"mode" -> "apt"
+"version" -> "2.1.svn20090801-15"
+"url" -> "http://sourceforge.net/projects/taoframework/"
+)

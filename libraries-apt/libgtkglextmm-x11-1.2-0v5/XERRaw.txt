@@ -1,0 +1,7 @@
+(
+"target" -> "libgtkglextmm-x11-1.2-0v5"
+"deps" -> { "libatkmm-1.6-1v5"; "libc6"; "libgcc-s1"; "libglib2.0-0"; "libglibmm-2.4-1v5"; "libgtkglext1"; "libgtkmm-2.4-1v5"; "libpangomm-1.4-1v5"; "libsigc++-2.0-0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.2.0-8build1"
+"url" -> "http://www.k-3d.org/gtkglext/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libutp"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "r175.9cb9f9c-2"
+"url" -> "https://github.com/bittorrent/libutp"
+)

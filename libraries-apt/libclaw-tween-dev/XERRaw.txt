@@ -1,0 +1,7 @@
+(
+"target" -> "libclaw-tween-dev"
+"deps" -> { "libclaw-dev"; "libclaw-tween1v5" }
+"mode" -> "apt"
+"version" -> "1.7.4-2build1"
+"url" -> "http://libclaw.sourceforge.net"
+)

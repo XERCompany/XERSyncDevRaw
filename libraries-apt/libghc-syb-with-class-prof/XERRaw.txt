@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-syb-with-class-prof"
+"deps" -> { "libghc-syb-with-class-dev" }
+"mode" -> "apt"
+"version" -> "0.6.1.13-1build2"
+"url" -> "https://hackage.haskell.org/package/syb-with-class"
+)

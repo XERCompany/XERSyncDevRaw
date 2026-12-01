@@ -1,0 +1,7 @@
+(
+"target" -> "libnordlicht0"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libswscale5" }
+"mode" -> "apt"
+"version" -> "0.4.5-2"
+"url" -> "https://github.com/nordlicht/nordlicht"
+)

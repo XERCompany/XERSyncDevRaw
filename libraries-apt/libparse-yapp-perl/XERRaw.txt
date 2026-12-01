@@ -1,0 +1,7 @@
+(
+"target" -> "libparse-yapp-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.21-2"
+"url" -> "https://metacpan.org/release/Parse-Yapp"
+)

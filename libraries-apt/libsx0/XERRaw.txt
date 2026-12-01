@@ -1,0 +1,7 @@
+(
+"target" -> "libsx0"
+"deps" -> { "libc6"; "libx11-6"; "libxaw3dxft8"; "libxmu6"; "libxpm4"; "libxt6" }
+"mode" -> "apt"
+"version" -> "2.08-5"
+"url" -> "https://web.physics.wustl.edu/marty/libsx/libsx.html"
+)

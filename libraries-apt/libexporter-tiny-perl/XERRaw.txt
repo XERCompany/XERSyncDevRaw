@@ -1,0 +1,7 @@
+(
+"target" -> "libexporter-tiny-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.002002-1"
+"url" -> "https://metacpan.org/release/Exporter-Tiny"
+)

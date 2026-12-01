@@ -1,0 +1,7 @@
+(
+"target" -> "libbdplus0"
+"deps" -> { "libc6"; "libgcrypt20"; "libgpg-error0" }
+"mode" -> "apt"
+"version" -> "0.2.0-1"
+"url" -> "https://www.videolan.org/developers/libbdplus.html"
+)

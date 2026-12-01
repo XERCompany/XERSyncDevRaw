@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-trine-node-literal-xml-perl"
+"deps" -> { "librdf-trine-perl"; "libxml-libxml-perl"; "liberror-perl"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.16-2.1"
+"url" -> "http://search.cpan.org/dist/RDF-Trine-Node-Literal-XML/"
+)

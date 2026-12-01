@@ -1,0 +1,7 @@
+(
+"target" -> "libdecor-0-dev"
+"deps" -> { "libdecor-0-0"; "libwayland-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0-3build1"
+"url" -> "https://gitlab.gnome.org/jadahl/libdecor"
+)

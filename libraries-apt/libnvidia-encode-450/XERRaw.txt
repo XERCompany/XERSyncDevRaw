@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-encode-450"
+"deps" -> { "libnvidia-encode-460" }
+"mode" -> "apt"
+"version" -> "460.91.03-0ubuntu1"
+"url" -> "http://www.nvidia.com"
+)

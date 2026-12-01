@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5webengine-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.15.9+dfsg-1"
+"url" -> "https://doc.qt.io/qt-5/qtwebengine-index.html"
+)

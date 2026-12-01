@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-module-build"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-inc-latest" }
+"mode" -> "pacman"
+"version" -> "0.4234-4"
+"url" -> "https://metacpan.org/dist/Module-Build"
+)

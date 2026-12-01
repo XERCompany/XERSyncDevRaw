@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-osgQt"
+"deps" -> { "mingw-w64-clang-x86_64-qt5-base"; "mingw-w64-clang-x86_64-OpenSceneGraph" }
+"mode" -> "pacman"
+"version" -> "3.5.7-9"
+"url" -> "https://github.com/openscenegraph/osgQt"
+)

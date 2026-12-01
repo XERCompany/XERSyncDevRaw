@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pipes-aeson-prof"
+"deps" -> { "libghc-pipes-aeson-dev" }
+"mode" -> "apt"
+"version" -> "0.4.1.8-4build5"
+"url" -> "https://github.com/k0001/pipes-aeson"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-rank2classes-prof"
+"deps" -> { "libghc-rank2classes-dev" }
+"mode" -> "apt"
+"version" -> "1.3.2.1-3build1"
+"url" -> "https://github.com/blamario/grampa/tree/master/rank2classes"
+)

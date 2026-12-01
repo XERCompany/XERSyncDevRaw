@@ -1,0 +1,7 @@
+(
+"target" -> "libbasix0"
+"deps" -> { "libblas3"; "libc6"; "libgcc-s1"; "liblapack3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.3.0-11build1"
+"url" -> "https://github.com/FEniCS/basix"
+)

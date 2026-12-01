@@ -1,0 +1,6 @@
+(
+"target" -> "libxcomposite-dev"
+"deps" -> { "libxcomposite1"; "libx11-dev"; "libxfixes-dev"; "libxext-dev" }
+"mode" -> "apt"
+"version" -> "1:0.4.5-1build2"
+)

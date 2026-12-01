@@ -1,0 +1,7 @@
+(
+"target" -> "libwiretap12"
+"deps" -> { "libc6"; "libglib2.0-0"; "liblz4-1"; "libwsutil13"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "3.6.2-2"
+"url" -> "https://www.wireshark.org/"
+)

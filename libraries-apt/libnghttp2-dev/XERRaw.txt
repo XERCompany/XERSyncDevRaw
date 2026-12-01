@@ -1,0 +1,7 @@
+(
+"target" -> "libnghttp2-dev"
+"deps" -> { "libnghttp2-14" }
+"mode" -> "apt"
+"version" -> "1.43.0-1ubuntu0.4"
+"url" -> "https://nghttp2.org/"
+)

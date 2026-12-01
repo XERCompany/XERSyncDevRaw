@@ -1,0 +1,7 @@
+(
+"target" -> "libmgl-glut8"
+"deps" -> { "libc6"; "libgcc-s1"; "libgl1"; "libmgl8"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "8.0.1-1"
+"url" -> "http://mathgl.sourceforge.net/doc_en/Main.html"
+)

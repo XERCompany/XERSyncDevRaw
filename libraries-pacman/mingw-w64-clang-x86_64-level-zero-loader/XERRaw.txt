@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-level-zero-loader"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.26.2-3"
+"url" -> "https://spec.oneapi.com/versions/latest/elements/l0/source/index.html"
+)

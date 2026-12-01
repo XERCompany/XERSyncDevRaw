@@ -1,0 +1,7 @@
+(
+"target" -> "libasynccpp-dev"
+"deps" -> { "libasynccpp1.6" }
+"mode" -> "apt"
+"version" -> "19.09.1-3"
+"url" -> "http://www.svxlink.org"
+)

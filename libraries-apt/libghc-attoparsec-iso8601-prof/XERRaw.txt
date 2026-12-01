@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-attoparsec-iso8601-prof"
+"deps" -> { "libghc-attoparsec-iso8601-dev" }
+"mode" -> "apt"
+"version" -> "1.0.1.0-3build2"
+"url" -> "https://github.com/bos/aeson"
+)

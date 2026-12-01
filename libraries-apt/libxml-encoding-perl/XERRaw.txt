@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-encoding-perl"
+"deps" -> { "libxml-parser-perl" }
+"mode" -> "apt"
+"version" -> "2.11-1"
+"url" -> "https://metacpan.org/release/XML-Encoding"
+)

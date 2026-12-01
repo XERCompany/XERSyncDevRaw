@@ -1,0 +1,7 @@
+(
+"target" -> "libjim-dev"
+"deps" -> { "libjim0.79" }
+"mode" -> "apt"
+"version" -> "0.79+dfsg0-3"
+"url" -> "http://jim.tcl.tk/"
+)

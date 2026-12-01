@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-simple-wiki-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.20-1"
+"url" -> "https://metacpan.org/release/Pod-Simple-Wiki"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgit2-dev"
+"deps" -> { "libgit2-1.1"; "libmbedtls-dev"; "libssh2-1-dev"; "libhttp-parser-dev"; "libpcre3-dev" }
+"mode" -> "apt"
+"version" -> "1.1.0+dfsg.1-4.1build1"
+"url" -> "https://libgit2.github.com/"
+)

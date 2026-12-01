@@ -1,0 +1,7 @@
+(
+"target" -> "libgroovefingerprinter4"
+"deps" -> { "libavutil56"; "libc6"; "libchromaprint1"; "libgroove4" }
+"mode" -> "apt"
+"version" -> "4.3.0-5"
+"url" -> "https://github.com/andrewrk/libgroove"
+)

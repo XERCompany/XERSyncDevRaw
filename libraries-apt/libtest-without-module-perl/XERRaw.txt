@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-without-module-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.20-1"
+"url" -> "https://metacpan.org/release/Test-Without-Module"
+)

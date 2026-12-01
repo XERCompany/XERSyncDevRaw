@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-x2go-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.2.0-3"
+"url" -> "https://github.com/ArcticaProject/libpam-x2go"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcvm1-dev"
+"deps" -> { "libcvm1" }
+"mode" -> "apt"
+"version" -> "0.97-2"
+"url" -> "https://untroubled.org/cvm/cvm.html"
+)

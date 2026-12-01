@@ -1,0 +1,7 @@
+(
+"target" -> "libuim-custom2"
+"deps" -> { "libc6"; "libuim-scm0"; "libuim8" }
+"mode" -> "apt"
+"version" -> "1:1.8.8-9build1"
+"url" -> "https://github.com/uim/uim/wiki"
+)

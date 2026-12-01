@@ -1,0 +1,6 @@
+(
+"target" -> "librust-xi-unicode-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.0-1"
+)

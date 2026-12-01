@@ -1,0 +1,7 @@
+(
+"target" -> "libpigpiod-if-dev"
+"deps" -> { "libpigpiod-if1"; "libpigpiod-if2-1" }
+"mode" -> "apt"
+"version" -> "1.78-1"
+"url" -> "http://abyz.co.uk/rpi/pigpio/"
+)

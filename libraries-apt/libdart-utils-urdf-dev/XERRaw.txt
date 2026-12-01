@@ -1,0 +1,7 @@
+(
+"target" -> "libdart-utils-urdf-dev"
+"deps" -> { "libdart-dev"; "libdart-utils-dev"; "libdart-utils-urdf6.12"; "liburdfdom-dev" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

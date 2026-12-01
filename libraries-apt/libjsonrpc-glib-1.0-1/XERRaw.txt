@@ -1,0 +1,7 @@
+(
+"target" -> "libjsonrpc-glib-1.0-1"
+"deps" -> { "libc6"; "libglib2.0-0"; "libjson-glib-1.0-0" }
+"mode" -> "apt"
+"version" -> "3.42.0-1"
+"url" -> "https://people.gnome.org/~chergert/docs/jsonrpc-glib/"
+)

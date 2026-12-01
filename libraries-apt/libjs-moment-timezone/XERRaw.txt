@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-moment-timezone"
+"deps" -> { "libjs-moment" }
+"mode" -> "apt"
+"version" -> "0.5.34+dfsg-1+2021e"
+"url" -> "https://momentjs.com/timezone/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-rabbitmq-perl"
+"deps" -> { "libanyevent-perl"; "libdevel-globaldestruction-perl"; "libfile-sharedir-perl"; "liblist-moreutils-perl"; "libnamespace-clean-perl"; "libnet-amqp-perl"; "libreadonly-perl" }
+"mode" -> "apt"
+"version" -> "1.22~dfsg-1"
+"url" -> "https://metacpan.org/release/AnyEvent-RabbitMQ"
+)

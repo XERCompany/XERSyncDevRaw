@@ -1,0 +1,7 @@
+(
+"target" -> "libzc-dev"
+"deps" -> { "libzc6" }
+"mode" -> "apt"
+"version" -> "0.4.3-1"
+"url" -> "https://github.com/mferland/libzc"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpcl1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.12-2"
+"url" -> "http://www.xmailserver.org/libpcl.html"
+)

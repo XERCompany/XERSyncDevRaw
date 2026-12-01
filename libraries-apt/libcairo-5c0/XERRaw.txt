@@ -1,0 +1,6 @@
+(
+"target" -> "libcairo-5c0"
+"deps" -> { "libc6"; "libcairo2"; "libfontconfig1"; "librsvg2-2"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "1.21"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-doctest-dev"
+"deps" -> { "libc6"; "libgmp10"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "0.16.3-1build5.1"
+"url" -> "https://github.com/sol/doctest-haskell"
+)

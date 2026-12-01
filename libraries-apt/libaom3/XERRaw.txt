@@ -1,0 +1,7 @@
+(
+"target" -> "libaom3"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.3.0-1"
+"url" -> "https://aomedia.org/"
+)

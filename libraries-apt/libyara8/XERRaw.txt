@@ -1,0 +1,7 @@
+(
+"target" -> "libyara8"
+"deps" -> { "libc6"; "libjansson4"; "libmagic1"; "libssl3" }
+"mode" -> "apt"
+"version" -> "4.1.3-1build1"
+"url" -> "https://virustotal.github.io/yara/"
+)

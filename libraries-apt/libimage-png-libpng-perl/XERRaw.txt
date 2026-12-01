@@ -1,0 +1,7 @@
+(
+"target" -> "libimage-png-libpng-perl"
+"deps" -> { "libc6"; "libpng16-16" }
+"mode" -> "apt"
+"version" -> "0.57-2build1"
+"url" -> "https://metacpan.org/release/Image-PNG-Libpng"
+)

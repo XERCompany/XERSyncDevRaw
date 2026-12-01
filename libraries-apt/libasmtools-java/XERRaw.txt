@@ -1,0 +1,7 @@
+(
+"target" -> "libasmtools-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "7.0-b09-2ubuntu1~22.04"
+"url" -> "https://github.com/openjdk/asmtools"
+)

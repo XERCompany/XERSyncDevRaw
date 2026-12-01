@@ -1,0 +1,7 @@
+(
+"target" -> "libgammu-dev"
+"deps" -> { "libgammu8"; "libgsmsd8" }
+"mode" -> "apt"
+"version" -> "1.42.0-5"
+"url" -> "https://wammu.eu/gammu/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-indexed-profunctors-prof"
+"deps" -> { "libghc-indexed-profunctors-dev" }
+"mode" -> "apt"
+"version" -> "0.1-2build1"
+"url" -> "https://hackage.haskell.org/package/indexed-profunctors"
+)

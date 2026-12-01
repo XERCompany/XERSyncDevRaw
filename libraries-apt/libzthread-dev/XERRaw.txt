@@ -1,0 +1,7 @@
+(
+"target" -> "libzthread-dev"
+"deps" -> { "libzthread-2.3-2" }
+"mode" -> "apt"
+"version" -> "2.3.2-11"
+"url" -> "http://zthread.sourceforge.net/"
+)

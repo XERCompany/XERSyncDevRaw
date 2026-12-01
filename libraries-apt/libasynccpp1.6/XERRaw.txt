@@ -1,0 +1,7 @@
+(
+"target" -> "libasynccpp1.6"
+"deps" -> { "libasynccore1.6"; "libc6"; "libgcc-s1"; "libsigc++-2.0-0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "19.09.1-3"
+"url" -> "http://www.svxlink.org"
+)

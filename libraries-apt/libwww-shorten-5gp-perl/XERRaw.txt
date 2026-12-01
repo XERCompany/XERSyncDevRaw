@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-shorten-5gp-perl"
+"deps" -> { "libjson-maybexs-perl"; "liburi-perl"; "libwww-shorten-perl" }
+"mode" -> "apt"
+"version" -> "1.030-1.1"
+"url" -> "https://metacpan.org/release/WWW-Shorten-5gp"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libffado-dev"
+"deps" -> { "libffado2"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "2.4.5-1"
+"url" -> "http://www.ffado.org/"
+)

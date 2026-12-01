@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-db-perl"
+"deps" -> { "libc6"; "libapache2-mod-perl2"; "libdevel-dprof-perl" }
+"mode" -> "apt"
+"version" -> "0.18-1build2"
+"url" -> "https://metacpan.org/release/Apache-DB"
+)

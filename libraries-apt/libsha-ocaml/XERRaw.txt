@@ -1,0 +1,7 @@
+(
+"target" -> "libsha-ocaml"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.15.1-1build1"
+"url" -> "https://github.com/djs55/ocaml-sha"
+)

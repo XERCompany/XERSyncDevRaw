@@ -1,0 +1,7 @@
+(
+"target" -> "libecm1-dev"
+"deps" -> { "libecm1"; "libecm1-dev-common"; "libgmp-dev" }
+"mode" -> "apt"
+"version" -> "7.0.4+ds-6"
+"url" -> "https://gitlab.inria.fr/zimmerma/ecm"
+)

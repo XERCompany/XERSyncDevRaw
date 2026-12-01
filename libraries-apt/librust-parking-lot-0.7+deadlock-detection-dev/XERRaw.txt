@@ -1,0 +1,6 @@
+(
+"target" -> "librust-parking-lot-0.7+deadlock-detection-dev"
+"deps" -> { "librust-parking-lot-0.7-dev"; "librust-parking-lot-core-0.4+deadlock-detection-dev" }
+"mode" -> "apt"
+"version" -> "0.7.1-1"
+)

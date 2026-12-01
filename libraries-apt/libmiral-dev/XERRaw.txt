@@ -1,0 +1,7 @@
+(
+"target" -> "libmiral-dev"
+"deps" -> { "libmiral4"; "libmircommon-dev" }
+"mode" -> "apt"
+"version" -> "3.4.0.2.7.0-0ubuntu3"
+"url" -> "https://mir-server.io/"
+)

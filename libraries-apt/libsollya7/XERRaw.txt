@@ -1,0 +1,7 @@
+(
+"target" -> "libsollya7"
+"deps" -> { "libc6"; "libfplll7"; "libgcc-s1"; "libgmp10"; "libmpfi0"; "libmpfr6"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "7.0+ds-5"
+"url" -> "https://www.sollya.org/"
+)

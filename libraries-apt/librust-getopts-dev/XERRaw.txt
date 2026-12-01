@@ -1,0 +1,7 @@
+(
+"target" -> "librust-getopts-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.21-3"
+"url" -> "https://github.com/rust-lang/getopts"
+)

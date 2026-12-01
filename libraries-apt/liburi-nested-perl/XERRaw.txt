@@ -1,0 +1,7 @@
+(
+"target" -> "liburi-nested-perl"
+"deps" -> { "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.10-2.1"
+"url" -> "https://metacpan.org/release/URI-Nested"
+)

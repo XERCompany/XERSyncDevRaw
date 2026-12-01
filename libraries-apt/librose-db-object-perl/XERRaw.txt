@@ -1,0 +1,7 @@
+(
+"target" -> "librose-db-object-perl"
+"deps" -> { "libbit-vector-perl"; "libclone-perl"; "libdatetime-perl"; "libdbi-perl"; "liblist-moreutils-perl"; "librose-db-perl"; "librose-object-perl"; "libtime-clock-perl" }
+"mode" -> "apt"
+"version" -> "1:0.820-1"
+"url" -> "https://metacpan.org/release/Rose-DB-Object"
+)

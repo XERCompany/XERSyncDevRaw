@@ -1,0 +1,7 @@
+(
+"target" -> "libtree-xpathengine-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.05-1.1"
+"url" -> "https://metacpan.org/release/Tree-XPathEngine"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgbtools0"
+"deps" -> { "libc6"; "libgcc-s1"; "libjsoncpp25" }
+"mode" -> "apt"
+"version" -> "4.44.1+dfsg-7build1"
+"url" -> "https://www.sanger.ac.uk/science/tools/seqtools"
+)

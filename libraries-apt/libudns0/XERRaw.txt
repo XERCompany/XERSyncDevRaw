@@ -1,0 +1,6 @@
+(
+"target" -> "libudns0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.4-1build1"
+)

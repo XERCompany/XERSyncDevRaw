@@ -1,0 +1,7 @@
+(
+"target" -> "libcodemodel-java"
+"deps" -> { "libistack-commons-java" }
+"mode" -> "apt"
+"version" -> "2.6+jaxb2.3.0.1-10"
+"url" -> "https://javaee.github.io/jaxb-v2/"
+)

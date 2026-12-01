@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-securemem-prof"
+"deps" -> { "libghc-securemem-dev" }
+"mode" -> "apt"
+"version" -> "0.1.10-3build2"
+"url" -> "https://github.com/vincenthz/hs-securemem"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libavutil-dev"
+"deps" -> { "libavutil56" }
+"mode" -> "apt"
+"version" -> "7:4.4.1-3ubuntu5"
+"url" -> "https://ffmpeg.org/"
+)

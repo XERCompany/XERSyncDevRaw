@@ -1,0 +1,7 @@
+(
+"target" -> "libddsc0"
+"deps" -> { "libc6"; "libiceoryx-binding-c1"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.8.2-5"
+"url" -> "https://projects.eclipse.org/projects/iot.cyclonedds"
+)

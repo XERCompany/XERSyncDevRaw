@@ -1,0 +1,7 @@
+(
+"target" -> "libisnativec-java"
+"deps" -> { "libisrt-java"; "libjna-java" }
+"mode" -> "apt"
+"version" -> "5.3.20100629+fix-4"
+"url" -> "http://opensource.intarsys.de/home/en/index.php?n=IsNativeC.HomePage"
+)

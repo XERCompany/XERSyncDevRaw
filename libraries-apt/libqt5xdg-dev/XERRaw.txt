@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5xdg-dev"
+"deps" -> { "libmagic-dev"; "libqt5xdg3"; "libqt5xdgiconloader-dev" }
+"mode" -> "apt"
+"version" -> "3.7.1-0ubuntu2"
+"url" -> "https://github.com/lxqt/libqtxdg"
+)

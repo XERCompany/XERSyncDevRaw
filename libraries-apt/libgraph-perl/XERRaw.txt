@@ -1,0 +1,7 @@
+(
+"target" -> "libgraph-perl"
+"deps" -> { "libheap-perl"; "libscalar-list-utils-perl"; "libset-object-perl" }
+"mode" -> "apt"
+"version" -> "1:0.9725-1"
+"url" -> "https://metacpan.org/release/Graph"
+)

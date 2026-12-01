@@ -1,0 +1,7 @@
+(
+"target" -> "libbpp-phyl-omics-dev"
+"deps" -> { "libbpp-phyl-omics3"; "libbpp-phyl-dev"; "libbpp-seq-omics-dev" }
+"mode" -> "apt"
+"version" -> "2.4.1-3"
+"url" -> "http://biopp.univ-montp2.fr/wiki/index.php/Main_Page"
+)

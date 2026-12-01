@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-csv-perl"
+"deps" -> { "libclass-accessor-perl"; "libtext-csv-xs-perl" }
+"mode" -> "apt"
+"version" -> "1.03-2.3"
+"url" -> "http://search.cpan.org/dist/Class-CSV/"
+)

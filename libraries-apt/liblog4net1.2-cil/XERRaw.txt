@@ -1,0 +1,7 @@
+(
+"target" -> "liblog4net1.2-cil"
+"deps" -> { "libc6"; "libmono-corlib4.5-cil"; "libmono-system-data4.0-cil"; "libmono-system-web4.0-cil"; "libmono-system-xml4.0-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "1.2.10+dfsg-8"
+"url" -> "http://logging.apache.org/log4net/"
+)

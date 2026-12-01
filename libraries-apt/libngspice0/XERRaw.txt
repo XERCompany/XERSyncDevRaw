@@ -1,0 +1,7 @@
+(
+"target" -> "libngspice0"
+"deps" -> { "libc6"; "libgcc-s1"; "libgomp1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "36+ds-1"
+"url" -> "http://ngspice.sourceforge.net"
+)

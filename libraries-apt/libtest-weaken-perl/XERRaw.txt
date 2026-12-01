@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-weaken-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.022000-1.1"
+"url" -> "http://search.cpan.org/dist/Test-Weaken/"
+)

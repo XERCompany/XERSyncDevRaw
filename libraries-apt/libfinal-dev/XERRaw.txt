@@ -1,0 +1,7 @@
+(
+"target" -> "libfinal-dev"
+"deps" -> { "libfinal0"; "libncurses-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0-6"
+"url" -> "https://github.com/gansm/finalcut/"
+)

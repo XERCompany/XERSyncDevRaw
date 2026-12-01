@@ -1,0 +1,7 @@
+(
+"target" -> "libvdjtools-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.1+git20190311-6"
+"url" -> "https://github.com/mikessh/vdjtools"
+)

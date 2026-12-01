@@ -1,0 +1,7 @@
+(
+"target" -> "libtype-tiny-perl"
+"deps" -> { "libexporter-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.012004-1"
+"url" -> "https://typetiny.toby.ink/"
+)

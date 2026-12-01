@@ -1,0 +1,7 @@
+(
+"target" -> "libdjvulibre-text"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.5.28-2ubuntu0.22.04.2"
+"url" -> "http://djvu.sourceforge.net/"
+)

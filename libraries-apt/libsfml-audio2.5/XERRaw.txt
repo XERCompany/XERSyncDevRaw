@@ -1,0 +1,7 @@
+(
+"target" -> "libsfml-audio2.5"
+"deps" -> { "libc6"; "libflac8"; "libgcc-s1"; "libogg0"; "libopenal1"; "libsfml-system2.5"; "libstdc++6"; "libvorbis0a"; "libvorbisenc2"; "libvorbisfile3" }
+"mode" -> "apt"
+"version" -> "2.5.1+dfsg-2"
+"url" -> "https://www.sfml-dev.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpetal-perl"
+"deps" -> { "libmkdoc-xml-perl" }
+"mode" -> "apt"
+"version" -> "2.26-1"
+"url" -> "https://metacpan.org/release/Petal"
+)

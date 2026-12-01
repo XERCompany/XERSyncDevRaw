@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-foldl-prof"
+"deps" -> { "libghc-foldl-dev" }
+"mode" -> "apt"
+"version" -> "1.4.6-1build3"
+"url" -> "http://hackage.haskell.org/package/foldl"
+)

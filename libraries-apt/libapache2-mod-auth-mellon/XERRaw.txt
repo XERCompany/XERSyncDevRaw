@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-auth-mellon"
+"deps" -> { "libc6"; "libcurl4"; "libglib2.0-0"; "liblasso3"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.18.0-1ubuntu0.1"
+"url" -> "https://github.com/latchset/mod_auth_mellon/"
+)

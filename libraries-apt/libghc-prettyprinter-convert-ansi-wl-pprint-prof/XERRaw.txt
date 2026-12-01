@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-prettyprinter-convert-ansi-wl-pprint-prof"
+"deps" -> { "libghc-prettyprinter-convert-ansi-wl-pprint-dev" }
+"mode" -> "apt"
+"version" -> "1.1.1-1build1"
+"url" -> "https://github.com/quchen/prettyprinter"
+)

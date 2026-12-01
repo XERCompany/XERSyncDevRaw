@@ -1,0 +1,7 @@
+(
+"target" -> "libat-at-clojure"
+"deps" -> { "libclojure-java" }
+"mode" -> "apt"
+"version" -> "1.2.0-1.1"
+"url" -> "https://github.com/overtone/at-at"
+)

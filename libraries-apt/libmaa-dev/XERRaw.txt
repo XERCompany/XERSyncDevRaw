@@ -1,0 +1,7 @@
+(
+"target" -> "libmaa-dev"
+"deps" -> { "libmaa4" }
+"mode" -> "apt"
+"version" -> "1.4.7-1build2"
+"url" -> "https://sourceforge.net/projects/dict/"
+)

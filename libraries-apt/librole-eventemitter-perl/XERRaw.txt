@@ -1,0 +1,7 @@
+(
+"target" -> "librole-eventemitter-perl"
+"deps" -> { "librole-tiny-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.003-2"
+"url" -> "https://metacpan.org/release/Role-EventEmitter"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhyphen-dev"
+"deps" -> { "libhyphen0" }
+"mode" -> "apt"
+"version" -> "2.8.8-7build2"
+"url" -> "https://github.com/hunspell/hyphen"
+)

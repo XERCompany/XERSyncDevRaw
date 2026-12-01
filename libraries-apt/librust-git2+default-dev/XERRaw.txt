@@ -1,0 +1,6 @@
+(
+"target" -> "librust-git2+default-dev"
+"deps" -> { "librust-git2-dev"; "librust-git2+ssh-dev"; "librust-git2+https-dev"; "librust-git2+ssh-key-from-memory-dev" }
+"mode" -> "apt"
+"version" -> "0.13.23-2"
+)

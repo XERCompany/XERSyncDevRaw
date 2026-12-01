@@ -1,0 +1,7 @@
+(
+"target" -> "libgtksourceview-3.0-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.24.11-2build1"
+"url" -> "https://wiki.gnome.org/Projects/GtkSourceView"
+)

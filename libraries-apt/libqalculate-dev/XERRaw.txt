@@ -1,0 +1,7 @@
+(
+"target" -> "libqalculate-dev"
+"deps" -> { "libcln-dev"; "libmpfr-dev"; "libqalculate22"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "3.22.0-3build1"
+"url" -> "https://qalculate.github.io/"
+)

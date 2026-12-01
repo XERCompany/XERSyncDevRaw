@@ -1,0 +1,6 @@
+(
+"target" -> "libjpeg8-dbg"
+"deps" -> { "libjpeg-turbo8-dbg"; "libjpeg8" }
+"mode" -> "apt"
+"version" -> "8c-2ubuntu10"
+)

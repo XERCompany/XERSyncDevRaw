@@ -1,0 +1,7 @@
+(
+"target" -> "libfontforge4"
+"deps" -> { "libc6"; "libfreetype6"; "libgcc-s1"; "libgif7"; "libglib2.0-0"; "libjpeg8"; "libpng16-16"; "libpython3.10"; "libreadline8"; "libspiro1"; "libstdc++6"; "libtiff5"; "libuninameslist1"; "libwoff1"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1:20201107~dfsg-4build1"
+"url" -> "https://fontforge.github.io/en-US/"
+)

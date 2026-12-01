@@ -1,0 +1,7 @@
+(
+"target" -> "libmrcal2"
+"deps" -> { "libc6"; "libdogleg2" }
+"mode" -> "apt"
+"version" -> "2.1-5build1"
+"url" -> "http://mrcal.secretsauce.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-tokio-macros-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.7.0-1"
+"url" -> "https://tokio.rs"
+)

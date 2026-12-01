@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-xdg"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.28-6"
+"url" -> "https://freedesktop.org/wiki/Software/pyxdg/"
+)

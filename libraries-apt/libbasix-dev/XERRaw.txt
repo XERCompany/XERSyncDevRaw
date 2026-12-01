@@ -1,0 +1,7 @@
+(
+"target" -> "libbasix-dev"
+"deps" -> { "libbasix0"; "libeigen3-dev" }
+"mode" -> "apt"
+"version" -> "0.3.0-11build1"
+"url" -> "https://github.com/FEniCS/basix"
+)

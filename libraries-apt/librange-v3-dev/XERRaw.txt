@@ -1,0 +1,7 @@
+(
+"target" -> "librange-v3-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.11.0-2"
+"url" -> "https://github.com/ericniebler/range-v3"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libast2"
+"deps" -> { "libc6"; "libimlib2" }
+"mode" -> "apt"
+"version" -> "0.7-9"
+"url" -> "http://www.eterm.org/"
+)

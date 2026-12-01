@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugins-cjm-perl"
+"deps" -> { "libdist-zilla-perl"; "libfile-homedir-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libpath-tiny-perl" }
+"mode" -> "apt"
+"version" -> "6.000-1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugins-CJM"
+)

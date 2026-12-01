@@ -1,0 +1,7 @@
+(
+"target" -> "libbamtools-dev"
+"deps" -> { "libbamtools2.5.1" }
+"mode" -> "apt"
+"version" -> "2.5.1+dfsg-10build1"
+"url" -> "https://github.com/pezmaster31/bamtools/wiki"
+)

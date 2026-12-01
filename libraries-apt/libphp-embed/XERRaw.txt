@@ -1,0 +1,6 @@
+(
+"target" -> "libphp-embed"
+"deps" -> { "libphp8.1-embed" }
+"mode" -> "apt"
+"version" -> "2:8.1+92ubuntu1"
+)

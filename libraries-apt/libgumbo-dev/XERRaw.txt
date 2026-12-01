@@ -1,0 +1,7 @@
+(
+"target" -> "libgumbo-dev"
+"deps" -> { "libgumbo1" }
+"mode" -> "apt"
+"version" -> "0.10.1+dfsg-2.4"
+"url" -> "https://github.com/google/gumbo-parser"
+)

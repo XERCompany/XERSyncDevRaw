@@ -1,0 +1,7 @@
+(
+"target" -> "librust-gdk-pixbuf-sys-dev"
+"deps" -> { "libgdk-pixbuf2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.14.0-1"
+"url" -> "http://gtk-rs.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsnowball-norwegian-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2-2"
+"url" -> "https://metacpan.org/release/Snowball-Norwegian/"
+)

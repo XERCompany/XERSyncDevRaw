@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-sasl-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1600-1.1ubuntu0.1"
+"url" -> "https://metacpan.org/release/Authen-SASL"
+)

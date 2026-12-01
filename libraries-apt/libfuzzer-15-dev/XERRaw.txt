@@ -1,0 +1,7 @@
+(
+"target" -> "libfuzzer-15-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1:15.0.7-0ubuntu0.22.04.3"
+"url" -> "https://www.llvm.org/"
+)

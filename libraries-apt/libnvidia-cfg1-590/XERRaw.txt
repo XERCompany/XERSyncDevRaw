@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-cfg1-590"
+"deps" -> { "libnvidia-cfg1-595" }
+"mode" -> "apt"
+"version" -> "590.48.01-0ubuntu0.22.04.4"
+"url" -> "http://www.nvidia.com"
+)

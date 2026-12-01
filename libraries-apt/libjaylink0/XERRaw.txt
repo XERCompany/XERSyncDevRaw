@@ -1,0 +1,7 @@
+(
+"target" -> "libjaylink0"
+"deps" -> { "libc6"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.2.0-1"
+"url" -> "http://git.zapb.de/libjaylink.git"
+)

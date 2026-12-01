@@ -1,0 +1,7 @@
+(
+"target" -> "libpolymake4.4"
+"deps" -> { "libc6"; "libflint-2.8.4"; "libgcc-s1"; "libgmp10"; "libgomp1"; "libmpfr6"; "libperl5.34"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.4-4build2"
+"url" -> "http://www.polymake.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvkd3d-utils1"
+"deps" -> { "libc6"; "libvkd3d1" }
+"mode" -> "apt"
+"version" -> "1.1-5"
+"url" -> "http://www.winehq.org"
+)

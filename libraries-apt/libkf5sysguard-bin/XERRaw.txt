@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5sysguard-bin"
+"deps" -> { "libkf5sysguard-data"; "libksgrd9"; "libksysguardformatter1"; "libksysguardsensorfaces1"; "libksysguardsensors1"; "libprocesscore9"; "libprocessui9"; "libc6"; "libgcc-s1"; "libkf5authcore5"; "libkf5coreaddons5"; "libkf5i18n5"; "libnl-3-200"; "libpcap0.8"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:5.24.4-0ubuntu1"
+"url" -> "https://invent.kde.org/plasma/libksysguard"
+)

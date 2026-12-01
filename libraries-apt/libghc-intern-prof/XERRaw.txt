@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-intern-prof"
+"deps" -> { "libghc-intern-dev" }
+"mode" -> "apt"
+"version" -> "0.9.4-1"
+"url" -> "https://github.com/ekmett/intern"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-format-natural-perl"
+"deps" -> { "libboolean-perl"; "libclone-perl"; "libdatetime-perl"; "libdatetime-timezone-perl"; "liblist-moreutils-perl"; "libparams-validate-perl" }
+"mode" -> "apt"
+"version" -> "1.13-1"
+"url" -> "https://metacpan.org/release/DateTime-Format-Natural"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmustache-d-dev"
+"deps" -> { "libmustache-d0" }
+"mode" -> "apt"
+"version" -> "0.1.4-1build3"
+"url" -> "https://github.com/repeatedly/mustache-d"
+)

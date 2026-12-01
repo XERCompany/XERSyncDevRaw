@@ -1,0 +1,7 @@
+(
+"target" -> "libtcnative-1"
+"deps" -> { "libapr1"; "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1.2.31-1build1"
+"url" -> "http://tomcat.apache.org/native-doc/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-http-perl"
+"deps" -> { "libanyevent-perl"; "libcommon-sense-perl" }
+"mode" -> "apt"
+"version" -> "2.25-1"
+"url" -> "https://metacpan.org/release/AnyEvent-HTTP"
+)

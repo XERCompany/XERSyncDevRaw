@@ -1,0 +1,6 @@
+(
+"target" -> "libomp5"
+"deps" -> { "libomp5-14" }
+"mode" -> "apt"
+"version" -> "1:14.0-55~exp2"
+)

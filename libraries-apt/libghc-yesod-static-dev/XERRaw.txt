@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-yesod-static-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.6.1.0-1build3"
+"url" -> "http://www.yesodweb.com/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libshout-ocaml-dev"
+"deps" -> { "libshout3-dev"; "libshout-ocaml" }
+"mode" -> "apt"
+"version" -> "0.2.7-1build11"
+)

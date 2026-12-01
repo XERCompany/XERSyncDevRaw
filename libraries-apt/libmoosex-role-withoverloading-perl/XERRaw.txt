@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-role-withoverloading-perl"
+"deps" -> { "libc6"; "libaliased-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "0.17-2build4"
+"url" -> "https://metacpan.org/release/MooseX-Role-WithOverloading"
+)

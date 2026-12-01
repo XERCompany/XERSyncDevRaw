@@ -1,0 +1,7 @@
+(
+"target" -> "libcriterion-dev"
+"deps" -> { "libcriterion3"; "libboxfort-dev"; "libffi-dev"; "libgit2-dev"; "libnanomsg-dev" }
+"mode" -> "apt"
+"version" -> "2.4.0-rc-18-g1cc3911-1"
+"url" -> "https://github.com/Snaipe/Criterion"
+)

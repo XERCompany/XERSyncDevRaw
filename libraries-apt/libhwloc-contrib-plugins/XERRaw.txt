@@ -1,0 +1,7 @@
+(
+"target" -> "libhwloc-contrib-plugins"
+"deps" -> { "libc6"; "libcudart11.0"; "libnvidia-compute-495"; "libhwloc15" }
+"mode" -> "apt"
+"version" -> "2.7.0-2"
+"url" -> "https://www.open-mpi.org/projects/hwloc/"
+)

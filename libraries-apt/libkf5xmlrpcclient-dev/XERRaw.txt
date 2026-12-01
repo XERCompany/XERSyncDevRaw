@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5xmlrpcclient-dev"
+"deps" -> { "libkf5kio-dev"; "libkf5xmlrpcclient5" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kxmlrpcclient"
+)

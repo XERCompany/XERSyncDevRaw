@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-shade-plugin-java"
+"deps" -> { "libasm-java"; "libcommons-io-java"; "libguava-java"; "libjdependency-java"; "libjdom2-java"; "libmaven-artifact-transfer-java"; "libmaven-dependency-tree-java"; "libmaven3-core-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "3.1.1-1"
+"url" -> "http://maven.apache.org/plugins/maven-shade-plugin/"
+)

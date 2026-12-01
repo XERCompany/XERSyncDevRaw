@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-halo"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-log_symbols"; "mingw-w64-clang-x86_64-python-six"; "mingw-w64-clang-x86_64-python-spinners"; "mingw-w64-clang-x86_64-python-termcolor" }
+"mode" -> "pacman"
+"version" -> "0.0.31-7"
+"url" -> "https://github.com/ManrajGrover/halo"
+)

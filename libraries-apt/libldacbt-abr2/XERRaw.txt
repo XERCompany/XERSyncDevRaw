@@ -1,0 +1,7 @@
+(
+"target" -> "libldacbt-abr2"
+"deps" -> { "libc6"; "libldacbt-enc2" }
+"mode" -> "apt"
+"version" -> "2.0.2.3+git20200429+ed310a0-4"
+"url" -> "https://android.googlesource.com/platform/external/libldac"
+)

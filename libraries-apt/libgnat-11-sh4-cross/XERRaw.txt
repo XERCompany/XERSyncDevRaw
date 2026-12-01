@@ -1,0 +1,7 @@
+(
+"target" -> "libgnat-11-sh4-cross"
+"deps" -> { "libc6-sh4-cross"; "libgcc-s1-sh4-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-16ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

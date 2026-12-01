@@ -1,0 +1,7 @@
+(
+"target" -> "libtss0"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1045-1.2build1"
+"url" -> "http://sourceforge.net/projects/ibmtpm20tss/"
+)

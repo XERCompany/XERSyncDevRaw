@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-jush"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "12-3"
+"url" -> "http://jush.sourceforge.net"
+)

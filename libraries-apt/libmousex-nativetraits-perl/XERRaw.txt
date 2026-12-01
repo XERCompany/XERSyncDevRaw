@@ -1,0 +1,7 @@
+(
+"target" -> "libmousex-nativetraits-perl"
+"deps" -> { "libmouse-perl" }
+"mode" -> "apt"
+"version" -> "1.09-2.1"
+"url" -> "https://metacpan.org/release/MouseX-NativeTraits/"
+)

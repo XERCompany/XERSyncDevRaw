@@ -1,0 +1,7 @@
+(
+"target" -> "libcitadel4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "917-3build1"
+"url" -> "http://www.citadel.org/"
+)

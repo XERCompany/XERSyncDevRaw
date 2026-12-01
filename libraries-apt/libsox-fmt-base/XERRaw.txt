@@ -1,0 +1,7 @@
+(
+"target" -> "libsox-fmt-base"
+"deps" -> { "libc6"; "libflac8"; "libgsm1"; "libogg0"; "libopencore-amrnb0"; "libopencore-amrwb0"; "libsndfile1"; "libsox3"; "libvorbis0a"; "libvorbisenc2"; "libvorbisfile3"; "libwavpack1" }
+"mode" -> "apt"
+"version" -> "14.4.2+git20190427-2"
+"url" -> "https://sox.sourceforge.io/"
+)

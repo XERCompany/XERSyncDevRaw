@@ -1,0 +1,7 @@
+(
+"target" -> "libgio2.0-cil-dev"
+"deps" -> { "libgio-cil" }
+"mode" -> "apt"
+"version" -> "2.22.3-3.1"
+"url" -> "http://gitorious.org/gio-sharp"
+)

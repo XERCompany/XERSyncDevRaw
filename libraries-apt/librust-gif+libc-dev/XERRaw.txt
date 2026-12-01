@@ -1,0 +1,7 @@
+(
+"target" -> "librust-gif+libc-dev"
+"deps" -> { "librust-gif-dev" }
+"mode" -> "apt"
+"version" -> "0.10.2-2"
+"url" -> "https://github.com/image-rs/image-gif"
+)

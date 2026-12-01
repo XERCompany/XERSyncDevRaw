@@ -1,0 +1,7 @@
+(
+"target" -> "libmarisa-dev"
+"deps" -> { "libmarisa0" }
+"mode" -> "apt"
+"version" -> "0.2.6-9build1"
+"url" -> "https://github.com/s-yata/marisa-trie"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-c-dev"
+"deps" -> { "libjson-c5" }
+"mode" -> "apt"
+"version" -> "0.15-3~ubuntu1.22.04.2"
+"url" -> "https://github.com/json-c/json-c/wiki"
+)

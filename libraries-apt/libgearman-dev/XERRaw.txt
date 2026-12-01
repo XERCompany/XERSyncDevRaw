@@ -1,0 +1,7 @@
+(
+"target" -> "libgearman-dev"
+"deps" -> { "libevent-dev"; "libgearman8" }
+"mode" -> "apt"
+"version" -> "1.1.19.1+ds-2build1"
+"url" -> "http://launchpad.net/gearmand"
+)

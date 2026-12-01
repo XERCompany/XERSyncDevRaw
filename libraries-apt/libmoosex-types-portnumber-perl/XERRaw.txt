@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-types-portnumber-perl"
+"deps" -> { "libmoosex-types-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.03-1"
+"url" -> "https://metacpan.org/release/MooseX-Types-PortNumber"
+)

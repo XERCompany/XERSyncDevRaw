@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-lucid-svg-prof"
+"deps" -> { "libghc-lucid-svg-dev" }
+"mode" -> "apt"
+"version" -> "0.7.1-1build2"
+"url" -> "https://github.com/jeffreyrosenbluth/lucid-svg.git"
+)

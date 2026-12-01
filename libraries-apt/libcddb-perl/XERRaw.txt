@@ -1,0 +1,7 @@
+(
+"target" -> "libcddb-perl"
+"deps" -> { "libhttp-message-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.222-1.1"
+"url" -> "https://metacpan.org/release/CDDB/"
+)

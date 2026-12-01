@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-constants-perl"
+"deps" -> { "libpod-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.19-2"
+"url" -> "https://metacpan.org/release/Pod-Constants"
+)

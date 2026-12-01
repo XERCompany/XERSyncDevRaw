@@ -1,0 +1,7 @@
+(
+"target" -> "libopenhft-lang-java"
+"deps" -> { "libasm-java"; "libopenhft-compiler-java"; "libslf4j-java"; "libsnappy-java" }
+"mode" -> "apt"
+"version" -> "6.7.6-2"
+"url" -> "https://github.com/OpenHFT/Java-Lang"
+)

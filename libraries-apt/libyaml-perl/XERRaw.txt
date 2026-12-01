@@ -1,0 +1,7 @@
+(
+"target" -> "libyaml-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.30-1ubuntu0.22.04.1"
+"url" -> "https://metacpan.org/release/YAML"
+)

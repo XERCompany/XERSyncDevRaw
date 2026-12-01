@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-abstract-perl"
+"deps" -> { "libio-string-perl"; "libpod-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.20-3"
+"url" -> "https://metacpan.org/release/Pod-Abstract"
+)

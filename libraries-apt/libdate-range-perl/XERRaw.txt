@@ -1,0 +1,7 @@
+(
+"target" -> "libdate-range-perl"
+"deps" -> { "libdate-simple-perl" }
+"mode" -> "apt"
+"version" -> "1.41-3"
+"url" -> "https://metacpan.org/release/Date-Range"
+)

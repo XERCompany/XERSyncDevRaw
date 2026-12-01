@@ -1,0 +1,7 @@
+(
+"target" -> "liblist-maker-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.005-2.1"
+"url" -> "https://metacpan.org/release/List-Maker"
+)

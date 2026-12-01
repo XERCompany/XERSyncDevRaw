@@ -1,0 +1,7 @@
+(
+"target" -> "libxtensor-blas-dev"
+"deps" -> { "libxtensor-dev"; "libopenblas-dev" }
+"mode" -> "apt"
+"version" -> "0.19.2-1"
+"url" -> "https://github.com/xtensor-stack/xtensor-blas"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-nom+regex-dev"
+"deps" -> { "librust-nom-dev" }
+"mode" -> "apt"
+"version" -> "5.0.1-4"
+)

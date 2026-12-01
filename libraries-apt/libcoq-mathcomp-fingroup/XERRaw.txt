@@ -1,0 +1,7 @@
+(
+"target" -> "libcoq-mathcomp-fingroup"
+"deps" -> { "libcoq-mathcomp-ssreflect" }
+"mode" -> "apt"
+"version" -> "1.14.0-7"
+"url" -> "https://math-comp.github.io/math-comp/"
+)

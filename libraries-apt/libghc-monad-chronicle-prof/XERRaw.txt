@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-monad-chronicle-prof"
+"deps" -> { "libghc-monad-chronicle-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0.1-2"
+"url" -> "https://github.com/isomorphism/these"
+)

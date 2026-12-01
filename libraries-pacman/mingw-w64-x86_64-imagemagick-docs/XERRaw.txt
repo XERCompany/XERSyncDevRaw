@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-imagemagick-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "7.1.2.36-1"
+"url" -> "https://www.imagemagick.org/"
+)

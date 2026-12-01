@@ -1,0 +1,7 @@
+(
+"target" -> "libodb-mysql-dev"
+"deps" -> { "libodb-mysql-2.4"; "libodb-dev" }
+"mode" -> "apt"
+"version" -> "2.4.0-5ubuntu3"
+"url" -> "https://www.codesynthesis.com/products/odb"
+)

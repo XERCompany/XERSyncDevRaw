@@ -1,0 +1,7 @@
+(
+"target" -> "librust-globset-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.8-2"
+"url" -> "https://github.com/BurntSushi/ripgrep/tree/master/crates/globset"
+)

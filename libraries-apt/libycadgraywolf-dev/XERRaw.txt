@@ -1,0 +1,7 @@
+(
+"target" -> "libycadgraywolf-dev"
+"deps" -> { "libycadgraywolf1" }
+"mode" -> "apt"
+"version" -> "0.1.6-4build1"
+"url" -> "https://github.com/rubund/graywolf"
+)

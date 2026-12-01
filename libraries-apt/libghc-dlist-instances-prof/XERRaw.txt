@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-dlist-instances-prof"
+"deps" -> { "libghc-dlist-instances-dev" }
+"mode" -> "apt"
+"version" -> "0.1.1.1-6build2"
+"url" -> "https://github.com/gregwebs/dlist-instances"
+)

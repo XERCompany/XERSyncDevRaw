@@ -1,0 +1,7 @@
+(
+"target" -> "libtntdb4v5"
+"deps" -> { "libc6"; "libcxxtools9v5"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.3-4ubuntu1"
+"url" -> "http://www.tntnet.org/tntdb.html"
+)

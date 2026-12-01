@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-bootstrap-lib-perl"
+"deps" -> { "libdist-zilla-role-bootstrap-perl"; "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "1.001002-1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-Bootstrap-lib"
+)

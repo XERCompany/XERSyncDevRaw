@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-des-ede3-perl"
+"deps" -> { "libcrypt-des-perl" }
+"mode" -> "apt"
+"version" -> "0.01-2"
+"url" -> "https://metacpan.org/release/Crypt-DES_EDE3"
+)

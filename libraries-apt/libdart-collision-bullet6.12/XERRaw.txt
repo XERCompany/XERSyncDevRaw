@@ -1,0 +1,7 @@
+(
+"target" -> "libdart-collision-bullet6.12"
+"deps" -> { "libbullet3.06"; "libc6"; "libdart6.12"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

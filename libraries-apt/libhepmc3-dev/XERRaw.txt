@@ -1,0 +1,7 @@
+(
+"target" -> "libhepmc3-dev"
+"deps" -> { "libhepmc3" }
+"mode" -> "apt"
+"version" -> "3.1.2-2build1"
+"url" -> "http://hepmc.web.cern.ch/hepmc/"
+)

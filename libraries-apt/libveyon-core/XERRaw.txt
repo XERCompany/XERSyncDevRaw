@@ -1,0 +1,7 @@
+(
+"target" -> "libveyon-core"
+"deps" -> { "libc6"; "libqca-qt5-2"; "libqt5core5a"; "libqt5gui5"; "libqt5network5"; "libqt5widgets5"; "libssl3"; "libstdc++6"; "libvncclient1" }
+"mode" -> "apt"
+"version" -> "4.5.3+repack1-1build2"
+"url" -> "https://veyon.io/"
+)

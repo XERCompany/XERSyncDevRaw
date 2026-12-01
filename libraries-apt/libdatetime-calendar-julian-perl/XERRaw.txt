@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-calendar-julian-perl"
+"deps" -> { "libdatetime-perl" }
+"mode" -> "apt"
+"version" -> "0.107-1"
+"url" -> "https://metacpan.org/release/DateTime-Calendar-Julian"
+)

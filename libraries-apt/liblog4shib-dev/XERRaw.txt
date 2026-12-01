@@ -1,0 +1,7 @@
+(
+"target" -> "liblog4shib-dev"
+"deps" -> { "liblog4shib2" }
+"mode" -> "apt"
+"version" -> "2.0.1-1"
+"url" -> "https://wiki.shibboleth.net/confluence/display/OpenSAML/log4shib"
+)

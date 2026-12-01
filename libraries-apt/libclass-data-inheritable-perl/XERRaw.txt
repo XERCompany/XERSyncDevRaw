@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-data-inheritable-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.08-3"
+"url" -> "https://metacpan.org/release/Class-Data-Inheritable"
+)

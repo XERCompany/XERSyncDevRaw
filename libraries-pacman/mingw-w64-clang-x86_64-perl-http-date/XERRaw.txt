@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-http-date"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-timedate" }
+"mode" -> "pacman"
+"version" -> "6.08-4"
+"url" -> "https://metacpan.org/dist/HTTP-Date"
+)

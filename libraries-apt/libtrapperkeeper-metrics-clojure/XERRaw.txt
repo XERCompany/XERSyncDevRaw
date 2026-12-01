@@ -1,0 +1,7 @@
+(
+"target" -> "libtrapperkeeper-metrics-clojure"
+"deps" -> { "libcheshire-clojure"; "libclojure-java"; "libcomidi-clojure"; "libdropwizard-metrics-java"; "libjava-jmx-clojure"; "libkitchensink-clojure"; "libprismatic-schema-clojure"; "libpuppetlabs-i18n-clojure"; "libpuppetlabs-ring-middleware-clojure"; "libring-defaults-clojure"; "libtools-logging-clojure"; "libtrapperkeeper-authorization-clojure"; "libtrapperkeeper-clojure" }
+"mode" -> "apt"
+"version" -> "1.3.1-2"
+"url" -> "https://github.com/puppetlabs/trapperkeeper-metrics"
+)

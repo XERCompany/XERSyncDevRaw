@@ -1,0 +1,7 @@
+(
+"target" -> "libclj-time-clojure"
+"deps" -> { "libclojure-java"; "libjoda-time-java" }
+"mode" -> "apt"
+"version" -> "0.15.2-1"
+"url" -> "https://github.com/clj-time/clj-time"
+)

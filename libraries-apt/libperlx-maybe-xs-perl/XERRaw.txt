@@ -1,0 +1,7 @@
+(
+"target" -> "libperlx-maybe-xs-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.001-2build8"
+"url" -> "https://metacpan.org/release/PerlX-Maybe-XS"
+)

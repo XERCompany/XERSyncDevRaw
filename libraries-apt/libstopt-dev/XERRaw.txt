@@ -1,0 +1,7 @@
+(
+"target" -> "libstopt-dev"
+"deps" -> { "libstopt4"; "libboost-chrono-dev"; "libboost-log-dev"; "libboost-mpi-dev"; "libboost-random-dev"; "libboost-serialization-dev"; "libboost-system-dev"; "libboost-test-dev"; "libboost-thread-dev"; "libboost-timer-dev"; "libeigen3-dev"; "libgeners-dev"; "libopenmpi-dev" }
+"mode" -> "apt"
+"version" -> "4.2+dfsg1-3"
+"url" -> "https://gitlab.com/stochastic-control/StOpt/"
+)

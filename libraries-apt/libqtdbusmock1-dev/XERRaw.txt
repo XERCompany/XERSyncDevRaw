@@ -1,0 +1,7 @@
+(
+"target" -> "libqtdbusmock1-dev"
+"deps" -> { "libqtdbusmock1" }
+"mode" -> "apt"
+"version" -> "0.7+bzr49+repack1-5"
+"url" -> "https://launchpad.net/libqtdbustest"
+)

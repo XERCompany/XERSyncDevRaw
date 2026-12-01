@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-listdetector-perl"
+"deps" -> { "libmailtools-perl"; "libemail-abstract-perl"; "libemail-valid-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "1.04+dfsg-1"
+"url" -> "https://metacpan.org/release/Mail-ListDetector"
+)

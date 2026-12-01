@@ -1,0 +1,7 @@
+(
+"target" -> "libshisa-dev"
+"deps" -> { "libshisa0"; "libshishi-dev" }
+"mode" -> "apt"
+"version" -> "1.0.2-11"
+"url" -> "https://www.gnu.org/software/shishi/"
+)

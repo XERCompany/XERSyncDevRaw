@@ -1,0 +1,7 @@
+(
+"target" -> "libsoup-3.0-tests"
+"deps" -> { "libapache2-mod-php"; "libnss-myhostname"; "libbrotli1"; "libc6"; "libglib2.0-0"; "libgnutls30"; "libnghttp2-14"; "libpsl5"; "libsoup-3.0-0"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "3.0.5-1"
+"url" -> "https://wiki.gnome.org/Projects/libsoup"
+)

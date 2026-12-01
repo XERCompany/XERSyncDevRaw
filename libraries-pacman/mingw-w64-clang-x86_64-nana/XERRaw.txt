@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-nana"
+"deps" -> { "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libjpeg-turbo" }
+"mode" -> "pacman"
+"version" -> "1.7.4-4"
+"url" -> "https://github.com/cnjinhao/nana"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-encoding-index-japanese-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.20141219.5-1"
+"url" -> "https://github.com/lifthrasiir/rust-encoding"
+)

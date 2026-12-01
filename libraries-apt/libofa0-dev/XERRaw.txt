@@ -1,0 +1,7 @@
+(
+"target" -> "libofa0-dev"
+"deps" -> { "libfftw3-dev"; "libofa0" }
+"mode" -> "apt"
+"version" -> "0.9.3-21"
+"url" -> "https://github.com/tanob/libofa"
+)

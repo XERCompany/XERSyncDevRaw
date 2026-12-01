@@ -1,0 +1,7 @@
+(
+"target" -> "libtf2-sensor-msgs-dev"
+"deps" -> { "libeigen3-dev"; "libsensor-msgs-dev"; "libtf2-ros-dev"; "libtf2-dev" }
+"mode" -> "apt"
+"version" -> "0.7.5-9build1"
+"url" -> "https://wiki.ros.org/geometry2"
+)

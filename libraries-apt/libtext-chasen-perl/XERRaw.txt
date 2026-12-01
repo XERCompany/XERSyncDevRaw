@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-chasen-perl"
+"deps" -> { "libc6"; "libchasen2" }
+"mode" -> "apt"
+"version" -> "1.04-5build7"
+"url" -> "https://metacpan.org/release/Text-ChaSen"
+)

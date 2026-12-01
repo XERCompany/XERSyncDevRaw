@@ -1,0 +1,7 @@
+(
+"target" -> "liblomiri-thumbnailer-qt-dev"
+"deps" -> { "liblomiri-thumbnailer-qt1.0" }
+"mode" -> "apt"
+"version" -> "3.0.0-2"
+"url" -> "https://gitlab.com/ubports/core/lomiri-thumbnailer"
+)

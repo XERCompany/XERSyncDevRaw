@@ -1,0 +1,7 @@
+(
+"target" -> "librte-common-mlx5-22"
+"deps" -> { "libbsd0"; "libc6"; "libfdt1"; "libibverbs1"; "libnuma1"; "librte-bus-auxiliary22"; "librte-bus-pci22"; "librte-eal22"; "librte-hash22"; "librte-kvargs22"; "librte-mbuf22"; "librte-mempool22"; "librte-net22"; "librte-pci22"; "librte-rcu22"; "librte-ring22"; "librte-telemetry22" }
+"mode" -> "apt"
+"version" -> "21.11.9-0ubuntu0.22.04.2"
+"url" -> "https://doc.dpdk.org/guides/nics/mlx5.html"
+)

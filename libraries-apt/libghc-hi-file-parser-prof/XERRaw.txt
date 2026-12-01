@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hi-file-parser-prof"
+"deps" -> { "libghc-hi-file-parser-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.0-2build2"
+"url" -> "https://github.com/commercialhaskell/stack#readme"
+)

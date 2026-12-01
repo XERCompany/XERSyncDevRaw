@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-termonad-prof"
+"deps" -> { "libghc-termonad-dev" }
+"mode" -> "apt"
+"version" -> "4.0.0.1-2"
+"url" -> "https://github.com/cdepillabout/termonad"
+)

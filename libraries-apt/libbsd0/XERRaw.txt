@@ -1,0 +1,7 @@
+(
+"target" -> "libbsd0"
+"deps" -> { "libc6"; "libmd0" }
+"mode" -> "apt"
+"version" -> "0.11.5-1"
+"url" -> "https://libbsd.freedesktop.org/"
+)

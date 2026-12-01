@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-path-pieces-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.1-8build2"
+"url" -> "https://hackage.haskell.org/package/path-pieces"
+)

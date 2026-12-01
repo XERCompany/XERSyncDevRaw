@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-oai-perl"
+"deps" -> { "libcgi-pm-perl"; "libhttp-message-perl"; "liburi-perl"; "libwww-perl"; "libxml-libxml-perl"; "libxml-namespacesupport-perl"; "libxml-sax-base-perl"; "libxml-sax-perl" }
+"mode" -> "apt"
+"version" -> "4.11-1"
+"url" -> "https://metacpan.org/release/HTTP-OAI"
+)

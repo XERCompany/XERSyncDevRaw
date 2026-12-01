@@ -1,0 +1,7 @@
+(
+"target" -> "libdbusada6-dev"
+"deps" -> { "libdbus-1-dev"; "libdbus-glib-1-dev"; "libglib2.0-dev"; "libdbusada0.6.0" }
+"mode" -> "apt"
+"version" -> "0.6.0-3"
+"url" -> "https://www.codelabs.ch/dbus-ada/"
+)

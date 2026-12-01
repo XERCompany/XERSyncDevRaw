@@ -1,0 +1,7 @@
+(
+"target" -> "libcpprspserver-dev"
+"deps" -> { "libcpprspserver3"; "librsplib-dev" }
+"mode" -> "apt"
+"version" -> "3.4.1-1"
+"url" -> "https://www.uni-due.de/~be0001/rserpool/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsvg-graph-perl"
+"deps" -> { "libmath-derivative-perl"; "libmath-spline-perl"; "libstatistics-descriptive-perl"; "libsvg-perl"; "libtree-dagnode-perl" }
+"mode" -> "apt"
+"version" -> "0.02-3"
+"url" -> "https://metacpan.org/release/SVG-Graph"
+)

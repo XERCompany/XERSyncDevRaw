@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-regex-compat-tdfa-prof"
+"deps" -> { "libghc-regex-compat-tdfa-dev" }
+"mode" -> "apt"
+"version" -> "0.95.1.4-8build2"
+"url" -> "http://hub.darcs.net/shelarcy/regex-compat-tdfa"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-ptkdb-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1091-3.1"
+"url" -> "https://metacpan.org/release/Devel-ptkdb/"
+)

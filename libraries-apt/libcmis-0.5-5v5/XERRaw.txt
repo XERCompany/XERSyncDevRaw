@@ -1,0 +1,7 @@
+(
+"target" -> "libcmis-0.5-5v5"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libgcc-s1"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.5.2-3build1"
+"url" -> "https://github.com/tdf/libcmis"
+)

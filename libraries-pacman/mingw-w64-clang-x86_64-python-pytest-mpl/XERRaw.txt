@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pytest-mpl"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-pytest"; "mingw-w64-clang-x86_64-python-matplotlib"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-jinja"; "mingw-w64-clang-x86_64-python-pillow" }
+"mode" -> "pacman"
+"version" -> "0.19.0-1"
+"url" -> "https://github.com/matplotlib/pytest-mpl"
+)

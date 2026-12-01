@@ -1,0 +1,7 @@
+(
+"target" -> "libpdl-io-matlab-perl"
+"deps" -> { "libc6"; "libmatio11" }
+"mode" -> "apt"
+"version" -> "0.006-4build1"
+"url" -> "https://github.com/jlapeyre/PDL-IO-Matlab/"
+)

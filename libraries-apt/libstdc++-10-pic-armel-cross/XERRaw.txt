@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++-10-pic-armel-cross"
+"deps" -> { "libstdc++6-armel-cross"; "libstdc++-10-dev-armel-cross" }
+"mode" -> "apt"
+"version" -> "10.3.0-8ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

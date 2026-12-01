@@ -1,0 +1,6 @@
+(
+"target" -> "librust-parking-lot-core+deadlock-detection-dev"
+"deps" -> { "librust-parking-lot-core-dev"; "librust-parking-lot-core+petgraph-dev"; "librust-parking-lot-core+thread-id-dev" }
+"mode" -> "apt"
+"version" -> "0.8.5-3"
+)

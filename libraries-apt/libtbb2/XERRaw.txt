@@ -1,0 +1,7 @@
+(
+"target" -> "libtbb2"
+"deps" -> { "libtbbmalloc2"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2020.3-1ubuntu3"
+"url" -> "https://www.threadingbuildingblocks.org/"
+)

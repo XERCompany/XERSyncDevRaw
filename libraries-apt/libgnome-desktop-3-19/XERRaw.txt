@@ -1,0 +1,6 @@
+(
+"target" -> "libgnome-desktop-3-19"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libseccomp2"; "libsystemd0"; "libudev1"; "libxkbregistry0" }
+"mode" -> "apt"
+"version" -> "42.9-0ubuntu1"
+)

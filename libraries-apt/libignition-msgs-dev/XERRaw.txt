@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-msgs-dev"
+"deps" -> { "libprotoc-dev"; "libignition-math-dev"; "libignition-cmake-dev"; "libtinyxml2-dev"; "libignition-msgs8-8" }
+"mode" -> "apt"
+"version" -> "8.2.0+ds-1"
+"url" -> "https://ignitionrobotics.org/libs/msgs"
+)

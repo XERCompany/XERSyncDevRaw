@@ -1,0 +1,7 @@
+(
+"target" -> "librpm-dev"
+"deps" -> { "librpm9"; "librpmio9"; "librpmbuild9"; "librpmsign9"; "libpopt-dev"; "libbz2-dev"; "libxml2-dev"; "libreadline-dev"; "libzstd-dev"; "libselinux1-dev"; "libsqlite3-dev"; "libgcrypt20-dev"; "libaudit-dev"; "libfsverity-dev" }
+"mode" -> "apt"
+"version" -> "4.17.0+dfsg1-4build1"
+"url" -> "https://rpm.org/"
+)

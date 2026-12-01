@@ -1,0 +1,7 @@
+(
+"target" -> "libqapt-dev"
+"deps" -> { "libapt-pkg-dev"; "libqapt3" }
+"mode" -> "apt"
+"version" -> "3.0.5-1ubuntu1"
+"url" -> "https://cgit.kde.org/libqapt.git/"
+)

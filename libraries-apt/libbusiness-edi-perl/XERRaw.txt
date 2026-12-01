@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-edi-perl"
+"deps" -> { "libcgi-pm-perl"; "libexporter-easy-perl"; "libfile-find-rule-perl"; "libjson-xs-perl"; "liblist-moreutils-perl"; "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "0.05-2.1"
+"url" -> "https://metacpan.org/release/Business-EDI"
+)

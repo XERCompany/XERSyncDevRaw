@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-thunking-perl"
+"deps" -> { "libmoo-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.08-2"
+"url" -> "https://metacpan.org/release/MooX-Thunking"
+)

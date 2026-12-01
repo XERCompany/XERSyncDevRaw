@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-test-framework-th-prime-prof"
+"deps" -> { "libghc-test-framework-th-prime-dev" }
+"mode" -> "apt"
+"version" -> "0.0.10-4build6"
+"url" -> "https://hackage.haskell.org/package/test-framework-th-prime"
+)

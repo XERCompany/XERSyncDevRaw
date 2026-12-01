@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-p2-touchpoint-eclipse-java"
+"deps" -> { "libequinox-frameworkadmin-java"; "libequinox-p2-core-java"; "libequinox-p2-director-java"; "libequinox-p2-engine-java"; "libequinox-p2-garbagecollector-java"; "libequinox-p2-metadata-java"; "libequinox-p2-publisher-java"; "libequinox-p2-publisher-eclipse-java"; "libequinox-p2-repository-java"; "libequinox-simpleconfigurator-manipulator-java"; "libequinox-common-java"; "libequinox-preferences-java" }
+"mode" -> "apt"
+"version" -> "2.3.100+eclipse4.21-1"
+"url" -> "http://www.eclipse.org/equinox/p2/"
+)

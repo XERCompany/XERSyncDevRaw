@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-aenum"
+"deps" -> { "mingw-w64-clang-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "3.1.17-1"
+"url" -> "https://github.com/ethanfurman/aenum"
+)

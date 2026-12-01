@@ -1,0 +1,7 @@
+(
+"target" -> "libnatpmp-dev"
+"deps" -> { "libnatpmp1" }
+"mode" -> "apt"
+"version" -> "20150609-7.1build2"
+"url" -> "http://miniupnp.free.fr/libnatpmp.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjmagick6-java"
+"deps" -> { "libjmagick6-jni" }
+"mode" -> "apt"
+"version" -> "6.6.9~20130201-svn99-4build1"
+"url" -> "http://sourceforge.net/projects/jmagick/"
+)

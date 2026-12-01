@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-jedi"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-parso" }
+"mode" -> "pacman"
+"version" -> "0.20.1-1"
+"url" -> "http://jedi.readthedocs.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libosmo-ranap3"
+"deps" -> { "libc6"; "libosmo-sigtran5"; "libosmocore18"; "libosmogsm17"; "libosmovty9"; "libtalloc2" }
+"mode" -> "apt"
+"version" -> "0.6.1+dfsg1-2build2"
+"url" -> "https://projects.osmocom.org/projects/osmohnbgw"
+)

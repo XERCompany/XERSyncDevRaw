@@ -1,0 +1,7 @@
+(
+"target" -> "libomnievents-dev"
+"deps" -> { "libomnievents2" }
+"mode" -> "apt"
+"version" -> "1:2.6.2-5.1"
+"url" -> "http://www.omnievents.org"
+)

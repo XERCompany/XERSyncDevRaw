@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-shared-jar-java"
+"deps" -> { "libbcel-java"; "libcommons-collections3-java"; "libmaven-shared-utils-java"; "libmaven3-core-java"; "libplexus-container-default1.5-java"; "libplexus-digest-java" }
+"mode" -> "apt"
+"version" -> "1.2-3"
+"url" -> "http://maven.apache.org/shared/maven-shared-jar/"
+)

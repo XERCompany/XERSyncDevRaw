@@ -1,0 +1,7 @@
+(
+"target" -> "libreswan"
+"deps" -> { "libnss3-tools"; "libaudit1"; "libc6"; "libcap-ng0"; "libcrypt1"; "libcurl3-nss"; "libevent-2.1-7"; "libevent-pthreads-2.1-7"; "libldap-2.5-0"; "libldns3"; "libnspr4"; "libnss3"; "libpam0g"; "libselinux1"; "libsystemd0"; "libunbound8" }
+"mode" -> "apt"
+"version" -> "3.32-3ubuntu3"
+"url" -> "https://libreswan.org/"
+)

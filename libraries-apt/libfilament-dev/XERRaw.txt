@@ -1,0 +1,7 @@
+(
+"target" -> "libfilament-dev"
+"deps" -> { "libfilament1.9"; "libimgui-dev"; "libstb-dev" }
+"mode" -> "apt"
+"version" -> "1.9.25+dfsg2-4build1"
+"url" -> "https://github.com/google/filament"
+)

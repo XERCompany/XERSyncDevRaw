@@ -1,0 +1,7 @@
+(
+"target" -> "libcdd-dev"
+"deps" -> { "libgmp-dev"; "libcdd0d" }
+"mode" -> "apt"
+"version" -> "094m-1"
+"url" -> "https://github.com/cddlib/cddlib"
+)

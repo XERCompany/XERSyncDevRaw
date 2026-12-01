@@ -1,0 +1,7 @@
+(
+"target" -> "liblabltk-ocaml"
+"deps" -> { "libc6"; "libtcl8.6"; "libtk8.6" }
+"mode" -> "apt"
+"version" -> "8.06.11-1build1"
+"url" -> "https://github.com/garrigue/labltk"
+)

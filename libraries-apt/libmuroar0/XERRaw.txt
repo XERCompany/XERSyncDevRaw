@@ -1,0 +1,7 @@
+(
+"target" -> "libmuroar0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.1.13-7"
+"url" -> "http://roaraudio.keep-cool.org/"
+)

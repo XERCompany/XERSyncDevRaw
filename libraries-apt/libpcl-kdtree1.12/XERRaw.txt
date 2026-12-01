@@ -1,0 +1,7 @@
+(
+"target" -> "libpcl-kdtree1.12"
+"deps" -> { "libc6"; "libgcc-s1"; "libgomp1"; "liblz4-1"; "libpcl-common1.12"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.12.1+dfsg-3build1"
+"url" -> "http://www.pointclouds.org/"
+)

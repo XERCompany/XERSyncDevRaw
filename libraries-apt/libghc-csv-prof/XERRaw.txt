@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-csv-prof"
+"deps" -> { "libghc-csv-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2-15build2"
+"url" -> "https://hackage.haskell.org/package/csv"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-class-uuidcolumns-perl"
+"deps" -> { "libclass-accessor-grouped-perl"; "libdbix-class-perl"; "libuuid-perl" }
+"mode" -> "apt"
+"version" -> "0.02006-1.1"
+"url" -> "http://search.cpan.org/dist/DBIx-Class-UUIDColumns/"
+)

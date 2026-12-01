@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ttfautohint"
+"deps" -> { "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-harfbuzz"; "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-qt5-base" }
+"mode" -> "pacman"
+"version" -> "1.8.4-2"
+"url" -> "https://www.freetype.org/ttfautohint/"
+)

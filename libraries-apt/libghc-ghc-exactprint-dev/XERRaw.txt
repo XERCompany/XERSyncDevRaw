@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-ghc-exactprint-dev"
+"deps" -> { "libc6"; "libgmp10"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "0.6.2-2build3"
+)

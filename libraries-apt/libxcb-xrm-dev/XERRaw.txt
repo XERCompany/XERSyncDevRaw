@@ -1,0 +1,7 @@
+(
+"target" -> "libxcb-xrm-dev"
+"deps" -> { "libxcb-xrm0"; "libxcb1-dev"; "libxcb-util0-dev" }
+"mode" -> "apt"
+"version" -> "1.0-3"
+"url" -> "https://github.com/Airblader/xcb-util-xrm"
+)

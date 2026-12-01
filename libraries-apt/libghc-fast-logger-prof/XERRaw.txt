@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-fast-logger-prof"
+"deps" -> { "libghc-fast-logger-dev" }
+"mode" -> "apt"
+"version" -> "3.0.1-1build2"
+"url" -> "https://github.com/kazu-yamamoto/logger"
+)

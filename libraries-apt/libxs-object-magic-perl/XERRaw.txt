@@ -1,0 +1,7 @@
+(
+"target" -> "libxs-object-magic-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.05-1build2"
+"url" -> "https://metacpan.org/release/XS-Object-Magic"
+)

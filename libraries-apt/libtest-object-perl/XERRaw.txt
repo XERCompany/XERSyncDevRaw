@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-object-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.08-1"
+"url" -> "https://metacpan.org/release/Test-Object"
+)

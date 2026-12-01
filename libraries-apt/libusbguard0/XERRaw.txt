@@ -1,0 +1,7 @@
+(
+"target" -> "libusbguard0"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libprotobuf23"; "libqb100"; "libsodium23"; "libstdc++6"; "libumockdev0" }
+"mode" -> "apt"
+"version" -> "1.1.1+ds-3"
+"url" -> "https://usbguard.github.io/"
+)

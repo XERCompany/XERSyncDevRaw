@@ -1,0 +1,7 @@
+(
+"target" -> "librecad-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.3-3"
+"url" -> "http://www.librecad.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libace-inet-ssl-7.0.6"
+"deps" -> { "libace-inet-7.0.6"; "libace-ssl-7.0.6"; "libace-7.0.6"; "libc6"; "libgcc-s1"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "7.0.6+dfsg-2"
+"url" -> "https://www.dre.vanderbilt.edu/~schmidt/ACE.html"
+)

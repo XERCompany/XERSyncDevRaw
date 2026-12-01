@@ -1,0 +1,7 @@
+(
+"target" -> "libfdt-dev"
+"deps" -> { "libfdt1" }
+"mode" -> "apt"
+"version" -> "1.6.1-1"
+"url" -> "https://git.kernel.org/cgit/utils/dtc/dtc.git"
+)

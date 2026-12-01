@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-microlens-prof"
+"deps" -> { "libghc-microlens-dev" }
+"mode" -> "apt"
+"version" -> "0.4.11.2-1build2"
+"url" -> "http://github.com/monadfix/microlens"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-domain-tld-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.75-1.1"
+"url" -> "https://metacpan.org/release/Net-Domain-TLD"
+)

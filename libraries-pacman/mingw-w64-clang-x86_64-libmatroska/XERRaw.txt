@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libmatroska"
+"deps" -> { "mingw-w64-clang-x86_64-libebml" }
+"mode" -> "pacman"
+"version" -> "1.7.1-2"
+"url" -> "https://matroska.org"
+)

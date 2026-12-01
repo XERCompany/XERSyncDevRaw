@@ -1,0 +1,7 @@
+(
+"target" -> "libalzabo-perl"
+"deps" -> { "libexception-class-perl"; "libparams-validate-perl"; "libtie-ixhash-perl"; "libdbd-pg-perl"; "libclass-factory-util-perl"; "libdbd-mysql-perl"; "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "0.92-4.1"
+"url" -> "https://metacpan.org/release/Alzabo"
+)

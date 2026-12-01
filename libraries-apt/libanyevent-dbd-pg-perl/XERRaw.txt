@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-dbd-pg-perl"
+"deps" -> { "libanyevent-perl"; "libcommon-sense-perl"; "libdbd-pg-perl"; "libdbi-perl"; "liblib-abs-perl" }
+"mode" -> "apt"
+"version" -> "0.03-5"
+"url" -> "https://metacpan.org/release/AnyEvent-DBD-Pg"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-accessor-children-perl"
+"deps" -> { "libclass-accessor-perl" }
+"mode" -> "apt"
+"version" -> "0.02-2.1"
+"url" -> "https://metacpan.org/release/Class-Accessor-Children"
+)

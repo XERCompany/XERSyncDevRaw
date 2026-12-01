@@ -1,0 +1,7 @@
+(
+"target" -> "librt-client-rest-perl"
+"deps" -> { "libdatetime-format-dateparse-perl"; "libdatetime-perl"; "liberror-perl"; "libexception-class-perl"; "libparams-validate-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1:0.60-1"
+"url" -> "https://metacpan.org/release/RT-Client-REST"
+)

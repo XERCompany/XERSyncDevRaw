@@ -1,0 +1,7 @@
+(
+"target" -> "libbase1"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.6.7.6+ds-3build3"
+"url" -> "http://pktools.nongnu.org/"
+)

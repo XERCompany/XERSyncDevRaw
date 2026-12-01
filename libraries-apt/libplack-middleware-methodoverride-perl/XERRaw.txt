@@ -1,0 +1,7 @@
+(
+"target" -> "libplack-middleware-methodoverride-perl"
+"deps" -> { "libplack-perl" }
+"mode" -> "apt"
+"version" -> "0.20-1"
+"url" -> "https://metacpan.org/release/Plack-Middleware-MethodOverride"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-types-datetime-perl"
+"deps" -> { "libdatetime-locale-perl"; "libdatetime-perl"; "libdatetime-timezone-perl"; "libmoose-perl"; "libmoosex-types-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "0.13-2"
+"url" -> "https://metacpan.org/release/MooseX-Types-DateTime"
+)

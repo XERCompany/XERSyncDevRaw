@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-genvalidity-property-prof"
+"deps" -> { "libghc-genvalidity-property-dev" }
+"mode" -> "apt"
+"version" -> "0.5.0.1-1build8"
+"url" -> "https://github.com/NorfairKing/validity#readme"
+)

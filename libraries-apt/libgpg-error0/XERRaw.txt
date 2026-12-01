@@ -1,0 +1,7 @@
+(
+"target" -> "libgpg-error0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.43-3"
+"url" -> "https://www.gnupg.org/related_software/libgpg-error/"
+)

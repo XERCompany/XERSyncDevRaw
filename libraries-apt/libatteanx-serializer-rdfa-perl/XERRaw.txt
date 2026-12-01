@@ -1,0 +1,7 @@
+(
+"target" -> "libatteanx-serializer-rdfa-perl"
+"deps" -> { "libattean-perl"; "libmoo-perl"; "libnamespace-clean-perl"; "librdf-rdfa-generator-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.110-1"
+"url" -> "https://metacpan.org/release/AtteanX-Serializer-RDFa"
+)

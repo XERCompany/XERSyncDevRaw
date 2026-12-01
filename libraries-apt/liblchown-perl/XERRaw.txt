@@ -1,0 +1,7 @@
+(
+"target" -> "liblchown-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.01-3build7"
+"url" -> "https://metacpan.org/release/Lchown"
+)

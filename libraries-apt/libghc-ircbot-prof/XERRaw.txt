@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ircbot-prof"
+"deps" -> { "libghc-ircbot-dev" }
+"mode" -> "apt"
+"version" -> "0.6.6-1build2"
+"url" -> "https://github.com/stepcut/ircbot"
+)

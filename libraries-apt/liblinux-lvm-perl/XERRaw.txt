@@ -1,0 +1,7 @@
+(
+"target" -> "liblinux-lvm-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.17-2.1"
+"url" -> "https://metacpan.org/release/Linux-LVM"
+)

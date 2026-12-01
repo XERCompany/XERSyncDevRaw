@@ -1,0 +1,7 @@
+(
+"target" -> "libitsol1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.0.0-3build1"
+"url" -> "http://www-users.cs.umn.edu/~saad/software/ITSOL/"
+)

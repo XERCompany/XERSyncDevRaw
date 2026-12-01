@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-dbus-prof"
+"deps" -> { "libghc-dbus-dev" }
+"mode" -> "apt"
+"version" -> "1.2.16-1build1"
+"url" -> "https://github.com/rblaze/haskell-dbus#readme"
+)

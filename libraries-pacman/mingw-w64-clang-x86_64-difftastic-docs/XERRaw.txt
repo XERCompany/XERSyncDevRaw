@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-difftastic-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.72.0-2"
+"url" -> "https://difftastic.wilfred.me.uk"
+)

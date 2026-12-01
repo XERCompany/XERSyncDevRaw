@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-gettext.js"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.0-2"
+"url" -> "https://github.com/guillaumepotier/gettext.js"
+)

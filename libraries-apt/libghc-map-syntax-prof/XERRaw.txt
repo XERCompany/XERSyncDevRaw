@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-map-syntax-prof"
+"deps" -> { "libghc-map-syntax-dev" }
+"mode" -> "apt"
+"version" -> "0.3-6build2"
+"url" -> "https://hackage.haskell.org/package/map-syntax"
+)

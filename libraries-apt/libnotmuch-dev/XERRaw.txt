@@ -1,0 +1,7 @@
+(
+"target" -> "libnotmuch-dev"
+"deps" -> { "libnotmuch5" }
+"mode" -> "apt"
+"version" -> "0.35-2ubuntu1"
+"url" -> "https://notmuchmail.org/"
+)

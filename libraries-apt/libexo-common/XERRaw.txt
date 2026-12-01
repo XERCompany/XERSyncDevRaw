@@ -1,0 +1,7 @@
+(
+"target" -> "libexo-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.16.3-1"
+"url" -> "https://docs.xfce.org/xfce/exo/start"
+)

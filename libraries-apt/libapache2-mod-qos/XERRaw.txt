@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-qos"
+"deps" -> { "libapr1"; "libaprutil1"; "libc6"; "libpcre3"; "libpng16-16"; "libssl3" }
+"mode" -> "apt"
+"version" -> "11.63-1build1"
+"url" -> "http://mod-qos.sourceforge.net/"
+)

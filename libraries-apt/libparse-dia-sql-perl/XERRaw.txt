@@ -1,0 +1,7 @@
+(
+"target" -> "libparse-dia-sql-perl"
+"deps" -> { "libhtml-lint-perl"; "libio-all-perl"; "liblog-log4perl-perl"; "libtext-table-perl"; "libxml-dom-perl" }
+"mode" -> "apt"
+"version" -> "0.31-1"
+"url" -> "https://metacpan.org/release/Parse-Dia-SQL"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdate-simple-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.0300-3build2"
+"url" -> "https://metacpan.org/release/Date-Simple"
+)

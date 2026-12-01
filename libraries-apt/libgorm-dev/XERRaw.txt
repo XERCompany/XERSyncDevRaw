@@ -1,0 +1,7 @@
+(
+"target" -> "libgorm-dev"
+"deps" -> { "libgorm1"; "libgnustep-gui-dev" }
+"mode" -> "apt"
+"version" -> "1.2.28-2"
+"url" -> "http://www.gnustep.org/experience/Gorm.html"
+)

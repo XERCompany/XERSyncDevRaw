@@ -1,0 +1,7 @@
+(
+"target" -> "libunicode-linebreak-perl"
+"deps" -> { "libc6"; "libsombok3"; "libmime-charset-perl" }
+"mode" -> "apt"
+"version" -> "0.0.20190101-1build3"
+"url" -> "https://github.com/hatukanezumi/Unicode-LineBreak"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfann2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.2.0+ds-6"
+"url" -> "https://leenissen.dk/fann/wp/"
+)

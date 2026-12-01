@@ -1,0 +1,7 @@
+(
+"target" -> "libsasl2-2"
+"deps" -> { "libsasl2-modules-db"; "libc6" }
+"mode" -> "apt"
+"version" -> "2.1.27+dfsg2-3ubuntu1.3"
+"url" -> "https://www.cyrusimap.org/sasl/"
+)

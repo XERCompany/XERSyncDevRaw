@@ -1,0 +1,7 @@
+(
+"target" -> "libnodeletlib1d"
+"deps" -> { "libbondcpp1d"; "libboost-filesystem1.74.0"; "libboost-thread1.74.0"; "libc6"; "libclass-loader1d"; "libconsole-bridge1.0"; "libgcc-s1"; "librosconsole3d"; "libroscpp-serialization0d"; "libroscpp4d"; "libroslib0d"; "libstdc++6"; "libtinyxml2-9" }
+"mode" -> "apt"
+"version" -> "1.10.2-1build3"
+"url" -> "https://wiki.ros.org/nodelet_core"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libg20-perl"
+"deps" -> { "libc6"; "libg20" }
+"mode" -> "apt"
+"version" -> "0.72-10build1"
+"url" -> "https://github.com/danielrmeyer/g2/"
+)

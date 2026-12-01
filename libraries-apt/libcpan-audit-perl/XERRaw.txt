@@ -1,0 +1,7 @@
+(
+"target" -> "libcpan-audit-perl"
+"deps" -> { "libcpan-distnameinfo-perl"; "libmodule-corelist-perl"; "libmodule-cpanfile-perl"; "libversion-perl" }
+"mode" -> "apt"
+"version" -> "0.15-2"
+"url" -> "https://metacpan.org/release/CPAN-Audit"
+)

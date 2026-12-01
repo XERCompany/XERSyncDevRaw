@@ -1,0 +1,7 @@
+(
+"target" -> "libxtrx-dev"
+"deps" -> { "libxtrx0" }
+"mode" -> "apt"
+"version" -> "0.0.1+git20191219.98458ce-2"
+"url" -> "https://github.com/xtrx-sdr/libxtrx"
+)

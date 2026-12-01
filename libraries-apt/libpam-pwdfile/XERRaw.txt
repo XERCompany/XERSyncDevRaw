@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-pwdfile"
+"deps" -> { "libc6"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "1.0-1build1"
+"url" -> "https://github.com/tiwe-de/libpam-pwdfile"
+)

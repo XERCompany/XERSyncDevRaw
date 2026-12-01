@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pyls-spyder"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-lsp-server" }
+"mode" -> "pacman"
+"version" -> "0.4.0-7"
+"url" -> "https://github.com/spyder-ide/pyls-spyder"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdokujclient-java"
+"deps" -> { "libaxmlrpc-java"; "libguava-java"; "libjsap-java" }
+"mode" -> "apt"
+"version" -> "3.9.1-1"
+"url" -> "https://github.com/gturri/dokuJClient"
+)

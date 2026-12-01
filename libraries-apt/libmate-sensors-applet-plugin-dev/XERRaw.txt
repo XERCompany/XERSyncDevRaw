@@ -1,0 +1,7 @@
+(
+"target" -> "libmate-sensors-applet-plugin-dev"
+"deps" -> { "libglib2.0-dev"; "libmate-sensors-applet-plugin0" }
+"mode" -> "apt"
+"version" -> "1.26.0-1"
+"url" -> "http://www.mate-desktop.org/"
+)

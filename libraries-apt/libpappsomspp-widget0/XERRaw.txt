@@ -1,0 +1,7 @@
+(
+"target" -> "libpappsomspp-widget0"
+"deps" -> { "libpappsomspp0"; "libc6"; "libgcc-s1"; "libqcustomplot2.0"; "libqt5core5a"; "libqt5gui5"; "libqt5svg5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.8.48-1"
+"url" -> "http://pappso.inrae.fr/bioinfo"
+)

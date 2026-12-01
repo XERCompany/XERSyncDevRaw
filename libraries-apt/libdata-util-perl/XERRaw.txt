@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-util-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.66-1build4"
+"url" -> "https://metacpan.org/release/Data-Util"
+)
