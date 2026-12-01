@@ -1,0 +1,6 @@
+(
+"target" -> "mdnsresponder"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/apple-oss-distributions/mDNSResponder"
+)

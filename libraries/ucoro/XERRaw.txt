@@ -1,0 +1,6 @@
+(
+"target" -> "ucoro"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/avplayer/ucoro"
+)

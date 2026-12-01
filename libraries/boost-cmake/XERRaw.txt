@@ -1,0 +1,6 @@
+(
+"target" -> "boost-cmake"
+"deps" -> { "boost-uninstall" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/cmake"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "zookeeper"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://dlcdn.apache.org/zookeeper/stable/apache-zookeeper-${VERSION}.tar.gz"
+)

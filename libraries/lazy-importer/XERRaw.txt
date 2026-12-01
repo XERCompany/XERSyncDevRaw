@@ -1,0 +1,6 @@
+(
+"target" -> "lazy-importer"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/JustasMasiulis/lazy_importer"
+)

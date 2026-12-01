@@ -1,0 +1,6 @@
+(
+"target" -> "sciter-js"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/sciter-engine/sciter-js-sdk"
+)

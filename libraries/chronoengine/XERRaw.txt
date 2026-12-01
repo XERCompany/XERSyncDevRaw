@@ -1,0 +1,6 @@
+(
+"target" -> "chronoengine"
+"deps" -> { "eigen3"; "tbb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/projectchrono/chrono"
+)

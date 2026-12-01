@@ -1,0 +1,6 @@
+(
+"target" -> "fastcdr"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/eProsima/Fast-CDR"
+)

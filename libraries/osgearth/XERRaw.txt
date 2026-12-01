@@ -1,0 +1,6 @@
+(
+"target" -> "osgearth"
+"deps" -> { "aws-sdk-cpp"; "blend2d"; "draco"; "gdal"; "geos"; "imgui"; "lerc"; "libwebp"; "meshoptimizer"; "opengl"; "osg"; "protobuf"; "spdlog"; "sqlite3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pelicanmapping/osgearth"
+)

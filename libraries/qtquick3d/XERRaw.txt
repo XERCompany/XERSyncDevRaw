@@ -1,0 +1,5 @@
+(
+"target" -> "qtquick3d"
+"deps" -> { "meshoptimizer"; "qtbase"; "qtdeclarative"; "qtquicktimeline"; "qtshadertools" }
+"mode" -> "unknown"
+)

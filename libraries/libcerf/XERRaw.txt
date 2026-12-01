@@ -1,0 +1,6 @@
+(
+"target" -> "libcerf"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://jugit.fz-juelich.de/mlz/libcerf"
+)

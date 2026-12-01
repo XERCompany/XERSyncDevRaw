@@ -1,0 +1,6 @@
+(
+"target" -> "jsonnet"
+"deps" -> { "nlohmann-json"; "ryml" }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/jsonnet"
+)

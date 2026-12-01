@@ -1,0 +1,6 @@
+(
+"target" -> "sparsehash"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/sparsehash/sparsehash"
+)

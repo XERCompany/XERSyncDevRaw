@@ -1,0 +1,6 @@
+(
+"target" -> "rapidxml-ns"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/svgpp/rapidxml_ns"
+)

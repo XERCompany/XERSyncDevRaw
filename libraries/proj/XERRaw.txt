@@ -1,0 +1,6 @@
+(
+"target" -> "proj"
+"deps" -> { "curl"; "nlohmann-json"; "sqlite3"; "tiff" }
+"mode" -> "github"
+"github_url" -> "https://github.com/OSGeo/PROJ"
+)

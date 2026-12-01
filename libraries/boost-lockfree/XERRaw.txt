@@ -1,0 +1,6 @@
+(
+"target" -> "boost-lockfree"
+"deps" -> { "boost-align"; "boost-assert"; "boost-atomic"; "boost-cmake"; "boost-config"; "boost-core"; "boost-headers"; "boost-parameter"; "boost-predef"; "boost-throw-exception" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/lockfree"
+)

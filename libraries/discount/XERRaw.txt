@@ -1,0 +1,6 @@
+(
+"target" -> "discount"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Orc/discount"
+)

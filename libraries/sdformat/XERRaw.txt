@@ -1,0 +1,6 @@
+(
+"target" -> "sdformat"
+"deps" -> { "gz-math"; "gz-tools"; "gz-utils"; "tinyxml2"; "urdfdom" }
+"mode" -> "github"
+"github_url" -> "https://github.com/gazebosim/${PORT}"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "qt5-imageformats"
+"deps" -> { "libwebp"; "qt5-base"; "tiff" }
+"mode" -> "unknown"
+)

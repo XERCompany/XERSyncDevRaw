@@ -1,0 +1,6 @@
+(
+"target" -> "vsgqt"
+"deps" -> { "qtbase"; "vsg" }
+"mode" -> "github"
+"github_url" -> "https://github.com/vsg-dev/vsgQt"
+)

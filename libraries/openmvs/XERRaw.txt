@@ -1,0 +1,6 @@
+(
+"target" -> "openmvs"
+"deps" -> { "boost-assert"; "boost-graph"; "boost-iostreams"; "boost-pool"; "boost-serialization"; "boost-system"; "boost-throw-exception"; "cgal"; "eigen3"; "libjpeg-turbo"; "libpng"; "nlohmann-json"; "opencv"; "tiff"; "tinygltf"; "tinyxml2"; "vcglib"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/cdcseacave/openMVS"
+)

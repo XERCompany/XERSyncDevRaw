@@ -1,0 +1,6 @@
+(
+"target" -> "vvenc"
+"deps" -> { "nlohmann-json"; "simde" }
+"mode" -> "github"
+"github_url" -> "https://github.com/fraunhoferhhi/vvenc"
+)

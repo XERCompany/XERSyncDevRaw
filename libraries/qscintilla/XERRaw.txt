@@ -1,0 +1,6 @@
+(
+"target" -> "qscintilla"
+"deps" -> { "qtbase" }
+"mode" -> "tarball"
+"url" -> "https://www.riverbankcomputing.com/static/Downloads/QScintilla/${VERSION}/QScintilla_src-${VERSION}.tar.gz"
+)

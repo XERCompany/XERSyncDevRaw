@@ -1,0 +1,6 @@
+(
+"target" -> "minc"
+"deps" -> { "hdf5"; "nifticlib"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/BIC-MNI/libminc"
+)

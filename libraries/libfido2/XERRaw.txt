@@ -1,0 +1,6 @@
+(
+"target" -> "libfido2"
+"deps" -> { "libcbor"; "openssl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Yubico/libfido2"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "glad"
+"deps" -> { "egl-registry"; "opengl-registry" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Dav1dde/glad"
+)

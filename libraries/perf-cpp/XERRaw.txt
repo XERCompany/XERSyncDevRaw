@@ -1,0 +1,6 @@
+(
+"target" -> "perf-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/jmuehlig/perf-cpp"
+)

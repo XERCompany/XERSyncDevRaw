@@ -1,0 +1,6 @@
+(
+"target" -> "octomap"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/OctoMap/octomap"
+)

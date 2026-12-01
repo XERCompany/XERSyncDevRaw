@@ -1,0 +1,6 @@
+(
+"target" -> "cista"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/felixguendling/cista"
+)

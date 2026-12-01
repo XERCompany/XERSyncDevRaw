@@ -1,0 +1,6 @@
+(
+"target" -> "mzying2001-sw"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Mzying2001/sw"
+)

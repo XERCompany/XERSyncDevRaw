@@ -1,0 +1,6 @@
+(
+"target" -> "ezfoundation"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ezEngine/ezEngine"
+)

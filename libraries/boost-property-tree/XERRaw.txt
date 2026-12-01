@@ -1,0 +1,6 @@
+(
+"target" -> "boost-property-tree"
+"deps" -> { "boost-any"; "boost-assert"; "boost-bind"; "boost-cmake"; "boost-config"; "boost-core"; "boost-headers"; "boost-iterator"; "boost-mpl"; "boost-multi-index"; "boost-optional"; "boost-range"; "boost-serialization"; "boost-throw-exception"; "boost-type-traits" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/property_tree"
+)

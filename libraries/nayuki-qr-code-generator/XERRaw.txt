@@ -1,0 +1,6 @@
+(
+"target" -> "nayuki-qr-code-generator"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/nayuki/QR-Code-generator"
+)

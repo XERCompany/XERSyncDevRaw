@@ -1,0 +1,6 @@
+(
+"target" -> "libvorbis"
+"deps" -> { "libogg" }
+"mode" -> "github"
+"github_url" -> "https://github.com/xiph/vorbis"
+)

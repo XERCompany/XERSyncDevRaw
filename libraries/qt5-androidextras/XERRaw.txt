@@ -1,0 +1,5 @@
+(
+"target" -> "qt5-androidextras"
+"deps" -> { "qt5-base" }
+"mode" -> "unknown"
+)

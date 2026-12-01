@@ -1,0 +1,6 @@
+(
+"target" -> "mnn"
+"deps" -> { "flatbuffers"; "rapidjson"; "stb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/alibaba/MNN"
+)

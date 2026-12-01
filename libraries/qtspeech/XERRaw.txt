@@ -1,0 +1,5 @@
+(
+"target" -> "qtspeech"
+"deps" -> { "libspeechd"; "qtbase"; "qtdeclarative"; "qtmultimedia" }
+"mode" -> "unknown"
+)

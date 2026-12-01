@@ -1,0 +1,6 @@
+(
+"target" -> "thrift"
+"deps" -> { "boost-date-time"; "boost-locale"; "boost-range"; "boost-scope-exit"; "boost-smart-ptr"; "boost-uuid"; "libevent"; "openssl"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://archive.apache.org/dist/thrift/${VERSION}/thrift-${VERSION}.tar.gz"
+)

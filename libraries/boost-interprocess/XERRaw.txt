@@ -1,0 +1,6 @@
+(
+"target" -> "boost-interprocess"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-container"; "boost-headers"; "boost-intrusive"; "boost-move"; "boost-winapi" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/interprocess"
+)

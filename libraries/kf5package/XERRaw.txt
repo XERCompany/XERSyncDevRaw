@@ -1,0 +1,6 @@
+(
+"target" -> "kf5package"
+"deps" -> { "ecm"; "kf5archive"; "kf5coreaddons"; "kf5i18n"; "qt5-base"; "qt5-tools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kpackage"
+)

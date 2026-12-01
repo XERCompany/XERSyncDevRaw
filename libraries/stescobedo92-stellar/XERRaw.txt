@@ -1,0 +1,6 @@
+(
+"target" -> "stescobedo92-stellar"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/stescobedo92/stellar"
+)

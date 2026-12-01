@@ -1,0 +1,6 @@
+(
+"target" -> "tdscpp"
+"deps" -> { "fmt"; "icu"; "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/maharmstone/tdscpp"
+)

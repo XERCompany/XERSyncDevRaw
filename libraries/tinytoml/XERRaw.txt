@@ -1,0 +1,6 @@
+(
+"target" -> "tinytoml"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mayah/tinytoml"
+)

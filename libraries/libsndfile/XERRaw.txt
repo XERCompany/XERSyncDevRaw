@@ -1,0 +1,6 @@
+(
+"target" -> "libsndfile"
+"deps" -> { "libflac"; "libvorbis"; "mp3lame"; "mpg123"; "opus" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libsndfile/libsndfile"
+)

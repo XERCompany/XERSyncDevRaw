@@ -1,0 +1,5 @@
+(
+"target" -> "gz-transport"
+"deps" -> { "cppzmq"; "gz-cmake"; "gz-msgs"; "gz-utils"; "libuuid"; "protobuf"; "sqlite3"; "zeromq" }
+"mode" -> "unknown"
+)

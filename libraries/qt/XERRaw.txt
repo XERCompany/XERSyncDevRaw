@@ -1,0 +1,5 @@
+(
+"target" -> "qt"
+"deps" -> { "qt3d"; "qt5compat"; "qtactiveqt"; "qtapplicationmanager"; "qtbase"; "qtcanvaspainter"; "qtcharts"; "qtcoap"; "qtconnectivity"; "qtdatavis3d"; "qtdeclarative"; "qtdeviceutilities"; "qtdoc"; "qtgraphs"; "qtgrpc"; "qtimageformats"; "qtinterfaceframework"; "qtlanguageserver"; "qtlottie"; "qtmqtt"; "qtmultimedia"; "qtnetworkauth"; "qtopcua"; "qtpositioning"; "qtquick3d"; "qtquicktimeline"; "qtremoteobjects"; "qtscxml"; "qtsensors"; "qtserialbus"; "qtserialport"; "qtshadertools"; "qtspeech"; "qtsvg"; "qttasktree"; "qttools"; "qttranslations"; "qtvirtualkeyboard"; "qtwayland"; "qtwebchannel"; "qtwebengine"; "qtwebsockets"; "qtwebview" }
+"mode" -> "unknown"
+)

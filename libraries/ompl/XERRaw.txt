@@ -1,0 +1,6 @@
+(
+"target" -> "ompl"
+"deps" -> { "boost-graph"; "boost-math"; "boost-odeint"; "boost-program-options"; "boost-serialization"; "eigen3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ompl/ompl"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "coin"
+"deps" -> { "boost-assert"; "boost-config"; "boost-lexical-cast"; "boost-math"; "boost-smart-ptr"; "expat"; "opengl-registry"; "simage"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Coin3D/coin"
+)

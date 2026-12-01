@@ -1,0 +1,6 @@
+(
+"target" -> "doctest"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/doctest/doctest"
+)

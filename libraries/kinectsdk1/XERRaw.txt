@@ -1,0 +1,6 @@
+(
+"target" -> "kinectsdk1"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://download.microsoft.com/download/E/1/D/E1DEC243-0389-4A23-87BF-F47DE869FC1A/KinectSDK-${KINECTSDK10_VERSION}-Setup.exe"
+)

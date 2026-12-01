@@ -1,0 +1,6 @@
+(
+"target" -> "boost-variant"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-container-hash"; "boost-core"; "boost-detail"; "boost-headers"; "boost-integer"; "boost-mpl"; "boost-preprocessor"; "boost-static-assert"; "boost-throw-exception"; "boost-type-index"; "boost-type-traits"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/variant"
+)

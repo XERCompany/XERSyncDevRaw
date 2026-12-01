@@ -1,0 +1,6 @@
+(
+"target" -> "libmupdf"
+"deps" -> { "freetype"; "gumbo"; "harfbuzz"; "jbig2dec"; "libjpeg-turbo"; "openjpeg"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ArtifexSoftware/mupdf"
+)

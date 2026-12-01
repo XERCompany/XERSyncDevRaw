@@ -1,0 +1,6 @@
+(
+"target" -> "tinyobjloader"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/syoyo/tinyobjloader"
+)

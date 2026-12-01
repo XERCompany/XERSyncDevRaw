@@ -1,0 +1,6 @@
+(
+"target" -> "unleash-client-cpp"
+"deps" -> { "cpr"; "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/aruizs/unleash-client-cpp"
+)

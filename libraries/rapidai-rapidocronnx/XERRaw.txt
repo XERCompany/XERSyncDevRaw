@@ -1,0 +1,6 @@
+(
+"target" -> "rapidai-rapidocronnx"
+"deps" -> { "onnxruntime"; "opencv4"; "polyclipping" }
+"mode" -> "github"
+"github_url" -> "https://github.com/RapidAI/RapidOcrOnnx"
+)

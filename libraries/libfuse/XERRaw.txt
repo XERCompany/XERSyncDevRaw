@@ -1,0 +1,6 @@
+(
+"target" -> "libfuse"
+"deps" -> { "numactl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libfuse/libfuse"
+)

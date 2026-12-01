@@ -1,0 +1,6 @@
+(
+"target" -> "re2"
+"deps" -> { "abseil" }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/re2"
+)

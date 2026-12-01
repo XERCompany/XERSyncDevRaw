@@ -1,0 +1,6 @@
+(
+"target" -> "pistache"
+"deps" -> { "date"; "libevent"; "rapidjson" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pistacheio/pistache"
+)

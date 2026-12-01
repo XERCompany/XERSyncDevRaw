@@ -1,0 +1,6 @@
+(
+"target" -> "g2o"
+"deps" -> { "ceres"; "eigen3"; "lapack"; "suitesparse-cholmod"; "suitesparse-cxsparse" }
+"mode" -> "github"
+"github_url" -> "https://github.com/RainerKuemmerle/g2o"
+)

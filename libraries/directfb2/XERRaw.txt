@@ -1,0 +1,6 @@
+(
+"target" -> "directfb2"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/directfb2/DirectFB2"
+)

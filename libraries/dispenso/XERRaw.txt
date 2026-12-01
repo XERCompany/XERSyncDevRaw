@@ -1,0 +1,6 @@
+(
+"target" -> "dispenso"
+"deps" -> { "concurrentqueue" }
+"mode" -> "github"
+"github_url" -> "https://github.com/facebookincubator/dispenso"
+)

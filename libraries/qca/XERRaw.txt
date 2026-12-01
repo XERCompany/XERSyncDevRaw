@@ -1,0 +1,6 @@
+(
+"target" -> "qca"
+"deps" -> { "botan"; "qt5compat"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/qca"
+)

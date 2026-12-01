@@ -1,0 +1,5 @@
+(
+"target" -> "nccl"
+"deps" -> { "cuda" }
+"mode" -> "unknown"
+)

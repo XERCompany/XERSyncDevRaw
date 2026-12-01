@@ -1,0 +1,6 @@
+(
+"target" -> "magnum-integration"
+"deps" -> { "magnum" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mosra/magnum-integration"
+)

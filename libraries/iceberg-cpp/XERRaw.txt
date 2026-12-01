@@ -1,0 +1,6 @@
+(
+"target" -> "iceberg-cpp"
+"deps" -> { "arrow"; "avro-cpp"; "nanoarrow"; "nlohmann-json"; "roaring"; "spdlog"; "utf8proc"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/apache/iceberg-cpp"
+)

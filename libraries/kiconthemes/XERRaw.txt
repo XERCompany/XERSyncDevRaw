@@ -1,0 +1,6 @@
+(
+"target" -> "kiconthemes"
+"deps" -> { "ecm"; "karchive"; "kcolorscheme"; "ki18n"; "kwidgetsaddons"; "qtbase"; "qtsvg" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kiconthemes"
+)

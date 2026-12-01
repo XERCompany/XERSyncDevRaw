@@ -1,0 +1,5 @@
+(
+"target" -> "libdc1394"
+"deps" -> { "libusb" }
+"mode" -> "unknown"
+)

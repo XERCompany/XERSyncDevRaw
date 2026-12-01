@@ -1,0 +1,6 @@
+(
+"target" -> "units"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/nholthaus/units"
+)

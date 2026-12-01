@@ -1,0 +1,6 @@
+(
+"target" -> "sol2"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ThePhD/sol2"
+)

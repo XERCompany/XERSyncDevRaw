@@ -1,0 +1,6 @@
+(
+"target" -> "cddlib"
+"deps" -> { "gmp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/cddlib/cddlib"
+)

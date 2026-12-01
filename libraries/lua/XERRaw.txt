@@ -1,0 +1,6 @@
+(
+"target" -> "lua"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.lua.org/ftp/lua-${VERSION}.tar.gz"
+)

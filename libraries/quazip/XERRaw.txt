@@ -1,0 +1,6 @@
+(
+"target" -> "quazip"
+"deps" -> { "qt5compat"; "qtbase"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/stachenov/quazip"
+)

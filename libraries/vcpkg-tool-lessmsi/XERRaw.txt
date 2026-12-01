@@ -1,0 +1,6 @@
+(
+"target" -> "vcpkg-tool-lessmsi"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/activescott/lessmsi"
+)

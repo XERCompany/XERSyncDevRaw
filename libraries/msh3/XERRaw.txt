@@ -1,0 +1,6 @@
+(
+"target" -> "msh3"
+"deps" -> { "ls-qpack"; "msquic" }
+"mode" -> "github"
+"github_url" -> "https://github.com/nibanks/msh3"
+)

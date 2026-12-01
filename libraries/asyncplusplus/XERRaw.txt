@@ -1,0 +1,6 @@
+(
+"target" -> "asyncplusplus"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Amanieu/asyncplusplus"
+)

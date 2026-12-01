@@ -1,0 +1,6 @@
+(
+"target" -> "libsoup"
+"deps" -> { "glib"; "glib-networking"; "libpsl"; "nghttp2"; "sqlite3" }
+"mode" -> "tarball"
+"url" -> "https://download.gnome.org/sources/${PORT}/${VERSION_MAJOR_MINOR}/${PORT}-${VERSION}.tar.xz"
+)

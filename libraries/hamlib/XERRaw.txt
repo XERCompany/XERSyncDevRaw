@@ -1,0 +1,6 @@
+(
+"target" -> "hamlib"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Hamlib/Hamlib"
+)

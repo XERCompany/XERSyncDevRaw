@@ -1,0 +1,6 @@
+(
+"target" -> "lloyal-ai-inlined-vector"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/lloyal-ai/inlined-vector"
+)

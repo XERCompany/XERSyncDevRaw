@@ -1,0 +1,6 @@
+(
+"target" -> "mpfr"
+"deps" -> { "gmp" }
+"mode" -> "tarball"
+"url" -> "http://www.mpfr.org/mpfr-${VERSION}/mpfr-${VERSION}.tar.xz"
+)

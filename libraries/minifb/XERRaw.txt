@@ -1,0 +1,6 @@
+(
+"target" -> "minifb"
+"deps" -> { "libx11" }
+"mode" -> "github"
+"github_url" -> "https://github.com/emoon/minifb"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "boost-property-map"
+"deps" -> { "boost-any"; "boost-assert"; "boost-cmake"; "boost-concept-check"; "boost-config"; "boost-core"; "boost-function"; "boost-headers"; "boost-iterator"; "boost-lexical-cast"; "boost-mpl"; "boost-smart-ptr"; "boost-throw-exception"; "boost-type-index"; "boost-type-traits"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/property_map"
+)

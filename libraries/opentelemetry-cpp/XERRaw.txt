@@ -1,0 +1,6 @@
+(
+"target" -> "opentelemetry-cpp"
+"deps" -> { "abseil"; "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/open-telemetry/opentelemetry-cpp"
+)

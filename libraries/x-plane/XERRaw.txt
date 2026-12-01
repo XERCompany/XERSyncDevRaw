@@ -1,0 +1,6 @@
+(
+"target" -> "x-plane"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://developer.x-plane.com/wp-content/plugins/code-sample-generation/sdk_zip_files/XPSDK${XPSDK_VERSION}.zip"
+)

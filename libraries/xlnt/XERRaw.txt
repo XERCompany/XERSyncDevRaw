@@ -1,0 +1,6 @@
+(
+"target" -> "xlnt"
+"deps" -> { "fast-float"; "fmt"; "utfcpp" }
+"mode" -> "tarball"
+"url" -> "https://github.com/xlnt-community/xlnt/archive/v${VERSION}.tar.gz"
+)

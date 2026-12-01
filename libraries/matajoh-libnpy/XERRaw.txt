@@ -1,0 +1,6 @@
+(
+"target" -> "matajoh-libnpy"
+"deps" -> { "miniz" }
+"mode" -> "github"
+"github_url" -> "https://github.com/matajoh/libnpy"
+)

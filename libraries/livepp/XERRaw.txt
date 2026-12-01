@@ -1,0 +1,6 @@
+(
+"target" -> "livepp"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://liveplusplus.tech/downloads/${LIVEPP_FILE}"
+)

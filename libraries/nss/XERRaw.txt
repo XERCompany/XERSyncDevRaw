@@ -1,0 +1,6 @@
+(
+"target" -> "nss"
+"deps" -> { "nspr"; "sqlite3"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://ftp.mozilla.org/pub/security/nss/releases/NSS_${V_URL}_RTM/src/nss-${VERSION}.tar.gz"
+)

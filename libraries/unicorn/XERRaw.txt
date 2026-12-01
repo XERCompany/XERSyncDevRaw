@@ -1,0 +1,6 @@
+(
+"target" -> "unicorn"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/unicorn-engine/unicorn"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "kpackage"
+"deps" -> { "ecm"; "karchive"; "kcoreaddons"; "ki18n"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kpackage"
+)

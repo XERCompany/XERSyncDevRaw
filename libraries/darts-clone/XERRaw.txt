@@ -1,0 +1,6 @@
+(
+"target" -> "darts-clone"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/s-yata/darts-clone"
+)

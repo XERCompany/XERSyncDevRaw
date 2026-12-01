@@ -1,0 +1,5 @@
+(
+"target" -> "qtdatavis3d"
+"deps" -> { "qtbase"; "qtdeclarative" }
+"mode" -> "unknown"
+)

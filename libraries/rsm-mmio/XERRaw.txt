@@ -1,0 +1,6 @@
+(
+"target" -> "rsm-mmio"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Ryan-rsm-McKenzie/mmio"
+)

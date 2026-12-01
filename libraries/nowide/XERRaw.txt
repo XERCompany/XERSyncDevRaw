@@ -1,0 +1,6 @@
+(
+"target" -> "nowide"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/boostorg/nowide/releases/download/v${VERSION}/nowide_standalone_v${VERSION}.tar.gz"
+)

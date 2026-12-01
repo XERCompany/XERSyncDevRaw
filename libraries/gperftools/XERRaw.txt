@@ -1,0 +1,6 @@
+(
+"target" -> "gperftools"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/gperftools/gperftools"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "glib-networking"
+"deps" -> { "glib"; "libgnutls"; "openssl" }
+"mode" -> "tarball"
+"url" -> "https://download.gnome.org/sources/${PORT}/${VERSION_MAJOR_MINOR}/${PORT}-${VERSION}.tar.xz"
+)

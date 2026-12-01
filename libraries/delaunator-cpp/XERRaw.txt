@@ -1,0 +1,6 @@
+(
+"target" -> "delaunator-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/abellgithub/delaunator-cpp"
+)

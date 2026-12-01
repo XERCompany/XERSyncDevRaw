@@ -1,0 +1,6 @@
+(
+"target" -> "cccapstone"
+"deps" -> { "capstone" }
+"mode" -> "github"
+"github_url" -> "https://github.com/zer0mem/cccapstone"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "boost-redis"
+"deps" -> { "boost-asio"; "boost-assert"; "boost-cmake"; "boost-config"; "boost-core"; "boost-headers"; "boost-mp11"; "boost-system"; "boost-throw-exception" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/redis"
+)

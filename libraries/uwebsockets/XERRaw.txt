@@ -1,0 +1,6 @@
+(
+"target" -> "uwebsockets"
+"deps" -> { "usockets" }
+"mode" -> "github"
+"github_url" -> "https://github.com/uNetworking/uWebSockets"
+)

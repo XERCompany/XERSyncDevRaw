@@ -1,0 +1,6 @@
+(
+"target" -> "ftxui"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ArthurSonzogni/FTXUI"
+)

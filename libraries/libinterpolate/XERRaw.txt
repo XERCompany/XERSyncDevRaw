@@ -1,0 +1,6 @@
+(
+"target" -> "libinterpolate"
+"deps" -> { "boost-geometry"; "boost-headers"; "boost-lexical-cast"; "boost-mpl"; "boost-program-options"; "boost-range"; "boost-tokenizer"; "boost-type-erasure"; "boost-type-traits"; "eigen3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/CD3/libInterpolate"
+)

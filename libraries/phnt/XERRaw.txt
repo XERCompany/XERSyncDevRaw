@@ -1,0 +1,6 @@
+(
+"target" -> "phnt"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/winsiderss/phnt"
+)

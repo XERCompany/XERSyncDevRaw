@@ -1,0 +1,6 @@
+(
+"target" -> "sdl3pp"
+"deps" -> { "sdl3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/talesm/SDL3pp"
+)

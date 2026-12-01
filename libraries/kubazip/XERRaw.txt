@@ -1,0 +1,6 @@
+(
+"target" -> "kubazip"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/kuba--/zip"
+)

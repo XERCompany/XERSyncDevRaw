@@ -1,0 +1,6 @@
+(
+"target" -> "fast-obj"
+"deps" -> { "fmt" }
+"mode" -> "github"
+"github_url" -> "https://github.com/thisistherk/fast_obj"
+)

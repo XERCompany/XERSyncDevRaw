@@ -1,0 +1,6 @@
+(
+"target" -> "libsystemd"
+"deps" -> { "libcap"; "liblzma"; "libmount"; "libxcrypt"; "lz4"; "zstd" }
+"mode" -> "github"
+"github_url" -> "https://github.com/systemd/systemd"
+)

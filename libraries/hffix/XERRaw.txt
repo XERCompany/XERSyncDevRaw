@@ -1,0 +1,6 @@
+(
+"target" -> "hffix"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/jamesdbrock/hffix"
+)

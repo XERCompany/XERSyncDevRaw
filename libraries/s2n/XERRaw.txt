@@ -1,0 +1,6 @@
+(
+"target" -> "s2n"
+"deps" -> { "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/aws/s2n-tls"
+)

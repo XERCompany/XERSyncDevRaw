@@ -1,0 +1,6 @@
+(
+"target" -> "tidy-html5"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/htacg/tidy-html5"
+)

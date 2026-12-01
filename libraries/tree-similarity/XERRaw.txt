@@ -1,0 +1,6 @@
+(
+"target" -> "tree-similarity"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/DatabaseGroup/tree-similarity"
+)

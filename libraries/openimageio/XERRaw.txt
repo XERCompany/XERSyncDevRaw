@@ -1,0 +1,6 @@
+(
+"target" -> "openimageio"
+"deps" -> { "fmt"; "libjpeg-turbo"; "libpng"; "opencolorio"; "openexr"; "robin-map"; "tiff"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/AcademySoftwareFoundation/OpenImageIO"
+)

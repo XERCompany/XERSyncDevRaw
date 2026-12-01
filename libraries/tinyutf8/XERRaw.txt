@@ -1,0 +1,6 @@
+(
+"target" -> "tinyutf8"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/DuffsDevice/tiny-utf8"
+)

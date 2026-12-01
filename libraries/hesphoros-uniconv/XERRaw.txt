@@ -1,0 +1,6 @@
+(
+"target" -> "hesphoros-uniconv"
+"deps" -> { "libiconv"; "parallel-hashmap" }
+"mode" -> "github"
+"github_url" -> "https://github.com/hesphoros/UniConv"
+)

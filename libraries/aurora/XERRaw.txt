@@ -1,0 +1,6 @@
+(
+"target" -> "aurora"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Bromeon/Aurora"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "ddtdanilo-lmdb-wrapper"
+"deps" -> { "lmdb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ddtdanilo/LMDB-wrapper-MISRA-C"
+)

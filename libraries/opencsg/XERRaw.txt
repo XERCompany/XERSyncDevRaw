@@ -1,0 +1,6 @@
+(
+"target" -> "opencsg"
+"deps" -> { "glew" }
+"mode" -> "github"
+"github_url" -> "https://github.com/floriankirsch/OpenCSG"
+)

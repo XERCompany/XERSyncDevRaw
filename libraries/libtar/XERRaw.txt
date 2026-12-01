@@ -1,0 +1,6 @@
+(
+"target" -> "libtar"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://repo.or.cz/libtar.git/snapshot/6d0ab4c78e7a8305c36a0c3d63fd25cd1493de65.tar.gz"
+)

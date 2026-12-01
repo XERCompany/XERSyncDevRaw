@@ -1,0 +1,6 @@
+(
+"target" -> "infoware"
+"deps" -> { "pciids" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ThePhD/infoware"
+)

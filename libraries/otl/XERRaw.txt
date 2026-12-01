@@ -1,0 +1,6 @@
+(
+"target" -> "otl"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://otl.sourceforge.net/otlv4_${OTL_VERSION}.zip"
+)

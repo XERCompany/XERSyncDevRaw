@@ -1,0 +1,6 @@
+(
+"target" -> "conjure-enum"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/fix8mt/conjure_enum"
+)

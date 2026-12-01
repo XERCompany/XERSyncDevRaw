@@ -1,0 +1,6 @@
+(
+"target" -> "rdma-core"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/linux-rdma/rdma-core"
+)

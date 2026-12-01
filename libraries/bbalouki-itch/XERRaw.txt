@@ -1,0 +1,6 @@
+(
+"target" -> "bbalouki-itch"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/bbalouki/itchcpp"
+)

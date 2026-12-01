@@ -1,0 +1,6 @@
+(
+"target" -> "boost-dynamic-bitset"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-container-hash"; "boost-core"; "boost-headers"; "boost-throw-exception" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/dynamic_bitset"
+)

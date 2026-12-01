@@ -1,0 +1,6 @@
+(
+"target" -> "cserialport"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/itas109/CSerialPort"
+)

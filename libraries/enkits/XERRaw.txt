@@ -1,0 +1,6 @@
+(
+"target" -> "enkits"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/dougbinks/enkiTS"
+)

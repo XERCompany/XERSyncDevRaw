@@ -1,0 +1,6 @@
+(
+"target" -> "matroska"
+"deps" -> { "ebml" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Matroska-Org/libmatroska"
+)

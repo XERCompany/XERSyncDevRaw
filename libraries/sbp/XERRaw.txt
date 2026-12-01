@@ -1,0 +1,6 @@
+(
+"target" -> "sbp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/swift-nav/libsbp"
+)

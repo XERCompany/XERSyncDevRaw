@@ -1,0 +1,5 @@
+(
+"target" -> "blaze"
+"deps" -> { "boost-exception"; "lapack" }
+"mode" -> "unknown"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "prison"
+"deps" -> { "ecm"; "libqrencode"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/prison"
+)

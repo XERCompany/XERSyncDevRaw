@@ -1,0 +1,6 @@
+(
+"target" -> "bustache"
+"deps" -> { "boost-unordered"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/jamboree/bustache"
+)

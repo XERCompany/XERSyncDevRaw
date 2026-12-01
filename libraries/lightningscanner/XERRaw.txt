@@ -1,0 +1,6 @@
+(
+"target" -> "lightningscanner"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/localcc/LightningScanner"
+)

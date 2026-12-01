@@ -1,0 +1,6 @@
+(
+"target" -> "tbb"
+"deps" -> { "hwloc" }
+"mode" -> "github"
+"github_url" -> "https://github.com/oneapi-src/oneTBB"
+)

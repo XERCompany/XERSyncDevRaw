@@ -1,0 +1,6 @@
+(
+"target" -> "librsvg"
+"deps" -> { "cairo"; "fontconfig"; "gdk-pixbuf"; "glib"; "libcroco"; "libxml2"; "pango" }
+"mode" -> "github"
+"github_url" -> "https://github.com/GNOME/librsvg"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "winpcap"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.winpcap.org/install/bin/WpcapSrc_${WINPCAP_VERSION}.zip"
+)

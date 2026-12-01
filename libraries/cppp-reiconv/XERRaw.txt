@@ -1,0 +1,6 @@
+(
+"target" -> "cppp-reiconv"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/cppp-project/cppp-reiconv/releases/download/v${VERSION}/cppp-reiconv-${VERSION}.zip"
+)

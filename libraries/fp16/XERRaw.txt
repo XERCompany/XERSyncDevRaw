@@ -1,0 +1,6 @@
+(
+"target" -> "fp16"
+"deps" -> { "psimd" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Maratyszcza/fp16"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "azure-messaging-eventhubs-checkpointstore-blob-cpp"
+"deps" -> { "azure-core-amqp-cpp"; "azure-messaging-eventhubs-cpp"; "azure-storage-blobs-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Azure/azure-sdk-for-cpp"
+)

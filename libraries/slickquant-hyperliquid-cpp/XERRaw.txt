@@ -1,0 +1,6 @@
+(
+"target" -> "slickquant-hyperliquid-cpp"
+"deps" -> { "nlohmann-json"; "openssl"; "slick-net"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SlickQuant/hyperliquid-cpp"
+)

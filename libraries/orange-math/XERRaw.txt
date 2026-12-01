@@ -1,0 +1,6 @@
+(
+"target" -> "orange-math"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://git.libomath.org/orange/omath/archive/v${VERSION}.tar.gz"
+)

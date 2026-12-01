@@ -1,0 +1,6 @@
+(
+"target" -> "buck-yeh-bux-sqlite"
+"deps" -> { "buck-yeh-bux"; "sqlite3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/buck-yeh/bux-sqlite"
+)

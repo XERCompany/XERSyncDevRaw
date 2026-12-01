@@ -1,0 +1,6 @@
+(
+"target" -> "neargye-semver"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Neargye/semver"
+)

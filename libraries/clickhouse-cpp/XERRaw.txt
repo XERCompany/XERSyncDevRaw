@@ -1,0 +1,6 @@
+(
+"target" -> "clickhouse-cpp"
+"deps" -> { "abseil"; "cityhash"; "lz4"; "zstd" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ClickHouse/clickhouse-cpp"
+)

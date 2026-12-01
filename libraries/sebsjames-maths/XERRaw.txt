@@ -1,0 +1,6 @@
+(
+"target" -> "sebsjames-maths"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/sebsjames/maths"
+)

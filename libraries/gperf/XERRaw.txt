@@ -1,0 +1,6 @@
+(
+"target" -> "gperf"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://ftpmirror.gnu.org/gnu/gperf/gperf-${VERSION}.tar.gz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "cppgraphqlgen"
+"deps" -> { "pegtl"; "rapidjson" }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/cppgraphqlgen"
+)

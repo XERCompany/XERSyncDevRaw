@@ -1,0 +1,6 @@
+(
+"target" -> "wg21-sg14"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/WG21-SG14/SG14"
+)

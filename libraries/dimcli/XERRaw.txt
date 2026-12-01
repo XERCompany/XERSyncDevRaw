@@ -1,0 +1,6 @@
+(
+"target" -> "dimcli"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/gknowles/dimcli"
+)

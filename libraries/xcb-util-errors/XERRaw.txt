@@ -1,0 +1,6 @@
+(
+"target" -> "xcb-util-errors"
+"deps" -> { "libxcb"; "xcb-util" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libxcb-errors"
+)

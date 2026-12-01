@@ -1,0 +1,6 @@
+(
+"target" -> "at-spi2-core"
+"deps" -> { "dbus"; "glib"; "libx11"; "libxi"; "libxtst" }
+"mode" -> "tarball"
+"url" -> "https://download.gnome.org/sources/${PORT}/${VERSION_MAJOR_MINOR}/${PORT}-${VERSION}.tar.xz"
+)

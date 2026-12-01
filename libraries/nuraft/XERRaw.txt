@@ -1,0 +1,6 @@
+(
+"target" -> "nuraft"
+"deps" -> { "asio"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/eBay/NuRaft"
+)

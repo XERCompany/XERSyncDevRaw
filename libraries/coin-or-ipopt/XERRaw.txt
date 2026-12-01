@@ -1,0 +1,6 @@
+(
+"target" -> "coin-or-ipopt"
+"deps" -> { "coinutils"; "lapack"; "mumps-solver" }
+"mode" -> "github"
+"github_url" -> "https://github.com/coin-or/Ipopt"
+)

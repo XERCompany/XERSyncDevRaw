@@ -1,0 +1,6 @@
+(
+"target" -> "hungarian"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://www2.informatik.uni-freiburg.de/~stachnis/misc/libhungarian-v${VERSION}.tgz"
+)

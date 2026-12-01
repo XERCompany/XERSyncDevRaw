@@ -1,0 +1,6 @@
+(
+"target" -> "shader-slang"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/shader-slang/slang/releases/download/v${VERSION}/slang-${VERSION}-windows-x86_64.zip"
+)

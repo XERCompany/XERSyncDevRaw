@@ -1,0 +1,6 @@
+(
+"target" -> "libimobiledevice-glue"
+"deps" -> { "libplist" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libimobiledevice/libimobiledevice-glue"
+)

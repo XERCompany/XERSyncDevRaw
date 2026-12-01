@@ -1,0 +1,6 @@
+(
+"target" -> "unrar"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.rarlab.com/rar/unrarsrc-${VERSION}.tar.gz"
+)

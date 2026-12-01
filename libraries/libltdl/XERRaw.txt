@@ -1,0 +1,6 @@
+(
+"target" -> "libltdl"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://ftpmirror.gnu.org/libtool/libtool-${VERSION}.tar.xz"
+)

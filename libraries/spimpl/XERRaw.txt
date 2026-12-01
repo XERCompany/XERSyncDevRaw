@@ -1,0 +1,6 @@
+(
+"target" -> "spimpl"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/oliora/samples"
+)

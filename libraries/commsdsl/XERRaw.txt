@@ -1,0 +1,6 @@
+(
+"target" -> "commsdsl"
+"deps" -> { "libxml2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/commschamp/commsdsl"
+)

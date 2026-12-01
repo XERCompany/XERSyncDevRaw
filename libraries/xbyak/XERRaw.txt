@@ -1,0 +1,6 @@
+(
+"target" -> "xbyak"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/herumi/xbyak"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libmagic"
+"deps" -> { "dirent"; "getopt-win32"; "tre" }
+"mode" -> "github"
+"github_url" -> "https://github.com/file/file"
+)

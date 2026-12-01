@@ -1,0 +1,6 @@
+(
+"target" -> "yalantinglibs"
+"deps" -> { "asio"; "async-simple"; "cinatra"; "frozen"; "iguana" }
+"mode" -> "github"
+"github_url" -> "https://github.com/alibaba/yalantinglibs"
+)

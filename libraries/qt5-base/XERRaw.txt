@@ -1,0 +1,5 @@
+(
+"target" -> "qt5-base"
+"deps" -> { "at-spi2-core"; "dbus"; "double-conversion"; "egl-registry"; "fontconfig"; "freetype"; "harfbuzz"; "libjpeg-turbo"; "libpng"; "md4c"; "opengl"; "openssl"; "pcre2"; "zlib" }
+"mode" -> "unknown"
+)

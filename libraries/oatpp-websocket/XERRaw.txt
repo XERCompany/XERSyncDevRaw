@@ -1,0 +1,6 @@
+(
+"target" -> "oatpp-websocket"
+"deps" -> { "oatpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/oatpp/oatpp-websocket"
+)

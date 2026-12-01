@@ -1,0 +1,6 @@
+(
+"target" -> "tap-windows6"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/OpenVPN/tap-windows6"
+)

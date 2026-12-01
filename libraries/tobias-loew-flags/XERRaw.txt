@@ -1,0 +1,6 @@
+(
+"target" -> "tobias-loew-flags"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/tobias-loew/flags"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "vlfeat"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/vlfeat/vlfeat"
+)

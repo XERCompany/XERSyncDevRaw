@@ -1,0 +1,6 @@
+(
+"target" -> "rtmfp-cpp"
+"deps" -> { "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/zenomt/rtmfp-cpp"
+)

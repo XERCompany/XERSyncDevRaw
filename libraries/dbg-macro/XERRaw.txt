@@ -1,0 +1,6 @@
+(
+"target" -> "dbg-macro"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/sharkdp/dbg-macro"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "staticjson"
+"deps" -> { "rapidjson" }
+"mode" -> "github"
+"github_url" -> "https://github.com/netheril96/StaticJSON"
+)

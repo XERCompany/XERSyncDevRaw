@@ -1,0 +1,6 @@
+(
+"target" -> "libpopcnt"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/kimwalisch/libpopcnt"
+)

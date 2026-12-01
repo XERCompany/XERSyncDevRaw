@@ -1,0 +1,6 @@
+(
+"target" -> "libxres"
+"deps" -> { "libx11"; "libxext"; "xorg-macros"; "xproto" }
+"mode" -> "tarball"
+"url" -> "https://www.x.org/archive/individual/lib/libXres-${VERSION}.tar.xz"
+)

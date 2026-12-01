@@ -1,0 +1,6 @@
+(
+"target" -> "faad2"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/knik0/faad2"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "qt-advanced-docking-system"
+"deps" -> { "bzip2"; "qtbase"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/githubuser0xFFFF/Qt-Advanced-Docking-System"
+)

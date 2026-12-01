@@ -1,0 +1,6 @@
+(
+"target" -> "cppcms"
+"deps" -> { "icu"; "openssl"; "pcre2"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/artyom-beilis/cppcms"
+)

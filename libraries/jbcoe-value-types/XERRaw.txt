@@ -1,0 +1,6 @@
+(
+"target" -> "jbcoe-value-types"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/jbcoe/value_types"
+)

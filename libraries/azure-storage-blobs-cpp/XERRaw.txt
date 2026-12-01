@@ -1,0 +1,6 @@
+(
+"target" -> "azure-storage-blobs-cpp"
+"deps" -> { "azure-storage-common-cpp"; "nanoarrow" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Azure/azure-sdk-for-cpp"
+)

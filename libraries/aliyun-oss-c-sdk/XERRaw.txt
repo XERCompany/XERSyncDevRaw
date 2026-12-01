@@ -1,0 +1,6 @@
+(
+"target" -> "aliyun-oss-c-sdk"
+"deps" -> { "apr-util"; "curl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/aliyun/aliyun-oss-c-sdk"
+)

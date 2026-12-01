@@ -1,0 +1,6 @@
+(
+"target" -> "libopenmpt"
+"deps" -> { "libogg"; "libvorbis"; "mpg123"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/OpenMPT/openmpt"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "nonstd-bit-lite"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/nonstd-lite/bit-lite"
+)

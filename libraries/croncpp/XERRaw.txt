@@ -1,0 +1,6 @@
+(
+"target" -> "croncpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mariusbancila/croncpp"
+)

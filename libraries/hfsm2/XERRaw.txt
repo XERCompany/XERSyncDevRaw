@@ -1,0 +1,6 @@
+(
+"target" -> "hfsm2"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/andrew-gresyk/HFSM2"
+)

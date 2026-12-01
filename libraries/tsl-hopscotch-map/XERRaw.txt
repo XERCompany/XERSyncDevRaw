@@ -1,0 +1,6 @@
+(
+"target" -> "tsl-hopscotch-map"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Tessil/hopscotch-map"
+)

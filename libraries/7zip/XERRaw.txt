@@ -1,0 +1,6 @@
+(
+"target" -> "7zip"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ip7z/7zip"
+)

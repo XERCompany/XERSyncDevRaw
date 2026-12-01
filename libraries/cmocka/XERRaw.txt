@@ -1,0 +1,6 @@
+(
+"target" -> "cmocka"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/cmocka/cmocka"
+)

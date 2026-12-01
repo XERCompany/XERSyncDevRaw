@@ -1,0 +1,6 @@
+(
+"target" -> "ipgeolocation-cpp-sdk"
+"deps" -> { "curl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/IPGeolocation/ip-geolocation-api-cpp-sdk"
+)

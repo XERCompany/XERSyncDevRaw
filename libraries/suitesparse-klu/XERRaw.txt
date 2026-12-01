@@ -1,0 +1,6 @@
+(
+"target" -> "suitesparse-klu"
+"deps" -> { "suitesparse-amd"; "suitesparse-btf"; "suitesparse-colamd"; "suitesparse-config" }
+"mode" -> "github"
+"github_url" -> "https://github.com/DrTimothyAldenDavis/SuiteSparse"
+)

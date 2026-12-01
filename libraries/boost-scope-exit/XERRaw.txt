@@ -1,0 +1,6 @@
+(
+"target" -> "boost-scope-exit"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-function"; "boost-headers"; "boost-preprocessor"; "boost-type-traits"; "boost-typeof" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/scope_exit"
+)

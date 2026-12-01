@@ -1,0 +1,6 @@
+(
+"target" -> "yunsmall-usbipdcpp"
+"deps" -> { "asio"; "spdlog" }
+"mode" -> "github"
+"github_url" -> "https://github.com/yunsmall/usbipdcpp"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "rbdl"
+"deps" -> { "boost-algorithm"; "boost-lexical-cast"; "eigen3"; "lua" }
+"mode" -> "github"
+"github_url" -> "https://github.com/rbdl/rbdl"
+)

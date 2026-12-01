@@ -1,0 +1,6 @@
+(
+"target" -> "marble"
+"deps" -> { "qt5-base"; "qt5-quickcontrols"; "qt5-svg"; "qt5-webchannel" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/marble"
+)

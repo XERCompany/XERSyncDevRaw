@@ -1,0 +1,6 @@
+(
+"target" -> "blpapi"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://blpapi.bloomberg.com/download/releases/raw/files/blpapi_cpp_${VERSION}.1-linux.tar.gz"
+)

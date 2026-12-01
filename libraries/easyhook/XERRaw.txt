@@ -1,0 +1,6 @@
+(
+"target" -> "easyhook"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/EasyHook/EasyHook"
+)

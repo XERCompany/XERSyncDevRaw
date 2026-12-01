@@ -1,0 +1,6 @@
+(
+"target" -> "libredwg"
+"deps" -> { "jsmn" }
+"mode" -> "github"
+"github_url" -> "https://github.com/LibreDWG/libredwg"
+)

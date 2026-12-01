@@ -1,0 +1,6 @@
+(
+"target" -> "liblsl"
+"deps" -> { "asio"; "boost-atomic"; "boost-bind"; "boost-chrono"; "boost-config"; "boost-endian"; "boost-functional"; "boost-integer"; "boost-lexical-cast"; "boost-math"; "boost-serialization"; "boost-smart-ptr"; "boost-thread"; "boost-uuid"; "loguru"; "pugixml" }
+"mode" -> "github"
+"github_url" -> "https://github.com/sccn/liblsl"
+)

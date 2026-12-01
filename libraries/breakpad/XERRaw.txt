@@ -1,0 +1,6 @@
+(
+"target" -> "breakpad"
+"deps" -> { "atl"; "libdisasm"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/breakpad"
+)

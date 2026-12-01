@@ -1,0 +1,6 @@
+(
+"target" -> "suitesparse-lagraph"
+"deps" -> { "suitesparse-graphblas" }
+"mode" -> "github"
+"github_url" -> "https://github.com/DrTimothyAldenDavis/SuiteSparse"
+)

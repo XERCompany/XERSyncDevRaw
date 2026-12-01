@@ -1,0 +1,6 @@
+(
+"target" -> "cppitertools"
+"deps" -> { "boost-optional" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ryanhaining/cppitertools"
+)

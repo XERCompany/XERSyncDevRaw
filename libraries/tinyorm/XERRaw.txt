@@ -1,0 +1,6 @@
+(
+"target" -> "tinyorm"
+"deps" -> { "qtbase"; "range-v3"; "tabulate" }
+"mode" -> "github"
+"github_url" -> "https://github.com/silverqx/TinyORM"
+)

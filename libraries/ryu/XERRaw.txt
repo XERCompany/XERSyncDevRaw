@@ -1,0 +1,6 @@
+(
+"target" -> "ryu"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ulfjack/ryu"
+)

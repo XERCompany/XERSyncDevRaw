@@ -1,0 +1,6 @@
+(
+"target" -> "ccfits"
+"deps" -> { "cfitsio" }
+"mode" -> "tarball"
+"url" -> "https://heasarc.gsfc.nasa.gov/FTP/software/fitsio/ccfits/v${VERSION}/CCfits-${VERSION}.tar.gz"
+)

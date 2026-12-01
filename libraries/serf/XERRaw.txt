@@ -1,0 +1,6 @@
+(
+"target" -> "serf"
+"deps" -> { "apr"; "apr-util"; "openssl"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://dlcdn.apache.org/serf/serf-${VERSION}.tar.bz2"
+)

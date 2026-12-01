@@ -1,0 +1,6 @@
+(
+"target" -> "cspice"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://naif.jpl.nasa.gov/pub/naif/misc/toolkit_N00${VERSION}/C/${SUBPATH}"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libmount"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://mirrors.edge.kernel.org/pub/linux/utils/util-linux/v${VERSION_SHORT}/util-linux-${VERSION}.tar.xz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "talib"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/TA-Lib/ta-lib/releases/download/v${VERSION}/ta-lib-${VERSION}-src.tar.gz"
+)

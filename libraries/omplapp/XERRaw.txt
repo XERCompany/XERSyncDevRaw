@@ -1,0 +1,6 @@
+(
+"target" -> "omplapp"
+"deps" -> { "assimp"; "boost-filesystem"; "boost-math"; "boost-program-options"; "boost-serialization"; "boost-system"; "ccd"; "eigen3"; "fcl"; "ompl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ompl/omplapp"
+)

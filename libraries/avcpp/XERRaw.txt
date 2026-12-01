@@ -1,0 +1,6 @@
+(
+"target" -> "avcpp"
+"deps" -> { "ffmpeg" }
+"mode" -> "github"
+"github_url" -> "https://github.com/h4tr3d/avcpp"
+)

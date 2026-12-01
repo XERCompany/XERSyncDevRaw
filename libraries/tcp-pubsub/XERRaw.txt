@@ -1,0 +1,6 @@
+(
+"target" -> "tcp-pubsub"
+"deps" -> { "asio"; "recycle" }
+"mode" -> "github"
+"github_url" -> "https://github.com/eclipse-ecal/tcp_pubsub"
+)

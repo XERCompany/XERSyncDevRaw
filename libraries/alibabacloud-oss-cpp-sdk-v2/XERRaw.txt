@@ -1,0 +1,6 @@
+(
+"target" -> "alibabacloud-oss-cpp-sdk-v2"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/aliyun/alibabacloud-oss-cpp-sdk-v2"
+)

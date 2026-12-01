@@ -1,0 +1,6 @@
+(
+"target" -> "pixman"
+"deps" -> { "libpng"; "pthreads" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/pixman/pixman"
+)

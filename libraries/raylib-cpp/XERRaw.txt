@@ -1,0 +1,6 @@
+(
+"target" -> "raylib-cpp"
+"deps" -> { "raylib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/RobLoach/raylib-cpp"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "abumq-ripe"
+"deps" -> { "cryptopp"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/abumq/ripe"
+)

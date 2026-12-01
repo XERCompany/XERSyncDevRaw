@@ -1,0 +1,6 @@
+(
+"target" -> "frugally-deep"
+"deps" -> { "eigen3"; "functionalplus"; "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Dobiasd/frugally-deep"
+)

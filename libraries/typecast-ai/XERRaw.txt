@@ -1,0 +1,6 @@
+(
+"target" -> "typecast-ai"
+"deps" -> { "cjson"; "curl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/neosapience/typecast-sdk"
+)

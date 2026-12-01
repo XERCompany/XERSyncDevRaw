@@ -1,0 +1,6 @@
+(
+"target" -> "grpc"
+"deps" -> { "abseil"; "c-ares"; "openssl"; "protobuf"; "re2"; "utf8-range"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/grpc/grpc"
+)

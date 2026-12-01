@@ -1,0 +1,6 @@
+(
+"target" -> "aws-c-auth"
+"deps" -> { "aws-c-cal"; "aws-c-common"; "aws-c-http"; "aws-c-sdkutils"; "s2n" }
+"mode" -> "github"
+"github_url" -> "https://github.com/awslabs/aws-c-auth"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "usrsctp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/sctplab/usrsctp"
+)

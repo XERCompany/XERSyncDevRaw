@@ -1,0 +1,6 @@
+(
+"target" -> "cwalk"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/likle/cwalk"
+)

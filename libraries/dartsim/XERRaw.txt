@@ -1,0 +1,6 @@
+(
+"target" -> "dartsim"
+"deps" -> { "assimp"; "eigen3"; "fcl"; "fmt"; "lodepng"; "octomap" }
+"mode" -> "github"
+"github_url" -> "https://github.com/dartsim/dart"
+)

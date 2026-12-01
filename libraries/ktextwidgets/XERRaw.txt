@@ -1,0 +1,6 @@
+(
+"target" -> "ktextwidgets"
+"deps" -> { "ecm"; "kcompletion"; "kconfig"; "ki18n"; "kwidgetsaddons"; "qtbase"; "qtspeech"; "sonnet" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/ktextwidgets"
+)

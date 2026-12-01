@@ -1,0 +1,6 @@
+(
+"target" -> "boost-signals2"
+"deps" -> { "boost-assert"; "boost-bind"; "boost-cmake"; "boost-config"; "boost-core"; "boost-function"; "boost-headers"; "boost-iterator"; "boost-move"; "boost-mpl"; "boost-optional"; "boost-parameter"; "boost-preprocessor"; "boost-smart-ptr"; "boost-throw-exception"; "boost-tuple"; "boost-type-traits"; "boost-variant" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/signals2"
+)

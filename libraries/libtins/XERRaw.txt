@@ -1,0 +1,6 @@
+(
+"target" -> "libtins"
+"deps" -> { "boost-any"; "boost-icl"; "libpcap"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mfontanini/libtins"
+)

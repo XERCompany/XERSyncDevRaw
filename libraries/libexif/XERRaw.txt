@@ -1,0 +1,6 @@
+(
+"target" -> "libexif"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/libexif/libexif"
+)

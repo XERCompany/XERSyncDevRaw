@@ -1,0 +1,6 @@
+(
+"target" -> "bigint"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://mattmccutchen.net/bigint/bigint-2010.04.30.tar.bz2"
+)

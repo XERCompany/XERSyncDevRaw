@@ -1,0 +1,6 @@
+(
+"target" -> "stdgpu"
+"deps" -> { "cuda" }
+"mode" -> "github"
+"github_url" -> "https://github.com/stotko/stdgpu"
+)

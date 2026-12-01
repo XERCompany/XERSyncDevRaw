@@ -1,0 +1,5 @@
+(
+"target" -> "qtdeviceutilities"
+"deps" -> { "qtbase"; "qtdeclarative" }
+"mode" -> "unknown"
+)

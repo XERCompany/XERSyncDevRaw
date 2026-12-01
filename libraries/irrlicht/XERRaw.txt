@@ -1,0 +1,5 @@
+(
+"target" -> "irrlicht"
+"deps" -> { "bzip2"; "libjpeg-turbo"; "libpng"; "vcpkg-cmake"; "vcpkg-cmake-config"; "zlib" }
+"mode" -> "unknown"
+)

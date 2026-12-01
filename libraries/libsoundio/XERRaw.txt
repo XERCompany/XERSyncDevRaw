@@ -1,0 +1,6 @@
+(
+"target" -> "libsoundio"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/andrewrk/libsoundio"
+)

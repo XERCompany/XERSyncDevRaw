@@ -1,0 +1,6 @@
+(
+"target" -> "mfx-dispatch"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/lu-zero/mfx_dispatch"
+)

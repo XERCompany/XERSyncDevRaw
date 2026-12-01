@@ -1,0 +1,5 @@
+(
+"target" -> "healpix"
+"deps" -> { "cfitsio"; "libsharp" }
+"mode" -> "unknown"
+)

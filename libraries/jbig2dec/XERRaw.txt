@@ -1,0 +1,6 @@
+(
+"target" -> "jbig2dec"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ArtifexSoftware/jbig2dec"
+)

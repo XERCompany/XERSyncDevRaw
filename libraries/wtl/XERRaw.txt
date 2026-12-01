@@ -1,0 +1,5 @@
+(
+"target" -> "wtl"
+"deps" -> { "atl" }
+"mode" -> "unknown"
+)

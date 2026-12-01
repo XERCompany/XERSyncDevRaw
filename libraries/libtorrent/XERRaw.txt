@@ -1,0 +1,6 @@
+(
+"target" -> "libtorrent"
+"deps" -> { "boost-asio"; "boost-beast"; "boost-chrono"; "boost-config"; "boost-crc"; "boost-date-time"; "boost-iterator"; "boost-json"; "boost-logic"; "boost-multi-index"; "boost-multiprecision"; "boost-pool"; "boost-random"; "boost-scope-exit"; "boost-system"; "boost-variant"; "libdatachannel"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/arvidn/libtorrent"
+)

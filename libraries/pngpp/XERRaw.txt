@@ -1,0 +1,6 @@
+(
+"target" -> "pngpp"
+"deps" -> { "libpng" }
+"mode" -> "tarball"
+"url" -> "http://download.savannah.nongnu.org/releases/pngpp/png++-0.2.10.tar.gz"
+)

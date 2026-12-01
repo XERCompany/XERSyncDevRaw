@@ -1,0 +1,6 @@
+(
+"target" -> "kissnet"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Ybalrid/kissnet"
+)

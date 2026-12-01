@@ -1,0 +1,6 @@
+(
+"target" -> "kf5kio"
+"deps" -> { "ecm"; "kf5archive"; "kf5auth"; "kf5bookmarks"; "kf5completion"; "kf5config"; "kf5configwidgets"; "kf5coreaddons"; "kf5crash"; "kf5dbusaddons"; "kf5guiaddons"; "kf5i18n"; "kf5iconthemes"; "kf5itemviews"; "kf5jobwidgets"; "kf5service"; "kf5solid"; "kf5textwidgets"; "kf5widgetsaddons"; "kf5windowsystem"; "kf5xmlgui"; "libmount"; "qt5-base"; "qt5-macextras"; "qt5-x11extras" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kio"
+)

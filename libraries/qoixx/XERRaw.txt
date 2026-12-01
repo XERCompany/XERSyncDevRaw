@@ -1,0 +1,6 @@
+(
+"target" -> "qoixx"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/wx257osn2/qoixx"
+)

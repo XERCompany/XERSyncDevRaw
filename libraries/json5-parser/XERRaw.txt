@@ -1,0 +1,6 @@
+(
+"target" -> "json5-parser"
+"deps" -> { "boost-spirit" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Caltech-IPAC/json5_parser"
+)

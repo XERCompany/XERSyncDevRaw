@@ -1,0 +1,6 @@
+(
+"target" -> "eljonny-testcpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/eljonny/TestCPP"
+)

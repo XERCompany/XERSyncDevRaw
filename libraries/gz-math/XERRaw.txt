@@ -1,0 +1,5 @@
+(
+"target" -> "gz-math"
+"deps" -> { "eigen3"; "gz-cmake"; "gz-utils" }
+"mode" -> "unknown"
+)

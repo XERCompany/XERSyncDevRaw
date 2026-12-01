@@ -1,0 +1,6 @@
+(
+"target" -> "libevhtp"
+"deps" -> { "libevent" }
+"mode" -> "github"
+"github_url" -> "https://github.com/criticalstack/libevhtp"
+)

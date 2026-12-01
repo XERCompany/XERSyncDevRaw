@@ -1,0 +1,6 @@
+(
+"target" -> "hjson-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/hjson/hjson-cpp"
+)

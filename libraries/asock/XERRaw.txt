@@ -1,0 +1,6 @@
+(
+"target" -> "asock"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/jeremyko/ASockLib"
+)

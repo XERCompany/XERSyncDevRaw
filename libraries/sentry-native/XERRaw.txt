@@ -1,0 +1,6 @@
+(
+"target" -> "sentry-native"
+"deps" -> { "curl"; "libunwind"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://github.com/getsentry/sentry-native/releases/download/${VERSION}/sentry-native.zip"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "spatialite-tools"
+"deps" -> { "expat"; "libiconv"; "libspatialite"; "libxml2"; "readosm"; "sqlite3" }
+"mode" -> "tarball"
+"url" -> "https://www.gaia-gis.it/gaia-sins/spatialite-tools-sources/spatialite-tools-${SPATIALITE_TOOLS_VERSION_STR}.tar.gz"
+)

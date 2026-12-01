@@ -1,0 +1,6 @@
+(
+"target" -> "tweeny"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mobius3/tweeny"
+)

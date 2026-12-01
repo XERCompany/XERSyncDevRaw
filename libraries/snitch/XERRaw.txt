@@ -1,0 +1,6 @@
+(
+"target" -> "snitch"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/snitch-org/snitch"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "readosm"
+"deps" -> { "expat"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://www.gaia-gis.it/gaia-sins/readosm-sources/readosm-${VERSION}.tar.gz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "orocos-kdl"
+"deps" -> { "eigen3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/orocos/orocos_kinematics_dynamics"
+)

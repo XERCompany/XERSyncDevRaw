@@ -1,0 +1,6 @@
+(
+"target" -> "reactiveplusplus"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/victimsnino/ReactivePlusPlus"
+)

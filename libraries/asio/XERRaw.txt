@@ -1,0 +1,6 @@
+(
+"target" -> "asio"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/chriskohlhoff/asio"
+)

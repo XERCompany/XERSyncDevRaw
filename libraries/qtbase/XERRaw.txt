@@ -1,0 +1,5 @@
+(
+"target" -> "qtbase"
+"deps" -> { "brotli"; "dbus"; "double-conversion"; "egl"; "fontconfig"; "freetype"; "harfbuzz"; "icu"; "libb2"; "libjpeg-turbo"; "libpng"; "libpq"; "md4c"; "opengl"; "openssl"; "pcre2"; "sqlite3"; "zlib"; "zstd" }
+"mode" -> "unknown"
+)

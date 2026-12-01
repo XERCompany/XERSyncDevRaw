@@ -1,0 +1,6 @@
+(
+"target" -> "libspatialite"
+"deps" -> { "freexl"; "geos"; "libiconv"; "libxml2"; "proj"; "sqlite3"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://www.gaia-gis.it/gaia-sins/libspatialite-sources/libspatialite-${VERSION}.tar.gz"
+)

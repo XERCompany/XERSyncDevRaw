@@ -1,0 +1,6 @@
+(
+"target" -> "libvpx"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/webmproject/libvpx"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libprotobuf-mutator"
+"deps" -> { "liblzma"; "protobuf"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/libprotobuf-mutator"
+)

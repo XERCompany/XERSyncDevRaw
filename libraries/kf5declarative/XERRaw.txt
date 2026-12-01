@@ -1,0 +1,6 @@
+(
+"target" -> "kf5declarative"
+"deps" -> { "ecm"; "kf5config"; "kf5globalaccel"; "kf5guiaddons"; "kf5i18n"; "kf5iconthemes"; "kf5kio"; "kf5notifications"; "kf5package"; "kf5widgetsaddons"; "kf5windowsystem"; "qt5-base"; "qt5-tools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kdeclarative"
+)

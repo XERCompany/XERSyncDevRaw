@@ -1,0 +1,6 @@
+(
+"target" -> "libdshowcapture"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/obsproject/libdshowcapture"
+)

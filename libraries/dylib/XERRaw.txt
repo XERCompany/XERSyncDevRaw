@@ -1,0 +1,6 @@
+(
+"target" -> "dylib"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/martin-olivier/dylib"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "brazier-logger"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/brazier-tech/brazier-logger"
+)

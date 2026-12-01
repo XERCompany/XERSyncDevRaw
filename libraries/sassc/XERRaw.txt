@@ -1,0 +1,6 @@
+(
+"target" -> "sassc"
+"deps" -> { "getopt"; "libsass" }
+"mode" -> "github"
+"github_url" -> "https://github.com/sass/sassc"
+)

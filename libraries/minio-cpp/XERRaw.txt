@@ -1,0 +1,6 @@
+(
+"target" -> "minio-cpp"
+"deps" -> { "curlpp"; "inih"; "nlohmann-json"; "openssl"; "pugixml"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/minio/minio-cpp"
+)

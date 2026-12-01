@@ -1,0 +1,6 @@
+(
+"target" -> "ffnvcodec"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/FFmpeg/nv-codec-headers"
+)

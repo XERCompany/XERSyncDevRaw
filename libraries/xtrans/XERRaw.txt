@@ -1,0 +1,6 @@
+(
+"target" -> "xtrans"
+"deps" -> { "xorg-macros" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libxtrans"
+)

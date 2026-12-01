@@ -1,0 +1,6 @@
+(
+"target" -> "arpack-ng"
+"deps" -> { "blas"; "lapack"; "vcpkg-gfortran" }
+"mode" -> "github"
+"github_url" -> "https://github.com/opencollab/arpack-ng"
+)

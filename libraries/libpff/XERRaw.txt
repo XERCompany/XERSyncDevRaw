@@ -1,0 +1,6 @@
+(
+"target" -> "libpff"
+"deps" -> { "zlib" }
+"mode" -> "tarball"
+"url" -> "https://github.com/libyal/libpff/releases/download/${LIB_VERSION}/${LIB_FILENAME}"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "pangolin"
+"deps" -> { "eigen3"; "ffmpeg"; "glew"; "libepoxy"; "libjpeg-turbo"; "libpng"; "palsigslot" }
+"mode" -> "github"
+"github_url" -> "https://github.com/stevenlovegrove/Pangolin"
+)

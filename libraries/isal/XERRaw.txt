@@ -1,0 +1,6 @@
+(
+"target" -> "isal"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/intel/isa-l"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "rabit"
+"deps" -> { "dmlc" }
+"mode" -> "github"
+"github_url" -> "https://github.com/dmlc/rabit"
+)

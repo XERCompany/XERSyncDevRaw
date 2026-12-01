@@ -1,0 +1,6 @@
+(
+"target" -> "audioengine"
+"deps" -> { "ffmpeg"; "openal-soft" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Darkx32/AudioEngine"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "dv-processing"
+"deps" -> { "boost-algorithm"; "boost-asio"; "boost-callable-traits"; "boost-circular-buffer"; "boost-core"; "boost-endian"; "boost-geometry"; "boost-lockfree"; "boost-nowide"; "boost-property-tree"; "boost-stacktrace"; "cli11"; "eigen3"; "fmt"; "libusb"; "lz4"; "opencv4"; "openssl"; "zstd" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/inivation/dv/dv-processing"
+)

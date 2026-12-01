@@ -1,0 +1,6 @@
+(
+"target" -> "libffi"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/libffi/libffi/releases/download/v${VERSION}/libffi-${VERSION}.tar.gz"
+)

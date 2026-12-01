@@ -1,0 +1,6 @@
+(
+"target" -> "curlcpp"
+"deps" -> { "curl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/JosephP91/curlcpp"
+)

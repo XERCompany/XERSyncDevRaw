@@ -1,0 +1,6 @@
+(
+"target" -> "brazier-orm"
+"deps" -> { "brazier-logger"; "libpq"; "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/brazier-tech/brazier-orm"
+)

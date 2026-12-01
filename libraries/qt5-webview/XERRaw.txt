@@ -1,0 +1,5 @@
+(
+"target" -> "qt5-webview"
+"deps" -> { "qt5-declarative" }
+"mode" -> "unknown"
+)

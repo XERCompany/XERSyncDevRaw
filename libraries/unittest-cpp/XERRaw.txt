@@ -1,0 +1,6 @@
+(
+"target" -> "unittest-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/unittest-cpp/unittest-cpp"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libnice-gst"
+"deps" -> { "gstreamer"; "libnice" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/libnice/libnice"
+)

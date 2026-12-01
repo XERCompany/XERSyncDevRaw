@@ -1,0 +1,6 @@
+(
+"target" -> "chenjunfu2-nbt-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/chenjunfu2/NBT_CPP"
+)

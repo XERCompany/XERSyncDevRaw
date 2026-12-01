@@ -1,0 +1,6 @@
+(
+"target" -> "boinc"
+"deps" -> { "libzip"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/BOINC/boinc"
+)

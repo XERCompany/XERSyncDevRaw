@@ -1,0 +1,6 @@
+(
+"target" -> "json-schema-validator"
+"deps" -> { "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pboettch/json-schema-validator"
+)

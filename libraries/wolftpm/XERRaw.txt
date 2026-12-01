@@ -1,0 +1,6 @@
+(
+"target" -> "wolftpm"
+"deps" -> { "wolfssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/wolfssl/wolftpm"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "sdbus-cpp"
+"deps" -> { "dbus"; "libsystemd" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Kistler-Group/sdbus-cpp"
+)

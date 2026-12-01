@@ -1,0 +1,6 @@
+(
+"target" -> "xqilla"
+"deps" -> { "xerces-c" }
+"mode" -> "tarball"
+"url" -> "https://sourceforge.net/projects/xqilla/files/XQilla-2.3.4.tar.gz/download"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "cpu-features"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/cpu_features"
+)

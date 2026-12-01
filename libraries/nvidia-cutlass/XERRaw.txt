@@ -1,0 +1,6 @@
+(
+"target" -> "nvidia-cutlass"
+"deps" -> { "cuda"; "cudnn" }
+"mode" -> "github"
+"github_url" -> "https://github.com/NVIDIA/cutlass"
+)

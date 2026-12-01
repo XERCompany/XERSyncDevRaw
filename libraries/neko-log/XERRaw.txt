@@ -1,0 +1,6 @@
+(
+"target" -> "neko-log"
+"deps" -> { "neko-schema" }
+"mode" -> "github"
+"github_url" -> "https://github.com/hoshimoe/NekoLog"
+)

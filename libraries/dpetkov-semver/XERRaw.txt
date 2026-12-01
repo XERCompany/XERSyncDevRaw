@@ -1,0 +1,6 @@
+(
+"target" -> "dpetkov-semver"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/DavidPetkovsek/semver"
+)

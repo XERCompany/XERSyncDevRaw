@@ -1,0 +1,6 @@
+(
+"target" -> "vsgimgui"
+"deps" -> { "imgui"; "implot"; "vsg" }
+"mode" -> "github"
+"github_url" -> "https://github.com/vsg-dev/vsgImGui"
+)

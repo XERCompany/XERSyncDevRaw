@@ -1,0 +1,6 @@
+(
+"target" -> "e-dant-watcher"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/e-dant/watcher"
+)

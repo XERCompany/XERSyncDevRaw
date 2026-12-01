@@ -1,0 +1,6 @@
+(
+"target" -> "libxscrnsaver"
+"deps" -> { "libx11"; "libxext"; "xorg-macros"; "xproto" }
+"mode" -> "tarball"
+"url" -> "https://www.x.org/releases/individual/lib/libXScrnSaver-${VERSION}.tar.xz"
+)

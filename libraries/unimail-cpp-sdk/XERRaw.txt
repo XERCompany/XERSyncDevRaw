@@ -1,0 +1,6 @@
+(
+"target" -> "unimail-cpp-sdk"
+"deps" -> { "nlohmann-json"; "restclient-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/unimails/unimail-cpp-sdk"
+)

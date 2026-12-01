@@ -1,0 +1,6 @@
+(
+"target" -> "libgnutls"
+"deps" -> { "gmp"; "libidn2"; "libtasn1"; "libunistring"; "nettle"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://gnupg.org/ftp/gcrypt/gnutls/v${GNUTLS_BRANCH}/gnutls-${VERSION}.tar.xz"
+)

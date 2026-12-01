@@ -1,0 +1,6 @@
+(
+"target" -> "coinbase-advanced-cpp"
+"deps" -> { "jwt-cpp"; "nlohmann-json"; "openssl"; "slick-net" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SlickQuant/coinbase-advanced-cpp"
+)

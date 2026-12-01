@@ -1,0 +1,6 @@
+(
+"target" -> "gsasl"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://ftpmirror.gnu.org/gnu/gsasl/gsasl-${VERSION}.tar.gz"
+)

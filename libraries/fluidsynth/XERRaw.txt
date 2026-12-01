@@ -1,0 +1,6 @@
+(
+"target" -> "fluidsynth"
+"deps" -> { "alsa"; "gcem" }
+"mode" -> "github"
+"github_url" -> "https://github.com/FluidSynth/fluidsynth"
+)

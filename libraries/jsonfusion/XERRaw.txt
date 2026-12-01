@@ -1,0 +1,6 @@
+(
+"target" -> "jsonfusion"
+"deps" -> { "boost-pfr" }
+"mode" -> "github"
+"github_url" -> "https://github.com/tucher/JsonFusion"
+)

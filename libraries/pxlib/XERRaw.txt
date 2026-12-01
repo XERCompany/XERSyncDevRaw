@@ -1,0 +1,6 @@
+(
+"target" -> "pxlib"
+"deps" -> { "libiconv" }
+"mode" -> "github"
+"github_url" -> "https://github.com/steinm/pxlib"
+)

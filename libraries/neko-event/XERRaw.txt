@@ -1,0 +1,6 @@
+(
+"target" -> "neko-event"
+"deps" -> { "neko-schema" }
+"mode" -> "github"
+"github_url" -> "https://github.com/hoshimoe/NekoEvent"
+)

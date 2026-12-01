@@ -1,0 +1,6 @@
+(
+"target" -> "shiftmedia-libgpg-error"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ShiftMediaProject/libgpg-error"
+)

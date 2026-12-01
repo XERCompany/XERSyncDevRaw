@@ -1,0 +1,6 @@
+(
+"target" -> "libenvpp"
+"deps" -> { "fmt" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ph3at/libenvpp"
+)

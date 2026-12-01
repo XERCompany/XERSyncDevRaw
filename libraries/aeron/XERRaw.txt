@@ -1,0 +1,6 @@
+(
+"target" -> "aeron"
+"deps" -> { "libuuid" }
+"mode" -> "github"
+"github_url" -> "https://github.com/aeron-io/aeron"
+)

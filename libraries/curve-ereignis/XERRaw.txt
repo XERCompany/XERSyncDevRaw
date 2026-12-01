@@ -1,0 +1,6 @@
+(
+"target" -> "curve-ereignis"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Curve/ereignis"
+)

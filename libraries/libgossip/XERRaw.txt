@@ -1,0 +1,6 @@
+(
+"target" -> "libgossip"
+"deps" -> { "asio"; "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/caomengxuan666/libgossip"
+)

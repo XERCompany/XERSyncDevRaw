@@ -1,0 +1,6 @@
+(
+"target" -> "poppler-data"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "gitlab.freedesktop.org/poppler/poppler-data"
+)

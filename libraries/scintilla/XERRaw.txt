@@ -1,0 +1,6 @@
+(
+"target" -> "scintilla"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.scintilla.org/scintilla567.zip"
+)

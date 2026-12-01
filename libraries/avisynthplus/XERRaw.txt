@@ -1,0 +1,6 @@
+(
+"target" -> "avisynthplus"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/AviSynth/AviSynthPlus"
+)

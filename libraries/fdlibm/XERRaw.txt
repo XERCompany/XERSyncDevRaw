@@ -1,0 +1,6 @@
+(
+"target" -> "fdlibm"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://android.googlesource.com/platform/external/fdlibm"
+)

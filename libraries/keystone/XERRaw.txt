@@ -1,0 +1,6 @@
+(
+"target" -> "keystone"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/keystone-engine/keystone"
+)

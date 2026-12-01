@@ -1,0 +1,6 @@
+(
+"target" -> "kdeclarative"
+"deps" -> { "ecm"; "kconfig"; "kglobalaccel"; "kguiaddons"; "ki18n"; "kwidgetsaddons"; "qtbase"; "qtdeclarative"; "qtshadertools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kdeclarative"
+)

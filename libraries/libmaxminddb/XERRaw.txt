@@ -1,0 +1,6 @@
+(
+"target" -> "libmaxminddb"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/maxmind/libmaxminddb"
+)

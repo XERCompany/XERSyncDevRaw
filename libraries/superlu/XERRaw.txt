@@ -1,0 +1,6 @@
+(
+"target" -> "superlu"
+"deps" -> { "blas" }
+"mode" -> "github"
+"github_url" -> "https://github.com/xiaoyeli/superlu"
+)

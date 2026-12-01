@@ -1,0 +1,6 @@
+(
+"target" -> "nmslib"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/nmslib/nmslib"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "tinyexr"
+"deps" -> { "miniz" }
+"mode" -> "github"
+"github_url" -> "https://github.com/syoyo/tinyexr"
+)

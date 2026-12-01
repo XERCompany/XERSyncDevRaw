@@ -1,0 +1,6 @@
+(
+"target" -> "inja"
+"deps" -> { "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pantor/inja"
+)

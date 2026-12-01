@@ -1,0 +1,6 @@
+(
+"target" -> "dav1d"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/videolan/dav1d"
+)

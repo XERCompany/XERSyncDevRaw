@@ -1,0 +1,5 @@
+(
+"target" -> "qt5-speech"
+"deps" -> { "atlmfc"; "qt5-base"; "qt5-declarative"; "qt5-multimedia" }
+"mode" -> "unknown"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "kholidays"
+"deps" -> { "ecm"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kholidays"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "azure-data-tables-cpp"
+"deps" -> { "azure-core-cpp"; "libxml2"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Azure/azure-sdk-for-cpp"
+)

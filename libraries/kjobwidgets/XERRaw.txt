@@ -1,0 +1,6 @@
+(
+"target" -> "kjobwidgets"
+"deps" -> { "ecm"; "kcoreaddons"; "knotifications"; "kwidgetsaddons"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kjobwidgets"
+)

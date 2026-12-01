@@ -1,0 +1,6 @@
+(
+"target" -> "azure-security-keyvault-administration-cpp"
+"deps" -> { "azure-core-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Azure/azure-sdk-for-cpp"
+)

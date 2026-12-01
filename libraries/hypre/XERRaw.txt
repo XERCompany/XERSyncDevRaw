@@ -1,0 +1,6 @@
+(
+"target" -> "hypre"
+"deps" -> { "blas"; "lapack"; "mpi" }
+"mode" -> "github"
+"github_url" -> "https://github.com/hypre-space/hypre"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "micro-gl"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/micro-gl/micro-gl"
+)

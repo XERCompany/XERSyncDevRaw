@@ -1,0 +1,6 @@
+(
+"target" -> "highfive"
+"deps" -> { "hdf5" }
+"mode" -> "github"
+"github_url" -> "https://github.com/highfive-devs/highfive"
+)

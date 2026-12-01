@@ -1,0 +1,6 @@
+(
+"target" -> "xcb-keysyms"
+"deps" -> { "bzip2"; "libxcb"; "xorg-macros"; "xproto" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libxcb-keysyms"
+)

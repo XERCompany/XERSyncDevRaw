@@ -1,0 +1,6 @@
+(
+"target" -> "backward-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/bombela/backward-cpp"
+)

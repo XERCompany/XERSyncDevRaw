@@ -1,0 +1,6 @@
+(
+"target" -> "boost-process"
+"deps" -> { "boost-algorithm"; "boost-asio"; "boost-assert"; "boost-cmake"; "boost-config"; "boost-core"; "boost-filesystem"; "boost-fusion"; "boost-headers"; "boost-io"; "boost-iterator"; "boost-move"; "boost-optional"; "boost-system"; "boost-throw-exception"; "boost-tokenizer"; "boost-type-index"; "boost-type-traits"; "boost-utility"; "boost-winapi" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/process"
+)

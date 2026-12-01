@@ -1,0 +1,6 @@
+(
+"target" -> "libxext"
+"deps" -> { "libx11"; "xorg-macros"; "xproto" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libxext"
+)

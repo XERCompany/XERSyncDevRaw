@@ -1,0 +1,6 @@
+(
+"target" -> "plutosvg"
+"deps" -> { "plutovg" }
+"mode" -> "github"
+"github_url" -> "https://github.com/sammycage/plutosvg"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "soci"
+"deps" -> { "fmt" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SOCI/soci"
+)

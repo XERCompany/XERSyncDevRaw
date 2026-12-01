@@ -1,0 +1,6 @@
+(
+"target" -> "tinygltf"
+"deps" -> { "nlohmann-json"; "stb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/syoyo/tinygltf"
+)

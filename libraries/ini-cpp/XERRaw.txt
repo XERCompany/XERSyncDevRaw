@@ -1,0 +1,6 @@
+(
+"target" -> "ini-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/SSARCandy/ini-cpp"
+)

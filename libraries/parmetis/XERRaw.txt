@@ -1,0 +1,6 @@
+(
+"target" -> "parmetis"
+"deps" -> { "metis"; "mpi" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KarypisLab/ParMETIS"
+)

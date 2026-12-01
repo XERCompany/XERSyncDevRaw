@@ -1,0 +1,6 @@
+(
+"target" -> "xcb-util-m4"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/util/xcb-util-m4"
+)

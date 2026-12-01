@@ -1,0 +1,6 @@
+(
+"target" -> "bitmagic"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/tlk00/BitMagic"
+)

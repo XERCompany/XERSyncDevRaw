@@ -1,0 +1,6 @@
+(
+"target" -> "boost-mysql"
+"deps" -> { "boost-asio"; "boost-assert"; "boost-charconv"; "boost-cmake"; "boost-compat"; "boost-config"; "boost-container"; "boost-core"; "boost-describe"; "boost-endian"; "boost-headers"; "boost-intrusive"; "boost-mp11"; "boost-optional"; "boost-system"; "boost-throw-exception"; "boost-variant2"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/mysql"
+)

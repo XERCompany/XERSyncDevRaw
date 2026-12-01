@@ -1,0 +1,6 @@
+(
+"target" -> "vcpkg-tool-castxml"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/CastXML/CastXMLSuperbuild/releases/download/v${VERSION}/castxml-linux-aarch64.tar.gz"
+)

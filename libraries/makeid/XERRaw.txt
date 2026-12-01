@@ -1,0 +1,6 @@
+(
+"target" -> "makeid"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.humus.name/3D/MakeID.h"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "kf5newstuff"
+"deps" -> { "ecm"; "kf5archive"; "kf5attica"; "kf5completion"; "kf5config"; "kf5coreaddons"; "kf5i18n"; "kf5iconthemes"; "kf5itemviews"; "kf5kio"; "kf5package"; "kf5service"; "kf5textwidgets"; "kf5widgetsaddons"; "kf5xmlgui"; "qt5-base"; "qt5-declarative"; "qt5-tools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/knewstuff"
+)

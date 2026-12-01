@@ -1,0 +1,6 @@
+(
+"target" -> "frozen"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/serge-sans-paille/frozen"
+)

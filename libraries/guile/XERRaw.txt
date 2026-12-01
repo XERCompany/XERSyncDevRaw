@@ -1,0 +1,6 @@
+(
+"target" -> "guile"
+"deps" -> { "bdwgc"; "gmp"; "libffi"; "libunistring" }
+"mode" -> "tarball"
+"url" -> "https://ftpmirror.gnu.org/guile/guile-${VERSION}.tar.gz"
+)

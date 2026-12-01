@@ -1,0 +1,6 @@
+(
+"target" -> "gtsam"
+"deps" -> { "eigen3"; "metis" }
+"mode" -> "github"
+"github_url" -> "https://github.com/borglab/gtsam"
+)

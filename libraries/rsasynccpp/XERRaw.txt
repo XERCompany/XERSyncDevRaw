@@ -1,0 +1,6 @@
+(
+"target" -> "rsasynccpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/renestein/Rstein.AsyncCpp"
+)

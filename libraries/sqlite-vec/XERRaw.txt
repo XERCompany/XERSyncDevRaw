@@ -1,0 +1,6 @@
+(
+"target" -> "sqlite-vec"
+"deps" -> { "sqlite3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/asg017/sqlite-vec"
+)

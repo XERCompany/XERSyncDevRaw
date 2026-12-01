@@ -1,0 +1,6 @@
+(
+"target" -> "kf5texteditor"
+"deps" -> { "ecm"; "gettext-libintl"; "kf5archive"; "kf5config"; "kf5guiaddons"; "kf5i18n"; "kf5kio"; "kf5parts"; "kf5sonnet"; "kf5syntaxhighlighting"; "qt5-base" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/ktexteditor"
+)

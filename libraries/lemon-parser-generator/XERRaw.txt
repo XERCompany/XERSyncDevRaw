@@ -1,0 +1,6 @@
+(
+"target" -> "lemon-parser-generator"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/sqlite/sqlite/raw/version-${VERSION}/tool/lemon.c"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "edlib"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Martinsos/edlib"
+)

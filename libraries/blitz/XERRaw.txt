@@ -1,0 +1,6 @@
+(
+"target" -> "blitz"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/blitzpp/blitz"
+)

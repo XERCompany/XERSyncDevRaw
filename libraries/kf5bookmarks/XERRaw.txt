@@ -1,0 +1,6 @@
+(
+"target" -> "kf5bookmarks"
+"deps" -> { "ecm"; "kf5codecs"; "kf5config"; "kf5configwidgets"; "kf5coreaddons"; "kf5widgetsaddons"; "kf5xmlgui"; "qt5-base"; "qt5-tools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kbookmarks"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "scotch"
+"deps" -> { "bzip2"; "liblzma"; "pthread"; "zlib" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.inria.fr/scotch/scotch"
+)

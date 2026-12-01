@@ -1,0 +1,6 @@
+(
+"target" -> "bw-sqlitemap"
+"deps" -> { "sqlite3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/bw-hro/sqlitemap"
+)

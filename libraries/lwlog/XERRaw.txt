@@ -1,0 +1,6 @@
+(
+"target" -> "lwlog"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ChristianPanov/lwlog"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "gif-load"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/hidefromkgb/gif_load"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "jack2"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/jackaudio/jack2"
+)

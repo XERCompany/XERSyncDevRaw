@@ -1,0 +1,6 @@
+(
+"target" -> "recycle"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/steinwurf/recycle"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "mumps-solver"
+"deps" -> { "blas"; "lapack"; "vcpkg-gfortran" }
+"mode" -> "github"
+"github_url" -> "https://github.com/scivision/mumps"
+)

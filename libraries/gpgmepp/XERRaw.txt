@@ -1,0 +1,6 @@
+(
+"target" -> "gpgmepp"
+"deps" -> { "gpgme"; "libgpg-error" }
+"mode" -> "tarball"
+"url" -> "https://www.mirrorservice.org/sites/ftp.gnupg.org/gcrypt/gpgmepp/gpgmepp-${VERSION}.tar.xz"
+)

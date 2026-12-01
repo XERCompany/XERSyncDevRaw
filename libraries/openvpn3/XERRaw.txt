@@ -1,0 +1,6 @@
+(
+"target" -> "openvpn3"
+"deps" -> { "asio"; "lz4"; "mbedtls"; "tap-windows6" }
+"mode" -> "github"
+"github_url" -> "https://github.com/OpenVPN/openvpn3"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "pdal"
+"deps" -> { "curl"; "eigen3"; "gdal"; "h3"; "json-schema-validator"; "libgeotiff"; "libxml2"; "nanoflann"; "nlohmann-json"; "rapidxml"; "utfcpp"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/PDAL/PDAL"
+)

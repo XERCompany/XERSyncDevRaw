@@ -1,0 +1,6 @@
+(
+"target" -> "node-api-headers"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/nodejs/node-api-headers"
+)

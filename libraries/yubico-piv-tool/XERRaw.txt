@@ -1,0 +1,6 @@
+(
+"target" -> "yubico-piv-tool"
+"deps" -> { "openssl"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://developers.yubico.com/yubico-piv-tool/Releases/yubico-piv-tool-${VERSION}.tar.gz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "ztd-encoding-tables"
+"deps" -> { "ztd-idk" }
+"mode" -> "github"
+"github_url" -> "https://github.com/soasis/encoding_tables"
+)

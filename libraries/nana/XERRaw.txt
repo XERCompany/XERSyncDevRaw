@@ -1,0 +1,6 @@
+(
+"target" -> "nana"
+"deps" -> { "fontconfig"; "freetype"; "libjpeg-turbo"; "libpng" }
+"mode" -> "github"
+"github_url" -> "https://github.com/cnjinhao/nana"
+)

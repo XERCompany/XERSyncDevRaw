@@ -1,0 +1,6 @@
+(
+"target" -> "boost-convert"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-core"; "boost-function-types"; "boost-headers"; "boost-lexical-cast"; "boost-math"; "boost-mpl"; "boost-optional"; "boost-parameter"; "boost-range"; "boost-spirit"; "boost-type-traits" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/convert"
+)

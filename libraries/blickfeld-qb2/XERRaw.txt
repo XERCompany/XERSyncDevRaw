@@ -1,0 +1,6 @@
+(
+"target" -> "blickfeld-qb2"
+"deps" -> { "grpc" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Blickfeld/blickfeld-qb2"
+)

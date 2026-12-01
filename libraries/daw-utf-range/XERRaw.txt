@@ -1,0 +1,6 @@
+(
+"target" -> "daw-utf-range"
+"deps" -> { "daw-header-libraries" }
+"mode" -> "github"
+"github_url" -> "https://github.com/beached/utf_range"
+)

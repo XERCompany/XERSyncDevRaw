@@ -1,0 +1,6 @@
+(
+"target" -> "ncurses"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://invisible-mirror.net/archives/ncurses/ncurses-${VERSION}.tar.gz"
+)

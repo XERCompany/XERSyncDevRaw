@@ -1,0 +1,6 @@
+(
+"target" -> "gtkmm"
+"deps" -> { "cairomm"; "gdk-pixbuf"; "glibmm"; "gtk"; "libepoxy"; "pangomm" }
+"mode" -> "tarball"
+"url" -> "https://ftp.gnome.org/pub/GNOME/sources/gtkmm/${GTKMM_MAJOR_MINOR}/gtkmm-${VERSION}.tar.xz"
+)

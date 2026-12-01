@@ -1,0 +1,6 @@
+(
+"target" -> "calceph"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://calceph.imcce.fr/releases/calceph-${VERSION}.tar.gz"
+)

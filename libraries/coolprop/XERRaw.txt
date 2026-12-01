@@ -1,0 +1,6 @@
+(
+"target" -> "coolprop"
+"deps" -> { "eigen3"; "fmt"; "if97"; "miniz"; "msgpack"; "nlohmann-json"; "rapidjson"; "refprop-headers" }
+"mode" -> "github"
+"github_url" -> "https://github.com/CoolProp/CoolProp"
+)

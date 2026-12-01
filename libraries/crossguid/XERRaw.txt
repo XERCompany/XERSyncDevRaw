@@ -1,0 +1,6 @@
+(
+"target" -> "crossguid"
+"deps" -> { "libuuid" }
+"mode" -> "github"
+"github_url" -> "https://github.com/graeme-hill/crossguid"
+)

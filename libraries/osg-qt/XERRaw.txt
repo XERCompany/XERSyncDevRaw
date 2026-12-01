@@ -1,0 +1,6 @@
+(
+"target" -> "osg-qt"
+"deps" -> { "osg"; "qt5-base" }
+"mode" -> "github"
+"github_url" -> "https://github.com/openscenegraph/osgQt"
+)

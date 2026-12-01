@@ -1,0 +1,6 @@
+(
+"target" -> "librtpi"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/linux-rt/librtpi"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "stxxl"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/stxxl/stxxl"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "z85"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/artemkin/z85"
+)

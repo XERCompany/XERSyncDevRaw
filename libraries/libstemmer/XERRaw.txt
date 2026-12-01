@@ -1,0 +1,6 @@
+(
+"target" -> "libstemmer"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://snowballstem.org/dist/libstemmer_c-${VERSION}.tar.gz"
+)

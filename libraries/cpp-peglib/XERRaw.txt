@@ -1,0 +1,6 @@
+(
+"target" -> "cpp-peglib"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/yhirose/cpp-peglib"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "godot-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/godotengine/godot-cpp"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "fastor"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/romeric/Fastor"
+)

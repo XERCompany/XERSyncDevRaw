@@ -1,0 +1,6 @@
+(
+"target" -> "vins-z-backtesting-engine"
+"deps" -> { "curl"; "eigen3"; "nlohmann-json"; "spdlog"; "yaml-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Vins-z/Backtesting-Engine"
+)

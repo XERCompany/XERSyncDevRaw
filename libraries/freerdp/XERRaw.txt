@@ -1,0 +1,6 @@
+(
+"target" -> "freerdp"
+"deps" -> { "cjson"; "cpu-features"; "epoll-shim"; "openssl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/FreeRDP/FreeRDP"
+)

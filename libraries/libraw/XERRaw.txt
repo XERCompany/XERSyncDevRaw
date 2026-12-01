@@ -1,0 +1,6 @@
+(
+"target" -> "libraw"
+"deps" -> { "jasper"; "lcms"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/LibRaw/LibRaw"
+)

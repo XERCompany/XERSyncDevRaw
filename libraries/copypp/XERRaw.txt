@@ -1,0 +1,6 @@
+(
+"target" -> "copypp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/i-curve/copypp"
+)

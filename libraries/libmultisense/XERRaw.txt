@@ -1,0 +1,6 @@
+(
+"target" -> "libmultisense"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/carnegierobotics/LibMultiSense"
+)

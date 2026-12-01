@@ -1,0 +1,6 @@
+(
+"target" -> "graphviz"
+"deps" -> { "cairo"; "expat"; "gdk-pixbuf"; "getopt-win32"; "gts"; "libgd"; "libltdl"; "librsvg"; "libwebp"; "pango"; "zlib" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/graphviz/graphviz"
+)

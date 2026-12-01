@@ -1,0 +1,6 @@
+(
+"target" -> "stdexec"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/NVIDIA/stdexec"
+)

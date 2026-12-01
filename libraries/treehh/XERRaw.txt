@@ -1,0 +1,6 @@
+(
+"target" -> "treehh"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/kpeeters/tree.hh"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "value-ptr-lite"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/martinmoene/value-ptr-lite"
+)

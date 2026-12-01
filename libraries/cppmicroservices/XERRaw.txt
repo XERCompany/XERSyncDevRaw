@@ -1,0 +1,6 @@
+(
+"target" -> "cppmicroservices"
+"deps" -> { "abseil"; "boost-asio"; "boost-nowide"; "gtest"; "spdlog" }
+"mode" -> "github"
+"github_url" -> "https://github.com/CppMicroServices/CppMicroservices"
+)

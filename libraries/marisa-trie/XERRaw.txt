@@ -1,0 +1,6 @@
+(
+"target" -> "marisa-trie"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/s-yata/marisa-trie"
+)

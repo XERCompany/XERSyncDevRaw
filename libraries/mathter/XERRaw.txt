@@ -1,0 +1,6 @@
+(
+"target" -> "mathter"
+"deps" -> { "xsimd" }
+"mode" -> "github"
+"github_url" -> "https://github.com/petiaccja/Mathter"
+)

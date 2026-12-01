@@ -1,0 +1,6 @@
+(
+"target" -> "tcl"
+"deps" -> { "libtommath"; "minizip"; "sqlite3"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://sourceforge.net/projects/tcl/files/Tcl/${VERSION}/tcl${VERSION}-src.tar.gz/download"
+)

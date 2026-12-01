@@ -1,0 +1,6 @@
+(
+"target" -> "spout2"
+"deps" -> { "opengl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/leadedge/Spout2"
+)

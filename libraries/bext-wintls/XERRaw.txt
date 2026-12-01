@@ -1,0 +1,6 @@
+(
+"target" -> "bext-wintls"
+"deps" -> { "boost-asio" }
+"mode" -> "github"
+"github_url" -> "https://github.com/laudrup/boost-wintls"
+)

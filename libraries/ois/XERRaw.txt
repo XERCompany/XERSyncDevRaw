@@ -1,0 +1,6 @@
+(
+"target" -> "ois"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/wgois/OIS"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "soundtouch"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/soundtouch/soundtouch"
+)

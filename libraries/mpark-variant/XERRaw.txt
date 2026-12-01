@@ -1,0 +1,6 @@
+(
+"target" -> "mpark-variant"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mpark/variant"
+)

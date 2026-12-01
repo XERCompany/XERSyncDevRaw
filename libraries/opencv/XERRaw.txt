@@ -1,0 +1,5 @@
+(
+"target" -> "opencv"
+"deps" -> { "opencv4" }
+"mode" -> "unknown"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "boost-stacktrace"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-container-hash"; "boost-core"; "boost-headers"; "boost-predef"; "boost-winapi"; "libbacktrace" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/stacktrace"
+)

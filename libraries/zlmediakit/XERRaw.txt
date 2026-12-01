@@ -1,0 +1,6 @@
+(
+"target" -> "zlmediakit"
+"deps" -> { "jsoncpp"; "libsrtp"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ZLMediaKit/ZLMediaKit"
+)

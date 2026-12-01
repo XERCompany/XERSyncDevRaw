@@ -1,0 +1,6 @@
+(
+"target" -> "libosmium"
+"deps" -> { "boost-crc"; "boost-variant"; "bzip2"; "expat"; "lz4"; "protozero"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/osmcode/libosmium"
+)

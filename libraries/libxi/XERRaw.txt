@@ -1,0 +1,6 @@
+(
+"target" -> "libxi"
+"deps" -> { "libxext"; "libxfixes" }
+"mode" -> "tarball"
+"url" -> "https://www.x.org/releases/individual/lib/libXi-${VERSION}.tar.xz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "portsmf"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://codeberg.org/tenacityteam/portsmf/archive/${VERSION}.tar.gz"
+)

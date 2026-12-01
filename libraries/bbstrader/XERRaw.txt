@@ -1,0 +1,6 @@
+(
+"target" -> "bbstrader"
+"deps" -> { "pybind11" }
+"mode" -> "github"
+"github_url" -> "https://github.com/bbalouki/bbstrader"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "openmama"
+"deps" -> { "apr"; "apr-util"; "libevent"; "libuuid"; "qpid-proton" }
+"mode" -> "github"
+"github_url" -> "https://github.com/finos/OpenMAMA"
+)

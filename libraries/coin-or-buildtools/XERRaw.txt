@@ -1,0 +1,6 @@
+(
+"target" -> "coin-or-buildtools"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/coin-or-tools/BuildTools"
+)

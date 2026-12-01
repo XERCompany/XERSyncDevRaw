@@ -1,0 +1,6 @@
+(
+"target" -> "qpid-proton"
+"deps" -> { "jsoncpp"; "libuv"; "openssl" }
+"mode" -> "tarball"
+"url" -> "https://archive.apache.org/dist/qpid/proton/${VERSION}/qpid-proton-${VERSION}.tar.gz"
+)

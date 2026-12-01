@@ -1,0 +1,6 @@
+(
+"target" -> "dmlc"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/dmlc/dmlc-core"
+)

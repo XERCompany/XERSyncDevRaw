@@ -1,0 +1,6 @@
+(
+"target" -> "libev"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://dist.schmorp.de/libev/Attic/libev-4.33.tar.gz"
+)

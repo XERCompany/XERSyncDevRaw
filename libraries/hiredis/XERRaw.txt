@@ -1,0 +1,6 @@
+(
+"target" -> "hiredis"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/redis/hiredis"
+)

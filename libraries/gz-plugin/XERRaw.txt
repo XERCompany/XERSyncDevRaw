@@ -1,0 +1,5 @@
+(
+"target" -> "gz-plugin"
+"deps" -> { "dlfcn-win32"; "gz-cmake"; "gz-utils" }
+"mode" -> "unknown"
+)

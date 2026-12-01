@@ -1,0 +1,6 @@
+(
+"target" -> "nanogui"
+"deps" -> { "eigen3"; "glad"; "glfw3"; "nanovg" }
+"mode" -> "github"
+"github_url" -> "https://github.com/wjakob/nanogui"
+)

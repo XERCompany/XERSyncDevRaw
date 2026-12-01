@@ -1,0 +1,6 @@
+(
+"target" -> "libssh2"
+"deps" -> { "openssl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libssh2/libssh2"
+)

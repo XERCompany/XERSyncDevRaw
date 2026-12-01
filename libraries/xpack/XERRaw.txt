@@ -1,0 +1,6 @@
+(
+"target" -> "xpack"
+"deps" -> { "rapidjson"; "rapidxml" }
+"mode" -> "github"
+"github_url" -> "https://github.com/xyz347/xpack"
+)

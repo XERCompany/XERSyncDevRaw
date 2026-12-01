@@ -1,0 +1,6 @@
+(
+"target" -> "pravila00-enumflag"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Pravila00/enumflag"
+)

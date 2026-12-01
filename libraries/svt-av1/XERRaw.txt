@@ -1,0 +1,6 @@
+(
+"target" -> "svt-av1"
+"deps" -> { "fastfeat" }
+"mode" -> "github"
+"github_url" -> "https://github.com/AOMediaCodec/SVT-AV1"
+)

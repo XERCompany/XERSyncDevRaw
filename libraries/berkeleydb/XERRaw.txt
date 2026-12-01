@@ -1,0 +1,6 @@
+(
+"target" -> "berkeleydb"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://download.oracle.com/berkeley-db/db-4.8.30.NC.zip"
+)

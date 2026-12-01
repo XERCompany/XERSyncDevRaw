@@ -1,0 +1,6 @@
+(
+"target" -> "libfs"
+"deps" -> { "xorg-macros"; "xproto"; "xtrans" }
+"mode" -> "tarball"
+"url" -> "https://www.x.org/releases/individual/lib/libFS-${VERSION}.tar.xz"
+)

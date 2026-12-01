@@ -1,0 +1,6 @@
+(
+"target" -> "3fd"
+"deps" -> { "boost-lockfree"; "boost-regex"; "poco"; "rapidxml"; "sqlite3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/faburaya/3fd"
+)

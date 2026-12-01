@@ -1,0 +1,6 @@
+(
+"target" -> "sdl2-ttf"
+"deps" -> { "freetype"; "sdl2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libsdl-org/SDL_ttf"
+)

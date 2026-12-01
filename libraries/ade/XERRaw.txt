@@ -1,0 +1,6 @@
+(
+"target" -> "ade"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/opencv/ade"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libigl"
+"deps" -> { "eigen3"; "stb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libigl/libigl"
+)

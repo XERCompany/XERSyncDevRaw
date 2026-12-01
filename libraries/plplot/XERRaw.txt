@@ -1,0 +1,5 @@
+(
+"target" -> "plplot"
+"deps" -> { "freetype"; "pango" }
+"mode" -> "unknown"
+)

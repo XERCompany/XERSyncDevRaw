@@ -1,0 +1,6 @@
+(
+"target" -> "boost-bind"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-core"; "boost-headers" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/bind"
+)

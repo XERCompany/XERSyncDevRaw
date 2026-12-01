@@ -1,0 +1,6 @@
+(
+"target" -> "robin-map"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Tessil/robin-map"
+)

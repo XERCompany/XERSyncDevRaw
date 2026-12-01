@@ -1,0 +1,6 @@
+(
+"target" -> "folly"
+"deps" -> { "boost-chrono"; "boost-context"; "boost-conversion"; "boost-crc"; "boost-date-time"; "boost-filesystem"; "boost-multi-index"; "boost-program-options"; "boost-regex"; "boost-smart-ptr"; "boost-system"; "boost-thread"; "boost-variant"; "double-conversion"; "fast-float"; "fmt"; "gflags"; "glog"; "libevent"; "liblzma"; "libunwind"; "openssl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/facebook/folly"
+)

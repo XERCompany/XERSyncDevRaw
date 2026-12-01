@@ -1,0 +1,6 @@
+(
+"target" -> "tsl-ordered-map"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Tessil/ordered-map"
+)

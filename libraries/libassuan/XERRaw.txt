@@ -1,0 +1,6 @@
+(
+"target" -> "libassuan"
+"deps" -> { "libgpg-error" }
+"mode" -> "tarball"
+"url" -> "https://gnupg.org/ftp/gcrypt/libassuan/libassuan-${VERSION}.tar.bz2"
+)

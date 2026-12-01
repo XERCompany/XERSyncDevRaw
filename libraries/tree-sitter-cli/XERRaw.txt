@@ -1,0 +1,6 @@
+(
+"target" -> "tree-sitter-cli"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/tree-sitter/tree-sitter/raw/refs/tags/v${VERSION}/LICENSE"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "mas-bandwidth-serialize"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mas-bandwidth/serialize"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libcred"
+"deps" -> { "glib"; "libsecret" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mamba-org/libcred"
+)

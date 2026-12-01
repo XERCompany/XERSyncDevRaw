@@ -1,0 +1,6 @@
+(
+"target" -> "librdkafka"
+"deps" -> { "lz4" }
+"mode" -> "github"
+"github_url" -> "https://github.com/confluentinc/librdkafka"
+)

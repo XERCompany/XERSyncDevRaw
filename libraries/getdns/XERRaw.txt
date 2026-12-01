@@ -1,0 +1,6 @@
+(
+"target" -> "getdns"
+"deps" -> { "libidn2"; "openssl" }
+"mode" -> "tarball"
+"url" -> "https://getdnsapi.net/dist/getdns-${VERSION}.tar.gz"
+)

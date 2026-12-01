@@ -1,0 +1,6 @@
+(
+"target" -> "ogre-next"
+"deps" -> { "freetype"; "glslang"; "rapidjson"; "stb"; "tinyxml"; "vulkan"; "zlib"; "zziplib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/OGRECave/ogre-next"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "wabt"
+"deps" -> { "picosha2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/WebAssembly/wabt"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "qtcharts"
+"deps" -> { "qtbase" }
+"mode" -> "unknown"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "nu-book-zxing-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/zxing-cpp/zxing-cpp"
+)

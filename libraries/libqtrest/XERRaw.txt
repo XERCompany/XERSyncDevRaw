@@ -1,0 +1,6 @@
+(
+"target" -> "libqtrest"
+"deps" -> { "qt5-base" }
+"mode" -> "github"
+"github_url" -> "https://github.com/qtrest/qtrest"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "mpdecimal"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.bytereef.org/software/mpdecimal/releases/mpdecimal-${VERSION}.tar.gz"
+)

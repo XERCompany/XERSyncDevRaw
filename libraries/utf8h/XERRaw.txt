@@ -1,0 +1,6 @@
+(
+"target" -> "utf8h"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/sheredom/utf8.h"
+)

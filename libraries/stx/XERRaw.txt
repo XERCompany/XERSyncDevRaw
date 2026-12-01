@@ -1,0 +1,6 @@
+(
+"target" -> "stx"
+"deps" -> { "abseil" }
+"mode" -> "github"
+"github_url" -> "https://github.com/lamarrr/STX"
+)

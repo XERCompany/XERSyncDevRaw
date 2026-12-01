@@ -1,0 +1,6 @@
+(
+"target" -> "portaudio"
+"deps" -> { "jack2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/PortAudio/portaudio"
+)

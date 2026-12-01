@@ -1,0 +1,6 @@
+(
+"target" -> "aws-c-compression"
+"deps" -> { "aws-c-common" }
+"mode" -> "github"
+"github_url" -> "https://github.com/awslabs/aws-c-compression"
+)

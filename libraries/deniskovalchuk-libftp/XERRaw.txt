@@ -1,0 +1,6 @@
+(
+"target" -> "deniskovalchuk-libftp"
+"deps" -> { "boost-asio"; "boost-format"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/deniskovalchuk/libftp"
+)

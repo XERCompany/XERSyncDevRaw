@@ -1,0 +1,6 @@
+(
+"target" -> "tacopie"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/cpp-redis/tacopie"
+)

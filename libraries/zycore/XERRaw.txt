@@ -1,0 +1,6 @@
+(
+"target" -> "zycore"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/zyantific/zycore-c"
+)

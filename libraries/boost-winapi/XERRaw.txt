@@ -1,0 +1,6 @@
+(
+"target" -> "boost-winapi"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-headers"; "boost-predef" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/winapi"
+)

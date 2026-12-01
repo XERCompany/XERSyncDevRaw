@@ -1,0 +1,6 @@
+(
+"target" -> "libcanberra"
+"deps" -> { "gettext"; "libvorbis" }
+"mode" -> "tarball"
+"url" -> "http://0pointer.de/lennart/projects/${PORT}/${PORT}-${VERSION}.tar.xz"
+)

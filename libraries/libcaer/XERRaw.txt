@@ -1,0 +1,6 @@
+(
+"target" -> "libcaer"
+"deps" -> { "libusb" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/inivation/dv/libcaer"
+)

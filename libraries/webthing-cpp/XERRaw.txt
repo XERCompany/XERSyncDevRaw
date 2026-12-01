@@ -1,0 +1,6 @@
+(
+"target" -> "webthing-cpp"
+"deps" -> { "json-schema-validator"; "mdns"; "nlohmann-json"; "uwebsockets" }
+"mode" -> "github"
+"github_url" -> "https://github.com/bw-hro/webthing-cpp"
+)

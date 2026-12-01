@@ -1,0 +1,6 @@
+(
+"target" -> "orc"
+"deps" -> { "lz4"; "protobuf"; "snappy"; "zlib"; "zstd" }
+"mode" -> "tarball"
+"url" -> "https://archive.apache.org/dist/orc/orc-${VERSION}/orc-${VERSION}.tar.gz"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "log4cpp-log4cpp"
+"deps" -> {  }
+"mode" -> "unknown"
+)

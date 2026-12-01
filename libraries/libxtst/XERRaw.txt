@@ -1,0 +1,6 @@
+(
+"target" -> "libxtst"
+"deps" -> { "libx11"; "libxext"; "libxi"; "xproto" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libxtst"
+)

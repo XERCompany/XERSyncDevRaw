@@ -1,0 +1,6 @@
+(
+"target" -> "approval-tests-cpp"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/approvals/ApprovalTests.cpp/releases/download/v.${VERSION}/ApprovalTests.v.${VERSION}.hpp"
+)

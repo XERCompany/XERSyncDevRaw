@@ -1,0 +1,6 @@
+(
+"target" -> "ki18n"
+"deps" -> { "ecm"; "gettext"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/ki18n"
+)

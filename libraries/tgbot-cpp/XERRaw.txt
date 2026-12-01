@@ -1,0 +1,6 @@
+(
+"target" -> "tgbot-cpp"
+"deps" -> { "boost-algorithm"; "boost-asio"; "boost-lexical-cast"; "boost-property-tree"; "boost-system"; "boost-variant"; "curl"; "openssl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/reo7sp/tgbot-cpp"
+)

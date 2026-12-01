@@ -1,0 +1,6 @@
+(
+"target" -> "wiiuse"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/wiiuse/wiiuse"
+)

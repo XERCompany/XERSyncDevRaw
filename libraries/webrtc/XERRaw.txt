@@ -1,0 +1,6 @@
+(
+"target" -> "webrtc"
+"deps" -> { "abseil"; "aom"; "jsoncpp"; "libsrtp"; "libvpx"; "libyuv"; "openssl"; "opus"; "pffft" }
+"mode" -> "tarball"
+"url" -> "https://chromium.googlesource.com/chromium/src/build"
+)

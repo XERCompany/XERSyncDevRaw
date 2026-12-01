@@ -1,0 +1,6 @@
+(
+"target" -> "discreture"
+"deps" -> { "boost-container"; "boost-iterator" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mraggi/discreture"
+)

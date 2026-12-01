@@ -1,0 +1,6 @@
+(
+"target" -> "alac"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/macosforge/alac"
+)

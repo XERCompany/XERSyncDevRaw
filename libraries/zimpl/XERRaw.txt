@@ -1,0 +1,6 @@
+(
+"target" -> "zimpl"
+"deps" -> { "gmp"; "pcre2"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/scipopt/zimpl"
+)

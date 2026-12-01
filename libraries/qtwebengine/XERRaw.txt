@@ -1,0 +1,5 @@
+(
+"target" -> "qtwebengine"
+"deps" -> { "abseil"; "dbus"; "ffmpeg"; "freetype"; "glib"; "harfbuzz"; "icu"; "lcms"; "libjpeg-turbo"; "libpng"; "libwebp"; "libxml2"; "libxslt"; "minizip"; "nss"; "opengl"; "openjpeg"; "opus"; "qtbase"; "qtdeclarative"; "qttools"; "re2"; "snappy"; "tiff"; "zlib" }
+"mode" -> "unknown"
+)

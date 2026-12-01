@@ -1,0 +1,6 @@
+(
+"target" -> "restc-cpp"
+"deps" -> { "boost-asio"; "boost-chrono"; "boost-context"; "boost-coroutine"; "boost-date-time"; "boost-filesystem"; "boost-log"; "boost-program-options"; "boost-uuid"; "openssl"; "rapidjson"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/jgaa/restc-cpp"
+)

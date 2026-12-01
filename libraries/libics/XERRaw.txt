@@ -1,0 +1,6 @@
+(
+"target" -> "libics"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/svi-opensource/libics"
+)

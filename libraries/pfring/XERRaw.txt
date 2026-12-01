@@ -1,0 +1,6 @@
+(
+"target" -> "pfring"
+"deps" -> { "libpcap" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ntop/PF_RING"
+)

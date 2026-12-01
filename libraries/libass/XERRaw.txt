@@ -1,0 +1,6 @@
+(
+"target" -> "libass"
+"deps" -> { "fontconfig"; "freetype"; "fribidi"; "harfbuzz" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libass/libass"
+)

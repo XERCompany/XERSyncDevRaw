@@ -1,0 +1,6 @@
+(
+"target" -> "gzip-hpp"
+"deps" -> { "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mapbox/gzip-hpp"
+)

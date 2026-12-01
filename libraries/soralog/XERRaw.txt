@@ -1,0 +1,6 @@
+(
+"target" -> "soralog"
+"deps" -> { "fmt"; "yaml-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/xDimon/soralog"
+)

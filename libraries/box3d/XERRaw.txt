@@ -1,0 +1,6 @@
+(
+"target" -> "box3d"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/erincatto/box3d"
+)

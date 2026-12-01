@@ -1,0 +1,6 @@
+(
+"target" -> "nlopt"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/stevengj/nlopt"
+)

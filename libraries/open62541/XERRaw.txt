@@ -1,0 +1,6 @@
+(
+"target" -> "open62541"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/open62541/open62541"
+)

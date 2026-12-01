@@ -1,0 +1,6 @@
+(
+"target" -> "xmlsec"
+"deps" -> { "libxml2"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/lsh123/xmlsec"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "minhook"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/TsudaKageyu/minhook"
+)

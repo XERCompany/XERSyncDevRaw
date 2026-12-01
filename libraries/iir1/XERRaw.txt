@@ -1,0 +1,6 @@
+(
+"target" -> "iir1"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/berndporr/iir1"
+)

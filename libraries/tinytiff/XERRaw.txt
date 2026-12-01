@@ -1,0 +1,6 @@
+(
+"target" -> "tinytiff"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/jkriege2/TinyTIFF"
+)

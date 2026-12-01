@@ -1,0 +1,6 @@
+(
+"target" -> "proxygen"
+"deps" -> { "boost-context"; "boost-date-time"; "boost-filesystem"; "boost-iostreams"; "boost-program-options"; "boost-regex"; "boost-system"; "boost-thread"; "c-ares"; "fizz"; "folly"; "gflags"; "mvfst"; "openssl"; "wangle"; "zlib"; "zstd" }
+"mode" -> "github"
+"github_url" -> "https://github.com/facebook/proxygen"
+)

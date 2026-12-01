@@ -1,0 +1,6 @@
+(
+"target" -> "liblo"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/radarsat1/liblo"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "clblas"
+"deps" -> { "opencl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/clMathLibraries/clBLAS"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "cinatra"
+"deps" -> { "asio"; "async-simple"; "iguana"; "tanakh-cmdline" }
+"mode" -> "github"
+"github_url" -> "https://github.com/qicosmos/cinatra"
+)

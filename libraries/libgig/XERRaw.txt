@@ -1,0 +1,6 @@
+(
+"target" -> "libgig"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://download.linuxsampler.org/packages/libgig-${VERSION}.tar.bz2"
+)

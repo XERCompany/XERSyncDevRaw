@@ -1,0 +1,6 @@
+(
+"target" -> "juce"
+"deps" -> { "alsa"; "curl"; "fontconfig"; "libxinerama"; "libxrandr"; "libxrender"; "oboe"; "opengl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/juce-framework/JUCE"
+)

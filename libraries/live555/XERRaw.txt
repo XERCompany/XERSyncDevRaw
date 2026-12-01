@@ -1,0 +1,6 @@
+(
+"target" -> "live555"
+"deps" -> { "openssl" }
+"mode" -> "tarball"
+"url" -> "https://download.live555.com/live.${format_version}.tar.gz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "intelrdfpmathlib"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.netlib.org/misc/intel/IntelRDFPMathLib20U5.tar.gz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "fltk"
+"deps" -> { "fontconfig"; "freetype"; "libjpeg-turbo"; "libpng"; "opengl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/fltk/fltk"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "cpptoml"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/chadaustin/cpptoml"
+)

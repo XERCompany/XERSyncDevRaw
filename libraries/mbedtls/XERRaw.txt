@@ -1,0 +1,6 @@
+(
+"target" -> "mbedtls"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Mbed-TLS/mbedtls"
+)

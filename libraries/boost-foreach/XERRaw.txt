@@ -1,0 +1,6 @@
+(
+"target" -> "boost-foreach"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-core"; "boost-headers"; "boost-iterator"; "boost-mpl"; "boost-range"; "boost-type-traits" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/foreach"
+)

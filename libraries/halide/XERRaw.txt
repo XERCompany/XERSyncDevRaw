@@ -1,0 +1,6 @@
+(
+"target" -> "halide"
+"deps" -> { "llvm"; "spirv-headers"; "vulkan-headers" }
+"mode" -> "github"
+"github_url" -> "https://github.com/halide/Halide"
+)

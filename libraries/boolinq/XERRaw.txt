@@ -1,0 +1,6 @@
+(
+"target" -> "boolinq"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/k06a/boolinq"
+)

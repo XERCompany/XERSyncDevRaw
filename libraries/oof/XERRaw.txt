@@ -1,0 +1,6 @@
+(
+"target" -> "oof"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/s9w/oof"
+)

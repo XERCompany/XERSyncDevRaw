@@ -1,0 +1,6 @@
+(
+"target" -> "zxc"
+"deps" -> { "rapidhash" }
+"mode" -> "github"
+"github_url" -> "https://github.com/hellobertrand/zxc"
+)

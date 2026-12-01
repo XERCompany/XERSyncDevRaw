@@ -1,0 +1,6 @@
+(
+"target" -> "cachelib"
+"deps" -> { "fbthrift"; "fizz"; "fmt"; "folly"; "gflags"; "glog"; "gtest"; "magic-enum"; "tsl-sparse-map"; "wangle" }
+"mode" -> "github"
+"github_url" -> "https://github.com/facebook/CacheLib"
+)

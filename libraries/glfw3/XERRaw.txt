@@ -1,0 +1,6 @@
+(
+"target" -> "glfw3"
+"deps" -> { "libx11" }
+"mode" -> "github"
+"github_url" -> "https://github.com/glfw/glfw"
+)

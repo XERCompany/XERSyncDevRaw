@@ -1,0 +1,6 @@
+(
+"target" -> "gst-rtsp-server"
+"deps" -> { "glib"; "gstreamer" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/gstreamer/gstreamer"
+)

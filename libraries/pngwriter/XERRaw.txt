@@ -1,0 +1,6 @@
+(
+"target" -> "pngwriter"
+"deps" -> { "freetype"; "libpng"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pngwriter/pngwriter"
+)

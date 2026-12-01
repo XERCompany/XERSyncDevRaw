@@ -1,0 +1,6 @@
+(
+"target" -> "matplotlib-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/lava/matplotlib-cpp"
+)

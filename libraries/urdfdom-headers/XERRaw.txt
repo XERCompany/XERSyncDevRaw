@@ -1,0 +1,6 @@
+(
+"target" -> "urdfdom-headers"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ros/urdfdom_headers"
+)

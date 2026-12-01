@@ -1,0 +1,6 @@
+(
+"target" -> "glpk"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://ftpmirror.gnu.org/gnu/glpk/glpk-${VERSION}.tar.gz"
+)

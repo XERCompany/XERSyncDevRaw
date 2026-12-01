@@ -1,0 +1,6 @@
+(
+"target" -> "dbow3"
+"deps" -> { "opencv" }
+"mode" -> "github"
+"github_url" -> "https://github.com/rmsalinas/DBow3"
+)

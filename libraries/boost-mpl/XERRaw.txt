@@ -1,0 +1,6 @@
+(
+"target" -> "boost-mpl"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-core"; "boost-headers"; "boost-predef"; "boost-preprocessor"; "boost-type-traits"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/mpl"
+)

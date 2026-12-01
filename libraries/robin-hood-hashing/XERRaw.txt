@@ -1,0 +1,6 @@
+(
+"target" -> "robin-hood-hashing"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/martinus/robin-hood-hashing"
+)

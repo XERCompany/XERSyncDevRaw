@@ -1,0 +1,6 @@
+(
+"target" -> "ppconsul"
+"deps" -> { "b64"; "boost-fusion"; "boost-mpl"; "boost-optional"; "boost-preprocessor"; "boost-variant"; "curl"; "json11" }
+"mode" -> "github"
+"github_url" -> "https://github.com/oliora/ppconsul"
+)

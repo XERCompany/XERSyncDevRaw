@@ -1,0 +1,6 @@
+(
+"target" -> "bext-text"
+"deps" -> { "boost" }
+"mode" -> "github"
+"github_url" -> "https://github.com/tzlaine/text"
+)

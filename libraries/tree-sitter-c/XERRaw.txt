@@ -1,0 +1,6 @@
+(
+"target" -> "tree-sitter-c"
+"deps" -> { "tree-sitter" }
+"mode" -> "github"
+"github_url" -> "https://github.com/tree-sitter/tree-sitter-c"
+)

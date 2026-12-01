@@ -1,0 +1,6 @@
+(
+"target" -> "eipscanner"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/nimbuscontrols/EIPScanner"
+)

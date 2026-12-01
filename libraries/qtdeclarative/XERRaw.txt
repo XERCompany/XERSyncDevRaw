@@ -1,0 +1,5 @@
+(
+"target" -> "qtdeclarative"
+"deps" -> { "qtbase"; "qtlanguageserver"; "qtshadertools"; "qtsvg" }
+"mode" -> "unknown"
+)

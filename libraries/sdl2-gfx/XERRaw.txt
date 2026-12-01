@@ -1,0 +1,6 @@
+(
+"target" -> "sdl2-gfx"
+"deps" -> { "sdl2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ferzkopp/SDL2_gfx"
+)

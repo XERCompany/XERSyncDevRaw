@@ -1,0 +1,6 @@
+(
+"target" -> "tvision"
+"deps" -> { "ncurses" }
+"mode" -> "github"
+"github_url" -> "https://github.com/magiblot/tvision"
+)

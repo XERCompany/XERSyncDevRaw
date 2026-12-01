@@ -1,0 +1,6 @@
+(
+"target" -> "botan"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/randombit/botan"
+)

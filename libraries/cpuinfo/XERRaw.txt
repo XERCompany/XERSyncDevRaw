@@ -1,0 +1,6 @@
+(
+"target" -> "cpuinfo"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/pytorch/cpuinfo"
+)

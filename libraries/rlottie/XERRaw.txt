@@ -1,0 +1,6 @@
+(
+"target" -> "rlottie"
+"deps" -> { "rapidjson" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Samsung/rlottie"
+)

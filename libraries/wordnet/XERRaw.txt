@@ -1,0 +1,6 @@
+(
+"target" -> "wordnet"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://wordnetcode.princeton.edu/${VERSION}/WordNet-${VERSION}.tar.gz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libqcow"
+"deps" -> { "gettext"; "openssl"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://github.com/libyal/libqcow/releases/download/${LIB_VERSION}/${LIB_FILENAME}"
+)

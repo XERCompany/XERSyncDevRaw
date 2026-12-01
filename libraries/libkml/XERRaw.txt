@@ -1,0 +1,6 @@
+(
+"target" -> "libkml"
+"deps" -> { "boost-smart-ptr"; "expat"; "minizip"; "uriparser"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libkml/libkml"
+)

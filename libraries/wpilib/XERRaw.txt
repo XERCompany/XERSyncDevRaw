@@ -1,0 +1,6 @@
+(
+"target" -> "wpilib"
+"deps" -> { "eigen3"; "fmt"; "libuv" }
+"mode" -> "github"
+"github_url" -> "https://github.com/wpilibsuite/allwpilib"
+)

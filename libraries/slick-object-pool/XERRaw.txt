@@ -1,0 +1,6 @@
+(
+"target" -> "slick-object-pool"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/SlickQuant/slick-object-pool"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libressl"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/${PORT}-${VERSION}.tar.gz"
+)

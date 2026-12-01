@@ -1,0 +1,6 @@
+(
+"target" -> "gtk3"
+"deps" -> { "at-spi2-atk"; "atk"; "cairo"; "gdk-pixbuf"; "gettext-libintl"; "glib"; "libepoxy"; "libxi"; "libxrandr"; "pango" }
+"mode" -> "tarball"
+"url" -> "https://download.gnome.org/sources/gtk/${VERSION_MAJOR_MINOR}/gtk-${VERSION}.tar.xz"
+)

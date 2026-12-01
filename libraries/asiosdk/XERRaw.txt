@@ -1,0 +1,6 @@
+(
+"target" -> "asiosdk"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://download.steinberg.net/sdk_downloads/ASIO-SDK_2.3.4_2025-10-15.zip"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "fmem"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/c-libs/fmem"
+)

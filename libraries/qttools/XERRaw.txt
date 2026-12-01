@@ -1,0 +1,6 @@
+(
+"target" -> "qttools"
+"deps" -> { "qtbase" }
+"mode" -> "tarball"
+"url" -> "https://code.qt.io/playground/qlitehtml.git"
+)

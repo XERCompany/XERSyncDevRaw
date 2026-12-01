@@ -1,0 +1,6 @@
+(
+"target" -> "reaction"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/lumia431/reaction"
+)

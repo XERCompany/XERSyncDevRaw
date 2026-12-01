@@ -1,0 +1,6 @@
+(
+"target" -> "meschach"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://homepage.math.uiowa.edu/~dstewart/meschach/mesch12b.tar.gz"
+)

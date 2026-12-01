@@ -1,0 +1,6 @@
+(
+"target" -> "libyaml"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/yaml/libyaml"
+)

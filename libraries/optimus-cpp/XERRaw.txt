@@ -1,0 +1,6 @@
+(
+"target" -> "optimus-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/kafeg/optimus-cpp"
+)

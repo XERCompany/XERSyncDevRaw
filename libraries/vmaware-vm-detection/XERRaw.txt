@@ -1,0 +1,6 @@
+(
+"target" -> "vmaware-vm-detection"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/kernelwernel/VMAware"
+)

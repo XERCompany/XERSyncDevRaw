@@ -1,0 +1,6 @@
+(
+"target" -> "pcapplusplus"
+"deps" -> { "libpcap"; "winpcap" }
+"mode" -> "github"
+"github_url" -> "https://github.com/seladb/PcapPlusPlus"
+)

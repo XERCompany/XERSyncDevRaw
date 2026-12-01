@@ -1,0 +1,6 @@
+(
+"target" -> "stronk"
+"deps" -> { "boost-type-index" }
+"mode" -> "github"
+"github_url" -> "https://github.com/twig-energy/stronk"
+)

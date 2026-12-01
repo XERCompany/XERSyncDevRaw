@@ -1,0 +1,6 @@
+(
+"target" -> "kubernetes"
+"deps" -> { "curl"; "libwebsockets"; "libyaml"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/kubernetes-client/c"
+)

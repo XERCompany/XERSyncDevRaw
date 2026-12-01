@@ -1,0 +1,6 @@
+(
+"target" -> "lexilla"
+"deps" -> { "scintilla" }
+"mode" -> "tarball"
+"url" -> "https://www.scintilla.org/lexilla546.zip"
+)

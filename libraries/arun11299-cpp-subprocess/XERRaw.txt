@@ -1,0 +1,6 @@
+(
+"target" -> "arun11299-cpp-subprocess"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/arun11299/cpp-subprocess"
+)

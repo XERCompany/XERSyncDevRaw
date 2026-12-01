@@ -1,0 +1,6 @@
+(
+"target" -> "kf5notifications"
+"deps" -> { "ecm"; "kf5config"; "kf5coreaddons"; "kf5windowsystem"; "libcanberra"; "libsnoretoast"; "qt5-androidextras"; "qt5-base"; "qt5-macextras"; "qt5-tools"; "qt5-x11extras" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/knotifications"
+)

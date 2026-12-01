@@ -1,0 +1,6 @@
+(
+"target" -> "crfsuite"
+"deps" -> { "liblbfgs" }
+"mode" -> "github"
+"github_url" -> "https://github.com/chokkan/crfsuite"
+)

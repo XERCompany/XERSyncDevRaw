@@ -1,0 +1,6 @@
+(
+"target" -> "dbus-cxx"
+"deps" -> { "libsigcpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/dbus-cxx/dbus-cxx"
+)

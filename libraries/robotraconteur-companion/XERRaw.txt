@@ -1,0 +1,6 @@
+(
+"target" -> "robotraconteur-companion"
+"deps" -> { "eigen3"; "opencv"; "robotraconteur"; "yaml-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/robotraconteur/robotraconteur_companion"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "fawdlstty-libfv"
+"deps" -> { "asio"; "fmt"; "gzip-hpp"; "nlohmann-json"; "openssl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/fawdlstty/libfv"
+)

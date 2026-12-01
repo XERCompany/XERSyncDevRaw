@@ -1,0 +1,5 @@
+(
+"target" -> "gz-utils"
+"deps" -> { "gz-cmake"; "spdlog" }
+"mode" -> "unknown"
+)

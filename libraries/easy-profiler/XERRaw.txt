@@ -1,0 +1,6 @@
+(
+"target" -> "easy-profiler"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/yse/easy_profiler"
+)

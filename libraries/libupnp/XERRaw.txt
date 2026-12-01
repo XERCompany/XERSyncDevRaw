@@ -1,0 +1,6 @@
+(
+"target" -> "libupnp"
+"deps" -> { "pthreads" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pupnp/pupnp"
+)

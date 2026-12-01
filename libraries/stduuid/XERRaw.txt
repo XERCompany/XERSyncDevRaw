@@ -1,0 +1,6 @@
+(
+"target" -> "stduuid"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mariusbancila/stduuid"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "arrayfire"
+"deps" -> { "boost-compute"; "boost-stacktrace"; "glad"; "intel-mkl"; "spdlog" }
+"mode" -> "github"
+"github_url" -> "https://github.com/arrayfire/arrayfire"
+)

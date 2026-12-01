@@ -1,0 +1,6 @@
+(
+"target" -> "flint"
+"deps" -> { "gettimeofday"; "gmp"; "mpfr"; "pthreads" }
+"mode" -> "github"
+"github_url" -> "https://github.com/flintlib/flint"
+)

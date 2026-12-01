@@ -1,0 +1,6 @@
+(
+"target" -> "cmark-gfm"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/github/cmark-gfm"
+)

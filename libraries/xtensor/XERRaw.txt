@@ -1,0 +1,6 @@
+(
+"target" -> "xtensor"
+"deps" -> { "nlohmann-json"; "xtl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/xtensor-stack/xtensor"
+)

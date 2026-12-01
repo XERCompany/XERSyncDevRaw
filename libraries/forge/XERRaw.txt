@@ -1,0 +1,6 @@
+(
+"target" -> "forge"
+"deps" -> { "boost-container-hash"; "fontconfig"; "freetype"; "glad"; "glfw3"; "glm" }
+"mode" -> "github"
+"github_url" -> "https://github.com/arrayfire/forge"
+)

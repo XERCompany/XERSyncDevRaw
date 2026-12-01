@@ -1,0 +1,6 @@
+(
+"target" -> "cdt"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/artem-ogre/CDT"
+)

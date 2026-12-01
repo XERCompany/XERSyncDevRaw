@@ -1,0 +1,6 @@
+(
+"target" -> "kenlm"
+"deps" -> { "boost-interprocess"; "boost-program-options"; "boost-ptr-container"; "boost-system"; "boost-test"; "boost-thread"; "bzip2"; "double-conversion"; "liblzma"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/kpu/kenlm"
+)

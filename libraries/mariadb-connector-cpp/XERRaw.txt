@@ -1,0 +1,6 @@
+(
+"target" -> "mariadb-connector-cpp"
+"deps" -> { "libmariadb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mariadb-corporation/mariadb-connector-cpp"
+)

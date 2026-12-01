@@ -1,0 +1,6 @@
+(
+"target" -> "libphonenumber"
+"deps" -> { "abseil"; "boost-date-time"; "boost-system"; "boost-thread"; "icu"; "protobuf"; "re2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/libphonenumber"
+)

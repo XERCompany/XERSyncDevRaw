@@ -1,0 +1,6 @@
+(
+"target" -> "magma"
+"deps" -> { "blas"; "cuda"; "lapack" }
+"mode" -> "tarball"
+"url" -> "https://icl.utk.edu/projectsfiles/magma/downloads/magma-${VERSION}.tar.gz"
+)

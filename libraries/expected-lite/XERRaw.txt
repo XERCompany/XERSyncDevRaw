@@ -1,0 +1,6 @@
+(
+"target" -> "expected-lite"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/martinmoene/expected-lite"
+)

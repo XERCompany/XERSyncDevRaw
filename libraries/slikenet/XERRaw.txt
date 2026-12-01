@@ -1,0 +1,6 @@
+(
+"target" -> "slikenet"
+"deps" -> { "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SLikeSoft/SLikeNet"
+)

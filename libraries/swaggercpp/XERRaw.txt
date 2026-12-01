@@ -1,0 +1,6 @@
+(
+"target" -> "swaggercpp"
+"deps" -> { "cpp-httplib"; "nlohmann-json"; "yaml-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/stescobedo92/swagger-cpp"
+)

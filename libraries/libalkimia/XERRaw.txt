@@ -1,0 +1,6 @@
+(
+"target" -> "libalkimia"
+"deps" -> { "ecm"; "gmp"; "kf5completion"; "kf5config"; "kf5coreaddons"; "kf5i18n"; "kf5iconthemes"; "kf5kio"; "kf5newstuff"; "kf5textwidgets"; "kf5xmlgui"; "qt5-base"; "qt5-declarative"; "qt5-tools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/alkimia"
+)

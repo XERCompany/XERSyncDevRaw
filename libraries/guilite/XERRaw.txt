@@ -1,0 +1,6 @@
+(
+"target" -> "guilite"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/idea4good/GuiLite"
+)

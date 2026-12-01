@@ -1,0 +1,6 @@
+(
+"target" -> "alembic"
+"deps" -> { "imath" }
+"mode" -> "github"
+"github_url" -> "https://github.com/alembic/alembic"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "drlibs"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mackron/dr_libs"
+)

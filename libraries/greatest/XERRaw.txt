@@ -1,0 +1,6 @@
+(
+"target" -> "greatest"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/silentbicycle/greatest"
+)

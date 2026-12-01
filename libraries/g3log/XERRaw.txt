@@ -1,0 +1,6 @@
+(
+"target" -> "g3log"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/KjellKod/g3log"
+)

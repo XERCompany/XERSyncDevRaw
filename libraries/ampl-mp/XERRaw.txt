@@ -1,0 +1,6 @@
+(
+"target" -> "ampl-mp"
+"deps" -> { "ampl-asl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ampl/mp"
+)

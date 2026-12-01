@@ -1,0 +1,6 @@
+(
+"target" -> "mlpack"
+"deps" -> { "armadillo"; "cereal"; "ensmallen"; "stb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mlpack/mlpack"
+)

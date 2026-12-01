@@ -1,0 +1,6 @@
+(
+"target" -> "brpc"
+"deps" -> { "gflags"; "glog"; "leveldb"; "openssl"; "protobuf"; "thrift" }
+"mode" -> "github"
+"github_url" -> "https://github.com/apache/brpc"
+)

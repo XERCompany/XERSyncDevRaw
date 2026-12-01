@@ -1,0 +1,6 @@
+(
+"target" -> "vlpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/vczh-libraries/Release"
+)

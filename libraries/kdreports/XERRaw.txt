@@ -1,0 +1,6 @@
+(
+"target" -> "kdreports"
+"deps" -> { "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDAB/KDReports"
+)

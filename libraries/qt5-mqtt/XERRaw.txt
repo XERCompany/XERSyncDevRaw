@@ -1,0 +1,6 @@
+(
+"target" -> "qt5-mqtt"
+"deps" -> { "qt5-base" }
+"mode" -> "github"
+"github_url" -> "https://github.com/qt/qtmqtt"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "cryptopp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/abdes/cryptopp-cmake"
+)

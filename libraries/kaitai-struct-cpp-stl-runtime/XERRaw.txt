@@ -1,0 +1,6 @@
+(
+"target" -> "kaitai-struct-cpp-stl-runtime"
+"deps" -> { "libiconv"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/kaitai-io/kaitai_struct_cpp_stl_runtime"
+)

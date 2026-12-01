@@ -1,0 +1,6 @@
+(
+"target" -> "nnpack"
+"deps" -> { "cpuinfo"; "fp16"; "fxdiv"; "psimd"; "pthreadpool" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Maratyszcza/nnpack"
+)

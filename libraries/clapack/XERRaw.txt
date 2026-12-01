@@ -1,0 +1,6 @@
+(
+"target" -> "clapack"
+"deps" -> { "blas" }
+"mode" -> "tarball"
+"url" -> "https://www.netlib.org/clapack/clapack-3.2.1-CMAKE.tgz"
+)

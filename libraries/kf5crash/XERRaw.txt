@@ -1,0 +1,6 @@
+(
+"target" -> "kf5crash"
+"deps" -> { "ecm"; "kf5coreaddons"; "kf5windowsystem"; "qt5-x11extras" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kcrash"
+)

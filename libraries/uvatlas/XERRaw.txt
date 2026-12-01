@@ -1,0 +1,6 @@
+(
+"target" -> "uvatlas"
+"deps" -> { "directx-headers"; "directxmath"; "ms-gdkx" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Microsoft/UVAtlas"
+)

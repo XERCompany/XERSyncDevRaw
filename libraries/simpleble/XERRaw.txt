@@ -1,0 +1,6 @@
+(
+"target" -> "simpleble"
+"deps" -> { "dbus"; "fmt"; "nanopb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/OpenBluetoothToolbox/SimpleBLE"
+)

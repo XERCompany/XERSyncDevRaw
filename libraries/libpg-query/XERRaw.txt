@@ -1,0 +1,6 @@
+(
+"target" -> "libpg-query"
+"deps" -> { "protobuf-c"; "xxhash" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pganalyze/libpg_query"
+)

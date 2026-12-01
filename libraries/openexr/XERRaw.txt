@@ -1,0 +1,6 @@
+(
+"target" -> "openexr"
+"deps" -> { "imath"; "libdeflate"; "openjph"; "zstd" }
+"mode" -> "github"
+"github_url" -> "https://github.com/AcademySoftwareFoundation/openexr"
+)

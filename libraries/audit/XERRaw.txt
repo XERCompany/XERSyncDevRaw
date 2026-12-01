@@ -1,0 +1,6 @@
+(
+"target" -> "audit"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/linux-audit/audit-userspace"
+)

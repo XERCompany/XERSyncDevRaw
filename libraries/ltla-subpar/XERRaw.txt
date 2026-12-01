@@ -1,0 +1,6 @@
+(
+"target" -> "ltla-subpar"
+"deps" -> { "ltla-sanisizer" }
+"mode" -> "github"
+"github_url" -> "https://github.com/LTLA/subpar"
+)

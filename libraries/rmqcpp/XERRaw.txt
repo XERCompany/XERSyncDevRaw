@@ -1,0 +1,6 @@
+(
+"target" -> "rmqcpp"
+"deps" -> { "bde"; "boost-asio"; "boost-iostreams"; "gtest"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/bloomberg/rmqcpp"
+)

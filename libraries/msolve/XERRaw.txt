@@ -1,0 +1,6 @@
+(
+"target" -> "msolve"
+"deps" -> { "flint"; "gmp"; "mpfr" }
+"mode" -> "github"
+"github_url" -> "https://github.com/algebraic-solving/msolve"
+)

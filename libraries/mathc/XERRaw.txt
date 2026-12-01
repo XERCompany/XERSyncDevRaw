@@ -1,0 +1,6 @@
+(
+"target" -> "mathc"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/felselva/mathc"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "logme"
+"deps" -> { "jsoncpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/efmsoft/logme"
+)

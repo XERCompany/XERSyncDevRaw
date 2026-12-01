@@ -1,0 +1,6 @@
+(
+"target" -> "slick-net"
+"deps" -> { "boost-asio"; "boost-beast"; "boost-context"; "boost-system"; "openssl"; "slick-dynamic-buffer"; "slick-queue"; "slick-stream-buffer"; "slick-stream-buffer-multiplexer" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SlickQuant/slick-net"
+)

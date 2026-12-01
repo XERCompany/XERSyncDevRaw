@@ -1,0 +1,6 @@
+(
+"target" -> "odbccpp"
+"deps" -> { "unixodbc" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SAP/odbc-cpp-wrapper"
+)

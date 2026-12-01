@@ -1,0 +1,6 @@
+(
+"target" -> "aui-toolbox"
+"deps" -> { "fmt"; "glm"; "libbacktrace"; "libnsgif"; "libwebp"; "lunasvg"; "minizip"; "openssl"; "range-v3"; "stb"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/aui-framework/aui"
+)

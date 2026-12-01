@@ -1,0 +1,6 @@
+(
+"target" -> "x509cert-banned"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/x509cert/banned"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "polkit-qt-1"
+"deps" -> { "glib"; "polkit"; "qtbase" }
+"mode" -> "gitlab"
+"url" -> "https://invent.kde.org/libraries/polkit-qt-1"
+)

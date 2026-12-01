@@ -1,0 +1,6 @@
+(
+"target" -> "cubeb"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mozilla/cubeb"
+)

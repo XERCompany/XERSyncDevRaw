@@ -1,0 +1,6 @@
+(
+"target" -> "boost-chrono"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-core"; "boost-headers"; "boost-integer"; "boost-move"; "boost-mpl"; "boost-predef"; "boost-ratio"; "boost-system"; "boost-throw-exception"; "boost-type-traits"; "boost-typeof"; "boost-utility"; "boost-winapi" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/chrono"
+)

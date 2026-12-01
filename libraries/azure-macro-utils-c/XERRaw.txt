@@ -1,0 +1,6 @@
+(
+"target" -> "azure-macro-utils-c"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Azure/azure-macro-utils-c"
+)

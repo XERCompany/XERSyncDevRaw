@@ -1,0 +1,6 @@
+(
+"target" -> "opencascade"
+"deps" -> { "angle"; "fontconfig"; "freetype"; "opengl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Open-Cascade-SAS/OCCT"
+)

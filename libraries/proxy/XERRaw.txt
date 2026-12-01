@@ -1,0 +1,6 @@
+(
+"target" -> "proxy"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ngcpp/proxy"
+)

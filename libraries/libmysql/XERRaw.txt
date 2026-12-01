@@ -1,0 +1,6 @@
+(
+"target" -> "libmysql"
+"deps" -> { "boost-algorithm"; "boost-functional"; "boost-geometry"; "boost-graph"; "boost-optional"; "lz4"; "ncurses"; "openssl"; "rapidjson"; "zlib"; "zstd" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mysql/mysql-server"
+)

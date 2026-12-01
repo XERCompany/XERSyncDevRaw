@@ -1,0 +1,6 @@
+(
+"target" -> "anyrpc"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/sgieseking/anyrpc"
+)

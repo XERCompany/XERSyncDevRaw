@@ -1,0 +1,6 @@
+(
+"target" -> "python3"
+"deps" -> { "bzip2"; "expat"; "gettext-libintl"; "libb2"; "libffi"; "libiconv"; "liblzma"; "libuuid"; "mpdecimal"; "openssl"; "sqlite3"; "zlib"; "zstd" }
+"mode" -> "github"
+"github_url" -> "https://github.com/python/cpython"
+)

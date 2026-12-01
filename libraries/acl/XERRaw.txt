@@ -1,0 +1,6 @@
+(
+"target" -> "acl"
+"deps" -> { "attr" }
+"mode" -> "tarball"
+"url" -> "http://download.savannah.nongnu.org/releases/acl/acl-${VERSION}.tar.xz"
+)

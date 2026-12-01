@@ -1,0 +1,6 @@
+(
+"target" -> "umock-c"
+"deps" -> { "azure-macro-utils-c" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Azure/umock-c"
+)

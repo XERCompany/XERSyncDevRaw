@@ -1,0 +1,6 @@
+(
+"target" -> "fbgemm"
+"deps" -> { "asmjit"; "cpuinfo" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pytorch/fbgemm"
+)

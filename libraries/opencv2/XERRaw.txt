@@ -1,0 +1,6 @@
+(
+"target" -> "opencv2"
+"deps" -> { "eigen3"; "libjpeg-turbo"; "libpng"; "tiff"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/opencv/opencv"
+)

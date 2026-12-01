@@ -1,0 +1,6 @@
+(
+"target" -> "libuv"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/libuv/libuv"
+)

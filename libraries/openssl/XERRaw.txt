@@ -1,0 +1,6 @@
+(
+"target" -> "openssl"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/openssl/openssl"
+)

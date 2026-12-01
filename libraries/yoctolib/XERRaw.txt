@@ -1,0 +1,6 @@
+(
+"target" -> "yoctolib"
+"deps" -> { "libusb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/yoctopuce/yoctolib_cpp"
+)

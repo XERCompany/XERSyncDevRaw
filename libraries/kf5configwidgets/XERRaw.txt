@@ -1,0 +1,6 @@
+(
+"target" -> "kf5configwidgets"
+"deps" -> { "ecm"; "kf5auth"; "kf5codecs"; "kf5config"; "kf5coreaddons"; "kf5guiaddons"; "kf5i18n"; "kf5widgetsaddons"; "qt5-base"; "qt5-tools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kconfigwidgets"
+)

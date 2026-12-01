@@ -1,0 +1,6 @@
+(
+"target" -> "modp-base64"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/client9/stringencoders"
+)

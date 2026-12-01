@@ -1,0 +1,6 @@
+(
+"target" -> "unordered-dense"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/martinus/unordered_dense"
+)

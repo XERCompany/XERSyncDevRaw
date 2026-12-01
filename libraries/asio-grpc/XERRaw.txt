@@ -1,0 +1,6 @@
+(
+"target" -> "asio-grpc"
+"deps" -> { "grpc" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Tradias/asio-grpc"
+)

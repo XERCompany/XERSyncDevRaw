@@ -1,0 +1,6 @@
+(
+"target" -> "icu"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/unicode-org/icu/releases/download/release-${VERSION}/icu4c-${VERSION}-sources.tgz"
+)

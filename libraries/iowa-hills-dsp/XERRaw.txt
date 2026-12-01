@@ -1,0 +1,6 @@
+(
+"target" -> "iowa-hills-dsp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/hayguen/iowahills_dsp"
+)

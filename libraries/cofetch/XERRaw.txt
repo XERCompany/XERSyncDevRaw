@@ -1,0 +1,6 @@
+(
+"target" -> "cofetch"
+"deps" -> { "asio"; "curl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SSARCandy/cofetch"
+)

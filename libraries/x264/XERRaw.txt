@@ -1,0 +1,6 @@
+(
+"target" -> "x264"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://code.videolan.org/videolan/x264"
+)

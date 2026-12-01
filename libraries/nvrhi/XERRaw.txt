@@ -1,0 +1,6 @@
+(
+"target" -> "nvrhi"
+"deps" -> { "directx-headers"; "vulkan-headers" }
+"mode" -> "github"
+"github_url" -> "https://github.com/NVIDIA-RTX/NVRHI"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "mathgl"
+"deps" -> { "getopt"; "libjpeg-turbo"; "libpng"; "opengl"; "zlib" }
+"mode" -> "unknown"
+)

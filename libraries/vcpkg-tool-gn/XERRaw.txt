@@ -1,0 +1,5 @@
+(
+"target" -> "vcpkg-tool-gn"
+"deps" -> {  }
+"mode" -> "unknown"
+)

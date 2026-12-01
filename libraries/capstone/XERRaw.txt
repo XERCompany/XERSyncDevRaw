@@ -1,0 +1,6 @@
+(
+"target" -> "capstone"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/capstone-engine/capstone"
+)

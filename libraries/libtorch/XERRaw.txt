@@ -1,0 +1,6 @@
+(
+"target" -> "libtorch"
+"deps" -> { "blas"; "concurrentqueue"; "cpp-httplib"; "cpuinfo"; "eigen3"; "fbgemm"; "flatbuffers"; "fmt"; "fp16"; "kineto"; "kleidiai"; "lapack"; "mimalloc"; "nlohmann-json"; "nnpack"; "onnx"; "opencl"; "pocketfft"; "protobuf"; "pthreadpool"; "pybind11"; "sleef" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pytorch/pytorch"
+)

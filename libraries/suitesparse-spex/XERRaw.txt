@@ -1,0 +1,6 @@
+(
+"target" -> "suitesparse-spex"
+"deps" -> { "gmp"; "mpfr"; "suitesparse-amd"; "suitesparse-colamd"; "suitesparse-config" }
+"mode" -> "github"
+"github_url" -> "https://github.com/DrTimothyAldenDavis/SuiteSparse"
+)

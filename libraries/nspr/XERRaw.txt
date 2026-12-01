@@ -1,0 +1,6 @@
+(
+"target" -> "nspr"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://releases.mozilla.org/pub/nspr/releases/v${VERSION}/src/nspr-${VERSION}.tar.gz"
+)

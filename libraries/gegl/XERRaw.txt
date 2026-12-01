@@ -1,0 +1,6 @@
+(
+"target" -> "gegl"
+"deps" -> { "babl"; "json-glib"; "libjpeg-turbo"; "libpng" }
+"mode" -> "tarball"
+"url" -> "https://download.gimp.org/pub/gegl/${VERSION_MAJOR_MINOR}/gegl-${VERSION}.tar.xz"
+)

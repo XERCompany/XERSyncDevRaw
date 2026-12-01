@@ -1,0 +1,6 @@
+(
+"target" -> "boost-container"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-headers"; "boost-intrusive"; "boost-move" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/container"
+)

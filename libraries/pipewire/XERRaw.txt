@@ -1,0 +1,6 @@
+(
+"target" -> "pipewire"
+"deps" -> { "glib" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/pipewire/pipewire"
+)

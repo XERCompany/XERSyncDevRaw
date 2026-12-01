@@ -1,0 +1,6 @@
+(
+"target" -> "boost-locale"
+"deps" -> { "boost-assert"; "boost-charconv"; "boost-cmake"; "boost-config"; "boost-core"; "boost-headers"; "boost-iterator"; "boost-predef"; "boost-thread"; "libiconv" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/locale"
+)

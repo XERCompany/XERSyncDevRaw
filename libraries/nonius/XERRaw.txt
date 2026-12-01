@@ -1,0 +1,6 @@
+(
+"target" -> "nonius"
+"deps" -> { "boost-algorithm"; "boost-lexical-cast"; "boost-math" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libnonius/nonius"
+)

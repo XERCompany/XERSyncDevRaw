@@ -1,0 +1,6 @@
+(
+"target" -> "bshoshany-thread-pool"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/bshoshany/thread-pool"
+)

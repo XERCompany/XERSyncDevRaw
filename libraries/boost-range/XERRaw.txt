@@ -1,0 +1,6 @@
+(
+"target" -> "boost-range"
+"deps" -> { "boost-array"; "boost-assert"; "boost-cmake"; "boost-concept-check"; "boost-config"; "boost-container-hash"; "boost-conversion"; "boost-core"; "boost-detail"; "boost-headers"; "boost-iterator"; "boost-mpl"; "boost-optional"; "boost-preprocessor"; "boost-regex"; "boost-tuple"; "boost-type-traits"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/range"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "boost-python"
+"deps" -> { "boost-align"; "boost-bind"; "boost-cmake"; "boost-config"; "boost-conversion"; "boost-core"; "boost-detail"; "boost-foreach"; "boost-function"; "boost-graph"; "boost-headers"; "boost-integer"; "boost-iterator"; "boost-lexical-cast"; "boost-mpl"; "boost-numeric-conversion"; "boost-preprocessor"; "boost-property-map"; "boost-smart-ptr"; "boost-static-assert"; "boost-tuple"; "boost-type-traits"; "boost-utility"; "python3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/python"
+)

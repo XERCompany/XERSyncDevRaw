@@ -1,0 +1,6 @@
+(
+"target" -> "linmath"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/datenwolf/linmath.h"
+)

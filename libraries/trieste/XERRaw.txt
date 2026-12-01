@@ -1,0 +1,6 @@
+(
+"target" -> "trieste"
+"deps" -> { "cli11" }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/Trieste"
+)

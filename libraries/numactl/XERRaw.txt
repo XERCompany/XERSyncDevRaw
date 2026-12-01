@@ -1,0 +1,6 @@
+(
+"target" -> "numactl"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/numactl/numactl"
+)

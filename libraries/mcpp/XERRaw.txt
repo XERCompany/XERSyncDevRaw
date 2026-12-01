@@ -1,0 +1,6 @@
+(
+"target" -> "mcpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/zeroc-ice/mcpp"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "aws-c-cal"
+"deps" -> { "aws-c-common"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/awslabs/aws-c-cal"
+)

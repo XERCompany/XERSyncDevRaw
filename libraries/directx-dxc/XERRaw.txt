@@ -1,0 +1,6 @@
+(
+"target" -> "directx-dxc"
+"deps" -> { "zlib" }
+"mode" -> "tarball"
+"url" -> "https://github.com/microsoft/DirectXShaderCompiler/releases/download/${DIRECTX_DXC_TAG}/linux_dxc_${DIRECTX_DXC_VERSION_WSL}.x86_x64.tar.gz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "jsmn"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/zserge/jsmn"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "concurrentqueue"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/cameron314/concurrentqueue"
+)

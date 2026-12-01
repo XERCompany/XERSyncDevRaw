@@ -1,0 +1,6 @@
+(
+"target" -> "libeventheader-tracepoint"
+"deps" -> { "libtracepoint" }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/LinuxTracepoints"
+)

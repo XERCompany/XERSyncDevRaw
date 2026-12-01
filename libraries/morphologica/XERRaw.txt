@@ -1,0 +1,6 @@
+(
+"target" -> "morphologica"
+"deps" -> { "armadillo"; "egl"; "freeglut"; "freetype"; "glfw3"; "hdf5"; "nlohmann-json"; "opengl"; "rapidxml" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ABRG-Models/morphologica"
+)

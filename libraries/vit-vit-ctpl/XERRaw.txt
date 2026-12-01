@@ -1,0 +1,6 @@
+(
+"target" -> "vit-vit-ctpl"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/vit-vit/ctpl"
+)

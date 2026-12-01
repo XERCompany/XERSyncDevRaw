@@ -1,0 +1,6 @@
+(
+"target" -> "turbobase64"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/powturbo/Turbo-Base64"
+)

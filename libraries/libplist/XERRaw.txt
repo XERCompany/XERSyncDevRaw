@@ -1,0 +1,6 @@
+(
+"target" -> "libplist"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/libimobiledevice/libplist"
+)

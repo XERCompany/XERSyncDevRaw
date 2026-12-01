@@ -1,0 +1,6 @@
+(
+"target" -> "glibmm"
+"deps" -> { "gettext"; "glib"; "libffi"; "libiconv"; "libsigcpp"; "pcre"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://ftp.gnome.org/pub/GNOME/sources/glibmm/${GLIBMM_MAJOR_MINOR}/glibmm-${VERSION}.tar.xz"
+)

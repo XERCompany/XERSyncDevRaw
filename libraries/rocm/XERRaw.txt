@@ -1,0 +1,5 @@
+(
+"target" -> "rocm"
+"deps" -> {  }
+"mode" -> "unknown"
+)

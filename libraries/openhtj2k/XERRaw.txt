@@ -1,0 +1,6 @@
+(
+"target" -> "openhtj2k"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/osamu620/OpenHTJ2K"
+)

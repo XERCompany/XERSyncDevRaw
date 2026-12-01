@@ -1,0 +1,6 @@
+(
+"target" -> "discord-game-sdk"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://dl-game-sdk.discordapp.net/3.2.1/discord_game_sdk.zip"
+)

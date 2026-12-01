@@ -1,0 +1,6 @@
+(
+"target" -> "hikogui"
+"deps" -> { "glslang"; "shaderc"; "vulkan"; "vulkan-memory-allocator" }
+"mode" -> "github"
+"github_url" -> "https://github.com/hikogui/hikogui"
+)

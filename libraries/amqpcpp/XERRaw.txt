@@ -1,0 +1,6 @@
+(
+"target" -> "amqpcpp"
+"deps" -> { "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/CopernicaMarketingSoftware/AMQP-CPP"
+)

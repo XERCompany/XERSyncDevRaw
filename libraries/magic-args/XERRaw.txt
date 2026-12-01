@@ -1,0 +1,6 @@
+(
+"target" -> "magic-args"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/fredemmott/magic_args"
+)

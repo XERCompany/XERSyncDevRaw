@@ -1,0 +1,6 @@
+(
+"target" -> "libadlmidi"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Wohlstand/libADLMIDI"
+)

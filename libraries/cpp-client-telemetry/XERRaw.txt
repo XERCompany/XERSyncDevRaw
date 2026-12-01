@@ -1,0 +1,6 @@
+(
+"target" -> "cpp-client-telemetry"
+"deps" -> { "curl"; "nlohmann-json"; "sqlite3"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/cpp_client_telemetry"
+)

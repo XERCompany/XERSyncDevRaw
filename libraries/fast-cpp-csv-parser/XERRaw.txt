@@ -1,0 +1,6 @@
+(
+"target" -> "fast-cpp-csv-parser"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ben-strasser/fast-cpp-csv-parser"
+)

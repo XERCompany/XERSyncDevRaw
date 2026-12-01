@@ -1,0 +1,5 @@
+(
+"target" -> "qtquicktimeline"
+"deps" -> { "qtbase"; "qtdeclarative" }
+"mode" -> "unknown"
+)

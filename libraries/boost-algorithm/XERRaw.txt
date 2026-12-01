@@ -1,0 +1,6 @@
+(
+"target" -> "boost-algorithm"
+"deps" -> { "boost-array"; "boost-assert"; "boost-bind"; "boost-cmake"; "boost-concept-check"; "boost-config"; "boost-core"; "boost-exception"; "boost-function"; "boost-headers"; "boost-iterator"; "boost-mpl"; "boost-range"; "boost-regex"; "boost-throw-exception"; "boost-tuple"; "boost-type-traits"; "boost-unordered" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/algorithm"
+)

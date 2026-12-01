@@ -1,0 +1,6 @@
+(
+"target" -> "jbigkit"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://www.cl.cam.ac.uk/~mgk25/jbigkit/download/jbigkit-${JBIGKIT_VERSION}.tar.gz"
+)

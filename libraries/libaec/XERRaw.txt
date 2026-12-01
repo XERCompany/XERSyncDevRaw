@@ -1,0 +1,6 @@
+(
+"target" -> "libaec"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Deutsches-Klimarechenzentrum/libaec"
+)

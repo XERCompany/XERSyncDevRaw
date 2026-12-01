@@ -1,0 +1,6 @@
+(
+"target" -> "squirrel"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/albertodemichelis/squirrel"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "kineto"
+"deps" -> { "fmt" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pytorch/kineto"
+)

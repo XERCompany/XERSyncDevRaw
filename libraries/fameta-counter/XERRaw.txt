@@ -1,0 +1,6 @@
+(
+"target" -> "fameta-counter"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/falemagn/fameta-counter"
+)

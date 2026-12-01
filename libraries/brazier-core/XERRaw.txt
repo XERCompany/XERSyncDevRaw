@@ -1,0 +1,6 @@
+(
+"target" -> "brazier-core"
+"deps" -> { "boost-asio"; "boost-beast"; "boost-config"; "boost-filesystem"; "boost-system"; "boost-thread"; "brazier-logger"; "fmt"; "hiredis"; "nlohmann-json"; "openssl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/brazier-tech/brazier"
+)

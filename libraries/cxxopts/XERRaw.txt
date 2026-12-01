@@ -1,0 +1,6 @@
+(
+"target" -> "cxxopts"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/jarro2783/cxxopts"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "tre"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/laurikari/tre"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "pdal-dimbuilder"
+"deps" -> { "nlohmann-json"; "utfcpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/PDAL/PDAL"
+)

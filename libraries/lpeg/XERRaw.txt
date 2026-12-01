@@ -1,0 +1,6 @@
+(
+"target" -> "lpeg"
+"deps" -> { "lua" }
+"mode" -> "tarball"
+"url" -> "https://www.inf.puc-rio.br/~roberto/lpeg/lpeg-${VERSION}.tar.gz"
+)

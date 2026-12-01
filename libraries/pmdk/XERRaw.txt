@@ -1,0 +1,6 @@
+(
+"target" -> "pmdk"
+"deps" -> { "getopt" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pmem/pmdk"
+)

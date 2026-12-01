@@ -1,0 +1,6 @@
+(
+"target" -> "rsm-binary-io"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Ryan-rsm-McKenzie/binary_io"
+)

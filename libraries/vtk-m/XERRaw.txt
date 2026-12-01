@@ -1,0 +1,6 @@
+(
+"target" -> "vtk-m"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.kitware.com/vtk/vtk-m"
+)

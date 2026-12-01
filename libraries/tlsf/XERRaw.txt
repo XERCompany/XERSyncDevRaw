@@ -1,0 +1,6 @@
+(
+"target" -> "tlsf"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mattconte/tlsf"
+)

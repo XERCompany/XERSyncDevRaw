@@ -1,0 +1,6 @@
+(
+"target" -> "mongo-c-driver"
+"deps" -> { "libbson"; "utf8proc"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mongodb/mongo-c-driver"
+)

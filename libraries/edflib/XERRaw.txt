@@ -1,0 +1,6 @@
+(
+"target" -> "edflib"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/Teuniz/EDFlib"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "libdisasm"
+"deps" -> {  }
+"mode" -> "unknown"
+)

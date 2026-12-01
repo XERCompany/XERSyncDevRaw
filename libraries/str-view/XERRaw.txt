@@ -1,0 +1,6 @@
+(
+"target" -> "str-view"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/agl-alexglopez/str_view"
+)

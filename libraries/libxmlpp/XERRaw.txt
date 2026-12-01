@@ -1,0 +1,6 @@
+(
+"target" -> "libxmlpp"
+"deps" -> { "libxml2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libxmlplusplus/libxmlplusplus"
+)

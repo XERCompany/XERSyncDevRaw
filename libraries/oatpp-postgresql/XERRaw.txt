@@ -1,0 +1,6 @@
+(
+"target" -> "oatpp-postgresql"
+"deps" -> { "libpq"; "oatpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/oatpp/oatpp-postgresql"
+)

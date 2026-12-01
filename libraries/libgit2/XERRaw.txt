@@ -1,0 +1,6 @@
+(
+"target" -> "libgit2"
+"deps" -> { "http-parser"; "pcre"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libgit2/libgit2"
+)

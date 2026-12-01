@@ -1,0 +1,6 @@
+(
+"target" -> "wxwidgets"
+"deps" -> { "cairo"; "curl"; "expat"; "gtk3"; "libiconv"; "libjpeg-turbo"; "libpng"; "libsm"; "libwebp"; "nanosvg"; "opengl"; "pcre2"; "sdl2"; "tiff"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/wxWidgets/wxWidgets"
+)

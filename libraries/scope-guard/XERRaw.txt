@@ -1,0 +1,6 @@
+(
+"target" -> "scope-guard"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ricab/scope_guard"
+)

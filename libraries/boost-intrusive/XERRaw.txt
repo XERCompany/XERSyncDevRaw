@@ -1,0 +1,6 @@
+(
+"target" -> "boost-intrusive"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-headers"; "boost-move" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/intrusive"
+)

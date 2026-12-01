@@ -1,0 +1,6 @@
+(
+"target" -> "cppwinrt"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.nuget.org/api/v2/package/Microsoft.Windows.CppWinRT/${VERSION}"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "rmlui"
+"deps" -> { "freetype"; "itlib"; "robin-hood-hashing" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mikke89/RmlUi"
+)

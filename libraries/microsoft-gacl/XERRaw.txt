@@ -1,0 +1,6 @@
+(
+"target" -> "microsoft-gacl"
+"deps" -> { "directx-headers"; "directxmath"; "directxtex"; "zstd" }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/Game-Asset-Conditioning-Library"
+)

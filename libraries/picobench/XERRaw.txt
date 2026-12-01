@@ -1,0 +1,6 @@
+(
+"target" -> "picobench"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/iboB/picobench"
+)

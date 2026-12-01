@@ -1,0 +1,6 @@
+(
+"target" -> "pulseaudio"
+"deps" -> { "alsa"; "dbus"; "fftw3"; "glib"; "jack2"; "libatomic-ops"; "libiconv"; "libsndfile"; "openssl"; "soxr"; "speex" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pulseaudio/pulseaudio"
+)

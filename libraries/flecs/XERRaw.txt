@@ -1,0 +1,6 @@
+(
+"target" -> "flecs"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/SanderMertens/flecs"
+)

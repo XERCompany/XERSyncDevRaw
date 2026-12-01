@@ -1,0 +1,6 @@
+(
+"target" -> "lzfse"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/lzfse/lzfse"
+)

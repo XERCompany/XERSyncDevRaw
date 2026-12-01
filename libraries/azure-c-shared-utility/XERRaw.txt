@@ -1,0 +1,6 @@
+(
+"target" -> "azure-c-shared-utility"
+"deps" -> { "azure-macro-utils-c"; "curl"; "openssl"; "umock-c" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Azure/azure-c-shared-utility"
+)

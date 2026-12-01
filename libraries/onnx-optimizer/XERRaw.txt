@@ -1,0 +1,6 @@
+(
+"target" -> "onnx-optimizer"
+"deps" -> { "onnx" }
+"mode" -> "github"
+"github_url" -> "https://github.com/onnx/optimizer"
+)

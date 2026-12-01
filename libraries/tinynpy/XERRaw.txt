@@ -1,0 +1,6 @@
+(
+"target" -> "tinynpy"
+"deps" -> { "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/cdcseacave/TinyNPY"
+)

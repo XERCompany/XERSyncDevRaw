@@ -1,0 +1,6 @@
+(
+"target" -> "suitesparse-ldl"
+"deps" -> { "suitesparse-amd"; "suitesparse-config" }
+"mode" -> "github"
+"github_url" -> "https://github.com/DrTimothyAldenDavis/SuiteSparse"
+)

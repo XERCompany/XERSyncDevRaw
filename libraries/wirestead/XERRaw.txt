@@ -1,0 +1,6 @@
+(
+"target" -> "wirestead"
+"deps" -> { "boost-asio"; "boost-system"; "spdlog" }
+"mode" -> "github"
+"github_url" -> "https://github.com/wirestead/wirestead"
+)

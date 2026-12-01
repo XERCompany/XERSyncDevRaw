@@ -1,0 +1,6 @@
+(
+"target" -> "cminpack"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/devernay/cminpack"
+)

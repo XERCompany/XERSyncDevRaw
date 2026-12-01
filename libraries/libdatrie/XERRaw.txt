@@ -1,0 +1,6 @@
+(
+"target" -> "libdatrie"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/tlwg/libdatrie"
+)

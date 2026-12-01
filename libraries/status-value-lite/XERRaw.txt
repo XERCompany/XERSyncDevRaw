@@ -1,0 +1,6 @@
+(
+"target" -> "status-value-lite"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/martinmoene/status-value-lite"
+)

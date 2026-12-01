@@ -1,0 +1,6 @@
+(
+"target" -> "openvdb"
+"deps" -> { "blosc"; "boost-any"; "boost-date-time"; "boost-interprocess"; "boost-iostreams"; "boost-ptr-container"; "boost-system"; "boost-thread"; "boost-uuid"; "imath"; "openexr"; "tbb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/AcademySoftwareFoundation/openvdb"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "polkit"
+"deps" -> { "expat"; "glib"; "libxcrypt" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/polkit/polkit"
+)

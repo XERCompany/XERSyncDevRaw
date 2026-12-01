@@ -1,0 +1,6 @@
+(
+"target" -> "boost-openmethod"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-core"; "boost-dynamic-bitset"; "boost-headers"; "boost-mp11"; "boost-preprocessor"; "boost-smart-ptr" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/openmethod"
+)

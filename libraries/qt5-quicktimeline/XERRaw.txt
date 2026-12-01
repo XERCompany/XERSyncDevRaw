@@ -1,0 +1,5 @@
+(
+"target" -> "qt5-quicktimeline"
+"deps" -> { "qt5-base"; "qt5-declarative"; "qt5-imageformats" }
+"mode" -> "unknown"
+)

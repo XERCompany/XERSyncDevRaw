@@ -1,0 +1,6 @@
+(
+"target" -> "nanojsonc"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/open-source-patterns/nanojsonc"
+)

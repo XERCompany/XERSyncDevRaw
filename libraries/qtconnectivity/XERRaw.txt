@@ -1,0 +1,5 @@
+(
+"target" -> "qtconnectivity"
+"deps" -> { "qtbase" }
+"mode" -> "unknown"
+)

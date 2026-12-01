@@ -1,0 +1,6 @@
+(
+"target" -> "rsocket"
+"deps" -> { "boost-context"; "boost-filesystem"; "boost-program-options"; "boost-regex"; "boost-system"; "boost-thread"; "double-conversion"; "fmt"; "folly"; "gflags"; "glog"; "openssl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/rsocket/rsocket-cpp"
+)

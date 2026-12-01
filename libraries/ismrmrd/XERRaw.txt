@@ -1,0 +1,6 @@
+(
+"target" -> "ismrmrd"
+"deps" -> { "pugixml" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ismrmrd/ismrmrd"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "luafilesystem"
+"deps" -> { "lua" }
+"mode" -> "github"
+"github_url" -> "https://github.com/keplerproject/luafilesystem"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "wolf-midi"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/wolfgitpr/wolf-midi"
+)

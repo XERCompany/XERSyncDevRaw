@@ -1,0 +1,6 @@
+(
+"target" -> "aravis"
+"deps" -> { "glib"; "libusb"; "libxml2"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/AravisProject/aravis"
+)

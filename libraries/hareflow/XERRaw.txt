@@ -1,0 +1,6 @@
+(
+"target" -> "hareflow"
+"deps" -> { "boost-asio"; "boost-endian"; "fmt"; "openssl"; "qpid-proton" }
+"mode" -> "github"
+"github_url" -> "https://github.com/coveooss/hareflow"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "pagmo2"
+"deps" -> { "boost-any"; "boost-graph"; "boost-safe-numerics"; "boost-serialization"; "eigen3"; "tbb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/esa/pagmo2"
+)

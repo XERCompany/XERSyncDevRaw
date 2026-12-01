@@ -1,0 +1,6 @@
+(
+"target" -> "dawn"
+"deps" -> { "abseil"; "directx-dxc"; "egl-registry"; "opengl-registry"; "vulkan-headers"; "vulkan-utility-libraries" }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/dawn"
+)

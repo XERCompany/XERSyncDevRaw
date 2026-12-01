@@ -1,0 +1,6 @@
+(
+"target" -> "countly-sdk-cpp"
+"deps" -> { "curl"; "nlohmann-json"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Countly/countly-sdk-cpp"
+)

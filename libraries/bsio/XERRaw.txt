@@ -1,0 +1,6 @@
+(
+"target" -> "bsio"
+"deps" -> { "asio" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ArkNX/bsio"
+)

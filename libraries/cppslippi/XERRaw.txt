@@ -1,0 +1,5 @@
+(
+"target" -> "cppslippi"
+"deps" -> { "nlohmann-json" }
+"mode" -> "unknown"
+)

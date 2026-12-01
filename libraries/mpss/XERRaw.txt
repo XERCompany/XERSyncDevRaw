@@ -1,0 +1,6 @@
+(
+"target" -> "mpss"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/mpss"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "karchive"
+"deps" -> { "ecm"; "qtbase"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/karchive"
+)

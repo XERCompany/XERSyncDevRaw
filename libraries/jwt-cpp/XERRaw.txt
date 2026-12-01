@@ -1,0 +1,6 @@
+(
+"target" -> "jwt-cpp"
+"deps" -> { "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Thalhammer/jwt-cpp"
+)

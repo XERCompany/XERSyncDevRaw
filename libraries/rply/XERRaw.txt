@@ -1,0 +1,6 @@
+(
+"target" -> "rply"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://w3.impa.br/~diego/software/rply/rply-${VERSION}.tar.gz"
+)

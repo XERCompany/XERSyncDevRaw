@@ -1,0 +1,6 @@
+(
+"target" -> "kcmutils"
+"deps" -> { "ecm"; "kconfig"; "kconfigwidgets"; "kcoreaddons"; "kguiaddons"; "ki18n"; "kio"; "kirigami"; "kitemviews"; "kwidgetsaddons"; "kxmlgui"; "qtbase"; "qtdeclarative" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kcmutils"
+)

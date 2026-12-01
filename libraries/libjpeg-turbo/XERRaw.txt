@@ -1,0 +1,6 @@
+(
+"target" -> "libjpeg-turbo"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/libjpeg-turbo/libjpeg-turbo"
+)

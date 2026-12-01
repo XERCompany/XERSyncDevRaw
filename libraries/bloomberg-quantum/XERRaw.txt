@@ -1,0 +1,6 @@
+(
+"target" -> "bloomberg-quantum"
+"deps" -> { "boost-context" }
+"mode" -> "github"
+"github_url" -> "https://github.com/bloomberg/quantum"
+)

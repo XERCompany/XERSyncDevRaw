@@ -1,0 +1,6 @@
+(
+"target" -> "lightgbm"
+"deps" -> { "eigen3"; "fast-double-parser"; "fmt"; "nanoarrow" }
+"mode" -> "github"
+"github_url" -> "https://github.com/lightgbm-org/LightGBM"
+)

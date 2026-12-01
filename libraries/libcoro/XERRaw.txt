@@ -1,0 +1,6 @@
+(
+"target" -> "libcoro"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/jbaldwin/libcoro"
+)

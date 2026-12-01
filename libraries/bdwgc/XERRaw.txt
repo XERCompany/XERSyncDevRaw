@@ -1,0 +1,6 @@
+(
+"target" -> "bdwgc"
+"deps" -> { "libatomic-ops" }
+"mode" -> "github"
+"github_url" -> "https://github.com/bdwgc/bdwgc"
+)

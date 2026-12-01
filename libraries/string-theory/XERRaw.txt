@@ -1,0 +1,6 @@
+(
+"target" -> "string-theory"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/zrax/string_theory"
+)

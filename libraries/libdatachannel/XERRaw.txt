@@ -1,0 +1,6 @@
+(
+"target" -> "libdatachannel"
+"deps" -> { "libjuice"; "openssl"; "plog"; "usrsctp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/paullouisageneau/libdatachannel"
+)

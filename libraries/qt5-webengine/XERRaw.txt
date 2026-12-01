@@ -1,0 +1,5 @@
+(
+"target" -> "qt5-webengine"
+"deps" -> { "atl"; "dbus"; "ffmpeg"; "icu"; "qt5-base"; "qt5-declarative"; "qt5-location"; "qt5-quickcontrols"; "qt5-quickcontrols2"; "qt5-tools"; "qt5-webchannel" }
+"mode" -> "unknown"
+)

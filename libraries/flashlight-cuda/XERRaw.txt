@@ -1,0 +1,6 @@
+(
+"target" -> "flashlight-cuda"
+"deps" -> { "arrayfire"; "cereal"; "cuda"; "cudnn"; "nccl"; "openmpi"; "stb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/flashlight/flashlight"
+)

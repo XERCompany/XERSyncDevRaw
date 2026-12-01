@@ -1,0 +1,6 @@
+(
+"target" -> "kvasir-mpl"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/kvasir-io/mpl"
+)

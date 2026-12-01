@@ -1,0 +1,6 @@
+(
+"target" -> "ng-log"
+"deps" -> { "dirent"; "gflags"; "libunwind" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ng-log/ng-log"
+)

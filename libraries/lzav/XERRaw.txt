@@ -1,0 +1,6 @@
+(
+"target" -> "lzav"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/avaneev/lzav"
+)

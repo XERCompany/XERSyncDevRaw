@@ -1,0 +1,6 @@
+(
+"target" -> "fins"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/lammertb/libfins"
+)

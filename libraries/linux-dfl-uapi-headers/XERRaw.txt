@@ -1,0 +1,6 @@
+(
+"target" -> "linux-dfl-uapi-headers"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/OFS/linux-dfl-backport"
+)

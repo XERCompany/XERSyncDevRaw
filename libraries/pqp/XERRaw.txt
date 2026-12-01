@@ -1,0 +1,6 @@
+(
+"target" -> "pqp"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://gamma.cs.unc.edu/software/downloads/SSV/pqp-1.3.tar.gz"
+)

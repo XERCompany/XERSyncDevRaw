@@ -1,0 +1,6 @@
+(
+"target" -> "fdk-aac"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mstorsjo/fdk-aac"
+)

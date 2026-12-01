@@ -1,0 +1,6 @@
+(
+"target" -> "sord"
+"deps" -> { "pcre2"; "serd"; "zix" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/drobilla/sord"
+)

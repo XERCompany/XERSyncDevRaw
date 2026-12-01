@@ -1,0 +1,6 @@
+(
+"target" -> "zpp-bits"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/eyalz800/zpp_bits"
+)

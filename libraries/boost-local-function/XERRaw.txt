@@ -1,0 +1,6 @@
+(
+"target" -> "boost-local-function"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-headers"; "boost-mpl"; "boost-preprocessor"; "boost-scope-exit"; "boost-type-traits"; "boost-typeof"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/local_function"
+)

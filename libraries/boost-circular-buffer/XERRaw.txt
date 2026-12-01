@@ -1,0 +1,6 @@
+(
+"target" -> "boost-circular-buffer"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-concept-check"; "boost-config"; "boost-core"; "boost-headers"; "boost-move"; "boost-throw-exception"; "boost-type-traits" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/circular_buffer"
+)

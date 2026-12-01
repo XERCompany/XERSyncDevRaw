@@ -1,0 +1,6 @@
+(
+"target" -> "slang-verilog"
+"deps" -> { "boost-unordered"; "bshoshany-thread-pool"; "expected-lite"; "fmt" }
+"mode" -> "github"
+"github_url" -> "https://github.com/MikePopoloski/slang"
+)

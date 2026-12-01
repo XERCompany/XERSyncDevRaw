@@ -1,0 +1,6 @@
+(
+"target" -> "discord-rpc"
+"deps" -> { "rapidjson" }
+"mode" -> "github"
+"github_url" -> "https://github.com/discordapp/discord-rpc"
+)

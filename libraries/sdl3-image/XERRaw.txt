@@ -1,0 +1,6 @@
+(
+"target" -> "sdl3-image"
+"deps" -> { "sdl3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libsdl-org/SDL_image"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "xorg-macros"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/util/macros"
+)

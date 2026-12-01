@@ -1,0 +1,6 @@
+(
+"target" -> "jsoncpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/open-source-parsers/jsoncpp"
+)

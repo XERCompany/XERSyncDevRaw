@@ -1,0 +1,6 @@
+(
+"target" -> "mp-units"
+"deps" -> { "fmt"; "gsl-lite" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mpusz/mp-units"
+)

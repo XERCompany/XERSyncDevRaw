@@ -1,0 +1,6 @@
+(
+"target" -> "kddockwidgets"
+"deps" -> { "kdbindings"; "nlohmann-json"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDAB/KDDockWidgets"
+)

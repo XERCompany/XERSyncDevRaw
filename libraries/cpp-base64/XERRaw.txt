@@ -1,0 +1,6 @@
+(
+"target" -> "cpp-base64"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ReneNyffenegger/cpp-base64"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libunistring"
+"deps" -> { "libiconv" }
+"mode" -> "tarball"
+"url" -> "https://www.mirrorservice.org/sites/ftp.gnu.org/gnu/libunistring/${LIBUNISTRING_FILENAME}"
+)

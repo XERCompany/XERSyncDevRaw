@@ -1,0 +1,6 @@
+(
+"target" -> "wavpack"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/dbry/WavPack"
+)

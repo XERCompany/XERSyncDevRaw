@@ -1,0 +1,6 @@
+(
+"target" -> "hpx"
+"deps" -> { "asio"; "boost-accumulators"; "boost-config"; "boost-context"; "boost-dynamic-bitset"; "boost-exception"; "boost-filesystem"; "boost-iostreams"; "boost-lockfree"; "boost-range"; "boost-spirit"; "boost-system"; "boost-throw-exception"; "boost-variant"; "boost-winapi"; "bzip2"; "gperftools"; "hwloc"; "mpi"; "snappy"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/STEllAR-GROUP/hpx"
+)

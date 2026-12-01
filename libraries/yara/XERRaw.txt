@@ -1,0 +1,6 @@
+(
+"target" -> "yara"
+"deps" -> { "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/VirusTotal/yara"
+)

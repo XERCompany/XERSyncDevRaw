@@ -1,0 +1,6 @@
+(
+"target" -> "xtensor-blas"
+"deps" -> { "xtensor" }
+"mode" -> "github"
+"github_url" -> "https://github.com/xtensor-stack/xtensor-blas"
+)

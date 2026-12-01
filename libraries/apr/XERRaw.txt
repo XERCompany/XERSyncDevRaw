@@ -1,0 +1,6 @@
+(
+"target" -> "apr"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://downloads.apache.org/apr/apr-${VERSION}.tar.bz2"
+)

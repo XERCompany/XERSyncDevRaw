@@ -1,0 +1,6 @@
+(
+"target" -> "azmq"
+"deps" -> { "boost-asio"; "boost-assert"; "boost-config"; "boost-container"; "boost-format"; "boost-intrusive"; "boost-iterator"; "boost-lexical-cast"; "boost-logic"; "boost-optional"; "boost-random"; "boost-range"; "boost-regex"; "boost-system"; "boost-thread"; "boost-utility"; "zeromq" }
+"mode" -> "github"
+"github_url" -> "https://github.com/zeromq/azmq"
+)

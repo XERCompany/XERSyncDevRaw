@@ -1,0 +1,6 @@
+(
+"target" -> "suitesparse-camd"
+"deps" -> { "suitesparse-config" }
+"mode" -> "github"
+"github_url" -> "https://github.com/DrTimothyAldenDavis/SuiteSparse"
+)

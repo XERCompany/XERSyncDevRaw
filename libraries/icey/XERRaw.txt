@@ -1,0 +1,6 @@
+(
+"target" -> "icey"
+"deps" -> { "libuv"; "llhttp"; "minizip"; "nlohmann-json"; "openssl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/nilstate/icey"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "glew"
+"deps" -> { "opengl" }
+"mode" -> "tarball"
+"url" -> "https://github.com/nigels-com/glew/releases/download/glew-${VERSION}/glew-${VERSION}.tgz"
+)

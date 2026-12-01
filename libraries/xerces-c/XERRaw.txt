@@ -1,0 +1,6 @@
+(
+"target" -> "xerces-c"
+"deps" -> { "libiconv" }
+"mode" -> "tarball"
+"url" -> "https://archive.apache.org/dist/xerces/c/3/sources/xerces-c-${VERSION}.tar.gz"
+)

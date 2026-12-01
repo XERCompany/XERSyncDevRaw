@@ -1,0 +1,6 @@
+(
+"target" -> "kf5parts"
+"deps" -> { "ecm"; "kf5config"; "kf5coreaddons"; "kf5i18n"; "kf5iconthemes"; "kf5jobwidgets"; "kf5kio"; "kf5service"; "kf5textwidgets"; "kf5widgetsaddons"; "kf5xmlgui"; "qt5-base" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kparts"
+)

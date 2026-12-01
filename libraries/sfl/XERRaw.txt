@@ -1,0 +1,6 @@
+(
+"target" -> "sfl"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/slavenf/sfl-library"
+)

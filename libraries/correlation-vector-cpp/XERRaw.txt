@@ -1,0 +1,6 @@
+(
+"target" -> "correlation-vector-cpp"
+"deps" -> { "libuuid" }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/CorrelationVector-Cpp"
+)

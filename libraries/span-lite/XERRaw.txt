@@ -1,0 +1,6 @@
+(
+"target" -> "span-lite"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/martinmoene/span-lite"
+)

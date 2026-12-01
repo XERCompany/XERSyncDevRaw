@@ -1,0 +1,6 @@
+(
+"target" -> "fixed-string"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/unterumarmung/fixed_string"
+)

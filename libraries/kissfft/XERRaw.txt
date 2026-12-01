@@ -1,0 +1,6 @@
+(
+"target" -> "kissfft"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mborgerding/kissfft"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "kservice"
+"deps" -> { "ecm"; "kconfig"; "kcoreaddons"; "ki18n"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kservice"
+)

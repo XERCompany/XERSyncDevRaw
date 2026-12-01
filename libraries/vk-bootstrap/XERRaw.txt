@@ -1,0 +1,6 @@
+(
+"target" -> "vk-bootstrap"
+"deps" -> { "vulkan-headers" }
+"mode" -> "github"
+"github_url" -> "https://github.com/charles-lunarg/vk-bootstrap"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libtracepoint-decode"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/LinuxTracepoints"
+)

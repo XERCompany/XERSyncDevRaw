@@ -1,0 +1,6 @@
+(
+"target" -> "imcce-openfa"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.obspm.fr/imcce_openfa/openfa"
+)

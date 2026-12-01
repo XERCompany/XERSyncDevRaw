@@ -1,0 +1,6 @@
+(
+"target" -> "kleidiai"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ARM-software/kleidiai"
+)

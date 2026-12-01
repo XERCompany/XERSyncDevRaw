@@ -1,0 +1,6 @@
+(
+"target" -> "dime"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/coin3d/dime"
+)

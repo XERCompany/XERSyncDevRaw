@@ -1,0 +1,6 @@
+(
+"target" -> "decimal-for-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/vpiotr/decimal_for_cpp"
+)

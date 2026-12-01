@@ -1,0 +1,6 @@
+(
+"target" -> "nanodbc"
+"deps" -> { "unixodbc" }
+"mode" -> "github"
+"github_url" -> "https://github.com/nanodbc/nanodbc"
+)

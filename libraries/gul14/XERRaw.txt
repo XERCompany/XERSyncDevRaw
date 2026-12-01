@@ -1,0 +1,6 @@
+(
+"target" -> "gul14"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/gul-cpp/gul14"
+)

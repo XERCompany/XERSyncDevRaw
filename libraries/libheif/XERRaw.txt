@@ -1,0 +1,6 @@
+(
+"target" -> "libheif"
+"deps" -> { "libde265"; "x265" }
+"mode" -> "github"
+"github_url" -> "https://github.com/strukturag/libheif"
+)

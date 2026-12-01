@@ -1,0 +1,6 @@
+(
+"target" -> "kdsoap"
+"deps" -> { "qtbase" }
+"mode" -> "tarball"
+"url" -> "https://github.com/KDAB/KDSoap/releases/download/kdsoap-${VERSION}/kdsoap-${VERSION}.tar.gz"
+)

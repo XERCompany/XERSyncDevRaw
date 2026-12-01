@@ -1,0 +1,6 @@
+(
+"target" -> "slick-stream-buffer-multiplexer"
+"deps" -> { "slick-queue"; "slick-stream-buffer" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SlickQuant/slick-stream-buffer-multiplexer"
+)

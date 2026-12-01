@@ -1,0 +1,6 @@
+(
+"target" -> "opencl"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/KhronosGroup/OpenCL-SDK"
+)

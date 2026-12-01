@@ -1,0 +1,6 @@
+(
+"target" -> "boost-core"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-headers"; "boost-throw-exception" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/core"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "gz-msgs"
+"deps" -> { "gz-cmake"; "gz-math"; "protobuf"; "tinyxml2" }
+"mode" -> "unknown"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "oatpp-zlib"
+"deps" -> { "oatpp"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/oatpp/oatpp-zlib"
+)

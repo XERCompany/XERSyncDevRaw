@@ -1,0 +1,6 @@
+(
+"target" -> "ace"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/DOCGroup/ACE_TAO/releases/download/ACE%2BTAO-${VERSION_DIRECTORY}/ACE%2BTAO-src-${VERSION}.tar.gz"
+)

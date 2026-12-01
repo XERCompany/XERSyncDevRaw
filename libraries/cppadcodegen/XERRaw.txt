@@ -1,0 +1,6 @@
+(
+"target" -> "cppadcodegen"
+"deps" -> { "cppad" }
+"mode" -> "github"
+"github_url" -> "https://github.com/joaoleal/CppADCodeGen"
+)

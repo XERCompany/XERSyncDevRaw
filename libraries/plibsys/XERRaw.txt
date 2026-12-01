@@ -1,0 +1,6 @@
+(
+"target" -> "plibsys"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/saprykin/plibsys"
+)

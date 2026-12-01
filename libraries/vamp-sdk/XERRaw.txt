@@ -1,0 +1,6 @@
+(
+"target" -> "vamp-sdk"
+"deps" -> { "libsndfile" }
+"mode" -> "github"
+"github_url" -> "https://github.com/vamp-plugins/vamp-plugin-sdk"
+)

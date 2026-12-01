@@ -1,0 +1,6 @@
+(
+"target" -> "stlab-copy-on-write"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/stlab/copy-on-write"
+)

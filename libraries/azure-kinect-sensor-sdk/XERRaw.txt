@@ -1,0 +1,6 @@
+(
+"target" -> "azure-kinect-sensor-sdk"
+"deps" -> { "azure-c-shared-utility"; "azure-kinect-depth-engine"; "cjson"; "ebml"; "libjpeg-turbo"; "libsoundio"; "libusb"; "libuvc"; "libyuv"; "matroska"; "spdlog" }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/Azure-Kinect-Sensor-SDK"
+)

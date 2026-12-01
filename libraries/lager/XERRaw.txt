@@ -1,0 +1,6 @@
+(
+"target" -> "lager"
+"deps" -> { "boost-hana"; "zug" }
+"mode" -> "github"
+"github_url" -> "https://github.com/arximboldi/lager"
+)

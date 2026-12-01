@@ -1,0 +1,6 @@
+(
+"target" -> "crashrpt"
+"deps" -> { "dbghelp"; "libjpeg-turbo"; "libogg"; "libpng"; "libtheora"; "tinyxml"; "wtl"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://git.code.sf.net/p/crashrpt/code"
+)

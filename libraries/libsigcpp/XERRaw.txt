@@ -1,0 +1,6 @@
+(
+"target" -> "libsigcpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/libsigcplusplus/libsigcplusplus"
+)

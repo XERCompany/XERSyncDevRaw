@@ -1,0 +1,6 @@
+(
+"target" -> "gmp"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://ftpmirror.gnu.org/gmp/gmp-${VERSION}.tar.xz"
+)

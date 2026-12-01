@@ -1,0 +1,6 @@
+(
+"target" -> "arcticdb-sparrow-extensions"
+"deps" -> { "arcticdb-sparrow"; "simdjson" }
+"mode" -> "github"
+"github_url" -> "https://github.com/QuantStack/sparrow-extensions"
+)

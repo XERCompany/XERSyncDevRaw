@@ -1,0 +1,6 @@
+(
+"target" -> "jansson"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/akheron/jansson"
+)

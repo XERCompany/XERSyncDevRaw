@@ -1,0 +1,6 @@
+(
+"target" -> "vowpal-wabbit"
+"deps" -> { "boost-math"; "eigen3"; "flatbuffers"; "fmt"; "rapidjson"; "spdlog"; "sse2neon"; "string-view-lite"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/VowpalWabbit/vowpal_wabbit"
+)

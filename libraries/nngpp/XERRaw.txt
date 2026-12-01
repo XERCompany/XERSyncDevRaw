@@ -1,0 +1,6 @@
+(
+"target" -> "nngpp"
+"deps" -> { "nng" }
+"mode" -> "github"
+"github_url" -> "https://github.com/cwzx/nngpp"
+)

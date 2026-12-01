@@ -1,0 +1,5 @@
+(
+"target" -> "libgme"
+"deps" -> { "zlib" }
+"mode" -> "unknown"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "cpp-exiftool"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://exiftool.org/cpp_exiftool/cpp_exiftool.tar.gz"
+)

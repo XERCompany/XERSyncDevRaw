@@ -1,0 +1,6 @@
+(
+"target" -> "libofx"
+"deps" -> { "libiconv"; "libopensp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libofx/libofx"
+)

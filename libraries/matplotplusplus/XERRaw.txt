@@ -1,0 +1,6 @@
+(
+"target" -> "matplotplusplus"
+"deps" -> { "cimg"; "nodesoup" }
+"mode" -> "github"
+"github_url" -> "https://github.com/alandefreitas/matplotplusplus"
+)

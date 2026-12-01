@@ -1,0 +1,6 @@
+(
+"target" -> "vxl"
+"deps" -> { "libgeotiff"; "libjpeg-turbo"; "libpng"; "polyclipping"; "tiff" }
+"mode" -> "github"
+"github_url" -> "https://github.com/vxl/vxl"
+)

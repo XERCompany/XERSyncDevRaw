@@ -1,0 +1,6 @@
+(
+"target" -> "vladimirshaleev-ipaddress"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/vladimirshaleev/ipaddress"
+)

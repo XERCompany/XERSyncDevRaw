@@ -1,0 +1,6 @@
+(
+"target" -> "aurora-au"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/aurora-opensource/au"
+)

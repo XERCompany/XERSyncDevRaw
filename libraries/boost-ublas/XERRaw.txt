@@ -1,0 +1,6 @@
+(
+"target" -> "boost-ublas"
+"deps" -> { "boost-cmake"; "boost-compute"; "boost-concept-check"; "boost-config"; "boost-core"; "boost-headers"; "boost-interval"; "boost-iterator"; "boost-mpl"; "boost-range"; "boost-serialization"; "boost-smart-ptr"; "boost-type-traits"; "boost-typeof" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/ublas"
+)

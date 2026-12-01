@@ -1,0 +1,6 @@
+(
+"target" -> "boost-hof"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-headers" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/hof"
+)

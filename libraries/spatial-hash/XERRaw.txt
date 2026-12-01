@@ -1,0 +1,6 @@
+(
+"target" -> "spatial-hash"
+"deps" -> { "eigen3"; "glog" }
+"mode" -> "github"
+"github_url" -> "https://github.com/MIT-SPARK/Spatial-Hash"
+)

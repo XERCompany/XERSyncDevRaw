@@ -1,0 +1,6 @@
+(
+"target" -> "boost-gil"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-concept-check"; "boost-config"; "boost-container-hash"; "boost-core"; "boost-headers"; "boost-integer"; "boost-iterator"; "boost-mp11"; "boost-preprocessor"; "boost-type-traits"; "boost-variant2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/gil"
+)

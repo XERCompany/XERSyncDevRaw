@@ -1,0 +1,6 @@
+(
+"target" -> "attr"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://download.savannah.nongnu.org/releases/attr/attr-${VERSION}.tar.xz"
+)

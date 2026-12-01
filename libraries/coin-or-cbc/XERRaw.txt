@@ -1,0 +1,6 @@
+(
+"target" -> "coin-or-cbc"
+"deps" -> { "coin-or-cgl"; "coin-or-clp"; "coin-or-osi"; "coinutils" }
+"mode" -> "github"
+"github_url" -> "https://github.com/coin-or/Cbc"
+)

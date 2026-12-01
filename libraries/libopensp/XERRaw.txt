@@ -1,0 +1,6 @@
+(
+"target" -> "libopensp"
+"deps" -> { "gettext" }
+"mode" -> "tarball"
+"url" -> "https://downloads.sourceforge.net/project/openjade/opensp/${VERSION}/OpenSP-${VERSION}.tar.gz"
+)

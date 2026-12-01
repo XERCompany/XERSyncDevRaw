@@ -1,0 +1,6 @@
+(
+"target" -> "aws-c-mqtt"
+"deps" -> { "aws-c-http"; "aws-c-io"; "s2n" }
+"mode" -> "github"
+"github_url" -> "https://github.com/awslabs/aws-c-mqtt"
+)

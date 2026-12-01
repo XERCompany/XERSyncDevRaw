@@ -1,0 +1,5 @@
+(
+"target" -> "libmikmod"
+"deps" -> { "openal-soft" }
+"mode" -> "unknown"
+)

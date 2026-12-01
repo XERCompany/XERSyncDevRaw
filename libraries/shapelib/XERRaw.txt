@@ -1,0 +1,6 @@
+(
+"target" -> "shapelib"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://download.osgeo.org/shapelib/shapelib-${VERSION}.zip"
+)

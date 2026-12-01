@@ -1,0 +1,6 @@
+(
+"target" -> "quill"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/odygrd/quill"
+)

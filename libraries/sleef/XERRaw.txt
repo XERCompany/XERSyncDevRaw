@@ -1,0 +1,6 @@
+(
+"target" -> "sleef"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/shibatch/sleef"
+)

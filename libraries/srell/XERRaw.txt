@@ -1,0 +1,6 @@
+(
+"target" -> "srell"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.akenotsuki.com/misc/srell/releases/srell${SRELL_REF}.zip"
+)

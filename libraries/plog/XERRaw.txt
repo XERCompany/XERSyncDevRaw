@@ -1,0 +1,6 @@
+(
+"target" -> "plog"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/SergiusTheBest/plog"
+)

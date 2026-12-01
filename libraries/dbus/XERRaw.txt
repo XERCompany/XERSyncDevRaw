@@ -1,0 +1,6 @@
+(
+"target" -> "dbus"
+"deps" -> { "expat"; "libsystemd" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/dbus/dbus"
+)

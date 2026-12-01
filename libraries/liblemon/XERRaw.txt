@@ -1,0 +1,6 @@
+(
+"target" -> "liblemon"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://lemon.cs.elte.hu/hg/lemon/archive/${VERSION}.zip"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "memorymodule"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/fancycode/MemoryModule"
+)

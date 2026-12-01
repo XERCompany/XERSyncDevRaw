@@ -1,0 +1,6 @@
+(
+"target" -> "boost-date-time"
+"deps" -> { "boost-algorithm"; "boost-assert"; "boost-cmake"; "boost-config"; "boost-core"; "boost-headers"; "boost-io"; "boost-lexical-cast"; "boost-numeric-conversion"; "boost-range"; "boost-smart-ptr"; "boost-static-assert"; "boost-throw-exception"; "boost-tokenizer"; "boost-type-traits"; "boost-utility"; "boost-winapi" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/date_time"
+)

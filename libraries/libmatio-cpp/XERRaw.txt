@@ -1,0 +1,6 @@
+(
+"target" -> "libmatio-cpp"
+"deps" -> { "eigen3"; "matio"; "visit-struct" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ami-iit/matio-cpp"
+)

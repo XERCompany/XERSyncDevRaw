@@ -1,0 +1,6 @@
+(
+"target" -> "xapian"
+"deps" -> { "libuuid"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://oligarchy.co.uk/xapian/${VERSION}/xapian-core-${VERSION}.tar.xz"
+)

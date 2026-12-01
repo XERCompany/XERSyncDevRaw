@@ -1,0 +1,6 @@
+(
+"target" -> "mosquitto"
+"deps" -> { "openssl"; "pthreads"; "uthash" }
+"mode" -> "github"
+"github_url" -> "https://github.com/eclipse/mosquitto"
+)

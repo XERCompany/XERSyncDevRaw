@@ -1,0 +1,6 @@
+(
+"target" -> "argtable3"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/argtable/argtable3/releases/download/v${VERSION}/argtable-v${VERSION}.zip"
+)

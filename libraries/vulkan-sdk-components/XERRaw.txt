@@ -1,0 +1,5 @@
+(
+"target" -> "vulkan-sdk-components"
+"deps" -> { "directx-dxc"; "glm"; "glslang"; "jsoncpp"; "mimalloc"; "sdl2"; "shaderc"; "spirv-cross"; "spirv-headers"; "valijson"; "volk"; "vulkan"; "vulkan-memory-allocator"; "vulkan-utility-libraries"; "vulkan-validationlayers" }
+"mode" -> "unknown"
+)

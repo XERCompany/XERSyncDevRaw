@@ -1,0 +1,6 @@
+(
+"target" -> "ztd-text"
+"deps" -> { "ztd-cuneicode"; "ztd-platform"; "ztd-static-containers" }
+"mode" -> "github"
+"github_url" -> "https://github.com/soasis/cmake"
+)

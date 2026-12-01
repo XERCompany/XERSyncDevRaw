@@ -1,0 +1,5 @@
+(
+"target" -> "qtopcua"
+"deps" -> { "open62541"; "qtbase" }
+"mode" -> "unknown"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "fribidi"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/fribidi/fribidi"
+)

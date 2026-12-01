@@ -1,0 +1,6 @@
+(
+"target" -> "daw-json-link"
+"deps" -> { "daw-utf-range" }
+"mode" -> "github"
+"github_url" -> "https://github.com/beached/daw_json_link"
+)

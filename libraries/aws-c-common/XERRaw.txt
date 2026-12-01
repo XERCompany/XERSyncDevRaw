@@ -1,0 +1,6 @@
+(
+"target" -> "aws-c-common"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/awslabs/aws-c-common"
+)

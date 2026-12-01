@@ -1,0 +1,6 @@
+(
+"target" -> "nanobind"
+"deps" -> { "python3"; "robin-map" }
+"mode" -> "github"
+"github_url" -> "https://github.com/wjakob/nanobind"
+)

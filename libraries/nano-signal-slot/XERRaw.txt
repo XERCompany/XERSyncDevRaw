@@ -1,0 +1,6 @@
+(
+"target" -> "nano-signal-slot"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/NoAvailableAlias/nano-signal-slot"
+)

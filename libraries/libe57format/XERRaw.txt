@@ -1,0 +1,6 @@
+(
+"target" -> "libe57format"
+"deps" -> { "crcpp"; "xerces-c" }
+"mode" -> "github"
+"github_url" -> "https://github.com/asmaloney/libE57Format"
+)

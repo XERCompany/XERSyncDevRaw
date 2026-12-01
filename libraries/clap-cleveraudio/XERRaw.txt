@@ -1,0 +1,6 @@
+(
+"target" -> "clap-cleveraudio"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/free-audio/clap"
+)

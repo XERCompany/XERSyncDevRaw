@@ -1,0 +1,6 @@
+(
+"target" -> "fontconfig"
+"deps" -> { "dirent"; "expat"; "freetype"; "libiconv"; "libuuid"; "pthread" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/fontconfig/fontconfig"
+)

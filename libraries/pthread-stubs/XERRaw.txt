@@ -1,0 +1,6 @@
+(
+"target" -> "pthread-stubs"
+"deps" -> { "pthread" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/pthread-stubs"
+)

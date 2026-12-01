@@ -1,0 +1,6 @@
+(
+"target" -> "uchardet"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/uchardet/uchardet"
+)

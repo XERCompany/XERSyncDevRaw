@@ -1,0 +1,6 @@
+(
+"target" -> "kvazaar"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ultravideo/kvazaar"
+)

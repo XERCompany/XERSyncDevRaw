@@ -1,0 +1,6 @@
+(
+"target" -> "bungee"
+"deps" -> { "cxxopts"; "eigen3"; "pffft" }
+"mode" -> "github"
+"github_url" -> "https://github.com/bungee-audio-stretch/bungee"
+)

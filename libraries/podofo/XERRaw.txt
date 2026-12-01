@@ -1,0 +1,6 @@
+(
+"target" -> "podofo"
+"deps" -> { "date"; "fast-float"; "fmt"; "fontconfig"; "freetype"; "libjpeg-turbo"; "libpng"; "libxml2"; "openssl"; "tcb-span"; "tiff"; "utf8proc"; "utfcpp"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/podofo/podofo"
+)

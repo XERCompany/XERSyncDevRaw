@@ -1,0 +1,6 @@
+(
+"target" -> "proxsuite"
+"deps" -> { "eigen3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Simple-Robotics/proxsuite"
+)

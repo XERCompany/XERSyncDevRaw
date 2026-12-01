@@ -1,0 +1,6 @@
+(
+"target" -> "elfio"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/serge1/ELFIO"
+)

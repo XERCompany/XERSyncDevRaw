@@ -1,0 +1,6 @@
+(
+"target" -> "kdiagram"
+"deps" -> { "ecm"; "qtbase"; "qtsvg" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kdiagram"
+)

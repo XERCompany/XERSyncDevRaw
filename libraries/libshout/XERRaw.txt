@@ -1,0 +1,6 @@
+(
+"target" -> "libshout"
+"deps" -> { "libogg"; "libtheora"; "libvorbis"; "openssl"; "pthread" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.xiph.org/xiph/icecast-libshout"
+)

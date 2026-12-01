@@ -1,0 +1,6 @@
+(
+"target" -> "libnsgif"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/netsurf-browser/libnsgif"
+)

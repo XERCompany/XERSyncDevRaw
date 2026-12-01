@@ -1,0 +1,6 @@
+(
+"target" -> "libilbc"
+"deps" -> { "abseil" }
+"mode" -> "github"
+"github_url" -> "https://github.com/TimothyGu/libilbc"
+)

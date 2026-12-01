@@ -1,0 +1,5 @@
+(
+"target" -> "qtgraphs"
+"deps" -> { "qtbase"; "qtdeclarative"; "qtquick3d" }
+"mode" -> "unknown"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "brigand"
+"deps" -> { "boost-fusion"; "boost-variant" }
+"mode" -> "github"
+"github_url" -> "https://github.com/edouarda/brigand"
+)

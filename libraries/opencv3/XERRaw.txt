@@ -1,0 +1,6 @@
+(
+"target" -> "opencv3"
+"deps" -> { "gtk3"; "libjpeg-turbo"; "libpng"; "libwebp"; "quirc"; "tiff"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/opencv/opencv"
+)

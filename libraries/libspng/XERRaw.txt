@@ -1,0 +1,6 @@
+(
+"target" -> "libspng"
+"deps" -> { "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/randy408/libspng"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "kidletime"
+"deps" -> { "ecm"; "plasma-wayland-protocols"; "qtbase"; "qtwayland"; "wayland-protocols" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kidletime"
+)

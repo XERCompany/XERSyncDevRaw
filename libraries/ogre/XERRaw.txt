@@ -1,0 +1,6 @@
+(
+"target" -> "ogre"
+"deps" -> { "assimp"; "freetype"; "imgui"; "pugixml"; "sdl2"; "stb"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/OGRECave/ogre"
+)

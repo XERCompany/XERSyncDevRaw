@@ -1,0 +1,5 @@
+(
+"target" -> "libsquish"
+"deps" -> {  }
+"mode" -> "unknown"
+)

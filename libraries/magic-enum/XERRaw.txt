@@ -1,0 +1,6 @@
+(
+"target" -> "magic-enum"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Neargye/magic_enum"
+)

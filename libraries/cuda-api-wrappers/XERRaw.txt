@@ -1,0 +1,6 @@
+(
+"target" -> "cuda-api-wrappers"
+"deps" -> { "cuda" }
+"mode" -> "github"
+"github_url" -> "https://github.com/eyalroz/cuda-api-wrappers"
+)

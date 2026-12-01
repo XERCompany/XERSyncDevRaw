@@ -1,0 +1,6 @@
+(
+"target" -> "d3d12-memory-allocator"
+"deps" -> { "directx-headers" }
+"mode" -> "github"
+"github_url" -> "https://github.com/GPUOpen-LibrariesAndSDKs/D3D12MemoryAllocator"
+)

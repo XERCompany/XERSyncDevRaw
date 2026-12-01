@@ -1,0 +1,6 @@
+(
+"target" -> "concurrencpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/David-Haim/concurrencpp"
+)

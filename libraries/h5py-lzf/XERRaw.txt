@@ -1,0 +1,6 @@
+(
+"target" -> "h5py-lzf"
+"deps" -> { "hdf5"; "liblzf" }
+"mode" -> "github"
+"github_url" -> "https://github.com/h5py/h5py"
+)

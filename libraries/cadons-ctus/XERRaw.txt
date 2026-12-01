@@ -1,0 +1,6 @@
+(
+"target" -> "cadons-ctus"
+"deps" -> { "boost-lexical-cast"; "boost-uuid"; "curl"; "fmt"; "glog"; "libzippp"; "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Cadons/ctus"
+)

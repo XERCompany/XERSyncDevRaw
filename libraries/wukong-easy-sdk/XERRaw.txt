@@ -1,0 +1,6 @@
+(
+"target" -> "wukong-easy-sdk"
+"deps" -> { "boost-beast"; "nlohmann-json"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/WuKongIM/WuKongEasySDK-CPP"
+)

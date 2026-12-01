@@ -1,0 +1,6 @@
+(
+"target" -> "igraph"
+"deps" -> { "blas"; "lapack"; "libxml2" }
+"mode" -> "tarball"
+"url" -> "https://github.com/igraph/igraph/releases/download/${VERSION}/igraph-${VERSION}.tar.gz"
+)

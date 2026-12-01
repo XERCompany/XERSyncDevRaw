@@ -1,0 +1,6 @@
+(
+"target" -> "ceres"
+"deps" -> { "eigen3"; "glog" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ceres-solver/ceres-solver"
+)

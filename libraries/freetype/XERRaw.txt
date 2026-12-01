@@ -1,0 +1,6 @@
+(
+"target" -> "freetype"
+"deps" -> { "brotli"; "bzip2"; "libpng"; "zlib" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/freetype/freetype"
+)

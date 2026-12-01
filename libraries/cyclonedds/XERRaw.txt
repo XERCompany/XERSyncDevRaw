@@ -1,0 +1,6 @@
+(
+"target" -> "cyclonedds"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/eclipse-cyclonedds/cyclonedds"
+)

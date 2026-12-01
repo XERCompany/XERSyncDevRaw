@@ -1,0 +1,6 @@
+(
+"target" -> "spirit-po"
+"deps" -> { "boost-fusion"; "boost-optional"; "boost-spirit"; "boost-variant" }
+"mode" -> "github"
+"github_url" -> "https://github.com/cbeck88/spirit-po"
+)

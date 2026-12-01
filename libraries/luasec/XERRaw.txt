@@ -1,0 +1,6 @@
+(
+"target" -> "luasec"
+"deps" -> { "lua"; "luasocket"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/lunarmodules/luasec"
+)

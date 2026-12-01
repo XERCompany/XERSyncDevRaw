@@ -1,0 +1,6 @@
+(
+"target" -> "telnetpp"
+"deps" -> { "boost-algorithm"; "boost-container"; "boost-exception"; "boost-range"; "boost-scope-exit"; "boost-signals2"; "boost-variant"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KazDragon/telnetpp"
+)

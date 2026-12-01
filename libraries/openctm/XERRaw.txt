@@ -1,0 +1,5 @@
+(
+"target" -> "openctm"
+"deps" -> { "7zip" }
+"mode" -> "unknown"
+)

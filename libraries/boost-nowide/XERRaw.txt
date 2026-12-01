@@ -1,0 +1,6 @@
+(
+"target" -> "boost-nowide"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-filesystem"; "boost-headers" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/nowide"
+)

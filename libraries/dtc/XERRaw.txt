@@ -1,0 +1,6 @@
+(
+"target" -> "dtc"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/dgibson/dtc"
+)

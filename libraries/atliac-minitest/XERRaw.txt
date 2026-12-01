@@ -1,0 +1,6 @@
+(
+"target" -> "atliac-minitest"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Atliac/minitest"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "rttr"
+"deps" -> { "rapidjson" }
+"mode" -> "github"
+"github_url" -> "https://github.com/rttrorg/rttr"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "swenson-sort"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/swenson/sort"
+)

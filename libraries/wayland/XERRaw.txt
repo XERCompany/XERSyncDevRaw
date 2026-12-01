@@ -1,0 +1,6 @@
+(
+"target" -> "wayland"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/wayland/wayland"
+)

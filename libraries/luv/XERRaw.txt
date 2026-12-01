@@ -1,0 +1,6 @@
+(
+"target" -> "luv"
+"deps" -> { "libuv"; "lua-compat53"; "luajit" }
+"mode" -> "github"
+"github_url" -> "https://github.com/luvit/luv"
+)

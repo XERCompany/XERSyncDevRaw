@@ -1,0 +1,6 @@
+(
+"target" -> "sdl3-shadercross"
+"deps" -> { "directx-dxc"; "sdl3"; "spirv-cross" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libsdl-org/SDL_shadercross"
+)

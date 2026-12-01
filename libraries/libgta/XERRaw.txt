@@ -1,0 +1,6 @@
+(
+"target" -> "libgta"
+"deps" -> { "bzip2"; "liblzma"; "zlib" }
+"mode" -> "tarball"
+"url" -> "http://download.savannah.nongnu.org/releases/gta/libgta-1.0.8.tar.xz"
+)

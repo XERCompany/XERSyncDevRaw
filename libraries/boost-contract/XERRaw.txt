@@ -1,0 +1,6 @@
+(
+"target" -> "boost-contract"
+"deps" -> { "boost-any"; "boost-assert"; "boost-cmake"; "boost-config"; "boost-core"; "boost-exception"; "boost-function"; "boost-function-types"; "boost-headers"; "boost-mpl"; "boost-optional"; "boost-preprocessor"; "boost-smart-ptr"; "boost-static-assert"; "boost-thread"; "boost-type-traits"; "boost-typeof"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/contract"
+)

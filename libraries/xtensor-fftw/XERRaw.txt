@@ -1,0 +1,6 @@
+(
+"target" -> "xtensor-fftw"
+"deps" -> { "fftw3"; "xtensor" }
+"mode" -> "github"
+"github_url" -> "https://github.com/xtensor-stack/xtensor-fftw"
+)

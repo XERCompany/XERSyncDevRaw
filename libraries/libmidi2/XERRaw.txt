@@ -1,0 +1,6 @@
+(
+"target" -> "libmidi2"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/midi2-dev/AM_MIDI2.0Lib"
+)

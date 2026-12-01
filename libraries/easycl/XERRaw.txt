@@ -1,0 +1,6 @@
+(
+"target" -> "easycl"
+"deps" -> { "opencl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/architector1324/EasyCL"
+)

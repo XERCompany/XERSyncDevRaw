@@ -1,0 +1,6 @@
+(
+"target" -> "realm-core"
+"deps" -> { "openssl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/realm/realm-core"
+)

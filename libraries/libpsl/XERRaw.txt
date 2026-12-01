@@ -1,0 +1,6 @@
+(
+"target" -> "libpsl"
+"deps" -> { "icu"; "libidn2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/rockdaboot/libpsl"
+)

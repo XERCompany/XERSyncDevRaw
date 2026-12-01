@@ -1,0 +1,6 @@
+(
+"target" -> "hedley"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/nemequ/hedley"
+)

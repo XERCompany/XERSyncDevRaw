@@ -1,0 +1,6 @@
+(
+"target" -> "knncolle"
+"deps" -> { "ltla-sanisizer"; "ltla-subpar" }
+"mode" -> "github"
+"github_url" -> "https://github.com/knncolle/knncolle"
+)

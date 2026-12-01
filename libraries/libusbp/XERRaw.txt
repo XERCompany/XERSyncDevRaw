@@ -1,0 +1,6 @@
+(
+"target" -> "libusbp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/pololu/libusbp"
+)

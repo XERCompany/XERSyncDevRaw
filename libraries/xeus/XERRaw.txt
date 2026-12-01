@@ -1,0 +1,6 @@
+(
+"target" -> "xeus"
+"deps" -> { "cppzmq"; "libuuid"; "nlohmann-json"; "openssl"; "xtl"; "zeromq" }
+"mode" -> "github"
+"github_url" -> "https://github.com/QuantStack/xeus"
+)

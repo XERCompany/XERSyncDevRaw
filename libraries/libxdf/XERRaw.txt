@@ -1,0 +1,6 @@
+(
+"target" -> "libxdf"
+"deps" -> { "pugixml" }
+"mode" -> "github"
+"github_url" -> "https://github.com/xdf-modules/libxdf"
+)

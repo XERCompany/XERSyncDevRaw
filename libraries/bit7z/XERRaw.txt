@@ -1,0 +1,6 @@
+(
+"target" -> "bit7z"
+"deps" -> { "7zip"; "ghc-filesystem" }
+"mode" -> "github"
+"github_url" -> "https://github.com/rikyoz/bit7z"
+)

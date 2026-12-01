@@ -1,0 +1,6 @@
+(
+"target" -> "minisat-master-keying"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/master-keying/minisat"
+)

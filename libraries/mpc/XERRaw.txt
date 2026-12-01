@@ -1,0 +1,6 @@
+(
+"target" -> "mpc"
+"deps" -> { "gmp"; "mpfr" }
+"mode" -> "tarball"
+"url" -> "https://ftpmirror.gnu.org/gnu/mpc/mpc-${VERSION}.tar.gz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "dlib"
+"deps" -> { "blas"; "fftw3"; "lapack"; "libjpeg-turbo"; "libpng"; "sqlite3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/davisking/dlib"
+)

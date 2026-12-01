@@ -1,0 +1,6 @@
+(
+"target" -> "rapidcsv"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/d99kris/rapidcsv"
+)

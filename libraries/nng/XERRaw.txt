@@ -1,0 +1,6 @@
+(
+"target" -> "nng"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/nanomsg/nng"
+)

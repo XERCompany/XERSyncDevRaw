@@ -1,0 +1,5 @@
+(
+"target" -> "armadillo"
+"deps" -> { "blas"; "lapack" }
+"mode" -> "unknown"
+)

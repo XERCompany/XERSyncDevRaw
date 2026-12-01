@@ -1,0 +1,6 @@
+(
+"target" -> "sfsexp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mjsottile/sfsexp"
+)

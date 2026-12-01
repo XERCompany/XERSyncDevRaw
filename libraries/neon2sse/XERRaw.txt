@@ -1,0 +1,6 @@
+(
+"target" -> "neon2sse"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/intel/ARM_NEON_2_x86_SSE"
+)

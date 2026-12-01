@@ -1,0 +1,6 @@
+(
+"target" -> "dyno"
+"deps" -> { "boost-callable-traits"; "boost-hana" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ldionne/dyno"
+)

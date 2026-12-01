@@ -1,0 +1,6 @@
+(
+"target" -> "projectm-eval"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/projectM-visualizer/projectm-eval"
+)

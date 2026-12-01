@@ -1,0 +1,6 @@
+(
+"target" -> "liburcu"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/urcu/userspace-rcu"
+)

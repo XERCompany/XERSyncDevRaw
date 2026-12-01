@@ -1,0 +1,5 @@
+(
+"target" -> "qtscxml"
+"deps" -> { "qtbase" }
+"mode" -> "unknown"
+)

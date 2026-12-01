@@ -1,0 +1,6 @@
+(
+"target" -> "octave"
+"deps" -> { "blas"; "fftw3"; "glpk"; "lapack"; "libsndfile"; "opengl"; "pcre2"; "readline"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://ftpmirror.gnu.org/octave/octave-${VERSION}.tar.xz"
+)

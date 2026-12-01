@@ -1,0 +1,6 @@
+(
+"target" -> "draco"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/draco"
+)

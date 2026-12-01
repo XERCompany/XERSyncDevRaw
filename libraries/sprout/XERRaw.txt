@@ -1,0 +1,6 @@
+(
+"target" -> "sprout"
+"deps" -> { "boost-array"; "boost-mpl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/bolero-MURAKAMI/Sprout"
+)

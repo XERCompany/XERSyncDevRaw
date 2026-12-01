@@ -1,0 +1,6 @@
+(
+"target" -> "gdcm"
+"deps" -> { "expat"; "libiconv"; "openjpeg"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/malaterre/GDCM"
+)

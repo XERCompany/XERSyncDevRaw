@@ -1,0 +1,6 @@
+(
+"target" -> "jaeger-client-cpp"
+"deps" -> { "nlohmann-json"; "opentracing"; "thrift"; "yaml-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/jaegertracing/jaeger-idl"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "boost-uninstall"
+"deps" -> {  }
+"mode" -> "unknown"
+)

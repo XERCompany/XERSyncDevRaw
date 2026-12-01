@@ -1,0 +1,6 @@
+(
+"target" -> "gasol"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/PytLab/GASol"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "log4cplus"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/log4cplus/log4cplus"
+)

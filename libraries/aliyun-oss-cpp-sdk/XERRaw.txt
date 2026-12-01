@@ -1,0 +1,6 @@
+(
+"target" -> "aliyun-oss-cpp-sdk"
+"deps" -> { "curl"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/aliyun/aliyun-oss-cpp-sdk"
+)

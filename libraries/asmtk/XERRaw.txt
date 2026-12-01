@@ -1,0 +1,6 @@
+(
+"target" -> "asmtk"
+"deps" -> { "asmjit" }
+"mode" -> "github"
+"github_url" -> "https://github.com/asmjit/asmtk"
+)

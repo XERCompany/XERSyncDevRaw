@@ -1,0 +1,6 @@
+(
+"target" -> "aws-c-http"
+"deps" -> { "aws-c-cal"; "aws-c-common"; "aws-c-compression"; "aws-c-io" }
+"mode" -> "github"
+"github_url" -> "https://github.com/awslabs/aws-c-http"
+)

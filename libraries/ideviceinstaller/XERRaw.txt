@@ -1,0 +1,6 @@
+(
+"target" -> "ideviceinstaller"
+"deps" -> { "dirent"; "getopt"; "libimobiledevice"; "libzip" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libimobiledevice/ideviceinstaller"
+)

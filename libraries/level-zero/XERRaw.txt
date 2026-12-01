@@ -1,0 +1,6 @@
+(
+"target" -> "level-zero"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/oneapi-src/level-zero"
+)

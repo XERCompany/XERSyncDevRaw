@@ -1,0 +1,6 @@
+(
+"target" -> "libzippp"
+"deps" -> { "libzip"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ctabin/libzippp"
+)

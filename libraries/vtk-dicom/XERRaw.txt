@@ -1,0 +1,6 @@
+(
+"target" -> "vtk-dicom"
+"deps" -> { "vtk"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/dgobbi/vtk-dicom"
+)

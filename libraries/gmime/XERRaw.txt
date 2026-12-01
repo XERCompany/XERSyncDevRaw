@@ -1,0 +1,6 @@
+(
+"target" -> "gmime"
+"deps" -> { "glib"; "libiconv"; "libidn2"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://github.com/jstedfast/gmime/releases/download/${VERSION}/gmime-${VERSION}.tar.xz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "cleishm-thermo-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/cleishm/thermo-cpp"
+)

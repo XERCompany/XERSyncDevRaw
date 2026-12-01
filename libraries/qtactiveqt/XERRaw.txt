@@ -1,0 +1,5 @@
+(
+"target" -> "qtactiveqt"
+"deps" -> { "qtbase" }
+"mode" -> "unknown"
+)

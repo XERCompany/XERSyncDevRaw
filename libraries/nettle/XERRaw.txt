@@ -1,0 +1,6 @@
+(
+"target" -> "nettle"
+"deps" -> { "gmp" }
+"mode" -> "tarball"
+"url" -> "https://ftpmirror.gnu.org/gnu/nettle/nettle-${VERSION}.tar.gz"
+)

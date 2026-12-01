@@ -1,0 +1,6 @@
+(
+"target" -> "canvas-ity"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/a-e-k/canvas_ity"
+)

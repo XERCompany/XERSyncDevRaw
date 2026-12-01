@@ -1,0 +1,6 @@
+(
+"target" -> "libmspack"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.cabextract.org.uk/libmspack/${LIB_FILENAME}"
+)

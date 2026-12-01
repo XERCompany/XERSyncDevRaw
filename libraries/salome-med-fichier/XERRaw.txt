@@ -1,0 +1,6 @@
+(
+"target" -> "salome-med-fichier"
+"deps" -> { "hdf5" }
+"mode" -> "tarball"
+"url" -> "https://files.salome-platform.org/Salome/medfile/med-${VERSION}.tar.gz"
+)

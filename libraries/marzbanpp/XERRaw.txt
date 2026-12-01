@@ -1,0 +1,6 @@
+(
+"target" -> "marzbanpp"
+"deps" -> { "curl"; "fmt"; "glaze" }
+"mode" -> "github"
+"github_url" -> "https://github.com/andrascii/marzbanpp"
+)

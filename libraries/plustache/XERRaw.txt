@@ -1,0 +1,6 @@
+(
+"target" -> "plustache"
+"deps" -> { "boost-algorithm"; "boost-regex" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mrtazz/plustache"
+)

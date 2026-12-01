@@ -1,0 +1,6 @@
+(
+"target" -> "constexpr-contracts"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/cjdb/constexpr-contracts"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "gz-fuel-tools"
+"deps" -> { "curl"; "gz-cmake"; "gz-common"; "gz-msgs"; "jsoncpp"; "libyaml"; "libzip"; "tinyxml2" }
+"mode" -> "unknown"
+)

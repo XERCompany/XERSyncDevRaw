@@ -1,0 +1,5 @@
+(
+"target" -> "qt5-serialbus"
+"deps" -> { "qt5-base"; "qt5-serialport" }
+"mode" -> "unknown"
+)

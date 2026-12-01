@@ -1,0 +1,6 @@
+(
+"target" -> "tvm-ffi"
+"deps" -> { "dlpack" }
+"mode" -> "github"
+"github_url" -> "https://github.com/apache/tvm-ffi"
+)

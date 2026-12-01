@@ -1,0 +1,6 @@
+(
+"target" -> "flatbush"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/chusitoo/flatbush"
+)

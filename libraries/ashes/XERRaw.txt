@@ -1,0 +1,6 @@
+(
+"target" -> "ashes"
+"deps" -> { "opengl"; "spirv-cross"; "vulkan-headers" }
+"mode" -> "github"
+"github_url" -> "https://github.com/DragonJoker/Ashes"
+)

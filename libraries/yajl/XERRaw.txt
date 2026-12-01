@@ -1,0 +1,6 @@
+(
+"target" -> "yajl"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/lloyd/yajl"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "iceoryx"
+"deps" -> { "acl"; "cpptoml" }
+"mode" -> "github"
+"github_url" -> "https://github.com/eclipse-iceoryx/iceoryx"
+)

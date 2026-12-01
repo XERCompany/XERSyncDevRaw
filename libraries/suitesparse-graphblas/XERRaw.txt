@@ -1,0 +1,6 @@
+(
+"target" -> "suitesparse-graphblas"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/DrTimothyAldenDavis/GraphBLAS"
+)

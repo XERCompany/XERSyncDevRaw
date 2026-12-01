@@ -1,0 +1,6 @@
+(
+"target" -> "pravila00-enum-string"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Pravila00/enum-string"
+)

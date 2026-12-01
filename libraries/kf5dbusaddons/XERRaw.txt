@@ -1,0 +1,6 @@
+(
+"target" -> "kf5dbusaddons"
+"deps" -> { "ecm"; "qt5-base"; "qt5-tools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kdbusaddons"
+)

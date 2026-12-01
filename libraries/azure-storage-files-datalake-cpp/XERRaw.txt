@@ -1,0 +1,6 @@
+(
+"target" -> "azure-storage-files-datalake-cpp"
+"deps" -> { "azure-storage-blobs-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Azure/azure-sdk-for-cpp"
+)

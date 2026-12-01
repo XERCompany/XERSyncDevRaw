@@ -1,0 +1,6 @@
+(
+"target" -> "jhasse-poly2tri"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/jhasse/poly2tri"
+)

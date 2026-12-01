@@ -1,0 +1,6 @@
+(
+"target" -> "solid3"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/dtecta/solid3"
+)

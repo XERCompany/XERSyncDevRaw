@@ -1,0 +1,6 @@
+(
+"target" -> "rtabmap"
+"deps" -> { "boost-crc"; "ceres"; "g2o"; "opencv"; "pcl"; "qtbase"; "sqlite3"; "vtk"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/introlab/rtabmap"
+)

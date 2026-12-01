@@ -1,0 +1,6 @@
+(
+"target" -> "alpaka"
+"deps" -> { "boost-core"; "boost-predef" }
+"mode" -> "github"
+"github_url" -> "https://github.com/alpaka-group/alpaka"
+)

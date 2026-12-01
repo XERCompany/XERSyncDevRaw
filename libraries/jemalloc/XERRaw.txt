@@ -1,0 +1,6 @@
+(
+"target" -> "jemalloc"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/jemalloc/jemalloc"
+)

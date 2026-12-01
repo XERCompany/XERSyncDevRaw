@@ -1,0 +1,5 @@
+(
+"target" -> "qtvirtualkeyboard"
+"deps" -> { "hunspell"; "qtbase"; "qtdeclarative"; "qtsvg" }
+"mode" -> "unknown"
+)

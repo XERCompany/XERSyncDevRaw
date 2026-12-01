@@ -1,0 +1,5 @@
+(
+"target" -> "qtdoc"
+"deps" -> { "qtbase"; "qtdeclarative"; "qttasktree" }
+"mode" -> "unknown"
+)

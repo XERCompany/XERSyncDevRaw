@@ -1,0 +1,6 @@
+(
+"target" -> "gl3w"
+"deps" -> { "egl-registry"; "opengl-registry" }
+"mode" -> "github"
+"github_url" -> "https://github.com/skaslev/gl3w"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "coremltools"
+"deps" -> { "fp16"; "libuuid"; "nlohmann-json"; "protobuf" }
+"mode" -> "github"
+"github_url" -> "https://github.com/apple/coremltools"
+)

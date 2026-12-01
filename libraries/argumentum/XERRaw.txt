@@ -1,0 +1,6 @@
+(
+"target" -> "argumentum"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mmahnic/argumentum"
+)

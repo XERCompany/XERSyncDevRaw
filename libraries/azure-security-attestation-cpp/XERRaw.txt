@@ -1,0 +1,6 @@
+(
+"target" -> "azure-security-attestation-cpp"
+"deps" -> { "azure-core-cpp"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Azure/azure-sdk-for-cpp"
+)

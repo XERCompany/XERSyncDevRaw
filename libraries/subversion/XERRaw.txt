@@ -1,0 +1,6 @@
+(
+"target" -> "subversion"
+"deps" -> { "apr"; "apr-util"; "expat"; "openssl"; "serf"; "sqlite3"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/apache/subversion"
+)

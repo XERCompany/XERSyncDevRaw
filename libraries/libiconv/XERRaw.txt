@@ -1,0 +1,6 @@
+(
+"target" -> "libiconv"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://ftpmirror.gnu.org/gnu/libiconv/libiconv-${VERSION}.tar.gz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "xcb-render-util"
+"deps" -> { "libxcb" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libxcb-render-util"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "rest-rpc"
+"deps" -> { "asio"; "msgpack" }
+"mode" -> "github"
+"github_url" -> "https://github.com/qicosmos/rest_rpc"
+)

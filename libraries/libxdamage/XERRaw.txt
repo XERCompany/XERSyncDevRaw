@@ -1,0 +1,6 @@
+(
+"target" -> "libxdamage"
+"deps" -> { "libx11"; "libxfixes"; "xorg-macros"; "xproto" }
+"mode" -> "tarball"
+"url" -> "https://www.x.org/releases/individual/lib/libXdamage-${VERSION}.tar.xz"
+)

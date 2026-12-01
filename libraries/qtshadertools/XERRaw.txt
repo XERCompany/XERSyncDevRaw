@@ -1,0 +1,5 @@
+(
+"target" -> "qtshadertools"
+"deps" -> { "qtbase" }
+"mode" -> "unknown"
+)

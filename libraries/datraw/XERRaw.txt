@@ -1,0 +1,6 @@
+(
+"target" -> "datraw"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/UniStuttgart-VISUS/datraw"
+)

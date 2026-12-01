@@ -1,0 +1,6 @@
+(
+"target" -> "treehopper"
+"deps" -> { "libusb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/treehopper-electronics/treehopper-sdk"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "modemmanager-headers"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/mobile-broadband/ModemManager"
+)

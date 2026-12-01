@@ -1,0 +1,6 @@
+(
+"target" -> "lastools"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/LAStools/LAStools"
+)

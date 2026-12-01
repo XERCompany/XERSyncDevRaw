@@ -1,0 +1,6 @@
+(
+"target" -> "imguizmo"
+"deps" -> { "imgui" }
+"mode" -> "github"
+"github_url" -> "https://github.com/CedricGuillemet/ImGuizmo"
+)

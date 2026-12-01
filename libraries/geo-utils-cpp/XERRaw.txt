@@ -1,0 +1,6 @@
+(
+"target" -> "geo-utils-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/gistrec/geo-utils-cpp"
+)

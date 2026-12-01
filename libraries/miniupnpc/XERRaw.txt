@@ -1,0 +1,6 @@
+(
+"target" -> "miniupnpc"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/miniupnp/miniupnp"
+)

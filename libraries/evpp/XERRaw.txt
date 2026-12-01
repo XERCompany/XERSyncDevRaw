@@ -1,0 +1,6 @@
+(
+"target" -> "evpp"
+"deps" -> { "boost-lockfree"; "concurrentqueue"; "glog"; "libevent"; "rapidjson" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Qihoo360/evpp"
+)

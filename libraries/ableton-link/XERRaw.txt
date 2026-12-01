@@ -1,0 +1,6 @@
+(
+"target" -> "ableton-link"
+"deps" -> { "asio" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Ableton/link"
+)

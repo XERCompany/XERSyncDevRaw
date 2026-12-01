@@ -1,0 +1,6 @@
+(
+"target" -> "redisx"
+"deps" -> { "libxchange" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Sigmyne/redisx"
+)

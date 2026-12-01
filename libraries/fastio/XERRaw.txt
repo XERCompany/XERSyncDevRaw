@@ -1,0 +1,6 @@
+(
+"target" -> "fastio"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/cppfastio/fast_io"
+)

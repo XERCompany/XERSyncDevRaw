@@ -1,0 +1,6 @@
+(
+"target" -> "eigen3"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/libeigen/eigen"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "fmilib"
+"deps" -> { "expat"; "minizip" }
+"mode" -> "github"
+"github_url" -> "https://github.com/modelon-community/fmi-library"
+)

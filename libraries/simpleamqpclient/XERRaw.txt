@@ -1,0 +1,6 @@
+(
+"target" -> "simpleamqpclient"
+"deps" -> { "boost-algorithm"; "boost-chrono"; "boost-foreach"; "boost-lexical-cast"; "boost-optional"; "boost-smart-ptr"; "boost-variant"; "librabbitmq" }
+"mode" -> "github"
+"github_url" -> "https://github.com/alanxz/SimpleAmqpClient"
+)

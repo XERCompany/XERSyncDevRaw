@@ -1,0 +1,6 @@
+(
+"target" -> "crashpad"
+"deps" -> { "curl"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://chromium.googlesource.com/crashpad/crashpad"
+)

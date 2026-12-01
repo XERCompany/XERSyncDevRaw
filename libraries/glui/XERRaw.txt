@@ -1,0 +1,6 @@
+(
+"target" -> "glui"
+"deps" -> { "freeglut"; "opengl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libglui/glui"
+)

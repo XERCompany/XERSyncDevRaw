@@ -1,0 +1,6 @@
+(
+"target" -> "kcalendarcore"
+"deps" -> { "ecm"; "libical"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kcalendarcore"
+)

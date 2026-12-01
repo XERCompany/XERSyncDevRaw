@@ -1,0 +1,6 @@
+(
+"target" -> "lunarg-vulkantools"
+"deps" -> { "jsoncpp"; "qtbase"; "valijson"; "vulkan-loader"; "vulkan-utility-libraries" }
+"mode" -> "github"
+"github_url" -> "https://github.com/LunarG/VulkanTools"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "qtwebchannel"
+"deps" -> { "qtbase" }
+"mode" -> "unknown"
+)

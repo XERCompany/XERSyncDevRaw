@@ -1,0 +1,5 @@
+(
+"target" -> "gts"
+"deps" -> { "glib" }
+"mode" -> "unknown"
+)

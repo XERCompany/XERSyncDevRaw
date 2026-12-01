@@ -1,0 +1,6 @@
+(
+"target" -> "itsy-bitsy"
+"deps" -> { "ztd-idk" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ThePhD/itsy_bitsy"
+)

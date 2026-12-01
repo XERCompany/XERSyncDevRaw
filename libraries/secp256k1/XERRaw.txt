@@ -1,0 +1,6 @@
+(
+"target" -> "secp256k1"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/bitcoin-core/secp256k1"
+)

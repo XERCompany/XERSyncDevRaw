@@ -1,0 +1,6 @@
+(
+"target" -> "libnice"
+"deps" -> { "glib"; "openssl" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/libnice/libnice"
+)

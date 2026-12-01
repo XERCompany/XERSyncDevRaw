@@ -1,0 +1,6 @@
+(
+"target" -> "gtk"
+"deps" -> { "cairo"; "directx-headers"; "gdk-pixbuf"; "gettext-libintl"; "glib"; "graphene"; "harfbuzz"; "libepoxy"; "pango" }
+"mode" -> "tarball"
+"url" -> "https://download.gnome.org/sources/${PORT}/${VERSION_MAJOR_MINOR}/${PORT}-${VERSION}.tar.xz"
+)

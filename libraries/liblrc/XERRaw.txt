@@ -1,0 +1,6 @@
+(
+"target" -> "liblrc"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ywh233/LRC-Tools"
+)

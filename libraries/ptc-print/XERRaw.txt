@@ -1,0 +1,6 @@
+(
+"target" -> "ptc-print"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/JustWhit3/ptc-print"
+)

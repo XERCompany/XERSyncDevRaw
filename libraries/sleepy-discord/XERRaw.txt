@@ -1,0 +1,6 @@
+(
+"target" -> "sleepy-discord"
+"deps" -> { "boost-asio"; "cpr"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/yourWaifu/sleepy-discord"
+)

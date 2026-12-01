@@ -1,0 +1,6 @@
+(
+"target" -> "uriparser"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/uriparser/uriparser"
+)

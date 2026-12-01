@@ -1,0 +1,6 @@
+(
+"target" -> "ecal"
+"deps" -> { "asio"; "ecaludp"; "hdf5"; "protobuf"; "protozero"; "tclap"; "tcp-pubsub"; "yaml-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/eclipse-ecal/ecal"
+)

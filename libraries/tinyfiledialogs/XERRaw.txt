@@ -1,0 +1,6 @@
+(
+"target" -> "tinyfiledialogs"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://sourceforge.net/p/tinyfiledialogs/code/ci/${ref}/tree/tinyfiledialogs.c?format=raw"
+)

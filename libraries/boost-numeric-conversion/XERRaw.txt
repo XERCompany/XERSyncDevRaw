@@ -1,0 +1,6 @@
+(
+"target" -> "boost-numeric-conversion"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-conversion"; "boost-core"; "boost-headers"; "boost-mpl"; "boost-preprocessor"; "boost-throw-exception"; "boost-type-traits" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/numeric_conversion"
+)

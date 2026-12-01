@@ -1,0 +1,6 @@
+(
+"target" -> "leptonica"
+"deps" -> { "giflib"; "libjpeg-turbo"; "libpng"; "libwebp"; "openjpeg"; "tiff"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/DanBloomberg/leptonica"
+)

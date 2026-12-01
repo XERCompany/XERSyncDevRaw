@@ -1,0 +1,6 @@
+(
+"target" -> "braft"
+"deps" -> { "brpc"; "gflags"; "glog"; "leveldb"; "protobuf"; "thrift" }
+"mode" -> "github"
+"github_url" -> "https://github.com/baidu/braft"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "pango"
+"deps" -> { "cairo"; "fontconfig"; "freetype"; "fribidi"; "gettext-libintl"; "glib"; "harfbuzz" }
+"mode" -> "tarball"
+"url" -> "https://download.gnome.org/sources/pango/${VERSION_MAJOR_MINOR}/pango-${VERSION}.tar.xz"
+)

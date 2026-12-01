@@ -1,0 +1,6 @@
+(
+"target" -> "kf6-solid"
+"deps" -> { "ecm"; "libmount"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/solid"
+)

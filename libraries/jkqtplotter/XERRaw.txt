@@ -1,0 +1,6 @@
+(
+"target" -> "jkqtplotter"
+"deps" -> { "cimg"; "qtbase"; "qtsvg" }
+"mode" -> "github"
+"github_url" -> "https://github.com/jkriege2/JKQtPlotter"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "msdfgen"
+"deps" -> { "freetype"; "libpng"; "skia"; "tinyxml2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Chlumsky/msdfgen"
+)

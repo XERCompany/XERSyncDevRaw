@@ -1,0 +1,6 @@
+(
+"target" -> "hdf5"
+"deps" -> { "libaec"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/HDFGroup/hdf5"
+)

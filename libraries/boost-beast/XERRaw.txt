@@ -1,0 +1,6 @@
+(
+"target" -> "boost-beast"
+"deps" -> { "boost-asio"; "boost-assert"; "boost-bind"; "boost-cmake"; "boost-config"; "boost-container"; "boost-container-hash"; "boost-core"; "boost-endian"; "boost-headers"; "boost-intrusive"; "boost-logic"; "boost-mp11"; "boost-optional"; "boost-smart-ptr"; "boost-static-string"; "boost-system"; "boost-throw-exception"; "boost-type-index"; "boost-type-traits"; "boost-winapi" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/beast"
+)

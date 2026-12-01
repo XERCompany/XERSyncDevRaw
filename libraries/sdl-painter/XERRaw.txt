@@ -1,0 +1,6 @@
+(
+"target" -> "sdl-painter"
+"deps" -> { "glad"; "glm"; "opengl"; "sdl3"; "sdl3-ttf"; "spdlog"; "stb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/yazilimperver/sdl-painter"
+)

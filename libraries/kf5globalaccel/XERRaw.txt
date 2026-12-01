@@ -1,0 +1,6 @@
+(
+"target" -> "kf5globalaccel"
+"deps" -> { "ecm"; "kf5config"; "kf5coreaddons"; "kf5crash"; "kf5dbusaddons"; "kf5windowsystem"; "libxcb"; "qt5-base"; "qt5-tools"; "qt5-x11extras" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kglobalaccel"
+)

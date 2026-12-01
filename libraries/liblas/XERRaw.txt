@@ -1,0 +1,6 @@
+(
+"target" -> "liblas"
+"deps" -> { "boost-foreach"; "boost-interprocess"; "boost-iostreams"; "boost-lambda"; "boost-program-options"; "boost-property-tree"; "boost-uuid"; "libgeotiff" }
+"mode" -> "tarball"
+"url" -> "https://download.osgeo.org/liblas/libLAS-${VERSION}.tar.bz2"
+)

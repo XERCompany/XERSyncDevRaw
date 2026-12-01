@@ -1,0 +1,6 @@
+(
+"target" -> "smpeg2"
+"deps" -> { "sdl2" }
+"mode" -> "tarball"
+"url" -> "https://www.libsdl.org/projects/smpeg/release/smpeg2-${VERSION}.tar.gz"
+)

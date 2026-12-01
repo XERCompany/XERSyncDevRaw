@@ -1,0 +1,6 @@
+(
+"target" -> "sail"
+"deps" -> { "ffmpeg" }
+"mode" -> "github"
+"github_url" -> "https://github.com/HappySeaFox/sail"
+)

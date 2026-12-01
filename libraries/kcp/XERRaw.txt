@@ -1,0 +1,6 @@
+(
+"target" -> "kcp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/skywind3000/kcp"
+)

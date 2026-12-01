@@ -1,0 +1,6 @@
+(
+"target" -> "vulkan-validationlayers"
+"deps" -> { "mimalloc"; "parallel-hashmap"; "spirv-cross"; "spirv-headers"; "spirv-reflect"; "spirv-tools"; "vulkan-headers"; "vulkan-utility-libraries" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KhronosGroup/Vulkan-ValidationLayers"
+)

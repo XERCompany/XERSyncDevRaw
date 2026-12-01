@@ -1,0 +1,6 @@
+(
+"target" -> "elfutils"
+"deps" -> { "bzip2"; "liblzma"; "zlib"; "zstd" }
+"mode" -> "tarball"
+"url" -> "https://sourceware.org/pub/elfutils/${VERSION}/elfutils-${VERSION}.tar.bz2"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "freealut"
+"deps" -> { "openal-soft" }
+"mode" -> "github"
+"github_url" -> "https://github.com/vancegroup/freealut"
+)

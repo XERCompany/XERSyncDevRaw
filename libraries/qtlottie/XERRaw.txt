@@ -1,0 +1,5 @@
+(
+"target" -> "qtlottie"
+"deps" -> { "qtbase"; "qtdeclarative"; "qtquicktimeline" }
+"mode" -> "unknown"
+)

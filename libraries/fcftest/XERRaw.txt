@@ -1,0 +1,6 @@
+(
+"target" -> "fcftest"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/fcf-framework/fcfTest"
+)

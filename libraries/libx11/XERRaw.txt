@@ -1,0 +1,6 @@
+(
+"target" -> "libx11"
+"deps" -> { "bzip2"; "libxcb"; "xproto"; "xtrans" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libx11"
+)

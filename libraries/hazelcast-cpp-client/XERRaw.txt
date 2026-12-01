@@ -1,0 +1,6 @@
+(
+"target" -> "hazelcast-cpp-client"
+"deps" -> { "boost-asio"; "boost-chrono"; "boost-format"; "boost-lockfree"; "boost-multiprecision"; "boost-optional"; "boost-property-tree"; "boost-system"; "boost-thread"; "boost-uuid" }
+"mode" -> "github"
+"github_url" -> "https://github.com/hazelcast/hazelcast-cpp-client"
+)

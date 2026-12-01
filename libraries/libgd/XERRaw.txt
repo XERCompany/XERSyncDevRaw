@@ -1,0 +1,6 @@
+(
+"target" -> "libgd"
+"deps" -> { "fontconfig"; "freetype"; "libavif"; "libjpeg-turbo"; "libpng"; "libwebp"; "tiff"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libgd/libgd"
+)

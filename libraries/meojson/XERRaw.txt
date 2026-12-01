@@ -1,0 +1,6 @@
+(
+"target" -> "meojson"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/MistEO/meojson"
+)

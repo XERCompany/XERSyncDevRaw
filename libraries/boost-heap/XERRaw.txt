@@ -1,0 +1,6 @@
+(
+"target" -> "boost-heap"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-concept-check"; "boost-config"; "boost-core"; "boost-headers"; "boost-intrusive"; "boost-iterator"; "boost-parameter"; "boost-throw-exception"; "boost-type-traits" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/heap"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "kwallet"
+"deps" -> { "ecm"; "kconfig"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kwallet"
+)

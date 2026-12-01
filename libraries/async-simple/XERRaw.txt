@@ -1,0 +1,6 @@
+(
+"target" -> "async-simple"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/alibaba/async_simple"
+)

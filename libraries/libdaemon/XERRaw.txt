@@ -1,0 +1,6 @@
+(
+"target" -> "libdaemon"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://0pointer.de/lennart/projects/libdaemon/libdaemon-${VERSION}.tar.gz"
+)

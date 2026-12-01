@@ -1,0 +1,6 @@
+(
+"target" -> "boost-accumulators"
+"deps" -> { "boost-array"; "boost-assert"; "boost-circular-buffer"; "boost-cmake"; "boost-concept-check"; "boost-config"; "boost-core"; "boost-fusion"; "boost-headers"; "boost-iterator"; "boost-mpl"; "boost-numeric-conversion"; "boost-parameter"; "boost-preprocessor"; "boost-range"; "boost-serialization"; "boost-throw-exception"; "boost-tuple"; "boost-type-traits"; "boost-typeof"; "boost-ublas" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/accumulators"
+)

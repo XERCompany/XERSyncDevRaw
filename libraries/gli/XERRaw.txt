@@ -1,0 +1,6 @@
+(
+"target" -> "gli"
+"deps" -> { "glm" }
+"mode" -> "github"
+"github_url" -> "https://github.com/g-truc/gli"
+)

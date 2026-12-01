@@ -1,0 +1,6 @@
+(
+"target" -> "constexpr"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/elbeno/constexpr"
+)

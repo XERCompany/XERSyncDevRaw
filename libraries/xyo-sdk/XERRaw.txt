@@ -1,0 +1,6 @@
+(
+"target" -> "xyo-sdk"
+"deps" -> { "cpr"; "nlohmann-json"; "openssl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/xyo-financial/sdk-cpp"
+)

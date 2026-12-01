@@ -1,0 +1,6 @@
+(
+"target" -> "tensorpipe"
+"deps" -> { "libnop"; "libuv" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pytorch/tensorpipe"
+)

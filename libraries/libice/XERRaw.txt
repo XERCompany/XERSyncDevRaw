@@ -1,0 +1,6 @@
+(
+"target" -> "libice"
+"deps" -> { "bzip2"; "libx11"; "xorg-macros"; "xproto"; "xtrans" }
+"mode" -> "tarball"
+"url" -> "https://www.x.org/releases/individual/lib/libICE-${VERSION}.tar.xz"
+)

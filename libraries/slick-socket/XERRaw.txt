@@ -1,0 +1,6 @@
+(
+"target" -> "slick-socket"
+"deps" -> { "wepoll" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SlickQuant/slick-socket"
+)

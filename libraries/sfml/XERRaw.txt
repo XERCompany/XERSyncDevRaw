@@ -1,0 +1,6 @@
+(
+"target" -> "sfml"
+"deps" -> { "cpp-unicodelib"; "drlibs"; "freetype"; "harfbuzz"; "libflac"; "libogg"; "libssh2"; "libvorbis"; "mbedtls"; "miniaudio"; "opengl"; "qoi"; "sheenbidi"; "stb"; "wepoll" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SFML/SFML"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "sdl2pp"
+"deps" -> { "sdl2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libSDL2pp/libSDL2pp"
+)

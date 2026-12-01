@@ -1,0 +1,6 @@
+(
+"target" -> "libfabric"
+"deps" -> { "networkdirect-sdk" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ofiwg/libfabric"
+)

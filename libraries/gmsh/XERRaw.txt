@@ -1,0 +1,6 @@
+(
+"target" -> "gmsh"
+"deps" -> { "blas" }
+"mode" -> "tarball"
+"url" -> "https://gmsh.info/src/gmsh-${VERSION}-source.tgz"
+)

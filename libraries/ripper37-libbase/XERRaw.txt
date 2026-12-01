@@ -1,0 +1,6 @@
+(
+"target" -> "ripper37-libbase"
+"deps" -> { "curl"; "glog" }
+"mode" -> "github"
+"github_url" -> "https://github.com/RippeR37/libbase"
+)

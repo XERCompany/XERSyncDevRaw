@@ -1,0 +1,6 @@
+(
+"target" -> "p-ranav-csv"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/p-ranav/csv"
+)

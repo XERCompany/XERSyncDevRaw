@@ -1,0 +1,6 @@
+(
+"target" -> "boost-xpressive"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-conversion"; "boost-core"; "boost-exception"; "boost-fusion"; "boost-headers"; "boost-integer"; "boost-iterator"; "boost-lexical-cast"; "boost-mpl"; "boost-numeric-conversion"; "boost-optional"; "boost-preprocessor"; "boost-proto"; "boost-range"; "boost-smart-ptr"; "boost-spirit"; "boost-throw-exception"; "boost-type-traits"; "boost-typeof"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/xpressive"
+)

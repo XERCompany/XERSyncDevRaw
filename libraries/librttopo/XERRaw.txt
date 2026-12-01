@@ -1,0 +1,6 @@
+(
+"target" -> "librttopo"
+"deps" -> { "geos" }
+"mode" -> "tarball"
+"url" -> "https://download.osgeo.org/librttopo/src/librttopo-${LIBRTTOPO_VERSION_STR}.tar.gz"
+)

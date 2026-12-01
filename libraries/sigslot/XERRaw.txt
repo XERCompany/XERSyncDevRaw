@@ -1,0 +1,5 @@
+(
+"target" -> "sigslot"
+"deps" -> {  }
+"mode" -> "unknown"
+)

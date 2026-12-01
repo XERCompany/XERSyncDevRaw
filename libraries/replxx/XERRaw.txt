@@ -1,0 +1,6 @@
+(
+"target" -> "replxx"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/AmokHuginnsson/replxx"
+)

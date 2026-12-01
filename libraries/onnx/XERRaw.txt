@@ -1,0 +1,6 @@
+(
+"target" -> "onnx"
+"deps" -> { "protobuf" }
+"mode" -> "github"
+"github_url" -> "https://github.com/onnx/onnx"
+)

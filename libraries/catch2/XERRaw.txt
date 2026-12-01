@@ -1,0 +1,6 @@
+(
+"target" -> "catch2"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/catchorg/Catch2"
+)

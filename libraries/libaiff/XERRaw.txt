@@ -1,0 +1,5 @@
+(
+"target" -> "libaiff"
+"deps" -> {  }
+"mode" -> "unknown"
+)

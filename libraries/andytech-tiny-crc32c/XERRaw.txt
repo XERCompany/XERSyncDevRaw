@@ -1,0 +1,6 @@
+(
+"target" -> "andytech-tiny-crc32c"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/AndyTechnologies/tiny-crc32c"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "dpp"
+"deps" -> { "nlohmann-json"; "openssl"; "opus"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/brainboxdotcc/DPP"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "qtsvg"
+"deps" -> { "qtbase" }
+"mode" -> "unknown"
+)

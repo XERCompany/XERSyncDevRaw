@@ -1,0 +1,6 @@
+(
+"target" -> "boost-pfr"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-headers" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/pfr"
+)

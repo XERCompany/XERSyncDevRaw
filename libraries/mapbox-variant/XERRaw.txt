@@ -1,0 +1,6 @@
+(
+"target" -> "mapbox-variant"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mapbox/variant"
+)

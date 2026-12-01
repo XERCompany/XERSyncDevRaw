@@ -1,0 +1,6 @@
+(
+"target" -> "boost-build"
+"deps" -> { "boost-uninstall" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/build"
+)

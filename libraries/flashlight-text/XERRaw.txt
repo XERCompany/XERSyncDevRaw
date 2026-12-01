@@ -1,0 +1,6 @@
+(
+"target" -> "flashlight-text"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/flashlight/text"
+)

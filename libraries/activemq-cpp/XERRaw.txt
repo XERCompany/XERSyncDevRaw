@@ -1,0 +1,6 @@
+(
+"target" -> "activemq-cpp"
+"deps" -> { "apr"; "libuuid" }
+"mode" -> "tarball"
+"url" -> "https://archive.apache.org/dist/activemq/activemq-cpp/${VERSION}/activemq-cpp-library-${VERSION}-src.tar.bz2"
+)

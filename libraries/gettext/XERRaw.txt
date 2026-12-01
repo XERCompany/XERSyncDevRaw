@@ -1,0 +1,6 @@
+(
+"target" -> "gettext"
+"deps" -> { "gettext-libintl" }
+"mode" -> "tarball"
+"url" -> "https://ftpmirror.gnu.org/gnu/gettext/gettext-${VERSION}.tar.gz"
+)

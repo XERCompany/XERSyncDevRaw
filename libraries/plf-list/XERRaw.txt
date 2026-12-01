@@ -1,0 +1,6 @@
+(
+"target" -> "plf-list"
+"deps" -> { "plf-tools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mattreecebentley/plf_list"
+)

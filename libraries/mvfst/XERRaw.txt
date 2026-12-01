@@ -1,0 +1,6 @@
+(
+"target" -> "mvfst"
+"deps" -> { "boost-context"; "boost-date-time"; "boost-filesystem"; "boost-iostreams"; "boost-program-options"; "boost-regex"; "boost-system"; "boost-thread"; "fizz"; "fmt"; "folly"; "glog" }
+"mode" -> "github"
+"github_url" -> "https://github.com/facebook/mvfst"
+)

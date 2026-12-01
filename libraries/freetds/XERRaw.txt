@@ -1,0 +1,6 @@
+(
+"target" -> "freetds"
+"deps" -> { "libmysql"; "openssl"; "unixodbc" }
+"mode" -> "github"
+"github_url" -> "https://github.com/freetds/freetds"
+)

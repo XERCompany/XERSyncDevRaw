@@ -1,0 +1,6 @@
+(
+"target" -> "libdjinterop"
+"deps" -> { "date"; "sqlite-modern-cpp"; "sqlite3"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/xsco/libdjinterop"
+)

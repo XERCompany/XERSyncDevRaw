@@ -1,0 +1,6 @@
+(
+"target" -> "taglib"
+"deps" -> { "utfcpp"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/taglib/taglib"
+)

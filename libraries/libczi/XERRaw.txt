@@ -1,0 +1,6 @@
+(
+"target" -> "libczi"
+"deps" -> { "eigen3"; "libjpeg-turbo"; "zstd" }
+"mode" -> "github"
+"github_url" -> "https://github.com/${LIBCZI_REPO_NAME}"
+)

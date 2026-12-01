@@ -1,0 +1,6 @@
+(
+"target" -> "mimalloc"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/mimalloc"
+)

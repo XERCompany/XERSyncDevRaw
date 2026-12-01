@@ -1,0 +1,6 @@
+(
+"target" -> "libraqm"
+"deps" -> { "freetype"; "fribidi"; "harfbuzz" }
+"mode" -> "github"
+"github_url" -> "https://github.com/HOST-Oman/libraqm"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "void-numerics"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/nihilai-collective/void-numerics"
+)

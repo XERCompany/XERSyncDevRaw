@@ -1,0 +1,6 @@
+(
+"target" -> "cpptrace"
+"deps" -> { "libdwarf" }
+"mode" -> "github"
+"github_url" -> "https://github.com/jeremy-rifkin/cpptrace"
+)

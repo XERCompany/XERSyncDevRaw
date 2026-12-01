@@ -1,0 +1,6 @@
+(
+"target" -> "offscale-libetcd-cpp"
+"deps" -> { "grpc"; "protobuf" }
+"mode" -> "github"
+"github_url" -> "https://github.com/offscale/libetcd-cpp"
+)

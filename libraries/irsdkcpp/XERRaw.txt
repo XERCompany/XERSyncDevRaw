@@ -1,0 +1,6 @@
+(
+"target" -> "irsdkcpp"
+"deps" -> { "cppwinrt"; "fmt"; "magic-enum"; "ms-gsl"; "nlohmann-json"; "range-v3"; "spdlog"; "yaml-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/vrkit-platform/irsdk-cpp"
+)

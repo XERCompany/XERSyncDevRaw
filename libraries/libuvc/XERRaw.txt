@@ -1,0 +1,6 @@
+(
+"target" -> "libuvc"
+"deps" -> { "libjpeg-turbo"; "libusb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libuvc/libuvc"
+)

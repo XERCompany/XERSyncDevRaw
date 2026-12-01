@@ -1,0 +1,6 @@
+(
+"target" -> "redis-plus-plus"
+"deps" -> { "hiredis" }
+"mode" -> "github"
+"github_url" -> "https://github.com/sewenew/redis-plus-plus"
+)

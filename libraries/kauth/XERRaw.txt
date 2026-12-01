@@ -1,0 +1,6 @@
+(
+"target" -> "kauth"
+"deps" -> { "ecm"; "kcoreaddons"; "kwindowsystem"; "polkit-qt-1"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kauth"
+)

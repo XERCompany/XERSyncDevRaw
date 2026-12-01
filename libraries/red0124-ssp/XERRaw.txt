@@ -1,0 +1,6 @@
+(
+"target" -> "red0124-ssp"
+"deps" -> { "fast-float" }
+"mode" -> "github"
+"github_url" -> "https://github.com/red0124/ssp"
+)

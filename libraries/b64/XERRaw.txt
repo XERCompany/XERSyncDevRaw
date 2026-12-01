@@ -1,0 +1,6 @@
+(
+"target" -> "b64"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/libb64/libb64"
+)

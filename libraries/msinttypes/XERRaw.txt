@@ -1,0 +1,6 @@
+(
+"target" -> "msinttypes"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/chemeris/msinttypes"
+)

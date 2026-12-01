@@ -1,0 +1,6 @@
+(
+"target" -> "effolkronium-random"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/effolkronium/random"
+)

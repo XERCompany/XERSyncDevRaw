@@ -1,0 +1,5 @@
+(
+"target" -> "cblas"
+"deps" -> { "blas" }
+"mode" -> "unknown"
+)

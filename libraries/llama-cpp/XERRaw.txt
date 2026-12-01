@@ -1,0 +1,6 @@
+(
+"target" -> "llama-cpp"
+"deps" -> { "cpp-httplib"; "ggml"; "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ggml-org/llama.cpp"
+)

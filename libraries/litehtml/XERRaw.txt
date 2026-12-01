@@ -1,0 +1,6 @@
+(
+"target" -> "litehtml"
+"deps" -> { "gumbo" }
+"mode" -> "github"
+"github_url" -> "https://github.com/litehtml/litehtml"
+)

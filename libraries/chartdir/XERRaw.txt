@@ -1,0 +1,6 @@
+(
+"target" -> "chartdir"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.advsofteng.com/vcpkg/chartdir_cpp_win_7.0.0.zip"
+)

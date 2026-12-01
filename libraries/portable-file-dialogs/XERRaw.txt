@@ -1,0 +1,6 @@
+(
+"target" -> "portable-file-dialogs"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/samhocevar/portable-file-dialogs"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "nuspell"
+"deps" -> { "icu" }
+"mode" -> "github"
+"github_url" -> "https://github.com/nuspell/nuspell"
+)

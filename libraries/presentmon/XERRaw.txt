@@ -1,0 +1,6 @@
+(
+"target" -> "presentmon"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/GameTechDev/PresentMon"
+)

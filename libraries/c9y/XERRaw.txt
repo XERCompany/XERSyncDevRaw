@@ -1,0 +1,6 @@
+(
+"target" -> "c9y"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/rioki/c9y"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "qtsensors"
+"deps" -> { "qtbase" }
+"mode" -> "unknown"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "qpoases"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/coin-or/qpOASES"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "arp1it-minecraft-server-status"
+"deps" -> { "cpr"; "fmt"; "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Arp1it/Minecraft_Server_Status_CPP"
+)

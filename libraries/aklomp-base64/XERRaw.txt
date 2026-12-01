@@ -1,0 +1,6 @@
+(
+"target" -> "aklomp-base64"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/aklomp/base64"
+)

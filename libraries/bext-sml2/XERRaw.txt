@@ -1,0 +1,6 @@
+(
+"target" -> "bext-sml2"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/qlibs/sml"
+)

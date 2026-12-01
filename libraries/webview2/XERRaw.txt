@@ -1,0 +1,6 @@
+(
+"target" -> "webview2"
+"deps" -> { "wil" }
+"mode" -> "tarball"
+"url" -> "https://www.nuget.org/api/v2/package/Microsoft.Web.WebView2/${VERSION}"
+)

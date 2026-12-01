@@ -1,0 +1,6 @@
+(
+"target" -> "arrow-adbc"
+"deps" -> { "fmt"; "nanoarrow" }
+"mode" -> "github"
+"github_url" -> "https://github.com/apache/arrow-adbc"
+)

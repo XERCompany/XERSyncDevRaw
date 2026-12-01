@@ -1,0 +1,6 @@
+(
+"target" -> "continuable"
+"deps" -> { "function2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Naios/continuable"
+)

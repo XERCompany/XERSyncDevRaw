@@ -1,0 +1,5 @@
+(
+"target" -> "cunit"
+"deps" -> {  }
+"mode" -> "unknown"
+)

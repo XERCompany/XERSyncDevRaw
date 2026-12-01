@@ -1,0 +1,5 @@
+(
+"target" -> "qtcoap"
+"deps" -> { "qtbase" }
+"mode" -> "unknown"
+)

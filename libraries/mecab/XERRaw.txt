@@ -1,0 +1,6 @@
+(
+"target" -> "mecab"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/taku910/mecab"
+)

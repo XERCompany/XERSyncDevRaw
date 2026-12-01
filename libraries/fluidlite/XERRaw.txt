@@ -1,0 +1,6 @@
+(
+"target" -> "fluidlite"
+"deps" -> { "libvorbis" }
+"mode" -> "github"
+"github_url" -> "https://github.com/divideconcept/FluidLite"
+)

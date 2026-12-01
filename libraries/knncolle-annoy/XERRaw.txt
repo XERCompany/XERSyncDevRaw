@@ -1,0 +1,6 @@
+(
+"target" -> "knncolle-annoy"
+"deps" -> { "annoy"; "knncolle" }
+"mode" -> "github"
+"github_url" -> "https://github.com/knncolle/knncolle_annoy"
+)

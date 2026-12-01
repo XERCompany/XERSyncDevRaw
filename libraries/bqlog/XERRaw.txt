@@ -1,0 +1,6 @@
+(
+"target" -> "bqlog"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Tencent/BqLog"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libcds"
+"deps" -> { "boost-system"; "boost-thread" }
+"mode" -> "github"
+"github_url" -> "https://github.com/khizmax/libcds"
+)

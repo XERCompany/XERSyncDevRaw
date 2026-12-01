@@ -1,0 +1,6 @@
+(
+"target" -> "visit-struct"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/cbeck88/visit_struct"
+)

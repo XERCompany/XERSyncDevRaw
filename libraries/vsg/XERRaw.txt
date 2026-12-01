@@ -1,0 +1,6 @@
+(
+"target" -> "vsg"
+"deps" -> { "glslang"; "libxcb"; "vulkan" }
+"mode" -> "github"
+"github_url" -> "https://github.com/vsg-dev/VulkanSceneGraph"
+)

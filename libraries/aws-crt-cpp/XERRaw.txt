@@ -1,0 +1,6 @@
+(
+"target" -> "aws-crt-cpp"
+"deps" -> { "aws-c-auth"; "aws-c-cal"; "aws-c-common"; "aws-c-compression"; "aws-c-event-stream"; "aws-c-http"; "aws-c-io"; "aws-c-mqtt"; "aws-c-s3"; "aws-checksums"; "s2n" }
+"mode" -> "github"
+"github_url" -> "https://github.com/awslabs/aws-crt-cpp"
+)

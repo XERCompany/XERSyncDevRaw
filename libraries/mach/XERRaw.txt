@@ -1,0 +1,6 @@
+(
+"target" -> "mach"
+"deps" -> { "boost-asio"; "boost-beast"; "fmt"; "nlohmann-json"; "spdlog" }
+"mode" -> "github"
+"github_url" -> "https://github.com/machframework/mach"
+)

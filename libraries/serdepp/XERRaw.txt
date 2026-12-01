@@ -1,0 +1,6 @@
+(
+"target" -> "serdepp"
+"deps" -> { "magic-enum"; "nameof" }
+"mode" -> "github"
+"github_url" -> "https://github.com/injae/serdepp"
+)

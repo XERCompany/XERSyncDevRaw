@@ -1,0 +1,5 @@
+(
+"target" -> "ignition-modularscripts"
+"deps" -> {  }
+"mode" -> "unknown"
+)

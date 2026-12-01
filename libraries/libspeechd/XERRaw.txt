@@ -1,0 +1,6 @@
+(
+"target" -> "libspeechd"
+"deps" -> { "glib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/brailcom/speechd"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "gapp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/KRM7/gapp"
+)

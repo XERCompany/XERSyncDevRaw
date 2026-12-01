@@ -1,0 +1,6 @@
+(
+"target" -> "rtabmap-res-tool"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/introlab/rtabmap"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libmypaint"
+"deps" -> { "glib"; "json-c" }
+"mode" -> "tarball"
+"url" -> "https://github.com/mypaint/libmypaint/releases/download/v${VERSION}/libmypaint-${VERSION}.tar.xz"
+)

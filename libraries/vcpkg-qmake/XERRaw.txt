@@ -1,0 +1,5 @@
+(
+"target" -> "vcpkg-qmake"
+"deps" -> { "pkgconf"; "qtbase" }
+"mode" -> "unknown"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "cgns"
+"deps" -> { "hdf5" }
+"mode" -> "github"
+"github_url" -> "https://github.com/CGNS/CGNS"
+)

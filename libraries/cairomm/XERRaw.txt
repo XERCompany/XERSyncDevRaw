@@ -1,0 +1,6 @@
+(
+"target" -> "cairomm"
+"deps" -> { "cairo"; "libsigcpp" }
+"mode" -> "tarball"
+"url" -> "https://www.cairographics.org/releases/cairomm-${VERSION}.tar.xz"
+)

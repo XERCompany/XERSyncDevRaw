@@ -1,0 +1,6 @@
+(
+"target" -> "amsozzer1-plusweb"
+"deps" -> { "libuv"; "llhttp"; "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Amsozzer1/PlusWeb"
+)

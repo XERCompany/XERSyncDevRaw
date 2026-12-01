@@ -1,0 +1,6 @@
+(
+"target" -> "kconfigwidgets"
+"deps" -> { "ecm"; "kcodecs"; "kcolorscheme"; "kconfig"; "kcoreaddons"; "kguiaddons"; "ki18n"; "kwidgetsaddons"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kconfigwidgets"
+)

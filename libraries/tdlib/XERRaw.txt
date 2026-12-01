@@ -1,0 +1,6 @@
+(
+"target" -> "tdlib"
+"deps" -> { "openssl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/tdlib/td"
+)

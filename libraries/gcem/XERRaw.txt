@@ -1,0 +1,6 @@
+(
+"target" -> "gcem"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/kthohr/gcem"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "knotifications"
+"deps" -> { "ecm"; "kconfig"; "libcanberra"; "libsnoretoast"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/knotifications"
+)

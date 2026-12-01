@@ -1,0 +1,6 @@
+(
+"target" -> "kf5archive"
+"deps" -> { "bzip2"; "ecm"; "qt5-base"; "qt5-tools"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/karchive"
+)

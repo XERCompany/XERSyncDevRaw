@@ -1,0 +1,6 @@
+(
+"target" -> "libxxf86vm"
+"deps" -> { "libxext"; "xorg-macros"; "xproto" }
+"mode" -> "tarball"
+"url" -> "https://www.x.org/releases/individual/lib/libXxf86vm-${VERSION}.tar.xz"
+)

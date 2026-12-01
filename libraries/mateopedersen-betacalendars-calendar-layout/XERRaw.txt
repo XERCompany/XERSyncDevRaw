@@ -1,0 +1,6 @@
+(
+"target" -> "mateopedersen-betacalendars-calendar-layout"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mateopedersen/betacalendars-calendar-layout"
+)

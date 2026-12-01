@@ -1,0 +1,5 @@
+(
+"target" -> "qtimageformats"
+"deps" -> { "jasper"; "libwebp"; "qtbase"; "tiff" }
+"mode" -> "unknown"
+)

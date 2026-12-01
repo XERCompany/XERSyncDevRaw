@@ -1,0 +1,6 @@
+(
+"target" -> "tiny-process-library"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/eidheim/tiny-process-library"
+)

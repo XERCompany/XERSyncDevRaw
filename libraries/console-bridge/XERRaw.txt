@@ -1,0 +1,6 @@
+(
+"target" -> "console-bridge"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ros/console_bridge"
+)

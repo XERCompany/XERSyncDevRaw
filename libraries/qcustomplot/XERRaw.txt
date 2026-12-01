@@ -1,0 +1,6 @@
+(
+"target" -> "qcustomplot"
+"deps" -> { "qtbase" }
+"mode" -> "tarball"
+"url" -> "https://www.qcustomplot.com/release/${VERSION}/QCustomPlot.tar.gz"
+)

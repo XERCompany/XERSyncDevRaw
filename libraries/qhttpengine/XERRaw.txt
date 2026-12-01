@@ -1,0 +1,6 @@
+(
+"target" -> "qhttpengine"
+"deps" -> { "qt5-base" }
+"mode" -> "github"
+"github_url" -> "https://github.com/nitroshare/qhttpengine"
+)

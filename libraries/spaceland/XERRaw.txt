@@ -1,0 +1,6 @@
+(
+"target" -> "spaceland"
+"deps" -> { "zlib" }
+"mode" -> "tarball"
+"url" -> "https://www.crs4.it/vic/download/pkgs/sl-7.8.2-Source.tar.gz"
+)

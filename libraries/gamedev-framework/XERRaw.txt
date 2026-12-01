@@ -1,0 +1,6 @@
+(
+"target" -> "gamedev-framework"
+"deps" -> { "boost-algorithm"; "boost-container"; "boost-filesystem"; "boost-heap"; "freetype"; "pugixml"; "sdl2"; "stb"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/GamedevFramework/gf"
+)

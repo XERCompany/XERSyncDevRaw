@@ -1,0 +1,6 @@
+(
+"target" -> "ls-qpack"
+"deps" -> { "xxhash" }
+"mode" -> "github"
+"github_url" -> "https://github.com/litespeedtech/ls-qpack"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "gloo"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/facebookincubator/gloo"
+)

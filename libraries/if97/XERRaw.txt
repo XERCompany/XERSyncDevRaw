@@ -1,0 +1,6 @@
+(
+"target" -> "if97"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/CoolProp/IF97"
+)

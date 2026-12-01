@@ -1,0 +1,6 @@
+(
+"target" -> "krabsetw"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/krabsetw"
+)

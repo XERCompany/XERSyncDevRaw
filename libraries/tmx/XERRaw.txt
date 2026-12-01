@@ -1,0 +1,6 @@
+(
+"target" -> "tmx"
+"deps" -> { "libxml2"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/baylej/tmx"
+)

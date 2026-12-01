@@ -1,0 +1,6 @@
+(
+"target" -> "libpcap"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/the-tcpdump-group/libpcap"
+)

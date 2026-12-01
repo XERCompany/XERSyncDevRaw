@@ -1,0 +1,6 @@
+(
+"target" -> "gpgme"
+"deps" -> { "libassuan"; "libgpg-error" }
+"mode" -> "tarball"
+"url" -> "https://www.mirrorservice.org/sites/ftp.gnupg.org/gcrypt/gpgme/gpgme-${VERSION}.tar.bz2"
+)

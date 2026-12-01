@@ -1,0 +1,6 @@
+(
+"target" -> "winlamb"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/rodrigocfd/winlamb"
+)

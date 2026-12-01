@@ -1,0 +1,6 @@
+(
+"target" -> "mimicpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/DNKpp/mimicpp"
+)

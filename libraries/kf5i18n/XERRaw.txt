@@ -1,0 +1,6 @@
+(
+"target" -> "kf5i18n"
+"deps" -> { "ecm"; "gettext"; "libiconv"; "qt5-declarative"; "qt5-tools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/ki18n"
+)

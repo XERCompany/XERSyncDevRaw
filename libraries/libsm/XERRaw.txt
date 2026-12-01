@@ -1,0 +1,6 @@
+(
+"target" -> "libsm"
+"deps" -> { "libice"; "xorg-macros" }
+"mode" -> "tarball"
+"url" -> "https://www.x.org/releases/individual/lib/libSM-${VERSION}.tar.xz"
+)

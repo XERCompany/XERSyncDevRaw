@@ -1,0 +1,5 @@
+(
+"target" -> "qtquickeffectmaker"
+"deps" -> { "qtbase"; "qtdeclarative"; "qtquick3d"; "qtshadertools" }
+"mode" -> "unknown"
+)

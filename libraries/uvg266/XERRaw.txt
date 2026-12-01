@@ -1,0 +1,6 @@
+(
+"target" -> "uvg266"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ultravideo/uvg266"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libwandio"
+"deps" -> { "bzip2"; "curl"; "liblzma"; "lz4"; "lzo"; "pthread"; "zlib"; "zstd" }
+"mode" -> "github"
+"github_url" -> "https://github.com/wanduow/wandio"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libxau"
+"deps" -> { "bzip2"; "xorg-macros"; "xproto" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libxau"
+)

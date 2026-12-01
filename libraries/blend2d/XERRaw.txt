@@ -1,0 +1,6 @@
+(
+"target" -> "blend2d"
+"deps" -> { "asmjit" }
+"mode" -> "github"
+"github_url" -> "https://github.com/blend2d/blend2d"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "exiv2"
+"deps" -> { "inih"; "libiconv" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Exiv2/exiv2"
+)

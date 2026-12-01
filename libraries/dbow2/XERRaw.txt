@@ -1,0 +1,6 @@
+(
+"target" -> "dbow2"
+"deps" -> { "opencv" }
+"mode" -> "github"
+"github_url" -> "https://github.com/dorian3d/DBoW2"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "krpc-cnano"
+"deps" -> { "nanopb" }
+"mode" -> "tarball"
+"url" -> "https://github.com/krpc/krpc/releases/download/v${VERSION}/krpc-cnano-${VERSION}.zip"
+)

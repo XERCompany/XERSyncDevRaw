@@ -1,0 +1,6 @@
+(
+"target" -> "ctbench"
+"deps" -> { "boost-container"; "boost-process"; "fmt"; "llvm"; "nlohmann-json"; "sciplot" }
+"mode" -> "github"
+"github_url" -> "https://github.com/jpenuchot/ctbench"
+)

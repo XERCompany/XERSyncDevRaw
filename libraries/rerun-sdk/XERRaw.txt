@@ -1,0 +1,6 @@
+(
+"target" -> "rerun-sdk"
+"deps" -> { "arrow" }
+"mode" -> "tarball"
+"url" -> "https://github.com/rerun-io/rerun/releases/download/${VERSION}/rerun_cpp_sdk.zip"
+)

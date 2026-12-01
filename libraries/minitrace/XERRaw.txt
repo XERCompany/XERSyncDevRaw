@@ -1,0 +1,6 @@
+(
+"target" -> "minitrace"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/hrydgard/minitrace"
+)

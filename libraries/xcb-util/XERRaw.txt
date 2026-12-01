@@ -1,0 +1,6 @@
+(
+"target" -> "xcb-util"
+"deps" -> { "libxcb"; "xcb-util-m4"; "xorg-macros" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libxcb-util"
+)

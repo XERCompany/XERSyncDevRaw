@@ -1,0 +1,6 @@
+(
+"target" -> "autodock-vina"
+"deps" -> { "boost-algorithm"; "boost-array"; "boost-config"; "boost-filesystem"; "boost-lexical-cast"; "boost-log"; "boost-math"; "boost-optional"; "boost-program-options"; "boost-ptr-container"; "boost-random"; "boost-serialization"; "boost-thread"; "boost-timer"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ccsb-scripps/AutoDock-Vina"
+)

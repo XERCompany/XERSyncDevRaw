@@ -1,0 +1,6 @@
+(
+"target" -> "msgpack11"
+"deps" -> { "gtest" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ar90n/msgpack11"
+)

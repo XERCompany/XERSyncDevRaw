@@ -1,0 +1,6 @@
+(
+"target" -> "byte-lite"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/martinmoene/byte-lite"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "azure-messaging-eventhubs-cpp"
+"deps" -> { "azure-core-amqp-cpp"; "azure-core-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Azure/azure-sdk-for-cpp"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "antlr4"
+"deps" -> { "libuuid" }
+"mode" -> "github"
+"github_url" -> "https://github.com/antlr/antlr4"
+)

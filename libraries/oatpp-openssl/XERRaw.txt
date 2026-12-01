@@ -1,0 +1,6 @@
+(
+"target" -> "oatpp-openssl"
+"deps" -> { "oatpp"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/oatpp/oatpp-openssl"
+)

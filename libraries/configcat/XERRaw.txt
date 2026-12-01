@@ -1,0 +1,6 @@
+(
+"target" -> "configcat"
+"deps" -> { "curl"; "hash-library"; "nlohmann-json"; "openssl"; "z4kn4fein-semver" }
+"mode" -> "github"
+"github_url" -> "https://github.com/configcat/cpp-sdk"
+)

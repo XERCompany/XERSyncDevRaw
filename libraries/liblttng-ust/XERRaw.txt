@@ -1,0 +1,6 @@
+(
+"target" -> "liblttng-ust"
+"deps" -> { "liburcu" }
+"mode" -> "github"
+"github_url" -> "https://github.com/lttng/lttng-ust"
+)

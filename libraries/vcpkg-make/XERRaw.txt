@@ -1,0 +1,6 @@
+(
+"target" -> "vcpkg-make"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://ftpmirror.gnu.org/gnu/automake/automake-${automake_version}.tar.gz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "slickquant-alpaca-cpp"
+"deps" -> { "nlohmann-json"; "openssl"; "slick-net" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SlickQuant/alpaca-cpp"
+)

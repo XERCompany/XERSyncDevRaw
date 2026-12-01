@@ -1,0 +1,6 @@
+(
+"target" -> "lib3mf"
+"deps" -> { "cpp-base64"; "fast-float"; "libzip"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/3MFConsortium/lib3mf"
+)

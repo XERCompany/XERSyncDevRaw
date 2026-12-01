@@ -1,0 +1,6 @@
+(
+"target" -> "directxtk"
+"deps" -> { "directxmath" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Microsoft/DirectXTK"
+)

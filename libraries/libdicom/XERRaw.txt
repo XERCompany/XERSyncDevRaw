@@ -1,0 +1,6 @@
+(
+"target" -> "libdicom"
+"deps" -> { "uthash" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ImagingDataCommons/libdicom"
+)

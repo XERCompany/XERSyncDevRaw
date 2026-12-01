@@ -1,0 +1,6 @@
+(
+"target" -> "openxlsx"
+"deps" -> { "boost-nowide"; "miniz"; "pugixml" }
+"mode" -> "github"
+"github_url" -> "https://github.com/troldal/OpenXLSX"
+)

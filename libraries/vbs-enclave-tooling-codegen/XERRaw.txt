@@ -1,0 +1,6 @@
+(
+"target" -> "vbs-enclave-tooling-codegen"
+"deps" -> { "flatbuffers"; "ms-gsl"; "wil" }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/VbsEnclaveTooling"
+)

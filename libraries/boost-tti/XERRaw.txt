@@ -1,0 +1,6 @@
+(
+"target" -> "boost-tti"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-function-types"; "boost-headers"; "boost-mpl"; "boost-preprocessor"; "boost-type-traits" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/tti"
+)

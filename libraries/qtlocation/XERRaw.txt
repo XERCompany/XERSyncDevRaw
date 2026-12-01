@@ -1,0 +1,5 @@
+(
+"target" -> "qtlocation"
+"deps" -> { "qtbase"; "qtdeclarative"; "qtpositioning" }
+"mode" -> "unknown"
+)

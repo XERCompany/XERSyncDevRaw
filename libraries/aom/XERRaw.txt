@@ -1,0 +1,6 @@
+(
+"target" -> "aom"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://aomedia.googlesource.com/aom"
+)

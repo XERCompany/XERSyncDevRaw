@@ -1,0 +1,6 @@
+(
+"target" -> "restclient-cpp"
+"deps" -> { "curl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mrtazz/restclient-cpp"
+)

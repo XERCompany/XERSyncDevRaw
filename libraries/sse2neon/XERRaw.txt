@@ -1,0 +1,6 @@
+(
+"target" -> "sse2neon"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/DLTcollab/sse2neon"
+)

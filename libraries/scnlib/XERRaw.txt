@@ -1,0 +1,6 @@
+(
+"target" -> "scnlib"
+"deps" -> { "fast-float" }
+"mode" -> "github"
+"github_url" -> "https://github.com/eliaskosunen/scnlib"
+)

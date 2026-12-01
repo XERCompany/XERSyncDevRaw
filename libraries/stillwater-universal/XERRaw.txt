@@ -1,0 +1,6 @@
+(
+"target" -> "stillwater-universal"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/stillwater-sc/universal"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libaribcaption"
+"deps" -> { "fontconfig"; "freetype" }
+"mode" -> "github"
+"github_url" -> "https://github.com/xqq/libaribcaption"
+)

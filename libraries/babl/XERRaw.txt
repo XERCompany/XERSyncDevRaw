@@ -1,0 +1,6 @@
+(
+"target" -> "babl"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://download.gimp.org/pub/babl/${VERSION_MAJOR_MINOR}/babl-${VERSION}.tar.xz"
+)

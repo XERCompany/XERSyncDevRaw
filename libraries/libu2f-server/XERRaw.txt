@@ -1,0 +1,6 @@
+(
+"target" -> "libu2f-server"
+"deps" -> { "json-c"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Yubico/libu2f-server"
+)

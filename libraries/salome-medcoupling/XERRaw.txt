@@ -1,0 +1,6 @@
+(
+"target" -> "salome-medcoupling"
+"deps" -> { "boost-chrono"; "boost-date-time"; "boost-filesystem"; "boost-regex"; "boost-serialization"; "boost-system"; "boost-thread"; "libxml2"; "metis"; "salome-configuration"; "salome-med-fichier"; "scotch" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SalomePlatform/medcoupling"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "pfultz2-linq"
+"deps" -> { "boost-config"; "boost-fusion"; "boost-iterator"; "boost-mpl"; "boost-optional"; "boost-preprocessor"; "boost-range"; "boost-type-traits"; "boost-unordered"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pfultz2/Linq"
+)

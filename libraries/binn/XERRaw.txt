@@ -1,0 +1,6 @@
+(
+"target" -> "binn"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/liteserver/binn"
+)

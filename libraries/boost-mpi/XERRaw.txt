@@ -1,0 +1,6 @@
+(
+"target" -> "boost-mpi"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-core"; "boost-foreach"; "boost-function"; "boost-graph"; "boost-headers"; "boost-integer"; "boost-iterator"; "boost-lexical-cast"; "boost-mpl"; "boost-optional"; "boost-serialization"; "boost-smart-ptr"; "boost-throw-exception"; "boost-type-traits"; "boost-utility"; "mpi" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/mpi"
+)

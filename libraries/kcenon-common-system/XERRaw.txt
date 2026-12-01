@@ -1,0 +1,6 @@
+(
+"target" -> "kcenon-common-system"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/kcenon/common_system"
+)

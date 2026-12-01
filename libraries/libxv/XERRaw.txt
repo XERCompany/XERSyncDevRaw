@@ -1,0 +1,6 @@
+(
+"target" -> "libxv"
+"deps" -> { "libx11"; "libxext"; "xorg-macros" }
+"mode" -> "tarball"
+"url" -> "https://www.x.org/releases/individual/lib/libXv-${VERSION}.tar.xz"
+)

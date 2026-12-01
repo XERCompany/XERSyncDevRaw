@@ -1,0 +1,6 @@
+(
+"target" -> "bext-sml"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/boost-ext/sml"
+)

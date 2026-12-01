@@ -1,0 +1,6 @@
+(
+"target" -> "quarter"
+"deps" -> { "coin"; "qtbase"; "qttools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/coin3d/quarter"
+)

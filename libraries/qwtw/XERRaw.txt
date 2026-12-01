@@ -1,0 +1,6 @@
+(
+"target" -> "qwtw"
+"deps" -> { "boost-asio"; "boost-chrono"; "boost-circular-buffer"; "boost-date-time"; "boost-filesystem"; "boost-regex"; "boost-system"; "boost-thread"; "marble"; "qt5-base"; "qt5-networkauth"; "qt5-svg"; "qwt" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ig-or/qwtw"
+)

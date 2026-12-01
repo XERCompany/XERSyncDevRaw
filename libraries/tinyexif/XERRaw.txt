@@ -1,0 +1,6 @@
+(
+"target" -> "tinyexif"
+"deps" -> { "tinyxml2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/cdcseacave/TinyEXIF"
+)

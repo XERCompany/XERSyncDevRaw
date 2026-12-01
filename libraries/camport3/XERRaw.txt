@@ -1,0 +1,6 @@
+(
+"target" -> "camport3"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/percipioxyz/camport3"
+)

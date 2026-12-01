@@ -1,0 +1,6 @@
+(
+"target" -> "symengine"
+"deps" -> { "boost-math"; "boost-random"; "llvm"; "mpfr" }
+"mode" -> "github"
+"github_url" -> "https://github.com/symengine/symengine"
+)

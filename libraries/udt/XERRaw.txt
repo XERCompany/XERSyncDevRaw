@@ -1,0 +1,5 @@
+(
+"target" -> "udt"
+"deps" -> {  }
+"mode" -> "unknown"
+)

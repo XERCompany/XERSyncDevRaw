@@ -1,0 +1,6 @@
+(
+"target" -> "krpc"
+"deps" -> { "asio"; "protobuf" }
+"mode" -> "tarball"
+"url" -> "https://github.com/krpc/krpc/releases/download/v${VERSION}/krpc-cpp-${VERSION}.zip"
+)

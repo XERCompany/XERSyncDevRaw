@@ -1,0 +1,6 @@
+(
+"target" -> "cli11"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/CLIUtils/CLI11"
+)

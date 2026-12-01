@@ -1,0 +1,6 @@
+(
+"target" -> "task-thread-pool"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/alugowski/task-thread-pool"
+)

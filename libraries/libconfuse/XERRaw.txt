@@ -1,0 +1,6 @@
+(
+"target" -> "libconfuse"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/libconfuse/libconfuse/releases/download/v${VERSION}/confuse-${VERSION}.tar.xz"
+)

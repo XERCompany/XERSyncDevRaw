@@ -1,0 +1,6 @@
+(
+"target" -> "amd-adl-sdk"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/GPUOpen-LibrariesAndSDKs/display-library"
+)

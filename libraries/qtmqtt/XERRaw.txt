@@ -1,0 +1,5 @@
+(
+"target" -> "qtmqtt"
+"deps" -> { "qtbase" }
+"mode" -> "unknown"
+)

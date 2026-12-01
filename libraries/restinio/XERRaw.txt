@@ -1,0 +1,6 @@
+(
+"target" -> "restinio"
+"deps" -> { "asio"; "expected-lite"; "fmt"; "llhttp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/stiffstream/restinio"
+)

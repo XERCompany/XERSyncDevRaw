@@ -1,0 +1,6 @@
+(
+"target" -> "d3dx12"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://raw.githubusercontent.com/walbourn/directx-vs-templates/${VERSION}/d3d12game_win32_dr/d3dx12.h"
+)

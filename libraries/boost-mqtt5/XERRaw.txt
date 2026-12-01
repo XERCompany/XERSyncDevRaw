@@ -1,0 +1,6 @@
+(
+"target" -> "boost-mqtt5"
+"deps" -> { "boost-asio"; "boost-assert"; "boost-cmake"; "boost-config"; "boost-container"; "boost-core"; "boost-endian"; "boost-headers"; "boost-random"; "boost-range"; "boost-smart-ptr"; "boost-system"; "boost-type-traits" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/mqtt5"
+)

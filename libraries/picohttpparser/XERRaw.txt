@@ -1,0 +1,6 @@
+(
+"target" -> "picohttpparser"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/h2o/picohttpparser"
+)

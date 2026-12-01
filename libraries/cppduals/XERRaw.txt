@@ -1,0 +1,6 @@
+(
+"target" -> "cppduals"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/tesch1/cppduals"
+)

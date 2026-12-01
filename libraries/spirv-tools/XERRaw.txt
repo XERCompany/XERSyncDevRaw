@@ -1,0 +1,6 @@
+(
+"target" -> "spirv-tools"
+"deps" -> { "spirv-headers" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KhronosGroup/SPIRV-Tools"
+)

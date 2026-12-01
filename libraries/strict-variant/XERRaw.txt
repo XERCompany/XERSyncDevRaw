@@ -1,0 +1,6 @@
+(
+"target" -> "strict-variant"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/cbeck88/strict-variant"
+)

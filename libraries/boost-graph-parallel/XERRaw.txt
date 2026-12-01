@@ -1,0 +1,6 @@
+(
+"target" -> "boost-graph-parallel"
+"deps" -> { "boost-algorithm"; "boost-assert"; "boost-cmake"; "boost-concept-check"; "boost-config"; "boost-container-hash"; "boost-core"; "boost-detail"; "boost-dynamic-bitset"; "boost-filesystem"; "boost-foreach"; "boost-function"; "boost-graph"; "boost-headers"; "boost-iterator"; "boost-lexical-cast"; "boost-mpi"; "boost-mpl"; "boost-optional"; "boost-property-map"; "boost-property-map-parallel"; "boost-random"; "boost-serialization"; "boost-smart-ptr"; "boost-tuple"; "boost-type-traits"; "boost-variant"; "mpi" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/graph_parallel"
+)

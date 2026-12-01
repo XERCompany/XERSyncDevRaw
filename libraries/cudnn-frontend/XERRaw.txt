@@ -1,0 +1,6 @@
+(
+"target" -> "cudnn-frontend"
+"deps" -> { "cuda"; "cudnn"; "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/NVIDIA/cudnn-frontend"
+)

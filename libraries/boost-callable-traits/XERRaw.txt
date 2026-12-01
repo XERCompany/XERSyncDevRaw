@@ -1,0 +1,6 @@
+(
+"target" -> "boost-callable-traits"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-headers" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/callable_traits"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "wcslib"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.atnf.csiro.au/computing/software/wcs/wcslib-releases/wcslib-${VERSION}.tar.bz2"
+)

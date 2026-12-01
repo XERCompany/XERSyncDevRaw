@@ -1,0 +1,6 @@
+(
+"target" -> "cgicc"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://ftpmirror.gnu.org/cgicc/cgicc-${VERSION}.tar.gz"
+)

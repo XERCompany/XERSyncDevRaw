@@ -1,0 +1,6 @@
+(
+"target" -> "cimg"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/GreycLab/CImg"
+)

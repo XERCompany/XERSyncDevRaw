@@ -1,0 +1,6 @@
+(
+"target" -> "signalsmith-dsp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Signalsmith-Audio/dsp"
+)

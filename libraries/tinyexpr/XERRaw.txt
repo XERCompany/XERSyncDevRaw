@@ -1,0 +1,6 @@
+(
+"target" -> "tinyexpr"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/codeplea/tinyexpr"
+)

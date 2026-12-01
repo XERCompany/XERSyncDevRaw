@@ -1,0 +1,6 @@
+(
+"target" -> "libsvm"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/cjlin1/libsvm"
+)

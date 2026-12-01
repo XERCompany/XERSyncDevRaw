@@ -1,0 +1,6 @@
+(
+"target" -> "tl-optional"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/TartanLlama/optional"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "boost-static-string"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-container-hash"; "boost-core"; "boost-headers"; "boost-throw-exception"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/static_string"
+)

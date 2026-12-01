@@ -1,0 +1,6 @@
+(
+"target" -> "libgwenhywfar"
+"deps" -> { "libgcrypt"; "libgnutls"; "libxml2" }
+"mode" -> "tarball"
+"url" -> "https://www.aquamaniac.de/rdm/attachments/download/664/gwenhywfar-${VERSION}.tar.gz"
+)

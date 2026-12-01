@@ -1,0 +1,6 @@
+(
+"target" -> "osp-collection"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/open-source-patterns/collection"
+)

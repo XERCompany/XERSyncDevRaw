@@ -1,0 +1,5 @@
+(
+"target" -> "qtwebview"
+"deps" -> { "qtbase"; "qtdeclarative" }
+"mode" -> "unknown"
+)

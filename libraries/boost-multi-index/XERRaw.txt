@@ -1,0 +1,6 @@
+(
+"target" -> "boost-multi-index"
+"deps" -> { "boost-assert"; "boost-bind"; "boost-cmake"; "boost-config"; "boost-container-hash"; "boost-core"; "boost-headers"; "boost-integer"; "boost-mp11"; "boost-preprocessor"; "boost-smart-ptr"; "boost-throw-exception"; "boost-tuple"; "boost-type-traits"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/multi_index"
+)

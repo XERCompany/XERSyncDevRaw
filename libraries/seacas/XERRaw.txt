@@ -1,0 +1,6 @@
+(
+"target" -> "seacas"
+"deps" -> { "cereal"; "cgns"; "fmt"; "hdf5"; "metis"; "netcdf-c"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/sandialabs/seacas"
+)

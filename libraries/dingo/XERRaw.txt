@@ -1,0 +1,6 @@
+(
+"target" -> "dingo"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/romanpauk/dingo"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "sratom"
+"deps" -> { "lv2"; "serd"; "sord" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/lv2/sratom"
+)

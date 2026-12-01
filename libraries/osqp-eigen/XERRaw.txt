@@ -1,0 +1,6 @@
+(
+"target" -> "osqp-eigen"
+"deps" -> { "eigen3"; "osqp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/gbionics/osqp-eigen"
+)

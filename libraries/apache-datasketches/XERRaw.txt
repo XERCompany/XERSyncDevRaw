@@ -1,0 +1,6 @@
+(
+"target" -> "apache-datasketches"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://archive.apache.org/dist/datasketches/cpp/${VERSION}/apache-datasketches-cpp-${VERSION}-src.zip"
+)

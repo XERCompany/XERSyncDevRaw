@@ -1,0 +1,6 @@
+(
+"target" -> "avro-c"
+"deps" -> { "jansson"; "liblzma"; "snappy"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://archive.apache.org/dist/avro/avro-${VERSION}/avro-src-${VERSION}.tar.gz"
+)

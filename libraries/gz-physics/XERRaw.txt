@@ -1,0 +1,5 @@
+(
+"target" -> "gz-physics"
+"deps" -> { "eigen3"; "gz-cmake"; "gz-common"; "gz-math"; "gz-plugin"; "gz-utils"; "sdformat" }
+"mode" -> "unknown"
+)

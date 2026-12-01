@@ -1,0 +1,5 @@
+(
+"target" -> "gz-common"
+"deps" -> { "dlfcn-win32"; "ffmpeg"; "gz-cmake"; "gz-math"; "gz-utils"; "libuuid" }
+"mode" -> "unknown"
+)

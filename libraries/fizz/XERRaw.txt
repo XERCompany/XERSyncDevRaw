@@ -1,0 +1,6 @@
+(
+"target" -> "fizz"
+"deps" -> { "double-conversion"; "fmt"; "folly"; "gflags"; "glog"; "gtest"; "libevent"; "libsodium"; "openssl"; "zstd" }
+"mode" -> "github"
+"github_url" -> "https://github.com/facebookincubator/fizz"
+)

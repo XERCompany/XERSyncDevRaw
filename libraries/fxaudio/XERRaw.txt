@@ -1,0 +1,6 @@
+(
+"target" -> "fxaudio"
+"deps" -> { "fftw3"; "libsndfile" }
+"mode" -> "github"
+"github_url" -> "https://github.com/EnzoMassyle/AudioFX"
+)

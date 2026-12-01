@@ -1,0 +1,6 @@
+(
+"target" -> "itay-grudev-singleapplication"
+"deps" -> { "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/itay-grudev/SingleApplication"
+)

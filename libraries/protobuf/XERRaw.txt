@@ -1,0 +1,6 @@
+(
+"target" -> "protobuf"
+"deps" -> { "abseil"; "utf8-range" }
+"mode" -> "github"
+"github_url" -> "https://github.com/protocolbuffers/protobuf"
+)

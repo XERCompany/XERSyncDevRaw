@@ -1,0 +1,5 @@
+(
+"target" -> "opengl"
+"deps" -> { "opengl-registry" }
+"mode" -> "unknown"
+)

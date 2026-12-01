@@ -1,0 +1,6 @@
+(
+"target" -> "s2geometry"
+"deps" -> { "abseil"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/s2geometry"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "krb5"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/krb5/krb5"
+)

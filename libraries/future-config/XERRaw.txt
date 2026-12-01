@@ -1,0 +1,6 @@
+(
+"target" -> "future-config"
+"deps" -> { "fmt"; "inja"; "spdlog"; "tclap"; "yaml-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/F-I-D-O/Future-Config"
+)

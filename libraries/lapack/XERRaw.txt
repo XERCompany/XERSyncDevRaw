@@ -1,0 +1,5 @@
+(
+"target" -> "lapack"
+"deps" -> { "clapack"; "lapack-reference" }
+"mode" -> "unknown"
+)

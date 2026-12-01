@@ -1,0 +1,6 @@
+(
+"target" -> "docraft"
+"deps" -> { "fmt"; "gtest"; "libharu"; "nlohmann-json"; "pugixml" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Cadons/Docraft"
+)

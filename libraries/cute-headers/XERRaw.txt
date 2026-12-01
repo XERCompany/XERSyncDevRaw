@@ -1,0 +1,6 @@
+(
+"target" -> "cute-headers"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/RandyGaul/cute_headers"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "mas-bandwidth-yojimbo"
+"deps" -> { "libsodium"; "mas-bandwidth-netcode"; "mas-bandwidth-reliable"; "mas-bandwidth-serialize"; "tlsf" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mas-bandwidth/yojimbo"
+)

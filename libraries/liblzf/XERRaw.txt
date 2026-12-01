@@ -1,0 +1,6 @@
+(
+"target" -> "liblzf"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://dist.schmorp.de/liblzf/liblzf-${VERSION}.tar.gz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libvhdi"
+"deps" -> { "gettext"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://github.com/libyal/libvhdi/releases/download/${VERSION}/${LIB_FILENAME}"
+)

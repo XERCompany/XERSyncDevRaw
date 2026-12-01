@@ -1,0 +1,6 @@
+(
+"target" -> "sqlpp23"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/rbock/sqlpp23"
+)

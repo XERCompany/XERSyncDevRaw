@@ -1,0 +1,6 @@
+(
+"target" -> "tcb-span"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/tcbrindle/span"
+)

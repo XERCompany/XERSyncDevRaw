@@ -1,0 +1,6 @@
+(
+"target" -> "opencc"
+"deps" -> { "darts-clone"; "marisa-trie"; "rapidjson"; "tclap" }
+"mode" -> "github"
+"github_url" -> "https://github.com/BYVoid/OpenCC"
+)

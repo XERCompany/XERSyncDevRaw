@@ -1,0 +1,6 @@
+(
+"target" -> "lief"
+"deps" -> { "fmt"; "frozen"; "mbedtls"; "nlohmann-json"; "spdlog"; "tcb-span"; "tl-expected"; "utfcpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/lief-project/LIEF"
+)

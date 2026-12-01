@@ -1,0 +1,6 @@
+(
+"target" -> "hdr-histogram"
+"deps" -> { "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/HdrHistogram/HdrHistogram_c"
+)

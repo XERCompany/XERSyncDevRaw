@@ -1,0 +1,6 @@
+(
+"target" -> "tl-function-ref"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/TartanLlama/function_ref"
+)

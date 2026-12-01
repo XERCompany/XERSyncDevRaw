@@ -1,0 +1,6 @@
+(
+"target" -> "skcrypter"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/skadro-official/skCrypter"
+)

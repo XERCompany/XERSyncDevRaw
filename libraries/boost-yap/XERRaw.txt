@@ -1,0 +1,6 @@
+(
+"target" -> "boost-yap"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-hana"; "boost-headers"; "boost-preprocessor"; "boost-type-index" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/yap"
+)

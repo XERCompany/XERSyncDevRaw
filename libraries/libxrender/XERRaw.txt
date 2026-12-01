@@ -1,0 +1,6 @@
+(
+"target" -> "libxrender"
+"deps" -> { "libx11"; "xorg-macros" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libxrender"
+)

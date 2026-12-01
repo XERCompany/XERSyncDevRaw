@@ -1,0 +1,6 @@
+(
+"target" -> "kdstatemachineeditor"
+"deps" -> { "graphviz"; "qt5compat"; "qtbase"; "qtdeclarative"; "qtremoteobjects"; "qtscxml" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDAB/KDStateMachineEditor"
+)

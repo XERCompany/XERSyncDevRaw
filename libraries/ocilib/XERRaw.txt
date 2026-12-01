@@ -1,0 +1,6 @@
+(
+"target" -> "ocilib"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/vrogier/ocilib"
+)

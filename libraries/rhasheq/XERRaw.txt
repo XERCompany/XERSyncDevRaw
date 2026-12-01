@@ -1,0 +1,6 @@
+(
+"target" -> "rhasheq"
+"deps" -> { "c89stringutils"; "rhash" }
+"mode" -> "github"
+"github_url" -> "https://github.com/offscale/rhasheq"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "ada-idna"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ada-url/idna"
+)

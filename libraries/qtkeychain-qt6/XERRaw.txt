@@ -1,0 +1,6 @@
+(
+"target" -> "qtkeychain-qt6"
+"deps" -> { "libsecret"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/frankosterfeld/qtkeychain"
+)

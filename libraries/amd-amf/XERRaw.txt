@@ -1,0 +1,6 @@
+(
+"target" -> "amd-amf"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/GPUOpen-LibrariesAndSDKs/AMF/releases/download/v${VERSION}/AMF-headers-v${VERSION}.tar.gz"
+)

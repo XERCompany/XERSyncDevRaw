@@ -1,0 +1,6 @@
+(
+"target" -> "imath"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/AcademySoftwareFoundation/Imath"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "readline-win32"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/xiaozhuai/readline-win32"
+)

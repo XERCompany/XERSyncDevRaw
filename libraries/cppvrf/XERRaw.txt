@@ -1,0 +1,6 @@
+(
+"target" -> "cppvrf"
+"deps" -> { "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Microsoft/cppvrf"
+)

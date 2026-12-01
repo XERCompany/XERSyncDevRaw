@@ -1,0 +1,6 @@
+(
+"target" -> "ms-gdk"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.nuget.org/api/v2/package/Microsoft.GDK.Core/${VERSION}"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "iausofa"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://iausofa.org/2023_1011_C/sofa_c-${VERSION}.tar.gz"
+)

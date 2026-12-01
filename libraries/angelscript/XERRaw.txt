@@ -1,0 +1,6 @@
+(
+"target" -> "angelscript"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/anjo76/angelscript"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "mujoco"
+"deps" -> { "ccd"; "glfw3"; "lodepng"; "marchingcubecpp"; "miniz"; "qhull"; "tinyobjloader"; "tinyxml2"; "trianglemeshdistance" }
+"mode" -> "github"
+"github_url" -> "https://github.com/deepmind/mujoco"
+)

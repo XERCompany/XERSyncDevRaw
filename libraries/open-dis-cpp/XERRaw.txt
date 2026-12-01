@@ -1,0 +1,6 @@
+(
+"target" -> "open-dis-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/open-dis/open-dis-cpp"
+)

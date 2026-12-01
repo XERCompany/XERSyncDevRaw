@@ -1,0 +1,6 @@
+(
+"target" -> "boost-property-map-parallel"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-concept-check"; "boost-config"; "boost-function"; "boost-headers"; "boost-mpi"; "boost-mpl"; "boost-multi-index"; "boost-optional"; "boost-property-map"; "boost-serialization"; "boost-smart-ptr"; "boost-type-traits" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/property_map_parallel"
+)

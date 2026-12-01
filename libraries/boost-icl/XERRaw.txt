@@ -1,0 +1,6 @@
+(
+"target" -> "boost-icl"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-concept-check"; "boost-config"; "boost-container"; "boost-core"; "boost-date-time"; "boost-detail"; "boost-headers"; "boost-iterator"; "boost-move"; "boost-mpl"; "boost-range"; "boost-rational"; "boost-static-assert"; "boost-type-traits"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/icl"
+)

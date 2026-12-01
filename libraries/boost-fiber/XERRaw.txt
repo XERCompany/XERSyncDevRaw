@@ -1,0 +1,6 @@
+(
+"target" -> "boost-fiber"
+"deps" -> { "boost-algorithm"; "boost-assert"; "boost-cmake"; "boost-config"; "boost-context"; "boost-core"; "boost-filesystem"; "boost-format"; "boost-headers"; "boost-intrusive"; "boost-predef"; "boost-smart-ptr" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/fiber"
+)

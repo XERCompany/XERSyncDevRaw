@@ -1,0 +1,6 @@
+(
+"target" -> "mapbox-geojson-vt-cpp"
+"deps" -> { "mapbox-geometry" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mapbox/geojson-vt-cpp"
+)

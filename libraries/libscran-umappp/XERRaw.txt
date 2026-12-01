@@ -1,0 +1,6 @@
+(
+"target" -> "libscran-umappp"
+"deps" -> { "knncolle"; "ltla-aarand"; "ltla-cppirlba"; "ltla-sanisizer"; "ltla-subpar" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libscran/umappp"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libopusenc"
+"deps" -> { "opus" }
+"mode" -> "github"
+"github_url" -> "https://github.com/xiph/libopusenc"
+)

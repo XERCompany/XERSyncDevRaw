@@ -1,0 +1,6 @@
+(
+"target" -> "sdl3-mixer"
+"deps" -> { "sdl3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libsdl-org/SDL_mixer"
+)

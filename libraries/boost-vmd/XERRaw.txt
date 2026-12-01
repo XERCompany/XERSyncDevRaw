@@ -1,0 +1,6 @@
+(
+"target" -> "boost-vmd"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-headers"; "boost-preprocessor" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/vmd"
+)

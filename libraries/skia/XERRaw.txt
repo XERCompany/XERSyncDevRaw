@@ -1,0 +1,6 @@
+(
+"target" -> "skia"
+"deps" -> { "abseil"; "dlfcn-win32"; "expat"; "fontconfig"; "freetype"; "harfbuzz"; "icu"; "libjpeg-turbo"; "libpng"; "libwebp"; "opengl"; "opengl-registry"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/skia"
+)

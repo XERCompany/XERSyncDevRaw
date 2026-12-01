@@ -1,0 +1,6 @@
+(
+"target" -> "vulkan-memory-allocator"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "qe6502"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/nnqe/qe6502"
+)

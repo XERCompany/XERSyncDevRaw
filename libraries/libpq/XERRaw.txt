@@ -1,0 +1,6 @@
+(
+"target" -> "libpq"
+"deps" -> { "lz4"; "openssl"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://ftp.postgresql.org/pub/source/v${VERSION}/postgresql-${VERSION}.tar.bz2"
+)

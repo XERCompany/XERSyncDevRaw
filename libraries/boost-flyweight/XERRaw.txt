@@ -1,0 +1,6 @@
+(
+"target" -> "boost-flyweight"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-container-hash"; "boost-core"; "boost-detail"; "boost-headers"; "boost-interprocess"; "boost-mpl"; "boost-multi-index"; "boost-parameter"; "boost-preprocessor"; "boost-smart-ptr"; "boost-throw-exception"; "boost-type-traits"; "boost-unordered" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/flyweight"
+)

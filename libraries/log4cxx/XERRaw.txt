@@ -1,0 +1,6 @@
+(
+"target" -> "log4cxx"
+"deps" -> { "apr"; "apr-util"; "expat" }
+"mode" -> "tarball"
+"url" -> "https://archive.apache.org/dist/logging/log4cxx/${VERSION}/apache-log4cxx-${VERSION}.tar.gz"
+)

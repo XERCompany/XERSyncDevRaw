@@ -1,0 +1,6 @@
+(
+"target" -> "openvino"
+"deps" -> { "flatbuffers"; "level-zero"; "nlohmann-json"; "onnx"; "opencl"; "protobuf"; "pugixml"; "rapidjson"; "snappy"; "tbb"; "xbyak" }
+"mode" -> "github"
+"github_url" -> "https://github.com/openvinotoolkit/openvino"
+)

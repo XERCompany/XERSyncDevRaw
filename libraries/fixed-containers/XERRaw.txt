@@ -1,0 +1,6 @@
+(
+"target" -> "fixed-containers"
+"deps" -> { "magic-enum" }
+"mode" -> "github"
+"github_url" -> "https://github.com/teslamotors/fixed-containers"
+)

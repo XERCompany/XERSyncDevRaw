@@ -1,0 +1,6 @@
+(
+"target" -> "eastl"
+"deps" -> { "eabase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/electronicarts/EASTL"
+)

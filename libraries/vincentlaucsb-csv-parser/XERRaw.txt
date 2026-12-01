@@ -1,0 +1,6 @@
+(
+"target" -> "vincentlaucsb-csv-parser"
+"deps" -> { "mio"; "vincentlaucsb-classify-scalar" }
+"mode" -> "github"
+"github_url" -> "https://github.com/vincentlaucsb/csv-parser"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "lmdb"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/LMDB/lmdb"
+)

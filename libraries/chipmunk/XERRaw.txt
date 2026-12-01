@@ -1,0 +1,6 @@
+(
+"target" -> "chipmunk"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/slembcke/Chipmunk2D"
+)

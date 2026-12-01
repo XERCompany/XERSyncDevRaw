@@ -1,0 +1,6 @@
+(
+"target" -> "kirigami"
+"deps" -> { "ecm"; "qtbase"; "qtdeclarative"; "qtshadertools"; "qtsvg" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kirigami"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "md4c"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mity/md4c"
+)

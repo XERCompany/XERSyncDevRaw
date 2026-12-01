@@ -1,0 +1,6 @@
+(
+"target" -> "binlog"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/morganstanley/binlog"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "boost-asio"
+"deps" -> { "boost-align"; "boost-assert"; "boost-cmake"; "boost-config"; "boost-context"; "boost-date-time"; "boost-headers"; "boost-system"; "boost-throw-exception" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/asio"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "think-cell-range"
+"deps" -> { "boost-filesystem"; "boost-fusion"; "boost-integer"; "boost-intrusive"; "boost-lexical-cast"; "boost-mpl"; "boost-multi-index"; "boost-predef"; "boost-preprocessor"; "boost-range"; "boost-spirit" }
+"mode" -> "github"
+"github_url" -> "https://github.com/think-cell/think-cell-library"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "boost-program-options"
+"deps" -> { "boost-any"; "boost-bind"; "boost-cmake"; "boost-config"; "boost-core"; "boost-detail"; "boost-function"; "boost-headers"; "boost-iterator"; "boost-lexical-cast"; "boost-smart-ptr"; "boost-static-assert"; "boost-throw-exception"; "boost-tokenizer"; "boost-type-traits" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/program_options"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "kquickcharts"
+"deps" -> { "ecm"; "qtbase"; "qtdeclarative"; "qtshadertools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kquickcharts"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "qthttpserver"
+"deps" -> { "qtbase" }
+"mode" -> "unknown"
+)

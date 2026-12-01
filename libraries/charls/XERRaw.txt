@@ -1,0 +1,6 @@
+(
+"target" -> "charls"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/team-charls/charls"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "matchit"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/BowenFu/matchit.cpp"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "vcpkg-cmake-get-vars"
+"deps" -> {  }
+"mode" -> "unknown"
+)

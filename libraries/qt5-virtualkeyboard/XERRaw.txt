@@ -1,0 +1,5 @@
+(
+"target" -> "qt5-virtualkeyboard"
+"deps" -> { "qt5-multimedia"; "qt5-quickcontrols"; "qt5-svg" }
+"mode" -> "unknown"
+)

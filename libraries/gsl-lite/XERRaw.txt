@@ -1,0 +1,6 @@
+(
+"target" -> "gsl-lite"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/gsl-lite/gsl-lite"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "ndis-driver-library"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/ndis-driver-library"
+)

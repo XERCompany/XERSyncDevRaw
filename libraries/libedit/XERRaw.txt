@@ -1,0 +1,6 @@
+(
+"target" -> "libedit"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://thrysoee.dk/editline/libedit-${REF_SHORT_VERSION_DATE}-3.1.tar.gz"
+)

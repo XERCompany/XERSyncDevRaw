@@ -1,0 +1,6 @@
+(
+"target" -> "cesnet-ndk-sw"
+"deps" -> { "dtc"; "linux-dfl-uapi-headers"; "numactl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/CESNET/ndk-sw"
+)

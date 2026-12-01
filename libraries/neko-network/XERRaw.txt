@@ -1,0 +1,6 @@
+(
+"target" -> "neko-network"
+"deps" -> { "curl"; "neko-function"; "neko-log"; "neko-schema"; "neko-system" }
+"mode" -> "github"
+"github_url" -> "https://github.com/hoshimoe/NekoNetwork"
+)

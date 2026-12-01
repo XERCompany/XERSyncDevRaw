@@ -1,0 +1,6 @@
+(
+"target" -> "voro"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/chr1shr/voro"
+)

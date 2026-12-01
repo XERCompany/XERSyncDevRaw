@@ -1,0 +1,6 @@
+(
+"target" -> "loguru"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/emilk/loguru"
+)

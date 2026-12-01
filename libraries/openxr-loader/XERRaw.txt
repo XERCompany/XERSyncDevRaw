@@ -1,0 +1,6 @@
+(
+"target" -> "openxr-loader"
+"deps" -> { "egl"; "jsoncpp"; "opengl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KhronosGroup/OpenXR-SDK-Source"
+)

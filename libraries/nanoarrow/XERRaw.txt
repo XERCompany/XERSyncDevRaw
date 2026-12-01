@@ -1,0 +1,6 @@
+(
+"target" -> "nanoarrow"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://archive.apache.org/dist/arrow/apache-arrow-nanoarrow-${VERSION}/apache-arrow-nanoarrow-${VERSION}.tar.gz"
+)

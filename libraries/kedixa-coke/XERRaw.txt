@@ -1,0 +1,6 @@
+(
+"target" -> "kedixa-coke"
+"deps" -> { "openssl"; "workflow"; "workflow-win" }
+"mode" -> "github"
+"github_url" -> "https://github.com/kedixa/coke"
+)

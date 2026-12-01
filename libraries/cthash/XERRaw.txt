@@ -1,0 +1,6 @@
+(
+"target" -> "cthash"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/hanickadot/cthash"
+)

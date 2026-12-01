@@ -1,0 +1,6 @@
+(
+"target" -> "libunifex"
+"deps" -> { "liburing" }
+"mode" -> "github"
+"github_url" -> "https://github.com/facebookexperimental/libunifex"
+)

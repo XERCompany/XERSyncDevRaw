@@ -1,0 +1,5 @@
+(
+"target" -> "qtcanvaspainter"
+"deps" -> { "qtbase"; "qtshadertools" }
+"mode" -> "unknown"
+)

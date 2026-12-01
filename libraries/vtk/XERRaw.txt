@@ -1,0 +1,6 @@
+(
+"target" -> "vtk"
+"deps" -> { "cgns"; "double-conversion"; "eigen3"; "expat"; "exprtk"; "fast-float"; "fmt"; "fontconfig"; "freetype"; "gl2ps"; "glew"; "hdf5"; "jsoncpp"; "libharu"; "libjpeg-turbo"; "liblzma"; "libpng"; "libtheora"; "libxml2"; "lz4"; "netcdf-c"; "nlohmann-json"; "pegtl"; "proj"; "pugixml"; "seacas"; "sqlite3"; "tiff"; "utfcpp"; "verdict"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Kitware/VTK"
+)

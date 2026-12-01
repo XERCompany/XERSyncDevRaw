@@ -1,0 +1,6 @@
+(
+"target" -> "casadi"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/casadi/casadi"
+)

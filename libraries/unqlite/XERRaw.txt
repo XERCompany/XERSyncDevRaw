@@ -1,0 +1,6 @@
+(
+"target" -> "unqlite"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/symisc/unqlite"
+)

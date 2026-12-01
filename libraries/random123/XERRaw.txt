@@ -1,0 +1,6 @@
+(
+"target" -> "random123"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/DEShawResearch/random123"
+)

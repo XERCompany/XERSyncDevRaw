@@ -1,0 +1,6 @@
+(
+"target" -> "libftdi"
+"deps" -> { "libusb-win32" }
+"mode" -> "tarball"
+"url" -> "https://www.intra2net.com/en/developer/libftdi/download/libftdi-0.20.tar.gz"
+)

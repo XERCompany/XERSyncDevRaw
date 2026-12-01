@@ -1,0 +1,6 @@
+(
+"target" -> "slick-stream-buffer"
+"deps" -> { "slick-shm" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SlickQuant/slick-stream-buffer"
+)

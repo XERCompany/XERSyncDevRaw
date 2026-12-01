@@ -1,0 +1,6 @@
+(
+"target" -> "libmariadb"
+"deps" -> { "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mariadb-corporation/mariadb-connector-c"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "ned14-internal-quickcpplib"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ned14/quickcpplib"
+)

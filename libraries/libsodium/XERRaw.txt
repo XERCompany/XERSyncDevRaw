@@ -1,0 +1,6 @@
+(
+"target" -> "libsodium"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/jedisct1/libsodium"
+)

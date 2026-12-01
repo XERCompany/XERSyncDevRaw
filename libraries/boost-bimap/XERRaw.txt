@@ -1,0 +1,6 @@
+(
+"target" -> "boost-bimap"
+"deps" -> { "boost-cmake"; "boost-concept-check"; "boost-config"; "boost-container-hash"; "boost-core"; "boost-headers"; "boost-iterator"; "boost-lambda"; "boost-mp11"; "boost-mpl"; "boost-multi-index"; "boost-preprocessor"; "boost-throw-exception"; "boost-type-traits"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/bimap"
+)

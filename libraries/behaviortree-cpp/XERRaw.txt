@@ -1,0 +1,6 @@
+(
+"target" -> "behaviortree-cpp"
+"deps" -> { "flatbuffers"; "minitrace"; "tinyxml2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/BehaviorTree/BehaviorTree.CPP"
+)

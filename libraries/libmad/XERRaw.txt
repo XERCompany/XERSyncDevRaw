@@ -1,0 +1,6 @@
+(
+"target" -> "libmad"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://codeberg.org/tenacityteam/libmad/releases/download/${VERSION}/libmad-${VERSION}.tar.gz"
+)

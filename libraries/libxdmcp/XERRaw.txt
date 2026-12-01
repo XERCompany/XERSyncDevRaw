@@ -1,0 +1,6 @@
+(
+"target" -> "libxdmcp"
+"deps" -> { "liblzma"; "xorg-macros"; "xproto" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libxdmcp"
+)

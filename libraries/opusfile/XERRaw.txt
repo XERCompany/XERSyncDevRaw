@@ -1,0 +1,6 @@
+(
+"target" -> "opusfile"
+"deps" -> { "libogg"; "opus" }
+"mode" -> "github"
+"github_url" -> "https://github.com/xiph/opusfile"
+)

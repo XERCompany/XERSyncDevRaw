@@ -1,0 +1,6 @@
+(
+"target" -> "cpp-timsort"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/timsort/cpp-TimSort"
+)

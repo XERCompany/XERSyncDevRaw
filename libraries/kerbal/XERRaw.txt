@@ -1,0 +1,6 @@
+(
+"target" -> "kerbal"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/WentsingNee/Kerbal"
+)

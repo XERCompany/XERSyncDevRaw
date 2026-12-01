@@ -1,0 +1,6 @@
+(
+"target" -> "liboqs"
+"deps" -> { "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/open-quantum-safe/liboqs"
+)

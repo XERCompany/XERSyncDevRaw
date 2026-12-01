@@ -1,0 +1,6 @@
+(
+"target" -> "pbc"
+"deps" -> { "gmp"; "mpir" }
+"mode" -> "github"
+"github_url" -> "https://github.com/blynn/pbc"
+)

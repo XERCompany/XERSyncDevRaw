@@ -1,0 +1,6 @@
+(
+"target" -> "yandex-disk-cpp-client"
+"deps" -> { "curl"; "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Krasnovvvvv/yandex-disk-cpp-client"
+)

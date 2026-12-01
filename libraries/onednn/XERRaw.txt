@@ -1,0 +1,6 @@
+(
+"target" -> "onednn"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/oneapi-src/oneDNN"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "polyhook2"
+"deps" -> { "asmjit"; "asmtk"; "zydis" }
+"mode" -> "github"
+"github_url" -> "https://github.com/stevemk14ebr/PolyHook_2_0"
+)

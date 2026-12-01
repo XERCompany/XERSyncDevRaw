@@ -1,0 +1,6 @@
+(
+"target" -> "libgxps"
+"deps" -> { "cairo"; "glib"; "lcms"; "libarchive"; "libjpeg-turbo"; "libpng"; "libxslt"; "tiff" }
+"mode" -> "tarball"
+"url" -> "https://download.gnome.org/sources/${PORT}/${VERSION_MAJOR_MINOR}/${PORT}-${VERSION}.tar.xz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "thomasmonkman-filewatch"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ThomasMonkman/filewatch"
+)

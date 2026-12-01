@@ -1,0 +1,6 @@
+(
+"target" -> "fastgltf"
+"deps" -> { "simdjson"; "simdutf" }
+"mode" -> "github"
+"github_url" -> "https://github.com/spnda/fastgltf"
+)

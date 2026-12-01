@@ -1,0 +1,6 @@
+(
+"target" -> "stormlib"
+"deps" -> { "bzip2"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ladislav-zezula/StormLib"
+)

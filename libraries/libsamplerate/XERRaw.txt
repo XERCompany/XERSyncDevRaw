@@ -1,0 +1,6 @@
+(
+"target" -> "libsamplerate"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/libsndfile/libsamplerate"
+)

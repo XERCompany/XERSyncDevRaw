@@ -1,0 +1,6 @@
+(
+"target" -> "atkmm"
+"deps" -> { "atk"; "gettext"; "glib"; "glibmm" }
+"mode" -> "tarball"
+"url" -> "https://ftp.gnome.org/pub/GNOME/sources/atkmm/${ATKMM_MAJOR_MINOR}/atkmm-${VERSION}.tar.xz"
+)

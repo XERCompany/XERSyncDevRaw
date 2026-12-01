@@ -1,0 +1,5 @@
+(
+"target" -> "neoslippi"
+"deps" -> { "nlohmann-json" }
+"mode" -> "unknown"
+)

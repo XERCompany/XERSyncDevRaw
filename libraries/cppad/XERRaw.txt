@@ -1,0 +1,6 @@
+(
+"target" -> "cppad"
+"deps" -> { "boost-thread"; "eigen3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/coin-or/CppAD"
+)

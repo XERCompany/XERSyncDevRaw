@@ -1,0 +1,6 @@
+(
+"target" -> "torch-th"
+"deps" -> { "blas"; "lapack" }
+"mode" -> "github"
+"github_url" -> "https://github.com/torch/torch7"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "boost-parameter-python"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-headers"; "boost-mpl"; "boost-parameter"; "boost-preprocessor"; "boost-python" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/parameter_python"
+)

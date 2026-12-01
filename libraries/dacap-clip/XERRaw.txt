@@ -1,0 +1,6 @@
+(
+"target" -> "dacap-clip"
+"deps" -> { "libpng" }
+"mode" -> "github"
+"github_url" -> "https://github.com/dacap/clip"
+)

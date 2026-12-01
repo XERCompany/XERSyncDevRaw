@@ -1,0 +1,6 @@
+(
+"target" -> "yaml-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/jbeder/yaml-cpp"
+)

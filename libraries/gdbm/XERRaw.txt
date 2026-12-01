@@ -1,0 +1,6 @@
+(
+"target" -> "gdbm"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://ftpmirror.gnu.org/gdbm/gdbm-${VERSION}.tar.gz"
+)

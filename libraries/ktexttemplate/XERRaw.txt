@@ -1,0 +1,6 @@
+(
+"target" -> "ktexttemplate"
+"deps" -> { "ecm"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/ktexttemplate"
+)

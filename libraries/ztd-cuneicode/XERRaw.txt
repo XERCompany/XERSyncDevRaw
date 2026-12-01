@@ -1,0 +1,6 @@
+(
+"target" -> "ztd-cuneicode"
+"deps" -> { "ztd-encoding-tables" }
+"mode" -> "github"
+"github_url" -> "https://github.com/soasis/cuneicode"
+)

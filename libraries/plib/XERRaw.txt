@@ -1,0 +1,6 @@
+(
+"target" -> "plib"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://plib.sourceforge.net/dist/plib-1.8.5.tar.gz"
+)

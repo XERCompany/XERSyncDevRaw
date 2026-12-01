@@ -1,0 +1,5 @@
+(
+"target" -> "qt5-translations"
+"deps" -> { "qt5-base"; "qt5-tools" }
+"mode" -> "unknown"
+)

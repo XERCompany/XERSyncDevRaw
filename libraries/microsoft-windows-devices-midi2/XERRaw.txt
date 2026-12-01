@@ -1,0 +1,6 @@
+(
+"target" -> "microsoft-windows-devices-midi2"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/microsoft/MIDI/raw/30f42326e4ec0072cb6fd846a9b1230149fd4888/LICENSE"
+)

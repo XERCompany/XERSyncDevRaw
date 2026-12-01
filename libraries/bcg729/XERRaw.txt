@@ -1,0 +1,6 @@
+(
+"target" -> "bcg729"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/BelledonneCommunications/bcg729"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "collada-dom"
+"deps" -> { "boost-filesystem"; "boost-system"; "libxml2"; "minizip"; "uriparser"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/rdiankov/collada-dom"
+)

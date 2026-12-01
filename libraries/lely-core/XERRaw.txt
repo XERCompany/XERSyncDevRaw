@@ -1,0 +1,6 @@
+(
+"target" -> "lely-core"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/lely_industries/lely-core"
+)

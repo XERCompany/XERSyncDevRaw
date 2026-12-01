@@ -1,0 +1,6 @@
+(
+"target" -> "kguiaddons"
+"deps" -> { "ecm"; "plasma-wayland-protocols"; "qtbase"; "qtwayland"; "wayland-protocols" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kguiaddons"
+)

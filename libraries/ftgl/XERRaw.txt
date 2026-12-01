@@ -1,0 +1,6 @@
+(
+"target" -> "ftgl"
+"deps" -> { "freetype"; "opengl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/frankheckenbach/ftgl"
+)

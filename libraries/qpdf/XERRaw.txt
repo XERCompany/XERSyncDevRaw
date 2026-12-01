@@ -1,0 +1,6 @@
+(
+"target" -> "qpdf"
+"deps" -> { "libjpeg-turbo"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/qpdf/qpdf"
+)

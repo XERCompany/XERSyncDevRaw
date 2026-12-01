@@ -1,0 +1,6 @@
+(
+"target" -> "boost-units"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-core"; "boost-headers"; "boost-integer"; "boost-io"; "boost-lambda"; "boost-math"; "boost-mpl"; "boost-preprocessor"; "boost-type-traits"; "boost-typeof" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/units"
+)

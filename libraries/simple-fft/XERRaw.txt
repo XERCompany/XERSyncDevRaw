@@ -1,0 +1,6 @@
+(
+"target" -> "simple-fft"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/d1vanov/Simple-FFT"
+)

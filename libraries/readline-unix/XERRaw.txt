@@ -1,0 +1,6 @@
+(
+"target" -> "readline-unix"
+"deps" -> { "ncurses" }
+"mode" -> "tarball"
+"url" -> "https://ftpmirror.gnu.org/gnu/readline/${filename}"
+)

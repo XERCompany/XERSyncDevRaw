@@ -1,0 +1,6 @@
+(
+"target" -> "sfgui"
+"deps" -> { "sfml" }
+"mode" -> "github"
+"github_url" -> "https://github.com/TankOs/SFGUI"
+)

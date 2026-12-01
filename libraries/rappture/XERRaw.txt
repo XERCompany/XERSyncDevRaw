@@ -1,0 +1,6 @@
+(
+"target" -> "rappture"
+"deps" -> { "expat"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://nanohub.org/app/site/downloads/rappture/rappture-src-20130903.tar.gz"
+)

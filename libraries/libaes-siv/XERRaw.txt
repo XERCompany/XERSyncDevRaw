@@ -1,0 +1,6 @@
+(
+"target" -> "libaes-siv"
+"deps" -> { "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/dfoxfranke/libaes_siv"
+)

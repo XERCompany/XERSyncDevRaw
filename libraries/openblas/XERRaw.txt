@@ -1,0 +1,6 @@
+(
+"target" -> "openblas"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/OpenMathLib/OpenBLAS"
+)

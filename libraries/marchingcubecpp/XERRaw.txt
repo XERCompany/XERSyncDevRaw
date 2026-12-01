@@ -1,0 +1,6 @@
+(
+"target" -> "marchingcubecpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/aparis69/MarchingCubeCpp"
+)

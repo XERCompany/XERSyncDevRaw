@@ -1,0 +1,6 @@
+(
+"target" -> "boost-type-index"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-container-hash"; "boost-headers"; "boost-throw-exception" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/type_index"
+)

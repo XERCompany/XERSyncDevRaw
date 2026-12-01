@@ -1,0 +1,6 @@
+(
+"target" -> "libde265"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/strukturag/libde265"
+)

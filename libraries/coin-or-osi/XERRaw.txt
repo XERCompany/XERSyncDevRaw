@@ -1,0 +1,6 @@
+(
+"target" -> "coin-or-osi"
+"deps" -> { "coinutils" }
+"mode" -> "github"
+"github_url" -> "https://github.com/coin-or/Osi"
+)

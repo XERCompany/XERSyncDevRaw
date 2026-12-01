@@ -1,0 +1,6 @@
+(
+"target" -> "asiochan"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/MiSo1289/asiochan"
+)

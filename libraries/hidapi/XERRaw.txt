@@ -1,0 +1,6 @@
+(
+"target" -> "hidapi"
+"deps" -> { "libiconv"; "libusb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libusb/hidapi"
+)

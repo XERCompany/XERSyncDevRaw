@@ -1,0 +1,6 @@
+(
+"target" -> "microlog"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/an-dr/microlog"
+)

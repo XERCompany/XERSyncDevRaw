@@ -1,0 +1,6 @@
+(
+"target" -> "mstch"
+"deps" -> { "boost-variant" }
+"mode" -> "github"
+"github_url" -> "https://github.com/no1msd/mstch"
+)

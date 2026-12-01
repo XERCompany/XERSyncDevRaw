@@ -1,0 +1,6 @@
+(
+"target" -> "libslirp"
+"deps" -> { "glib" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/slirp/libslirp"
+)

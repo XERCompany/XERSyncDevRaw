@@ -1,0 +1,6 @@
+(
+"target" -> "oatpp-mbedtls"
+"deps" -> { "mbedtls"; "oatpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/oatpp/oatpp-mbedtls"
+)

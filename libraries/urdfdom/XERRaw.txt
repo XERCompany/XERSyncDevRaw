@@ -1,0 +1,6 @@
+(
+"target" -> "urdfdom"
+"deps" -> { "console-bridge"; "tinyxml"; "urdfdom-headers" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ros/urdfdom"
+)

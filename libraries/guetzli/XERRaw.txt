@@ -1,0 +1,6 @@
+(
+"target" -> "guetzli"
+"deps" -> { "butteraugli"; "libpng" }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/guetzli"
+)

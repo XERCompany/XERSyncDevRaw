@@ -1,0 +1,6 @@
+(
+"target" -> "azure-storage-queues-cpp"
+"deps" -> { "azure-storage-common-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Azure/azure-sdk-for-cpp"
+)

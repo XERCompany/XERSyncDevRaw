@@ -1,0 +1,6 @@
+(
+"target" -> "spine-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/EsotericSoftware/spine-runtimes"
+)

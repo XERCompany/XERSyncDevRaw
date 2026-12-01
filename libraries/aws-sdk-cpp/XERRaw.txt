@@ -1,0 +1,6 @@
+(
+"target" -> "aws-sdk-cpp"
+"deps" -> { "aws-crt-cpp"; "curl"; "openssl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/aws/aws-sdk-cpp"
+)

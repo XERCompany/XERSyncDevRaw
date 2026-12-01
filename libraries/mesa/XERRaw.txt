@@ -1,0 +1,6 @@
+(
+"target" -> "mesa"
+"deps" -> { "directx-headers"; "llvm"; "opengl"; "zlib"; "zstd" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/mesa/mesa"
+)

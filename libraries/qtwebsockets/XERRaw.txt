@@ -1,0 +1,5 @@
+(
+"target" -> "qtwebsockets"
+"deps" -> { "qtbase" }
+"mode" -> "unknown"
+)

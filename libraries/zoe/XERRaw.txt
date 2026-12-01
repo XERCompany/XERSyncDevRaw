@@ -1,0 +1,6 @@
+(
+"target" -> "zoe"
+"deps" -> { "curl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/winsoft666/zoe"
+)

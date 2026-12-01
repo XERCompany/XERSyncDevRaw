@@ -1,0 +1,6 @@
+(
+"target" -> "aui"
+"deps" -> { "curl"; "dbus"; "fmt"; "fontconfig"; "freetype"; "glew"; "glm"; "gtk3"; "libbacktrace"; "libnsgif"; "libogg"; "libvorbis"; "libwebp"; "libx11"; "lunasvg"; "minizip"; "oboe"; "openssl"; "opus"; "pulseaudio"; "range-v3"; "soxr"; "sqlite3"; "stb"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/aui-framework/aui"
+)

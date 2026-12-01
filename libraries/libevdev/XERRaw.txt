@@ -1,0 +1,6 @@
+(
+"target" -> "libevdev"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/libevdev/libevdev"
+)

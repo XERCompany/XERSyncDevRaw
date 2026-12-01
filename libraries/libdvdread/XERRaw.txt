@@ -1,0 +1,6 @@
+(
+"target" -> "libdvdread"
+"deps" -> { "dirent"; "libdvdcss" }
+"mode" -> "gitlab"
+"url" -> "https://code.videolan.org/videolan/libdvdread"
+)

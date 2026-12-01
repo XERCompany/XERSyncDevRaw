@@ -1,0 +1,6 @@
+(
+"target" -> "libtomcrypt"
+"deps" -> { "libtommath" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libtom/libtomcrypt"
+)

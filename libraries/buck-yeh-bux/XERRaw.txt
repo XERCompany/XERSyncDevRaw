@@ -1,0 +1,6 @@
+(
+"target" -> "buck-yeh-bux"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/buck-yeh/bux"
+)

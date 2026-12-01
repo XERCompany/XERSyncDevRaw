@@ -1,0 +1,6 @@
+(
+"target" -> "fadbad"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://uning.dk/download/FADBAD++-2.1.tar.gz"
+)

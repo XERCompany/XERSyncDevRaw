@@ -1,0 +1,5 @@
+(
+"target" -> "readline"
+"deps" -> { "readline-unix"; "readline-win32" }
+"mode" -> "unknown"
+)

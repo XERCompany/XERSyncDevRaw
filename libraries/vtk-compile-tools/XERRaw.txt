@@ -1,0 +1,6 @@
+(
+"target" -> "vtk-compile-tools"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Kitware/VTK"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "gl2ps"
+"deps" -> { "libpng"; "opengl"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://geuz.org/gl2ps/src/gl2ps-${VERSION}.tgz"
+)

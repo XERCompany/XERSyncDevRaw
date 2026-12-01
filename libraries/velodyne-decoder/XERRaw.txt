@@ -1,0 +1,6 @@
+(
+"target" -> "velodyne-decoder"
+"deps" -> { "ms-gsl"; "yaml-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/valgur/velodyne_decoder"
+)

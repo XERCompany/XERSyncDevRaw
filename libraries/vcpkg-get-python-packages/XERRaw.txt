@@ -1,0 +1,5 @@
+(
+"target" -> "vcpkg-get-python-packages"
+"deps" -> {  }
+"mode" -> "unknown"
+)

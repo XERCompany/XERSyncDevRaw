@@ -1,0 +1,6 @@
+(
+"target" -> "liblinear"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/cjlin1/liblinear"
+)

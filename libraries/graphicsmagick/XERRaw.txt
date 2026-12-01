@@ -1,0 +1,6 @@
+(
+"target" -> "graphicsmagick"
+"deps" -> { "bzip2"; "freetype"; "libjpeg-turbo"; "libpng"; "libwebp"; "tiff"; "zlib" }
+"mode" -> "gitlab"
+"url" -> "https://foss.heptapod.net/graphicsmagick/graphicsmagick"
+)

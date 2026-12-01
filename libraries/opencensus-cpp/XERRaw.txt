@@ -1,0 +1,6 @@
+(
+"target" -> "opencensus-cpp"
+"deps" -> { "abseil"; "prometheus-cpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/census-instrumentation/opencensus-cpp"
+)

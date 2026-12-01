@@ -1,0 +1,6 @@
+(
+"target" -> "mypaint-brushes"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/mypaint/mypaint-brushes/releases/download/v${VERSION}/mypaint-brushes-${VERSION}.tar.xz"
+)

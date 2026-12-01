@@ -1,0 +1,6 @@
+(
+"target" -> "libmem"
+"deps" -> { "capstone"; "keystone"; "llvm" }
+"mode" -> "github"
+"github_url" -> "https://github.com/rdbo/libmem"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libp7client"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://baical.net/files/libP7Client_v5.6.zip"
+)

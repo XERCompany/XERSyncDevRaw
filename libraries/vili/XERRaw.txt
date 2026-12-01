@@ -1,0 +1,6 @@
+(
+"target" -> "vili"
+"deps" -> { "fmt"; "nlohmann-fifo-map"; "pegtl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ViliOrg/Vili"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "qt5-winextras"
+"deps" -> { "atlmfc"; "qt5-base" }
+"mode" -> "unknown"
+)

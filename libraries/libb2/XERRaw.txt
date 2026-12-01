@@ -1,0 +1,6 @@
+(
+"target" -> "libb2"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/BLAKE2/libb2"
+)

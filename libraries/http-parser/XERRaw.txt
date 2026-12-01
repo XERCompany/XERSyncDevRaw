@@ -1,0 +1,6 @@
+(
+"target" -> "http-parser"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/nodejs/http-parser"
+)

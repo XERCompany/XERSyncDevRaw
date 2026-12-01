@@ -1,0 +1,6 @@
+(
+"target" -> "tiff"
+"deps" -> { "libjpeg-turbo"; "liblzma"; "zlib" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/libtiff/libtiff"
+)

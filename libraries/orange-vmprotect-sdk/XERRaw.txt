@@ -1,0 +1,6 @@
+(
+"target" -> "orange-vmprotect-sdk"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/orange-cpp/vmprotect-sdk"
+)

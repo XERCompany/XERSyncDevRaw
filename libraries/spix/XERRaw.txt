@@ -1,0 +1,6 @@
+(
+"target" -> "spix"
+"deps" -> { "anyrpc"; "qtdeclarative" }
+"mode" -> "github"
+"github_url" -> "https://github.com/faaxm/spix"
+)

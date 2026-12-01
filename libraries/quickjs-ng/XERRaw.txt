@@ -1,0 +1,6 @@
+(
+"target" -> "quickjs-ng"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/quickjs-ng/quickjs"
+)

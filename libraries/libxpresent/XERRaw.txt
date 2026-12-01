@@ -1,0 +1,6 @@
+(
+"target" -> "libxpresent"
+"deps" -> { "libx11"; "libxext"; "libxfixes"; "libxrandr"; "xorg-macros"; "xproto" }
+"mode" -> "tarball"
+"url" -> "https://www.x.org/releases/individual/lib/libXpresent-${VERSION}.tar.xz"
+)

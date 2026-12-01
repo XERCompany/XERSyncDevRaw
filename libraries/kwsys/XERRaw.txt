@@ -1,0 +1,6 @@
+(
+"target" -> "kwsys"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.kitware.com/utils/kwsys"
+)

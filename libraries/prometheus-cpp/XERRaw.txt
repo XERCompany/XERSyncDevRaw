@@ -1,0 +1,6 @@
+(
+"target" -> "prometheus-cpp"
+"deps" -> { "civetweb"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/jupp0r/prometheus-cpp"
+)

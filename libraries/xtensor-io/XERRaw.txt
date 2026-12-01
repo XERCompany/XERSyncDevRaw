@@ -1,0 +1,6 @@
+(
+"target" -> "xtensor-io"
+"deps" -> { "xtensor"; "xtl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/xtensor-stack/xtensor-io"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "freeglut"
+"deps" -> { "opengl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/FreeGLUTProject/freeglut"
+)

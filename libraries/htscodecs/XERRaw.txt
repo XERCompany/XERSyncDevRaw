@@ -1,0 +1,6 @@
+(
+"target" -> "htscodecs"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/samtools/htscodecs"
+)

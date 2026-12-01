@@ -1,0 +1,5 @@
+(
+"target" -> "mpi"
+"deps" -> { "msmpi"; "openmpi" }
+"mode" -> "unknown"
+)

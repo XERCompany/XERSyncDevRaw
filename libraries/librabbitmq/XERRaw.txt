@@ -1,0 +1,6 @@
+(
+"target" -> "librabbitmq"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/alanxz/rabbitmq-c"
+)

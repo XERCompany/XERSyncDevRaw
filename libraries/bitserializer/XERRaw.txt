@@ -1,0 +1,6 @@
+(
+"target" -> "bitserializer"
+"deps" -> { "fast-float" }
+"mode" -> "tarball"
+"url" -> "https://github.com/PavelKisliak/BitSerializer/releases/download/v${VERSION}/bitserializer_v${VERSION}_src.tar.gz"
+)

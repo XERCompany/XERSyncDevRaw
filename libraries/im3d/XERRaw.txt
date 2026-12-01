@@ -1,0 +1,6 @@
+(
+"target" -> "im3d"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/john-chapman/im3d"
+)

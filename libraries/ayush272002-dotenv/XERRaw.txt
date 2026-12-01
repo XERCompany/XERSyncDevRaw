@@ -1,0 +1,6 @@
+(
+"target" -> "ayush272002-dotenv"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Ayush272002/dotenv"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "sqlpp11"
+"deps" -> { "date" }
+"mode" -> "github"
+"github_url" -> "https://github.com/rbock/sqlpp11"
+)

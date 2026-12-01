@@ -1,0 +1,6 @@
+(
+"target" -> "intrusive-shared-ptr"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/gershnik/intrusive_shared_ptr"
+)

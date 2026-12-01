@@ -1,0 +1,6 @@
+(
+"target" -> "libodb-mysql"
+"deps" -> { "libmysql"; "libodb" }
+"mode" -> "tarball"
+"url" -> "https://www.codesynthesis.com/download/odb/2.4/libodb-mysql-2.4.0.tar.gz"
+)

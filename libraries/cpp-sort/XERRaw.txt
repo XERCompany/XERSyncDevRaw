@@ -1,0 +1,6 @@
+(
+"target" -> "cpp-sort"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Morwenn/cpp-sort"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "elements"
+"deps" -> { "asio"; "cairo"; "fontconfig"; "freetype"; "gtk3"; "harfbuzz"; "libunibreak"; "libwebp"; "quill" }
+"mode" -> "github"
+"github_url" -> "https://github.com/cycfi/elements"
+)

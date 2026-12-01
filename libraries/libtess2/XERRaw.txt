@@ -1,0 +1,6 @@
+(
+"target" -> "libtess2"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/memononen/libtess2"
+)

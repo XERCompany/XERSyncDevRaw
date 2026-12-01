@@ -1,0 +1,6 @@
+(
+"target" -> "bxzstr"
+"deps" -> { "bzip2"; "liblzma"; "zlib"; "zstd" }
+"mode" -> "github"
+"github_url" -> "https://github.com/tmaklin/bxzstr"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "openldap"
+"deps" -> { "openssl" }
+"mode" -> "tarball"
+"url" -> "https://www.openldap.org/software/download/OpenLDAP/openldap-release/openldap-${VERSION}.tgz"
+)

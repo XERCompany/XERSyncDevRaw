@@ -1,0 +1,6 @@
+(
+"target" -> "jinja2cpplight"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/hughperkins/Jinja2CppLight"
+)

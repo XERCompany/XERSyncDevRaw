@@ -1,0 +1,5 @@
+(
+"target" -> "pffft"
+"deps" -> {  }
+"mode" -> "unknown"
+)

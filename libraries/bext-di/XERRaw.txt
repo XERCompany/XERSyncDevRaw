@@ -1,0 +1,6 @@
+(
+"target" -> "bext-di"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/boost-ext/di"
+)

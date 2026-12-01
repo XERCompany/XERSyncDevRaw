@@ -1,0 +1,6 @@
+(
+"target" -> "libxmu"
+"deps" -> { "bzip2"; "libxext"; "libxt"; "xorg-macros" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libxmu"
+)

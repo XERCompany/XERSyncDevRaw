@@ -1,0 +1,6 @@
+(
+"target" -> "time-shield-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/LimiNode/time-shield-cpp"
+)

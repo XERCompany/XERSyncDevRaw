@@ -1,0 +1,6 @@
+(
+"target" -> "starlink-ast"
+"deps" -> { "cminpack" }
+"mode" -> "tarball"
+"url" -> "https://github.com/Starlink/ast/releases/download/v${VERSION}/ast-${VERSION}.tar.gz"
+)

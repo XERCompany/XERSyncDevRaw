@@ -1,0 +1,6 @@
+(
+"target" -> "boost-atomic"
+"deps" -> { "boost-align"; "boost-assert"; "boost-cmake"; "boost-config"; "boost-headers"; "boost-predef"; "boost-preprocessor"; "boost-type-traits"; "boost-winapi" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/atomic"
+)

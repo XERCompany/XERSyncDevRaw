@@ -1,0 +1,6 @@
+(
+"target" -> "libgpiod"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/snapshot/libgpiod-${VERSION}.tar.gz"
+)

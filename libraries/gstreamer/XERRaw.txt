@@ -1,0 +1,6 @@
+(
+"target" -> "gstreamer"
+"deps" -> { "glib"; "zlib" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/gstreamer/gstreamer"
+)

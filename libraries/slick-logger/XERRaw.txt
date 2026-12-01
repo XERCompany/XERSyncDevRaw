@@ -1,0 +1,6 @@
+(
+"target" -> "slick-logger"
+"deps" -> { "slick-queue" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SlickQuant/slick-logger"
+)

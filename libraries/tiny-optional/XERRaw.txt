@@ -1,0 +1,6 @@
+(
+"target" -> "tiny-optional"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Sedeniono/tiny-optional"
+)

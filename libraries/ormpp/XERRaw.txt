@@ -1,0 +1,6 @@
+(
+"target" -> "ormpp"
+"deps" -> { "frozen"; "iguana" }
+"mode" -> "github"
+"github_url" -> "https://github.com/qicosmos/ormpp"
+)

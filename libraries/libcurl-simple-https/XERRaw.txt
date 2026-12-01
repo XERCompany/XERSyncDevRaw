@@ -1,0 +1,6 @@
+(
+"target" -> "libcurl-simple-https"
+"deps" -> { "curl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SamuelMarks/curl-simple-https"
+)

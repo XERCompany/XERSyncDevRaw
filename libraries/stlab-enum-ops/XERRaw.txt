@@ -1,0 +1,6 @@
+(
+"target" -> "stlab-enum-ops"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/stlab/stlab-enum-ops"
+)

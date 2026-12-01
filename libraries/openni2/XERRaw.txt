@@ -1,0 +1,6 @@
+(
+"target" -> "openni2"
+"deps" -> { "kinectsdk1" }
+"mode" -> "github"
+"github_url" -> "https://github.com/OpenNI/OpenNI2"
+)

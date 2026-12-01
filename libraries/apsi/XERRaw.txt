@@ -1,0 +1,6 @@
+(
+"target" -> "apsi"
+"deps" -> { "flatbuffers"; "jsoncpp"; "kuku"; "ms-gsl"; "seal" }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/APSI"
+)

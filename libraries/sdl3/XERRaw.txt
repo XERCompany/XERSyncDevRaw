@@ -1,0 +1,6 @@
+(
+"target" -> "sdl3"
+"deps" -> { "alsa"; "dbus"; "egl"; "fribidi"; "liburing"; "libx11"; "libxext"; "libxfixes"; "libxi"; "libxkbcommon"; "libxrandr"; "libxrender"; "libxtst"; "pipewire"; "pulseaudio"; "wayland" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libsdl-org/SDL"
+)

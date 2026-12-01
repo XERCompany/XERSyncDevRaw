@@ -1,0 +1,6 @@
+(
+"target" -> "icecream-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/renatoGarcia/icecream-cpp"
+)

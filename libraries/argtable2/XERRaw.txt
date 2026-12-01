@@ -1,0 +1,5 @@
+(
+"target" -> "argtable2"
+"deps" -> { "getopt" }
+"mode" -> "unknown"
+)

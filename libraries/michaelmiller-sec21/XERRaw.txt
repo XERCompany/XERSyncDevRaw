@@ -1,0 +1,6 @@
+(
+"target" -> "michaelmiller-sec21"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/MichaelMiller-/sec21"
+)

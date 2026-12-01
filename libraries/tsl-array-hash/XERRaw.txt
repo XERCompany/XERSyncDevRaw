@@ -1,0 +1,6 @@
+(
+"target" -> "tsl-array-hash"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Tessil/array-hash"
+)

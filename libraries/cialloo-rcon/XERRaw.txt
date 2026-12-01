@@ -1,0 +1,6 @@
+(
+"target" -> "cialloo-rcon"
+"deps" -> { "asio" }
+"mode" -> "github"
+"github_url" -> "https://github.com/luckyweNda/rcon"
+)

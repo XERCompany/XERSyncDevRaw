@@ -1,0 +1,6 @@
+(
+"target" -> "globjects"
+"deps" -> { "glbinding"; "glm" }
+"mode" -> "github"
+"github_url" -> "https://github.com/cginternals/globjects"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "unarr"
+"deps" -> { "7zip"; "bzip2"; "liblzma"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/selmf/unarr"
+)

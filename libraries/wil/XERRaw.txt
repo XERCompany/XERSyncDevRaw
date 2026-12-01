@@ -1,0 +1,6 @@
+(
+"target" -> "wil"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Microsoft/wil"
+)

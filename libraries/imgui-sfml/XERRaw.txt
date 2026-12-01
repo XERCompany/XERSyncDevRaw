@@ -1,0 +1,6 @@
+(
+"target" -> "imgui-sfml"
+"deps" -> { "imgui"; "opengl"; "sfml" }
+"mode" -> "github"
+"github_url" -> "https://github.com/sfml/imgui-sfml"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "boost-odeint"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-compute"; "boost-config"; "boost-core"; "boost-fusion"; "boost-headers"; "boost-iterator"; "boost-math"; "boost-mpl"; "boost-multi-array"; "boost-preprocessor"; "boost-range"; "boost-throw-exception"; "boost-type-traits"; "boost-ublas"; "boost-units"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/odeint"
+)

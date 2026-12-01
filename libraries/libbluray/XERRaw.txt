@@ -1,0 +1,6 @@
+(
+"target" -> "libbluray"
+"deps" -> { "fontconfig"; "freetype"; "libudfread"; "libxml2" }
+"mode" -> "gitlab"
+"url" -> "https://code.videolan.org/videolan/libbluray"
+)

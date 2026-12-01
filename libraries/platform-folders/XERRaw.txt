@@ -1,0 +1,6 @@
+(
+"target" -> "platform-folders"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/sago007/PlatformFolders"
+)

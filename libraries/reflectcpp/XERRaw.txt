@@ -1,0 +1,6 @@
+(
+"target" -> "reflectcpp"
+"deps" -> { "ctre"; "enchantum"; "yyjson" }
+"mode" -> "github"
+"github_url" -> "https://github.com/munich-data-engineering/reflect-cpp"
+)

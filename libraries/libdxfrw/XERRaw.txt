@@ -1,0 +1,6 @@
+(
+"target" -> "libdxfrw"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/LibreCAD/libdxfrw"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libguarded"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/copperspice/cs_libguarded"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "sfcgal"
+"deps" -> { "cgal"; "eigen3"; "nlohmann-json" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/sfcgal/SFCGAL"
+)

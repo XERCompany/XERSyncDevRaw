@@ -1,0 +1,6 @@
+(
+"target" -> "monkeys-audio"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://monkeysaudio.com/files/MAC_${MA_VERSION}_SDK.zip"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "hwloc"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://download.open-mpi.org/release/hwloc/v${HWLOC_SHORT_VERSION}/hwloc-${VERSION}.tar.bz2"
+)

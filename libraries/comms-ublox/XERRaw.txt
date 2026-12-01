@@ -1,0 +1,6 @@
+(
+"target" -> "comms-ublox"
+"deps" -> { "comms" }
+"mode" -> "github"
+"github_url" -> "https://github.com/commschamp/cc.ublox.generated"
+)

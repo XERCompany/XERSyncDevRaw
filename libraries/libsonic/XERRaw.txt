@@ -1,0 +1,6 @@
+(
+"target" -> "libsonic"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/waywardgeek/sonic"
+)

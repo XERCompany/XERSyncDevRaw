@@ -1,0 +1,6 @@
+(
+"target" -> "mpir"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/wbhart/mpir"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "argon2"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/P-H-C/phc-winner-argon2"
+)

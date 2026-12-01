@@ -1,0 +1,6 @@
+(
+"target" -> "mapbox-geometry"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mapbox/geometry.hpp"
+)

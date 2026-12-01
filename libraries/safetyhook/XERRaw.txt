@@ -1,0 +1,6 @@
+(
+"target" -> "safetyhook"
+"deps" -> { "zydis" }
+"mode" -> "github"
+"github_url" -> "https://github.com/cursey/safetyhook"
+)

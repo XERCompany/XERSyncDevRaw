@@ -1,0 +1,6 @@
+(
+"target" -> "mqtt-cpp"
+"deps" -> { "boost-any"; "boost-asio"; "boost-multi-index"; "boost-program-options"; "boost-type-erasure" }
+"mode" -> "github"
+"github_url" -> "https://github.com/redboltz/mqtt_cpp"
+)

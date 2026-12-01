@@ -1,0 +1,6 @@
+(
+"target" -> "ethindp-prism"
+"deps" -> { "concurrentqueue"; "fmt"; "glibmm"; "highway"; "libspeechd"; "simdutf" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ethindp/prism"
+)

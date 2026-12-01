@@ -1,0 +1,6 @@
+(
+"target" -> "vcpkg-tool-gyp-next"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/nodejs/gyp-next/archive/${GIT_REF}.zip"
+)

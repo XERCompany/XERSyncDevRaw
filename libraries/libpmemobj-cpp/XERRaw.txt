@@ -1,0 +1,6 @@
+(
+"target" -> "libpmemobj-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/pmem/libpmemobj-cpp"
+)

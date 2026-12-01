@@ -1,0 +1,6 @@
+(
+"target" -> "libusb"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/libusb/libusb"
+)

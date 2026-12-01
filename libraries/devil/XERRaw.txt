@@ -1,0 +1,6 @@
+(
+"target" -> "devil"
+"deps" -> { "jasper"; "lcms"; "libjpeg-turbo"; "libpng"; "openexr"; "tiff" }
+"mode" -> "github"
+"github_url" -> "https://github.com/DentonW/DevIL"
+)

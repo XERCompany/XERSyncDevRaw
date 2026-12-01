@@ -1,0 +1,6 @@
+(
+"target" -> "pprint"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/p-ranav/pprint"
+)

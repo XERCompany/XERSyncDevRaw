@@ -1,0 +1,6 @@
+(
+"target" -> "ms-ifc-sdk"
+"deps" -> { "ms-gsl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/ifc"
+)

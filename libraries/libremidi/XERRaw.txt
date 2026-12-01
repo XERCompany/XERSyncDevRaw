@@ -1,0 +1,6 @@
+(
+"target" -> "libremidi"
+"deps" -> { "alsa" }
+"mode" -> "github"
+"github_url" -> "https://github.com/jcelerier/libremidi"
+)

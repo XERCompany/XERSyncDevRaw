@@ -1,0 +1,6 @@
+(
+"target" -> "usockets"
+"deps" -> { "libuv" }
+"mode" -> "github"
+"github_url" -> "https://github.com/uNetworking/uSockets"
+)

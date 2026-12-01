@@ -1,0 +1,6 @@
+(
+"target" -> "murmur3"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/PeterScott/murmur3"
+)

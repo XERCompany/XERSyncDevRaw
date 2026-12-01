@@ -1,0 +1,6 @@
+(
+"target" -> "boost-container-hash"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-describe"; "boost-headers"; "boost-mp11" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/container_hash"
+)

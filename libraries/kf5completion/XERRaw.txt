@@ -1,0 +1,6 @@
+(
+"target" -> "kf5completion"
+"deps" -> { "ecm"; "kf5config"; "kf5widgetsaddons"; "qt5-tools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kcompletion"
+)

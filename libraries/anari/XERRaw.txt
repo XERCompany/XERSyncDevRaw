@@ -1,0 +1,6 @@
+(
+"target" -> "anari"
+"deps" -> { "glm"; "python3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KhronosGroup/ANARI-SDK"
+)

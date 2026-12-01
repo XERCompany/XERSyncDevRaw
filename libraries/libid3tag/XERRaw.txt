@@ -1,0 +1,6 @@
+(
+"target" -> "libid3tag"
+"deps" -> { "zlib" }
+"mode" -> "tarball"
+"url" -> "https://codeberg.org/tenacityteam/libid3tag/archive/${VERSION}.tar.gz"
+)

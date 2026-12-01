@@ -1,0 +1,6 @@
+(
+"target" -> "orefkov-simstr"
+"deps" -> { "simdutf" }
+"mode" -> "github"
+"github_url" -> "https://github.com/orefkov/simstr"
+)

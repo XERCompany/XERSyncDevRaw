@@ -1,0 +1,6 @@
+(
+"target" -> "boost-safe-numerics"
+"deps" -> { "boost-cmake"; "boost-concept-check"; "boost-config"; "boost-core"; "boost-headers"; "boost-integer"; "boost-logic"; "boost-mp11" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/safe_numerics"
+)

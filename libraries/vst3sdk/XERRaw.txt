@@ -1,0 +1,6 @@
+(
+"target" -> "vst3sdk"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/steinbergmedia/vst3sdk"
+)

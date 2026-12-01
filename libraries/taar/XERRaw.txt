@@ -1,0 +1,6 @@
+(
+"target" -> "taar"
+"deps" -> { "boost-algorithm"; "boost-asio"; "boost-assert"; "boost-beast"; "boost-core"; "boost-describe"; "boost-json"; "boost-mp11"; "boost-optional"; "boost-system"; "boost-url" }
+"mode" -> "github"
+"github_url" -> "https://github.com/rjahanbakhshi/boost.taar"
+)

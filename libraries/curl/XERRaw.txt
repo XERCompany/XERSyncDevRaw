@@ -1,0 +1,6 @@
+(
+"target" -> "curl"
+"deps" -> { "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/curl/curl"
+)

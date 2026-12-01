@@ -1,0 +1,6 @@
+(
+"target" -> "libxinerama"
+"deps" -> { "libx11"; "libxext"; "xorg-macros" }
+"mode" -> "tarball"
+"url" -> "https://www.x.org/releases/individual/lib/libXinerama-${VERSION}.tar.xz"
+)

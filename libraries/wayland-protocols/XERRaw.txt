@@ -1,0 +1,6 @@
+(
+"target" -> "wayland-protocols"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/wayland/wayland-protocols"
+)

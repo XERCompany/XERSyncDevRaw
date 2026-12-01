@@ -1,0 +1,6 @@
+(
+"target" -> "quickfix"
+"deps" -> { "double-conversion"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/quickfix/quickfix"
+)

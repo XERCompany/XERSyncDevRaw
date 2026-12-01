@@ -1,0 +1,6 @@
+(
+"target" -> "kxmlgui"
+"deps" -> { "ecm"; "kconfig"; "kconfigwidgets"; "kcoreaddons"; "kglobalaccel"; "kguiaddons"; "ki18n"; "kiconthemes"; "kitemviews"; "kwidgetsaddons"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kxmlgui"
+)

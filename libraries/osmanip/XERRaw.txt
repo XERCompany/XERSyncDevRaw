@@ -1,0 +1,6 @@
+(
+"target" -> "osmanip"
+"deps" -> { "arsenalgear" }
+"mode" -> "github"
+"github_url" -> "https://github.com/JustWhit3/osmanip"
+)

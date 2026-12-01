@@ -1,0 +1,5 @@
+(
+"target" -> "egl"
+"deps" -> { "angle"; "opengl" }
+"mode" -> "unknown"
+)

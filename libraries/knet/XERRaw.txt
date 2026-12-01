@@ -1,0 +1,6 @@
+(
+"target" -> "knet"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/kibaamor/knet"
+)

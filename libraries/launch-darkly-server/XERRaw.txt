@@ -1,0 +1,6 @@
+(
+"target" -> "launch-darkly-server"
+"deps" -> { "curl"; "pcre" }
+"mode" -> "github"
+"github_url" -> "https://github.com/launchdarkly/c-server-sdk"
+)

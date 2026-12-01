@@ -1,0 +1,6 @@
+(
+"target" -> "alpaca"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/p-ranav/alpaca"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "qtinterfaceframework"
+"deps" -> { "qtdeclarative"; "qtremoteobjects"; "qttools" }
+"mode" -> "unknown"
+)

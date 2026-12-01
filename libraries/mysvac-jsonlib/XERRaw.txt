@@ -1,0 +1,6 @@
+(
+"target" -> "mysvac-jsonlib"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Mysvac/cpp-jsonlib"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "ctstraffic"
+"deps" -> { "wil" }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/ctsTraffic"
+)

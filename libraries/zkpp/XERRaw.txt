@@ -1,0 +1,6 @@
+(
+"target" -> "zkpp"
+"deps" -> { "zookeeper" }
+"mode" -> "github"
+"github_url" -> "https://github.com/tgockel/zookeeper-cpp"
+)

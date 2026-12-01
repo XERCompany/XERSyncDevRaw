@@ -1,0 +1,6 @@
+(
+"target" -> "blake3"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/BLAKE3-team/BLAKE3"
+)

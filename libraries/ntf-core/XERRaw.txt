@@ -1,0 +1,6 @@
+(
+"target" -> "ntf-core"
+"deps" -> { "bde" }
+"mode" -> "github"
+"github_url" -> "https://github.com/bloomberg/ntf-core"
+)

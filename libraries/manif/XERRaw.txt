@@ -1,0 +1,6 @@
+(
+"target" -> "manif"
+"deps" -> { "eigen3"; "tl-optional" }
+"mode" -> "github"
+"github_url" -> "https://github.com/artivis/manif"
+)

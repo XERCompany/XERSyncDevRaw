@@ -1,0 +1,6 @@
+(
+"target" -> "apr-util"
+"deps" -> { "apr"; "expat" }
+"mode" -> "tarball"
+"url" -> "https://archive.apache.org/dist/apr/apr-util-${VERSION}.tar.bz2"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "kplotting"
+"deps" -> { "ecm"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kplotting"
+)

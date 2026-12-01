@@ -1,0 +1,6 @@
+(
+"target" -> "openmesh"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.openmesh.org/media/Releases/${VERSION}/OpenMesh-${VERSION}.0.tar.gz"
+)

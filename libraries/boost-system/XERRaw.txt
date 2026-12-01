@@ -1,0 +1,6 @@
+(
+"target" -> "boost-system"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-compat"; "boost-config"; "boost-headers"; "boost-mp11"; "boost-throw-exception"; "boost-variant2"; "boost-winapi" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/system"
+)

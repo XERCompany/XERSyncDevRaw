@@ -1,0 +1,6 @@
+(
+"target" -> "projectm"
+"deps" -> { "glew"; "glm"; "opengl"; "projectm-eval" }
+"mode" -> "github"
+"github_url" -> "https://github.com/projectM-visualizer/projectm"
+)

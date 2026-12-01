@@ -1,0 +1,6 @@
+(
+"target" -> "libcamera"
+"deps" -> { "elfutils"; "glib"; "gstreamer"; "libgnutls"; "libunwind"; "libyaml"; "libyuv" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/camera/libcamera"
+)

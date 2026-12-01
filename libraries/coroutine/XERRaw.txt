@@ -1,0 +1,6 @@
+(
+"target" -> "coroutine"
+"deps" -> { "ms-gsl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/luncliff/coroutine"
+)

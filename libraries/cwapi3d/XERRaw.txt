@@ -1,0 +1,6 @@
+(
+"target" -> "cwapi3d"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/cwapi3d/cwapi3dcpp"
+)

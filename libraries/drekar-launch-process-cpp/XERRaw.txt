@@ -1,0 +1,6 @@
+(
+"target" -> "drekar-launch-process-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/johnwason/drekar-launch-process-cpp"
+)

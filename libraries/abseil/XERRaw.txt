@@ -1,0 +1,6 @@
+(
+"target" -> "abseil"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/abseil/abseil-cpp"
+)

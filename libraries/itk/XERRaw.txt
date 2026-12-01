@@ -1,0 +1,6 @@
+(
+"target" -> "itk"
+"deps" -> { "double-conversion"; "eigen3"; "expat"; "gdcm"; "hdf5"; "libjpeg-turbo"; "libpng"; "minc"; "openjpeg"; "tiff"; "vxl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/InsightSoftwareConsortium/ITK"
+)

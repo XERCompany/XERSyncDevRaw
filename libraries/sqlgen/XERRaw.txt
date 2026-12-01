@@ -1,0 +1,6 @@
+(
+"target" -> "sqlgen"
+"deps" -> { "reflectcpp"; "sqlite3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/getml/sqlgen"
+)

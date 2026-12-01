@@ -1,0 +1,6 @@
+(
+"target" -> "seqan"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/seqan/seqan/releases/download/seqan-v${VERSION}/seqan-library-${VERSION}.zip"
+)

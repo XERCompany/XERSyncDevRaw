@@ -1,0 +1,6 @@
+(
+"target" -> "libunibreak"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/adah1972/libunibreak"
+)

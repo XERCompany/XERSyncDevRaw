@@ -1,0 +1,6 @@
+(
+"target" -> "mapnik"
+"deps" -> { "boost-assign"; "boost-bimap"; "boost-filesystem"; "boost-format"; "boost-geometry"; "boost-gil"; "boost-interprocess"; "boost-locale"; "boost-msm"; "boost-property-tree"; "boost-regex"; "boost-spirit"; "boost-system"; "freetype"; "harfbuzz"; "icu"; "libjpeg-turbo"; "libpng"; "libwebp"; "mapbox-geometry"; "mapbox-polylabel"; "mapbox-variant"; "proj"; "protozero"; "tiff"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mapnik/mapnik"
+)

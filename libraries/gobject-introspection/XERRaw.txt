@@ -1,0 +1,6 @@
+(
+"target" -> "gobject-introspection"
+"deps" -> { "glib"; "libffi"; "python3" }
+"mode" -> "tarball"
+"url" -> "https://download.gnome.org/sources/${PORT}/${VERSION_MAJOR_MINOR}/${PORT}-${VERSION}.tar.xz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "colmap"
+"deps" -> { "boost-algorithm"; "boost-graph"; "boost-heap"; "boost-program-options"; "boost-property-map"; "boost-property-tree"; "ceres"; "eigen3"; "faiss"; "gflags"; "glew"; "glog"; "jasper"; "metis"; "openimageio"; "poselib"; "sqlite3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/colmap/colmap"
+)

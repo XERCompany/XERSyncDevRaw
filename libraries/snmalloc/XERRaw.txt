@@ -1,0 +1,6 @@
+(
+"target" -> "snmalloc"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/microsoft/snmalloc"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "serd"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.com/drobilla/serd"
+)

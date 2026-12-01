@@ -1,0 +1,5 @@
+(
+"target" -> "qt5compat"
+"deps" -> { "qtbase"; "qtdeclarative" }
+"mode" -> "unknown"
+)

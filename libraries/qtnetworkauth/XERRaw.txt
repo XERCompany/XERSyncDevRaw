@@ -1,0 +1,5 @@
+(
+"target" -> "qtnetworkauth"
+"deps" -> { "qtbase" }
+"mode" -> "unknown"
+)

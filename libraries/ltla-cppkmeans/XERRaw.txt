@@ -1,0 +1,6 @@
+(
+"target" -> "ltla-cppkmeans"
+"deps" -> { "ltla-aarand"; "ltla-sanisizer"; "ltla-subpar" }
+"mode" -> "github"
+"github_url" -> "https://github.com/LTLA/CppKmeans"
+)

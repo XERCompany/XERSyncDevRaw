@@ -1,0 +1,6 @@
+(
+"target" -> "butteraugli"
+"deps" -> { "libjpeg-turbo"; "libpng" }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/butteraugli"
+)

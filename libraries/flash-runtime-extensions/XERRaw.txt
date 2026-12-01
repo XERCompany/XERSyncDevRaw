@@ -1,0 +1,6 @@
+(
+"target" -> "flash-runtime-extensions"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/al-sabr/FlashRuntimeExtensions"
+)

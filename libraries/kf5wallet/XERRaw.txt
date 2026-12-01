@@ -1,0 +1,6 @@
+(
+"target" -> "kf5wallet"
+"deps" -> { "ecm"; "gettext"; "kf5config"; "kf5coreaddons"; "kf5i18n"; "kf5windowsystem"; "qt5-base"; "qt5-tools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kwallet"
+)

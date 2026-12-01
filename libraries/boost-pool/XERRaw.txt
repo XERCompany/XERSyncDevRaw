@@ -1,0 +1,6 @@
+(
+"target" -> "boost-pool"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-headers"; "boost-integer"; "boost-throw-exception"; "boost-type-traits"; "boost-winapi" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/pool"
+)

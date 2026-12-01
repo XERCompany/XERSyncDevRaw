@@ -1,0 +1,6 @@
+(
+"target" -> "libxfont"
+"deps" -> { "bzip2"; "freetype"; "libfontenc"; "libx11"; "libxext"; "xorg-macros"; "xproto"; "xtrans"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://www.x.org/archive/individual/lib/libXfont2-${VERSION}.tar.xz"
+)

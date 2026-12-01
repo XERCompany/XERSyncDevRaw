@@ -1,0 +1,5 @@
+(
+"target" -> "suitesparse"
+"deps" -> { "suitesparse-amd"; "suitesparse-btf"; "suitesparse-camd"; "suitesparse-ccolamd"; "suitesparse-cholmod"; "suitesparse-colamd"; "suitesparse-config"; "suitesparse-cxsparse"; "suitesparse-graphblas"; "suitesparse-klu"; "suitesparse-lagraph"; "suitesparse-ldl"; "suitesparse-spex" }
+"mode" -> "unknown"
+)

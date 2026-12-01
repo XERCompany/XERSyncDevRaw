@@ -1,0 +1,6 @@
+(
+"target" -> "valijson"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/tristanpenman/valijson"
+)

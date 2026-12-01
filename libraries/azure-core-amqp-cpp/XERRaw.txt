@@ -1,0 +1,6 @@
+(
+"target" -> "azure-core-amqp-cpp"
+"deps" -> { "azure-c-shared-utility"; "azure-core-cpp"; "azure-macro-utils-c"; "umock-c" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Azure/azure-sdk-for-cpp"
+)

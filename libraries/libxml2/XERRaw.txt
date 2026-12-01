@@ -1,0 +1,6 @@
+(
+"target" -> "libxml2"
+"deps" -> { "libiconv"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/GNOME/libxml2"
+)

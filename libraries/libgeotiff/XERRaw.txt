@@ -1,0 +1,6 @@
+(
+"target" -> "libgeotiff"
+"deps" -> { "proj"; "tiff" }
+"mode" -> "github"
+"github_url" -> "https://github.com/OSGeo/libgeotiff"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "boost-variant2"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-headers"; "boost-mp11" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/variant2"
+)

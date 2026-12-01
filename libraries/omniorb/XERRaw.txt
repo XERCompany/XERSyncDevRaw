@@ -1,0 +1,6 @@
+(
+"target" -> "omniorb"
+"deps" -> { "openssl"; "python3"; "zlib"; "zstd" }
+"mode" -> "tarball"
+"url" -> "https://sourceforge.net/projects/omniorb/files/omniORB/omniORB-4.3.0/omniORB-4.3.0.tar.bz2/download"
+)

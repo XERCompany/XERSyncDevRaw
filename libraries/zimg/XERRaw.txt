@@ -1,0 +1,6 @@
+(
+"target" -> "zimg"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/sekrit-twc/zimg"
+)

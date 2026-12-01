@@ -1,0 +1,5 @@
+(
+"target" -> "qtquick3dphysics"
+"deps" -> { "qtquick3d" }
+"mode" -> "unknown"
+)

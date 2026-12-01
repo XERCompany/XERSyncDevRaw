@@ -1,0 +1,6 @@
+(
+"target" -> "pdal-c"
+"deps" -> { "pdal" }
+"mode" -> "github"
+"github_url" -> "https://github.com/PDAL/CAPI"
+)

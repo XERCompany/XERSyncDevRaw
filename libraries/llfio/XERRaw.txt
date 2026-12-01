@@ -1,0 +1,6 @@
+(
+"target" -> "llfio"
+"deps" -> { "outcome" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ned14/llfio"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "kdgpu"
+"deps" -> { "kdutils"; "spdlog"; "vulkan-sdk-components" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDAB/KDGpu"
+)

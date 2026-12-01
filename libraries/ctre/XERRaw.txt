@@ -1,0 +1,6 @@
+(
+"target" -> "ctre"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/hanickadot/compile-time-regular-expressions"
+)

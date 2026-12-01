@@ -1,0 +1,6 @@
+(
+"target" -> "esaxx"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/hillbig/esaxx"
+)

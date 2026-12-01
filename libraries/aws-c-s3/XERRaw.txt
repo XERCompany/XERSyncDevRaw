@@ -1,0 +1,6 @@
+(
+"target" -> "aws-c-s3"
+"deps" -> { "aws-c-auth"; "aws-c-http"; "aws-c-io"; "aws-c-sdkutils"; "aws-checksums"; "s2n" }
+"mode" -> "github"
+"github_url" -> "https://github.com/awslabs/aws-c-s3"
+)

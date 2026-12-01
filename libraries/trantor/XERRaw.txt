@@ -1,0 +1,6 @@
+(
+"target" -> "trantor"
+"deps" -> { "c-ares"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/an-tao/trantor"
+)

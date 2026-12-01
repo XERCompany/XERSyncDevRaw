@@ -1,0 +1,6 @@
+(
+"target" -> "alac-decoder"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://distfiles.macports.org/alac_decoder/alac_decoder-0.2.0.tgz"
+)

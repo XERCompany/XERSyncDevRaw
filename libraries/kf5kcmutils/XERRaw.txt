@@ -1,0 +1,6 @@
+(
+"target" -> "kf5kcmutils"
+"deps" -> { "ecm"; "kf5configwidgets"; "kf5coreaddons"; "kf5declarative"; "kf5guiaddons"; "kf5i18n"; "kf5itemviews"; "kf5service"; "kf5xmlgui"; "qt5-base"; "qt5-tools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kcmutils"
+)

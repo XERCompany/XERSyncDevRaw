@@ -1,0 +1,6 @@
+(
+"target" -> "morton-nd"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/kevinhartman/morton-nd"
+)

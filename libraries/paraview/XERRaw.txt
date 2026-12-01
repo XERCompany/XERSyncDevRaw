@@ -1,0 +1,6 @@
+(
+"target" -> "paraview"
+"deps" -> { "boost-algorithm"; "boost-core"; "boost-format"; "cgns"; "protobuf"; "qt5compat"; "qtsvg"; "vtk" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Kitware/ParaView"
+)

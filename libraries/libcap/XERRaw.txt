@@ -1,0 +1,6 @@
+(
+"target" -> "libcap"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-${VERSION}.tar.xz"
+)

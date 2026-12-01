@@ -1,0 +1,5 @@
+(
+"target" -> "vcpkg-tool-mozbuild"
+"deps" -> {  }
+"mode" -> "unknown"
+)

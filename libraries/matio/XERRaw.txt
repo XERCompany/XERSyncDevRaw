@@ -1,0 +1,6 @@
+(
+"target" -> "matio"
+"deps" -> { "hdf5"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/tbeu/matio"
+)

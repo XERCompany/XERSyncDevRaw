@@ -1,0 +1,6 @@
+(
+"target" -> "pdqsort"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/orlp/pdqsort"
+)

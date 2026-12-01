@@ -1,0 +1,6 @@
+(
+"target" -> "vcpkg-tool-ninja"
+"deps" -> { "vcpkg-cmake"; "vcpkg-cmake-config" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ninja-build/ninja"
+)

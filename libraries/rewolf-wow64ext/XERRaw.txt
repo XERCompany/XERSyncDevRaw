@@ -1,0 +1,6 @@
+(
+"target" -> "rewolf-wow64ext"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/rwfpl/rewolf-wow64ext"
+)

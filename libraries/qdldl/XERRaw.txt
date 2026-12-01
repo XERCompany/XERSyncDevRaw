@@ -1,0 +1,6 @@
+(
+"target" -> "qdldl"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/osqp/qdldl"
+)

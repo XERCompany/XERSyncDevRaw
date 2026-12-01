@@ -1,0 +1,6 @@
+(
+"target" -> "intel-mkl"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://registrationcenter-download.intel.com/akdlm/IRC_NAS/${magic_number}/${filename}"
+)

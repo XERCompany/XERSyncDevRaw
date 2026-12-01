@@ -1,0 +1,6 @@
+(
+"target" -> "baresip-libre"
+"deps" -> { "openssl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/baresip/re"
+)

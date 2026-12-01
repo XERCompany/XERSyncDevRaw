@@ -1,0 +1,6 @@
+(
+"target" -> "appstream-glib"
+"deps" -> { "curl"; "fontconfig"; "freetype"; "gdk-pixbuf"; "glib"; "gtk3"; "json-glib"; "libarchive"; "libuuid" }
+"mode" -> "github"
+"github_url" -> "https://github.com/hughsie/appstream-glib"
+)

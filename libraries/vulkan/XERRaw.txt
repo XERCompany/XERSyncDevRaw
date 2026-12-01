@@ -1,0 +1,5 @@
+(
+"target" -> "vulkan"
+"deps" -> { "vulkan-headers"; "vulkan-loader" }
+"mode" -> "unknown"
+)

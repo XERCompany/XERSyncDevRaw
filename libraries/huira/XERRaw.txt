@@ -1,0 +1,6 @@
+(
+"target" -> "huira"
+"deps" -> { "assimp"; "cfitsio"; "cspice"; "embree"; "fftw3"; "glm"; "libjpeg-turbo"; "libpng"; "tbb"; "tiff" }
+"mode" -> "github"
+"github_url" -> "https://github.com/huira-render/huira"
+)

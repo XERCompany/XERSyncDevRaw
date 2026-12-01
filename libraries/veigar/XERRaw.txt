@@ -1,0 +1,6 @@
+(
+"target" -> "veigar"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/winsoft666/veigar"
+)

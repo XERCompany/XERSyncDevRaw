@@ -1,0 +1,6 @@
+(
+"target" -> "libxcvt"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://www.x.org/releases/individual/lib/libxcvt-${VERSION}.tar.xz"
+)

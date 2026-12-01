@@ -1,0 +1,6 @@
+(
+"target" -> "mailio"
+"deps" -> { "boost-asio"; "boost-date-time"; "boost-regex"; "boost-system"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/karastojko/mailio"
+)

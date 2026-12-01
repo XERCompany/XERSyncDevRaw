@@ -1,0 +1,6 @@
+(
+"target" -> "vcpkg-tool-meson"
+"deps" -> { "vcpkg-cmake-get-vars" }
+"mode" -> "tarball"
+"url" -> "https://raw.githubusercontent.com/mesonbuild/meson/70598bb7825f0f804fb31ec2795de5e79e7692a0/COPYING"
+)

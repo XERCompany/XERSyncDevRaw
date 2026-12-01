@@ -1,0 +1,6 @@
+(
+"target" -> "aubio"
+"deps" -> { "bzip2"; "ffmpeg"; "libflac"; "liblzma"; "libogg"; "libsndfile"; "libvorbis" }
+"mode" -> "github"
+"github_url" -> "https://github.com/aubio/aubio"
+)

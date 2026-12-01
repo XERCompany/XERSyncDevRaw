@@ -1,0 +1,6 @@
+(
+"target" -> "arsenalgear"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/JustWhit3/arsenalgear-cpp"
+)

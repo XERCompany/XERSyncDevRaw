@@ -1,0 +1,6 @@
+(
+"target" -> "itlib"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/iboB/itlib"
+)

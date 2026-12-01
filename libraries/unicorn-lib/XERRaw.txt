@@ -1,0 +1,6 @@
+(
+"target" -> "unicorn-lib"
+"deps" -> { "libiconv"; "pcre2"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/CaptainCrowbar/unicorn-lib"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "mongo-cxx-driver"
+"deps" -> { "libbson"; "mongo-c-driver" }
+"mode" -> "github"
+"github_url" -> "https://github.com/mongodb/mongo-cxx-driver"
+)

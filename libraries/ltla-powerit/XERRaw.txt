@@ -1,0 +1,6 @@
+(
+"target" -> "ltla-powerit"
+"deps" -> { "ltla-aarand"; "ltla-subpar" }
+"mode" -> "github"
+"github_url" -> "https://github.com/LTLA/powerit"
+)

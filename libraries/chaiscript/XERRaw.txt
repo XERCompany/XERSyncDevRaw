@@ -1,0 +1,6 @@
+(
+"target" -> "chaiscript"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ChaiScript/ChaiScript"
+)

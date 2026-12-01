@@ -1,0 +1,6 @@
+(
+"target" -> "plasma-wayland-protocols"
+"deps" -> { "ecm" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/plasma-wayland-protocols"
+)

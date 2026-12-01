@@ -1,0 +1,6 @@
+(
+"target" -> "slick-perfmon"
+"deps" -> { "slick-queue"; "slick-shm" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SlickQuant/slick-perfmon"
+)

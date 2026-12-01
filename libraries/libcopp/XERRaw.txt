@@ -1,0 +1,6 @@
+(
+"target" -> "libcopp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/owent/libcopp"
+)

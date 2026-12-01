@@ -1,0 +1,6 @@
+(
+"target" -> "better-enums"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/aantron/better-enums"
+)

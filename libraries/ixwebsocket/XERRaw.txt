@@ -1,0 +1,6 @@
+(
+"target" -> "ixwebsocket"
+"deps" -> { "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/machinezone/IXWebSocket"
+)

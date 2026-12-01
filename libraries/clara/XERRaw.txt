@@ -1,0 +1,6 @@
+(
+"target" -> "clara"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/philsquared/Clara"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "qtlanguageserver"
+"deps" -> { "qtbase" }
+"mode" -> "unknown"
+)

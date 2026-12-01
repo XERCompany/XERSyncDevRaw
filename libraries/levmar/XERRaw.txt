@@ -1,0 +1,6 @@
+(
+"target" -> "levmar"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://users.ics.forth.gr/~lourakis/levmar/levmar-2.6.tgz"
+)

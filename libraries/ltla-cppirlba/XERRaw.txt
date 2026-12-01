@@ -1,0 +1,6 @@
+(
+"target" -> "ltla-cppirlba"
+"deps" -> { "eigen3"; "ltla-aarand"; "ltla-sanisizer"; "ltla-subpar" }
+"mode" -> "github"
+"github_url" -> "https://github.com/LTLA/CppIrlba"
+)

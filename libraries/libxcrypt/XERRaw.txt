@@ -1,0 +1,6 @@
+(
+"target" -> "libxcrypt"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/besser82/libxcrypt"
+)

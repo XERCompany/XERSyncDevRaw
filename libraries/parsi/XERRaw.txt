@@ -1,0 +1,6 @@
+(
+"target" -> "parsi"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/cthulhu-irl/parsi"
+)

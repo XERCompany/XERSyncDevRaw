@@ -1,0 +1,6 @@
+(
+"target" -> "function2"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/Naios/function2"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "moos-ui"
+"deps" -> { "moos-core" }
+"mode" -> "github"
+"github_url" -> "https://github.com/themoos/ui-moos"
+)

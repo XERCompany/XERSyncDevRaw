@@ -1,0 +1,6 @@
+(
+"target" -> "polymorphic-value"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/jbcoe/polymorphic_value"
+)

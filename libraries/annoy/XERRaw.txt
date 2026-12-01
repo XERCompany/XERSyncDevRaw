@@ -1,0 +1,6 @@
+(
+"target" -> "annoy"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/spotify/annoy"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "metis"
+"deps" -> { "gklib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KarypisLab/METIS"
+)

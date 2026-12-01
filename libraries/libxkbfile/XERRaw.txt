@@ -1,0 +1,6 @@
+(
+"target" -> "libxkbfile"
+"deps" -> { "libx11"; "xproto" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libxkbfile"
+)

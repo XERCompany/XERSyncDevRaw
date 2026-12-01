@@ -1,0 +1,6 @@
+(
+"target" -> "async-mqtt"
+"deps" -> { "boost-any"; "boost-asio"; "boost-assert"; "boost-beast"; "boost-container"; "boost-container-hash"; "boost-date-time"; "boost-endian"; "boost-filesystem"; "boost-hana"; "boost-lexical-cast"; "boost-log"; "boost-multi-index"; "boost-numeric-conversion"; "boost-preprocessor"; "boost-system"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/redboltz/async_mqtt"
+)

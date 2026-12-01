@@ -1,0 +1,6 @@
+(
+"target" -> "crc32c"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/crc32c"
+)

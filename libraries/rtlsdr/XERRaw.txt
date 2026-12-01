@@ -1,0 +1,6 @@
+(
+"target" -> "rtlsdr"
+"deps" -> { "libusb"; "pthreads" }
+"mode" -> "github"
+"github_url" -> "https://github.com/osmocom/rtl-sdr"
+)

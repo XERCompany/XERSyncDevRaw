@@ -1,0 +1,6 @@
+(
+"target" -> "liquid-dsp"
+"deps" -> { "fftw3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/jgaeddert/liquid-dsp"
+)

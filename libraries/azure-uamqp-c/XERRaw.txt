@@ -1,0 +1,6 @@
+(
+"target" -> "azure-uamqp-c"
+"deps" -> { "azure-c-shared-utility"; "azure-macro-utils-c"; "umock-c" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Azure/azure-uamqp-c"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libaio"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://codeberg.org/jmoyer/libaio/releases/download/libaio-${VERSION}/libaio-${VERSION}.tar.gz"
+)

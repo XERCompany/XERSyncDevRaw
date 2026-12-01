@@ -1,0 +1,6 @@
+(
+"target" -> "modemmanager-qt"
+"deps" -> { "ecm"; "modemmanager-headers"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/modemmanager-qt"
+)

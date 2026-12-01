@@ -1,0 +1,6 @@
+(
+"target" -> "mygui"
+"deps" -> { "freetype"; "pugixml"; "utfcpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/MyGUI/mygui"
+)

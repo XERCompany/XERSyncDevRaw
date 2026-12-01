@@ -1,0 +1,6 @@
+(
+"target" -> "ruckig"
+"deps" -> { "cpp-httplib"; "eigen3"; "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pantor/ruckig"
+)

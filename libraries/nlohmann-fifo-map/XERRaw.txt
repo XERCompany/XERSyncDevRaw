@@ -1,0 +1,6 @@
+(
+"target" -> "nlohmann-fifo-map"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/nlohmann/fifo_map"
+)

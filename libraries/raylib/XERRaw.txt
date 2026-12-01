@@ -1,0 +1,6 @@
+(
+"target" -> "raylib"
+"deps" -> { "cgltf"; "dirent"; "drlibs"; "glfw3"; "miniaudio"; "mmx"; "nanosvg"; "qoi"; "stb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/raysan5/raylib"
+)

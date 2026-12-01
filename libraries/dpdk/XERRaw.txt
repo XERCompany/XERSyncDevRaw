@@ -1,0 +1,6 @@
+(
+"target" -> "dpdk"
+"deps" -> { "libarchive"; "numactl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/DPDK/dpdk"
+)

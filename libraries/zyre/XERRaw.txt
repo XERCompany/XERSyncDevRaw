@@ -1,0 +1,6 @@
+(
+"target" -> "zyre"
+"deps" -> { "czmq" }
+"mode" -> "github"
+"github_url" -> "https://github.com/zeromq/zyre"
+)

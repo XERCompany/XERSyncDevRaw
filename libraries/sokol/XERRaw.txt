@@ -1,0 +1,6 @@
+(
+"target" -> "sokol"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/floooh/sokol"
+)

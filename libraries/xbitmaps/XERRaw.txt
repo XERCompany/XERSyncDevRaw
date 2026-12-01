@@ -1,0 +1,6 @@
+(
+"target" -> "xbitmaps"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://xorg.freedesktop.org/archive/individual/data/xbitmaps-${VERSION}.tar.xz"
+)

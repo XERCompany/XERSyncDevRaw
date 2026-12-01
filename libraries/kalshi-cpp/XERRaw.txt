@@ -1,0 +1,6 @@
+(
+"target" -> "kalshi-cpp"
+"deps" -> { "curl"; "glaze"; "libwebsockets"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Reddimus/kalshi-cpp"
+)

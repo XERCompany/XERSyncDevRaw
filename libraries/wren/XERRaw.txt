@@ -1,0 +1,6 @@
+(
+"target" -> "wren"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/wren-lang/wren"
+)

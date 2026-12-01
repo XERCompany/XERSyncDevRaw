@@ -1,0 +1,5 @@
+(
+"target" -> "qt5-webglplugin"
+"deps" -> { "qt5-base"; "qt5-websockets" }
+"mode" -> "unknown"
+)

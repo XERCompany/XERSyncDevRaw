@@ -1,0 +1,6 @@
+(
+"target" -> "boost-interval"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-detail"; "boost-headers"; "boost-logic" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/interval"
+)

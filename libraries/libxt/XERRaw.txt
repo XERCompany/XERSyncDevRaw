@@ -1,0 +1,6 @@
+(
+"target" -> "libxt"
+"deps" -> { "glib"; "libice"; "libsm"; "libx11"; "xorg-macros"; "xproto" }
+"mode" -> "tarball"
+"url" -> "https://www.x.org/archive/individual/lib/libXt-${VERSION}.tar.xz"
+)

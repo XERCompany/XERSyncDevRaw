@@ -1,0 +1,5 @@
+(
+"target" -> "gz-tools"
+"deps" -> { "gz-cmake" }
+"mode" -> "unknown"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "soem"
+"deps" -> { "winpcap" }
+"mode" -> "github"
+"github_url" -> "https://github.com/OpenEtherCATsociety/SOEM"
+)

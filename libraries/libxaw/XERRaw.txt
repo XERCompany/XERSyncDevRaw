@@ -1,0 +1,6 @@
+(
+"target" -> "libxaw"
+"deps" -> { "bzip2"; "libx11"; "libxext"; "libxmu"; "libxpm"; "libxt"; "xorg-macros"; "xproto" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libxaw"
+)

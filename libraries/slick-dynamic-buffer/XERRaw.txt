@@ -1,0 +1,6 @@
+(
+"target" -> "slick-dynamic-buffer"
+"deps" -> { "boost-asio" }
+"mode" -> "github"
+"github_url" -> "https://github.com/SlickQuant/slick-dynamic-buffer"
+)

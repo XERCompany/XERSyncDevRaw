@@ -1,0 +1,6 @@
+(
+"target" -> "whisper-cpp"
+"deps" -> { "ggml" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ggml-org/whisper.cpp"
+)

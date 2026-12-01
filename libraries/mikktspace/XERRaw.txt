@@ -1,0 +1,6 @@
+(
+"target" -> "mikktspace"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/mmikk/MikkTSpace"
+)

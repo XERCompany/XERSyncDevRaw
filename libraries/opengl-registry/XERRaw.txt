@@ -1,0 +1,6 @@
+(
+"target" -> "opengl-registry"
+"deps" -> { "egl-registry" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KhronosGroup/OpenGL-Registry"
+)

@@ -1,0 +1,5 @@
+(
+"target" -> "vcpkg-pkgconfig-get-modules"
+"deps" -> { "pkgconf" }
+"mode" -> "unknown"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "pulsar-client-cpp"
+"deps" -> { "asio"; "boost-accumulators"; "boost-format"; "boost-property-tree"; "curl"; "dlfcn-win32"; "openssl"; "protobuf"; "snappy"; "zlib"; "zstd" }
+"mode" -> "tarball"
+"url" -> "https://archive.apache.org/dist/pulsar/pulsar-client-cpp-${VERSION}/apache-pulsar-client-cpp-${VERSION}.tar.gz"
+)

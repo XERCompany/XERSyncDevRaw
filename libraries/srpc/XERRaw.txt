@@ -1,0 +1,6 @@
+(
+"target" -> "srpc"
+"deps" -> { "lz4"; "openssl"; "protobuf"; "snappy"; "workflow"; "workflow-win"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/sogou/srpc"
+)

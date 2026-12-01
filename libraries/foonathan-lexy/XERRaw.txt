@@ -1,0 +1,6 @@
+(
+"target" -> "foonathan-lexy"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/foonathan/lexy"
+)

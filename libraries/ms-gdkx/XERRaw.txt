@@ -1,0 +1,5 @@
+(
+"target" -> "ms-gdkx"
+"deps" -> {  }
+"mode" -> "unknown"
+)

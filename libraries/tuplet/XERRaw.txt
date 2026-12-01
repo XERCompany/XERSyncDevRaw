@@ -1,0 +1,6 @@
+(
+"target" -> "tuplet"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/codeinred/tuplet"
+)

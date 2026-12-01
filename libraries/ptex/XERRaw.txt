@@ -1,0 +1,6 @@
+(
+"target" -> "ptex"
+"deps" -> { "libdeflate" }
+"mode" -> "github"
+"github_url" -> "https://github.com/wdas/ptex"
+)

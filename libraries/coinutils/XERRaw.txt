@@ -1,0 +1,6 @@
+(
+"target" -> "coinutils"
+"deps" -> { "bzip2"; "coin-or-buildtools"; "lapack"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/coin-or/CoinUtils"
+)

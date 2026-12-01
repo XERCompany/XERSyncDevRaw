@@ -1,0 +1,6 @@
+(
+"target" -> "hanjingo-high-jump"
+"deps" -> { "bext-sml"; "boost-algorithm"; "boost-any"; "boost-asio"; "boost-beast"; "boost-circular-buffer"; "boost-coroutine2"; "boost-filesystem"; "boost-leaf"; "boost-multi-index"; "boost-optional"; "boost-property-tree"; "boost-stacktrace"; "boost-uuid"; "boost-variant"; "concurrentqueue"; "fmt"; "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/hanjingo/high-jump"
+)

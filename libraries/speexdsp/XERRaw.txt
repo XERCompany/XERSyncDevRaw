@@ -1,0 +1,6 @@
+(
+"target" -> "speexdsp"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.xiph.org/xiph/speexdsp"
+)

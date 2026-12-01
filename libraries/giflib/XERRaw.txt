@@ -1,0 +1,5 @@
+(
+"target" -> "giflib"
+"deps" -> {  }
+"mode" -> "unknown"
+)

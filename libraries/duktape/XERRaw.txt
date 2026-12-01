@@ -1,0 +1,6 @@
+(
+"target" -> "duktape"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/svaarala/duktape/releases/download/v2.7.0/duktape-2.7.0.tar.xz"
+)

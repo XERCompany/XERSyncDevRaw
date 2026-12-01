@@ -1,0 +1,6 @@
+(
+"target" -> "font-util"
+"deps" -> { "xorg-macros" }
+"mode" -> "tarball"
+"url" -> "https://www.x.org/archive//individual/font/font-util-${VERSION}.tar.xz"
+)

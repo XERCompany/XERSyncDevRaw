@@ -1,0 +1,6 @@
+(
+"target" -> "gamma"
+"deps" -> { "libsndfile"; "portaudio" }
+"mode" -> "github"
+"github_url" -> "https://github.com/LancePutnam/Gamma"
+)

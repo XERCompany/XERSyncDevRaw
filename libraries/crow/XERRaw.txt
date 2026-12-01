@@ -1,0 +1,6 @@
+(
+"target" -> "crow"
+"deps" -> { "asio" }
+"mode" -> "github"
+"github_url" -> "https://github.com/CrowCpp/crow"
+)

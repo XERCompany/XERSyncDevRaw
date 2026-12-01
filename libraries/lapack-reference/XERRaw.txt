@@ -1,0 +1,6 @@
+(
+"target" -> "lapack-reference"
+"deps" -> { "vcpkg-gfortran" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Reference-LAPACK/lapack"
+)

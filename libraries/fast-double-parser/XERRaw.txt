@@ -1,0 +1,6 @@
+(
+"target" -> "fast-double-parser"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/lemire/fast_double_parser"
+)

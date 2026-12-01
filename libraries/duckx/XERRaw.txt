@@ -1,0 +1,6 @@
+(
+"target" -> "duckx"
+"deps" -> { "libzip"; "pugixml" }
+"mode" -> "github"
+"github_url" -> "https://github.com/amiremohamadi/DuckX"
+)

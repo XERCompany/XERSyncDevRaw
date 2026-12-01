@@ -1,0 +1,6 @@
+(
+"target" -> "taskflow"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/taskflow/taskflow"
+)

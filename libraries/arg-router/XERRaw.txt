@@ -1,0 +1,6 @@
+(
+"target" -> "arg-router"
+"deps" -> { "boost-lexical-cast"; "boost-mp11"; "boost-preprocessor"; "span-lite" }
+"mode" -> "github"
+"github_url" -> "https://github.com/cmannett85/arg_router"
+)

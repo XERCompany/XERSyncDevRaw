@@ -1,0 +1,6 @@
+(
+"target" -> "cli"
+"deps" -> { "boost-asio" }
+"mode" -> "github"
+"github_url" -> "https://github.com/daniele77/cli"
+)

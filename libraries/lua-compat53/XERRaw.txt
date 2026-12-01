@@ -1,0 +1,6 @@
+(
+"target" -> "lua-compat53"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/lunarmodules/lua-compat-5.3"
+)

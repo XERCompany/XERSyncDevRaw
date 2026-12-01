@@ -1,0 +1,6 @@
+(
+"target" -> "winsparkle"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://github.com/vslavik/winsparkle/releases/download/v${VERSION}/WinSparkle-${VERSION}.zip"
+)

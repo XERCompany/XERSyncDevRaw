@@ -1,0 +1,6 @@
+(
+"target" -> "paho-mqtt"
+"deps" -> { "libuuid"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/eclipse/paho.mqtt.c"
+)

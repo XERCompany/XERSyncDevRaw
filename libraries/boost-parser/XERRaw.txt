@@ -1,0 +1,6 @@
+(
+"target" -> "boost-parser"
+"deps" -> { "boost-assert"; "boost-charconv"; "boost-cmake"; "boost-config"; "boost-hana"; "boost-headers"; "boost-type-index" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/parser"
+)

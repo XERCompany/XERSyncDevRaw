@@ -1,0 +1,6 @@
+(
+"target" -> "yomm2"
+"deps" -> { "boost-dynamic-bitset"; "boost-mp11"; "boost-preprocessor" }
+"mode" -> "github"
+"github_url" -> "https://github.com/jll63/yomm2"
+)

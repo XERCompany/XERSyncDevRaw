@@ -1,0 +1,6 @@
+(
+"target" -> "angle"
+"deps" -> { "egl-registry"; "opengl-registry"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/angle"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "boost-iostreams"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-core"; "boost-detail"; "boost-function"; "boost-headers"; "boost-integer"; "boost-iterator"; "boost-mpl"; "boost-numeric-conversion"; "boost-preprocessor"; "boost-random"; "boost-range"; "boost-regex"; "boost-smart-ptr"; "boost-throw-exception"; "boost-type-traits"; "boost-utility"; "bzip2"; "liblzma"; "zlib"; "zstd" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/iostreams"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "pybind11"
+"deps" -> { "python3" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pybind/pybind11"
+)

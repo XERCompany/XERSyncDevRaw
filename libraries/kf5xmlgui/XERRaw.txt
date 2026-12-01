@@ -1,0 +1,6 @@
+(
+"target" -> "kf5xmlgui"
+"deps" -> { "ecm"; "gettext"; "kf5archive"; "kf5config"; "kf5configwidgets"; "kf5coreaddons"; "kf5globalaccel"; "kf5guiaddons"; "kf5i18n"; "kf5iconthemes"; "kf5itemviews"; "kf5widgetsaddons"; "kf5windowsystem"; "libiconv"; "qt5-base"; "qt5-tools" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kxmlgui"
+)

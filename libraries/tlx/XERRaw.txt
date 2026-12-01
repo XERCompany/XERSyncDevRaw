@@ -1,0 +1,6 @@
+(
+"target" -> "tlx"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/tlx/tlx"
+)

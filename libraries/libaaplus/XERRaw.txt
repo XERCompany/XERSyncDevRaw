@@ -1,0 +1,6 @@
+(
+"target" -> "libaaplus"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://www.naughter.com/download/aaplus_v${VERSION}.zip"
+)

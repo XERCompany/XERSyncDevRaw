@@ -1,0 +1,6 @@
+(
+"target" -> "rapidfuzz-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/maxbachmann/rapidfuzz-cpp"
+)

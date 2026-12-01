@@ -1,0 +1,6 @@
+(
+"target" -> "fuzzylite"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/fuzzylite/fuzzylite"
+)

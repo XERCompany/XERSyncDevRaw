@@ -1,0 +1,6 @@
+(
+"target" -> "hypodermic"
+"deps" -> { "boost-algorithm"; "boost-config"; "boost-format"; "boost-range"; "boost-signals2"; "boost-system"; "boost-test" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ybainier/Hypodermic"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "darknet"
+"deps" -> { "opencv" }
+"mode" -> "github"
+"github_url" -> "https://github.com/hank-ai/darknet"
+)

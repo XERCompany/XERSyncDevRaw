@@ -1,0 +1,6 @@
+(
+"target" -> "tinyspline"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/msteinbeck/tinyspline"
+)

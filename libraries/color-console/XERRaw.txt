@@ -1,0 +1,6 @@
+(
+"target" -> "color-console"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/imfl/color-console"
+)

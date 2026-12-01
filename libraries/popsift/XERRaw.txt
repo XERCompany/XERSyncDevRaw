@@ -1,0 +1,6 @@
+(
+"target" -> "popsift"
+"deps" -> { "cuda" }
+"mode" -> "github"
+"github_url" -> "https://github.com/alicevision/popsift"
+)

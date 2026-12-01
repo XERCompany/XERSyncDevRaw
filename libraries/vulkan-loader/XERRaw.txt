@@ -1,0 +1,6 @@
+(
+"target" -> "vulkan-loader"
+"deps" -> { "vulkan-headers" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KhronosGroup/Vulkan-Loader"
+)

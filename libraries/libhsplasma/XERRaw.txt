@@ -1,0 +1,6 @@
+(
+"target" -> "libhsplasma"
+"deps" -> { "libjpeg-turbo"; "libpng"; "string-theory"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/H-uru/libhsplasma"
+)

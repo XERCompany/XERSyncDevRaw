@@ -1,0 +1,6 @@
+(
+"target" -> "glib"
+"deps" -> { "dirent"; "gettext-libintl"; "libffi"; "libiconv"; "pcre2"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://download.gnome.org/sources/${PORT}/${VERSION_MAJOR_MINOR}/${PORT}-${VERSION}.tar.xz"
+)

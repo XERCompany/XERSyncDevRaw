@@ -1,0 +1,6 @@
+(
+"target" -> "libhdfs3"
+"deps" -> { "boost-atomic"; "boost-chrono"; "boost-iostreams"; "boost-system"; "boost-thread"; "libuuid"; "libxml2"; "protobuf" }
+"mode" -> "github"
+"github_url" -> "https://github.com/erikmuttersbach/libhdfs3"
+)

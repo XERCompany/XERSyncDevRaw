@@ -1,0 +1,6 @@
+(
+"target" -> "rsm-bsa"
+"deps" -> { "directxtex"; "lz4"; "rsm-binary-io"; "rsm-mmio"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Ryan-rsm-McKenzie/bsa"
+)

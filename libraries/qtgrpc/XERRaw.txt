@@ -1,0 +1,5 @@
+(
+"target" -> "qtgrpc"
+"deps" -> { "protobuf"; "qtbase" }
+"mode" -> "unknown"
+)

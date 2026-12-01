@@ -1,0 +1,6 @@
+(
+"target" -> "libdmx"
+"deps" -> { "libxext"; "xorg-macros"; "xproto" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libdmx"
+)

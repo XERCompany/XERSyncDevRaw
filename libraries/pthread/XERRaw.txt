@@ -1,0 +1,5 @@
+(
+"target" -> "pthread"
+"deps" -> { "pthreads" }
+"mode" -> "unknown"
+)

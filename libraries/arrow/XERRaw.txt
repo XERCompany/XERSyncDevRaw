@@ -1,0 +1,6 @@
+(
+"target" -> "arrow"
+"deps" -> { "boost-filesystem"; "boost-multiprecision"; "boost-system"; "brotli"; "bzip2"; "gflags"; "lz4"; "mimalloc"; "openssl"; "rapidjson"; "re2"; "simdjson"; "snappy"; "thrift"; "uriparser"; "utf8proc"; "xsimd"; "zlib"; "zstd" }
+"mode" -> "tarball"
+"url" -> "https://archive.apache.org/dist/arrow/arrow-${VERSION}/apache-arrow-${VERSION}.tar.gz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libpqxx"
+"deps" -> { "libpq" }
+"mode" -> "github"
+"github_url" -> "https://github.com/jtv/libpqxx"
+)

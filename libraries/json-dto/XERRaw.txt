@@ -1,0 +1,6 @@
+(
+"target" -> "json-dto"
+"deps" -> { "rapidjson" }
+"mode" -> "github"
+"github_url" -> "https://github.com/stiffstream/json_dto"
+)

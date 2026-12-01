@@ -1,0 +1,6 @@
+(
+"target" -> "licensepp"
+"deps" -> { "abumq-ripe"; "cryptopp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/amrayn/licensepp"
+)

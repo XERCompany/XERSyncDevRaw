@@ -1,0 +1,6 @@
+(
+"target" -> "paho-mqttpp3"
+"deps" -> { "openssl"; "paho-mqtt" }
+"mode" -> "github"
+"github_url" -> "https://github.com/eclipse/paho.mqtt.cpp"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "idevicerestore"
+"deps" -> { "curl"; "dirent"; "getopt"; "libimobiledevice"; "libimobiledevice-glue"; "libirecovery"; "libzip"; "openssl"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libimobiledevice/idevicerestore"
+)

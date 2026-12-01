@@ -1,0 +1,6 @@
+(
+"target" -> "wg21-linear-algebra"
+"deps" -> { "mdspan" }
+"mode" -> "github"
+"github_url" -> "https://github.com/BobSteagall/wg21"
+)

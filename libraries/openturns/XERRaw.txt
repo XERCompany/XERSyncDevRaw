@@ -1,0 +1,6 @@
+(
+"target" -> "openturns"
+"deps" -> { "boost-geometry"; "boost-math"; "boost-multiprecision"; "boost-random"; "ceres"; "cminpack"; "dlib"; "exprtk"; "hdf5"; "kissfft"; "lapack"; "libxml2"; "mpc"; "mpfr"; "nanoflann"; "nlopt"; "pagmo2"; "rapidcsv"; "spectra" }
+"mode" -> "github"
+"github_url" -> "https://github.com/openturns/openturns"
+)

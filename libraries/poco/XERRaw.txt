@@ -1,0 +1,6 @@
+(
+"target" -> "poco"
+"deps" -> { "pcre2"; "utf8proc"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/pocoproject/poco"
+)

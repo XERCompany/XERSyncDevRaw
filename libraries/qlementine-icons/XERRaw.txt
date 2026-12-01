@@ -1,0 +1,6 @@
+(
+"target" -> "qlementine-icons"
+"deps" -> { "qtbase"; "qtsvg" }
+"mode" -> "github"
+"github_url" -> "https://github.com/oclero/qlementine-icons"
+)

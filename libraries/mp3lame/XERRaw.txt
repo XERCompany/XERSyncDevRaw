@@ -1,0 +1,5 @@
+(
+"target" -> "mp3lame"
+"deps" -> {  }
+"mode" -> "unknown"
+)

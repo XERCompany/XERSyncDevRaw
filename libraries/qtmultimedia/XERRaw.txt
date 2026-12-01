@@ -1,0 +1,5 @@
+(
+"target" -> "qtmultimedia"
+"deps" -> { "ffmpeg"; "pipewire"; "pulseaudio"; "qtbase"; "qtdeclarative"; "qtshadertools"; "signalsmith-stretch" }
+"mode" -> "unknown"
+)

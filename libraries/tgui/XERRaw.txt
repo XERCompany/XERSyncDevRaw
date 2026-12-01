@@ -1,0 +1,6 @@
+(
+"target" -> "tgui"
+"deps" -> { "sfml"; "stb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/texus/TGUI"
+)

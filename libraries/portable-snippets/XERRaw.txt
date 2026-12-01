@@ -1,0 +1,6 @@
+(
+"target" -> "portable-snippets"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/nemequ/portable-snippets"
+)

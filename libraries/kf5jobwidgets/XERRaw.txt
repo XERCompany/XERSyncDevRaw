@@ -1,0 +1,6 @@
+(
+"target" -> "kf5jobwidgets"
+"deps" -> { "ecm"; "kf5coreaddons"; "kf5widgetsaddons"; "qt5-base"; "qt5-x11extras" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kjobwidgets"
+)

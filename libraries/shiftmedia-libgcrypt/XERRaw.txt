@@ -1,0 +1,6 @@
+(
+"target" -> "shiftmedia-libgcrypt"
+"deps" -> { "shiftmedia-libgpg-error" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ShiftMediaProject/libgcrypt"
+)

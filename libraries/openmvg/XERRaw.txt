@@ -1,0 +1,6 @@
+(
+"target" -> "openmvg"
+"deps" -> { "cereal"; "ceres"; "coin-or-clp"; "coin-or-osi"; "coinutils"; "eigen3"; "flann"; "libjpeg-turbo"; "liblemon"; "libpng"; "tiff"; "vlfeat"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/openMVG/openMVG"
+)

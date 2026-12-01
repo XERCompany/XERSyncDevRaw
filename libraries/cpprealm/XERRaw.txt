@@ -1,0 +1,6 @@
+(
+"target" -> "cpprealm"
+"deps" -> { "curl"; "libuv"; "realm-core" }
+"mode" -> "github"
+"github_url" -> "https://github.com/realm/realm-cpp"
+)

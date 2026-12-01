@@ -1,0 +1,6 @@
+(
+"target" -> "harfbuzz"
+"deps" -> { "freetype" }
+"mode" -> "github"
+"github_url" -> "https://github.com/harfbuzz/harfbuzz"
+)

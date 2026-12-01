@@ -1,0 +1,6 @@
+(
+"target" -> "nyan-lang"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/SFTtech/nyan"
+)

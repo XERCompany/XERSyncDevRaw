@@ -1,0 +1,6 @@
+(
+"target" -> "libvips"
+"deps" -> { "expat"; "glib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libvips/libvips"
+)

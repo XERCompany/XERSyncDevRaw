@@ -1,0 +1,6 @@
+(
+"target" -> "libgpg-error"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-${VERSION}.tar.bz2"
+)

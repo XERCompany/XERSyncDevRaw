@@ -1,0 +1,6 @@
+(
+"target" -> "anyxx"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/bitfactory-software/anyxx"
+)

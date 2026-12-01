@@ -1,0 +1,6 @@
+(
+"target" -> "c-str-span"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/SamuelMarks/c-str-span"
+)

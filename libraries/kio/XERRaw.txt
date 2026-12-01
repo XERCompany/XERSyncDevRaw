@@ -1,0 +1,6 @@
+(
+"target" -> "kio"
+"deps" -> { "ecm"; "karchive"; "kbookmarks"; "kcolorscheme"; "kcompletion"; "kconfig"; "kcoreaddons"; "kcrash"; "kdbusaddons"; "kf6-solid"; "kguiaddons"; "ki18n"; "kiconthemes"; "kitemviews"; "kjobwidgets"; "kservice"; "kwidgetsaddons"; "kwindowsystem"; "libmount"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kio"
+)

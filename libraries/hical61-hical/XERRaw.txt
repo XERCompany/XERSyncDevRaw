@@ -1,0 +1,6 @@
+(
+"target" -> "hical61-hical"
+"deps" -> { "boost-asio"; "boost-json"; "boost-system"; "liburing"; "openssl"; "picohttpparser"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Hical61/Hical"
+)

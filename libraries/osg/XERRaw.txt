@@ -1,0 +1,6 @@
+(
+"target" -> "osg"
+"deps" -> { "curl"; "expat"; "fontconfig"; "freetype"; "gdal"; "giflib"; "jasper"; "libgta"; "libiconv"; "libjpeg-turbo"; "libpng"; "libxml2"; "nvtt"; "openexr"; "opengl-registry"; "openimageio"; "tiff"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/openscenegraph/OpenSceneGraph"
+)

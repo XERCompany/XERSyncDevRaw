@@ -1,0 +1,6 @@
+(
+"target" -> "fastdds"
+"deps" -> { "asio"; "fastcdr"; "foonathan-memory"; "nlohmann-json"; "openssl"; "tinyxml2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/eProsima/Fast-DDS"
+)

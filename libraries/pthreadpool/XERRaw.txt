@@ -1,0 +1,6 @@
+(
+"target" -> "pthreadpool"
+"deps" -> { "fxdiv" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Maratyszcza/pthreadpool"
+)

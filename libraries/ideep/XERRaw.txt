@@ -1,0 +1,6 @@
+(
+"target" -> "ideep"
+"deps" -> { "onednn" }
+"mode" -> "github"
+"github_url" -> "https://github.com/intel/ideep"
+)

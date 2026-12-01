@@ -1,0 +1,6 @@
+(
+"target" -> "nanovg"
+"deps" -> { "stb" }
+"mode" -> "github"
+"github_url" -> "https://github.com/memononen/nanovg"
+)

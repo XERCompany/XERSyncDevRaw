@@ -1,0 +1,5 @@
+(
+"target" -> "atlmfc"
+"deps" -> { "atl" }
+"mode" -> "unknown"
+)

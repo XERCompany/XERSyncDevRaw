@@ -1,0 +1,6 @@
+(
+"target" -> "tinkerforge"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://download.tinkerforge.com/bindings/c/tinkerforge_c_bindings_${VERSION}.zip"
+)

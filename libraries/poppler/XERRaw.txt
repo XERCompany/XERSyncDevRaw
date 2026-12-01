@@ -1,0 +1,6 @@
+(
+"target" -> "poppler"
+"deps" -> { "boost-container"; "freetype"; "libiconv"; "libjpeg-turbo"; "libpng"; "openjpeg"; "tiff"; "zlib" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/poppler/poppler"
+)

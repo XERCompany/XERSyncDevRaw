@@ -1,0 +1,6 @@
+(
+"target" -> "msmpi"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://download.microsoft.com/download/7/2/7/72731ebb-b63c-4170-ade7-836966263a8f/msmpisdk.msi"
+)

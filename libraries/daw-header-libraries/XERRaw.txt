@@ -1,0 +1,6 @@
+(
+"target" -> "daw-header-libraries"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/beached/header_libraries"
+)

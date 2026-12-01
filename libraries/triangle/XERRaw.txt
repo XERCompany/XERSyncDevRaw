@@ -1,0 +1,6 @@
+(
+"target" -> "triangle"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "http://www.netlib.org/voronoi/triangle.zip"
+)

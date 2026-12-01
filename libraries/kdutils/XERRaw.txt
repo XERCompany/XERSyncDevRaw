@@ -1,0 +1,6 @@
+(
+"target" -> "kdutils"
+"deps" -> { "kdbindings"; "mio"; "spdlog"; "whereami" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDAB/KDUtils"
+)

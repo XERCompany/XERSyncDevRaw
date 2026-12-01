@@ -1,0 +1,6 @@
+(
+"target" -> "casclib"
+"deps" -> { "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/ladislav-zezula/CascLib"
+)

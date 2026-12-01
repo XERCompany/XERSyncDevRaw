@@ -1,0 +1,6 @@
+(
+"target" -> "openscap"
+"deps" -> { "acl"; "curl"; "glib"; "libpopt"; "libxml2"; "libxslt"; "libyaml"; "libzip"; "openssl"; "pcre"; "xmlsec"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/OpenSCAP/openscap"
+)

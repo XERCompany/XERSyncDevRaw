@@ -1,0 +1,6 @@
+(
+"target" -> "boost-fusion"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-container-hash"; "boost-core"; "boost-function-types"; "boost-headers"; "boost-mpl"; "boost-preprocessor"; "boost-tuple"; "boost-type-traits"; "boost-typeof"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/fusion"
+)

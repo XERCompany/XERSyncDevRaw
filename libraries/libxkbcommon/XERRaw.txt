@@ -1,0 +1,6 @@
+(
+"target" -> "libxkbcommon"
+"deps" -> { "getopt"; "libx11"; "libxcb"; "wayland"; "xcb-render-util" }
+"mode" -> "github"
+"github_url" -> "https://github.com/xkbcommon/libxkbcommon"
+)

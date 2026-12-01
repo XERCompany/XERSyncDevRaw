@@ -1,0 +1,6 @@
+(
+"target" -> "range-v3"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ericniebler/range-v3"
+)

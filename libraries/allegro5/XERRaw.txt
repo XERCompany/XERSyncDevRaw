@@ -1,0 +1,6 @@
+(
+"target" -> "allegro5"
+"deps" -> { "alsa"; "bzip2"; "freetype"; "libflac"; "libjpeg-turbo"; "libogg"; "libpng"; "libtheora"; "libvorbis"; "libwebp"; "minimp3"; "openal-soft"; "opengl"; "opus"; "opusfile"; "physfs"; "zlib" }
+"mode" -> "github"
+"github_url" -> "https://github.com/liballeg/allegro5"
+)

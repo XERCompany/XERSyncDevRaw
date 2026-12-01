@@ -1,0 +1,6 @@
+(
+"target" -> "double-conversion"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/double-conversion"
+)

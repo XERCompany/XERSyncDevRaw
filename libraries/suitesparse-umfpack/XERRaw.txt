@@ -1,0 +1,6 @@
+(
+"target" -> "suitesparse-umfpack"
+"deps" -> { "suitesparse-amd"; "suitesparse-cholmod"; "suitesparse-config" }
+"mode" -> "github"
+"github_url" -> "https://github.com/DrTimothyAldenDavis/SuiteSparse"
+)

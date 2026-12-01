@@ -1,0 +1,6 @@
+(
+"target" -> "vulkan-memory-allocator-hpp"
+"deps" -> { "vulkan"; "vulkan-memory-allocator" }
+"mode" -> "github"
+"github_url" -> "https://github.com/YaaZ/VulkanMemoryAllocator-Hpp"
+)

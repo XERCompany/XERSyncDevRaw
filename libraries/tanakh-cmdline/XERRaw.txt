@@ -1,0 +1,6 @@
+(
+"target" -> "tanakh-cmdline"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/tanakh/cmdline"
+)

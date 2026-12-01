@@ -1,0 +1,6 @@
+(
+"target" -> "xproto"
+"deps" -> { "libxslt"; "xorg-macros" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/proto/xorgproto"
+)

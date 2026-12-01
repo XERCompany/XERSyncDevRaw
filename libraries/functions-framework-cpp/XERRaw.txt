@@ -1,0 +1,6 @@
+(
+"target" -> "functions-framework-cpp"
+"deps" -> { "abseil"; "boost-beast"; "boost-program-options"; "boost-serialization"; "nlohmann-json" }
+"mode" -> "github"
+"github_url" -> "https://github.com/GoogleCloudPlatform/functions-framework-cpp"
+)

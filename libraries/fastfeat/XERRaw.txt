@@ -1,0 +1,6 @@
+(
+"target" -> "fastfeat"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/edrosten/fast-C-src"
+)

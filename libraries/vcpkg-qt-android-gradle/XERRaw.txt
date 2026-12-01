@@ -1,0 +1,5 @@
+(
+"target" -> "vcpkg-qt-android-gradle"
+"deps" -> {  }
+"mode" -> "unknown"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "atomic-queue"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/max0x7ba/atomic_queue"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "dxcam-cpp"
+"deps" -> { "opencv4" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Fidelxyz/DXCam-CPP"
+)

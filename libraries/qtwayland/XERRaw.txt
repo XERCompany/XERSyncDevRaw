@@ -1,0 +1,5 @@
+(
+"target" -> "qtwayland"
+"deps" -> { "qtbase" }
+"mode" -> "unknown"
+)

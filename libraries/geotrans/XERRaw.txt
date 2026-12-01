@@ -1,0 +1,6 @@
+(
+"target" -> "geotrans"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://earth-info.nga.mil/php/download.php?file=wgs-mastertgz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libcoap"
+"deps" -> { "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/obgm/libcoap"
+)

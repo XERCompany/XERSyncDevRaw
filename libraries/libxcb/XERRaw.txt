@@ -1,0 +1,6 @@
+(
+"target" -> "libxcb"
+"deps" -> { "libxau"; "libxdmcp"; "pthread-stubs"; "xcb-proto"; "xcb-util-m4"; "xorg-macros"; "xproto" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/lib/libxcb"
+)

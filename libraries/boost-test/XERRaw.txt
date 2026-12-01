@@ -1,0 +1,6 @@
+(
+"target" -> "boost-test"
+"deps" -> { "boost-algorithm"; "boost-assert"; "boost-bind"; "boost-cmake"; "boost-config"; "boost-core"; "boost-detail"; "boost-exception"; "boost-function"; "boost-headers"; "boost-io"; "boost-iterator"; "boost-mpl"; "boost-numeric-conversion"; "boost-optional"; "boost-preprocessor"; "boost-smart-ptr"; "boost-type-traits"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/test"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "liblbfgs"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/chokkan/liblbfgs"
+)

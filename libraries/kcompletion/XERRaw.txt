@@ -1,0 +1,6 @@
+(
+"target" -> "kcompletion"
+"deps" -> { "ecm"; "kcodecs"; "kconfig"; "kwidgetsaddons"; "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/kcompletion"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "daxa"
+"deps" -> { "fmt"; "vulkan"; "vulkan-headers"; "vulkan-memory-allocator"; "wayland" }
+"mode" -> "github"
+"github_url" -> "https://github.com/Ipotrick/Daxa"
+)

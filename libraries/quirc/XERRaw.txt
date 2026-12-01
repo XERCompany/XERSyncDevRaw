@@ -1,0 +1,6 @@
+(
+"target" -> "quirc"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/dlbeer/quirc"
+)

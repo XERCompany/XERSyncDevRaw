@@ -1,0 +1,5 @@
+(
+"target" -> "getopt"
+"deps" -> { "getopt-win32" }
+"mode" -> "unknown"
+)

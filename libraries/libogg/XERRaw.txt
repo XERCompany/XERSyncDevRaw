@@ -1,0 +1,6 @@
+(
+"target" -> "libogg"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/xiph/ogg"
+)

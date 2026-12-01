@@ -1,0 +1,6 @@
+(
+"target" -> "libodb-boost"
+"deps" -> { "libodb" }
+"mode" -> "tarball"
+"url" -> "http://www.codesynthesis.com/download/odb/2.4/libodb-boost-2.4.0.tar.gz"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "implot"
+"deps" -> { "imgui" }
+"mode" -> "github"
+"github_url" -> "https://github.com/epezent/implot"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "wampcc"
+"deps" -> { "jansson"; "libuv"; "openssl" }
+"mode" -> "github"
+"github_url" -> "https://github.com/darrenjs/wampcc"
+)

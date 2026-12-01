@@ -1,0 +1,5 @@
+(
+"target" -> "qtpositioning"
+"deps" -> { "jhasse-poly2tri"; "qtbase"; "qtserialport" }
+"mode" -> "unknown"
+)

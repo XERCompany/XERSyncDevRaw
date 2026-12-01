@@ -1,0 +1,6 @@
+(
+"target" -> "imgui"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/ocornut/imgui"
+)

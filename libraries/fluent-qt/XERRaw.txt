@@ -1,0 +1,6 @@
+(
+"target" -> "fluent-qt"
+"deps" -> { "qtbase" }
+"mode" -> "github"
+"github_url" -> "https://github.com/calvinhxx/Fluent-Qt"
+)

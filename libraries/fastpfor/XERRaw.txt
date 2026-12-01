@@ -1,0 +1,6 @@
+(
+"target" -> "fastpfor"
+"deps" -> { "simde"; "snappy" }
+"mode" -> "github"
+"github_url" -> "https://github.com/fast-pack/FastPFOR"
+)

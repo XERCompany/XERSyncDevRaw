@@ -1,0 +1,6 @@
+(
+"target" -> "implot3d"
+"deps" -> { "imgui" }
+"mode" -> "github"
+"github_url" -> "https://github.com/brenocq/implot3d"
+)

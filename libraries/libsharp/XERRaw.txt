@@ -1,0 +1,5 @@
+(
+"target" -> "libsharp"
+"deps" -> {  }
+"mode" -> "unknown"
+)

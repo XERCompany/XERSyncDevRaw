@@ -1,0 +1,6 @@
+(
+"target" -> "boost-coroutine"
+"deps" -> { "boost-assert"; "boost-cmake"; "boost-config"; "boost-context"; "boost-core"; "boost-exception"; "boost-headers"; "boost-move"; "boost-system"; "boost-throw-exception"; "boost-type-traits"; "boost-utility" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/coroutine"
+)

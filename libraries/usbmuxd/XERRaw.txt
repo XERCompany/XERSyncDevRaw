@@ -1,0 +1,6 @@
+(
+"target" -> "usbmuxd"
+"deps" -> { "dirent"; "getopt"; "libimobiledevice"; "libimobiledevice-glue"; "libusb"; "pthreads" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libimobiledevice/usbmuxd"
+)

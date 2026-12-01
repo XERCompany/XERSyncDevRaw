@@ -1,0 +1,6 @@
+(
+"target" -> "rxqt"
+"deps" -> { "rxcpp" }
+"mode" -> "github"
+"github_url" -> "https://github.com/tetsurom/rxqt"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "fcl"
+"deps" -> { "ccd"; "eigen3"; "octomap" }
+"mode" -> "github"
+"github_url" -> "https://github.com/flexible-collision-library/fcl"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "openmpi"
+"deps" -> { "hwloc"; "libevent"; "zlib" }
+"mode" -> "tarball"
+"url" -> "https://download.open-mpi.org/release/open-mpi/v${OpenMPI_SHORT_VERSION}/openmpi-${VERSION}.tar.gz"
+)

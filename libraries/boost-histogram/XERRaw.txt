@@ -1,0 +1,6 @@
+(
+"target" -> "boost-histogram"
+"deps" -> { "boost-cmake"; "boost-config"; "boost-core"; "boost-headers"; "boost-math"; "boost-mp11"; "boost-serialization"; "boost-throw-exception"; "boost-variant2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/boostorg/histogram"
+)

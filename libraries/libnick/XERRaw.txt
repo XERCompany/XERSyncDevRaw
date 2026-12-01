@@ -1,0 +1,6 @@
+(
+"target" -> "libnick"
+"deps" -> { "boost-json"; "cpr"; "gettext-libintl"; "glib"; "libsecret"; "maddy"; "sqlcipher" }
+"mode" -> "github"
+"github_url" -> "https://github.com/NickvisionApps/libnick"
+)

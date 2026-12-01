@@ -1,0 +1,6 @@
+(
+"target" -> "mdl-sdk"
+"deps" -> { "boost-algorithm"; "boost-core"; "boost-dynamic-bitset"; "boost-functional"; "boost-intrusive"; "boost-tokenizer"; "boost-unordered" }
+"mode" -> "github"
+"github_url" -> "https://github.com/NVIDIA/MDL-SDK"
+)

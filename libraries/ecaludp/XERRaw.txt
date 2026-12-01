@@ -1,0 +1,6 @@
+(
+"target" -> "ecaludp"
+"deps" -> { "asio"; "recycle" }
+"mode" -> "github"
+"github_url" -> "https://github.com/eclipse-ecal/ecaludp"
+)

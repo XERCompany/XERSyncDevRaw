@@ -1,0 +1,6 @@
+(
+"target" -> "xcb-proto"
+"deps" -> { "xorg-macros" }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xorg/proto/xcbproto"
+)

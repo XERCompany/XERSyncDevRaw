@@ -1,0 +1,6 @@
+(
+"target" -> "promise-cpp"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/xhawk18/promise-cpp"
+)

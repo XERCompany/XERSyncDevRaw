@@ -1,0 +1,6 @@
+(
+"target" -> "ztd-static-containers"
+"deps" -> { "ztd-idk" }
+"mode" -> "github"
+"github_url" -> "https://github.com/soasis/static_containers"
+)

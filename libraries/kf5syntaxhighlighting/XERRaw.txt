@@ -1,0 +1,6 @@
+(
+"target" -> "kf5syntaxhighlighting"
+"deps" -> { "ecm"; "qt5-base"; "qt5-tools"; "qt5-xmlpatterns" }
+"mode" -> "github"
+"github_url" -> "https://github.com/KDE/syntax-highlighting"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "gumbo"
+"deps" -> {  }
+"mode" -> "tarball"
+"url" -> "https://codeberg.org/gumbo-parser/gumbo-parser/archive/${VERSION}.tar.gz"
+)

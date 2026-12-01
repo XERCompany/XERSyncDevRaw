@@ -1,0 +1,6 @@
+(
+"target" -> "qcbor"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/laurencelundblade/QCBOR"
+)

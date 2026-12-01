@@ -1,0 +1,6 @@
+(
+"target" -> "libideviceactivation"
+"deps" -> { "curl"; "libimobiledevice"; "libplist"; "libxml2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/libimobiledevice/libideviceactivation"
+)

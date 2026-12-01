@@ -1,0 +1,6 @@
+(
+"target" -> "minimp3"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/lieff/minimp3"
+)

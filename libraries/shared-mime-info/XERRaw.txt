@@ -1,0 +1,6 @@
+(
+"target" -> "shared-mime-info"
+"deps" -> {  }
+"mode" -> "gitlab"
+"url" -> "https://gitlab.freedesktop.org/xdg/shared-mime-info"
+)

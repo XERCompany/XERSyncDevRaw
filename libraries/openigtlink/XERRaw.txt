@@ -1,0 +1,6 @@
+(
+"target" -> "openigtlink"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/openigtlink/OpenIGTLink"
+)

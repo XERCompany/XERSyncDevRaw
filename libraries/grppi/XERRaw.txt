@@ -1,0 +1,6 @@
+(
+"target" -> "grppi"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/arcosuc3m/grppi"
+)

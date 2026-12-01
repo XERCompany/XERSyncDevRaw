@@ -1,0 +1,6 @@
+(
+"target" -> "raygui"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/raysan5/raygui"
+)

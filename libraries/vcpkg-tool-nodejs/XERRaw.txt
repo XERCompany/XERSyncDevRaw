@@ -1,0 +1,5 @@
+(
+"target" -> "vcpkg-tool-nodejs"
+"deps" -> {  }
+"mode" -> "unknown"
+)

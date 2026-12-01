@@ -1,0 +1,6 @@
+(
+"target" -> "air-ctl"
+"deps" -> {  }
+"mode" -> "github"
+"github_url" -> "https://github.com/inie0722/air-ctl"
+)

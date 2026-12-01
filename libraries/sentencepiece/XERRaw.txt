@@ -1,0 +1,6 @@
+(
+"target" -> "sentencepiece"
+"deps" -> { "abseil"; "protobuf" }
+"mode" -> "github"
+"github_url" -> "https://github.com/google/sentencepiece"
+)

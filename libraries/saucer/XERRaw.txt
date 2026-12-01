@@ -1,0 +1,6 @@
+(
+"target" -> "saucer"
+"deps" -> { "boost-callable-traits"; "boost-preprocessor"; "curve-eraser"; "curve-ereignis"; "curve-flagpp"; "curve-lockpp"; "curve-poolparty"; "curve-rebind"; "fmt"; "glaze"; "gtk"; "webview2" }
+"mode" -> "github"
+"github_url" -> "https://github.com/saucer/saucer"
+)
