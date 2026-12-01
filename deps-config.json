@@ -1,6 +1,5 @@
 {
   "comment": "Library build configuration for xer_sync_dev cmake-build-all. Overrides are cmake -D flags appended per dep; {TP} expands to the synced third_party root. order_hints: dep must build after the listed deps. custom_build_deps: deps the generated mini-project cannot build (rust/GN/autotools/own driver).",
-
   "configure_overrides": {
     "fp16": "-DFP16_BUILD_BENCHMARKS=OFF -DFP16_BUILD_TESTS=OFF -DPSIMD_SOURCE_DIR={TP}/psimd",
     "fxdiv": "-DFXDIV_BUILD_BENCHMARKS=OFF -DFXDIV_BUILD_TESTS=OFF -DPSIMD_SOURCE_DIR={TP}/psimd",
@@ -13,17 +12,30 @@
     "tesseract": "-DBUILD_TRAINING_TOOLS=OFF -DBUILD_TESTS=OFF",
     "libavif": "-DAVIF_LIBYUV=OFF -DAVIF_BUILD_EXAMPLES=OFF -DAVIF_BUILD_APPS=OFF -DAVIF_BUILD_TESTS=OFF",
     "abseil-cpp": "-DABSL_ENABLE_INSTALL=ON",
-    "cereal": "-DBUILD_TESTS=OFF -DBUILD_DOC=OFF -DJUST_INSTALL_CEREAL=ON"
+    "cereal": "-DBUILD_TESTS=OFF -DBUILD_DOC=OFF -DJUST_INSTALL_CEREAL=ON",
+    "spirv-tools": "-DSPIRV-Headers_SOURCE_DIR={TP}/spirv-headers -DSPIRV_SKIP_TESTS=ON -DSPIRV_WERROR=OFF",
+    "glslang": "-DENABLE_OPT=OFF -DBUILD_TESTING=OFF",
+    "shaderc": "-DSHADERC_SKIP_TESTS=ON -DSHADERC_SKIP_EXAMPLES=ON"
   },
-
   "order_hints": {
-    "opencl-icd-loader": ["opencl-headers"],
-    "spirv-tools": ["spirv-headers"],
-    "vulkan-loader": ["vulkan-headers"],
-    "vulkan-utility-libraries": ["vulkan-headers"],
-    "shaderc": ["glslang", "spirv-tools", "spirv-headers"]
+    "opencl-icd-loader": [
+      "opencl-headers"
+    ],
+    "spirv-tools": [
+      "spirv-headers"
+    ],
+    "vulkan-loader": [
+      "vulkan-headers"
+    ],
+    "vulkan-utility-libraries": [
+      "vulkan-headers"
+    ],
+    "shaderc": [
+      "glslang",
+      "spirv-tools",
+      "spirv-headers"
+    ]
   },
-
   "custom_build_deps": {
     "llvm-project": "cmake driver lives in llvm/ with LLVM_ENABLE_PROJECTS; static-lib patch compiles compiler-rt into one archive and cannot work",
     "rav1e": "rust/cargo project",
