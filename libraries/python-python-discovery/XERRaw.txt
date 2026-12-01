@@ -1,0 +1,7 @@
+(
+"target" -> "python-python-discovery"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-filelock"; "mingw-w64-x86_64-python-platformdirs" }
+"mode" -> "pacman"
+"version" -> "1.9.8-1"
+"url" -> "https://python-discovery.readthedocs.io/en/latest/"
+)

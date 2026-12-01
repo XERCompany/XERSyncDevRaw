@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-hlsl2glsl"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "1~r848.14dd189-1"
-"url" -> "https://github.com/aras-p/hlsl2glslfork"
-)

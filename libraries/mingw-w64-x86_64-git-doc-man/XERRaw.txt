@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-git-doc-man"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "2.56.1.1-2"
-"url" -> "https://gitforwindows.org/"
-)

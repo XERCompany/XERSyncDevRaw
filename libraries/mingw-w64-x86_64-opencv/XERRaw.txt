@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-opencv"
-"deps" -> { "mingw-w64-x86_64-gst-plugins-base"; "mingw-w64-x86_64-abseil-cpp"; "mingw-w64-x86_64-ceres-solver"; "mingw-w64-x86_64-ffmpeg"; "mingw-w64-x86_64-freetype"; "mingw-w64-x86_64-gflags"; "mingw-w64-x86_64-glog"; "mingw-w64-x86_64-harfbuzz"; "mingw-w64-x86_64-hdf5"; "mingw-w64-x86_64-jasper"; "mingw-w64-x86_64-libavif"; "mingw-w64-x86_64-libiconv"; "mingw-w64-x86_64-libpng"; "mingw-w64-x86_64-libtiff"; "mingw-w64-x86_64-libwebp"; "mingw-w64-x86_64-ogre3d"; "mingw-w64-x86_64-openblas"; "mingw-w64-x86_64-openjpeg2"; "mingw-w64-x86_64-openexr"; "mingw-w64-x86_64-protobuf"; "mingw-w64-x86_64-tbb"; "mingw-w64-x86_64-tesseract-ocr"; "mingw-w64-x86_64-zlib"; "mingw-w64-x86_64-vulkan-loader" }
-"mode" -> "pacman"
-"version" -> "5.0.0-8"
-"url" -> "https://opencv.org/"
-)

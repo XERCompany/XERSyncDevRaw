@@ -1,0 +1,7 @@
+(
+"target" -> "compiler-rt"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "23.1.6-2"
+"url" -> "https://compiler-rt.llvm.org/"
+)

@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libdca"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "0.0.7-3"
-"url" -> "https://www.videolan.org/developers/libdca.html"
-)

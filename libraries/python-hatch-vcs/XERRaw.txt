@@ -1,0 +1,7 @@
+(
+"target" -> "python-hatch-vcs"
+"deps" -> { "mingw-w64-x86_64-python-hatchling"; "mingw-w64-x86_64-python-setuptools-scm" }
+"mode" -> "pacman"
+"version" -> "0.5.0-3"
+"url" -> "https://github.com/ofek/hatch-vcs"
+)

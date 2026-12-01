@@ -1,0 +1,7 @@
+(
+"target" -> "docx2txt-rs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.2.0-3"
+"url" -> "https://github.com/dscho/docx2txt-rs"
+)

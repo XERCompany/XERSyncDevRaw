@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-pkgconf"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "1~3.0.11-2"
-"url" -> "https://pkgconf.org"
-)

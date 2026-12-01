@@ -1,0 +1,7 @@
+(
+"target" -> "firebird"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-icu"; "mingw-w64-x86_64-libiconv"; "mingw-w64-x86_64-libtomcrypt"; "mingw-w64-x86_64-libtommath"; "mingw-w64-x86_64-re2" }
+"mode" -> "pacman"
+"version" -> "5.0.4.1812-4"
+"url" -> "https://www.firebirdsql.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "python-hyperlink"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-idna" }
+"mode" -> "pacman"
+"version" -> "21.0.0-7"
+"url" -> "https://github.com/python-hyper/hyperlink"
+)

@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-python-h2"
-"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-hyperframe"; "mingw-w64-x86_64-python-hpack" }
-"mode" -> "pacman"
-"version" -> "4.4.1-1"
-"url" -> "https://github.com/python-hyper/h2"
-)

@@ -1,0 +1,7 @@
+(
+"target" -> "gavl"
+"deps" -> { "mingw-w64-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "1.4.0-3"
+"url" -> "https://github.com/bplaum/gavl"
+)

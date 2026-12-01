@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-blas64"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "3.12.1-2"
-"url" -> "https://www.netlib.org/lapack"
-)

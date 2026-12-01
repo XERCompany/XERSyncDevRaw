@@ -1,0 +1,7 @@
+(
+"target" -> "libwpd"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-librevenge" }
+"mode" -> "pacman"
+"version" -> "0.10.3-3"
+"url" -> "https://libwpd.sourceforge.io/"
+)

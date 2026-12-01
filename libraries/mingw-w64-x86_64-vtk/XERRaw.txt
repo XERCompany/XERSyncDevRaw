@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-vtk"
-"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-double-conversion"; "mingw-w64-x86_64-expat"; "mingw-w64-x86_64-fmt"; "mingw-w64-x86_64-freetype"; "mingw-w64-x86_64-glew"; "mingw-w64-x86_64-tbb"; "mingw-w64-x86_64-jsoncpp"; "mingw-w64-x86_64-libarchive"; "mingw-w64-x86_64-libharu"; "mingw-w64-x86_64-libtiff"; "mingw-w64-x86_64-libwinpthread"; "mingw-w64-x86_64-lz4"; "mingw-w64-x86_64-openxr-sdk"; "mingw-w64-x86_64-pugixml"; "mingw-w64-x86_64-xz"; "mingw-w64-x86_64-zlib" }
-"mode" -> "pacman"
-"version" -> "9.6.2-11"
-"url" -> "https://www.vtk.org/"
-)

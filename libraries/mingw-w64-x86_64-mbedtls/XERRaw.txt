@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-mbedtls"
-"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-libwinpthread" }
-"mode" -> "pacman"
-"version" -> "3.6.7-1"
-"url" -> "https://www.trustedfirmware.org/projects/mbed-tls/"
-)

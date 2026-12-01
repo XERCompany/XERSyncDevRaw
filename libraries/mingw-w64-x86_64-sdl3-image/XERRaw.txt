@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-sdl3-image"
-"deps" -> { "mingw-w64-x86_64-sdl3"; "mingw-w64-x86_64-libavif"; "mingw-w64-x86_64-libjxl"; "mingw-w64-x86_64-libpng"; "mingw-w64-x86_64-libtiff"; "mingw-w64-x86_64-libjpeg-turbo"; "mingw-w64-x86_64-libwebp" }
-"mode" -> "pacman"
-"version" -> "3.4.8-1"
-"url" -> "https://github.com/libsdl-org/SDL_image"
-)

@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-python-audioop-lts"
-"deps" -> { "mingw-w64-x86_64-python" }
-"mode" -> "pacman"
-"version" -> "0.2.2-2"
-"url" -> "https://github.com/AbstractUmbra/audioop"
-)

@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-python-pytz"
-"deps" -> { "mingw-w64-x86_64-python" }
-"mode" -> "pacman"
-"version" -> "2026.6-1"
-"url" -> "https://pythonhosted.org/pytz/"
-)

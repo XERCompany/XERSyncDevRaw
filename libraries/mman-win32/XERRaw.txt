@@ -1,0 +1,7 @@
+(
+"target" -> "mman-win32"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "r31.fedbdbf-1"
+"url" -> "https://github.com/alitrack/mman-win32"
+)

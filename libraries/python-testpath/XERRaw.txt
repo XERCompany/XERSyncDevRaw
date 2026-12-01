@@ -1,0 +1,7 @@
+(
+"target" -> "python-testpath"
+"deps" -> { "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.6.0-5"
+"url" -> "https://github.com/jupyter/testpath"
+)

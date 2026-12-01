@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-mcfgthread-libs"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "2.5.2-1"
-"url" -> "https://github.com/lhmouse/mcfgthread"
-)

@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-python-build"
-"deps" -> { "mingw-w64-x86_64-python-packaging"; "mingw-w64-x86_64-python-pyproject-hooks" }
-"mode" -> "pacman"
-"version" -> "1.6.1-2"
-"url" -> "https://build.pypa.io"
-)

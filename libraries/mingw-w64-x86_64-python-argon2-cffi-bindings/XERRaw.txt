@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-python-argon2-cffi-bindings"
-"deps" -> { "mingw-w64-x86_64-argon2"; "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-cffi" }
-"mode" -> "pacman"
-"version" -> "26.2.0-1"
-"url" -> "https://github.com/hynek/argon2-cffi-bindings"
-)

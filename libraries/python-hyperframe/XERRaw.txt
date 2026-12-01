@@ -1,0 +1,7 @@
+(
+"target" -> "python-hyperframe"
+"deps" -> { "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "6.1.0-3"
+"url" -> "https://python-hyper.org/"
+)

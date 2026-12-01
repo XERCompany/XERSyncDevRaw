@@ -1,0 +1,7 @@
+(
+"target" -> "python-sphinxcontrib-qthelp"
+"deps" -> { "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "2.0.0-4"
+"url" -> "https://github.com/sphinx-doc/sphinxcontrib-qthelp"
+)

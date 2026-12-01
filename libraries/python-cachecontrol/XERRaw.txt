@@ -1,0 +1,7 @@
+(
+"target" -> "python-cachecontrol"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-msgpack"; "mingw-w64-x86_64-python-requests"; "mingw-w64-x86_64-python-filelock" }
+"mode" -> "pacman"
+"version" -> "0.14.4-3"
+"url" -> "https://github.com/ionrock/cachecontrol"
+)

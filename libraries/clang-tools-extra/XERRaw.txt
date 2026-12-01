@@ -1,0 +1,7 @@
+(
+"target" -> "clang-tools-extra"
+"deps" -> { "mingw-w64-x86_64-clang" }
+"mode" -> "pacman"
+"version" -> "23.1.6-2"
+"url" -> "https://clang.llvm.org/"
+)

@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-ladspa-sdk"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "1.17-2"
-"url" -> "https://www.ladspa.org/"
-)

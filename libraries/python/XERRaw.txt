@@ -1,0 +1,7 @@
+(
+"target" -> "python"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-bzip2"; "mingw-w64-x86_64-expat"; "mingw-w64-x86_64-libffi"; "mingw-w64-x86_64-mpdecimal"; "mingw-w64-x86_64-ncurses"; "mingw-w64-x86_64-openssl"; "mingw-w64-x86_64-sqlite"; "mingw-w64-x86_64-tcl"; "mingw-w64-x86_64-tk"; "mingw-w64-x86_64-tzdata"; "mingw-w64-x86_64-xz"; "mingw-w64-x86_64-zlib"; "mingw-w64-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "3.14.10-4"
+"url" -> "https://www.python.org/"
+)

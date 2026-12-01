@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libplacebo"
-"deps" -> { "mingw-w64-x86_64-lcms2"; "mingw-w64-x86_64-libdovi"; "mingw-w64-x86_64-shaderc"; "mingw-w64-x86_64-spirv-cross" }
-"mode" -> "pacman"
-"version" -> "7.387.0-1"
-"url" -> "https://code.videolan.org/videolan/libplacebo"
-)

@@ -1,0 +1,7 @@
+(
+"target" -> "python-soupsieve"
+"deps" -> { "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "4.1.3-1"
+"url" -> "https://github.com/facelessuser/soupsieve"
+)

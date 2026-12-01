@@ -1,0 +1,7 @@
+(
+"target" -> "python-dill"
+"deps" -> { "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.4.1-2"
+"url" -> "https://dill.readthedocs.io/en/latest/"
+)

@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-sqlite"
-"deps" -> { "mingw-w64-x86_64-tcl"; "mingw-w64-x86_64-zlib" }
-"mode" -> "pacman"
-"version" -> "3.54.1-2"
-"url" -> "https://www.sqlite.org/"
-)

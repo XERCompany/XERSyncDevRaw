@@ -1,0 +1,7 @@
+(
+"target" -> "opencascade-doc-overview"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "7.9.3-3"
+"url" -> "https://dev.opencascade.org"
+)

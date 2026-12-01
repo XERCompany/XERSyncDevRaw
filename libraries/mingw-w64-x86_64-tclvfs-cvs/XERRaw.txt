@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-tclvfs-cvs"
-"deps" -> { "mingw-w64-x86_64-tcl" }
-"mode" -> "pacman"
-"version" -> "20130425-4"
-"url" -> "https://sourceforge.net/projects/tclvfs/"
-)

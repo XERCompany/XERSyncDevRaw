@@ -1,0 +1,7 @@
+(
+"target" -> "libtiff-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.7.2-2"
+"url" -> "https://libtiff.gitlab.io/libtiff/"
+)

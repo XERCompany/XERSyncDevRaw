@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-pyinstaller-hooks-contrib"
-"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-packaging" }
-"mode" -> "pacman"
-"version" -> "2026.10-1"
-"url" -> "https://github.com/pyinstaller/pyinstaller-hooks-contrib"
-)

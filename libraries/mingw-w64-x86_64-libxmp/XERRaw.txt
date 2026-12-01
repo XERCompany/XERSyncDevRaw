@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libxmp"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "4.7.4-1"
-"url" -> "https://xmp.sourceforge.net/"
-)

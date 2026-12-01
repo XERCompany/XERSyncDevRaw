@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libgxps"
-"deps" -> { "mingw-w64-x86_64-cairo"; "mingw-w64-x86_64-freetype"; "mingw-w64-x86_64-glib2"; "mingw-w64-x86_64-lcms2"; "mingw-w64-x86_64-libarchive"; "mingw-w64-x86_64-libjpeg-turbo"; "mingw-w64-x86_64-libpng"; "mingw-w64-x86_64-libtiff" }
-"mode" -> "pacman"
-"version" -> "0.3.2-6"
-"url" -> "https://wiki.gnome.org/Projects/libgxps"
-)

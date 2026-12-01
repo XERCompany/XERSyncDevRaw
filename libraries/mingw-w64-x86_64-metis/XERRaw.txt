@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-metis"
-"deps" -> { "mingw-w64-x86_64-cc-libs" }
-"mode" -> "pacman"
-"version" -> "5.1.0-7"
-"url" -> "https://papers.karypis.org/glaros/software/metis/overview.html"
-)

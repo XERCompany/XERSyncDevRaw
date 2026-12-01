@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-python-keyring"
-"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-jaraco.classes"; "mingw-w64-x86_64-python-jaraco.context"; "mingw-w64-x86_64-python-jaraco.functools"; "mingw-w64-x86_64-python-pywin32-ctypes" }
-"mode" -> "pacman"
-"version" -> "25.7.0-1"
-"url" -> "https://github.com/jaraco/keyring"
-)

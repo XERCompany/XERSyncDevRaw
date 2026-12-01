@@ -1,0 +1,7 @@
+(
+"target" -> "python-rich-argparse"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-rich" }
+"mode" -> "pacman"
+"version" -> "1.8.0-1"
+"url" -> "https://github.com/hamdanal/rich-argparse"
+)

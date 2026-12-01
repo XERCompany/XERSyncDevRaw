@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libotr"
-"deps" -> { "mingw-w64-x86_64-libgcrypt" }
-"mode" -> "pacman"
-"version" -> "4.1.1-6"
-"url" -> "https://www.cypherpunks.ca/otr/"
-)

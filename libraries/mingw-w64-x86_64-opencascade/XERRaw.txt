@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-opencascade"
-"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-ffmpeg"; "mingw-w64-x86_64-freeimage"; "mingw-w64-x86_64-freetype"; "mingw-w64-x86_64-tbb"; "mingw-w64-x86_64-openvr"; "mingw-w64-x86_64-tcl"; "mingw-w64-x86_64-tk"; "mingw-w64-x86_64-vtk" }
-"mode" -> "pacman"
-"version" -> "7.9.3-3"
-"url" -> "https://dev.opencascade.org"
-)

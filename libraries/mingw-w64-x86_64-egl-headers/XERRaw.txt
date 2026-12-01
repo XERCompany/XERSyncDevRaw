@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-egl-headers"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "1.5.r284.3ae2b7c-1"
-"url" -> "https://registry.khronos.org/EGL/"
-)

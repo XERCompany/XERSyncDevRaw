@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-python-outcome"
-"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-attrs" }
-"mode" -> "pacman"
-"version" -> "1.3.0.post0-4"
-"url" -> "https://outcome.readthedocs.io/"
-)

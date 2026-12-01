@@ -1,0 +1,7 @@
+(
+"target" -> "ctags"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-jansson"; "mingw-w64-x86_64-libiconv"; "mingw-w64-x86_64-libxml2"; "mingw-w64-x86_64-libyaml"; "mingw-w64-x86_64-pcre2" }
+"mode" -> "pacman"
+"version" -> "6.2.1-2"
+"url" -> "https://ctags.io/"
+)

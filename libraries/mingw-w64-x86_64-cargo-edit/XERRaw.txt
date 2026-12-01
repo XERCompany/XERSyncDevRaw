@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-cargo-edit"
-"deps" -> { "mingw-w64-x86_64-rust" }
-"mode" -> "pacman"
-"version" -> "0.13.14-2"
-"url" -> "https://github.com/killercup/cargo-edit"
-)

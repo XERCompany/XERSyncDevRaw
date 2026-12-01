@@ -1,0 +1,7 @@
+(
+"target" -> "python-pefile"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-future" }
+"mode" -> "pacman"
+"version" -> "2024.8.26-3"
+"url" -> "https://github.com/erocarrera/pefile"
+)

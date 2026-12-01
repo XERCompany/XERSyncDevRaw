@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-gst-plugins-base"
-"deps" -> { "mingw-w64-x86_64-gettext-runtime"; "mingw-w64-x86_64-graphene"; "mingw-w64-x86_64-gstreamer"; "mingw-w64-x86_64-libogg"; "mingw-w64-x86_64-libtheora"; "mingw-w64-x86_64-libvorbis"; "mingw-w64-x86_64-libpng"; "mingw-w64-x86_64-opus"; "mingw-w64-x86_64-orc"; "mingw-w64-x86_64-pango"; "mingw-w64-x86_64-iso-codes"; "mingw-w64-x86_64-zlib" }
-"mode" -> "pacman"
-"version" -> "1.28.9-1"
-"url" -> "https://gstreamer.freedesktop.org/"
-)

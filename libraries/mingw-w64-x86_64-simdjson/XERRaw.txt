@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-simdjson"
-"deps" -> { "mingw-w64-x86_64-cc-libs" }
-"mode" -> "pacman"
-"version" -> "5.3.0-1"
-"url" -> "https://simdjson.org/"
-)

@@ -1,0 +1,7 @@
+(
+"target" -> "sdl2-sound"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.0.6-2"
+"url" -> "https://icculus.org/SDL_sound/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "nsis"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.13-2"
+"url" -> "https://nsis.sourceforge.io/"
+)

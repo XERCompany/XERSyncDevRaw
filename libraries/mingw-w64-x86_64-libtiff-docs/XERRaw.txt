@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libtiff-docs"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "4.7.2-2"
-"url" -> "https://libtiff.gitlab.io/libtiff/"
-)

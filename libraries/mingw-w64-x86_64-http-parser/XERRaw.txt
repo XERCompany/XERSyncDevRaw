@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-http-parser"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "2.9.4-3"
-"url" -> "https://github.com/nodejs/http-parser"
-)

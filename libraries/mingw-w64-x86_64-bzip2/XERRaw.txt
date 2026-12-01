@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-bzip2"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "1.0.8-4"
-"url" -> "https://sourceware.org/bzip2/"
-)

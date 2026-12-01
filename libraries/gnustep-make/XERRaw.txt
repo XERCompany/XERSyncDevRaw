@@ -1,0 +1,7 @@
+(
+"target" -> "gnustep-make"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.9.4-1"
+"url" -> "https://gnustep.github.org/"
+)

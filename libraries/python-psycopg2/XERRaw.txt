@@ -1,0 +1,7 @@
+(
+"target" -> "python-psycopg2"
+"deps" -> { "mingw-w64-x86_64-postgresql"; "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "2.9.13-1"
+"url" -> "https://www.psycopg.org/"
+)

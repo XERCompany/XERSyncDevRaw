@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-seacas"
-"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-cgns"; "mingw-w64-x86_64-hdf5"; "mingw-w64-x86_64-fmt"; "mingw-w64-x86_64-libwinpthread"; "mingw-w64-x86_64-metis"; "mingw-w64-x86_64-matio"; "mingw-w64-x86_64-netcdf" }
-"mode" -> "pacman"
-"version" -> "2026.08.11-1"
-"url" -> "https://gsjaardema.github.io/seacas/"
-)

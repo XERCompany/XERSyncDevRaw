@@ -1,0 +1,7 @@
+(
+"target" -> "python-sphinxcontrib-jquery"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-sphinx" }
+"mode" -> "pacman"
+"version" -> "4.1-5"
+"url" -> "https://github.com/sphinx-contrib/jquery"
+)

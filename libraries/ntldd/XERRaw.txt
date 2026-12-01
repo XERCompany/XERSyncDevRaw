@@ -1,0 +1,7 @@
+(
+"target" -> "ntldd"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "r19.7fb9365-4"
+"url" -> "https://github.com/LRN/ntldd"
+)

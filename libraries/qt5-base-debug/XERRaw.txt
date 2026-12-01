@@ -1,0 +1,7 @@
+(
+"target" -> "qt5-base-debug"
+"deps" -> { "mingw-w64-x86_64-qt5-base" }
+"mode" -> "pacman"
+"version" -> "5.15.19+kde+r96-2"
+"url" -> "https://www.qt.io/"
+)

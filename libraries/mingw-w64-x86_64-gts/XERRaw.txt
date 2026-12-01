@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-gts"
-"deps" -> { "mingw-w64-x86_64-glib2" }
-"mode" -> "pacman"
-"version" -> "0.7.6-3"
-"url" -> "https://gts.sourceforge.io/"
-)

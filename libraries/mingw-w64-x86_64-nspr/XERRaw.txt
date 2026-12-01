@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-nspr"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "4.41-1"
-"url" -> "https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSPR"
-)

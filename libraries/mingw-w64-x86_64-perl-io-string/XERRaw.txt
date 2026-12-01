@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-perl-io-string"
-"deps" -> { "mingw-w64-x86_64-perl" }
-"mode" -> "pacman"
-"version" -> "1.08-10"
-"url" -> "https://metacpan.org/release/IO-String"
-)

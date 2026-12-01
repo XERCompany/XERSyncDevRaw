@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-double-conversion"
-"deps" -> { "mingw-w64-x86_64-cc-libs" }
-"mode" -> "pacman"
-"version" -> "3.4.0-1"
-"url" -> "https://github.com/google/double-conversion"
-)

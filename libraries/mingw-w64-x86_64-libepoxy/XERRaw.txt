@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libepoxy"
-"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-egl-headers"; "mingw-w64-x86_64-gles-headers" }
-"mode" -> "pacman"
-"version" -> "1.5.10-7"
-"url" -> "https://github.com/anholt/libepoxy"
-)

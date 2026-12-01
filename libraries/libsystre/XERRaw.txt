@@ -1,0 +1,7 @@
+(
+"target" -> "libsystre"
+"deps" -> { "mingw-w64-x86_64-libtre" }
+"mode" -> "pacman"
+"version" -> "1.0.2-3"
+"url" -> "https://github.com/msys2/MINGW-packages/tree/master/mingw-w64-libsystre"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "rust-bindgen"
+"deps" -> { "mingw-w64-x86_64-clang"; "mingw-w64-x86_64-cc-libs" }
+"mode" -> "pacman"
+"version" -> "0.73.2-1"
+"url" -> "https://rust-lang.github.io/rust-bindgen/"
+)

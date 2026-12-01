@@ -1,0 +1,7 @@
+(
+"target" -> "python-sphinxcontrib-htmlhelp"
+"deps" -> { "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "2.1.0-4"
+"url" -> "https://github.com/sphinx-doc/sphinxcontrib-htmlhelp"
+)

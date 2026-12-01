@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-python-testrepository"
-"deps" -> { "mingw-w64-x86_64-python-fixtures"; "mingw-w64-x86_64-python-subunit"; "mingw-w64-x86_64-python-testtools" }
-"mode" -> "pacman"
-"version" -> "0.0.22-1"
-"url" -> "https://launchpad.net/testrepository"
-)

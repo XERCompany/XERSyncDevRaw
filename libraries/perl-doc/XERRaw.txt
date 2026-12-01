@@ -1,0 +1,7 @@
+(
+"target" -> "perl-doc"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "5.44.0-3"
+"url" -> "https://www.perl.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "gsfonts"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "20200910-3"
+"url" -> "https://github.com/ArtifexSoftware/urw-base35-fonts"
+)

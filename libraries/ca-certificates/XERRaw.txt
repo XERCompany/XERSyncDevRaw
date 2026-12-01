@@ -1,0 +1,7 @@
+(
+"target" -> "ca-certificates"
+"deps" -> { "mingw-w64-x86_64-p11-kit" }
+"mode" -> "pacman"
+"version" -> "20261123-1"
+"url" -> "https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "python-lxml"
+"deps" -> { "mingw-w64-x86_64-libxml2"; "mingw-w64-x86_64-libxslt"; "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "6.2.1-1"
+"url" -> "https://lxml.de/"
+)

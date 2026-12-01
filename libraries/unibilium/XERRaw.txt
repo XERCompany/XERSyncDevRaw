@@ -1,0 +1,7 @@
+(
+"target" -> "unibilium"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.1.2-1"
+"url" -> "https://github.com/neovim/unibilium"
+)

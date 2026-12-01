@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-gdb"
-"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-expat"; "mingw-w64-x86_64-gettext-runtime"; "mingw-w64-x86_64-gmp"; "mingw-w64-x86_64-libiconv"; "mingw-w64-x86_64-mpfr"; "mingw-w64-x86_64-ncurses"; "mingw-w64-x86_64-python"; "mingw-w64-x86_64-readline"; "mingw-w64-x86_64-xxhash"; "mingw-w64-x86_64-xz"; "mingw-w64-x86_64-zlib"; "mingw-w64-x86_64-zstd" }
-"mode" -> "pacman"
-"version" -> "18.1-4"
-"url" -> "https://www.gnu.org/software/gdb/"
-)

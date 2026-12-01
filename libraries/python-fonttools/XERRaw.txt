@@ -1,0 +1,7 @@
+(
+"target" -> "python-fonttools"
+"deps" -> { "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "4.69.1-1"
+"url" -> "https://fonttools.readthedocs.io/"
+)

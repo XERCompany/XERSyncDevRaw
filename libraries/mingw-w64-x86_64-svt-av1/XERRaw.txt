@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-svt-av1"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "4.3.0-1"
-"url" -> "https://github.com/AOMediaCodec/SVT-AV1"
-)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpaper"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.2.8-1"
+"url" -> "https://github.com/rrthomas/libpaper"
+)

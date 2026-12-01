@@ -1,0 +1,7 @@
+(
+"target" -> "clang"
+"deps" -> { "mingw-w64-x86_64-clang-libs"; "mingw-w64-x86_64-llvm-libs"; "mingw-w64-x86_64-gcc" }
+"mode" -> "pacman"
+"version" -> "23.1.6-2"
+"url" -> "https://clang.llvm.org/"
+)

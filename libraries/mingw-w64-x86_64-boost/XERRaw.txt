@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-boost"
-"deps" -> { "mingw-w64-x86_64-boost-libs" }
-"mode" -> "pacman"
-"version" -> "1.92.0-4"
-"url" -> "https://www.boost.org/"
-)

@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-djvulibre"
-"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-libiconv"; "mingw-w64-x86_64-libtiff"; "mingw-w64-x86_64-zlib" }
-"mode" -> "pacman"
-"version" -> "3.5.30-2"
-"url" -> "https://djvu.sourceforge.net/"
-)

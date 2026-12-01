@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-dav1d"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "1.5.5-1"
-"url" -> "https://code.videolan.org/videolan/dav1d"
-)

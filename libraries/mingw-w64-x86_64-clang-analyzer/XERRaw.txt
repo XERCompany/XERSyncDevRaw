@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-clang-analyzer"
-"deps" -> { "mingw-w64-x86_64-clang"; "mingw-w64-x86_64-python" }
-"mode" -> "pacman"
-"version" -> "23.1.6-2"
-"url" -> "https://clang-analyzer.llvm.org/"
-)

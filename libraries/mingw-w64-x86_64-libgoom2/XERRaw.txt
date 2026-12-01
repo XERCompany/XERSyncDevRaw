@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libgoom2"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "2k4-6"
-"url" -> "https://www.fovea.cc/?page=details_produits&id=goom"
-)

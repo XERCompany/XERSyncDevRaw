@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-graphene"
-"deps" -> { "mingw-w64-x86_64-glib2" }
-"mode" -> "pacman"
-"version" -> "1.10.8-3"
-"url" -> "https://ebassi.github.io/graphene/"
-)

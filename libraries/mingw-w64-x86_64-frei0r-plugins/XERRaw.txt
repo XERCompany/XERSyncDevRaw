@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-frei0r-plugins"
-"deps" -> { "mingw-w64-x86_64-cc-libs" }
-"mode" -> "pacman"
-"version" -> "3.7.1-1"
-"url" -> "https://frei0r.dyne.org/"
-)

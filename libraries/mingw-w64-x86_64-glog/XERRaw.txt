@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-glog"
-"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-gflags"; "mingw-w64-x86_64-libunwind"; "mingw-w64-x86_64-libwinpthread" }
-"mode" -> "pacman"
-"version" -> "0.7.1-10"
-"url" -> "https://github.com/google/glog"
-)

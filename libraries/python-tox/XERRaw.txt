@@ -1,0 +1,7 @@
+(
+"target" -> "python-tox"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-cachetools"; "mingw-w64-x86_64-python-colorama"; "mingw-w64-x86_64-python-filelock"; "mingw-w64-x86_64-python-packaging"; "mingw-w64-x86_64-python-platformdirs"; "mingw-w64-x86_64-python-pluggy"; "mingw-w64-x86_64-python-pyproject-api"; "mingw-w64-x86_64-python-python-discovery"; "mingw-w64-x86_64-python-tomli-w"; "mingw-w64-x86_64-python-virtualenv" }
+"mode" -> "pacman"
+"version" -> "4.67.17-1"
+"url" -> "https://tox.wiki/"
+)

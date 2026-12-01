@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-rhash"
-"deps" -> { "mingw-w64-x86_64-gettext-runtime" }
-"mode" -> "pacman"
-"version" -> "1.4.6-1"
-"url" -> "https://sourceforge.net/projects/rhash/"
-)

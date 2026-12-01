@@ -1,0 +1,7 @@
+(
+"target" -> "python-setuptools-rust"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-semantic-version"; "mingw-w64-x86_64-python-setuptools"; "mingw-w64-x86_64-rust" }
+"mode" -> "pacman"
+"version" -> "1.13.0-1"
+"url" -> "https://github.com/PyO3/setuptools-rust"
+)

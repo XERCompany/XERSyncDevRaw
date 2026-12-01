@@ -1,0 +1,7 @@
+(
+"target" -> "libcdr"
+"deps" -> { "mingw-w64-x86_64-icu"; "mingw-w64-x86_64-lcms2"; "mingw-w64-x86_64-librevenge"; "mingw-w64-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "0.1.9-1"
+"url" -> "https://wiki.documentfoundation.org/DLP/Libraries/libcdr"
+)

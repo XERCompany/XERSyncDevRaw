@@ -1,0 +1,7 @@
+(
+"target" -> "python-freezegun"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-dateutil" }
+"mode" -> "pacman"
+"version" -> "1.5.5-4"
+"url" -> "https://github.com/spulec/freezegun"
+)

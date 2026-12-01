@@ -1,0 +1,7 @@
+(
+"target" -> "ladspa-sdk"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.17-2"
+"url" -> "https://www.ladspa.org/"
+)

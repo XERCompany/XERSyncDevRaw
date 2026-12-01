@@ -1,0 +1,7 @@
+(
+"target" -> "python-wmi"
+"deps" -> { "mingw-w64-x86_64-python-pywin32" }
+"mode" -> "pacman"
+"version" -> "1.5.1-5"
+"url" -> "https://timgolden.me.uk/python/wmi/index.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbdplus"
+"deps" -> { "mingw-w64-x86_64-libaacs"; "mingw-w64-x86_64-libgpg-error" }
+"mode" -> "pacman"
+"version" -> "0.2.0-2"
+"url" -> "https://www.videolan.org/developers/libbdplus.html"
+)

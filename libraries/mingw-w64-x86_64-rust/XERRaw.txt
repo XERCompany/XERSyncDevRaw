@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-rust"
-"deps" -> { "mingw-w64-x86_64-libgit2"; "mingw-w64-x86_64-libssh2"; "mingw-w64-x86_64-llvm-libs"; "mingw-w64-x86_64-sqlite"; "mingw-w64-x86_64-zlib" }
-"mode" -> "pacman"
-"version" -> "1.100.1-1"
-"url" -> "https://www.rust-lang.org/"
-)

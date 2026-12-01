@@ -1,0 +1,7 @@
+(
+"target" -> "opengl-man-pages"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "20261006-1"
+"url" -> "https://github.com/KhronosGroup/OpenGL-Refpages"
+)

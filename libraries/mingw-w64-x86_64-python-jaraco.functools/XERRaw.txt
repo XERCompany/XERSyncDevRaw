@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-python-jaraco.functools"
-"deps" -> { "mingw-w64-x86_64-python-more-itertools" }
-"mode" -> "pacman"
-"version" -> "4.6.0-1"
-"url" -> "https://github.com/jaraco/jaraco.functools"
-)

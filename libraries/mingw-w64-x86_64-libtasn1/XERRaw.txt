@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libtasn1"
-"deps" -> { "mingw-w64-x86_64-cc-libs" }
-"mode" -> "pacman"
-"version" -> "4.21.0-2"
-"url" -> "https://www.gnu.org/software/libtasn1/"
-)

@@ -1,0 +1,7 @@
+(
+"target" -> "gobject-introspection-runtime"
+"deps" -> { "mingw-w64-x86_64-glib2"; "mingw-w64-x86_64-libffi" }
+"mode" -> "pacman"
+"version" -> "1.86.0-4"
+"url" -> "https://gi.readthedocs.io/"
+)

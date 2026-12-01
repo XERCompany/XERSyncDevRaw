@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-python-trio"
-"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-attrs"; "mingw-w64-x86_64-python-cffi"; "mingw-w64-x86_64-python-idna"; "mingw-w64-x86_64-python-outcome"; "mingw-w64-x86_64-python-sniffio"; "mingw-w64-x86_64-python-sortedcontainers" }
-"mode" -> "pacman"
-"version" -> "0.35.0-1"
-"url" -> "https://trio.readthedocs.io/"
-)

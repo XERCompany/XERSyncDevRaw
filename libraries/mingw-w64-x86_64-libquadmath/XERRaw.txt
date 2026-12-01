@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libquadmath"
-"deps" -> { "mingw-w64-x86_64-libgcc" }
-"mode" -> "pacman"
-"version" -> "16.2.0-7"
-"url" -> "https://gcc.gnu.org"
-)

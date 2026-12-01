@@ -1,0 +1,7 @@
+(
+"target" -> "tk"
+"deps" -> { "mingw-w64-x86_64-tcl" }
+"mode" -> "pacman"
+"version" -> "8.6.18-1"
+"url" -> "https://tcl-lang.org/"
+)

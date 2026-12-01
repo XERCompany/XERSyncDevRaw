@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libtomcrypt"
-"deps" -> { "mingw-w64-x86_64-gmp"; "mingw-w64-x86_64-libtommath" }
-"mode" -> "pacman"
-"version" -> "1.18.2-6"
-"url" -> "https://www.libtom.net/LibTomCrypt/"
-)

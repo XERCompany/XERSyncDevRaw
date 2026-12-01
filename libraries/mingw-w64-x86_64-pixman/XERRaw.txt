@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-pixman"
-"deps" -> { "mingw-w64-x86_64-cc-libs" }
-"mode" -> "pacman"
-"version" -> "0.46.4-3"
-"url" -> "https://gitlab.freedesktop.org/pixman/pixman"
-)

@@ -1,0 +1,7 @@
+(
+"target" -> "python-faker"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-tzdata" }
+"mode" -> "pacman"
+"version" -> "40.63.0-1"
+"url" -> "https://faker.readthedocs.io/"
+)

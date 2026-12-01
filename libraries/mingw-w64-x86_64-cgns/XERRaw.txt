@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-cgns"
-"deps" -> { "mingw-w64-x86_64-hdf5" }
-"mode" -> "pacman"
-"version" -> "4.5.2-2"
-"url" -> "https://cgns.github.io"
-)

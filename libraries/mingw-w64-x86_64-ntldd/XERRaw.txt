@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-ntldd"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "r19.7fb9365-4"
-"url" -> "https://github.com/LRN/ntldd"
-)

@@ -1,0 +1,7 @@
+(
+"target" -> "arpack64"
+"deps" -> { "mingw-w64-x86_64-openblas64" }
+"mode" -> "pacman"
+"version" -> "3.9.1-9"
+"url" -> "https://forge.scilab.org/index.php/p/arpack-ng/"
+)

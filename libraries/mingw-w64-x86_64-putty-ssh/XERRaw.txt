@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-putty-ssh"
-"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-putty" }
-"mode" -> "pacman"
-"version" -> "0.0-5"
-"url" -> "https://www.wischik.com/lu/programmer/unison-ssh.html"
-)

@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-python-py-cpuinfo2"
-"deps" -> { "mingw-w64-x86_64-python" }
-"mode" -> "pacman"
-"version" -> "10.1.1-1"
-"url" -> "https://github.com/akx/py-cpuinfo2"
-)

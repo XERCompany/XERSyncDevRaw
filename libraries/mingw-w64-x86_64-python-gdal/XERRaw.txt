@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-python-gdal"
-"deps" -> { "mingw-w64-x86_64-gdal"; "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-psycopg2"; "mingw-w64-x86_64-python-numpy" }
-"mode" -> "pacman"
-"version" -> "3.13.3-7"
-"url" -> "https://gdal.org/"
-)

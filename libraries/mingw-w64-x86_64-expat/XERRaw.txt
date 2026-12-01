@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-expat"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "2.11.0-1"
-"url" -> "https://libexpat.github.io/"
-)

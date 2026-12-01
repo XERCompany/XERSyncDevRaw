@@ -1,0 +1,7 @@
+(
+"target" -> "librsvg-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.63.4-1"
+"url" -> "https://wiki.gnome.org/Projects/LibRsvg"
+)

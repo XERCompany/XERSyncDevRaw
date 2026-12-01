@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libb2"
-"deps" -> { "mingw-w64-x86_64-cc-libs" }
-"mode" -> "pacman"
-"version" -> "0.98.1-3"
-"url" -> "https://blake2.net/"
-)

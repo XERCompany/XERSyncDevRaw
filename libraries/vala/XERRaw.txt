@@ -1,0 +1,7 @@
+(
+"target" -> "vala"
+"deps" -> { "mingw-w64-x86_64-glib2"; "mingw-w64-x86_64-graphviz"; "mingw-w64-x86_64-gtk-doc"; "mingw-w64-x86_64-pkgconf" }
+"mode" -> "pacman"
+"version" -> "0.56.19-3"
+"url" -> "https://wiki.gnome.org/Projects/Vala"
+)

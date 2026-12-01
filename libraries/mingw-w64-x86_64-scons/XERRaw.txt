@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-scons"
-"deps" -> { "mingw-w64-x86_64-python" }
-"mode" -> "pacman"
-"version" -> "4.11.1-1"
-"url" -> "https://scons.org"
-)

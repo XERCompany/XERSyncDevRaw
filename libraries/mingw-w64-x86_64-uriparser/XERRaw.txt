@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-uriparser"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "1.0.3-1"
-"url" -> "https://uriparser.github.io/"
-)

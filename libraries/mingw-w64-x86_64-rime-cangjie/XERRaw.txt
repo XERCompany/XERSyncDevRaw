@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-rime-cangjie"
-"deps" -> { "mingw-w64-x86_64-rime-luna-pinyin" }
-"mode" -> "pacman"
-"version" -> "0.0.0.20240325-1"
-"url" -> "https://github.com/rime/rime-cangjie"
-)

@@ -1,0 +1,7 @@
+(
+"target" -> "lua54"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "5.4.9-1"
+"url" -> "https://lua.org/"
+)

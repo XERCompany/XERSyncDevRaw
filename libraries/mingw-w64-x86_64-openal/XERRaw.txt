@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-openal"
-"deps" -> { "mingw-w64-x86_64-libmysofa" }
-"mode" -> "pacman"
-"version" -> "1.25.2-1"
-"url" -> "https://github.com/kcat/openal-soft"
-)

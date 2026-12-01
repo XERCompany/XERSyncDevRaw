@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-imagemagick"
-"deps" -> { "mingw-w64-x86_64-bzip2"; "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-djvulibre"; "mingw-w64-x86_64-fftw"; "mingw-w64-x86_64-flif"; "mingw-w64-x86_64-fontconfig"; "mingw-w64-x86_64-freetype"; "mingw-w64-x86_64-glib2"; "mingw-w64-x86_64-gsfonts"; "mingw-w64-x86_64-jbigkit"; "mingw-w64-x86_64-lcms2"; "mingw-w64-x86_64-libheif"; "mingw-w64-x86_64-liblqr"; "mingw-w64-x86_64-libltdl"; "mingw-w64-x86_64-libpng"; "mingw-w64-x86_64-libraqm"; "mingw-w64-x86_64-libraw"; "mingw-w64-x86_64-libtiff"; "mingw-w64-x86_64-libwebp"; "mingw-w64-x86_64-libwinpthread"; "mingw-w64-x86_64-libwmf"; "mingw-w64-x86_64-libxml2"; "mingw-w64-x86_64-openjpeg2"; "mingw-w64-x86_64-ttf-dejavu"; "mingw-w64-x86_64-xz"; "mingw-w64-x86_64-zlib"; "mingw-w64-x86_64-zstd" }
-"mode" -> "pacman"
-"version" -> "7.1.2.36-1"
-"url" -> "https://www.imagemagick.org/"
-)

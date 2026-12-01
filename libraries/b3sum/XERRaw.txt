@@ -1,0 +1,7 @@
+(
+"target" -> "b3sum"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.8.8-1"
+"url" -> "https://github.com/BLAKE3-team/BLAKE3"
+)

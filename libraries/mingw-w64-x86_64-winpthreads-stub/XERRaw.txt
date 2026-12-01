@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-winpthreads-stub"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "1.0.0-1"
-"url" -> "https://www.mingw-w64.org/"
-)

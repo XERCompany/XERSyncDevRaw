@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-graphviz-docs"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "16.1.2-1"
-"url" -> "https://www.graphviz.org/"
-)

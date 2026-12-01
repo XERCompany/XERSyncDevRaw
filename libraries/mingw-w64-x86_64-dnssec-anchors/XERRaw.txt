@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-dnssec-anchors"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "20130320-2"
-"url" -> "https://data.iana.org/root-anchors/"
-)

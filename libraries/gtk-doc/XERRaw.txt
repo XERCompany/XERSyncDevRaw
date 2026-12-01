@@ -1,0 +1,7 @@
+(
+"target" -> "gtk-doc"
+"deps" -> { "mingw-w64-x86_64-docbook-xml"; "mingw-w64-x86_64-docbook-xsl"; "mingw-w64-x86_64-libxslt"; "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-pygments" }
+"mode" -> "pacman"
+"version" -> "1.37.0-1"
+"url" -> "https://docs.gtk.org/"
+)

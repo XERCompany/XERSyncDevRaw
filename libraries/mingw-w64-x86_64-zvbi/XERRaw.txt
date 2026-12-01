@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-zvbi"
-"deps" -> { "mingw-w64-x86_64-gettext-runtime"; "mingw-w64-x86_64-libiconv"; "mingw-w64-x86_64-libpng"; "mingw-w64-x86_64-libwinpthread" }
-"mode" -> "pacman"
-"version" -> "0.2.46-1"
-"url" -> "http://zapping.sourceforge.net/cgi-bin/view/ZVBI/WebHome"
-)

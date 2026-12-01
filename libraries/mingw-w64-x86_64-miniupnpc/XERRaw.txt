@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-miniupnpc"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "2.3.5-1"
-"url" -> "http://miniupnp.free.fr"
-)

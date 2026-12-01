@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-hdf5"
-"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-libaec"; "mingw-w64-x86_64-zlib-ng" }
-"mode" -> "pacman"
-"version" -> "2.2.0-4"
-"url" -> "https://www.hdfgroup.org/HDF5/"
-)

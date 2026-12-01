@@ -1,0 +1,7 @@
+(
+"target" -> "asciidoc"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-libxslt"; "mingw-w64-x86_64-docbook-xsl" }
+"mode" -> "pacman"
+"version" -> "10.2.1-5"
+"url" -> "https://github.com/asciidoc-py/asciidoc-py"
+)

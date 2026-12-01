@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libgeotiff"
-"deps" -> { "mingw-w64-x86_64-libtiff"; "mingw-w64-x86_64-proj"; "mingw-w64-x86_64-zlib" }
-"mode" -> "pacman"
-"version" -> "1.7.4-2"
-"url" -> "https://github.com/OSGeo/libgeotiff"
-)

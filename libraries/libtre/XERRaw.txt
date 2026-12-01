@@ -1,0 +1,7 @@
+(
+"target" -> "libtre"
+"deps" -> { "mingw-w64-x86_64-gettext-runtime" }
+"mode" -> "pacman"
+"version" -> "0.9.0-2"
+"url" -> "https://github.com/laurikari/tre"
+)

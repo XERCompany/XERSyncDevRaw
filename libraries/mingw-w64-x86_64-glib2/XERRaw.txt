@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-glib2"
-"deps" -> { "mingw-w64-x86_64-gettext-runtime"; "mingw-w64-x86_64-libffi"; "mingw-w64-x86_64-pcre2"; "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-packaging"; "mingw-w64-x86_64-zlib" }
-"mode" -> "pacman"
-"version" -> "2.90.2-1"
-"url" -> "https://gitlab.gnome.org/GNOME/glib"
-)

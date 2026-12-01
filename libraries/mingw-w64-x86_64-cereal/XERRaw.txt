@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-cereal"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "1.3.2-2"
-"url" -> "https://uscilab.github.io/cereal/"
-)

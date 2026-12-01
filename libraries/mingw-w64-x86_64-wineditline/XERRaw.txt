@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-wineditline"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "2.208-1"
-"url" -> "https://mingweditline.sourceforge.io/"
-)

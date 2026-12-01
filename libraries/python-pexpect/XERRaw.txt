@@ -1,0 +1,7 @@
+(
+"target" -> "python-pexpect"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-ptyprocess" }
+"mode" -> "pacman"
+"version" -> "4.9.0-4"
+"url" -> "https://pexpect.readthedocs.org/en/stable/"
+)

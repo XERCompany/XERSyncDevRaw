@@ -1,0 +1,7 @@
+(
+"target" -> "mcfgthread-libs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.5.2-1"
+"url" -> "https://github.com/lhmouse/mcfgthread"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "gdk-pixbuf2-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.44.8-1"
+"url" -> "https://gitlab.gnome.org/GNOME/gdk-pixbuf"
+)

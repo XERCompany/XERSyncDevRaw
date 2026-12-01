@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-ffnvcodec-headers"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "13.0.19.0-1"
-"url" -> "https://git.videolan.org/?p=ffmpeg/nv-codec-headers.git"
-)

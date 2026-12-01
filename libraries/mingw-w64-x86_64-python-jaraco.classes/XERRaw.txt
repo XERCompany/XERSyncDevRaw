@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-python-jaraco.classes"
-"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-more-itertools" }
-"mode" -> "pacman"
-"version" -> "3.4.0-4"
-"url" -> "https://github.com/jaraco/jaraco.classes"
-)

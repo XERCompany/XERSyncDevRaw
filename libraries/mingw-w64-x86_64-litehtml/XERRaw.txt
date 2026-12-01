@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-litehtml"
-"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-gumbo-parser" }
-"mode" -> "pacman"
-"version" -> "0.10-2"
-"url" -> "http://www.litehtml.com/"
-)

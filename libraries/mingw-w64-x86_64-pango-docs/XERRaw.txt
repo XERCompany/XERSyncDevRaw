@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-pango-docs"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "1.58.2-1"
-"url" -> "https://www.pango.org/"
-)

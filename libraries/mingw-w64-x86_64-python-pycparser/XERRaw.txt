@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-python-pycparser"
-"deps" -> { "mingw-w64-x86_64-python" }
-"mode" -> "pacman"
-"version" -> "3.12-1"
-"url" -> "https://github.com/eliben/pycparser"
-)

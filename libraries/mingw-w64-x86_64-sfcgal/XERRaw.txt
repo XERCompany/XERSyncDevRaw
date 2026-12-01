@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-sfcgal"
-"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-boost-libs"; "mingw-w64-x86_64-gmp"; "mingw-w64-x86_64-mpfr"; "mingw-w64-x86_64-cgal" }
-"mode" -> "pacman"
-"version" -> "2.3.0-1"
-"url" -> "https://www.sfcgal.org/"
-)

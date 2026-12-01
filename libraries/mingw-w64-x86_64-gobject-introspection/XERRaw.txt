@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-gobject-introspection"
-"deps" -> { "mingw-w64-x86_64-gobject-introspection-runtime"; "mingw-w64-x86_64-gettext-runtime"; "mingw-w64-x86_64-glib2"; "mingw-w64-x86_64-libffi"; "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-mako"; "mingw-w64-x86_64-python-markdown"; "mingw-w64-x86_64-python-setuptools" }
-"mode" -> "pacman"
-"version" -> "1.86.0-4"
-"url" -> "https://gi.readthedocs.io/"
-)

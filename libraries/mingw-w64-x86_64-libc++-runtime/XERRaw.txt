@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libc++-runtime"
-"deps" -> { "mingw-w64-x86_64-cc-libs" }
-"mode" -> "pacman"
-"version" -> "23.1.6-2"
-"url" -> "https://libcxx.llvm.org/"
-)

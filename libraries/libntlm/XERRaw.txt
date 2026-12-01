@@ -1,0 +1,7 @@
+(
+"target" -> "libntlm"
+"deps" -> { "mingw-w64-x86_64-cc-libs" }
+"mode" -> "pacman"
+"version" -> "1.8-2"
+"url" -> "https://gitlab.com/gsasl/libntlm/"
+)

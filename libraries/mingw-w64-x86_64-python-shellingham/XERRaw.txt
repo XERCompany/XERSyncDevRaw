@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-python-shellingham"
-"deps" -> { "mingw-w64-x86_64-python" }
-"mode" -> "pacman"
-"version" -> "1.5.4-4"
-"url" -> "https://github.com/sarugaku/shellingham"
-)

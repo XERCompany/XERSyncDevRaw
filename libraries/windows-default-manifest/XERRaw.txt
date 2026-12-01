@@ -1,0 +1,6 @@
+(
+"target" -> "windows-default-manifest"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "20260815-1"
+)

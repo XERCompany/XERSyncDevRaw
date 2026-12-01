@@ -1,0 +1,7 @@
+(
+"target" -> "rime-prelude"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.0.0.20251229-1"
+"url" -> "https://github.com/rime/rime-prelude"
+)

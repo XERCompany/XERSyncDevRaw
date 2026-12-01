@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-re2"
-"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-abseil-cpp" }
-"mode" -> "pacman"
-"version" -> "20251105-4"
-"url" -> "https://github.com/google/re2"
-)

@@ -1,0 +1,7 @@
+(
+"target" -> "python-pythran"
+"deps" -> { "mingw-w64-x86_64-boost"; "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-beniget"; "mingw-w64-x86_64-python-gast"; "mingw-w64-x86_64-python-numpy"; "mingw-w64-x86_64-python-ply"; "mingw-w64-x86_64-xsimd" }
+"mode" -> "pacman"
+"version" -> "0.19.0-1"
+"url" -> "https://github.com/serge-sans-paille/pythran"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "python-beautifulsoup4"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-soupsieve"; "mingw-w64-x86_64-python-typing_extensions" }
+"mode" -> "pacman"
+"version" -> "4.15.0-1"
+"url" -> "https://www.crummy.com/software/BeautifulSoup/index.html"
+)

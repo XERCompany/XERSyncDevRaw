@@ -1,0 +1,7 @@
+(
+"target" -> "gdb-multiarch"
+"deps" -> { "mingw-w64-x86_64-gdb" }
+"mode" -> "pacman"
+"version" -> "18.1-4"
+"url" -> "https://www.gnu.org/software/gdb/"
+)

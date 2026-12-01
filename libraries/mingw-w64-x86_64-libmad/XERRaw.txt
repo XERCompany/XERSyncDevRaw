@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libmad"
-"deps" -> {  }
-"mode" -> "pacman"
-"version" -> "0.15.1b-5"
-"url" -> "https://www.underbit.com/products/mad/"
-)

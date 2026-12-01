@@ -1,0 +1,7 @@
+(
+"target" -> "sqlite-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.54.1-2"
+"url" -> "https://www.sqlite.org/"
+)

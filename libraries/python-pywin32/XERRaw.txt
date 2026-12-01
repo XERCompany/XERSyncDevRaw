@@ -1,0 +1,7 @@
+(
+"target" -> "python-pywin32"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "310-4"
+"url" -> "https://github.com/mhammond/pywin32"
+)

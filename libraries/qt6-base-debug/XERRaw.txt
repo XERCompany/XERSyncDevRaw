@@ -1,0 +1,7 @@
+(
+"target" -> "qt6-base-debug"
+"deps" -> { "mingw-w64-x86_64-qt6-base" }
+"mode" -> "pacman"
+"version" -> "6.12.1-1"
+"url" -> "https://www.qt.io"
+)

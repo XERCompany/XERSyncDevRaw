@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-gsettings-desktop-schemas"
-"deps" -> { "mingw-w64-x86_64-glib2"; "mingw-w64-x86_64-adobe-source-code-pro-fonts"; "mingw-w64-x86_64-cantarell-fonts" }
-"mode" -> "pacman"
-"version" -> "51.0-1"
-"url" -> "https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas"
-)

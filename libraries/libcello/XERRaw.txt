@@ -1,0 +1,7 @@
+(
+"target" -> "libcello"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.1.0.313.dfcd86c-1"
+"url" -> "https://libcello.org/"
+)

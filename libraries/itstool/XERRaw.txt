@@ -1,0 +1,7 @@
+(
+"target" -> "itstool"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-lxml" }
+"mode" -> "pacman"
+"version" -> "2.0.7-3"
+"url" -> "https://itstool.org/"
+)

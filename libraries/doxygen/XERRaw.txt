@@ -1,0 +1,7 @@
+(
+"target" -> "doxygen"
+"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-clang-libs"; "mingw-w64-x86_64-libiconv"; "mingw-w64-x86_64-spdlog"; "mingw-w64-x86_64-xapian-core" }
+"mode" -> "pacman"
+"version" -> "1.18.0-5"
+"url" -> "https://www.doxygen.nl/"
+)

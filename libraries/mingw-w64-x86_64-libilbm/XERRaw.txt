@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-libilbm"
-"deps" -> { "mingw-w64-x86_64-libiff" }
-"mode" -> "pacman"
-"version" -> "0.1.r68.g170c269-2"
-"url" -> "https://github.com/svanderburg/libilbm"
-)

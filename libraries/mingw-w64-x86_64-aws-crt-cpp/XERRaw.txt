@@ -1,7 +1,0 @@
-(
-"target" -> "mingw-w64-x86_64-aws-crt-cpp"
-"deps" -> { "mingw-w64-x86_64-cc-libs"; "mingw-w64-x86_64-aws-c-auth"; "mingw-w64-x86_64-aws-c-cal"; "mingw-w64-x86_64-aws-c-common"; "mingw-w64-x86_64-aws-c-event-stream"; "mingw-w64-x86_64-aws-c-http"; "mingw-w64-x86_64-aws-c-io"; "mingw-w64-x86_64-aws-c-mqtt"; "mingw-w64-x86_64-aws-c-s3"; "mingw-w64-x86_64-aws-c-sdkutils"; "mingw-w64-x86_64-aws-checksums" }
-"mode" -> "pacman"
-"version" -> "0.44.6-1"
-"url" -> "https://github.com/awslabs/aws-crt-cpp"
-)
