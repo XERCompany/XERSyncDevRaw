@@ -1,0 +1,7 @@
+(
+"target" -> "libopenbabel7"
+"deps" -> { "libc6"; "libcairo2"; "libgcc-s1"; "libgomp1"; "libinchi1"; "libmaeparser1"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "3.1.1+dfsg-6ubuntu5"
+"url" -> "http://openbabel.sourceforge.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvotca-tools-dev"
+"deps" -> { "libboost-filesystem-dev"; "libboost-program-options-dev"; "libexpat1-dev"; "libvotca-tools2021" }
+"mode" -> "apt"
+"version" -> "2021.2-1"
+"url" -> "http://www.votca.org"
+)

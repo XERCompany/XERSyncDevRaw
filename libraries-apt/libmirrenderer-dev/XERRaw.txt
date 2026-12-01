@@ -1,0 +1,7 @@
+(
+"target" -> "libmirrenderer-dev"
+"deps" -> { "libmircommon-dev"; "libmirplatform-dev" }
+"mode" -> "apt"
+"version" -> "2.7.0-0ubuntu3"
+"url" -> "https://mir-server.io/"
+)

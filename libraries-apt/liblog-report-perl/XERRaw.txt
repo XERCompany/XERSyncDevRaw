@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-report-perl"
+"deps" -> { "libdevel-globaldestruction-perl"; "liblog-report-optional-perl"; "libstring-print-perl" }
+"mode" -> "apt"
+"version" -> "1.33-1"
+"url" -> "https://metacpan.org/release/Log-Report"
+)

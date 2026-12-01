@@ -1,0 +1,7 @@
+(
+"target" -> "libzerg0-dev"
+"deps" -> { "libzerg0" }
+"mode" -> "apt"
+"version" -> "1.0.7-11"
+"url" -> "https://sourceforge.net/projects/libzerg/"
+)

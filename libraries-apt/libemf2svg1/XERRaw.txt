@@ -1,0 +1,7 @@
+(
+"target" -> "libemf2svg1"
+"deps" -> { "libc6"; "libfontconfig1"; "libfreetype6"; "libpng16-16"; "libuemf0" }
+"mode" -> "apt"
+"version" -> "1.1.0+ds-2"
+"url" -> "https://github.com/kakwa/libemf2svg"
+)

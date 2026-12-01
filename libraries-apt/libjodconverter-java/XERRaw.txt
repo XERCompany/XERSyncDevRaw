@@ -1,0 +1,7 @@
+(
+"target" -> "libjodconverter-java"
+"deps" -> { "libcommons-cli-java"; "libcommons-io-java"; "libslf4j-java"; "libjuh-java"; "libridl-java"; "libunoil-java"; "libreoffice-java-common"; "libxstream-java"; "libreoffice" }
+"mode" -> "apt"
+"version" -> "2.2.2-14"
+"url" -> "http://www.artofsolving.com/opensource/jodconverter"
+)

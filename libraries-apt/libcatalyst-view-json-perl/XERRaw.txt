@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-view-json-perl"
+"deps" -> { "libcatalyst-perl"; "libjson-maybexs-perl"; "libmro-compat-perl" }
+"mode" -> "apt"
+"version" -> "0.37-1"
+"url" -> "https://metacpan.org/release/Catalyst-View-JSON"
+)

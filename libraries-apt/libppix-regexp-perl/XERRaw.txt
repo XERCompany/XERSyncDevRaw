@@ -1,0 +1,7 @@
+(
+"target" -> "libppix-regexp-perl"
+"deps" -> { "libppi-perl"; "libtask-weaken-perl" }
+"mode" -> "apt"
+"version" -> "0.082-1"
+"url" -> "https://metacpan.org/release/PPIx-Regexp"
+)

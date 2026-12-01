@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-dispatchouli-perl"
+"deps" -> { "liblog-dispatch-array-perl"; "liblog-dispatch-perl"; "libparams-util-perl"; "libstring-flogger-perl"; "libsub-exporter-globexporter-perl"; "libsub-exporter-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "2.022-1"
+"url" -> "https://metacpan.org/release/Log-Dispatchouli"
+)

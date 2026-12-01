@@ -1,0 +1,7 @@
+(
+"target" -> "libmongoose2"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libsuitesparseconfig5" }
+"mode" -> "apt"
+"version" -> "1:5.10.1+dfsg-4build1"
+"url" -> "http://suitesparse.com"
+)

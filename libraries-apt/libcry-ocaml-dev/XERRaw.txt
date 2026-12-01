@@ -1,0 +1,7 @@
+(
+"target" -> "libcry-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.5-1build3"
+"url" -> "https://www.liquidsoap.info/"
+)

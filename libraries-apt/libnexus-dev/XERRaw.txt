@@ -1,0 +1,7 @@
+(
+"target" -> "libnexus-dev"
+"deps" -> { "libhdf4-dev"; "libhdf5-dev"; "libmxml-dev"; "libnexus1" }
+"mode" -> "apt"
+"version" -> "4.4.3-5"
+"url" -> "http://www.nexusformat.org/"
+)

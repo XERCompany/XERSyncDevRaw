@@ -1,0 +1,7 @@
+(
+"target" -> "libnm0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgnutls30"; "libudev1" }
+"mode" -> "apt"
+"version" -> "1.36.6-0ubuntu2.6"
+"url" -> "https://wiki.gnome.org/Projects/NetworkManager"
+)

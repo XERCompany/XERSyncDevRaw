@@ -1,0 +1,7 @@
+(
+"target" -> "libobject-event-perl"
+"deps" -> { "libanyevent-perl"; "libcommon-sense-perl" }
+"mode" -> "apt"
+"version" -> "1.230-2"
+"url" -> "https://metacpan.org/release/Object-Event"
+)

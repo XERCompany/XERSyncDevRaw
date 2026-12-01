@@ -1,0 +1,7 @@
+(
+"target" -> "libkeduvocdocument5abi1"
+"deps" -> { "libkeduvocdocument-data"; "libc6"; "libkf5archive5"; "libkf5coreaddons5"; "libkf5i18n5"; "libkf5kiocore5"; "libqt5core5a"; "libqt5xml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://invent.kde.org/education/libkeduvocdocument"
+)

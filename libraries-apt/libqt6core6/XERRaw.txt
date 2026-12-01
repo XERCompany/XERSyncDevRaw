@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6core6"
+"deps" -> { "libb2-1"; "libc6"; "libdouble-conversion3"; "libgcc-s1"; "libglib2.0-0"; "libicu70"; "libpcre2-16-0"; "libstdc++6"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "6.2.4+dfsg-2ubuntu1"
+"url" -> "https://www.qt.io/developers/"
+)

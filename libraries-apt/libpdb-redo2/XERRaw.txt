@@ -1,0 +1,7 @@
+(
+"target" -> "libpdb-redo2"
+"deps" -> { "libboost-iostreams1.74.0"; "libc6"; "libcifpp2"; "libclipper2"; "libgcc-s1"; "libnewuoa0"; "libstdc++6"; "libzeep5.1" }
+"mode" -> "apt"
+"version" -> "2.0.3-1build1"
+"url" -> "https://github.com/PDB-REDO/libpdb-redo"
+)

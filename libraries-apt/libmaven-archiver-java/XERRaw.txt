@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-archiver-java"
+"deps" -> { "libcommons-io-java"; "libmaven-shared-utils-java"; "libmaven3-core-java"; "libplexus-archiver-java"; "libplexus-interpolation-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "3.2.0-2.1"
+"url" -> "http://maven.apache.org/shared/maven-archiver/"
+)

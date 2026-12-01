@@ -1,0 +1,7 @@
+(
+"target" -> "libjlayer-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.1-2.1"
+"url" -> "http://www.javazoom.net/javalayer/javalayer.html"
+)

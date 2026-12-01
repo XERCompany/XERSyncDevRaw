@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl-sge-dev"
+"deps" -> { "libsdl-sge"; "libsdl1.2-dev" }
+"mode" -> "apt"
+"version" -> "030809dfsg-11"
+"url" -> "http://www.digitalfanatics.org/cal/sge/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdart-all-dev"
+"deps" -> { "libdart-dev"; "libdart-utils-dev"; "libdart-utils-urdf-dev"; "libdart-gui-dev"; "libdart-gui-osg-dev"; "libdart-optimizer-nlopt-dev"; "libdart-optimizer-ipopt-dev"; "libdart-collision-bullet-dev"; "libdart-collision-ode-dev" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

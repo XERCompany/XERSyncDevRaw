@@ -1,0 +1,7 @@
+(
+"target" -> "libtreil-dev"
+"deps" -> { "libtreil0" }
+"mode" -> "apt"
+"version" -> "1.8-2.2build6"
+"url" -> "http://www.unixuser.org/~ueno/software/treil/index.html"
+)

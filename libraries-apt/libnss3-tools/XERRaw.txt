@@ -1,0 +1,7 @@
+(
+"target" -> "libnss3-tools"
+"deps" -> { "libc6"; "libnspr4"; "libnss3" }
+"mode" -> "apt"
+"version" -> "2:3.68.2-0ubuntu1"
+"url" -> "http://www.mozilla.org/projects/security/pki/nss/tools/"
+)

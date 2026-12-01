@@ -1,0 +1,7 @@
+(
+"target" -> "libpcscada8-dev"
+"deps" -> { "libpcsclite-dev"; "libpcscada0.7.6" }
+"mode" -> "apt"
+"version" -> "0.7.6-2"
+"url" -> "https://www.codelabs.ch/pcscada/"
+)

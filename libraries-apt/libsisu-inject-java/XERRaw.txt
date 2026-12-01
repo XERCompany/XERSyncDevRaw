@@ -1,0 +1,7 @@
+(
+"target" -> "libsisu-inject-java"
+"deps" -> { "libcdi-api-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "0.3.4-2"
+"url" -> "http://www.eclipse.org/sisu/"
+)

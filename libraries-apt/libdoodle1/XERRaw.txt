@@ -1,0 +1,7 @@
+(
+"target" -> "libdoodle1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.7.0-10"
+"url" -> "https://gnunet.org/doodle/"
+)

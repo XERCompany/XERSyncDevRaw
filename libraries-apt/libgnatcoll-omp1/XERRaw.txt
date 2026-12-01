@@ -1,0 +1,7 @@
+(
+"target" -> "libgnatcoll-omp1"
+"deps" -> { "libc6"; "libgcc-s1"; "libgomp1" }
+"mode" -> "apt"
+"version" -> "21.0.0-4"
+"url" -> "https://github.com/AdaCore/gnatcoll-bindings"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfmt-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.0-2build1"
+"url" -> "https://erratique.ch/software/fmt"
+)

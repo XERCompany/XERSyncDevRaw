@@ -1,0 +1,7 @@
+(
+"target" -> "liblinphone-dev"
+"deps" -> { "liblinphone10"; "liblinphone++10"; "libbelcard-dev"; "libbellesip-dev"; "libbelr-dev"; "libmediastreamer-dev"; "libortp-dev" }
+"mode" -> "apt"
+"version" -> "4.4.21-2"
+"url" -> "http://www.linphone.org/"
+)

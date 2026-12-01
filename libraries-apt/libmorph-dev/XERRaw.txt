@@ -1,0 +1,6 @@
+(
+"target" -> "libmorph-dev"
+"deps" -> { "libmorph" }
+"mode" -> "apt"
+"version" -> "1:20140707+nmu2.1"
+)

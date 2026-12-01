@@ -1,0 +1,7 @@
+(
+"target" -> "libapp-info-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.57-3"
+"url" -> "https://metacpan.org/release/App-Info"
+)

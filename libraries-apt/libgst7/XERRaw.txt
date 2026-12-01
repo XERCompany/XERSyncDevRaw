@@ -1,0 +1,7 @@
+(
+"target" -> "libgst7"
+"deps" -> { "libc6"; "libffi8"; "libgmp10"; "libltdl7"; "libreadline8"; "libsigsegv2" }
+"mode" -> "apt"
+"version" -> "3.2.5-1.3ubuntu1"
+"url" -> "http://smalltalk.gnu.org"
+)

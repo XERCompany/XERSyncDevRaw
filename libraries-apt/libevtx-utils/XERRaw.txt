@@ -1,0 +1,7 @@
+(
+"target" -> "libevtx-utils"
+"deps" -> { "libbfio1"; "libc6"; "libevtx1" }
+"mode" -> "apt"
+"version" -> "20181227-2build1"
+"url" -> "https://github.com/libyal/libevtx"
+)

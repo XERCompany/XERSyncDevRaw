@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libva"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.24.1-1"
+"url" -> "https://intel.github.io/libva/"
+)

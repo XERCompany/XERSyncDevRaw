@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-krb5"
+"deps" -> { "libpam-runtime"; "libpam0g"; "libc6"; "libkrb5-3" }
+"mode" -> "apt"
+"version" -> "4.11-1build1"
+"url" -> "https://www.eyrie.org/~eagle/software/pam-krb5/"
+)

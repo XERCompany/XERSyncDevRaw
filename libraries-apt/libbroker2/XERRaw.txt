@@ -1,0 +1,7 @@
+(
+"target" -> "libbroker2"
+"deps" -> { "libc6"; "libcaf-core0.17"; "libcaf-io0.17"; "libcaf-openssl0.17"; "libgcc-s1"; "libsqlite3-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.4.0+ds1-1build1"
+"url" -> "https://www.bro.org/"
+)

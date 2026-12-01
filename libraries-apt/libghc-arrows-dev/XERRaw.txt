@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-arrows-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.4.4.2-3build3"
+"url" -> "https://www.haskell.org/arrows/"
+)

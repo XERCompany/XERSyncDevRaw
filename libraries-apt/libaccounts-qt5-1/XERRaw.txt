@@ -1,0 +1,7 @@
+(
+"target" -> "libaccounts-qt5-1"
+"deps" -> { "libaccounts-glib0"; "libc6"; "libglib2.0-0"; "libqt5core5a"; "libqt5xml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.16-2"
+"url" -> "https://gitlab.com/accounts-sso/libaccounts-qt"
+)

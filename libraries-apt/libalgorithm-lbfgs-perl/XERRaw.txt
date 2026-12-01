@@ -1,0 +1,7 @@
+(
+"target" -> "libalgorithm-lbfgs-perl"
+"deps" -> { "libc6"; "liblbfgs0" }
+"mode" -> "apt"
+"version" -> "0.16-2build8"
+"url" -> "https://metacpan.org/release/Algorithm-LBFGS"
+)

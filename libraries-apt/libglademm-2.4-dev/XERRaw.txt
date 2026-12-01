@@ -1,0 +1,7 @@
+(
+"target" -> "libglademm-2.4-dev"
+"deps" -> { "libglademm-2.4-1v5"; "libglade2-dev"; "libgtkmm-2.4-dev" }
+"mode" -> "apt"
+"version" -> "2.6.7-6build1"
+"url" -> "http://www.gtkmm.org/"
+)

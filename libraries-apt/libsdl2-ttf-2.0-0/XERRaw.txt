@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl2-ttf-2.0-0"
+"deps" -> { "libc6"; "libfreetype6"; "libharfbuzz0b"; "libsdl2-2.0-0" }
+"mode" -> "apt"
+"version" -> "2.0.18+dfsg-2"
+"url" -> "https://www.libsdl.org/projects/SDL_ttf/"
+)

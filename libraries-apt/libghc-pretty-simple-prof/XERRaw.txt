@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pretty-simple-prof"
+"deps" -> { "libghc-pretty-simple-dev" }
+"mode" -> "apt"
+"version" -> "3.2.3.0-1build1"
+"url" -> "https://github.com/cdepillabout/pretty-simple"
+)

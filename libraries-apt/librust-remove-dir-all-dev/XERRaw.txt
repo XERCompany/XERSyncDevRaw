@@ -1,0 +1,6 @@
+(
+"target" -> "librust-remove-dir-all-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.2-1"
+)

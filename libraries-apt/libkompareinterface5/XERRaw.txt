@@ -1,0 +1,7 @@
+(
+"target" -> "libkompareinterface5"
+"deps" -> { "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://apps.kde.org/en/kompare"
+)

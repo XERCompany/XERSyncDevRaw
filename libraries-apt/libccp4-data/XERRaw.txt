@@ -1,0 +1,7 @@
+(
+"target" -> "libccp4-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6.5.1-5"
+"url" -> "http://www.ccp4.ac.uk/"
+)

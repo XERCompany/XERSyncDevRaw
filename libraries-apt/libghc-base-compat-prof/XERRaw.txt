@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-base-compat-prof"
+"deps" -> { "libghc-base-compat-dev" }
+"mode" -> "apt"
+"version" -> "0.11.1-1build2"
+"url" -> "http://hackage.haskell.org/package/base-compat"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblouisxml1"
+"deps" -> { "libc6"; "liblouis20"; "libxml2"; "liblouisxml-data" }
+"mode" -> "apt"
+"version" -> "2.4.0-12"
+"url" -> "http://liblouis.org/"
+)

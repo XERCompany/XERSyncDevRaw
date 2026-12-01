@@ -1,0 +1,6 @@
+(
+"target" -> "libformula-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1.7.dfsg-3"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-annotated-wl-pprint-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.7.0-4build2"
+"url" -> "https://github.com/david-christiansen/annotated-wl-pprint"
+)

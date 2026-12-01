@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-reload-perl"
+"deps" -> { "libapache2-mod-perl2" }
+"mode" -> "apt"
+"version" -> "0.13-3"
+"url" -> "https://metacpan.org/release/Apache-Reload"
+)

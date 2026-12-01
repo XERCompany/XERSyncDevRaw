@@ -1,0 +1,7 @@
+(
+"target" -> "libapp-cpants-lint-perl"
+"deps" -> { "libmodule-cpants-analyse-perl" }
+"mode" -> "apt"
+"version" -> "0.05-5.1"
+"url" -> "https://metacpan.org/pod/App::CPANTS::Lint"
+)

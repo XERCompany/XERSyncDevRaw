@@ -1,0 +1,7 @@
+(
+"target" -> "libplb-dev"
+"deps" -> { "libeigen3-dev"; "libplb1"; "libtinyxml-dev" }
+"mode" -> "apt"
+"version" -> "1.5~r1+repack1-5build1"
+"url" -> "http://www.palabos.org"
+)

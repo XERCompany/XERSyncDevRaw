@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-lua53"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "5.3.6-6"
+"url" -> "https://www.lua.org/"
+)

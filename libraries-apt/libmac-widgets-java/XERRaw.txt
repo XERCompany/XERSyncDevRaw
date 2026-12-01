@@ -1,0 +1,7 @@
+(
+"target" -> "libmac-widgets-java"
+"deps" -> { "libjgoodies-forms-java" }
+"mode" -> "apt"
+"version" -> "0.10.0+svn416-dfsg1-3"
+"url" -> "http://code.google.com/p/macwidgets/"
+)

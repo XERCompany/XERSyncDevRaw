@@ -1,0 +1,7 @@
+(
+"target" -> "libaudgui5"
+"deps" -> { "libaudcore5"; "libc6"; "libcairo2"; "libgcc-s1"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk2.0-0"; "libpango-1.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.1-2"
+"url" -> "https://www.audacious-media-player.org/"
+)

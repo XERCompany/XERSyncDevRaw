@@ -1,0 +1,7 @@
+(
+"target" -> "libdancer-perl"
+"deps" -> { "libcgi-pm-perl"; "libhash-merge-simple-perl"; "libhttp-body-perl"; "libhttp-date-perl"; "libhttp-message-perl"; "libhttp-server-simple-psgi-perl"; "libmime-types-perl"; "libmodule-runtime-perl"; "libtry-tiny-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "1.3513+dfsg-1"
+"url" -> "https://metacpan.org/release/Dancer"
+)

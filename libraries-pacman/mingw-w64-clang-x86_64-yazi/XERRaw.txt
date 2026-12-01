@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-yazi"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "26.9.1-2"
+"url" -> "https://yazi-rs.github.io"
+)

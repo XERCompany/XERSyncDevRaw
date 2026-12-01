@@ -1,0 +1,6 @@
+(
+"target" -> "libcloudproviders-dev"
+"deps" -> { "libcloudproviders0"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.3.1-2"
+)

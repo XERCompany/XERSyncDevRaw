@@ -1,0 +1,7 @@
+(
+"target" -> "libtf-conversions0d"
+"deps" -> { "libc6"; "liborocos-kdl1.5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.13.2-8"
+"url" -> "https://wiki.ros.org/geometry"
+)

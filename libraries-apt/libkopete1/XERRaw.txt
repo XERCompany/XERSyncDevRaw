@@ -1,0 +1,7 @@
+(
+"target" -> "libkopete1"
+"deps" -> { "libc6"; "libkf5completion5"; "libkf5configcore5"; "libkf5configgui5"; "libkf5configwidgets5"; "libkf5contacts5"; "libkf5coreaddons5"; "libkf5emoticons-bin"; "libkf5emoticons5"; "libkf5i18n5"; "libkf5iconthemes5"; "libkf5itemviews5"; "libkf5kcmutils5"; "libkf5kdelibs4support5"; "libkf5kiocore5"; "libkf5kiowidgets5"; "libkf5notifications5"; "libkf5service-bin"; "libkf5service5"; "libkf5wallet-bin"; "libkf5wallet5"; "libkf5widgetsaddons5"; "libkf5windowsystem5"; "libkf5xmlgui5"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libqt5network5"; "libqt5widgets5"; "libqt5xml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://www.kde.org/"
+)

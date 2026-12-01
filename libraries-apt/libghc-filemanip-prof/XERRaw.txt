@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-filemanip-prof"
+"deps" -> { "libghc-filemanip-dev" }
+"mode" -> "apt"
+"version" -> "0.3.6.3-10build2"
+"url" -> "https://github.com/bos/filemanip"
+)

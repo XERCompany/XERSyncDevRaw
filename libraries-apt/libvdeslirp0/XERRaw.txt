@@ -1,0 +1,7 @@
+(
+"target" -> "libvdeslirp0"
+"deps" -> { "libc6"; "libslirp0"; "libvdeplug2" }
+"mode" -> "apt"
+"version" -> "0.1.1-1"
+"url" -> "http://wiki.virtualsquare.org/"
+)

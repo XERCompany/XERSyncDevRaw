@@ -1,0 +1,7 @@
+(
+"target" -> "libanthy-dev"
+"deps" -> { "libanthy1" }
+"mode" -> "apt"
+"version" -> "1:0.4-2"
+"url" -> "https://wiki.debian.org/Teams/DebianAnthy"
+)

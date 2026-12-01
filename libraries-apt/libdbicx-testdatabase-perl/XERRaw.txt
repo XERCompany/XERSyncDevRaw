@@ -1,0 +1,7 @@
+(
+"target" -> "libdbicx-testdatabase-perl"
+"deps" -> { "libsql-translator-perl"; "libdbd-sqlite3-perl" }
+"mode" -> "apt"
+"version" -> "0.05-2"
+"url" -> "https://metacpan.org/release/DBICx-TestDatabase"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-poetry-dynamic-versioning"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-cleo"; "mingw-w64-clang-x86_64-python-dunamai"; "mingw-w64-clang-x86_64-python-jinja"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-poetry"; "mingw-w64-clang-x86_64-python-tomlkit" }
+"mode" -> "pacman"
+"version" -> "1.10.1-1"
+"url" -> "https://github.com/mtkennerly/poetry-dynamic-versioning"
+)

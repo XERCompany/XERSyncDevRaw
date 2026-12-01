@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-trio-websocket"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-outcome"; "mingw-w64-clang-x86_64-python-trio"; "mingw-w64-clang-x86_64-python-wsproto" }
+"mode" -> "pacman"
+"version" -> "0.12.2-3"
+"url" -> "https://github.com/python-trio/trio-websocket/"
+)

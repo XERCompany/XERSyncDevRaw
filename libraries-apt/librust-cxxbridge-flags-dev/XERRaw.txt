@@ -1,0 +1,6 @@
+(
+"target" -> "librust-cxxbridge-flags-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.62-1"
+)

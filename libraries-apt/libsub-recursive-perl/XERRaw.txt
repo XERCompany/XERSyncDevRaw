@@ -1,0 +1,7 @@
+(
+"target" -> "libsub-recursive-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.05-1"
+"url" -> "https://metacpan.org/release/Sub-Recursive"
+)

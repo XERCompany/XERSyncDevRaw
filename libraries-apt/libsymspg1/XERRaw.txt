@@ -1,0 +1,7 @@
+(
+"target" -> "libsymspg1"
+"deps" -> { "libc6"; "libgomp1" }
+"mode" -> "apt"
+"version" -> "1.16.2-2build3"
+"url" -> "https://atztogo.github.io/spglib/"
+)

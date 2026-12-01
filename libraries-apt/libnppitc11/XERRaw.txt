@@ -1,0 +1,7 @@
+(
+"target" -> "libnppitc11"
+"deps" -> { "libc6"; "libgcc-s1"; "libnppc11" }
+"mode" -> "apt"
+"version" -> "11.5.1.107~11.5.1-1ubuntu1"
+"url" -> "https://developer.nvidia.com/cuda-zone"
+)

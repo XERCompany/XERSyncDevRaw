@@ -1,0 +1,7 @@
+(
+"target" -> "libxineliboutput-sxfe"
+"deps" -> { "libc6"; "libglx0"; "libjpeg8"; "libopengl0"; "libx11-6"; "libxext6"; "libxine2"; "libxinerama1"; "libxrender1"; "libxine2-xvdr"; "libxine2-x" }
+"mode" -> "apt"
+"version" -> "2.2.0+git20211212-2.1"
+"url" -> "http://sourceforge.net/projects/xineliboutput"
+)

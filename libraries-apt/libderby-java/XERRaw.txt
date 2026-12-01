@@ -1,0 +1,7 @@
+(
+"target" -> "libderby-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "10.14.2.0-2"
+"url" -> "https://db.apache.org/derby/"
+)

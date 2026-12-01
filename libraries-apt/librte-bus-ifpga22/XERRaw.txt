@@ -1,0 +1,7 @@
+(
+"target" -> "librte-bus-ifpga22"
+"deps" -> { "libbsd0"; "libc6"; "libfdt1"; "libnuma1"; "librte-eal22"; "librte-kvargs22"; "librte-pci22"; "librte-rawdev22"; "librte-telemetry22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://dpdk.org/doc/guides/rawdevs/ifpga_rawdev.html"
+)

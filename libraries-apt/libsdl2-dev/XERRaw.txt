@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl2-dev"
+"deps" -> { "libasound2-dev"; "libdbus-1-dev"; "libegl1-mesa-dev"; "libgl-dev"; "libgles-dev"; "libglu1-mesa-dev"; "libibus-1.0-dev"; "libpulse-dev"; "libsdl2-2.0-0"; "libsndio-dev"; "libudev-dev"; "libwayland-dev"; "libx11-dev"; "libxcursor-dev"; "libxext-dev"; "libxi-dev"; "libxinerama-dev"; "libxkbcommon-dev"; "libxrandr-dev"; "libxss-dev"; "libxt-dev"; "libxv-dev"; "libxxf86vm-dev"; "libc6"; "libopengl0"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "2.0.20+dfsg-2build1"
+"url" -> "https://www.libsdl.org/"
+)

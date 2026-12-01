@@ -1,0 +1,7 @@
+(
+"target" -> "libgss-dev"
+"deps" -> { "libgss3"; "libshishi-dev"; "libc6" }
+"mode" -> "apt"
+"version" -> "1.0.3-7"
+"url" -> "https://www.gnu.org/software/gss/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-signature-perl"
+"deps" -> { "libdist-zilla-perl"; "libfile-chdir-perl"; "libmodule-signature-perl" }
+"mode" -> "apt"
+"version" -> "1.100930-2"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-Signature"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpg-hstore-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.06-3build2"
+"url" -> "https://metacpan.org/release/Pg-hstore"
+)

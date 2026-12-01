@@ -1,0 +1,7 @@
+(
+"target" -> "libgcc-11-dev"
+"deps" -> { "libgcc-s1"; "libgomp1"; "libitm1"; "libatomic1"; "libasan6"; "liblsan0"; "libtsan0"; "libubsan1"; "libquadmath0" }
+"mode" -> "apt"
+"version" -> "11.4.0-1ubuntu1~22.04.3"
+"url" -> "http://gcc.gnu.org/"
+)

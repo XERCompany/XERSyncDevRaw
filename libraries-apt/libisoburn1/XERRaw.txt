@@ -1,0 +1,7 @@
+(
+"target" -> "libisoburn1"
+"deps" -> { "libburn4"; "libc6"; "libisofs6"; "libjte2"; "libreadline8" }
+"mode" -> "apt"
+"version" -> "1.5.4-2"
+"url" -> "http://libburnia-project.org"
+)

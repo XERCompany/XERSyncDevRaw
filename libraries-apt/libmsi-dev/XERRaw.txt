@@ -1,0 +1,7 @@
+(
+"target" -> "libmsi-dev"
+"deps" -> { "libmsi0" }
+"mode" -> "apt"
+"version" -> "0.101+repack-1"
+"url" -> "https://wiki.gnome.org/msitools"
+)

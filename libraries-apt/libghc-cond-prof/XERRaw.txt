@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cond-prof"
+"deps" -> { "libghc-cond-dev" }
+"mode" -> "apt"
+"version" -> "0.4.1.1-9build2"
+"url" -> "https://github.com/kallisti-dev/cond"
+)

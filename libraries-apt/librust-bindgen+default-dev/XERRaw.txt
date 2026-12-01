@@ -1,0 +1,7 @@
+(
+"target" -> "librust-bindgen+default-dev"
+"deps" -> { "librust-bindgen-dev"; "librust-bindgen+logging-dev" }
+"mode" -> "apt"
+"version" -> "0.59.1-2"
+"url" -> "https://rust-lang.github.io/rust-bindgen/"
+)

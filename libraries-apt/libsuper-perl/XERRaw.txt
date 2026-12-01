@@ -1,0 +1,7 @@
+(
+"target" -> "libsuper-perl"
+"deps" -> { "libsub-identify-perl" }
+"mode" -> "apt"
+"version" -> "1.20141117-1"
+"url" -> "https://metacpan.org/release/SUPER"
+)

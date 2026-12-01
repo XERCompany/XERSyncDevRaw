@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-random-source-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.3.0.8-1build3"
+"url" -> "http://hackage.haskell.org/package/random-source"
+)

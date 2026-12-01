@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-logging-facade-prof"
+"deps" -> { "libghc-logging-facade-dev" }
+"mode" -> "apt"
+"version" -> "0.3.0-4build2"
+"url" -> "https://github.com/sol/logging-facade#readme"
+)

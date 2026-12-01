@@ -1,0 +1,7 @@
+(
+"target" -> "librdp-taxonomy-tree-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.0-5"
+"url" -> "https://github.com/rdpstaff/TaxonomyTree"
+)

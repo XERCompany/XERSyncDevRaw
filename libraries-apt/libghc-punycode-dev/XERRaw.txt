@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-punycode-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.0-12build2"
+"url" -> "https://github.com/litherum/punycode"
+)

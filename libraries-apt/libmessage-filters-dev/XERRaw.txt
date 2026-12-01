@@ -1,0 +1,7 @@
+(
+"target" -> "libmessage-filters-dev"
+"deps" -> { "libmessage-filters1d"; "libroscpp-dev"; "libboost-thread-dev" }
+"mode" -> "apt"
+"version" -> "1.15.14+ds-2build2"
+"url" -> "https://wiki.ros.org/ros_comm"
+)

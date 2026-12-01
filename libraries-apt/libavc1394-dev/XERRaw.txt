@@ -1,0 +1,7 @@
+(
+"target" -> "libavc1394-dev"
+"deps" -> { "libavc1394-0" }
+"mode" -> "apt"
+"version" -> "0.5.4-5build2"
+"url" -> "http://sourceforge.net/projects/libavc1394/"
+)

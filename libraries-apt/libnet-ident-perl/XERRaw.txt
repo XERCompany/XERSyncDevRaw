@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-ident-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.25-1"
+"url" -> "https://metacpan.org/release/Net-Ident"
+)

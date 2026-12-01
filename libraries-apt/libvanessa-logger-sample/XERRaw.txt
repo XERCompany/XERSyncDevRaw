@@ -1,0 +1,7 @@
+(
+"target" -> "libvanessa-logger-sample"
+"deps" -> { "libvanessa-logger0"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.0.10-3.1"
+"url" -> "http://horms.net/projects/vanessa/"
+)

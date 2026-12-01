@@ -1,0 +1,7 @@
+(
+"target" -> "libvtk9.1-qt"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6"; "libvtk9.1" }
+"mode" -> "apt"
+"version" -> "9.1.0+really9.1.0+dfsg2-3build1"
+"url" -> "https://www.vtk.org/"
+)

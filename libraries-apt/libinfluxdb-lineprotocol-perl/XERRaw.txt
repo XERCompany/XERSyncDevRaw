@@ -1,0 +1,7 @@
+(
+"target" -> "libinfluxdb-lineprotocol-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.014-1"
+"url" -> "https://metacpan.org/release/InfluxDB-LineProtocol"
+)

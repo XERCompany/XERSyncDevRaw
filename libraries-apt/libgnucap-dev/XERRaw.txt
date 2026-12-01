@@ -1,0 +1,7 @@
+(
+"target" -> "libgnucap-dev"
+"deps" -> { "libgnucap0" }
+"mode" -> "apt"
+"version" -> "1:0.36~20171003-1.1"
+"url" -> "http://gnucap.org"
+)

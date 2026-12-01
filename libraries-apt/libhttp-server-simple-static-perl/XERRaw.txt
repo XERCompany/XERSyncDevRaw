@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-server-simple-static-perl"
+"deps" -> { "libcgi-pm-perl"; "libfile-libmagic-perl"; "libhttp-date-perl"; "libhttp-server-simple-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.14-1"
+"url" -> "https://metacpan.org/release/HTTP-Server-Simple-Static"
+)

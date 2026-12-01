@@ -1,0 +1,7 @@
+(
+"target" -> "libio-lcdproc-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.037-1.1"
+"url" -> "http://search.cpan.org/dist/IO-LCDproc/"
+)

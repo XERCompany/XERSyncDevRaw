@@ -1,0 +1,7 @@
+(
+"target" -> "libvelocity-tools-java"
+"deps" -> { "libcommons-beanutils-java"; "libcommons-collections3-java"; "libcommons-digester-java"; "libcommons-lang-java"; "libcommons-logging-java"; "libcommons-validator-java"; "libdom4j-java"; "liboro-java" }
+"mode" -> "apt"
+"version" -> "2.0-8"
+"url" -> "http://velocity.apache.org/tools/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libroar-dev"
+"deps" -> { "libc6"; "libroar2"; "libx11-6"; "libroar-compat2"; "libx11-dev" }
+"mode" -> "apt"
+"version" -> "1.0~beta12-4"
+"url" -> "http://roaraudio.keep-cool.org/"
+)

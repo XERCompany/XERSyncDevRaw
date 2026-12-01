@@ -1,0 +1,7 @@
+(
+"target" -> "libsingular4-dev"
+"deps" -> { "libsingular4m2n1"; "libsingular4-dev-common"; "libgmp-dev"; "libflint-dev"; "libntl-dev"; "libmpfr-dev" }
+"mode" -> "apt"
+"version" -> "1:4.2.1-p3+ds-1"
+"url" -> "https://www.singular.uni-kl.de/"
+)

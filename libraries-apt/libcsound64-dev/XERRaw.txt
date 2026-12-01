@@ -1,0 +1,7 @@
+(
+"target" -> "libcsound64-dev"
+"deps" -> { "libcsound64-6.0" }
+"mode" -> "apt"
+"version" -> "1:6.17.0~dfsg-3ubuntu1"
+"url" -> "https://csound.github.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librelative-perl"
+"deps" -> { "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2.1"
+"url" -> "https://metacpan.org/release/relative"
+)

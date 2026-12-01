@@ -1,0 +1,7 @@
+(
+"target" -> "libobs0"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libegl1"; "libgcc-s1"; "libglib2.0-0"; "libjansson4"; "libluajit-5.1-2"; "libpulse0"; "libpython3.10"; "libstdc++6"; "libswresample3"; "libswscale5"; "libwayland-client0"; "libwayland-egl1"; "libx11-6"; "libx11-xcb1"; "libxcb-xinput0"; "libxcb1"; "libxkbcommon0" }
+"mode" -> "apt"
+"version" -> "27.2.3+dfsg1-1"
+"url" -> "https://obsproject.com"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libxrender1"
+"deps" -> { "libc6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "1:0.9.10-1ubuntu0.22.04.1"
+)

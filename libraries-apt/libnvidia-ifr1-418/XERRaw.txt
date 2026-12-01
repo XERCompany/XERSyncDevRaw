@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-ifr1-418"
+"deps" -> { "libnvidia-ifr1-430" }
+"mode" -> "apt"
+"version" -> "430.50-0ubuntu3"
+"url" -> "http://www.nvidia.com"
+)

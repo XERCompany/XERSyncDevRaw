@@ -1,0 +1,7 @@
+(
+"target" -> "libprelude-perl"
+"deps" -> { "libprelude28"; "libc6"; "libgcc-s1"; "libpreludecpp12" }
+"mode" -> "apt"
+"version" -> "5.2.0-5build3"
+"url" -> "https://www.prelude-siem.org/"
+)

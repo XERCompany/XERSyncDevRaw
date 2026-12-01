@@ -1,0 +1,7 @@
+(
+"target" -> "librust-backtrace-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.44-6"
+"url" -> "https://github.com/rust-lang/backtrace-rs"
+)

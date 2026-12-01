@@ -1,0 +1,7 @@
+(
+"target" -> "libokhttp-signpost-java"
+"deps" -> { "liboauth-signpost-java"; "libokhttp-java" }
+"mode" -> "apt"
+"version" -> "1.1.0-2"
+"url" -> "http://github.com/pakerfeldt/okhttp-signpost/"
+)

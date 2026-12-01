@@ -1,0 +1,7 @@
+(
+"target" -> "libmariadbd-dev"
+"deps" -> { "libmariadb-dev"; "libmariadbd19" }
+"mode" -> "apt"
+"version" -> "1:10.6.7-2ubuntu1"
+"url" -> "https://mariadb.org/"
+)

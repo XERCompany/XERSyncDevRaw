@@ -1,0 +1,7 @@
+(
+"target" -> "libepoxy-dev"
+"deps" -> { "libegl-dev"; "libepoxy0"; "libgl-dev" }
+"mode" -> "apt"
+"version" -> "1.5.10-1"
+"url" -> "https://github.com/anholt/libepoxy"
+)

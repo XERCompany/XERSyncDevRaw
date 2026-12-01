@@ -1,0 +1,7 @@
+(
+"target" -> "libois-dev"
+"deps" -> { "libois-1.3.0v5" }
+"mode" -> "apt"
+"version" -> "1.3.0+dfsg0-6build1"
+"url" -> "http://sourceforge.net/projects/wgois"
+)

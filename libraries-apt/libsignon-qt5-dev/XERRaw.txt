@@ -1,0 +1,7 @@
+(
+"target" -> "libsignon-qt5-dev"
+"deps" -> { "libsignon-qt5-1" }
+"mode" -> "apt"
+"version" -> "8.59+17.10.20170606-0ubuntu3"
+"url" -> "http://code.google.com/p/accounts-sso/"
+)

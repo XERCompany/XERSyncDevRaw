@@ -1,0 +1,7 @@
+(
+"target" -> "liblemonldap-ng-handler-perl"
+"deps" -> { "liblemonldap-ng-common-perl" }
+"mode" -> "apt"
+"version" -> "2.0.13+ds-3ubuntu1"
+"url" -> "https://lemonldap-ng.org/"
+)

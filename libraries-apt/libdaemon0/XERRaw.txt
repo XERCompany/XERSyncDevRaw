@@ -1,0 +1,7 @@
+(
+"target" -> "libdaemon0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.14-7.1ubuntu3"
+"url" -> "http://0pointer.de/lennart/projects/libdaemon/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgranite-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "6.2.0-1"
+"url" -> "https://github.com/elementary/granite"
+)

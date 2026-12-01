@@ -1,0 +1,7 @@
+(
+"target" -> "libaudio-cd-perl"
+"deps" -> { "libc6"; "libcdaudio1" }
+"mode" -> "apt"
+"version" -> "0.05-11build4"
+"url" -> "https://www.vanhemert.co.uk/disc-cover-1_5_6/"
+)

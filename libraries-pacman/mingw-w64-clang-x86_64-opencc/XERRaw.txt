@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-opencc"
+"deps" -> { "mingw-w64-clang-x86_64-marisa" }
+"mode" -> "pacman"
+"version" -> "1.4.2-1"
+"url" -> "https://github.com/BYVoid/OpenCC"
+)

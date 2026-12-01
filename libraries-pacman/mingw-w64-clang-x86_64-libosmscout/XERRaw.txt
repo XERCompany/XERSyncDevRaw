@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libosmscout"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-fontconfig"; "mingw-w64-clang-x86_64-freeglut"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-glew"; "mingw-w64-clang-x86_64-glfw"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-glm"; "mingw-w64-clang-x86_64-harfbuzz"; "mingw-w64-clang-x86_64-iconv"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-marisa"; "mingw-w64-clang-x86_64-pango"; "mingw-w64-clang-x86_64-protobuf"; "mingw-w64-clang-x86_64-qt6-5compat"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-qt6-declarative"; "mingw-w64-clang-x86_64-qt6-multimedia"; "mingw-w64-clang-x86_64-qt6-positioning"; "mingw-w64-clang-x86_64-qt6-svg"; "mingw-w64-clang-x86_64-xz"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "2024.06.02.1-8"
+"url" -> "https://github.com/Framstag/libosmscout"
+)

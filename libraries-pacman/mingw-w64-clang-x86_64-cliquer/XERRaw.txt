@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-cliquer"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.23-1"
+"url" -> "https://users.aalto.fi/~pat/cliquer.html"
+)

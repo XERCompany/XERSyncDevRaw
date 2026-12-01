@@ -1,0 +1,7 @@
+(
+"target" -> "libaccinj64-11.5"
+"deps" -> { "libc6"; "libcupti11.5"; "libgcc-s1" }
+"mode" -> "apt"
+"version" -> "11.5.114~11.5.1-1ubuntu1"
+"url" -> "https://developer.nvidia.com/cuda-zone"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjakarta-mail-java"
+"deps" -> { "libjakarta-activation-java" }
+"mode" -> "apt"
+"version" -> "2.0.0-2"
+"url" -> "https://eclipse-ee4j.github.io/mail/"
+)

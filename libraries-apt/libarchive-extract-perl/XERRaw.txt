@@ -1,0 +1,7 @@
+(
+"target" -> "libarchive-extract-perl"
+"deps" -> { "libmodule-load-conditional-perl" }
+"mode" -> "apt"
+"version" -> "0.88-1"
+"url" -> "https://metacpan.org/release/Archive-Extract"
+)

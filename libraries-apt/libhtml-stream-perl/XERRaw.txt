@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-stream-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.60-2.1"
+"url" -> "https://metacpan.org/release/HTML-Stream"
+)

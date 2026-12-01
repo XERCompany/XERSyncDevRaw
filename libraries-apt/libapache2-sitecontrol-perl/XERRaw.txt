@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-sitecontrol-perl"
+"deps" -> { "libapache-session-perl"; "libapache2-authcookie-perl"; "libapache2-request-perl"; "libcarp-assert-perl"; "libcrypt-cast5-perl"; "libcrypt-cbc-perl" }
+"mode" -> "apt"
+"version" -> "1.05-2"
+"url" -> "https://metacpan.org/release/Apache2-SiteControl"
+)

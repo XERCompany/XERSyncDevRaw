@@ -1,0 +1,7 @@
+(
+"target" -> "libcusolver11"
+"deps" -> { "libc6"; "libcublas11"; "libcublaslt11"; "libgcc-s1" }
+"mode" -> "apt"
+"version" -> "11.3.2.107~11.5.1-1ubuntu1"
+"url" -> "https://developer.nvidia.com/cuda-zone"
+)

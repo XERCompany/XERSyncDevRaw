@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-catalog-perl"
+"deps" -> { "liburi-perl"; "libwww-perl"; "libxml-parser-perl" }
+"mode" -> "apt"
+"version" -> "1.03-2.1"
+"url" -> "https://metacpan.org/release/XML-Catalog"
+)

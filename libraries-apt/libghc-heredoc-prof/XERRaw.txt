@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-heredoc-prof"
+"deps" -> { "libghc-heredoc-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0.0-6build2"
+"url" -> "http://hackage.haskell.org/package/heredoc"
+)

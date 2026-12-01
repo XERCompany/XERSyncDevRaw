@@ -1,0 +1,7 @@
+(
+"target" -> "libocamlnet-ssl-ocaml-dev"
+"deps" -> { "libc6"; "libgnutls30"; "libnettle8" }
+"mode" -> "apt"
+"version" -> "4.1.9-1build1"
+"url" -> "http://projects.camlcity.org/projects/ocamlnet.html"
+)

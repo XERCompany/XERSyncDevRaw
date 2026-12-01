@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-live-media"
+"deps" -> { "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "2022.12.01-3"
+"url" -> "http://live555.com/liveMedia"
+)

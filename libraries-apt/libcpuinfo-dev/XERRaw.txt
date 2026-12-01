@@ -1,0 +1,7 @@
+(
+"target" -> "libcpuinfo-dev"
+"deps" -> { "libcpuinfo0" }
+"mode" -> "apt"
+"version" -> "0.0~git20220131.85e931e-1"
+"url" -> "https://github.com/pytorch/cpuinfo"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblangtag-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.3-2ubuntu1"
+"url" -> "http://tagoh.bitbucket.org/liblangtag/"
+)

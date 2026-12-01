@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-jupyter-server-terminals"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-pywinpty"; "mingw-w64-clang-x86_64-python-terminado" }
+"mode" -> "pacman"
+"version" -> "0.5.4-2"
+"url" -> "https://github.com/jupyter-server/jupyter_server_terminals"
+)

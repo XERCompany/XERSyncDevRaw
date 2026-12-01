@@ -1,0 +1,7 @@
+(
+"target" -> "libksignalplotter9"
+"deps" -> { "libkf5sysguard-bin"; "libkf5sysguard-data"; "libc6"; "libkf5i18n5"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:5.24.4-0ubuntu1"
+"url" -> "https://invent.kde.org/plasma/libksysguard"
+)

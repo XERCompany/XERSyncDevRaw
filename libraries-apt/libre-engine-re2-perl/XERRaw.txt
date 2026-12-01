@@ -1,0 +1,7 @@
+(
+"target" -> "libre-engine-re2-perl"
+"deps" -> { "libc6"; "libgcc-s1"; "libre2-9"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.14-1build2"
+"url" -> "https://metacpan.org/release/re-engine-RE2"
+)

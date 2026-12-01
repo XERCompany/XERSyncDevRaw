@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-chimp3-perl"
+"deps" -> { "libmoo-perl"; "libnamespace-autoclean-perl"; "libstrictures-perl"; "libtype-tiny-perl"; "libweb-api-perl" }
+"mode" -> "apt"
+"version" -> "0.08-1"
+"url" -> "https://metacpan.org/release/Mail-Chimp3"
+)

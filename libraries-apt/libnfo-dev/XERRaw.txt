@@ -1,0 +1,7 @@
+(
+"target" -> "libnfo-dev"
+"deps" -> { "libnfo1" }
+"mode" -> "apt"
+"version" -> "1.0.1-3"
+"url" -> "https://libnfo.geexbox.org/"
+)

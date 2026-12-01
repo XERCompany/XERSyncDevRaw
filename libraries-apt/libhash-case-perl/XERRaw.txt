@@ -1,0 +1,7 @@
+(
+"target" -> "libhash-case-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.050-1"
+"url" -> "https://metacpan.org/release/Hash-Case"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblinphone++10"
+"deps" -> { "libbctoolbox1"; "libbellesip1"; "libc6"; "libgcc-s1"; "liblinphone10"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.4.21-2"
+"url" -> "http://www.linphone.org/"
+)

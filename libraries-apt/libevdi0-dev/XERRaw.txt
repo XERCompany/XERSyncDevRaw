@@ -1,0 +1,7 @@
+(
+"target" -> "libevdi0-dev"
+"deps" -> { "libevdi0" }
+"mode" -> "apt"
+"version" -> "1.9.1-1ubuntu5"
+"url" -> "https://github.com/DisplayLink/evdi"
+)

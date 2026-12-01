@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-async"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.0-5"
+"url" -> "https://github.com/caolan/async"
+)

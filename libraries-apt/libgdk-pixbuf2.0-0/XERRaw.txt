@@ -1,0 +1,7 @@
+(
+"target" -> "libgdk-pixbuf2.0-0"
+"deps" -> { "libgdk-pixbuf-2.0-0"; "libgdk-pixbuf-xlib-2.0-0" }
+"mode" -> "apt"
+"version" -> "2.40.2-2build4"
+"url" -> "https://www.gtk.org/"
+)

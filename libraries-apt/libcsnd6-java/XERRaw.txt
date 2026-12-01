@@ -1,0 +1,7 @@
+(
+"target" -> "libcsnd6-java"
+"deps" -> { "libc6"; "libcsnd6-6.0v5"; "libcsound64-6.0"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:6.17.0~dfsg-3ubuntu1"
+"url" -> "https://csound.github.io/"
+)

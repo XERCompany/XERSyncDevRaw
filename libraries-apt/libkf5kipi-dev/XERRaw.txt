@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5kipi-dev"
+"deps" -> { "libkf5kipi32.0.0" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://www.kde.org/"
+)

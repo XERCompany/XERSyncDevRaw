@@ -1,0 +1,7 @@
+(
+"target" -> "librust-compiler-builtins+rustc-dep-of-std-dev"
+"deps" -> { "librust-compiler-builtins-dev" }
+"mode" -> "apt"
+"version" -> "0.1.52-1"
+"url" -> "https://github.com/rust-lang/compiler-builtins"
+)

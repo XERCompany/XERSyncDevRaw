@@ -1,0 +1,7 @@
+(
+"target" -> "libhdf5-mpich-dev"
+"deps" -> { "libhdf5-mpich-103-1"; "libhdf5-mpich-fortran-102"; "libhdf5-mpich-hl-100"; "libhdf5-mpich-hl-fortran-100"; "libhdf5-mpich-cpp-103-1"; "libhdf5-mpich-hl-cpp-100"; "libaec-dev"; "libjpeg-dev"; "libcurl4-openssl-dev"; "libssl-dev"; "libmpich-dev" }
+"mode" -> "apt"
+"version" -> "1.10.7+repack-4ubuntu2"
+"url" -> "http://hdfgroup.org/HDF5/"
+)

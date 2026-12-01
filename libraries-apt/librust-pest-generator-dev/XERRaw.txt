@@ -1,0 +1,7 @@
+(
+"target" -> "librust-pest-generator-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.1-2"
+"url" -> "https://pest-parser.github.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdazzle-tools"
+"deps" -> { "libc6"; "libdazzle-1.0-0"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "3.44.0-1"
+"url" -> "https://gitlab.gnome.org/GNOME/libdazzle"
+)

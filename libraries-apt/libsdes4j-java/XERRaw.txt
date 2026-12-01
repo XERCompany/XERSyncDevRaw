@@ -1,0 +1,7 @@
+(
+"target" -> "libsdes4j-java"
+"deps" -> { "libcommons-codec-java" }
+"mode" -> "apt"
+"version" -> "1.1.4-1.1"
+"url" -> "https://github.com/ibauersachs/sdes4j"
+)

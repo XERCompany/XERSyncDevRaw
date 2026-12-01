@@ -1,0 +1,6 @@
+(
+"target" -> "libcogl-dev"
+"deps" -> { "libcairo2-dev"; "libcogl-path20"; "libcogl20"; "libdrm-dev"; "libgbm-dev"; "libgdk-pixbuf-2.0-dev"; "libgl-dev"; "libgles-dev"; "libglib2.0-dev"; "libwayland-dev"; "libx11-dev"; "libxcomposite-dev"; "libxdamage-dev"; "libxext-dev"; "libxfixes-dev"; "libxrandr-dev" }
+"mode" -> "apt"
+"version" -> "1.22.8-3build1"
+)

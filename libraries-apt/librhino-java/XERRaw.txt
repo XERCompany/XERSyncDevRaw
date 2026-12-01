@@ -1,0 +1,7 @@
+(
+"target" -> "librhino-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.7.7.2-3"
+"url" -> "http://www.mozilla.org/rhino/"
+)

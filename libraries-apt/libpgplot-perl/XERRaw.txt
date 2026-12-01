@@ -1,0 +1,7 @@
+(
+"target" -> "libpgplot-perl"
+"deps" -> { "libc6"; "libcpgplot0"; "libpgplot0" }
+"mode" -> "apt"
+"version" -> "1:2.27-1build1"
+"url" -> "https://metacpan.org/release/PGPLOT"
+)

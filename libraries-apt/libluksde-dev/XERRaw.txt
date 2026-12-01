@@ -1,0 +1,7 @@
+(
+"target" -> "libluksde-dev"
+"deps" -> { "libluksde1" }
+"mode" -> "apt"
+"version" -> "20200205-1build1"
+"url" -> "https://github.com/libyal/libluksde"
+)

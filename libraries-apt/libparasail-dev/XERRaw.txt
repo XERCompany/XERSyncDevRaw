@@ -1,0 +1,7 @@
+(
+"target" -> "libparasail-dev"
+"deps" -> { "libparasail8" }
+"mode" -> "apt"
+"version" -> "2.5+dfsg-3"
+"url" -> "https://github.com/jeffdaily/parasail"
+)

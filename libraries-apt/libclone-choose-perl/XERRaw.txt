@@ -1,0 +1,7 @@
+(
+"target" -> "libclone-choose-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.010-1"
+"url" -> "https://metacpan.org/release/Clone-Choose"
+)

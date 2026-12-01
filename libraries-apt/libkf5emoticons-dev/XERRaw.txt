@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5emoticons-dev"
+"deps" -> { "libkf5archive-dev"; "libkf5emoticons5"; "libkf5service-dev" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kemoticons"
+)

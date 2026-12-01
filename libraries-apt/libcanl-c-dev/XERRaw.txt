@@ -1,0 +1,7 @@
+(
+"target" -> "libcanl-c-dev"
+"deps" -> { "libcanl-c4"; "libkrb5-dev" }
+"mode" -> "apt"
+"version" -> "3.0.0-3.1build1"
+"url" -> "https://github.com/CESNET/canl-c"
+)

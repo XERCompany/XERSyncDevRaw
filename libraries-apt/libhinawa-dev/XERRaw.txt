@@ -1,0 +1,7 @@
+(
+"target" -> "libhinawa-dev"
+"deps" -> { "libhinawa2"; "libglib2.0-dev"; "libgirepository1.0-dev" }
+"mode" -> "apt"
+"version" -> "2.4.0-1"
+"url" -> "https://github.com/alsa-project/libhinawa"
+)

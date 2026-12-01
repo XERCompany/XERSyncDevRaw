@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-interface-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.016-1build6"
+"url" -> "https://metacpan.org/release/Net-Interface"
+)

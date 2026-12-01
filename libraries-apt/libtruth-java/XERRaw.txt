@@ -1,0 +1,7 @@
+(
+"target" -> "libtruth-java"
+"deps" -> { "libguava-java" }
+"mode" -> "apt"
+"version" -> "0.39-1"
+"url" -> "https://github.com/truth0/truth"
+)

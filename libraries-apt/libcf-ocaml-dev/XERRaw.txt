@@ -1,0 +1,7 @@
+(
+"target" -> "libcf-ocaml-dev"
+"deps" -> { "libcf-ocaml" }
+"mode" -> "apt"
+"version" -> "0.10-6build1"
+"url" -> "http://www.sourceforge.net/projects/ocnae/"
+)

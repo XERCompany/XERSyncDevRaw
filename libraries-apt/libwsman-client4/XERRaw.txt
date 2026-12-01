@@ -1,0 +1,7 @@
+(
+"target" -> "libwsman-client4"
+"deps" -> { "libc6"; "libwsman-curl-client-transport1" }
+"mode" -> "apt"
+"version" -> "2.6.5-0ubuntu6"
+"url" -> "http://openwsman.github.io/"
+)

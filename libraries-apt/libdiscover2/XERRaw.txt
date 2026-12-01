@@ -1,0 +1,6 @@
+(
+"target" -> "libdiscover2"
+"deps" -> { "libc6"; "libexpat1"; "libusb-1.0-0" }
+"mode" -> "apt"
+"version" -> "2.1.2-10"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblinux-distribution-packages-perl"
+"deps" -> { "liblinux-distribution-perl"; "libxml-writer-perl" }
+"mode" -> "apt"
+"version" -> "0.05-3.1"
+"url" -> "https://metacpan.org/release/Linux-Distribution-Packages"
+)

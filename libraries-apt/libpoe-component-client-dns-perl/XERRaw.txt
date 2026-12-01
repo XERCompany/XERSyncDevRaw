@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-client-dns-perl"
+"deps" -> { "libnet-dns-perl"; "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "1:1.054-1.1ubuntu1"
+"url" -> "https://metacpan.org/release/POE-Component-Client-DNS"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmono-system4.0-cil"
+"deps" -> { "libc6"; "libmono-corlib4.5-dll"; "libmono-security4.0-cil"; "libmono-system-configuration4.0-cil"; "libmono-system-core4.0-cil"; "libmono-system-numerics4.0-cil"; "libmono-system-xml4.0-cil" }
+"mode" -> "apt"
+"version" -> "6.8.0.105+dfsg-3.2"
+"url" -> "http://www.mono-project.com/"
+)

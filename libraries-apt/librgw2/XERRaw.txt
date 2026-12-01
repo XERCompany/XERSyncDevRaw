@@ -1,0 +1,7 @@
+(
+"target" -> "librgw2"
+"deps" -> { "librados2"; "libboost-context1.74.0"; "libboost-filesystem1.74.0"; "libboost-thread1.74.0"; "libc6"; "libcurl3-gnutls"; "libexpat1"; "libgcc-s1"; "libicu70"; "libldap-2.5-0"; "liblua5.3-0"; "librabbitmq4"; "libsqlite3-0"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "17.2.9-0ubuntu0.22.04.4"
+"url" -> "http://ceph.com/"
+)

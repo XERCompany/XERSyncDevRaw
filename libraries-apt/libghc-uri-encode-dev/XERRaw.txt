@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-uri-encode-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.5.0.6-1build1"
+"url" -> "http://hackage.haskell.org/package/uri-encode"
+)

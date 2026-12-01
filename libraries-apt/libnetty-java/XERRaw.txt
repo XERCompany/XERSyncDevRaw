@@ -1,0 +1,7 @@
+(
+"target" -> "libnetty-java"
+"deps" -> { "libjctools-java" }
+"mode" -> "apt"
+"version" -> "1:4.1.48-4"
+"url" -> "http://netty.io/"
+)

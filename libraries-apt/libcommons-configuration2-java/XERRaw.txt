@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-configuration2-java"
+"deps" -> { "libcommons-lang3-java"; "libcommons-logging-java"; "libcommons-text-java" }
+"mode" -> "apt"
+"version" -> "2.7-2"
+"url" -> "http://commons.apache.org/configuration/"
+)

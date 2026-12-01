@@ -1,0 +1,7 @@
+(
+"target" -> "libcpluff0"
+"deps" -> { "libc6"; "libexpat1" }
+"mode" -> "apt"
+"version" -> "0.2.0+ds1-2"
+"url" -> "https://www.c-pluff.org/"
+)

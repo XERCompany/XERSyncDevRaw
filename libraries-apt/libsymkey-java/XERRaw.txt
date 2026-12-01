@@ -1,0 +1,7 @@
+(
+"target" -> "libsymkey-java"
+"deps" -> { "libjss-java"; "libsymkey-jni" }
+"mode" -> "apt"
+"version" -> "11.0.0-1"
+"url" -> "http://pki.fedoraproject.org"
+)

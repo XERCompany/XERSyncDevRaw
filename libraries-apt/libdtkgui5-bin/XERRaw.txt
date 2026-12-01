@@ -1,0 +1,7 @@
+(
+"target" -> "libdtkgui5-bin"
+"deps" -> { "libdtkgui5"; "libc6"; "libdtkcore5"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "5.5.21-1build1"
+"url" -> "https://github.com/linuxdeepin/dtkgui"
+)

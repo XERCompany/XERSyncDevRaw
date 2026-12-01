@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-bibtex-validate-perl"
+"deps" -> { "libalgorithm-checkdigits-perl"; "libdata-validate-email-perl"; "libdata-validate-uri-perl"; "libscalar-list-utils-perl"; "libtext-sprintfn-perl" }
+"mode" -> "apt"
+"version" -> "0.3.0-1"
+"url" -> "https://metacpan.org/release/Text-BibTeX-Validate"
+)

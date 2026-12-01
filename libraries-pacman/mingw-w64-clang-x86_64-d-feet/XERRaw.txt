@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-d-feet"
+"deps" -> { "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-python-gobject"; "mingw-w64-clang-x86_64-hicolor-icon-theme" }
+"mode" -> "pacman"
+"version" -> "0.3.16-10"
+"url" -> "https://wiki.gnome.org/Apps/DFeet"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-dotgen-prof"
+"deps" -> { "libghc-dotgen-dev" }
+"mode" -> "apt"
+"version" -> "0.4.3-1build1"
+"url" -> "https://github.com/ku-fpg/dotgen"
+)

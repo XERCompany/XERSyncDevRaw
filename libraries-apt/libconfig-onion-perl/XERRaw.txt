@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-onion-perl"
+"deps" -> { "libconfig-any-perl"; "libhash-merge-simple-perl"; "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "1.007-1.1"
+"url" -> "https://metacpan.org/release/Config-Onion"
+)

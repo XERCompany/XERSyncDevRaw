@@ -1,0 +1,7 @@
+(
+"target" -> "libfifechan0.1.5"
+"deps" -> { "libc6"; "libgcc-s1"; "libgl1"; "libsdl2-2.0-0"; "libsdl2-image-2.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.1.5-2"
+"url" -> "http://fifengine.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-libwww"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-encode-locale"; "mingw-w64-clang-x86_64-perl-file-listing"; "mingw-w64-clang-x86_64-perl-html-parser"; "mingw-w64-clang-x86_64-perl-http-cookiejar"; "mingw-w64-clang-x86_64-perl-http-cookies"; "mingw-w64-clang-x86_64-perl-http-daemon"; "mingw-w64-clang-x86_64-perl-http-date"; "mingw-w64-clang-x86_64-perl-http-negotiate"; "mingw-w64-clang-x86_64-perl-lwp-mediatypes"; "mingw-w64-clang-x86_64-perl-net-http"; "mingw-w64-clang-x86_64-perl-try-tiny"; "mingw-w64-clang-x86_64-perl-uri"; "mingw-w64-clang-x86_64-perl-www-robotrules" }
+"mode" -> "pacman"
+"version" -> "6.83-2"
+"url" -> "https://metacpan.org/dist/libwww-perl"
+)

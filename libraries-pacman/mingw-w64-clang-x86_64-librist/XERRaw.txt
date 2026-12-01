@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-librist"
+"deps" -> { "mingw-w64-clang-x86_64-cjson"; "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-lz4"; "mingw-w64-clang-x86_64-mbedtls" }
+"mode" -> "pacman"
+"version" -> "0.2.20-2"
+"url" -> "https://code.videolan.org/rist/librist/"
+)

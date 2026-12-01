@@ -1,0 +1,7 @@
+(
+"target" -> "libstring-escape-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2010.002-2"
+"url" -> "https://metacpan.org/release/String-Escape"
+)

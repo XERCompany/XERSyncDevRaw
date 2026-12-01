@@ -1,0 +1,7 @@
+(
+"target" -> "librasqal3-dev"
+"deps" -> { "librasqal3"; "libraptor2-dev"; "libgmp-dev" }
+"mode" -> "apt"
+"version" -> "0.9.33-0.2ubuntu1"
+"url" -> "http://librdf.org/rasqal/"
+)

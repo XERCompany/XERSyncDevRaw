@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-osgi-java"
+"deps" -> { "libosgi-annotation-java" }
+"mode" -> "apt"
+"version" -> "3.17.0+eclipse4.21-1"
+"url" -> "http://www.eclipse.org/equinox/framework/"
+)

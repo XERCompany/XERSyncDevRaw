@@ -1,0 +1,7 @@
+(
+"target" -> "libzita-convolver-dev"
+"deps" -> { "libfftw3-dev"; "libzita-convolver4" }
+"mode" -> "apt"
+"version" -> "4.0.3-2"
+"url" -> "https://kokkinizita.linuxaudio.org/linuxaudio/"
+)

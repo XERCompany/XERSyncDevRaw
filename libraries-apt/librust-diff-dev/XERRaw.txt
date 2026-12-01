@@ -1,0 +1,7 @@
+(
+"target" -> "librust-diff-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.12-1"
+"url" -> "https://github.com/utkarshkukreti/diff.rs"
+)

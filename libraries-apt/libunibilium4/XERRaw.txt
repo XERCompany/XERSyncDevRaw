@@ -1,0 +1,7 @@
+(
+"target" -> "libunibilium4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.1.0-1"
+"url" -> "https://github.com/neovim/unibilium"
+)

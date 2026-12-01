@@ -1,0 +1,7 @@
+(
+"target" -> "liblocale-po-perl"
+"deps" -> { "libfile-slurp-perl" }
+"mode" -> "apt"
+"version" -> "0.27-2"
+"url" -> "https://metacpan.org/release/Locale-PO"
+)

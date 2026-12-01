@@ -1,0 +1,7 @@
+(
+"target" -> "libzzip-0-13"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.13.72+dfsg.1-1.1"
+"url" -> "https://github.com/gdraheim"
+)

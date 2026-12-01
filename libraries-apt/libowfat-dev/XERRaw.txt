@@ -1,0 +1,7 @@
+(
+"target" -> "libowfat-dev"
+"deps" -> { "libc6-dev"; "libowfat0" }
+"mode" -> "apt"
+"version" -> "0.30-3ubuntu1"
+"url" -> "http://www.fefe.de/libowfat/"
+)

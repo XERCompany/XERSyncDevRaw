@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-fltk"
+"deps" -> { "mingw-w64-clang-x86_64-expat"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-libiconv"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.4.5-1"
+"url" -> "https://www.fltk.org/"
+)

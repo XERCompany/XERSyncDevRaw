@@ -1,0 +1,7 @@
+(
+"target" -> "libmyproxy-voms"
+"deps" -> { "libmyproxy6"; "libc6"; "libglobus-gssapi-gsi4"; "libssl3"; "libvomsapi1v5" }
+"mode" -> "apt"
+"version" -> "6.2.9-2"
+"url" -> "http://grid.ncsa.illinois.edu/myproxy/"
+)

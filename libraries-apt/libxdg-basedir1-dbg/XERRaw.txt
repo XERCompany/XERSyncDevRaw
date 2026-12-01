@@ -1,0 +1,7 @@
+(
+"target" -> "libxdg-basedir1-dbg"
+"deps" -> { "libxdg-basedir1" }
+"mode" -> "apt"
+"version" -> "1.2.0-2"
+"url" -> "http://nevill.ch/libxdg-basedir"
+)

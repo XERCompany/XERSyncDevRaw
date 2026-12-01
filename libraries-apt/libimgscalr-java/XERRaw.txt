@@ -1,0 +1,7 @@
+(
+"target" -> "libimgscalr-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.2-2"
+"url" -> "https://github.com/rkalla/imgscalr"
+)

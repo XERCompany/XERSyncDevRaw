@@ -1,0 +1,7 @@
+(
+"target" -> "libzia-dev"
+"deps" -> { "libftdi1-dev"; "libglib2.0-dev"; "libgtk-3-dev"; "libpng-dev"; "libsdl2-dev"; "libzia" }
+"mode" -> "apt"
+"version" -> "4.32-1"
+"url" -> "http://tucnak.nagano.cz"
+)

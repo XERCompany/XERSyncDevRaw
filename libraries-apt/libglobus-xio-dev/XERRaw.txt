@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-xio-dev"
+"deps" -> { "libglobus-xio0"; "libglobus-common-dev" }
+"mode" -> "apt"
+"version" -> "6.5-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

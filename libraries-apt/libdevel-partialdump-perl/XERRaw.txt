@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-partialdump-perl"
+"deps" -> { "libclass-tiny-perl"; "libnamespace-clean-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.20-1"
+"url" -> "https://metacpan.org/release/Devel-PartialDump"
+)

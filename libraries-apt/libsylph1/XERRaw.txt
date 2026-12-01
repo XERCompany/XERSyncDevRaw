@@ -1,0 +1,7 @@
+(
+"target" -> "libsylph1"
+"deps" -> { "libc6"; "libglib2.0-0"; "libonig5"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1.1.0-21build1"
+"url" -> "https://sylpheed.sraoss.jp/"
+)

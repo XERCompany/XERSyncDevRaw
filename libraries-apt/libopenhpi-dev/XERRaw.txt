@@ -1,0 +1,7 @@
+(
+"target" -> "libopenhpi-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.8.0-2.1build5"
+"url" -> "http://openhpi.org"
+)

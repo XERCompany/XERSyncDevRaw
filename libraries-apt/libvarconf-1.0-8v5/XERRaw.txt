@@ -1,0 +1,7 @@
+(
+"target" -> "libvarconf-1.0-8v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libsigc++-2.0-0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.1-8"
+"url" -> "https://www.worldforge.org/"
+)

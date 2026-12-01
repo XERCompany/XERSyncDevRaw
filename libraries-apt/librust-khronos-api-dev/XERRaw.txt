@@ -1,0 +1,7 @@
+(
+"target" -> "librust-khronos-api-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.1.0-1"
+"url" -> "https://github.com/brendanzab/gl-rs/"
+)

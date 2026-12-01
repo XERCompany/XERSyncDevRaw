@@ -1,0 +1,7 @@
+(
+"target" -> "libbearssl0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.6+dfsg.1-2"
+"url" -> "https://bearssl.org"
+)

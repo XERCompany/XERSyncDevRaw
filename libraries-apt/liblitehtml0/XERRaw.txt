@@ -1,0 +1,7 @@
+(
+"target" -> "liblitehtml0"
+"deps" -> { "libc6"; "libgcc-s1"; "libgumbo1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.5-3"
+"url" -> "https://github.com/litehtml/litehtml"
+)

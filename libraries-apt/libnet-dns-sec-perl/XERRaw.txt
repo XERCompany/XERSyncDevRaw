@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-dns-sec-perl"
+"deps" -> { "libc6"; "libssl3"; "libnet-dns-perl" }
+"mode" -> "apt"
+"version" -> "1.19-1build2"
+"url" -> "https://www.net-dns.org/"
+)

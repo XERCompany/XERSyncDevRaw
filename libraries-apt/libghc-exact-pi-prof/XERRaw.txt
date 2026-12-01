@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-exact-pi-prof"
+"deps" -> { "libghc-exact-pi-dev" }
+"mode" -> "apt"
+"version" -> "0.5.0.1-2build2"
+"url" -> "https://github.com/dmcclean/exact-pi/"
+)

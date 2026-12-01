@@ -1,0 +1,7 @@
+(
+"target" -> "libutop-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.9.0-1build3"
+"url" -> "https://github.com/ocaml-community/utop"
+)

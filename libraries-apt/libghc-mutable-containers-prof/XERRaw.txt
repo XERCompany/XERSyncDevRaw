@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-mutable-containers-prof"
+"deps" -> { "libghc-mutable-containers-dev" }
+"mode" -> "apt"
+"version" -> "0.3.4-3build2"
+"url" -> "https://github.com/snoyberg/mono-traversable#readme"
+)

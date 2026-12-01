@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5akonadinotes5"
+"deps" -> { "libkf5akonadinotes-data"; "libc6"; "libgcc-s1"; "libkf5i18n5"; "libkf5mime5abi2"; "libqt5core5a"; "libqt5xml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

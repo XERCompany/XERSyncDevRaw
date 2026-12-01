@@ -1,0 +1,7 @@
+(
+"target" -> "libswamigui1"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgnomecanvas2-0"; "libgtk2.0-0"; "libinstpatch-1.0-2"; "libpango-1.0-0"; "libswami1" }
+"mode" -> "apt"
+"version" -> "2.2.2-1build1"
+"url" -> "https://github.com/swami/swami"
+)

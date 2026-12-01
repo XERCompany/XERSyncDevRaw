@@ -1,0 +1,7 @@
+(
+"target" -> "libspa-0.2-jack"
+"deps" -> { "libspa-0.2-modules"; "libc6"; "libjack-jackd2-0" }
+"mode" -> "apt"
+"version" -> "0.3.48-1ubuntu1"
+"url" -> "https://pipewire.org/"
+)

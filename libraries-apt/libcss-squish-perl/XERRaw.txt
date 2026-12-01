@@ -1,0 +1,7 @@
+(
+"target" -> "libcss-squish-perl"
+"deps" -> { "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.10-1"
+"url" -> "https://metacpan.org/release/CSS-Squish"
+)

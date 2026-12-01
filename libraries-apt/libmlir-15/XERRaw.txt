@@ -1,0 +1,7 @@
+(
+"target" -> "libmlir-15"
+"deps" -> { "libc6"; "libgcc-s1"; "libllvm15"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:15.0.7-0ubuntu0.22.04.3"
+"url" -> "https://www.llvm.org/"
+)

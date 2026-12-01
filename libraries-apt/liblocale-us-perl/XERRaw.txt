@@ -1,0 +1,7 @@
+(
+"target" -> "liblocale-us-perl"
+"deps" -> { "libdata-section-simple-perl" }
+"mode" -> "apt"
+"version" -> "3.04-1.1"
+"url" -> "https://metacpan.org/release/Locale-US"
+)

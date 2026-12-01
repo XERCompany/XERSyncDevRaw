@@ -1,0 +1,6 @@
+(
+"target" -> "libid3tag0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.15.1b-14"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5xmlpatterns5-dev"
+"deps" -> { "libqt5xmlpatterns5" }
+"mode" -> "apt"
+"version" -> "5.15.3-1"
+"url" -> "https://doc.qt.io/qt-5/qtxmlpatterns-index.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcpu-features-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.0-3"
+"url" -> "https://github.com/google/cpu_features"
+)

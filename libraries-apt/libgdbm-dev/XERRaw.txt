@@ -1,0 +1,7 @@
+(
+"target" -> "libgdbm-dev"
+"deps" -> { "libc6-dev"; "libgdbm6" }
+"mode" -> "apt"
+"version" -> "1.23-1"
+"url" -> "https://gnu.org/software/gdbm"
+)

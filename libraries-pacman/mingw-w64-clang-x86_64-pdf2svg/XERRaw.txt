@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-pdf2svg"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-poppler" }
+"mode" -> "pacman"
+"version" -> "0.2.4-1"
+"url" -> "http://www.cityinthesky.co.uk/opensource/pdf2svg/"
+)

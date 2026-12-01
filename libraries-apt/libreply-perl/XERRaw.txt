@@ -1,0 +1,7 @@
+(
+"target" -> "libreply-perl"
+"deps" -> { "libconfig-ini-reader-ordered-perl"; "libdevel-lexalias-perl"; "libeval-closure-perl"; "libfile-homedir-perl"; "libio-pager-perl"; "libmodule-runtime-perl"; "libpackage-stash-perl"; "libpadwalker-perl"; "libterm-readkey-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.42-1.1"
+"url" -> "https://metacpan.org/release/Reply"
+)

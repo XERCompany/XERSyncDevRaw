@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sdl-mixer"
+"deps" -> { "mingw-w64-clang-x86_64-flac"; "mingw-w64-clang-x86_64-libmad"; "mingw-w64-clang-x86_64-libmikmod"; "mingw-w64-clang-x86_64-libvorbis" }
+"mode" -> "pacman"
+"version" -> "1.2.12-11"
+"url" -> "https://github.com/libsdl-org/SDL_mixer"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-messagepack-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.01-2build1"
+"url" -> "https://metacpan.org/module/Data::MessagePack"
+)

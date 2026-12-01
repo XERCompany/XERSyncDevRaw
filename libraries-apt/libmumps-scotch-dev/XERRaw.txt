@@ -1,0 +1,7 @@
+(
+"target" -> "libmumps-scotch-dev"
+"deps" -> { "libmumps-dev"; "libmumps-scotch-5.4" }
+"mode" -> "apt"
+"version" -> "5.4.1-2"
+"url" -> "http://mumps-solver.org/"
+)

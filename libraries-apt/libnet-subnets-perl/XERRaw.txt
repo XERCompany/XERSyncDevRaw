@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-subnets-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.02-1.1"
+"url" -> "http://backpan.perl.org/authors/id/K/KR/KRAIH/"
+)

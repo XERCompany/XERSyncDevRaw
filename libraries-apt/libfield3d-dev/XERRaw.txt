@@ -1,0 +1,7 @@
+(
+"target" -> "libfield3d-dev"
+"deps" -> { "libboost-system-dev"; "libboost-thread-dev"; "libfield3d1.7"; "libhdf5-dev"; "libilmbase-dev" }
+"mode" -> "apt"
+"version" -> "1.7.2-1build17"
+"url" -> "https://sites.google.com/site/field3d/"
+)

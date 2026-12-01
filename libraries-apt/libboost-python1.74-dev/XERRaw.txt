@@ -1,0 +1,7 @@
+(
+"target" -> "libboost-python1.74-dev"
+"deps" -> { "libboost1.74-dev"; "libboost-python1.74.0"; "libpython3-dev" }
+"mode" -> "apt"
+"version" -> "1.74.0-14ubuntu3"
+"url" -> "http://www.boost.org/libs/python/"
+)

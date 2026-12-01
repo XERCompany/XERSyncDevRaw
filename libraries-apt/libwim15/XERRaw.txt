@@ -1,0 +1,7 @@
+(
+"target" -> "libwim15"
+"deps" -> { "libc6"; "libfuse2"; "libntfs-3g89"; "libxml2" }
+"mode" -> "apt"
+"version" -> "1.13.5-1build1"
+"url" -> "http://wimlib.net/"
+)

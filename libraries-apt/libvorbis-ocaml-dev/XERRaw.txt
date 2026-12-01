@@ -1,0 +1,7 @@
+(
+"target" -> "libvorbis-ocaml-dev"
+"deps" -> { "libvorbis-dev"; "libvorbis-ocaml"; "libogg-ocaml-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0-1build1"
+"url" -> "http://savonet.sourceforge.net/"
+)

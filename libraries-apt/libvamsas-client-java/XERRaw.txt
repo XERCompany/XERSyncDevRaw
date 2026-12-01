@@ -1,0 +1,7 @@
+(
+"target" -> "libvamsas-client-java"
+"deps" -> { "libcastor-core-java"; "libcastor-xml-java"; "libcommons-logging-java"; "liblog4j1.2-java" }
+"mode" -> "apt"
+"version" -> "0.2+dfsg-2"
+"url" -> "https://www.compbio.dundee.ac.uk/user/ws-dev1/wwwjalview/help/html/vamsas/index.html"
+)

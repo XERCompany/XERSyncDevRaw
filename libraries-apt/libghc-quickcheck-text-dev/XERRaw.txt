@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-quickcheck-text-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.2.1-5build4"
+"url" -> "https://github.com/olorin/quickcheck-text"
+)

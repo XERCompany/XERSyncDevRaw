@@ -1,0 +1,7 @@
+(
+"target" -> "libogrenextmeshlodgenerator2.2.5"
+"deps" -> { "libc6"; "libgcc-s1"; "libogrenextmain2.2.5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.2.5+dfsg3-0ubuntu2"
+"url" -> "https://github.com/OGRECave/ogre-next"
+)

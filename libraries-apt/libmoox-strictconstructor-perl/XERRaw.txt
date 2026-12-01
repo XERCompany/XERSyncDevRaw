@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-strictconstructor-perl"
+"deps" -> { "libclass-method-modifiers-perl"; "libmoo-perl"; "libstrictures-perl" }
+"mode" -> "apt"
+"version" -> "0.011-1"
+"url" -> "https://metacpan.org/release/MooX-StrictConstructor"
+)

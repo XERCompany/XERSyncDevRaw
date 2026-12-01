@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-subunit"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-iso8601"; "mingw-w64-clang-x86_64-python-pyaml"; "mingw-w64-clang-x86_64-python-testtools" }
+"mode" -> "pacman"
+"version" -> "1.4.6-1"
+"url" -> "https://launchpad.net/subunit"
+)

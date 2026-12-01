@@ -1,0 +1,7 @@
+(
+"target" -> "librbl1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.11.0~beta2-6"
+"url" -> "http://www.opendkim.org/"
+)

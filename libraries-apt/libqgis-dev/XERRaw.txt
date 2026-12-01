@@ -1,0 +1,7 @@
+(
+"target" -> "libqgis-dev"
+"deps" -> { "libexiv2-dev"; "libexpat1-dev"; "libgdal-dev"; "libgeos-dev"; "libgsl-dev"; "libpq-dev"; "libproj-dev"; "libqca-qt5-2-dev"; "libqgis-3d3.22.4"; "libqgis-analysis3.22.4"; "libqgis-app3.22.4"; "libqgis-core3.22.4"; "libqgis-gui3.22.4"; "libqgis-native3.22.4"; "libqgis-server3.22.4"; "libqgisgrass7-3.22.4"; "libqgispython3.22.4"; "libqscintilla2-qt5-dev"; "libqt5svg5-dev"; "libqt5webkit5-dev"; "libqwt-qt5-dev"; "libsqlite3-dev" }
+"mode" -> "apt"
+"version" -> "3.22.4+dfsg-3build1"
+"url" -> "https://qgis.org/"
+)

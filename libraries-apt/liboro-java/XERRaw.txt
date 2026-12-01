@@ -1,0 +1,7 @@
+(
+"target" -> "liboro-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.8a-14"
+"url" -> "http://jakarta.apache.org/oro/"
+)

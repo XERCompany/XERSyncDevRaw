@@ -1,0 +1,7 @@
+(
+"target" -> "libgdal-perl"
+"deps" -> { "libc6"; "libgdal30" }
+"mode" -> "apt"
+"version" -> "3.4.1+dfsg-1build4"
+"url" -> "http://www.gdal.org/"
+)

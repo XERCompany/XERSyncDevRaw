@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlcatalog-java"
+"deps" -> { "liblog4j1.2-java"; "libowlapi-java"; "libxml-commons-resolver1.1-java" }
+"mode" -> "apt"
+"version" -> "1.0.5-2"
+"url" -> "https://github.com/protegeproject/xmlcatalog"
+)

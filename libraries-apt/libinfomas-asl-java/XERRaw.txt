@@ -1,0 +1,7 @@
+(
+"target" -> "libinfomas-asl-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0.5-2"
+"url" -> "http://rmuller.github.io/infomas-asl/annotation-detector/"
+)

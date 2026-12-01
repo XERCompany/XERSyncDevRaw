@@ -1,0 +1,7 @@
+(
+"target" -> "libeffcee-dev"
+"deps" -> { "libeffcee0"; "libre2-dev" }
+"mode" -> "apt"
+"version" -> "2019.1-1build1"
+"url" -> "https://github.com/google/effcee"
+)

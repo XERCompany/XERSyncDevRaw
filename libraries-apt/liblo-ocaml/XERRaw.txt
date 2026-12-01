@@ -1,0 +1,7 @@
+(
+"target" -> "liblo-ocaml"
+"deps" -> { "libc6"; "liblo7" }
+"mode" -> "apt"
+"version" -> "0.2.0-1build1"
+"url" -> "https://www.liquidsoap.info/"
+)

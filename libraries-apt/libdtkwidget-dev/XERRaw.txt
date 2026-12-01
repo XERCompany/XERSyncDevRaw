@@ -1,0 +1,7 @@
+(
+"target" -> "libdtkwidget-dev"
+"deps" -> { "libcups2-dev"; "libdtkcore-dev"; "libdtkgui-dev"; "libdtkwidget5"; "libqt5svg5-dev"; "libqt5x11extras5-dev" }
+"mode" -> "apt"
+"version" -> "5.5.37-1build1"
+"url" -> "https://github.com/linuxdeepin/dtkwidget"
+)

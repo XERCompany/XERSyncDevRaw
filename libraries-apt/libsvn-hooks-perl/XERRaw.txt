@@ -1,0 +1,7 @@
+(
+"target" -> "libsvn-hooks-perl"
+"deps" -> { "libdata-util-perl"; "libjira-rest-perl"; "libsvn-look-perl"; "libsvn-notify-perl"; "libxmlrpc-lite-perl" }
+"mode" -> "apt"
+"version" -> "1.34-2"
+"url" -> "https://metacpan.org/release/SVN-Hooks"
+)

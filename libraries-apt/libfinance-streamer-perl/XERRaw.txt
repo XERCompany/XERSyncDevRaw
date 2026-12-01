@@ -1,0 +1,7 @@
+(
+"target" -> "libfinance-streamer-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.10-3.1"
+"url" -> "http://backpan.perl.org/authors/id/J/JE/JERI"
+)

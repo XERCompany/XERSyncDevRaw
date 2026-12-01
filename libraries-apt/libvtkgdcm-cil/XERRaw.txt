@@ -1,0 +1,7 @@
+(
+"target" -> "libvtkgdcm-cil"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libvtk7.1p"; "libvtkgdcm3.0"; "libmono-corlib4.5-cil"; "libgdcm3.0" }
+"mode" -> "apt"
+"version" -> "3.0.10-1build2"
+"url" -> "http://gdcm.sourceforge.net/"
+)

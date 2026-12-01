@@ -1,0 +1,7 @@
+(
+"target" -> "libpdb-redo-dev"
+"deps" -> { "libpdb-redo2" }
+"mode" -> "apt"
+"version" -> "2.0.3-1build1"
+"url" -> "https://github.com/PDB-REDO/libpdb-redo"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbpfcc"
+"deps" -> { "libbpf0"; "libc6"; "libclang-cpp11"; "libelf1"; "libgcc-s1"; "libllvm11"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.18.0+ds-2"
+"url" -> "https://github.com/iovisor/bcc"
+)

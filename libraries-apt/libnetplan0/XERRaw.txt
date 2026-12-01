@@ -1,0 +1,7 @@
+(
+"target" -> "libnetplan0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libuuid1"; "libyaml-0-2" }
+"mode" -> "apt"
+"version" -> "0.107.1-3ubuntu0.22.04.5"
+"url" -> "https://netplan.io/"
+)

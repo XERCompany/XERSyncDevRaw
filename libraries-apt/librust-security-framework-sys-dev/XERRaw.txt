@@ -1,0 +1,7 @@
+(
+"target" -> "librust-security-framework-sys-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.2-2"
+"url" -> "https://lib.rs/crates/security-framework-sys"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-pem-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.0-3"
+"url" -> "https://github.com/jcreekmore/pem-rs.git"
+)

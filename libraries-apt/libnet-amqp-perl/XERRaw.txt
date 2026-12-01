@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-amqp-perl"
+"deps" -> { "libclass-accessor-perl"; "libclass-data-inheritable-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.06~dfsg-2.1"
+"url" -> "http://search.cpan.org/dist/Net-AMQP/"
+)

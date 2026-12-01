@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-calculus-expression-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.2.ds-2.1"
+"url" -> "http://search.cpan.org/dist/Math-Calculus-Expression/"
+)

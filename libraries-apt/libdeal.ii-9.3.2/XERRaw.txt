@@ -1,0 +1,7 @@
+(
+"target" -> "libdeal.ii-9.3.2"
+"deps" -> { "libadolc2"; "libassimp5"; "libblas3"; "libboost-iostreams1.74.0"; "libboost-serialization1.74.0"; "libc6"; "libgcc-s1"; "libgmsh4.8"; "libgsl27"; "libhdf5-openmpi-103-1"; "liblapack3"; "libmetis5"; "libmuparser2v5"; "libocct-data-exchange-7.5"; "libocct-foundation-7.5"; "libocct-modeling-algorithms-7.5"; "libocct-modeling-data-7.5"; "libopenmpi3"; "libp4est-2.2"; "libp4est-sc-2.2"; "libpetsc-real3.15"; "libscalapack-openmpi2.1"; "libslepc-real3.15"; "libstdc++6"; "libsundials-arkode3"; "libsundials-idas3"; "libsundials-kinsol4"; "libsundials-nvecparallel-mpi4"; "libtbb2"; "libtrilinos-amesos-13.2"; "libtrilinos-aztecoo-13.2"; "libtrilinos-epetra-13.2"; "libtrilinos-epetraext-13.2"; "libtrilinos-ifpack-13.2"; "libtrilinos-kokkos-13.2"; "libtrilinos-ml-13.2"; "libtrilinos-teuchos-13.2"; "libtrilinos-zoltan-13.2"; "libumfpack5" }
+"mode" -> "apt"
+"version" -> "9.3.2-1~exp1ubuntu1"
+"url" -> "http://www.dealii.org/"
+)

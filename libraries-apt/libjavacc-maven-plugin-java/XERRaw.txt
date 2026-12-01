@@ -1,0 +1,7 @@
+(
+"target" -> "libjavacc-maven-plugin-java"
+"deps" -> { "libdoxia-core-java"; "libdoxia-sitetools-java"; "libmaven-reporting-api-java"; "libmaven-reporting-impl-java"; "libmaven3-core-java" }
+"mode" -> "apt"
+"version" -> "2.6-4"
+"url" -> "https://github.com/mojohaus/javacc-maven-plugin"
+)

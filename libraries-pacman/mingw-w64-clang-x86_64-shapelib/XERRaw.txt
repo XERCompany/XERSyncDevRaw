@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-shapelib"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.6.3-1"
+"url" -> "http://shapelib.maptools.org/"
+)

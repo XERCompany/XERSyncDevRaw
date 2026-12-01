@@ -1,0 +1,7 @@
+(
+"target" -> "libsynfig0a"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libc6"; "libcairo2"; "libfftw3-double3"; "libfontconfig1"; "libfreetype6"; "libgcc-s1"; "libglib2.0-0"; "libglibmm-2.4-1v5"; "libilmbase25"; "libjpeg8"; "libltdl7"; "libmagick++-6.q16-8"; "libmagickcore-6.q16-6"; "libmlt++7"; "libmng2"; "libopenexr25"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpng16-16"; "libsigc++-2.0-0v5"; "libstdc++6"; "libswscale5"; "libxml++2.6-2v5" }
+"mode" -> "apt"
+"version" -> "1.4.0+dfsg-2.1ubuntu2"
+"url" -> "http://www.synfig.org/"
+)

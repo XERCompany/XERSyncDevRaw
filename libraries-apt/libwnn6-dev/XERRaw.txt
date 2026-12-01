@@ -1,0 +1,7 @@
+(
+"target" -> "libwnn6-dev"
+"deps" -> { "libwnn6-1"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0-18"
+"url" -> "https://www.omronsoft.co.jp/SP/pcunix/sdk/index.html"
+)

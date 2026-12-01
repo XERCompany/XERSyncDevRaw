@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-table-perl"
+"deps" -> { "libtext-aligner-perl" }
+"mode" -> "apt"
+"version" -> "1.132-1"
+"url" -> "http://search.cpan.org/perldoc?Text::Table"
+)

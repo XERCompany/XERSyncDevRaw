@@ -1,0 +1,7 @@
+(
+"target" -> "libwebjars-locator-java"
+"deps" -> { "libjackson2-databind-java"; "libwebjars-locator-core-java" }
+"mode" -> "apt"
+"version" -> "0.32-1.1"
+"url" -> "http://webjars.org"
+)

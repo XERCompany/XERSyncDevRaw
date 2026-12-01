@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5kdegames-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4:21.12.3-1ubuntu1"
+"url" -> "https://games.kde.org/"
+)

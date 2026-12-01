@@ -1,0 +1,7 @@
+(
+"target" -> "libdmr0.1"
+"deps" -> { "libavcodec58"; "libavformat58"; "libavutil56"; "libffmpegthumbnailer4v5"; "libmpris-qt5-1"; "libmpv1"; "libpulse0"; "libqt5concurrent5"; "libc6"; "libdtkcore5"; "libdtkgui5"; "libdtkwidget5"; "libgcc-s1"; "libgl1"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libqt5network5"; "libqt5sql5"; "libqt5svg5"; "libqt5widgets5"; "libqt5x11extras5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.7.15-2"
+"url" -> "https://github.com/linuxdeepin/deepin-movie-reborn"
+)

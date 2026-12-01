@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6network6"
+"deps" -> { "libssl3"; "libbrotli1"; "libc6"; "libgcc-s1"; "libgssapi-krb5-2"; "libproxy1v5"; "libqt6core6"; "libqt6dbus6"; "libstdc++6"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "6.2.4+dfsg-2ubuntu1"
+"url" -> "https://www.qt.io/developers/"
+)

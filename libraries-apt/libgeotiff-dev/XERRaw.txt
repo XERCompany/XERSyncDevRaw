@@ -1,0 +1,7 @@
+(
+"target" -> "libgeotiff-dev"
+"deps" -> { "libgeotiff5"; "libjpeg-dev"; "libproj-dev"; "libtiff-dev" }
+"mode" -> "apt"
+"version" -> "1.7.0-2build1"
+"url" -> "https://geotiff.osgeo.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxlsxwriter-dev"
+"deps" -> { "libxlsxwriter4" }
+"mode" -> "apt"
+"version" -> "1.1.4-2build1"
+"url" -> "https://github.com/jmcnamara/libxlsxwriter"
+)

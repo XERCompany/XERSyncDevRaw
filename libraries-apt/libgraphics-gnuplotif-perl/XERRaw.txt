@@ -1,0 +1,7 @@
+(
+"target" -> "libgraphics-gnuplotif-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.8-1"
+"url" -> "https://metacpan.org/release/Graphics-GnuplotIF"
+)

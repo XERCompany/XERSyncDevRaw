@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-corrade"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2020.06-6"
+"url" -> "https://magnum.graphics/corrade/"
+)

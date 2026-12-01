@@ -1,0 +1,7 @@
+(
+"target" -> "libnini-cil-dev"
+"deps" -> { "libnini1.1-cil" }
+"mode" -> "apt"
+"version" -> "1.1.0+dfsg.2-5.1"
+"url" -> "http://nini.sourceforge.net"
+)

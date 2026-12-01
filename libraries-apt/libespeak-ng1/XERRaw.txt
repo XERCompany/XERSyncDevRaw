@@ -1,0 +1,7 @@
+(
+"target" -> "libespeak-ng1"
+"deps" -> { "libc6"; "libpcaudio0"; "libsonic0" }
+"mode" -> "apt"
+"version" -> "1.50+dfsg-10ubuntu0.1"
+"url" -> "https://github.com/espeak-ng/espeak-ng"
+)

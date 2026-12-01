@@ -1,0 +1,6 @@
+(
+"target" -> "librust-cast-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.3-2"
+)

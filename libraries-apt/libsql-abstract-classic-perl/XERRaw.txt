@@ -1,0 +1,7 @@
+(
+"target" -> "libsql-abstract-classic-perl"
+"deps" -> { "libmro-compat-perl"; "libscalar-list-utils-perl"; "libsql-abstract-perl" }
+"mode" -> "apt"
+"version" -> "1.91-2"
+"url" -> "https://metacpan.org/release/SQL-Abstract-Classic"
+)

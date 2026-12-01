@@ -1,0 +1,7 @@
+(
+"target" -> "libgcc-12-dev-amd64-cross"
+"deps" -> { "libgcc-s1-amd64-cross"; "libgomp1-amd64-cross"; "libitm1-amd64-cross"; "libatomic1-amd64-cross"; "libasan8-amd64-cross"; "liblsan0-amd64-cross"; "libtsan2-amd64-cross"; "libubsan1-amd64-cross"; "libquadmath0-amd64-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

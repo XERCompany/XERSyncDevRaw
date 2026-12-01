@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-old-locale-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.0.0.7-9build2"
+"url" -> "http://hackage.haskell.org/package/old-locale"
+)

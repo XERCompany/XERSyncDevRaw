@@ -1,0 +1,7 @@
+(
+"target" -> "libgphobos-11-dev-armhf-cross"
+"deps" -> { "libgphobos2-armhf-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-17ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

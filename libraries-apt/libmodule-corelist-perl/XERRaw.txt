@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-corelist-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.20220120-1"
+"url" -> "https://metacpan.org/release/Module-CoreList"
+)

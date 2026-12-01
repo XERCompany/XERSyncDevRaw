@@ -1,0 +1,7 @@
+(
+"target" -> "libsurefire-java"
+"deps" -> { "libcommons-io-java"; "libcommons-lang3-java"; "libdoxia-sitetools-java"; "libmaven-common-artifact-filters-java"; "libmaven-plugin-tools-java"; "libmaven-reporting-api-java"; "libmaven-reporting-impl-java"; "libmaven-shared-utils-java"; "libmaven3-core-java"; "libplexus-languages-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "2.22.3-1"
+"url" -> "http://maven.apache.org/surefire/"
+)

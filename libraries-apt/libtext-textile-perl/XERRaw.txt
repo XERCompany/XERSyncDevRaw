@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-textile-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.13-2"
+"url" -> "https://metacpan.org/release/Text-Textile"
+)

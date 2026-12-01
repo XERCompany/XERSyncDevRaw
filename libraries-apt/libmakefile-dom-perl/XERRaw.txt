@@ -1,0 +1,7 @@
+(
+"target" -> "libmakefile-dom-perl"
+"deps" -> { "libclone-perl"; "liblist-moreutils-perl"; "libparams-util-perl" }
+"mode" -> "apt"
+"version" -> "0.008-2"
+"url" -> "https://metacpan.org/release/Makefile-DOM"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjglobus-parent-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.1.0-8.1"
+"url" -> "https://github.com/jglobus/"
+)

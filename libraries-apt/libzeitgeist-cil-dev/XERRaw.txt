@@ -1,0 +1,7 @@
+(
+"target" -> "libzeitgeist-cil-dev"
+"deps" -> { "libzeitgeist0.8-cil" }
+"mode" -> "apt"
+"version" -> "0.8.0.0-5ubuntu1"
+"url" -> "https://launchpad.net/zeitgeist-sharp"
+)

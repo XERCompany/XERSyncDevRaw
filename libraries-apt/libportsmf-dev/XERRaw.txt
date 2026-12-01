@@ -1,0 +1,7 @@
+(
+"target" -> "libportsmf-dev"
+"deps" -> { "libportsmf0v5" }
+"mode" -> "apt"
+"version" -> "0.1~svn20101010-5ubuntu2"
+"url" -> "http://portmedia.sourceforge.net/"
+)

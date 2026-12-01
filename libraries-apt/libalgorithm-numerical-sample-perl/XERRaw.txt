@@ -1,0 +1,7 @@
+(
+"target" -> "libalgorithm-numerical-sample-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2010011201-2"
+"url" -> "https://metacpan.org/release/Algorithm-Numerical-Sample"
+)

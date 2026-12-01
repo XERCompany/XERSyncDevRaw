@@ -1,0 +1,7 @@
+(
+"target" -> "libtoolkit-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.2-2.1"
+"url" -> "https://metacpan.org/release/Toolkit"
+)

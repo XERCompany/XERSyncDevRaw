@@ -1,0 +1,7 @@
+(
+"target" -> "libkdb3-driver-postgresql"
+"deps" -> { "libkdb3-4abi1"; "libc6"; "libkf5coreaddons5"; "libpq5"; "libqt5core5a"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.2.0-5build1"
+"url" -> "https://community.kde.org/KDb"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libclucene-dev"
+"deps" -> { "libc6-dev"; "libclucene-contribs1v5"; "libclucene-core1v5" }
+"mode" -> "apt"
+"version" -> "2.3.3.4+dfsg-1ubuntu5"
+"url" -> "http://clucene.sourceforge.net"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "librust-linear-map+serde-impl-dev"
+"deps" -> { "librust-linear-map-dev" }
+"mode" -> "apt"
+"version" -> "1.2.0-2"
+)

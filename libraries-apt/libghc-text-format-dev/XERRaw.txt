@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-text-format-dev"
+"deps" -> { "libc6"; "libdouble-conversion3"; "libgmp10"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.3.2-4build2"
+"url" -> "https://github.com/bos/text-format"
+)

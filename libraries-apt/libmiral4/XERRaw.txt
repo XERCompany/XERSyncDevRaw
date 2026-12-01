@@ -1,0 +1,7 @@
+(
+"target" -> "libmiral4"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libmircommon8"; "libmircore1"; "libmirplatform23"; "libmirserver57"; "libstdc++6"; "libwayland-client0"; "libyaml-cpp0.7" }
+"mode" -> "apt"
+"version" -> "3.4.0.2.7.0-0ubuntu3"
+"url" -> "https://mir-server.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpgobject-type-json-perl"
+"deps" -> { "libjson-perl"; "libpgobject-perl" }
+"mode" -> "apt"
+"version" -> "2.000001-2"
+"url" -> "https://metacpan.org/release/PGObject-Type-JSON"
+)

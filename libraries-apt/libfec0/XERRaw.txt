@@ -1,0 +1,7 @@
+(
+"target" -> "libfec0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.0+20161003-4"
+"url" -> "https://github.com/quiet/libfec"
+)

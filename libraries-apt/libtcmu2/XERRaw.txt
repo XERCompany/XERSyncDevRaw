@@ -1,0 +1,7 @@
+(
+"target" -> "libtcmu2"
+"deps" -> { "libc6"; "libglib2.0-0"; "libnl-3-200"; "libnl-genl-3-200" }
+"mode" -> "apt"
+"version" -> "1.5.4-2"
+"url" -> "https://github.com/open-iscsi/tcmu-runner"
+)

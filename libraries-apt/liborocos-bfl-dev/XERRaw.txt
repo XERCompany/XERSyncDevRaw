@@ -1,0 +1,7 @@
+(
+"target" -> "liborocos-bfl-dev"
+"deps" -> { "liborocos-bfl0.8"; "libboost-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0-6"
+"url" -> "http://www.orocos.org/bfl"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libipaddr-ocaml"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.2.0-1build2"
+"url" -> "https://github.com/mirage/ocaml-ipaddr"
+)

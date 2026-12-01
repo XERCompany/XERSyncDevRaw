@@ -1,0 +1,6 @@
+(
+"target" -> "librust-roxmltree-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.3-1"
+)

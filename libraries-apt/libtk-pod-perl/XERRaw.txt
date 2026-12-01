@@ -1,0 +1,7 @@
+(
+"target" -> "libtk-pod-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9943-1"
+"url" -> "https://metacpan.org/release/Tk-Pod"
+)

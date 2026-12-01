@@ -1,0 +1,7 @@
+(
+"target" -> "liblorenef77-debian1"
+"deps" -> { "libc6"; "libgcc-s1"; "libgfortran5"; "liblapack3"; "libpgplot0" }
+"mode" -> "apt"
+"version" -> "0.0.0~cvs20161116+dfsg-1ubuntu9"
+"url" -> "http://www.lorene.obspm.fr/"
+)

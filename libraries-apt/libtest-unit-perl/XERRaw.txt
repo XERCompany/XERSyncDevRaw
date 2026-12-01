@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-unit-perl"
+"deps" -> { "libclass-inner-perl"; "libdevel-symdump-perl"; "liberror-perl" }
+"mode" -> "apt"
+"version" -> "0.25-5"
+"url" -> "https://metacpan.org/release/Test-Unit"
+)

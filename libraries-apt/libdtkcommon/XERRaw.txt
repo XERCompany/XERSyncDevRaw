@@ -1,0 +1,7 @@
+(
+"target" -> "libdtkcommon"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.5.20-1"
+"url" -> "https://github.com/linuxdeepin/dtkcommon"
+)

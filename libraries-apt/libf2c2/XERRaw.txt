@@ -1,0 +1,7 @@
+(
+"target" -> "libf2c2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "20140711-1"
+"url" -> "https://www.netlib.org/f2c/index.html"
+)

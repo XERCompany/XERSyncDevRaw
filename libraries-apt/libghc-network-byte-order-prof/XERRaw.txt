@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-network-byte-order-prof"
+"deps" -> { "libghc-network-byte-order-dev" }
+"mode" -> "apt"
+"version" -> "0.1.5-1build2"
+)

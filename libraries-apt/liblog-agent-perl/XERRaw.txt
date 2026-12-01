@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-agent-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.005-1"
+"url" -> "https://metacpan.org/release/Log-Agent"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-mboxparser-perl"
+"deps" -> { "libmime-tools-perl" }
+"mode" -> "apt"
+"version" -> "0.55-4.1"
+"url" -> "https://metacpan.org/release/Mail-MboxParser/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmaxmind-db-reader-perl"
+"deps" -> { "libdata-ieee754-perl"; "libdata-printer-perl"; "libdata-validate-ip-perl"; "libdatetime-perl"; "liblist-allutils-perl"; "libmaxmind-db-common-perl"; "libmodule-implementation-perl"; "libmoo-perl"; "libmoox-strictconstructor-perl"; "libnamespace-autoclean-perl"; "librole-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.000014-1"
+"url" -> "https://metacpan.org/release/MaxMind-DB-Reader"
+)

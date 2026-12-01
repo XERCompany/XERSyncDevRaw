@@ -1,0 +1,7 @@
+(
+"target" -> "librsync2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.3.2-1ubuntu1"
+"url" -> "https://github.com/librsync/librsync"
+)

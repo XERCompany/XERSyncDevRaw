@@ -1,0 +1,6 @@
+(
+"target" -> "libmutter-10-0"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo-gobject2"; "libcairo2"; "libcanberra0"; "libdrm2"; "libegl1"; "libfontconfig1"; "libfribidi0"; "libgbm1"; "libgdk-pixbuf-2.0-0"; "libgl1"; "libglib2.0-0"; "libgnome-desktop-3-19"; "libgraphene-1.0-0"; "libgtk-3-0"; "libgudev-1.0-0"; "libice6"; "libinput10"; "libjson-glib-1.0-0"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libpangoft2-1.0-0"; "libpipewire-0.3-0"; "libsm6"; "libstartup-notification0"; "libsystemd0"; "libudev1"; "libwacom9"; "libwayland-server0"; "libx11-6"; "libx11-xcb1"; "libxau6"; "libxcb-randr0"; "libxcb-res0"; "libxcb1"; "libxcomposite1"; "libxcursor1"; "libxdamage1"; "libxext6"; "libxfixes3"; "libxi6"; "libxinerama1"; "libxkbcommon-x11-0"; "libxkbcommon0"; "libxkbfile1"; "libxrandr2"; "libxtst6" }
+"mode" -> "apt"
+"version" -> "42.9-0ubuntu9"
+)

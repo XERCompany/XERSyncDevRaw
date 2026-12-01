@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlb-tests"
+"deps" -> { "libxmlb2"; "libc6"; "libglib2.0-0"; "liblzma5" }
+"mode" -> "apt"
+"version" -> "0.3.6-2build1"
+"url" -> "https://github.com/hughsie/libxmlb"
+)

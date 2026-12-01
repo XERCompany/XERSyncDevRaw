@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-ip-minimal-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.06-1.1"
+"url" -> "http://search.cpan.org/dist/Net-IP-Minimal/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxineliboutput-fbfe"
+"deps" -> { "libc6"; "libjpeg8"; "libxine2"; "libxine2-xvdr"; "libxine2-console" }
+"mode" -> "apt"
+"version" -> "2.2.0+git20211212-2.1"
+"url" -> "http://sourceforge.net/projects/xineliboutput"
+)

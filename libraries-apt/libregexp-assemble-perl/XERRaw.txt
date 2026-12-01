@@ -1,0 +1,7 @@
+(
+"target" -> "libregexp-assemble-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.36-1.1"
+"url" -> "https://metacpan.org/release/Regexp-Assemble"
+)

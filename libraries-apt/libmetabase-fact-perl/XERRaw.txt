@@ -1,0 +1,7 @@
+(
+"target" -> "libmetabase-fact-perl"
+"deps" -> { "libio-prompt-tiny-perl"; "libcpan-distnameinfo-perl"; "libdata-guid-perl"; "libjson-maybexs-perl" }
+"mode" -> "apt"
+"version" -> "0.025-2"
+"url" -> "https://metacpan.org/release/Metabase-Fact"
+)

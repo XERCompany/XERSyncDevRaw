@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-jwt-perl"
+"deps" -> { "libcryptx-perl"; "libjson-perl" }
+"mode" -> "apt"
+"version" -> "0.034-1"
+"url" -> "https://metacpan.org/release/Crypt-JWT"
+)

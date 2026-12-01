@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sed"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.9-1"
+"url" -> "https://www.gnu.org/software/sed/"
+)

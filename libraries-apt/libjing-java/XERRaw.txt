@@ -1,0 +1,7 @@
+(
+"target" -> "libjing-java"
+"deps" -> { "libsaxon-java"; "libsaxonhe-java"; "libxerces2-java"; "libxalan2-java"; "libisorelax-java" }
+"mode" -> "apt"
+"version" -> "20181222+dfsg2-6"
+"url" -> "https://github.com/relaxng/jing-trang"
+)

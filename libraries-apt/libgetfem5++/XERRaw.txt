@@ -1,0 +1,7 @@
+(
+"target" -> "libgetfem5++"
+"deps" -> { "libblas3"; "libc6"; "libgcc-s1"; "libmumps-seq-5.4"; "libqhull8.0"; "libstdc++6"; "libsuperlu5" }
+"mode" -> "apt"
+"version" -> "5.3+dfsg1-4ubuntu1"
+"url" -> "http://getfem.org/"
+)

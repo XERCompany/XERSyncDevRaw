@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-js-jquery-dev"
+"deps" -> { "libghc-js-jquery-data"; "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "3.3.1-3build2"
+"url" -> "https://github.com/ndmitchell/js-jquery#readme"
+)

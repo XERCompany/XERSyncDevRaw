@@ -1,0 +1,7 @@
+(
+"target" -> "libelk0"
+"deps" -> { "libc6"; "libelf1"; "libx11-6"; "libxt6" }
+"mode" -> "apt"
+"version" -> "3.99.8-4.2build1"
+"url" -> "http://sam.zoy.org/elk/"
+)

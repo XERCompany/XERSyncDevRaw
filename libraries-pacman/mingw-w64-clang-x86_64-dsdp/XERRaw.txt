@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-dsdp"
+"deps" -> { "mingw-w64-clang-x86_64-openblas" }
+"mode" -> "pacman"
+"version" -> "5.8-6"
+"url" -> "https://www.mcs.anl.gov/hs/software/DSDP"
+)

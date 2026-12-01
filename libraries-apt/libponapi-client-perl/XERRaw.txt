@@ -1,0 +1,7 @@
+(
+"target" -> "libponapi-client-perl"
+"deps" -> { "libhijk-perl"; "libjson-maybexs-perl"; "libmoose-perl"; "liburi-perl"; "libyahc-perl" }
+"mode" -> "apt"
+"version" -> "0.002012-1"
+"url" -> "https://metacpan.org/release/PONAPI-Client"
+)

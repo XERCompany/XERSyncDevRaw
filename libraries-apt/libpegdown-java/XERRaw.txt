@@ -1,0 +1,7 @@
+(
+"target" -> "libpegdown-java"
+"deps" -> { "libparboiled-java" }
+"mode" -> "apt"
+"version" -> "1.6.0-1.1"
+"url" -> "http://pegdown.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcheese-gtk25"
+"deps" -> { "libc6"; "libcairo2"; "libcanberra-gtk3-0"; "libcheese8"; "libclutter-1.0-0"; "libclutter-gtk-1.0-0"; "libcogl20"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "41.1-1build1"
+"url" -> "https://wiki.gnome.org/Apps/Cheese"
+)

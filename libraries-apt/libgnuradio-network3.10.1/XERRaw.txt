@@ -1,0 +1,7 @@
+(
+"target" -> "libgnuradio-network3.10.1"
+"deps" -> { "libboost-thread1.74.0"; "libc6"; "libfmt8"; "libgcc-s1"; "libgnuradio-pmt3.10.1"; "libgnuradio-runtime3.10.1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.10.1.1-2"
+"url" -> "https://www.gnuradio.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdancer-session-memcached-perl"
+"deps" -> { "libcache-memcached-perl"; "libdancer-perl" }
+"mode" -> "apt"
+"version" -> "0.2020-2.1"
+"url" -> "https://metacpan.org/release/Dancer-Session-Memcached"
+)

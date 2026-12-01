@@ -1,0 +1,7 @@
+(
+"target" -> "libstatgrab-dev"
+"deps" -> { "libstatgrab10" }
+"mode" -> "apt"
+"version" -> "0.92.1-1build1"
+"url" -> "https://libstatgrab.org"
+)

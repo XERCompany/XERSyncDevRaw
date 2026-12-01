@@ -1,0 +1,7 @@
+(
+"target" -> "lib64go-11-dev-powerpc-cross"
+"deps" -> { "lib64gcc-11-dev-powerpc-cross"; "lib64go19-powerpc-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-17ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

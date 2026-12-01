@@ -1,0 +1,7 @@
+(
+"target" -> "libswami1"
+"deps" -> { "libc6"; "libglib2.0-0"; "libinstpatch-1.0-2" }
+"mode" -> "apt"
+"version" -> "2.2.2-1build1"
+"url" -> "https://github.com/swami/swami"
+)

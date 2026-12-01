@@ -1,0 +1,7 @@
+(
+"target" -> "libmysqlclient21"
+"deps" -> { "libc6"; "libgcc-s1"; "libssl3"; "libstdc++6"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "8.0.46-0ubuntu0.22.04.5"
+"url" -> "http://dev.mysql.com/"
+)

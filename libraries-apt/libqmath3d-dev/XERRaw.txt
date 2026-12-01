@@ -1,0 +1,7 @@
+(
+"target" -> "libqmath3d-dev"
+"deps" -> { "libqmath3d1" }
+"mode" -> "apt"
+"version" -> "0~1.0-4"
+"url" -> "https://github.com/vpicaver/QMath3d"
+)

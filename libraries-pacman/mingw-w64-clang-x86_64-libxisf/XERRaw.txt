@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libxisf"
+"deps" -> { "mingw-w64-clang-x86_64-lz4"; "mingw-w64-clang-x86_64-pugixml"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "0.2.17-1"
+"url" -> "https://gitea.nouspiro.space/nou/libXISF"
+)

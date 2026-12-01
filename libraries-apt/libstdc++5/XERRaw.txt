@@ -1,0 +1,6 @@
+(
+"target" -> "libstdc++5"
+"deps" -> { "libc6"; "libgcc-s1" }
+"mode" -> "apt"
+"version" -> "1:3.3.6-30ubuntu2"
+)

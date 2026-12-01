@@ -1,0 +1,7 @@
+(
+"target" -> "libimgui-dev"
+"deps" -> { "libstb-dev" }
+"mode" -> "apt"
+"version" -> "1.86+ds-1build1"
+"url" -> "https://github.com/ocornut/imgui"
+)

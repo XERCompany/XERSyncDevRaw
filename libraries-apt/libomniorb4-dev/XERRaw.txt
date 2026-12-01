@@ -1,0 +1,7 @@
+(
+"target" -> "libomniorb4-dev"
+"deps" -> { "libomniorb4-2"; "libomnithread4-dev"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "4.2.5-1"
+"url" -> "http://omniorb.sourceforge.net"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libeiskaltdcpp2.4"
+"deps" -> { "libbz2-1.0"; "libc6"; "libgcc-s1"; "libidn12"; "liblua5.2-0"; "libminiupnpc17"; "libpcrecpp0v5"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.4.2-1build2"
+"url" -> "https://github.com/eiskaltdcpp/eiskaltdcpp"
+)

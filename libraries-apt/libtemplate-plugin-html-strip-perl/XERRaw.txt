@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-html-strip-perl"
+"deps" -> { "libhtml-strip-perl"; "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "0.01-2"
+"url" -> "https://metacpan.org/release/Template-Plugin-HTML-Strip"
+)

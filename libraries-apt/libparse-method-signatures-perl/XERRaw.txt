@@ -1,0 +1,7 @@
+(
+"target" -> "libparse-method-signatures-perl"
+"deps" -> { "libclass-load-perl"; "liblist-moreutils-perl"; "libmoose-perl"; "libmoosex-traits-perl"; "libmoosex-types-perl"; "libmoosex-types-structured-perl"; "libnamespace-clean-perl"; "libppi-perl" }
+"mode" -> "apt"
+"version" -> "1.003019-1"
+"url" -> "https://metacpan.org/release/Parse-Method-Signatures"
+)

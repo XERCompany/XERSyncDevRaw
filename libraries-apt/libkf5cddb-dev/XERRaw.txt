@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5cddb-dev"
+"deps" -> { "libkf5cddb5" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://invent.kde.org/multimedia/libkcddb"
+)

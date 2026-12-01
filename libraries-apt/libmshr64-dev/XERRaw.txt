@@ -1,0 +1,7 @@
+(
+"target" -> "libmshr64-dev"
+"deps" -> { "libmshr64-2019.2"; "libmshr-dev-common"; "libdolfin64-dev" }
+"mode" -> "apt"
+"version" -> "2019.2.0~git20200924.c27eb18+dfsg1-7build1"
+"url" -> "http://fenicsproject.org"
+)

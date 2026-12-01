@@ -1,0 +1,7 @@
+(
+"target" -> "libclassycle-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.2-1.1"
+"url" -> "http://classycle.sourceforge.net/"
+)

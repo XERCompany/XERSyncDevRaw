@@ -1,0 +1,6 @@
+(
+"target" -> "librust-quote+proc-macro-dev"
+"deps" -> { "librust-quote-dev" }
+"mode" -> "apt"
+"version" -> "1.0.9-1"
+)

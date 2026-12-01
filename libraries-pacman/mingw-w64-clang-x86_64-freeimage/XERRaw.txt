@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-freeimage"
+"deps" -> { "mingw-w64-clang-x86_64-imath"; "mingw-w64-clang-x86_64-jxrlib"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-libraw"; "mingw-w64-clang-x86_64-libwebp"; "mingw-w64-clang-x86_64-openjpeg2"; "mingw-w64-clang-x86_64-openexr" }
+"mode" -> "pacman"
+"version" -> "3.18.0-19"
+"url" -> "https://freeimage.sourceforge.io/"
+)

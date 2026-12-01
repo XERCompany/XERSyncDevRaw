@@ -1,0 +1,6 @@
+(
+"target" -> "librust-mdl-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.4-1"
+)

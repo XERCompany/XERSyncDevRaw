@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-database-perl"
+"deps" -> { "libdbi-perl"; "libfile-homedir-perl"; "libyaml-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.113-2"
+"url" -> "https://metacpan.org/release/Test-Database"
+)

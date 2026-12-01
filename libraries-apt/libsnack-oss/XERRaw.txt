@@ -1,0 +1,7 @@
+(
+"target" -> "libsnack-oss"
+"deps" -> { "libc6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "2.2.10.20090623-dfsg-10"
+"url" -> "http://pdqi.com/w/pw/pdqi/Wize/Snack"
+)

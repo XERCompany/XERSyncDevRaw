@@ -1,0 +1,7 @@
+(
+"target" -> "libpixman-1-dev"
+"deps" -> { "libpixman-1-0" }
+"mode" -> "apt"
+"version" -> "0.40.0-1ubuntu0.22.04.1"
+"url" -> "http://pixman.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsqljet-java"
+"deps" -> { "libantlr3-runtime-java" }
+"mode" -> "apt"
+"version" -> "1.1.10-2"
+"url" -> "http://sqljet.com"
+)

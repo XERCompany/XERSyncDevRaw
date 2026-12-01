@@ -1,0 +1,7 @@
+(
+"target" -> "libweupnp-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.4-3"
+"url" -> "https://github.com/bitletorg/weupnp"
+)

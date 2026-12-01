@@ -1,0 +1,7 @@
+(
+"target" -> "libhtmlcxx-dev"
+"deps" -> { "libcss-parser-pp0v5"; "libcss-parser0"; "libhtmlcxx3v5"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.87-2"
+"url" -> "http://htmlcxx.sourceforge.net/"
+)

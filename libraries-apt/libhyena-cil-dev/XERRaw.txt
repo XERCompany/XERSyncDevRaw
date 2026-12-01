@@ -1,0 +1,7 @@
+(
+"target" -> "libhyena-cil-dev"
+"deps" -> { "libhyena-cil" }
+"mode" -> "apt"
+"version" -> "0.5-4.1"
+"url" -> "http://live.gnome.org/Hyena"
+)

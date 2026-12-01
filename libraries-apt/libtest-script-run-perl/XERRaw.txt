@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-script-run-perl"
+"deps" -> { "libtest-exception-perl"; "libipc-run3-perl" }
+"mode" -> "apt"
+"version" -> "0.08-2"
+"url" -> "https://metacpan.org/release/Test-Script-Run"
+)

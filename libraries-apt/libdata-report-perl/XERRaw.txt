@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-report-perl"
+"deps" -> { "libhtml-parser-perl"; "libtext-csv-perl" }
+"mode" -> "apt"
+"version" -> "1.001-1"
+"url" -> "https://metacpan.org/release/Data-Report"
+)

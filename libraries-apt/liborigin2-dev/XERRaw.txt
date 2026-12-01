@@ -1,0 +1,7 @@
+(
+"target" -> "liborigin2-dev"
+"deps" -> { "liborigin2-1v5"; "libboost-date-time-dev" }
+"mode" -> "apt"
+"version" -> "2:20110117-6"
+"url" -> "https://web.archive.org/web/20120522220251/http://soft.proindependent.com/liborigin2/"
+)

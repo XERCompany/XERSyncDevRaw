@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-messagepack-stream-perl"
+"deps" -> { "libc6"; "libmsgpackc2"; "libdata-messagepack-perl" }
+"mode" -> "apt"
+"version" -> "1.05+ds-1build1"
+"url" -> "https://metacpan.org/release/Data-MessagePack-Stream"
+)

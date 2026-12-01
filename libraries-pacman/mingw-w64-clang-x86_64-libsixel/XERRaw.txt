@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libsixel"
+"deps" -> { "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-gdk-pixbuf2" }
+"mode" -> "pacman"
+"version" -> "1.8.7_r2-1"
+"url" -> "https://github.com/saitoha/libsixel"
+)

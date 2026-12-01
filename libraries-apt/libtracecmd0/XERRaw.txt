@@ -1,0 +1,6 @@
+(
+"target" -> "libtracecmd0"
+"deps" -> { "libc6"; "libtraceevent1"; "libtracefs1" }
+"mode" -> "apt"
+"version" -> "2.9.6-2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-mage-perl"
+"deps" -> { "libtie-ixhash-perl" }
+"mode" -> "apt"
+"version" -> "20030502.3-6"
+"url" -> "http://mged.sourceforge.net/"
+)

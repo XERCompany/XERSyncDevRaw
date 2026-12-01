@@ -1,0 +1,7 @@
+(
+"target" -> "libgcc-12-dev-armel-cross"
+"deps" -> { "libgcc-s1-armel-cross"; "libgomp1-armel-cross"; "libatomic1-armel-cross"; "libasan8-armel-cross"; "libubsan1-armel-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

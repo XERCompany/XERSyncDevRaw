@@ -1,0 +1,7 @@
+(
+"target" -> "libwww-shorten-simple-perl"
+"deps" -> { "libwww-shorten-perl" }
+"mode" -> "apt"
+"version" -> "0.02-1"
+"url" -> "http://search.cpan.org/dist/WWW-Shorten-Simple/"
+)

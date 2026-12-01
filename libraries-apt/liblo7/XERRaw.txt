@@ -1,0 +1,7 @@
+(
+"target" -> "liblo7"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.31-1"
+"url" -> "https://github.com/radarsat1/liblo"
+)

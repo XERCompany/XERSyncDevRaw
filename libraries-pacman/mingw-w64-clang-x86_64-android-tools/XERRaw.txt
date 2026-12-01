@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-android-tools"
+"deps" -> { "mingw-w64-clang-x86_64-brotli"; "mingw-w64-clang-x86_64-fmt"; "mingw-w64-clang-x86_64-lz4"; "mingw-w64-clang-x86_64-pcre2"; "mingw-w64-clang-x86_64-protobuf"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "37.0.0-2"
+"url" -> "http://tools.android.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsys-sigaction-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.23-1.1"
+"url" -> "https://metacpan.org/release/Sys-SigAction"
+)

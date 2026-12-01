@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libshout"
+"deps" -> { "mingw-w64-clang-x86_64-libvorbis"; "mingw-w64-clang-x86_64-libtheora"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-speex"; "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "2.4.6-8"
+"url" -> "https://www.icecast.org/"
+)

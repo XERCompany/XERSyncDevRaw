@@ -1,0 +1,7 @@
+(
+"target" -> "libmono-fuse-cil"
+"deps" -> { "libc6"; "libfuse2"; "libmono-corlib4.5-cil"; "libmono-posix4.0-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "0.4.2+dfsg-4.1"
+"url" -> "http://www.jprl.com/Projects/mono-fuse/"
+)

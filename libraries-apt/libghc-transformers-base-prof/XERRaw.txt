@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-transformers-base-prof"
+"deps" -> { "libghc-transformers-base-dev" }
+"mode" -> "apt"
+"version" -> "0.4.5.2-3build2"
+"url" -> "https://github.com/mvv/transformers-base"
+)

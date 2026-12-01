@@ -1,0 +1,7 @@
+(
+"target" -> "librust-webbrowser-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.2-2"
+"url" -> "https://github.com/amodm/webbrowser-rs"
+)

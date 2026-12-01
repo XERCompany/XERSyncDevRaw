@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-vue-router"
+"deps" -> { "libjs-vue" }
+"mode" -> "apt"
+"version" -> "3.5.3~ds-1"
+"url" -> "https://github.com/vuejs/vue-router#readme"
+)

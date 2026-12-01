@@ -1,0 +1,7 @@
+(
+"target" -> "liblmdb-file-perl"
+"deps" -> { "libc6"; "liblmdb0" }
+"mode" -> "apt"
+"version" -> "0.12-4build1"
+"url" -> "https://metacpan.org/release/LMDB_File"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsis-base-java"
+"deps" -> { "libcommons-io-java"; "libsis-base-jni" }
+"mode" -> "apt"
+"version" -> "18.09~pre1+git20180928.45fbd31+dfsg-3"
+"url" -> "https://sissource.ethz.ch/sispub/base"
+)

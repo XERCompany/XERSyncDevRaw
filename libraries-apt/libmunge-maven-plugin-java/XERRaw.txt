@@ -1,0 +1,7 @@
+(
+"target" -> "libmunge-maven-plugin-java"
+"deps" -> { "libmaven3-core-java" }
+"mode" -> "apt"
+"version" -> "1.0-2"
+"url" -> "http://sonatype.github.com/munge-maven-plugin/"
+)

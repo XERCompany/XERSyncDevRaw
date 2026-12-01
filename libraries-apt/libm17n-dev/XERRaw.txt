@@ -1,0 +1,7 @@
+(
+"target" -> "libm17n-dev"
+"deps" -> { "libm17n-0"; "libthai-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "1.8.0-4"
+"url" -> "http://www.nongnu.org/m17n/"
+)

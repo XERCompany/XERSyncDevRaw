@@ -1,0 +1,7 @@
+(
+"target" -> "libio-socket-ssl-perl"
+"deps" -> { "libnet-ssleay-perl" }
+"mode" -> "apt"
+"version" -> "2.074-2"
+"url" -> "https://metacpan.org/release/IO-Socket-SSL"
+)

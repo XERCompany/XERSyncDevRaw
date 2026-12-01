@@ -1,0 +1,7 @@
+(
+"target" -> "libtsk19"
+"deps" -> { "libafflib0v5"; "libc6"; "libewf2"; "libgcc-s1"; "libsqlite3-0"; "libstdc++6"; "libvhdi1"; "libvmdk1" }
+"mode" -> "apt"
+"version" -> "4.11.1+dfsg-1"
+"url" -> "http://www.sleuthkit.org/sleuthkit"
+)

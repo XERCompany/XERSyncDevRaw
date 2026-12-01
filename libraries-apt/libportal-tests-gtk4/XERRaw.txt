@@ -1,0 +1,7 @@
+(
+"target" -> "libportal-tests-gtk4"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6-2"
+"url" -> "https://github.com/flatpak/libportal"
+)

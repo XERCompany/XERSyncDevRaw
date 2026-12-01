@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tuxpaint-docs"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.9.35-5"
+"url" -> "https://tuxpaint.org/"
+)

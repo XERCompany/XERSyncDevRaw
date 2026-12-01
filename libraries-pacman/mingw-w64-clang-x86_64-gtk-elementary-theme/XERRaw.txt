@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gtk-elementary-theme"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "8.2.2-1"
+"url" -> "https://github.com/elementary/stylesheet"
+)

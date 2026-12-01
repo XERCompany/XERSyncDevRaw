@@ -1,0 +1,7 @@
+(
+"target" -> "liblv2dynparam1-dev"
+"deps" -> { "liblv2dynparamhost1-1"; "liblv2dynparamplugin1-0" }
+"mode" -> "apt"
+"version" -> "2-6.1"
+"url" -> "http://download.gna.org/lv2dynparam/"
+)

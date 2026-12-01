@@ -1,0 +1,7 @@
+(
+"target" -> "libvisp-mbt3.5"
+"deps" -> { "libc6"; "libcoin80c"; "libgcc-s1"; "libogre-1.9.0v5"; "libopencv-core4.5d"; "libstdc++6"; "libvisp-ar3.5"; "libvisp-core3.5"; "libvisp-gui3.5"; "libvisp-io3.5"; "libvisp-klt3.5"; "libvisp-me3.5"; "libvisp-vision3.5"; "libvisp-visual-features3.5" }
+"mode" -> "apt"
+"version" -> "3.5.0-2"
+"url" -> "https://visp.inria.fr"
+)

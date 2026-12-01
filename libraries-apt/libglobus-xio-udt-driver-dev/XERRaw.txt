@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-xio-udt-driver-dev"
+"deps" -> { "libglobus-xio-udt-driver"; "libglobus-common-dev"; "libglobus-xio-dev" }
+"mode" -> "apt"
+"version" -> "2.3-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

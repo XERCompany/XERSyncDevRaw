@@ -1,0 +1,7 @@
+(
+"target" -> "libsgmls-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.03ii-36"
+"url" -> "http://search.cpan.org/dist/SGMLSpm/"
+)

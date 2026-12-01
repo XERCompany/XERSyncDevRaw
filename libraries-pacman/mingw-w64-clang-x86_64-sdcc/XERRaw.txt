@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-sdcc"
+"deps" -> { "mingw-w64-clang-x86_64-gputils"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "4.6.0-1"
+"url" -> "https://sdcc.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pretty-show-prof"
+"deps" -> { "libghc-pretty-show-dev" }
+"mode" -> "apt"
+"version" -> "1.10-1build3.1"
+"url" -> "http://wiki.github.com/yav/pretty-show"
+)

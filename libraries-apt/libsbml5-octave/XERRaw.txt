@@ -1,0 +1,7 @@
+(
+"target" -> "libsbml5-octave"
+"deps" -> { "libc6"; "libgcc-s1"; "libsbml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.19.0+dfsg-1ubuntu2"
+"url" -> "http://www.sbml.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsollya-dev"
+"deps" -> { "libsollya7"; "libgmp-dev"; "libmpfr-dev"; "libmpfi-dev"; "libfplll-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "7.0+ds-5"
+"url" -> "https://www.sollya.org/"
+)

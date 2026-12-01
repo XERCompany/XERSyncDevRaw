@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5messageviewer5abi5"
+"deps" -> { "libc6"; "libgcc-s1"; "libgpgmepp6"; "libgrantlee-templates5"; "libkf5akonadicontact5abi1"; "libkf5akonadicore-bin"; "libkf5akonadicore5abi2"; "libkf5akonadimime5"; "libkf5codecs5"; "libkf5configcore5"; "libkf5configgui5"; "libkf5configwidgets5"; "libkf5contacts5"; "libkf5coreaddons5"; "libkf5grantleetheme-plugins"; "libkf5grantleetheme5"; "libkf5gravatar5abi2"; "libkf5i18n5"; "libkf5iconthemes5"; "libkf5identitymanagement5abi1"; "libkf5itemviews5"; "libkf5jobwidgets5"; "libkf5kiocore5"; "libkf5kiofilewidgets5"; "libkf5kiogui5"; "libkf5kiowidgets5"; "libkf5libkleo5abi1"; "libkf5mailtransportakonadi5"; "libkf5mbox5"; "libkf5messagecore5abi2"; "libkf5mime5abi2"; "libkf5mimetreeparser5abi3"; "libkf5pimcommon-plugins"; "libkf5pimcommon5abi3"; "libkf5pimtextedit5abi3"; "libkf5service-bin"; "libkf5service5"; "libkf5syntaxhighlighting5"; "libkf5webengineviewer5abi3"; "libkf5widgetsaddons5"; "libkf5xmlgui5"; "libqca-qt5-2"; "libqgpgme7"; "libqt5core5a"; "libqt5gui5"; "libqt5network5"; "libqt5printsupport5"; "libqt5webenginecore5"; "libqt5webenginewidgets5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://pim.kde.org/"
+)

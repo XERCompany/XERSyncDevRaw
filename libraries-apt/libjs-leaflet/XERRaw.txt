@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-leaflet"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.7.1~dfsg-6"
+"url" -> "https://leafletjs.com/"
+)

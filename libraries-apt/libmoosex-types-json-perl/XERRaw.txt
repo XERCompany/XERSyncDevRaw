@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-types-json-perl"
+"deps" -> { "libjson-perl"; "libmoose-perl"; "libmoosex-types-perl" }
+"mode" -> "apt"
+"version" -> "1.01-1"
+"url" -> "https://metacpan.org/release/MooseX-Types-JSON"
+)

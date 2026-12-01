@@ -1,0 +1,7 @@
+(
+"target" -> "libbio-featureio-perl"
+"deps" -> { "libbio-perl-perl"; "libscalar-list-utils-perl"; "libtree-dagnode-perl"; "liburi-perl"; "libxml-dom-perl"; "libxml-dom-xpath-perl" }
+"mode" -> "apt"
+"version" -> "1.6.905-2"
+"url" -> "https://metacpan.org/release/Bio-FeatureIO"
+)

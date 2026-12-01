@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libmicrodns"
+"deps" -> { "mingw-w64-clang-x86_64-libtasn1" }
+"mode" -> "pacman"
+"version" -> "0.2.0-4"
+"url" -> "https://github.com/videolabs/libmicrodns"
+)

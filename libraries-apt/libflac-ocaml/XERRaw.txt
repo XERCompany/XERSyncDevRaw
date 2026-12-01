@@ -1,0 +1,7 @@
+(
+"target" -> "libflac-ocaml"
+"deps" -> { "libc6"; "libflac8"; "libogg0" }
+"mode" -> "apt"
+"version" -> "0.3.0-1build1"
+"url" -> "https://github.com/savonet/ocaml-flac"
+)

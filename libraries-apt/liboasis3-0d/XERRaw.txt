@@ -1,0 +1,7 @@
+(
+"target" -> "liboasis3-0d"
+"deps" -> { "libc6"; "libnetcdf19"; "libnetcdff7" }
+"mode" -> "apt"
+"version" -> "3.mct+dfsg.121022-16build1"
+"url" -> "https://www.prism.enes.org/PAEs/coupling_IO/software_OASIS3.php"
+)

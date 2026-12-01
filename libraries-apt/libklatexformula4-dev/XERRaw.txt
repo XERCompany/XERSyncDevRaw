@@ -1,0 +1,7 @@
+(
+"target" -> "libklatexformula4-dev"
+"deps" -> { "libklatexformula4"; "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.1.0-1"
+"url" -> "https://klatexformula.sourceforge.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-jfeed"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "12-3"
+"url" -> "http://hovinne.com/articles/jfeed-jquery-rss-atom-feed-parser-plugin"
+)

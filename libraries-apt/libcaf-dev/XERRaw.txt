@@ -1,0 +1,7 @@
+(
+"target" -> "libcaf-dev"
+"deps" -> { "libcaf-core0.17"; "libcaf-io0.17"; "libcaf-openssl0.17" }
+"mode" -> "apt"
+"version" -> "0.17.6-2.1"
+"url" -> "http://www.actor-framework.org/"
+)

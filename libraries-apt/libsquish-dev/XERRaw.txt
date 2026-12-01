@@ -1,0 +1,7 @@
+(
+"target" -> "libsquish-dev"
+"deps" -> { "libsquish0" }
+"mode" -> "apt"
+"version" -> "1.15-1build1"
+"url" -> "https://sourceforge.net/projects/libsquish"
+)

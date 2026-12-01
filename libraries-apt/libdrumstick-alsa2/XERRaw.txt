@@ -1,0 +1,7 @@
+(
+"target" -> "libdrumstick-alsa2"
+"deps" -> { "libasound2"; "libc6"; "libgcc-s1"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.5.1-1"
+"url" -> "http://drumstick.sourceforge.net/"
+)

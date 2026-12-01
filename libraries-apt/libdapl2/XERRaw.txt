@@ -1,0 +1,7 @@
+(
+"target" -> "libdapl2"
+"deps" -> { "libc6"; "libibverbs1"; "librdmacm1" }
+"mode" -> "apt"
+"version" -> "2.1.10.1.f1e05b7a-3"
+"url" -> "https://www.openfabrics.org/downloads/dapl/"
+)

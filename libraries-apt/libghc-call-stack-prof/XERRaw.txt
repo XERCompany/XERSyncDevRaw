@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-call-stack-prof"
+"deps" -> { "libghc-call-stack-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0-1build2"
+"url" -> "https://github.com/sol/call-stack#readme"
+)

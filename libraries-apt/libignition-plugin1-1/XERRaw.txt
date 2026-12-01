@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-plugin1-1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.2.1+ds-1"
+"url" -> "http://ignitionrobotics.org/libs/plugin"
+)

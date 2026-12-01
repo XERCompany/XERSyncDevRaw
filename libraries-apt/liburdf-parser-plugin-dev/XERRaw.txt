@@ -1,0 +1,7 @@
+(
+"target" -> "liburdf-parser-plugin-dev"
+"deps" -> { "liburdf-dev" }
+"mode" -> "apt"
+"version" -> "1.13.2-8"
+"url" -> "http://wiki.ros.org/urdf"
+)

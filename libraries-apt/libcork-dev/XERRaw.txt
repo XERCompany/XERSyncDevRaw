@@ -1,0 +1,7 @@
+(
+"target" -> "libcork-dev"
+"deps" -> { "libcork16" }
+"mode" -> "apt"
+"version" -> "1.0.0~rc3-3"
+"url" -> "https://github.com/dcreager/libcork"
+)

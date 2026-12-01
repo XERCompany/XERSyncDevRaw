@@ -1,0 +1,7 @@
+(
+"target" -> "libgssdp-1.2-0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libsoup2.4-1" }
+"mode" -> "apt"
+"version" -> "1.4.0.1-2build1"
+"url" -> "https://wiki.gnome.org/Projects/GUPnP"
+)

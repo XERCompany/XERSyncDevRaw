@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-json-glib"
+"deps" -> { "mingw-w64-x86_64-glib2"; "mingw-w64-x86_64-gettext-runtime" }
+"mode" -> "pacman"
+"version" -> "1.10.8-2"
+"url" -> "https://gnome.pages.gitlab.gnome.org/json-glib/"
+)

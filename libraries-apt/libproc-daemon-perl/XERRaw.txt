@@ -1,0 +1,7 @@
+(
+"target" -> "libproc-daemon-perl"
+"deps" -> { "libproc-processtable-perl" }
+"mode" -> "apt"
+"version" -> "0.23-1"
+"url" -> "https://metacpan.org/release/Proc-Daemon"
+)

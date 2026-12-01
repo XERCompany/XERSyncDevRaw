@@ -1,0 +1,7 @@
+(
+"target" -> "libopenctm-dev"
+"deps" -> { "libopenctm1" }
+"mode" -> "apt"
+"version" -> "1.0.3+dfsg1-2.1build2"
+"url" -> "http://openctm.sourceforge.net/"
+)

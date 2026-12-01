@@ -1,0 +1,7 @@
+(
+"target" -> "libcourier-unicode-dev"
+"deps" -> { "libcourier-unicode4" }
+"mode" -> "apt"
+"version" -> "2.1.2-2"
+"url" -> "https://www.courier-mta.org/"
+)

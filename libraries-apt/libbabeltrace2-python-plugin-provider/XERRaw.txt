@@ -1,0 +1,7 @@
+(
+"target" -> "libbabeltrace2-python-plugin-provider"
+"deps" -> { "libbabeltrace2-0"; "libc6"; "libglib2.0-0"; "libpython3.10" }
+"mode" -> "apt"
+"version" -> "2.0.4-1build3"
+"url" -> "https://www.efficios.com/babeltrace"
+)

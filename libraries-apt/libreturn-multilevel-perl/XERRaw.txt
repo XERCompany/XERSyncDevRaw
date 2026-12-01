@@ -1,0 +1,7 @@
+(
+"target" -> "libreturn-multilevel-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.08-1"
+"url" -> "https://metacpan.org/release/Return-MultiLevel"
+)

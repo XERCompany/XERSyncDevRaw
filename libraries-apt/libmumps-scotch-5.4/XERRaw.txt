@@ -1,0 +1,7 @@
+(
+"target" -> "libmumps-scotch-5.4"
+"deps" -> { "libblas3"; "libc6"; "libgcc-s1"; "libgfortran5"; "liblapack3"; "libscotch-6.1" }
+"mode" -> "apt"
+"version" -> "5.4.1-2"
+"url" -> "http://mumps-solver.org/"
+)

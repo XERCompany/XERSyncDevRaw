@@ -1,0 +1,7 @@
+(
+"target" -> "libbot-basicbot-pluggable-perl"
+"deps" -> { "libbot-basicbot-perl"; "libconfig-find-perl"; "libcrypt-saltedhash-perl"; "libdbi-perl"; "libdbm-deep-perl"; "liblist-moreutils-perl"; "liblog-log4perl-perl"; "libmoose-perl"; "libmoosex-getopt-perl"; "libmoosex-simpleconfig-perl"; "libpoe-perl"; "libtext-unidecode-perl"; "libtry-tiny-perl"; "liburi-find-simple-perl"; "liburi-perl"; "liburi-title-perl"; "libwww-perl"; "libxml-feed-perl" }
+"mode" -> "apt"
+"version" -> "1.20-1"
+"url" -> "https://metacpan.org/release/Bot-BasicBot-Pluggable"
+)

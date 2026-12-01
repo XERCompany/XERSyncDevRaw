@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-twig-perl"
+"deps" -> { "libxml-parser-perl" }
+"mode" -> "apt"
+"version" -> "1:3.52-1"
+"url" -> "https://metacpan.org/release/XML-Twig"
+)

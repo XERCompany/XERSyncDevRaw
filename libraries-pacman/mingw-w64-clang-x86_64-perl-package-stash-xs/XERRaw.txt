@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-package-stash-xs"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "0.32-1"
+"url" -> "https://metacpan.org/dist/Package-Stash-XS"
+)

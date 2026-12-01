@@ -1,0 +1,7 @@
+(
+"target" -> "libganglia1-dev"
+"deps" -> { "libganglia1" }
+"mode" -> "apt"
+"version" -> "3.7.2-6"
+"url" -> "http://ganglia.info/"
+)

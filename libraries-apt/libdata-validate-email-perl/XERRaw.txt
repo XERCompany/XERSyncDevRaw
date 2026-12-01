@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-validate-email-perl"
+"deps" -> { "libdata-validate-domain-perl"; "libemail-address-xs-perl" }
+"mode" -> "apt"
+"version" -> "0.06-2"
+"url" -> "https://metacpan.org/release/Data-Validate-Email"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvaladoc-0.56-0"
+"deps" -> { "libc6"; "libcgraph6"; "libglib2.0-0"; "libgvc6"; "libvala-0.56-0"; "libvalacodegen-0.56-0"; "libvaladoc-0.56-data" }
+"mode" -> "apt"
+"version" -> "0.56.0-1"
+"url" -> "https://wiki.gnome.org/Projects/Vala/"
+)

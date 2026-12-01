@@ -1,0 +1,7 @@
+(
+"target" -> "libgkarrays-dev"
+"deps" -> { "libgkarrays1" }
+"mode" -> "apt"
+"version" -> "2.1.0+dfsg-4"
+"url" -> "http://crac.gforge.inria.fr/gkarrays/"
+)

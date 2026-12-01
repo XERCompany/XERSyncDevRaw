@@ -1,0 +1,7 @@
+(
+"target" -> "libcaptcha-recaptcha-perl"
+"deps" -> { "libwww-perl"; "libhtml-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.98+ds-1"
+"url" -> "http://search.cpan.org/dist/Captcha-reCAPTCHA/"
+)

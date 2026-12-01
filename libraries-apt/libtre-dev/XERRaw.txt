@@ -1,0 +1,6 @@
+(
+"target" -> "libtre-dev"
+"deps" -> { "libtre5" }
+"mode" -> "apt"
+"version" -> "0.8.0-6"
+)

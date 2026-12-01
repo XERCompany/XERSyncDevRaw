@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-load-env-prof"
+"deps" -> { "libghc-load-env-dev" }
+"mode" -> "apt"
+"version" -> "0.2.1.0-2build2"
+"url" -> "https://github.com/pbrisbin/load-env#readme"
+)

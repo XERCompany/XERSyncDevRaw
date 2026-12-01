@@ -1,0 +1,7 @@
+(
+"target" -> "libblitz0-dev"
+"deps" -> { "libblitz0v5" }
+"mode" -> "apt"
+"version" -> "1:1.0.2+ds-2"
+"url" -> "https://github.com/blitzpp/blitz"
+)

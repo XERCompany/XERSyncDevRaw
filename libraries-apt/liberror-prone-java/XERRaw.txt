@@ -1,0 +1,7 @@
+(
+"target" -> "liberror-prone-java"
+"deps" -> { "libguava-java" }
+"mode" -> "apt"
+"version" -> "2.4.0-1"
+"url" -> "https://github.com/google/error-prone"
+)

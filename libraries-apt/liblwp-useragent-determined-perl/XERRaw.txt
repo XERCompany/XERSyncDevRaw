@@ -1,0 +1,7 @@
+(
+"target" -> "liblwp-useragent-determined-perl"
+"deps" -> { "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.07-1.1"
+"url" -> "https://metacpan.org/release/LWP-UserAgent-Determined"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjfreechart-java"
+"deps" -> { "libjcommon-java" }
+"mode" -> "apt"
+"version" -> "1.0.19-3"
+"url" -> "http://www.jfree.org/jfreechart/"
+)

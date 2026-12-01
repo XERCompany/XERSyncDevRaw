@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-path-perl"
+"deps" -> { "libcarp-assert-perl"; "libexporter-easy-perl"; "libexporter-tiny-perl"; "libjson-maybexs-perl"; "liblv-perl"; "libreadonly-perl"; "libscalar-list-utils-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.431-1"
+"url" -> "https://metacpan.org/release/JSON-Path"
+)

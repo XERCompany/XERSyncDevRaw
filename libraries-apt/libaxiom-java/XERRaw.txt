@@ -1,0 +1,7 @@
+(
+"target" -> "libaxiom-java"
+"deps" -> { "libcommons-logging-java"; "libjaxen-java"; "libmail-java" }
+"mode" -> "apt"
+"version" -> "1.2.8-3fakesync1"
+"url" -> "https://ws.apache.org/axiom/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjsonnet-dev"
+"deps" -> { "libjsonnet0" }
+"mode" -> "apt"
+"version" -> "0.17.0+ds-2build2"
+"url" -> "https://github.com/google/jsonnet"
+)

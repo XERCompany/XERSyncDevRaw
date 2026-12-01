@@ -1,0 +1,7 @@
+(
+"target" -> "libperformance0.5"
+"deps" -> { "libc6"; "libgcc-s1"; "libgnustep-base1.28"; "libobjc4" }
+"mode" -> "apt"
+"version" -> "0.5.0-1build5"
+"url" -> "http://gnustep.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcconv-dev"
+"deps" -> { "libcconv0" }
+"mode" -> "apt"
+"version" -> "0.6.2-1.2"
+"url" -> "http://code.google.com/p/cconv/"
+)

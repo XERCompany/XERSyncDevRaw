@@ -1,0 +1,7 @@
+(
+"target" -> "libf2fs-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.14.0-2build1"
+"url" -> "https://www.kernel.org/doc/html/latest/filesystems/f2fs.html"
+)

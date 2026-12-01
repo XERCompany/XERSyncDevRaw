@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-abl"
+"deps" -> { "libc6"; "libdb5.3"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "0.6.0-5"
+"url" -> "http://pam-abl.sourceforge.net"
+)

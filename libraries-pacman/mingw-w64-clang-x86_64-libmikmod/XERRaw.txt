@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libmikmod"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.3.17-1"
+"url" -> "https://mikmod.sourceforge.io/"
+)

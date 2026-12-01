@@ -1,0 +1,7 @@
+(
+"target" -> "libdssialsacompat-dev"
+"deps" -> { "libdssialsacompat0" }
+"mode" -> "apt"
+"version" -> "1.0.8a-1"
+"url" -> "http://smbolton.com/linux.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-headers-actionpack-perl"
+"deps" -> { "libhttp-date-perl"; "libhttp-message-perl"; "libmodule-runtime-perl"; "libsub-exporter-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.09-1.1"
+"url" -> "https://metacpan.org/pod/HTTP::Headers::ActionPack"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgazebo11"
+"deps" -> { "libassimp5"; "libavcodec58"; "libavdevice58"; "libavformat58"; "libavutil56"; "libboost-filesystem1.74.0"; "libboost-iostreams1.74.0"; "libboost-program-options1.74.0"; "libboost-thread1.74.0"; "libbullet3.06"; "libc6"; "libccd2"; "libcgraph6"; "libcurl4"; "libdart-collision-bullet6.12"; "libdart6.12"; "libfreeimage3"; "libgcc-s1"; "libgdal30"; "libgl1"; "libglib2.0-0"; "libgts-0.7-5"; "libgvc6"; "libignition-common3-3"; "libignition-fuel-tools4-4"; "libignition-math6-6"; "libignition-transport8-8"; "libode8"; "libogre-1.9.0v5"; "libopenal1"; "libprotobuf23"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libqtpropertybrowser5"; "libqwt-qt5-6"; "libsdformat9-9"; "libsimbody3.6"; "libspnav0"; "libstdc++6"; "libswscale5"; "libtar0"; "libtbb12"; "libtinyobjloader1"; "libtinyxml2-9"; "libtinyxml2.6.2v5"; "liburdfdom-world3.0"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "11.10.2+dfsg-1"
+"url" -> "http://gazebosim.org/"
+)

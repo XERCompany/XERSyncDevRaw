@@ -1,0 +1,7 @@
+(
+"target" -> "libnss-mymachines"
+"deps" -> { "libc6"; "libcap2" }
+"mode" -> "apt"
+"version" -> "249.11-0ubuntu3.23"
+"url" -> "https://www.freedesktop.org/wiki/Software/systemd"
+)

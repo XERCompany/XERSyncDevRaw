@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pipes-safe-prof"
+"deps" -> { "libghc-pipes-safe-dev" }
+"mode" -> "apt"
+"version" -> "2.3.2-1build3"
+"url" -> "http://hackage.haskell.org/package/pipes-safe"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-ansi-term+derive-serde-style-dev"
+"deps" -> { "librust-ansi-term-dev" }
+"mode" -> "apt"
+"version" -> "0.12.1-1"
+"url" -> "https://github.com/ogham/rust-ansi-term"
+)

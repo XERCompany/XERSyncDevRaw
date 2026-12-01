@@ -1,0 +1,7 @@
+(
+"target" -> "librust-libflate-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.25-1"
+"url" -> "https://github.com/sile/libflate"
+)

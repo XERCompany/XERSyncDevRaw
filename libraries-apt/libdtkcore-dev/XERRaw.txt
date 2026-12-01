@@ -1,0 +1,7 @@
+(
+"target" -> "libdtkcore-dev"
+"deps" -> { "libdtkcore5"; "libdtkcommon-dev" }
+"mode" -> "apt"
+"version" -> "5.5.23-1ubuntu2"
+"url" -> "https://github.com/linuxdeepin/dtkcore"
+)

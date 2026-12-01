@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-xml-helpers-prof"
+"deps" -> { "libghc-xml-helpers-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0-3build2"
+"url" -> "https://github.com/acw/xml-helpers"
+)

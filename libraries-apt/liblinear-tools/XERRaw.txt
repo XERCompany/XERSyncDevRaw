@@ -1,0 +1,7 @@
+(
+"target" -> "liblinear-tools"
+"deps" -> { "libc6"; "liblinear4" }
+"mode" -> "apt"
+"version" -> "2.3.0+dfsg-5"
+"url" -> "https://www.csie.ntu.edu.tw/~cjlin/liblinear/"
+)

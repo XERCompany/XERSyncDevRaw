@@ -1,0 +1,6 @@
+(
+"target" -> "librust-rustc-std-workspace-core-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-1"
+)

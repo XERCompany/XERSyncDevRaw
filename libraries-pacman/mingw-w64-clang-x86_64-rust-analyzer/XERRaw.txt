@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-rust-analyzer"
+"deps" -> { "mingw-w64-clang-x86_64-rust-src" }
+"mode" -> "pacman"
+"version" -> "20261130-1"
+"url" -> "https://rust-analyzer.github.io"
+)

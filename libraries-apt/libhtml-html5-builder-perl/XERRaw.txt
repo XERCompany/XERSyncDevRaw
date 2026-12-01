@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-html5-builder-perl"
+"deps" -> { "libhtml-html5-entities-perl"; "libhtml-html5-writer-perl"; "libxml-libxml-perl"; "libcommon-sense-perl" }
+"mode" -> "apt"
+"version" -> "0.004-2.1"
+"url" -> "https://metacpan.org/release/HTML-HTML5-Builder"
+)

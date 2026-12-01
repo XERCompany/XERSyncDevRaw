@@ -1,0 +1,7 @@
+(
+"target" -> "libcpan-meta-check-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.014-1"
+"url" -> "https://metacpan.org/release/CPAN-Meta-Check/"
+)

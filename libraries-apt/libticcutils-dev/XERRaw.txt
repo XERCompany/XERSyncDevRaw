@@ -1,0 +1,7 @@
+(
+"target" -> "libticcutils-dev"
+"deps" -> { "libticcutils8" }
+"mode" -> "apt"
+"version" -> "0.24-2build2"
+"url" -> "https://github.com/LanguageMachines/ticcutils"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-treedumper-perl"
+"deps" -> { "libcheck-isa-perl"; "libclass-isa-perl"; "libdevel-size-perl"; "libsort-naturally-perl"; "libterm-size-perl" }
+"mode" -> "apt"
+"version" -> "0.40-3"
+"url" -> "https://metacpan.org/release/Data-TreeDumper"
+)

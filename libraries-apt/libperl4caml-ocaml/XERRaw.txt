@@ -1,0 +1,7 @@
+(
+"target" -> "libperl4caml-ocaml"
+"deps" -> { "libc6"; "libperl5.34" }
+"mode" -> "apt"
+"version" -> "0.9.5-5.1build2"
+"url" -> "http://merjis.com/developers/perl4caml"
+)

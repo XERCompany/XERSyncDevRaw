@@ -1,0 +1,7 @@
+(
+"target" -> "libgmime-3.0-dev"
+"deps" -> { "libc6-dev"; "libglib2.0-dev"; "libgmime-3.0-0" }
+"mode" -> "apt"
+"version" -> "3.2.7-1"
+"url" -> "https://github.com/jstedfast/gmime/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcryptui0a"
+"deps" -> { "libc6"; "libdbus-glib-1-2"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0" }
+"mode" -> "apt"
+"version" -> "3.12.2-6"
+"url" -> "http://developer.gnome.org/libcryptui/"
+)

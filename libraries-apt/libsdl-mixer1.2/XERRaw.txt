@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl-mixer1.2"
+"deps" -> { "libc6"; "libflac8"; "libfluidsynth3"; "libmad0"; "libmikmod3"; "libsdl1.2debian"; "libvorbisfile3" }
+"mode" -> "apt"
+"version" -> "1.2.12-17build1"
+"url" -> "https://www.libsdl.org/projects/SDL_mixer/"
+)

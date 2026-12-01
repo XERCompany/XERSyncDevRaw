@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-flock-retry-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.632-1"
+"url" -> "https://metacpan.org/release/File-Flock-Retry"
+)

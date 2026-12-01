@@ -1,0 +1,7 @@
+(
+"target" -> "libfilezilla24"
+"deps" -> { "libfilezilla-common"; "libc6"; "libcrypt1"; "libgcc-s1"; "libgmp10"; "libgnutls30"; "libhogweed6"; "libnettle8"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.36.0-2"
+"url" -> "https://lib.filezilla-project.org/"
+)

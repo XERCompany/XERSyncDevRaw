@@ -1,0 +1,7 @@
+(
+"target" -> "liboce-foundation-dev"
+"deps" -> { "liboce-foundation11" }
+"mode" -> "apt"
+"version" -> "0.18.3-2"
+"url" -> "https://github.com/tpaviot/oce/wiki"
+)

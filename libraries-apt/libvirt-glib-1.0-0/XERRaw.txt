@@ -1,0 +1,7 @@
+(
+"target" -> "libvirt-glib-1.0-0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libvirt0"; "libxml2" }
+"mode" -> "apt"
+"version" -> "4.0.0-2"
+"url" -> "https://libvirt.org"
+)

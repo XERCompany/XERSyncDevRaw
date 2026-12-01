@@ -1,0 +1,7 @@
+(
+"target" -> "libiscsi-dev"
+"deps" -> { "libiscsi7" }
+"mode" -> "apt"
+"version" -> "1.19.0-3build2"
+"url" -> "https://github.com/sahlberg/libiscsi"
+)

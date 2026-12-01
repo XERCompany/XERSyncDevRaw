@@ -1,0 +1,7 @@
+(
+"target" -> "libtwin0"
+"deps" -> { "libc6"; "libjpeg8"; "libpng16-16"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "13.05.03.15.06-g287d16c-2.2build1"
+"url" -> "http://git.kernel.org/cgit/linux/kernel/git/geoff/libtwin.git"
+)

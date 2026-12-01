@@ -1,0 +1,6 @@
+(
+"target" -> "libeot-dev"
+"deps" -> { "libeot0" }
+"mode" -> "apt"
+"version" -> "0.01-5build2"
+)

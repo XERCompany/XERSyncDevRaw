@@ -1,0 +1,7 @@
+(
+"target" -> "libtirpc-dev"
+"deps" -> { "libtirpc3" }
+"mode" -> "apt"
+"version" -> "1.3.2-2ubuntu0.1"
+"url" -> "http://sourceforge.net/projects/libtirpc"
+)

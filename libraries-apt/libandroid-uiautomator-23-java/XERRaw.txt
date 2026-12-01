@@ -1,0 +1,7 @@
+(
+"target" -> "libandroid-uiautomator-23-java"
+"deps" -> { "libandroid-23-java" }
+"mode" -> "apt"
+"version" -> "6.0.1+r72-6"
+"url" -> "https://android.googlesource.com"
+)

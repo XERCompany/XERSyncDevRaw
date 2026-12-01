@@ -1,0 +1,6 @@
+(
+"target" -> "librust-phf-shared+unicase-dev"
+"deps" -> { "librust-phf-shared-dev" }
+"mode" -> "apt"
+"version" -> "0.8.0-1"
+)

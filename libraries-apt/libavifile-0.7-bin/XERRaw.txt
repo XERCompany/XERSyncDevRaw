@@ -1,0 +1,7 @@
+(
+"target" -> "libavifile-0.7-bin"
+"deps" -> { "libavifile-0.7-common"; "libavifile-0.7c2"; "libc6"; "libgcc-s1"; "libjpeg8"; "libstdc++6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "1:0.7.48~20090503.ds-21"
+"url" -> "http://avifile.sf.net"
+)

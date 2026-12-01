@@ -1,0 +1,7 @@
+(
+"target" -> "libdirectory-scratch-structured-perl"
+"deps" -> { "libdata-treedumper-perl"; "libdirectory-scratch-perl"; "libreadonly-perl"; "libsub-exporter-perl"; "libsub-install-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2"
+"url" -> "https://metacpan.org/release/Directory-Scratch-Structured"
+)

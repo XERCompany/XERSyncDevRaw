@@ -1,0 +1,7 @@
+(
+"target" -> "libunittest++-dev"
+"deps" -> { "libunittest++2" }
+"mode" -> "apt"
+"version" -> "2.0.0-3build1"
+"url" -> "https://github.com/unittest-cpp/unittest-cpp"
+)

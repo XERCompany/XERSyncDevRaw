@@ -1,0 +1,6 @@
+(
+"target" -> "librust-sha3+std-dev"
+"deps" -> { "librust-sha3-dev" }
+"mode" -> "apt"
+"version" -> "0.9.1-1"
+)

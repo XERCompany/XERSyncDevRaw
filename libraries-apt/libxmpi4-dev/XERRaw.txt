@@ -1,0 +1,6 @@
+(
+"target" -> "libxmpi4-dev"
+"deps" -> { "libc6-dev"; "libxmpi4" }
+"mode" -> "apt"
+"version" -> "2.2.3b8-14build1"
+)

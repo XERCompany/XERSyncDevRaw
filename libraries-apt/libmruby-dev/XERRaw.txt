@@ -1,0 +1,7 @@
+(
+"target" -> "libmruby-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0.0-3"
+"url" -> "https://mruby.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librust-proptest+std-dev"
+"deps" -> { "librust-proptest-dev"; "librust-proptest+lazy-static-dev"; "librust-proptest+quick-error-dev"; "librust-proptest+regex-syntax-dev" }
+"mode" -> "apt"
+"version" -> "0.9.6-2"
+"url" -> "https://altsysrq.github.io/proptest-book/proptest/index.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgstreamer-ocaml-dev"
+"deps" -> { "libgstreamer-ocaml"; "libgstreamer-plugins-base1.0-dev"; "libgstreamer1.0-dev" }
+"mode" -> "apt"
+"version" -> "0.3.1-1build1"
+"url" -> "https://www.liquidsoap.info/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwreport3"
+"deps" -> { "libc6"; "libgcc-s1"; "liblua5.1-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.23-2ubuntu1"
+"url" -> "https://github.com/ARPA-SIMC/wreport"
+)

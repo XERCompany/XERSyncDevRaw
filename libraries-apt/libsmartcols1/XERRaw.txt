@@ -1,0 +1,7 @@
+(
+"target" -> "libsmartcols1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.37.2-4ubuntu3.6"
+"url" -> "https://www.kernel.org/pub/linux/utils/util-linux/"
+)

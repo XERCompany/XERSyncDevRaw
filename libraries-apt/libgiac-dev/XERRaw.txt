@@ -1,0 +1,7 @@
+(
+"target" -> "libgiac-dev"
+"deps" -> { "libfltk1.3-dev"; "libgiac0"; "libgmp-dev"; "libgsl-dev"; "libmpfi-dev"; "libmpfr-dev"; "libntl-dev" }
+"mode" -> "apt"
+"version" -> "1.7.0.39+dfsg2-1build2"
+"url" -> "https://www-fourier.ujf-grenoble.fr/~parisse/giac.html"
+)

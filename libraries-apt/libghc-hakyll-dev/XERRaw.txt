@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hakyll-dev"
+"deps" -> { "libbibutils8"; "libc6"; "libcmark-gfm-extensions0.29.0.gfm.3"; "libcmark-gfm0.29.0.gfm.3"; "libffi8"; "libgmp10"; "libicu70"; "libpcre3"; "libyaml-0-2" }
+"mode" -> "apt"
+"version" -> "4.13.4.0-2build5"
+"url" -> "http://jaspervdj.be/hakyll"
+)

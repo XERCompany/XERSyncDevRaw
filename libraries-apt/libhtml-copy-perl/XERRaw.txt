@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-copy-perl"
+"deps" -> { "libclass-accessor-perl"; "libhtml-parser-perl"; "liburi-perl"; "libhttp-message-perl" }
+"mode" -> "apt"
+"version" -> "1.31-1.1"
+"url" -> "https://metacpan.org/release/HTML-Copy/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hoogle-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "5.0.18.1+dfsg1-2build1"
+"url" -> "https://hoogle.haskell.org/"
+)

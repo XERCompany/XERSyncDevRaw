@@ -1,0 +1,7 @@
+(
+"target" -> "libtpm2-pkcs11-1-dev"
+"deps" -> { "libtpm2-pkcs11-1" }
+"mode" -> "apt"
+"version" -> "1.7.0-1ubuntu1"
+"url" -> "https://github.com/tpm2-software/tpm2-pkcs11"
+)

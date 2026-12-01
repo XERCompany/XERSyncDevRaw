@@ -1,0 +1,7 @@
+(
+"target" -> "libintervalstorej-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2+dfsg-4"
+"url" -> "https://github.com/bartongroup/IntervalStoreJ"
+)

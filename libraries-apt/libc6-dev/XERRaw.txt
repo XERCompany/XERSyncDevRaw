@@ -1,0 +1,7 @@
+(
+"target" -> "libc6-dev"
+"deps" -> { "libc6"; "libc-dev-bin"; "libcrypt-dev"; "libtirpc-dev"; "libnsl-dev" }
+"mode" -> "apt"
+"version" -> "2.35-0ubuntu3.18"
+"url" -> "https://www.gnu.org/software/libc/libc.html"
+)

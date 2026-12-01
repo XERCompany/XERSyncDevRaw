@@ -1,0 +1,7 @@
+(
+"target" -> "liblogs-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.7.0-2build2"
+"url" -> "http://erratique.ch/software/logs"
+)

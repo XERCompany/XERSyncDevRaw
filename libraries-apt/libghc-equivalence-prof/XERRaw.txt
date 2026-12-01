@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-equivalence-prof"
+"deps" -> { "libghc-equivalence-dev" }
+"mode" -> "apt"
+"version" -> "0.3.5-1build2"
+"url" -> "https://github.com/pa-ba/equivalence"
+)

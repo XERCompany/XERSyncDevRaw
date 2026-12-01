@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gtk-traymanager-dev"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo-gobject2"; "libcairo2"; "libgdk-pixbuf2.0-0"; "libglib2.0-0"; "libgmp10"; "libgtk-3-0"; "libharfbuzz0b"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "1.0.1-4build3"
+"url" -> "https://github.com/travitch/gtk-traymanager"
+)

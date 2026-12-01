@@ -1,0 +1,7 @@
+(
+"target" -> "libuber-pom-java"
+"deps" -> { "libcommons-io-java"; "libmaven-plugin-tools-java" }
+"mode" -> "apt"
+"version" -> "1.0.3-2"
+"url" -> "https://github.com/raydac/uber-pom"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libapr-memcache-dev"
+"deps" -> { "libapr-memcache0" }
+"mode" -> "apt"
+"version" -> "0.7.0-3build1"
+"url" -> "http://www.outoforder.cc/projects/libs/apr_memcache/"
+)

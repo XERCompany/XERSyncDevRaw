@@ -1,0 +1,7 @@
+(
+"target" -> "libosmesa6"
+"deps" -> { "libc6"; "libdrm2"; "libgcc-s1"; "libglapi-mesa"; "libllvm15"; "libstdc++6"; "libzstd1" }
+"mode" -> "apt"
+"version" -> "23.2.1-1ubuntu3.1~22.04.4"
+"url" -> "https://mesa3d.org/"
+)

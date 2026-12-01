@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlada-unicode10-dev"
+"deps" -> { "libxmlada-unicode7" }
+"mode" -> "apt"
+"version" -> "21.0.0-4"
+"url" -> "https://github.com/AdaCore/xmlada"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-flann"
+"deps" -> { "mingw-w64-clang-x86_64-lz4" }
+"mode" -> "pacman"
+"version" -> "1.9.2-2"
+"url" -> "https://github.com/flann-lib/flann"
+)

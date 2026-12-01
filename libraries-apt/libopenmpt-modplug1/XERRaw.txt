@@ -1,0 +1,7 @@
+(
+"target" -> "libopenmpt-modplug1"
+"deps" -> { "libc6"; "libgcc-s1"; "libopenmpt0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.8.9.0-openmpt1-2"
+"url" -> "https://lib.openmpt.org/libopenmpt/"
+)

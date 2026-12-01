@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-resourcet-prof"
+"deps" -> { "libghc-resourcet-dev" }
+"mode" -> "apt"
+"version" -> "1.2.4.2-1build1"
+"url" -> "http://github.com/snoyberg/conduit"
+)

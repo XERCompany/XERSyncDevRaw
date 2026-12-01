@@ -1,0 +1,7 @@
+(
+"target" -> "libsubtitleeditor-dev"
+"deps" -> { "libsubtitleeditor0" }
+"mode" -> "apt"
+"version" -> "0.54.0-5"
+"url" -> "https://kitone.github.io/subtitleeditor/"
+)

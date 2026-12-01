@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-admin-config-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.95-2"
+"url" -> "https://metacpan.org/release/Apache-Admin-Config"
+)

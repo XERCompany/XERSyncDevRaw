@@ -1,0 +1,7 @@
+(
+"target" -> "libmro-compat-perl"
+"deps" -> { "libclass-c3-perl" }
+"mode" -> "apt"
+"version" -> "0.15-1"
+"url" -> "https://metacpan.org/release/MRO-Compat"
+)

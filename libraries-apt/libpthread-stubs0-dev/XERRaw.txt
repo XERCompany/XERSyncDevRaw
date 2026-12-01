@@ -1,0 +1,6 @@
+(
+"target" -> "libpthread-stubs0-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4-1build2"
+)

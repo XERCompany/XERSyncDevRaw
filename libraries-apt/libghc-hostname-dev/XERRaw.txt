@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hostname-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.0-15build2"
+"url" -> "https://hackage.haskell.org/package/hostname"
+)

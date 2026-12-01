@@ -1,0 +1,7 @@
+(
+"target" -> "libwfmath-1.0-dev"
+"deps" -> { "libwfmath-1.0-1v5" }
+"mode" -> "apt"
+"version" -> "1.0.2+dfsg1-14"
+"url" -> "https://www.worldforge.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcobra-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.98.4-6"
+"url" -> "http://lobobrowser.org/cobra.jsp"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnb-platform18-java"
+"deps" -> { "libasm-java"; "libcommons-codec-java"; "libcommons-io-java"; "libcommons-logging-java"; "libequinox-osgi-java"; "libfelix-framework-java"; "libfelix-main-java"; "libhamcrest-java"; "libjna-platform-java"; "libjson-simple-java"; "libjsr305-java"; "libnb-org-openide-modules-java"; "libnb-org-openide-util-java"; "libnb-org-openide-util-lookup-java"; "libosgi-compendium-java"; "libosgi-core-java"; "libswing-layout-java" }
+"mode" -> "apt"
+"version" -> "12.1-2"
+"url" -> "https://netbeans.org/"
+)

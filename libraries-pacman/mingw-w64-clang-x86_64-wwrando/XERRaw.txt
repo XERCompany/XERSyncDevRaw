@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-wwrando"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-pyside6"; "mingw-w64-clang-x86_64-python-yaml"; "mingw-w64-clang-x86_64-python-pillow"; "mingw-w64-clang-x86_64-python-appdirs"; "mingw-w64-clang-x86_64-python-certifi" }
+"mode" -> "pacman"
+"version" -> "1.10.0-6"
+"url" -> "https://github.com/LagoLunatic/wwrando"
+)

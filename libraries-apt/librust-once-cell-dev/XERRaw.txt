@@ -1,0 +1,6 @@
+(
+"target" -> "librust-once-cell-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.9.0-2"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-strophejs-plugin-chatstates"
+"deps" -> { "libjs-strophe" }
+"mode" -> "apt"
+"version" -> "0.0.1-2"
+"url" -> "https://github.com/strophe/strophejs-plugin-chatstates"
+)

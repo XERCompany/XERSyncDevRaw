@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tinyxml"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.6.2-6"
+"url" -> "http://www.grinninglizard.com/tinyxml"
+)

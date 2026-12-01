@@ -1,0 +1,7 @@
+(
+"target" -> "libtf-conversions-dev"
+"deps" -> { "libtf-conversions0d"; "liborocos-kdl-dev"; "libeigen3-dev"; "libgeometry-msgs-dev"; "libtf-dev" }
+"mode" -> "apt"
+"version" -> "1.13.2-8"
+"url" -> "https://wiki.ros.org/geometry"
+)

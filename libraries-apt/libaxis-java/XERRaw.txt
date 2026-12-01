@@ -1,0 +1,7 @@
+(
+"target" -> "libaxis-java"
+"deps" -> { "libcommons-discovery-java"; "libcommons-httpclient-java"; "libcommons-logging-java"; "libmail-java"; "libwsdl4j-java" }
+"mode" -> "apt"
+"version" -> "1.4-28"
+"url" -> "http://ws.apache.org/axis/"
+)

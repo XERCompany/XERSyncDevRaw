@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-asn1crypto"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-pycparser" }
+"mode" -> "pacman"
+"version" -> "1.5.1-7"
+"url" -> "https://github.com/wbond/asn1crypto"
+)

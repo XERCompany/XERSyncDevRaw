@@ -1,0 +1,7 @@
+(
+"target" -> "libcjs-dev"
+"deps" -> { "libcairo2-dev"; "libcjs0"; "libgirepository1.0-dev"; "libmozjs-78-dev" }
+"mode" -> "apt"
+"version" -> "5.2.0-2"
+"url" -> "http://cinnamon.linuxmint.com/"
+)

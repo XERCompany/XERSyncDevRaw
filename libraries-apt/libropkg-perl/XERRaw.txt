@@ -1,0 +1,6 @@
+(
+"target" -> "libropkg-perl"
+"deps" -> { "libpod-coverage-perl"; "libexception-class-perl"; "libdbi-perl"; "libclass-singleton-perl"; "libtest-pod-coverage-perl" }
+"mode" -> "apt"
+"version" -> "0.4-1.4"
+)

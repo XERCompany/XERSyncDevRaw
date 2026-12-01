@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-shapelib-perl"
+"deps" -> { "libtree-r-perl"; "libc6"; "libshp2" }
+"mode" -> "apt"
+"version" -> "0.22-5build1"
+"url" -> "https://github.com/ajolma/Geo-Shapelib"
+)

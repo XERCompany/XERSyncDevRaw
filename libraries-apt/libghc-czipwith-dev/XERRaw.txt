@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-czipwith-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.0.1.3-1build1"
+"url" -> "https://github.com/lspitzner/czipwith/"
+)

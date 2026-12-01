@@ -1,0 +1,7 @@
+(
+"target" -> "libgda-5.0-postgres"
+"deps" -> { "libc6"; "libgda-5.0-4"; "libglib2.0-0"; "libpq5" }
+"mode" -> "apt"
+"version" -> "5.2.10-2"
+"url" -> "http://www.gnome-db.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-monadrandom-prof"
+"deps" -> { "libghc-monadrandom-dev" }
+"mode" -> "apt"
+"version" -> "0.5.2-1build1"
+"url" -> "https://hackage.haskell.org/package/MonadRandom"
+)

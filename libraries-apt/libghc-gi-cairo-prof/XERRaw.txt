@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gi-cairo-prof"
+"deps" -> { "libghc-gi-cairo-dev" }
+"mode" -> "apt"
+"version" -> "1.0.24-1build1"
+"url" -> "https://github.com/haskell-gi/haskell-gi"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-model-cursesui-perl"
+"deps" -> { "libconfig-model-perl"; "libcurses-ui-perl" }
+"mode" -> "apt"
+"version" -> "1.107-1"
+"url" -> "https://metacpan.org/release/Config-Model-CursesUI"
+)

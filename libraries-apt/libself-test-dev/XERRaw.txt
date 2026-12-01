@@ -1,0 +1,7 @@
+(
+"target" -> "libself-test-dev"
+"deps" -> { "libdiagnostic-msgs-dev"; "libdiagnostic-updater-dev"; "libroscpp-dev"; "librostest-dev" }
+"mode" -> "apt"
+"version" -> "1.11.0+ds-1build1"
+"url" -> "https://wiki.ros.org/diagnostics"
+)

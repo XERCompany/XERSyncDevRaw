@@ -1,0 +1,7 @@
+(
+"target" -> "libasm-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "9.2-1"
+"url" -> "http://asm.ow2.io"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtime-parsedate-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2015.103-3"
+"url" -> "https://metacpan.org/release/Time-ParseDate"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-eval-closure"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-sub-exporter"; "mingw-w64-clang-x86_64-perl-try-tiny" }
+"mode" -> "pacman"
+"version" -> "0.14-2"
+"url" -> "https://metacpan.org/dist/Eval-Closure"
+)

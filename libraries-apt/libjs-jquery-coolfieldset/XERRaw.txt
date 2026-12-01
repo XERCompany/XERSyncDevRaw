@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-coolfieldset"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.0.1-3"
+"url" -> "https://w3shaman.com/article/jquery-plugin-collapsible-fieldset"
+)

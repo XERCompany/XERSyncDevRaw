@@ -1,0 +1,7 @@
+(
+"target" -> "libkissfft-float131"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "131.1.0-2"
+"url" -> "https://github.com/mborgerding/kissfft"
+)

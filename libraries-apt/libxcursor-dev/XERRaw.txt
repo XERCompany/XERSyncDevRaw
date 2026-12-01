@@ -1,0 +1,7 @@
+(
+"target" -> "libxcursor-dev"
+"deps" -> { "libxcursor1"; "libx11-dev"; "libxrender-dev"; "libxfixes-dev" }
+"mode" -> "apt"
+"version" -> "1:1.2.0-2build4"
+"url" -> "https://www.x.org"
+)

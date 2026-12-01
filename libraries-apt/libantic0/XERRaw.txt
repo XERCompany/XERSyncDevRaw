@@ -1,0 +1,7 @@
+(
+"target" -> "libantic0"
+"deps" -> { "libc6"; "libflint-2.8.4"; "libgmp10"; "libmpfr6" }
+"mode" -> "apt"
+"version" -> "0.2.4+ds-2"
+"url" -> "https://github.com/wbhart/antic/"
+)

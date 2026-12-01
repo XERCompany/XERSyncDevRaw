@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-datasource-perl"
+"deps" -> { "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "0.02-5"
+"url" -> "https://metacpan.org/release/DBIx-DataSource"
+)

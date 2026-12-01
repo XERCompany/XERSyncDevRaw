@@ -1,0 +1,7 @@
+(
+"target" -> "librte-common-iavf22"
+"deps" -> { "libbsd0"; "libc6"; "libfdt1"; "libnuma1"; "librte-eal22"; "librte-kvargs22"; "librte-telemetry22" }
+"mode" -> "apt"
+"version" -> "21.11-1build1"
+"url" -> "https://doc.dpdk.org/guides/nics/intel_vf.html"
+)

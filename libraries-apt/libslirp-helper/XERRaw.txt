@@ -1,0 +1,7 @@
+(
+"target" -> "libslirp-helper"
+"deps" -> { "libc6"; "libgcc-s1"; "libslirp0" }
+"mode" -> "apt"
+"version" -> "4.3.0-3"
+"url" -> "https://gitlab.freedesktop.org/slirp/libslirp-rs"
+)

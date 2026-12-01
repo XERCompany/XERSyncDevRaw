@@ -1,0 +1,7 @@
+(
+"target" -> "libperlbal-perl"
+"deps" -> { "libbsd-resource-perl"; "libdanga-socket-perl"; "libsys-syscall-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.80-3.1"
+"url" -> "http://www.danga.com/perlbal/"
+)

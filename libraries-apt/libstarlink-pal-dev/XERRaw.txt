@@ -1,0 +1,7 @@
+(
+"target" -> "libstarlink-pal-dev"
+"deps" -> { "libstarlink-pal0" }
+"mode" -> "apt"
+"version" -> "0.9.8-1"
+"url" -> "http://starlink.eao.hawaii.edu/starlink"
+)

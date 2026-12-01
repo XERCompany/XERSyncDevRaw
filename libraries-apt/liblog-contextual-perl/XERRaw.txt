@@ -1,0 +1,7 @@
+(
+"target" -> "liblog-contextual-perl"
+"deps" -> { "libdata-dumper-concise-perl"; "libexporter-declare-perl"; "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.008001-1"
+"url" -> "https://metacpan.org/release/Log-Contextual"
+)

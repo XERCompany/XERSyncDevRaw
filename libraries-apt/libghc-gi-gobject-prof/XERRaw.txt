@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gi-gobject-prof"
+"deps" -> { "libghc-gi-gobject-dev" }
+"mode" -> "apt"
+"version" -> "2.0.24-1build1"
+"url" -> "https://github.com/haskell-gi/haskell-gi"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-emojis-prof"
+"deps" -> { "libghc-emojis-dev" }
+"mode" -> "apt"
+"version" -> "0.1-2build1"
+"url" -> "https://github.com/jgm/emojis#readme"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gtkmm-4.0"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-cairomm-1.16"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-glibmm-2.68"; "mingw-w64-clang-x86_64-graphene"; "mingw-w64-clang-x86_64-gtk4"; "mingw-w64-clang-x86_64-libsigc++-3.0"; "mingw-w64-clang-x86_64-pangomm-2.48" }
+"mode" -> "pacman"
+"version" -> "4.24.0-2"
+"url" -> "https://www.gtkmm.org/"
+)

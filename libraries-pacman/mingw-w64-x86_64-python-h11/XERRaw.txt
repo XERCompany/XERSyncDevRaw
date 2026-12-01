@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-h11"
+"deps" -> { "mingw-w64-x86_64-python" }
+"mode" -> "pacman"
+"version" -> "0.16.0-3"
+"url" -> "https://github.com/python-hyper/h11"
+)

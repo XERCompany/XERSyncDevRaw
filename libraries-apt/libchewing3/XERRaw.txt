@@ -1,0 +1,7 @@
+(
+"target" -> "libchewing3"
+"deps" -> { "libchewing3-data"; "libc6"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "0.5.1-4build2"
+"url" -> "http://chewing.im"
+)

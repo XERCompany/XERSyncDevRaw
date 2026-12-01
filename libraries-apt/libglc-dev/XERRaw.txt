@@ -1,0 +1,7 @@
+(
+"target" -> "libglc-dev"
+"deps" -> { "libfontconfig1-dev"; "libfreetype6-dev"; "libfribidi-dev"; "libgl1-mesa-dev"; "libglc0"; "libglu1-mesa-dev" }
+"mode" -> "apt"
+"version" -> "0.7.2-7"
+"url" -> "http://quesoglc.sourceforge.net/"
+)

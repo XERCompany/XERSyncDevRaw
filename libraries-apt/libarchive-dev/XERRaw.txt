@@ -1,0 +1,7 @@
+(
+"target" -> "libarchive-dev"
+"deps" -> { "libarchive13" }
+"mode" -> "apt"
+"version" -> "3.6.0-1ubuntu1.9"
+"url" -> "https://www.libarchive.org/"
+)

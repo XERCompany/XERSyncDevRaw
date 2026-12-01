@@ -1,0 +1,7 @@
+(
+"target" -> "libscout"
+"deps" -> { "libandroid-23-java"; "libcava-java"; "libcommons-cli-java"; "libcommons-io-java"; "libgoogle-gson-java"; "libguava-java"; "liblogback-java"; "libsemver-java"; "libslf4j-java"; "libwala-java" }
+"mode" -> "apt"
+"version" -> "2.3.2-3"
+"url" -> "https://github.com/reddr/LibScout"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libwss4j-java"
+"deps" -> { "libapache-pom-java"; "libcommons-logging-java"; "libslf4j-java"; "libxml-security-java" }
+"mode" -> "apt"
+"version" -> "1.6.19-2"
+"url" -> "http://ws.apache.org/wss4j/"
+)

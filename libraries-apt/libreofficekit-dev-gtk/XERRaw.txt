@@ -1,0 +1,7 @@
+(
+"target" -> "libreofficekit-dev-gtk"
+"deps" -> { "libgtk-3-dev"; "liblibreofficekitgtk"; "libreofficekit-dev" }
+"mode" -> "apt"
+"version" -> "4:26.2.5.2-0ubuntu0.26.04.1~bpo22.04.1"
+"url" -> "http://www.libreoffice.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgm2-12-dev-alpha-cross"
+"deps" -> { "libgm2-17-alpha-cross" }
+"mode" -> "apt"
+"version" -> "12-20220302-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

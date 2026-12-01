@@ -1,0 +1,7 @@
+(
+"target" -> "libnotify-cil-dev"
+"deps" -> { "libnotify0.4-cil" }
+"mode" -> "apt"
+"version" -> "0.4.0~r3032-7.1"
+"url" -> "http://www.ndesk.org/NotifySharp"
+)

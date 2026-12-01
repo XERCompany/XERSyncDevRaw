@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-stream-perl"
+"deps" -> { "libauthen-sasl-perl"; "libio-socket-ssl-perl" }
+"mode" -> "apt"
+"version" -> "1.24-4"
+"url" -> "https://metacpan.org/release/XML-Stream"
+)

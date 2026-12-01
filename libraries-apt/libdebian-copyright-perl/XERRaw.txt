@@ -1,0 +1,7 @@
+(
+"target" -> "libdebian-copyright-perl"
+"deps" -> { "libarray-unique-perl"; "libclass-accessor-perl"; "libparse-debcontrol-perl"; "libtie-ixhash-perl" }
+"mode" -> "apt"
+"version" -> "0.2-4"
+"url" -> "https://metacpan.org/release/Debian-Copyright"
+)

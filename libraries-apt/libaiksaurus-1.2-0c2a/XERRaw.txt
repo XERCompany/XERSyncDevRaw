@@ -1,0 +1,6 @@
+(
+"target" -> "libaiksaurus-1.2-0c2a"
+"deps" -> { "libaiksaurus-1.2-data"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.2.1+dev-0.12-7"
+)

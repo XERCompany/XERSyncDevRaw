@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-sphinx-lv2-theme"
+"deps" -> { "mingw-w64-clang-x86_64-python-sphinx" }
+"mode" -> "pacman"
+"version" -> "1.4.6-3"
+"url" -> "https://gitlab.com/lv2/sphinx_lv2_theme"
+)

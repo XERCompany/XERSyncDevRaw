@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-resolv-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.2.0-2build3"
+"url" -> "https://hackage.haskell.org/package/resolv"
+)

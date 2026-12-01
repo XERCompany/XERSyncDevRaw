@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-launcher-java"
+"deps" -> { "libequinox-executable-jni" }
+"mode" -> "apt"
+"version" -> "1.6.300+eclipse4.21-1"
+"url" -> "http://www.eclipse.org/equinox/framework/"
+)

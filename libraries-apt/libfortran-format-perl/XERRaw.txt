@@ -1,0 +1,7 @@
+(
+"target" -> "libfortran-format-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.90-2.1"
+"url" -> "https://metacpan.org/release/Fortran-Format"
+)

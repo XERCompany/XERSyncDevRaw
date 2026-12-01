@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-dfu-util"
+"deps" -> { "mingw-w64-clang-x86_64-libusb"; "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "0.11-2"
+"url" -> "https://dfu-util.sourceforge.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-reporting-api-java"
+"deps" -> { "libdoxia-core-java" }
+"mode" -> "apt"
+"version" -> "3.0-1.1"
+"url" -> "http://maven.apache.org/shared/maven-reporting-api/"
+)

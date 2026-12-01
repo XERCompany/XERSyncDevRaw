@@ -1,0 +1,7 @@
+(
+"target" -> "libjni-inchi-java"
+"deps" -> { "libjni-inchi-jni"; "libexec-maven-plugin-java"; "libmaven-compiler-plugin-java"; "liblog4j1.2-java" }
+"mode" -> "apt"
+"version" -> "0.8+dfsg-6"
+"url" -> "http://jni-inchi.sourceforge.net"
+)

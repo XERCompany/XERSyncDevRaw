@@ -1,0 +1,7 @@
+(
+"target" -> "libcbor-xs-perl"
+"deps" -> { "libc6"; "libcommon-sense-perl"; "libtypes-serialiser-perl" }
+"mode" -> "apt"
+"version" -> "1.86-1build1"
+"url" -> "https://metacpan.org/release/CBOR-XS"
+)

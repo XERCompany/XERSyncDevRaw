@@ -1,0 +1,7 @@
+(
+"target" -> "libesmtp6"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1.1.0-3build1"
+"url" -> "https://libesmtp.github.io/"
+)

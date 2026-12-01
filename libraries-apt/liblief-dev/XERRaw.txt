@@ -1,0 +1,7 @@
+(
+"target" -> "liblief-dev"
+"deps" -> { "liblief0" }
+"mode" -> "apt"
+"version" -> "0.9.0-1build3"
+"url" -> "https://lief-project.github.io/"
+)

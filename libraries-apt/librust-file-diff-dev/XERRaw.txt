@@ -1,0 +1,7 @@
+(
+"target" -> "librust-file-diff-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-2"
+"url" -> "https://github.com/ethanpailes/file_diff-rs"
+)

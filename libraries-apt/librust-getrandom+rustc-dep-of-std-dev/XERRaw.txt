@@ -1,0 +1,6 @@
+(
+"target" -> "librust-getrandom+rustc-dep-of-std-dev"
+"deps" -> { "librust-getrandom-dev"; "librust-getrandom+compiler-builtins-dev"; "librust-getrandom+core-dev" }
+"mode" -> "apt"
+"version" -> "0.2.4-2"
+)

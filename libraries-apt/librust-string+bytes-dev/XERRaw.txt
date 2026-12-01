@@ -1,0 +1,7 @@
+(
+"target" -> "librust-string+bytes-dev"
+"deps" -> { "librust-string-dev" }
+"mode" -> "apt"
+"version" -> "0.2.1-2"
+"url" -> "https://github.com/carllerche/string"
+)

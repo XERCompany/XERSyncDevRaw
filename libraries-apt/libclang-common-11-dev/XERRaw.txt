@@ -1,0 +1,7 @@
+(
+"target" -> "libclang-common-11-dev"
+"deps" -> { "lib32gcc-s1"; "lib32stdc++6"; "libc6"; "libc6-i386"; "libgcc-s1"; "libstdc++6"; "libllvm11" }
+"mode" -> "apt"
+"version" -> "1:11.1.0-6"
+"url" -> "https://www.llvm.org/"
+)

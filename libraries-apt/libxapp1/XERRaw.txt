@@ -1,0 +1,7 @@
+(
+"target" -> "libxapp1"
+"deps" -> { "libgnomekbd8"; "libc6"; "libcairo-gobject2"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "2.2.8-1"
+"url" -> "http://cinnamon.linuxmint.com/"
+)

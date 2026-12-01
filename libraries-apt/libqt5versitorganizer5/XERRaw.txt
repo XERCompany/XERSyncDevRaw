@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5versitorganizer5"
+"deps" -> { "libc6"; "libqt5core5a"; "libqt5organizer5"; "libqt5versit5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.0~git20190618.8fec622c+dfsg1-10build1"
+"url" -> "https://www.qt.io/developers"
+)

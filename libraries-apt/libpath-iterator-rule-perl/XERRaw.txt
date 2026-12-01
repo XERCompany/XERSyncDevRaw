@@ -1,0 +1,7 @@
+(
+"target" -> "libpath-iterator-rule-perl"
+"deps" -> { "libnumber-compare-perl"; "libtext-glob-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "1.015-1"
+"url" -> "https://github.com/dagolden/Path-Iterator-Rule"
+)

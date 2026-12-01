@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-types-perl"
+"deps" -> { "libcarp-clan-perl"; "libmodule-runtime-perl"; "libmoose-perl"; "libnamespace-autoclean-perl"; "libsub-exporter-perl"; "libsub-exporter-formethods-perl"; "libsub-install-perl"; "libsub-name-perl" }
+"mode" -> "apt"
+"version" -> "0.50-1"
+"url" -> "https://metacpan.org/release/MooseX-Types"
+)

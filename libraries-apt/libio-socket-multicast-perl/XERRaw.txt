@@ -1,0 +1,7 @@
+(
+"target" -> "libio-socket-multicast-perl"
+"deps" -> { "libc6"; "libio-interface-perl" }
+"mode" -> "apt"
+"version" -> "1.12-2build8"
+"url" -> "https://metacpan.org/release/IO-Socket-Multicast"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-moose-more-perl"
+"deps" -> { "libdata-optlist-perl"; "liblist-moreutils-perl"; "libmoose-perl"; "libsub-exporter-progressive-perl"; "libsyntax-keyword-junction-perl" }
+"mode" -> "apt"
+"version" -> "0.050-1"
+"url" -> "https://metacpan.org/release/Test-Moose-More"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgl2ps1.4"
+"deps" -> { "libc6"; "libgl1" }
+"mode" -> "apt"
+"version" -> "1.4.2+dfsg1-2"
+"url" -> "https://geuz.org/gl2ps/"
+)

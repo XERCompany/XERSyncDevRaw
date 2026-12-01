@@ -1,0 +1,7 @@
+(
+"target" -> "libhexbox1.5-cil"
+"deps" -> { "libmono-corlib4.5-cil"; "libmono-system-drawing4.0-cil"; "libmono-system-windows-forms4.0-cil"; "libmono-system4.0-cil" }
+"mode" -> "apt"
+"version" -> "1.5.0-5"
+"url" -> "http://sf.net/projects/hexbox"
+)

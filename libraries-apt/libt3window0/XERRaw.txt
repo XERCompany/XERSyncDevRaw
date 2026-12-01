@@ -1,0 +1,7 @@
+(
+"target" -> "libt3window0"
+"deps" -> { "libc6"; "libtinfo6"; "libtranscript1"; "libunistring2" }
+"mode" -> "apt"
+"version" -> "0.4.0-1"
+"url" -> "https://os.ghalkes.nl/t3/libt3window.html"
+)

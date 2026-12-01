@@ -1,0 +1,7 @@
+(
+"target" -> "libencode-imaputf7-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.05-2.1"
+"url" -> "http://search.cpan.org/dist/Encode-IMAPUTF7/"
+)

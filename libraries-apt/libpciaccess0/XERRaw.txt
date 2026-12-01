@@ -1,0 +1,6 @@
+(
+"target" -> "libpciaccess0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.16-3"
+)

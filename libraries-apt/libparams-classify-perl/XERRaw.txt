@@ -1,0 +1,7 @@
+(
+"target" -> "libparams-classify-perl"
+"deps" -> { "libdevel-callchecker-perl"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.015-1build5"
+"url" -> "https://metacpan.org/release/Params-Classify"
+)

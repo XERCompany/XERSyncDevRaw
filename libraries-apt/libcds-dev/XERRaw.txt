@@ -1,0 +1,7 @@
+(
+"target" -> "libcds-dev"
+"deps" -> { "libcds2.3.3" }
+"mode" -> "apt"
+"version" -> "2.3.3-2build1"
+"url" -> "https://github.com/khizmax/libcds"
+)

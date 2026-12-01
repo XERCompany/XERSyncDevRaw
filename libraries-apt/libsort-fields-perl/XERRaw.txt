@@ -1,0 +1,7 @@
+(
+"target" -> "libsort-fields-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.001-1"
+"url" -> "https://metacpan.org/release/Sort-Fields"
+)

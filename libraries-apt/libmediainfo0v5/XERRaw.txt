@@ -1,0 +1,7 @@
+(
+"target" -> "libmediainfo0v5"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libgcc-s1"; "libmms0"; "libstdc++6"; "libtinyxml2-9"; "libzen0v5" }
+"mode" -> "apt"
+"version" -> "21.09+dfsg-4"
+"url" -> "http://MediaArea.net/MediaInfo"
+)

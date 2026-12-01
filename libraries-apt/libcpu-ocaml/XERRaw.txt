@@ -1,0 +1,7 @@
+(
+"target" -> "libcpu-ocaml"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.0.0-1build1"
+"url" -> "https://github.com/UnixJunkie/cpu"
+)

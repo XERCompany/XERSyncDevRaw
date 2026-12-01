@@ -1,0 +1,7 @@
+(
+"target" -> "libdee-dev"
+"deps" -> { "libdbus-glib-1-dev"; "libdee-1.0-4"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "1.2.7+17.10.20170616-6ubuntu4"
+"url" -> "https://launchpad.net/dee"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-charset-prof"
+"deps" -> { "libghc-charset-dev" }
+"mode" -> "apt"
+"version" -> "0.3.7.1-10build2"
+"url" -> "https://github.com/ekmett/charset"
+)

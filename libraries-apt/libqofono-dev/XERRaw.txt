@@ -1,0 +1,7 @@
+(
+"target" -> "libqofono-dev"
+"deps" -> { "libqofono-qt5-0" }
+"mode" -> "apt"
+"version" -> "0.90+16.10.20160901-0ubuntu3"
+"url" -> "https://github.com/nemomobile/libqofono"
+)

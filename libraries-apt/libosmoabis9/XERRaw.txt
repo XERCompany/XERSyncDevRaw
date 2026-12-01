@@ -1,0 +1,7 @@
+(
+"target" -> "libosmoabis9"
+"deps" -> { "libc6"; "libosmocore18"; "libosmogsm17"; "libosmovty9"; "libtalloc2" }
+"mode" -> "apt"
+"version" -> "1.0.1-2build3"
+"url" -> "http://openbsc.osmocom.org/trac/wiki/libosmo-abis"
+)

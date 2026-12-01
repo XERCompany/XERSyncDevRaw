@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl-gfx1.2-dev"
+"deps" -> { "libsdl-gfx1.2-5"; "libsdl1.2-dev" }
+"mode" -> "apt"
+"version" -> "2.0.25-12"
+"url" -> "https://www.ferzkopp.net/Software/SDL_gfx-2.0/"
+)

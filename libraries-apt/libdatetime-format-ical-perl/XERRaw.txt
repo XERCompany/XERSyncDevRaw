@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-format-ical-perl"
+"deps" -> { "libdatetime-event-ical-perl"; "libdatetime-perl"; "libdatetime-set-perl"; "libdatetime-timezone-perl"; "libparams-validate-perl" }
+"mode" -> "apt"
+"version" -> "0.09-2.1"
+"url" -> "https://metacpan.org/release/DateTime-Format-ICal"
+)

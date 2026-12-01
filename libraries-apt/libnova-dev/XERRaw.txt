@@ -1,0 +1,7 @@
+(
+"target" -> "libnova-dev"
+"deps" -> { "libnova-0.16-0"; "libnova-dev-bin" }
+"mode" -> "apt"
+"version" -> "0.16-5"
+"url" -> "http://libnova.sourceforge.net/"
+)

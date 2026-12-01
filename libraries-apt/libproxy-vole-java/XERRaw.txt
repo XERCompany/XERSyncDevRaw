@@ -1,0 +1,7 @@
+(
+"target" -> "libproxy-vole-java"
+"deps" -> { "libini4j-java"; "libjna-java"; "libjna-platform-java" }
+"mode" -> "apt"
+"version" -> "1.0.3-3"
+"url" -> "https://github.com/MarkusBernhardt/proxy-vole"
+)

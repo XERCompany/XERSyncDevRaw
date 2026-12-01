@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5khtml5"
+"deps" -> { "libkf5khtml-data"; "libc6"; "libgcc-s1"; "libgif7"; "libjpeg8"; "libkf5archive5"; "libkf5codecs5"; "libkf5completion5"; "libkf5configcore5"; "libkf5configwidgets5"; "libkf5coreaddons5"; "libkf5globalaccel-bin"; "libkf5globalaccel5"; "libkf5i18n5"; "libkf5iconthemes5"; "libkf5jobwidgets5"; "libkf5js5"; "libkf5kiocore5"; "libkf5kiowidgets5"; "libkf5notifications5"; "libkf5parts5"; "libkf5service-bin"; "libkf5service5"; "libkf5sonnetcore5"; "libkf5sonnetui5"; "libkf5textwidgets5"; "libkf5wallet-bin"; "libkf5wallet5"; "libkf5widgetsaddons5"; "libkf5windowsystem5"; "libkf5xmlgui5"; "libphonon4qt5-4"; "libpng16-16"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libqt5network5"; "libqt5printsupport5"; "libqt5widgets5"; "libqt5x11extras5"; "libqt5xml5"; "libstdc++6"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/khtml"
+)

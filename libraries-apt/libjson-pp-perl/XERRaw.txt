@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-pp-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.07000-1"
+"url" -> "https://metacpan.org/release/JSON-PP"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-ssh2-perl"
+"deps" -> { "libc6"; "libgcrypt20"; "libssh2-1" }
+"mode" -> "apt"
+"version" -> "0.72-3build1"
+"url" -> "https://metacpan.org/release/Net-SSH2"
+)

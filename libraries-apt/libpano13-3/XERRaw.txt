@@ -1,0 +1,7 @@
+(
+"target" -> "libpano13-3"
+"deps" -> { "libc6"; "libjpeg8"; "libpng16-16"; "libtiff5" }
+"mode" -> "apt"
+"version" -> "2.9.20~rc3+dfsg-1"
+"url" -> "http://panotools.sourceforge.net/"
+)

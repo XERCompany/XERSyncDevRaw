@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-koboldcpp"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-vulkan-loader" }
+"mode" -> "pacman"
+"version" -> "1.124-1"
+"url" -> "https://github.com/LostRuins/koboldcpp"
+)

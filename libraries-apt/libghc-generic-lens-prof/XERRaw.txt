@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-generic-lens-prof"
+"deps" -> { "libghc-generic-lens-dev" }
+"mode" -> "apt"
+"version" -> "2.0.0.0-1build1"
+"url" -> "https://github.com/kcsongor/generic-lens"
+)

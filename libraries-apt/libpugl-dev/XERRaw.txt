@@ -1,0 +1,7 @@
+(
+"target" -> "libpugl-dev"
+"deps" -> { "libglu1-mesa-dev"; "libpugl-0-0"; "libxt-dev" }
+"mode" -> "apt"
+"version" -> "0~svn32+dfsg0-3"
+"url" -> "http://drobilla.net/software/pugl/"
+)

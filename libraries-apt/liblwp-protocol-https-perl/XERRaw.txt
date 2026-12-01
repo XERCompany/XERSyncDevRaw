@@ -1,0 +1,7 @@
+(
+"target" -> "liblwp-protocol-https-perl"
+"deps" -> { "libio-socket-ssl-perl"; "libnet-http-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "6.10-1"
+"url" -> "https://metacpan.org/release/LWP-Protocol-https"
+)

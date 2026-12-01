@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5texteditor-dev"
+"deps" -> { "libkf5parts-dev"; "libkf5syntaxhighlighting-dev"; "libkf5texteditor5" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/ktexteditor"
+)

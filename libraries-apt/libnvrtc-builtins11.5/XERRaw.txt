@@ -1,0 +1,7 @@
+(
+"target" -> "libnvrtc-builtins11.5"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "11.5.119~11.5.1-1ubuntu1"
+"url" -> "https://developer.nvidia.com/cuda-zone"
+)

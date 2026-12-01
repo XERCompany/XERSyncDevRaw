@@ -1,0 +1,7 @@
+(
+"target" -> "libcubeb0"
+"deps" -> { "libasound2"; "libc6"; "libgcc-s1"; "libjack-jackd2-0"; "libpulse0"; "libsndio7.0"; "libspeexdsp1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.0~git20220309.6e5b9fe+ds-1"
+"url" -> "https://github.com/mozilla/cubeb"
+)

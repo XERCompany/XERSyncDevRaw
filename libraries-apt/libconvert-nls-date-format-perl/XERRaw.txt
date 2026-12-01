@@ -1,0 +1,7 @@
+(
+"target" -> "libconvert-nls-date-format-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.06-1"
+"url" -> "https://metacpan.org/release/Convert-NLS_DATE_FORMAT"
+)

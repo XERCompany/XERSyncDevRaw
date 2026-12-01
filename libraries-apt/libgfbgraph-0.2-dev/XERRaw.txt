@@ -1,0 +1,7 @@
+(
+"target" -> "libgfbgraph-0.2-dev"
+"deps" -> { "libgfbgraph-0.2-0"; "libglib2.0-dev"; "libgoa-1.0-dev"; "libjson-glib-dev"; "librest-dev"; "libsoup2.4-dev" }
+"mode" -> "apt"
+"version" -> "0.2.5-2"
+"url" -> "https://wiki.gnome.org/Projects/GFBGraph"
+)

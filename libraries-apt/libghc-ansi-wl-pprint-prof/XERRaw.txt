@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-ansi-wl-pprint-prof"
+"deps" -> { "libghc-ansi-wl-pprint-dev" }
+"mode" -> "apt"
+"version" -> "0.6.9-2build3"
+"url" -> "http://github.com/batterseapower/ansi-wl-pprint"
+)

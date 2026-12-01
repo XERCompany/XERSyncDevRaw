@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-expiring-cache-map-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.0.6.1-6build3"
+"url" -> "https://github.com/elblake/expiring-cache-map"
+)

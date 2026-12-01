@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-uv-dynamic-versioning"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-dunamai"; "mingw-w64-clang-x86_64-python-hatchling"; "mingw-w64-clang-x86_64-python-jinja"; "mingw-w64-clang-x86_64-python-tomlkit" }
+"mode" -> "pacman"
+"version" -> "0.14.1-1"
+"url" -> "https://github.com/ninoseki/uv-dynamic-versioning/"
+)

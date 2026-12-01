@@ -1,0 +1,7 @@
+(
+"target" -> "libuv1-dev"
+"deps" -> { "libuv1" }
+"mode" -> "apt"
+"version" -> "1.43.0-1ubuntu0.1"
+"url" -> "https://github.com/libuv/libuv"
+)

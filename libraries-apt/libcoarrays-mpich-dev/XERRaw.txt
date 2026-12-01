@@ -1,0 +1,7 @@
+(
+"target" -> "libcoarrays-mpich-dev"
+"deps" -> { "libc6"; "libgfortran5"; "libmpich12"; "libcaf-mpich-3"; "libcoarrays-dev" }
+"mode" -> "apt"
+"version" -> "2.9.2-3"
+"url" -> "https://www.opencoarrays.org/"
+)

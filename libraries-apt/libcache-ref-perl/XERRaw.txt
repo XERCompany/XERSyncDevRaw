@@ -1,0 +1,7 @@
+(
+"target" -> "libcache-ref-perl"
+"deps" -> { "libhash-util-fieldhash-compat-perl"; "libmoose-perl"; "libmoosex-role-parameterized-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.04-1.1"
+"url" -> "http://search.cpan.org/dist/Cache-Ref/"
+)

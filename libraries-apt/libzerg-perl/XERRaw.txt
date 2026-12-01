@@ -1,0 +1,7 @@
+(
+"target" -> "libzerg-perl"
+"deps" -> { "libc6"; "libzerg0" }
+"mode" -> "apt"
+"version" -> "1.0.4-8build1"
+"url" -> "https://tracker.debian.org/libzerg-perl"
+)

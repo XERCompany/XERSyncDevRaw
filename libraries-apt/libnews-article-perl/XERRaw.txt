@@ -1,0 +1,7 @@
+(
+"target" -> "libnews-article-perl"
+"deps" -> { "libpgp-sign-perl" }
+"mode" -> "apt"
+"version" -> "1.27-11"
+"url" -> "https://metacpan.org/release/News-Article"
+)

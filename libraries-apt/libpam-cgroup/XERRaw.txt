@@ -1,0 +1,7 @@
+(
+"target" -> "libpam-cgroup"
+"deps" -> { "libc6"; "libcgroup1"; "libpam0g" }
+"mode" -> "apt"
+"version" -> "2.0-2"
+"url" -> "http://libcg.sourceforge.net/"
+)

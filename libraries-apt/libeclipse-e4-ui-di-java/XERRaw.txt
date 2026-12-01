@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-e4-ui-di-java"
+"deps" -> { "libatinject-jsr330-api-java"; "libeclipse-e4-core-contexts-java"; "libeclipse-e4-core-di-java"; "libeclipse-e4-core-di-annotations-java"; "libeclipse-e4-core-di-extensions-supplier-java"; "libeclipse-osgi-services-java" }
+"mode" -> "apt"
+"version" -> "1.4.0+eclipse4.21-1"
+"url" -> "https://www.eclipse.org/eclipse/platform-ui/"
+)

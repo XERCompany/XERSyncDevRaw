@@ -1,0 +1,7 @@
+(
+"target" -> "libsqlcipher-dev"
+"deps" -> { "libsqlcipher0"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "3.4.1-2build1"
+"url" -> "http://sqlcipher.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-queue-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.01a-2"
+"url" -> "https://metacpan.org/release/File-Queue"
+)

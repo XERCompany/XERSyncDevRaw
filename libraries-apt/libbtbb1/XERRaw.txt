@@ -1,0 +1,7 @@
+(
+"target" -> "libbtbb1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2018.12.R1-1"
+"url" -> "http://libbtbb.sourceforge.net/"
+)

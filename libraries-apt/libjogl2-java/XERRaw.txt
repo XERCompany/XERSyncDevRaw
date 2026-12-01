@@ -1,0 +1,7 @@
+(
+"target" -> "libjogl2-java"
+"deps" -> { "libgluegen2-rt-java"; "libjogl2-jni" }
+"mode" -> "apt"
+"version" -> "2.3.2+dfsg-9"
+"url" -> "http://jogamp.org"
+)

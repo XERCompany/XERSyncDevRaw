@@ -1,0 +1,7 @@
+(
+"target" -> "libopenwsman-dev"
+"deps" -> { "libwsman1" }
+"mode" -> "apt"
+"version" -> "2.6.5-0ubuntu6"
+"url" -> "http://openwsman.github.io/"
+)

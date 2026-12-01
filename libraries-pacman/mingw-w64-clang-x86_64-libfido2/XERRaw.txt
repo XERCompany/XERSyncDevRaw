@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libfido2"
+"deps" -> { "mingw-w64-clang-x86_64-libcbor"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.17.0-5"
+"url" -> "https://developers.yubico.com/libfido2/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblastfm-fingerprint5-1"
+"deps" -> { "libc6"; "libfftw3-single3"; "libgcc-s1"; "liblastfm5-1"; "libqt5core5a"; "libqt5network5"; "libqt5sql5"; "libsamplerate0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.9-1.2"
+"url" -> "http://www.last.fm/"
+)

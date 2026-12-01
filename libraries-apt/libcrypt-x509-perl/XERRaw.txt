@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-x509-perl"
+"deps" -> { "libconvert-asn1-perl" }
+"mode" -> "apt"
+"version" -> "0.54-1"
+"url" -> "https://github.com/openxpki/Crypt-X509"
+)

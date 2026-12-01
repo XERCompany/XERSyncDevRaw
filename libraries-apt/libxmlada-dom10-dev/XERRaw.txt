@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlada-dom10-dev"
+"deps" -> { "libxmlada-sax10-dev"; "libxmlada-unicode10-dev"; "libxmlada-dom7" }
+"mode" -> "apt"
+"version" -> "21.0.0-4"
+"url" -> "https://github.com/AdaCore/xmlada"
+)

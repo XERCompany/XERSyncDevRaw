@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-fbc1-450-server"
+"deps" -> { "libc6"; "libgl1"; "libx11-6"; "libxext6" }
+"mode" -> "apt"
+"version" -> "450.172.01-0ubuntu3"
+"url" -> "http://www.nvidia.com"
+)

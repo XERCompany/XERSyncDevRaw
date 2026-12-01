@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-localemsgfmt-perl"
+"deps" -> { "libdist-zilla-perl"; "liblocale-msgfmt-perl"; "libmoose-perl"; "libmoosex-has-sugar-perl"; "libpath-class-perl" }
+"mode" -> "apt"
+"version" -> "1.203-3"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-LocaleMsgfmt"
+)

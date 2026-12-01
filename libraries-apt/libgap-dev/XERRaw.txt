@@ -1,0 +1,7 @@
+(
+"target" -> "libgap-dev"
+"deps" -> { "libgap7" }
+"mode" -> "apt"
+"version" -> "4.11.1-1"
+"url" -> "http://www.gap-system.org/"
+)

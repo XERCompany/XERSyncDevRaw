@@ -1,0 +1,7 @@
+(
+"target" -> "libchemistry-file-mdlmol-perl"
+"deps" -> { "libchemistry-mol-perl" }
+"mode" -> "apt"
+"version" -> "0.24-1"
+"url" -> "https://metacpan.org/release/Chemistry-File-MDLMol"
+)

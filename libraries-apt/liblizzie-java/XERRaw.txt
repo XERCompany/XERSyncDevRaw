@@ -1,0 +1,7 @@
+(
+"target" -> "liblizzie-java"
+"deps" -> { "libandroid-json-org-java"; "libjhlabs-filters-java"; "libjuniversalchardet-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "0.7.4+dfsg1-3"
+"url" -> "https://github.com/featurecat/lizzie"
+)

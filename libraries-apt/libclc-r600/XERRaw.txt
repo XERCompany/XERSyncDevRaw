@@ -1,0 +1,7 @@
+(
+"target" -> "libclc-r600"
+"deps" -> { "libclc-dev"; "libclang-common-11-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0+git20190827-8"
+"url" -> "https://libclc.llvm.org"
+)

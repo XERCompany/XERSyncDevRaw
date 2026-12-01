@@ -1,0 +1,6 @@
+(
+"target" -> "libfakeroot"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.28-1ubuntu1"
+)

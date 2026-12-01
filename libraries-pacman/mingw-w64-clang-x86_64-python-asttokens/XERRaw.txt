@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-asttokens"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-six" }
+"mode" -> "pacman"
+"version" -> "3.0.2-1"
+"url" -> "https://github.com/gristlabs/asttokens"
+)

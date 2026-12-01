@@ -1,0 +1,7 @@
+(
+"target" -> "libjgoodies-binding-java"
+"deps" -> { "libjgoodies-common-java" }
+"mode" -> "apt"
+"version" -> "2.13.0-2"
+"url" -> "http://www.jgoodies.com/freeware/libraries/binding/"
+)

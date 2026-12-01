@@ -1,0 +1,7 @@
+(
+"target" -> "libcegui-mk2-0.8.7"
+"deps" -> { "libcegui-mk2-data"; "libc6"; "libdevil1c2"; "libexpat1"; "libfreeimage3"; "libfreetype6"; "libfribidi0"; "libgcc-s1"; "libglew2.2"; "libglx0"; "liblua5.1-0"; "libminizip1"; "libogre-1.9.0v5"; "libopengl0"; "libpcre3"; "libsilly"; "libstdc++6"; "libtinyxml2.6.2v5"; "libxerces-c3.2"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.8.7-9build4"
+"url" -> "https://www.cegui.org.uk/"
+)

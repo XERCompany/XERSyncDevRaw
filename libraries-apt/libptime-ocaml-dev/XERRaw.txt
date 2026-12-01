@@ -1,0 +1,7 @@
+(
+"target" -> "libptime-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-1build1"
+"url" -> "http://erratique.ch/software/ptime"
+)

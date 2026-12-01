@@ -1,0 +1,7 @@
+(
+"target" -> "libvirt-wireshark"
+"deps" -> { "libc6"; "libglib2.0-0"; "libtirpc3"; "libwireshark15" }
+"mode" -> "apt"
+"version" -> "8.0.0-1ubuntu7"
+"url" -> "https://libvirt.org/"
+)

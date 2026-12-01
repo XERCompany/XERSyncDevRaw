@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-truncate-perl"
+"deps" -> { "libhtml-parser-perl"; "libhtml-tagset-perl" }
+"mode" -> "apt"
+"version" -> "0.20-2"
+"url" -> "https://metacpan.org/release/HTML-Truncate"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libxpresent-dev"
+"deps" -> { "libxpresent1"; "libxext-dev"; "libxfixes-dev"; "libxrandr-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0-2build1"
+"url" -> "http://cgit.freedesktop.org/xorg/lib/libXpresent/"
+)

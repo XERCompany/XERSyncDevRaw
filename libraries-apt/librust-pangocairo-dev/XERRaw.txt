@@ -1,0 +1,7 @@
+(
+"target" -> "librust-pangocairo-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14.0-1"
+"url" -> "https://gtk-rs.org/"
+)

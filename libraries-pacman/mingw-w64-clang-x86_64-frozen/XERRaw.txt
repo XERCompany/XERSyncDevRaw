@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-frozen"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.2.0-1"
+"url" -> "https://github.com/serge-sans-paille/frozen"
+)

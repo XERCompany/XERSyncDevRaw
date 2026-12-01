@@ -1,0 +1,7 @@
+(
+"target" -> "libhavege-dev"
+"deps" -> { "libhavege2" }
+"mode" -> "apt"
+"version" -> "1.9.14-1ubuntu1"
+"url" -> "https://issihosts.com/haveged/"
+)

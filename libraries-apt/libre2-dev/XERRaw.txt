@@ -1,0 +1,7 @@
+(
+"target" -> "libre2-dev"
+"deps" -> { "libre2-9" }
+"mode" -> "apt"
+"version" -> "20220201+dfsg-1"
+"url" -> "https://github.com/google/re2"
+)

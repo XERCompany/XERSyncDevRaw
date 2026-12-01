@@ -1,0 +1,7 @@
+(
+"target" -> "libchemps2-dev"
+"deps" -> { "libchemps2-3" }
+"mode" -> "apt"
+"version" -> "1.8.11-1build1"
+"url" -> "http://sebwouters.github.io/CheMPS2/index.html"
+)

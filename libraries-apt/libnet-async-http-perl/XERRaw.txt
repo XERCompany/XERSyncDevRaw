@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-async-http-perl"
+"deps" -> { "libfuture-perl"; "libhttp-message-perl"; "libio-async-perl"; "libmetrics-any-perl"; "libscalar-list-utils-perl"; "libstruct-dumb-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.48-1"
+"url" -> "https://metacpan.org/release/Net-Async-HTTP"
+)

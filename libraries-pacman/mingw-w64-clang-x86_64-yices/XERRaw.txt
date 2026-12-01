@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-yices"
+"deps" -> { "mingw-w64-clang-x86_64-gmp" }
+"mode" -> "pacman"
+"version" -> "2.8.0-1"
+"url" -> "https://yices.csl.sri.com"
+)

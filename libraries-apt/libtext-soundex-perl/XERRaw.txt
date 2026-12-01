@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-soundex-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.05-1build1"
+"url" -> "https://metacpan.org/release/Text-Soundex"
+)

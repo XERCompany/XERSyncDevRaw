@@ -1,0 +1,7 @@
+(
+"target" -> "libfcgi-perl"
+"deps" -> { "libc6"; "libfcgi0ldbl" }
+"mode" -> "apt"
+"version" -> "0.82+ds-1build1"
+"url" -> "https://metacpan.org/release/FCGI"
+)

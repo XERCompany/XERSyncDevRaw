@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-event-ical-perl"
+"deps" -> { "libdatetime-event-recurrence-perl"; "libdatetime-perl" }
+"mode" -> "apt"
+"version" -> "0.13-1"
+"url" -> "https://metacpan.org/release/DateTime-Event-ICal"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtickit-dev"
+"deps" -> { "libtickit3"; "libtermkey-dev"; "libunibilium-dev" }
+"mode" -> "apt"
+"version" -> "0.4.1-1"
+"url" -> "http://www.leonerd.org.uk/code/libtickit/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsys-virt-perl"
+"deps" -> { "libc6"; "libvirt0" }
+"mode" -> "apt"
+"version" -> "8.0.0-1build1"
+"url" -> "https://metacpan.org/release/Sys-Virt"
+)

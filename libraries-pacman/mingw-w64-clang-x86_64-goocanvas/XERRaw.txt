@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-goocanvas"
+"deps" -> { "mingw-w64-clang-x86_64-atk"; "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-pango" }
+"mode" -> "pacman"
+"version" -> "3.0.0-6"
+"url" -> "https://wiki.gnome.org/Projects/GooCanvas"
+)

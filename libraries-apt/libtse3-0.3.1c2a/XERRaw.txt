@@ -1,0 +1,7 @@
+(
+"target" -> "libtse3-0.3.1c2a"
+"deps" -> { "libasound2"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.3.1-6build1"
+"url" -> "http://tse3.sourceforge.net/"
+)

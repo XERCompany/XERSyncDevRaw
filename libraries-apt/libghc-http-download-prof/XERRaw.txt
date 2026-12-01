@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-http-download-prof"
+"deps" -> { "libghc-http-download-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0.0-2build1"
+"url" -> "https://github.com/commercialhaskell/http-download#readme"
+)

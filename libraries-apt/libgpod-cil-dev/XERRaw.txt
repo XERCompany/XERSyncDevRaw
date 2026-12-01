@@ -1,0 +1,7 @@
+(
+"target" -> "libgpod-cil-dev"
+"deps" -> { "libgpod-cil"; "libgtk2.0-cil-dev" }
+"mode" -> "apt"
+"version" -> "0.8.3-16build2"
+"url" -> "http://www.gtkpod.org/wiki/Libgpod"
+)

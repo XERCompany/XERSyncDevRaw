@@ -1,0 +1,7 @@
+(
+"target" -> "libraw20"
+"deps" -> { "libc6"; "libgcc-s1"; "libgomp1"; "libjpeg8"; "liblcms2-2"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.20.2-2ubuntu2.22.04.3"
+"url" -> "https://www.libraw.org"
+)

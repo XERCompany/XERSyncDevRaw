@@ -1,0 +1,7 @@
+(
+"target" -> "libtinyexr1d"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0.1+dfsg-3"
+"url" -> "https://github.com/syoyo/tinyexr"
+)

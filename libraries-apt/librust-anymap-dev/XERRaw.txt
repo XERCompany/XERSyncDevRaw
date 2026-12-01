@@ -1,0 +1,6 @@
+(
+"target" -> "librust-anymap-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.12.1-1"
+)

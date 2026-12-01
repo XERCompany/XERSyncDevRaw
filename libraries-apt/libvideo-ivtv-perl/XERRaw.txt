@@ -1,0 +1,7 @@
+(
+"target" -> "libvideo-ivtv-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.13-8build8"
+"url" -> "http://ivtvdriver.org/"
+)

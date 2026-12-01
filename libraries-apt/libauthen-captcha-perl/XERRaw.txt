@@ -1,0 +1,7 @@
+(
+"target" -> "libauthen-captcha-perl"
+"deps" -> { "libgd-perl"; "libstring-random-perl" }
+"mode" -> "apt"
+"version" -> "1.024-2"
+"url" -> "https://metacpan.org/release/Authen-Captcha"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmbim-utils"
+"deps" -> { "libc6"; "libglib2.0-0"; "libmbim-glib4"; "libmbim-proxy" }
+"mode" -> "apt"
+"version" -> "1.26.2-1build1"
+"url" -> "https://www.freedesktop.org/wiki/Software/libmbim/"
+)

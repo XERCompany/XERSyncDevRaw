@@ -1,0 +1,7 @@
+(
+"target" -> "libluajit-5.1-dev"
+"deps" -> { "libluajit-5.1-2" }
+"mode" -> "apt"
+"version" -> "2.1.0~beta3+dfsg-6"
+"url" -> "http://luajit.org"
+)

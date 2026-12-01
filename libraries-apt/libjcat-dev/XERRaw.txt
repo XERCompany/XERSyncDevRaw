@@ -1,0 +1,7 @@
+(
+"target" -> "libjcat-dev"
+"deps" -> { "libglib2.0-dev"; "libjcat1"; "libjson-glib-dev" }
+"mode" -> "apt"
+"version" -> "0.2.3-1~ubuntu0.22.04.1"
+"url" -> "https://github.com/hughsie/libjcat"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-ant-factory-java"
+"deps" -> { "libplexus-container-default1.5-java" }
+"mode" -> "apt"
+"version" -> "1.0~alpha2.1-4"
+"url" -> "https://codehaus-plexus.github.io/"
+)

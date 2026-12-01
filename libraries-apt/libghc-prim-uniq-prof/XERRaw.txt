@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-prim-uniq-prof"
+"deps" -> { "libghc-prim-uniq-dev" }
+"mode" -> "apt"
+"version" -> "0.2-1build3"
+"url" -> "https://github.com/obsidiansystems/prim-uniq"
+)

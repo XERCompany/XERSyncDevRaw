@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-doap-lite-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.002-1.1"
+"url" -> "https://metacpan.org/release/RDF-DOAP-Lite"
+)

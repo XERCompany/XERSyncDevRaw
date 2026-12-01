@@ -1,0 +1,7 @@
+(
+"target" -> "libaudtag3"
+"deps" -> { "libaudcore5"; "libc6"; "libgcc-s1"; "libglib2.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.1-2"
+"url" -> "https://www.audacious-media-player.org/"
+)

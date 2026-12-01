@@ -1,0 +1,7 @@
+(
+"target" -> "libecj-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.16.0-1"
+"url" -> "http://www.eclipse.org/jdt/core/index.php"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-rvar-prof"
+"deps" -> { "libghc-rvar-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0.6-1build2"
+"url" -> "http://hackage.haskell.org/package/rvar"
+)

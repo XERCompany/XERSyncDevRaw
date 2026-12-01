@@ -1,0 +1,7 @@
+(
+"target" -> "librostlab-blast0-dev"
+"deps" -> { "librostlab-blast0v5" }
+"mode" -> "apt"
+"version" -> "1.0.1-12"
+"url" -> "https://rostlab.org/"
+)

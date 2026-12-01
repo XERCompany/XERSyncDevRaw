@@ -1,0 +1,7 @@
+(
+"target" -> "lib32ncurses-dev"
+"deps" -> { "lib32ncurses6"; "lib32ncursesw6"; "lib32tinfo6"; "libncurses-dev" }
+"mode" -> "apt"
+"version" -> "6.3-2ubuntu0.3"
+"url" -> "https://invisible-island.net/ncurses/"
+)

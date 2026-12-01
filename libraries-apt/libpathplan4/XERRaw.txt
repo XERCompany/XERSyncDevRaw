@@ -1,0 +1,7 @@
+(
+"target" -> "libpathplan4"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.42.2-6"
+"url" -> "https://www.graphviz.org/"
+)

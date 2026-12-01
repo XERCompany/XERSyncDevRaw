@@ -1,0 +1,7 @@
+(
+"target" -> "libgoogle-auto-value-java"
+"deps" -> { "libescapevelocity-java"; "libgoogle-auto-common-java"; "libgoogle-auto-service-java"; "libguava-java"; "libjavapoet-java" }
+"mode" -> "apt"
+"version" -> "1.7.2-2"
+"url" -> "https://github.com/google/auto"
+)

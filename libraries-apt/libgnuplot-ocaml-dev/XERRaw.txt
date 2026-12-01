@@ -1,0 +1,7 @@
+(
+"target" -> "libgnuplot-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.3-4build3"
+"url" -> "http://sourceforge.net/projects/ocaml-gnuplot/"
+)

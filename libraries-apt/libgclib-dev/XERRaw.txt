@@ -1,0 +1,7 @@
+(
+"target" -> "libgclib-dev"
+"deps" -> { "libgclib3" }
+"mode" -> "apt"
+"version" -> "0.12.7+ds-4"
+"url" -> "https://github.com/gpertea/gclib"
+)

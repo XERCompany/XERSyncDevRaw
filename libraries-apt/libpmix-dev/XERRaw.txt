@@ -1,0 +1,7 @@
+(
+"target" -> "libpmix-dev"
+"deps" -> { "libpmix2"; "libevent-dev"; "libhwloc-dev" }
+"mode" -> "apt"
+"version" -> "4.1.2-2ubuntu1"
+"url" -> "https://github.com/pmix/pmix"
+)

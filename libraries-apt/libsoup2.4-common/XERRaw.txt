@@ -1,0 +1,7 @@
+(
+"target" -> "libsoup2.4-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.74.2-3ubuntu0.10"
+"url" -> "https://wiki.gnome.org/Projects/libsoup"
+)

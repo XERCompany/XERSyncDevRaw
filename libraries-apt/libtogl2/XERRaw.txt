@@ -1,0 +1,7 @@
+(
+"target" -> "libtogl2"
+"deps" -> { "libc6"; "libgl1"; "libx11-6"; "libxmu6" }
+"mode" -> "apt"
+"version" -> "2.0-1.1"
+"url" -> "http://togl.sourceforge.net/"
+)

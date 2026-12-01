@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-session-driver-memcached-perl"
+"deps" -> { "libcache-memcached-perl"; "libcgi-session-perl" }
+"mode" -> "apt"
+"version" -> "0.04-2.1"
+"url" -> "https://metacpan.org/release/CGI-Session-Driver-memcached"
+)

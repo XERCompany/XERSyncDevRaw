@@ -1,0 +1,7 @@
+(
+"target" -> "libzita-resampler-dev"
+"deps" -> { "libzita-resampler1" }
+"mode" -> "apt"
+"version" -> "1.8.0-2"
+"url" -> "https://kokkinizita.linuxaudio.org/linuxaudio/zita-resampler/resampler.html"
+)

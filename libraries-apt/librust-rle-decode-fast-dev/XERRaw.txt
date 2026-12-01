@@ -1,0 +1,6 @@
+(
+"target" -> "librust-rle-decode-fast-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.1-3"
+)

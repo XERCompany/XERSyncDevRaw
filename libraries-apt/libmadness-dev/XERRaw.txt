@@ -1,0 +1,7 @@
+(
+"target" -> "libmadness-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.10.1+git20200818.eee5fd9f-3"
+"url" -> "https://github.com/m-a-d-n-e-s-s/madness"
+)

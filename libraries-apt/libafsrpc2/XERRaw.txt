@@ -1,0 +1,7 @@
+(
+"target" -> "libafsrpc2"
+"deps" -> { "libc6"; "libhcrypto4-heimdal"; "libroken18-heimdal" }
+"mode" -> "apt"
+"version" -> "1.8.8.1-1"
+"url" -> "http://www.openafs.org/"
+)

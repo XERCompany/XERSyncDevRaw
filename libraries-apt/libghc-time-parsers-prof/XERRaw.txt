@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-time-parsers-prof"
+"deps" -> { "libghc-time-parsers-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2.1-2build2"
+"url" -> "https://github.com/phadej/time-parsers#readme"
+)

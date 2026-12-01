@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-session-state-cookie-perl"
+"deps" -> { "libcatalyst-perl"; "libcatalyst-plugin-session-perl"; "libmoose-perl"; "libmro-compat-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "0.18-1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Session-State-Cookie"
+)

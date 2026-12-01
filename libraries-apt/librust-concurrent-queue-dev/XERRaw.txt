@@ -1,0 +1,7 @@
+(
+"target" -> "librust-concurrent-queue-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.2.2-1"
+"url" -> "https://github.com/stjepang/concurrent-queue"
+)

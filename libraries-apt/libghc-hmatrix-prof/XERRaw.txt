@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hmatrix-prof"
+"deps" -> { "libghc-hmatrix-dev" }
+"mode" -> "apt"
+"version" -> "0.20.0.0-1build2"
+"url" -> "https://github.com/albertoruiz/hmatrix"
+)

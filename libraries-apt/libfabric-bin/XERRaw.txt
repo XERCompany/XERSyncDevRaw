@@ -1,0 +1,7 @@
+(
+"target" -> "libfabric-bin"
+"deps" -> { "libc6"; "libfabric1" }
+"mode" -> "apt"
+"version" -> "1.11.0-3"
+"url" -> "https://ofiwg.github.io/libfabric/"
+)

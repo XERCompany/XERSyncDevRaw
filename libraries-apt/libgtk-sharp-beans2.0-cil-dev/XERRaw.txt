@@ -1,0 +1,7 @@
+(
+"target" -> "libgtk-sharp-beans2.0-cil-dev"
+"deps" -> { "libgtk-sharp-beans-cil" }
+"mode" -> "apt"
+"version" -> "2.14.1-4.1"
+"url" -> "http://github.com/mono/gtk-sharp-beans"
+)

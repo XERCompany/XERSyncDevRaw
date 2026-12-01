@@ -1,0 +1,7 @@
+(
+"target" -> "libgupnp-av-1.0-dev"
+"deps" -> { "libgupnp-av-1.0-3"; "libglib2.0-dev"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "0.14.0-3"
+"url" -> "http://www.gupnp.org"
+)

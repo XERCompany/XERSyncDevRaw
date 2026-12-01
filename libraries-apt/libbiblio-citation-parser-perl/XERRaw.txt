@@ -1,0 +1,7 @@
+(
+"target" -> "libbiblio-citation-parser-perl"
+"deps" -> { "liburi-perl"; "libtext-unidecode-perl" }
+"mode" -> "apt"
+"version" -> "1.10+dfsg-2.1"
+"url" -> "https://metacpan.org/release/Biblio-Citation-Parser"
+)

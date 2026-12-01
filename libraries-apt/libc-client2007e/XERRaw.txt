@@ -1,0 +1,7 @@
+(
+"target" -> "libc-client2007e"
+"deps" -> { "libpam-modules"; "libc6"; "libgssapi-krb5-2"; "libkrb5-3"; "libpam0g"; "libssl3" }
+"mode" -> "apt"
+"version" -> "8:2007f~dfsg-7build1"
+"url" -> "http://www.washington.edu/imap/"
+)

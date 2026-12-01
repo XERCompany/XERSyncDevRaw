@@ -1,0 +1,7 @@
+(
+"target" -> "libprocps8"
+"deps" -> { "libc6"; "libsystemd0" }
+"mode" -> "apt"
+"version" -> "2:3.3.17-6ubuntu2.1"
+"url" -> "https://gitlab.com/procps-ng/procps"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-xml-rdb-perl"
+"deps" -> { "libdbi-perl" }
+"mode" -> "apt"
+"version" -> "0.05-12.1"
+"url" -> "https://metacpan.org/release/DBIx-XML_RDB"
+)

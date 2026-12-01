@@ -1,0 +1,7 @@
+(
+"target" -> "libpfqueue0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.5.6-9.1"
+"url" -> "http://pfqueue.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libverbiste-dev"
+"deps" -> { "libverbiste-0.1-0v5" }
+"mode" -> "apt"
+"version" -> "0.1.47-1build2"
+"url" -> "http://sarrazip.com/dev/verbiste.html"
+)

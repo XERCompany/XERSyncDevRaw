@@ -1,0 +1,7 @@
+(
+"target" -> "libtrilinos-stokhos-dev"
+"deps" -> { "libtrilinos-stokhos-13.2"; "libtrilinos-trilinosss-dev" }
+"mode" -> "apt"
+"version" -> "13.2.0-1ubuntu1"
+"url" -> "https://trilinos.github.io/"
+)

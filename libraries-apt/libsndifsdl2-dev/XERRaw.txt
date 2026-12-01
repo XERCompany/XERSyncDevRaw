@@ -1,0 +1,7 @@
+(
+"target" -> "libsndifsdl2-dev"
+"deps" -> { "libfizmo-dev"; "libsdl2-dev"; "libsndfile1-dev" }
+"mode" -> "apt"
+"version" -> "0.8.3-2"
+"url" -> "https://fizmo.spellbreaker.org/"
+)

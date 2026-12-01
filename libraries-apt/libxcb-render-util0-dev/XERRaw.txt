@@ -1,0 +1,7 @@
+(
+"target" -> "libxcb-render-util0-dev"
+"deps" -> { "libxcb-render-util0"; "libxcb1-dev"; "libxcb-render0-dev" }
+"mode" -> "apt"
+"version" -> "0.3.9-1build3"
+"url" -> "http://xcb.freedesktop.org"
+)

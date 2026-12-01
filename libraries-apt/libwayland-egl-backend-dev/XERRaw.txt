@@ -1,0 +1,7 @@
+(
+"target" -> "libwayland-egl-backend-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.20.0-1ubuntu0.1"
+"url" -> "https://wayland.freedesktop.org/"
+)

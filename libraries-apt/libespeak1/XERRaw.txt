@@ -1,0 +1,7 @@
+(
+"target" -> "libespeak1"
+"deps" -> { "libc6"; "libportaudio2"; "libpulse0"; "libsonic0" }
+"mode" -> "apt"
+"version" -> "1.48.15+dfsg-3"
+"url" -> "http://espeak.sourceforge.net/"
+)

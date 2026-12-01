@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-pixi"
+"deps" -> { "mingw-w64-clang-x86_64-bzip2"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "0.85.0-1"
+"url" -> "https://pixi.sh/"
+)

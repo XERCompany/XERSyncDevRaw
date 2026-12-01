@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-octave"
+"deps" -> { "mingw-w64-clang-x86_64-fc-libs"; "mingw-w64-clang-x86_64-arpack"; "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-fftw"; "mingw-w64-clang-x86_64-fontconfig"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-ghostscript"; "mingw-w64-clang-x86_64-gl2ps"; "mingw-w64-clang-x86_64-glpk"; "mingw-w64-clang-x86_64-graphicsmagick"; "mingw-w64-clang-x86_64-hdf5"; "mingw-w64-clang-x86_64-libiconv"; "mingw-w64-clang-x86_64-libsndfile"; "mingw-w64-clang-x86_64-openblas"; "mingw-w64-clang-x86_64-pcre2"; "mingw-w64-clang-x86_64-qhull"; "mingw-w64-clang-x86_64-qrupdate"; "mingw-w64-clang-x86_64-qscintilla-qt6"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-qt6-svg"; "mingw-w64-clang-x86_64-qt6-tools"; "mingw-w64-clang-x86_64-readline"; "mingw-w64-clang-x86_64-suitesparse"; "mingw-w64-clang-x86_64-sundials"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "11.3.0-3"
+"url" -> "https://www.octave.org"
+)

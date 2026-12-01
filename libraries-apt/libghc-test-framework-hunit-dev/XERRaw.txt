@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-test-framework-hunit-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.3.0.2-7build4"
+"url" -> "https://batterseapower.github.io/test-framework/"
+)

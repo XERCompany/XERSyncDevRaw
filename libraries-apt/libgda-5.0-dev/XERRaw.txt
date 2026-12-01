@@ -1,0 +1,7 @@
+(
+"target" -> "libgda-5.0-dev"
+"deps" -> { "libgda-5.0-4"; "libglib2.0-dev"; "libxslt1-dev" }
+"mode" -> "apt"
+"version" -> "5.2.10-2"
+"url" -> "http://www.gnome-db.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsqlite3-mod-xpath"
+"deps" -> { "libc6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "0.9998-3"
+"url" -> "http://www.ch-werner.de/sqliteodbc/"
+)

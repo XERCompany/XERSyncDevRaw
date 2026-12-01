@@ -1,0 +1,7 @@
+(
+"target" -> "libopentk-cil-dev"
+"deps" -> { "libopentk1.1-cil" }
+"mode" -> "apt"
+"version" -> "1.1.4c+dfsg-2ubuntu2"
+"url" -> "http://www.opentk.com"
+)

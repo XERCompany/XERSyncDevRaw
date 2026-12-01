@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-mvp-slicer-perl"
+"deps" -> { "libmoose-perl" }
+"mode" -> "apt"
+"version" -> "0.303-1"
+"url" -> "https://metacpan.org/release/Config-MVP-Slicer"
+)

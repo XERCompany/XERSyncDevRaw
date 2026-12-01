@@ -1,0 +1,7 @@
+(
+"target" -> "libdart6.12"
+"deps" -> { "libassimp5"; "libboost-filesystem1.74.0"; "libc6"; "libdart-external-odelcpsolver6.12"; "libfcl0.7"; "libgcc-s1"; "liboctomap1.9"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

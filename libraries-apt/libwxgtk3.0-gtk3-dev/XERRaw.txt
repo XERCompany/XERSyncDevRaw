@@ -1,0 +1,7 @@
+(
+"target" -> "libwxgtk3.0-gtk3-dev"
+"deps" -> { "libwxgtk3.0-gtk3-0v5"; "libwxbase3.0-dev"; "libgl1-mesa-dev" }
+"mode" -> "apt"
+"version" -> "3.0.5.1+dfsg-4"
+"url" -> "https://www.wxwidgets.org/"
+)

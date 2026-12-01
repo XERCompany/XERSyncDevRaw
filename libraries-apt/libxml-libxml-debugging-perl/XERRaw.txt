@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-libxml-debugging-perl"
+"deps" -> { "libhtml-html5-entities-perl"; "libxml-libxml-perl" }
+"mode" -> "apt"
+"version" -> "0.103-2.1"
+"url" -> "https://metacpan.org/release/XML-LibXML-Debugging"
+)

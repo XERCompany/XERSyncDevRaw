@@ -1,0 +1,6 @@
+(
+"target" -> "librust-sha1-asm-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.4-1"
+)

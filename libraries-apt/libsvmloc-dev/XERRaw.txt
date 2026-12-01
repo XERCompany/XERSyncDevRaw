@@ -1,0 +1,7 @@
+(
+"target" -> "libsvmloc-dev"
+"deps" -> { "libsvmloc0"; "libsvm-dev" }
+"mode" -> "apt"
+"version" -> "1.0+dfsg-5"
+"url" -> "https://www.psort.org/"
+)

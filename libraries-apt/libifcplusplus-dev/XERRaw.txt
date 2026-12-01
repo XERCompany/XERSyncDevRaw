@@ -1,0 +1,7 @@
+(
+"target" -> "libifcplusplus-dev"
+"deps" -> { "libifcplusplus" }
+"mode" -> "apt"
+"version" -> "0~git20190402.13744d5+dfsg-2build2"
+"url" -> "http://www.ifcquery.com"
+)

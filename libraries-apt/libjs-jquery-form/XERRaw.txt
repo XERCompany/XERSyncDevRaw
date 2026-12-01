@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-form"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "12-3"
+"url" -> "http://malsup.com/jquery/form/"
+)

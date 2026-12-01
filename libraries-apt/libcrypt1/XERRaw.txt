@@ -1,0 +1,6 @@
+(
+"target" -> "libcrypt1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1:4.4.27-1"
+)

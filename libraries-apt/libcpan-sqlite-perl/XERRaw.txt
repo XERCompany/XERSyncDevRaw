@@ -1,0 +1,7 @@
+(
+"target" -> "libcpan-sqlite-perl"
+"deps" -> { "libcpan-distnameinfo-perl"; "libdbd-sqlite3-perl"; "libdbi-perl"; "libfile-homedir-perl"; "libhttp-tiny-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.219-1"
+"url" -> "https://metacpan.org/release/CPAN-SQLite"
+)

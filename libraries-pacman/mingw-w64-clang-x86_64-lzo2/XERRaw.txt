@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-lzo2"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.10-3"
+"url" -> "https://www.oberhumer.com/opensource/lzo"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfizmo-dev"
+"deps" -> { "libfizmo-common"; "libxml2-dev" }
+"mode" -> "apt"
+"version" -> "0.7.15-2.1"
+"url" -> "https://fizmo.spellbreaker.org/"
+)

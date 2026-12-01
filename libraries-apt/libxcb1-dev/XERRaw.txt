@@ -1,0 +1,7 @@
+(
+"target" -> "libxcb1-dev"
+"deps" -> { "libxcb1"; "libpthread-stubs0-dev"; "libxau-dev"; "libxdmcp-dev" }
+"mode" -> "apt"
+"version" -> "1.14-3ubuntu3"
+"url" -> "https://xcb.freedesktop.org"
+)

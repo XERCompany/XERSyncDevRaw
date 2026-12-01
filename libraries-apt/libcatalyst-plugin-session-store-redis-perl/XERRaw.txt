@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-session-store-redis-perl"
+"deps" -> { "libcatalyst-plugin-session-perl"; "libclass-data-inheritable-perl"; "libmro-compat-perl"; "libredis-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.900-1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Session-Store-Redis"
+)

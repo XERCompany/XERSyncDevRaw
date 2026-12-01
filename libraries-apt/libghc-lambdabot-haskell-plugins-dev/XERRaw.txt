@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-lambdabot-haskell-plugins-dev"
+"deps" -> { "libc6"; "libgmp10"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "5.3-3build10"
+"url" -> "https://wiki.haskell.org/Lambdabot"
+)

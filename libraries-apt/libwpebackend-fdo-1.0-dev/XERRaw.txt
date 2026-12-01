@@ -1,0 +1,7 @@
+(
+"target" -> "libwpebackend-fdo-1.0-dev"
+"deps" -> { "libwpebackend-fdo-1.0-1"; "libwpe-1.0-dev" }
+"mode" -> "apt"
+"version" -> "1.14.2-0ubuntu0.22.04.1"
+"url" -> "https://wpewebkit.org/"
+)

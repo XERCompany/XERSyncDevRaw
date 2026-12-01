@@ -1,0 +1,7 @@
+(
+"target" -> "libluv-unix-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.5.10-2build1"
+"url" -> "https://github.com/aantron/luv"
+)

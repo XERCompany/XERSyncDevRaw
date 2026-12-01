@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-minimorph-prof"
+"deps" -> { "libghc-minimorph-dev" }
+"mode" -> "apt"
+"version" -> "0.2.2.0-1build2"
+"url" -> "https://github.com/Mikolaj/minimorph"
+)

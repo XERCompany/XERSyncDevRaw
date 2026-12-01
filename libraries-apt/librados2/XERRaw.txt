@@ -1,0 +1,7 @@
+(
+"target" -> "librados2"
+"deps" -> { "libblkid1"; "libboost-iostreams1.74.0"; "libboost-thread1.74.0"; "libc6"; "libgcc-s1"; "libibverbs1"; "librdmacm1"; "libssl3"; "libstdc++6"; "libudev1" }
+"mode" -> "apt"
+"version" -> "17.2.9-0ubuntu0.22.04.4"
+"url" -> "http://ceph.com/"
+)

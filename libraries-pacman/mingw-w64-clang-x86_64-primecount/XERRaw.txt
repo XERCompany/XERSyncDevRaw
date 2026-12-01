@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-primecount"
+"deps" -> { "mingw-w64-clang-x86_64-primesieve" }
+"mode" -> "pacman"
+"version" -> "9.1-1"
+"url" -> "https://github.com/kimwalisch/primecount"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsvm3-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.24+ds-6"
+"url" -> "https://www.csie.ntu.edu.tw/~cjlin/libsvm/"
+)

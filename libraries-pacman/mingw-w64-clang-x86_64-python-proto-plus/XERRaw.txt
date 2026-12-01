@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-proto-plus"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-protobuf" }
+"mode" -> "pacman"
+"version" -> "1.29.0-1"
+"url" -> "https://github.com/googleapis/proto-plus-python"
+)

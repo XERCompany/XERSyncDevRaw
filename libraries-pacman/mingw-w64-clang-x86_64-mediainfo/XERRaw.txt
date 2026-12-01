@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-mediainfo"
+"deps" -> { "mingw-w64-clang-x86_64-libmediainfo" }
+"mode" -> "pacman"
+"version" -> "26.05-1"
+"url" -> "https://mediaarea.net"
+)

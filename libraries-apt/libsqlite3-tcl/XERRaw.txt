@@ -1,0 +1,7 @@
+(
+"target" -> "libsqlite3-tcl"
+"deps" -> { "libc6"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "3.37.2-2"
+"url" -> "https://www.sqlite.org/"
+)

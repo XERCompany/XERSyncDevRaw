@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hsopenssl-x509-system-dev"
+"deps" -> { "libc6"; "libgmp10"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.1.0.3-5build4"
+"url" -> "https://github.com/redneb/HsOpenSSL-x509-system"
+)

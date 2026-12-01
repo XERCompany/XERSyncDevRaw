@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-core-resources-java"
+"deps" -> { "libeclipse-core-filesystem-java"; "libeclipse-core-contenttype-java"; "libeclipse-core-expressions-java"; "libeclipse-core-jobs-java"; "libeclipse-core-runtime-java" }
+"mode" -> "apt"
+"version" -> "3.15.100+eclipse4.21-1"
+"url" -> "http://wiki.eclipse.org/Resources"
+)

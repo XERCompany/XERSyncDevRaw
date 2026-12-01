@@ -1,0 +1,7 @@
+(
+"target" -> "libeccodes0"
+"deps" -> { "libaec0"; "libc6"; "libgfortran5"; "libgomp1"; "libopenjp2-7"; "libpng16-16"; "libeccodes-data" }
+"mode" -> "apt"
+"version" -> "2.24.2-1"
+"url" -> "https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home"
+)

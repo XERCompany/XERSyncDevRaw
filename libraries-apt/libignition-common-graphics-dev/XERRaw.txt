@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-common-graphics-dev"
+"deps" -> { "libignition-cmake-dev"; "libignition-common-core-dev"; "libignition-math-dev"; "libignition-utils-dev"; "libtinyobjloader-dev"; "libtinyxml2-dev"; "libgts-dev"; "libignition-common4-graphics4" }
+"mode" -> "apt"
+"version" -> "4.5.0+ds-1"
+"url" -> "https://ignitionrobotics.org/libs/common"
+)

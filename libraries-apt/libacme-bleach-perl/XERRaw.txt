@@ -1,0 +1,7 @@
+(
+"target" -> "libacme-bleach-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.150-2.1"
+"url" -> "https://metacpan.org/release/Acme-Bleach"
+)

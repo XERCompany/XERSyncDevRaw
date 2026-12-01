@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-mailtools"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-timedate" }
+"mode" -> "pacman"
+"version" -> "2.22-1"
+"url" -> "https://metacpan.org/dist/MailTools"
+)

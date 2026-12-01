@@ -1,0 +1,7 @@
+(
+"target" -> "libpicocli-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.9.6-3"
+"url" -> "https://picocli.info"
+)

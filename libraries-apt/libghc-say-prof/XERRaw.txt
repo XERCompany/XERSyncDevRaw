@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-say-prof"
+"deps" -> { "libghc-say-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.1-3build2"
+"url" -> "https://github.com/fpco/say#readme"
+)

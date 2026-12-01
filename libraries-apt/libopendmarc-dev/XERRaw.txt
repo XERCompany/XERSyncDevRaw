@@ -1,0 +1,7 @@
+(
+"target" -> "libopendmarc-dev"
+"deps" -> { "libopendmarc2" }
+"mode" -> "apt"
+"version" -> "1.4.2-1"
+"url" -> "http://www.trusteddomain.org/opendmarc"
+)

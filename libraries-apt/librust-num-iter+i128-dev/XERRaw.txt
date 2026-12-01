@@ -1,0 +1,7 @@
+(
+"target" -> "librust-num-iter+i128-dev"
+"deps" -> { "librust-num-iter-dev" }
+"mode" -> "apt"
+"version" -> "0.1.42-1"
+"url" -> "https://github.com/rust-num/num-iter"
+)

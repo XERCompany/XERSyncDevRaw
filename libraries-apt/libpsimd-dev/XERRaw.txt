@@ -1,0 +1,6 @@
+(
+"target" -> "libpsimd-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0~git20200517.072586a-2"
+)

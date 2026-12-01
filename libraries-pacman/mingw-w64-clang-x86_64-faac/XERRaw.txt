@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-faac"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "2.1-1"
+"url" -> "https://github.com/knik0/faac"
+)

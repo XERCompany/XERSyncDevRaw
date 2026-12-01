@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5baloowidgets-bin"
+"deps" -> { "libc6"; "libkf5baloowidgets5"; "libkf5coreaddons5"; "libkf5filemetadata3"; "libkf5i18n5"; "libkf5kiocore5"; "libkf5kiogui5"; "libkf5kiowidgets5"; "libkf5widgetsaddons5"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "http://projects.kde.org/baloo-widgets"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libperldoc-search-perl"
+"deps" -> { "libpod-simple-perl"; "libswish-api-common-perl"; "libshell-posix-select-perl" }
+"mode" -> "apt"
+"version" -> "0.01-3.1"
+"url" -> "http://search.cpan.org/dist/Perldoc-Search/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjack0"
+"deps" -> { "libc6"; "libdb5.3" }
+"mode" -> "apt"
+"version" -> "1:0.125.0-3build2"
+"url" -> "http://jackaudio.org/"
+)

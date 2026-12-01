@@ -1,0 +1,7 @@
+(
+"target" -> "libcdk-java"
+"deps" -> { "libjavacc-maven-plugin-java"; "libmaven-compiler-plugin-java"; "libmaven-jar-plugin-java"; "libbeam-java"; "libcmlxom-java"; "libfreehep-graphicsio-pdf-java"; "libfreehep-graphicsio-ps-java"; "libjama-java"; "libjaxp1.3-java"; "liblog4j2-java"; "libsignatures-java"; "libvecmath-java"; "libxerces2-java"; "libxom-java" }
+"mode" -> "apt"
+"version" -> "1:2.7.1-1"
+"url" -> "https://cdk.github.io/"
+)

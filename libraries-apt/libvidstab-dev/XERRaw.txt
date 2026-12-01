@@ -1,0 +1,7 @@
+(
+"target" -> "libvidstab-dev"
+"deps" -> { "libvidstab1.1" }
+"mode" -> "apt"
+"version" -> "1.1.0-2"
+"url" -> "http://public.hronopik.de/vid.stab/"
+)

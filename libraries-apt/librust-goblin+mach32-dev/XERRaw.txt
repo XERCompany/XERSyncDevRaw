@@ -1,0 +1,6 @@
+(
+"target" -> "librust-goblin+mach32-dev"
+"deps" -> { "librust-goblin-dev"; "librust-goblin+alloc-dev" }
+"mode" -> "apt"
+"version" -> "0.2.1-4"
+)

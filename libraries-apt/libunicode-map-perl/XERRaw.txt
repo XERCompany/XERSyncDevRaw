@@ -1,0 +1,7 @@
+(
+"target" -> "libunicode-map-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.112-12build4"
+"url" -> "https://metacpan.org/release/Unicode-Map"
+)

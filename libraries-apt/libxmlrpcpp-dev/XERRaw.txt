@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlrpcpp-dev"
+"deps" -> { "libxmlrpcpp3d"; "libroscpp-core-dev"; "libb64-dev" }
+"mode" -> "apt"
+"version" -> "1.15.14+ds-2build2"
+"url" -> "https://wiki.ros.org/ros_comm"
+)

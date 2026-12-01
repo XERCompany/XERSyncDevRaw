@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-click"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-colorama" }
+"mode" -> "pacman"
+"version" -> "8.5.1-1"
+"url" -> "https://click.palletsprojects.com/"
+)

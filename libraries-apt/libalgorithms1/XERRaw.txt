@@ -1,0 +1,7 @@
+(
+"target" -> "libalgorithms1"
+"deps" -> { "libc6"; "libgcc-s1"; "libgdal30"; "libgsl27"; "libimageclasses1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.6.7.6+ds-3build3"
+"url" -> "http://pktools.nongnu.org/"
+)

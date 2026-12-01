@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-foundation-prof"
+"deps" -> { "libghc-foundation-dev" }
+"mode" -> "apt"
+"version" -> "0.0.25-1build2"
+"url" -> "https://github.com/haskell-foundation/foundation"
+)

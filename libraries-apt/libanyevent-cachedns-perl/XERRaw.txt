@@ -1,0 +1,7 @@
+(
+"target" -> "libanyevent-cachedns-perl"
+"deps" -> { "libanyevent-perl" }
+"mode" -> "apt"
+"version" -> "0.08-2.1"
+"url" -> "https://metacpan.org/release/AnyEvent-CacheDNS"
+)

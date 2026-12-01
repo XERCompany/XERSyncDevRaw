@@ -1,0 +1,7 @@
+(
+"target" -> "libbrial-dev"
+"deps" -> { "libbrial3"; "libboost-dev"; "libgd-dev"; "libpng-dev"; "libm4ri-dev" }
+"mode" -> "apt"
+"version" -> "1.2.10-1build1"
+"url" -> "https://github.com/BRiAl"
+)

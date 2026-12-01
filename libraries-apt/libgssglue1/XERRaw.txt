@@ -1,0 +1,7 @@
+(
+"target" -> "libgssglue1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.4-3"
+"url" -> "http://www.citi.umich.edu/projects/nfsv4/linux/"
+)

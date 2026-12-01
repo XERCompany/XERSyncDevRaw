@@ -1,0 +1,7 @@
+(
+"target" -> "libjetbrains-annotations-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "23.0.0-1"
+"url" -> "https://github.com/JetBrains/java-annotations/"
+)

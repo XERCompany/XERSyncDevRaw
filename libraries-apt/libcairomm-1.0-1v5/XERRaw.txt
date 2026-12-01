@@ -1,0 +1,7 @@
+(
+"target" -> "libcairomm-1.0-1v5"
+"deps" -> { "libc6"; "libcairo2"; "libgcc-s1"; "libsigc++-2.0-0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.12.2-4build3"
+"url" -> "http://cairographics.org/cairomm/"
+)

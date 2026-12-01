@@ -1,0 +1,7 @@
+(
+"target" -> "libadplug-dev"
+"deps" -> { "libadplug-2.3.3-0"; "libbinio-dev" }
+"mode" -> "apt"
+"version" -> "2.3.3+dfsg-2"
+"url" -> "https://adplug.github.io/"
+)

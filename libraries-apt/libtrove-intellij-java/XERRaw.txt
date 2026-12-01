@@ -1,0 +1,7 @@
+(
+"target" -> "libtrove-intellij-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.20190514-2"
+"url" -> "https://github.com/JetBrains/intellij-deps-trove4j/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gsl-lite"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.1.1-1"
+"url" -> "https://github.com/gsl-lite/gsl-lite"
+)

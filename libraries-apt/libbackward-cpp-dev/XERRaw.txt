@@ -1,0 +1,7 @@
+(
+"target" -> "libbackward-cpp-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6-1"
+"url" -> "https://github.com/bombela/backward-cpp"
+)

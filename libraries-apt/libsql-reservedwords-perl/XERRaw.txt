@@ -1,0 +1,7 @@
+(
+"target" -> "libsql-reservedwords-perl"
+"deps" -> { "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.8-2.1"
+"url" -> "https://metacpan.org/release/SQL-ReservedWords"
+)

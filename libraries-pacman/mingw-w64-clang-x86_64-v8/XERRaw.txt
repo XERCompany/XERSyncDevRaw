@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-v8"
+"deps" -> { "mingw-w64-clang-x86_64-icu"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "14.6.202.26-5"
+"url" -> "https://v8.dev"
+)

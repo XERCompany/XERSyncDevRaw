@@ -1,0 +1,7 @@
+(
+"target" -> "libclass-makemethods-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.01-5"
+"url" -> "https://metacpan.org/release/Class-MakeMethods"
+)

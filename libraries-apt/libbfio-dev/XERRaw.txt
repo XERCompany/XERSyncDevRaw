@@ -1,0 +1,7 @@
+(
+"target" -> "libbfio-dev"
+"deps" -> { "libbfio1" }
+"mode" -> "apt"
+"version" -> "20170123-6"
+"url" -> "https://github.com/libyal/libbfio"
+)

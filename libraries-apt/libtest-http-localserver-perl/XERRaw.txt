@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-http-localserver-perl"
+"deps" -> { "libcgi-pm-perl"; "libhttp-daemon-perl"; "libhttp-message-perl"; "libhttp-request-ascgi-perl"; "libio-socket-ip-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "0.74-1"
+"url" -> "https://metacpan.org/release/Test-HTTP-LocalServer"
+)

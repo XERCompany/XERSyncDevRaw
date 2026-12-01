@@ -1,0 +1,7 @@
+(
+"target" -> "libocaml-compiler-libs-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.12.4-1build1"
+"url" -> "https://github.com/janestreet/ocaml-compiler-libs"
+)

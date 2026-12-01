@@ -1,0 +1,7 @@
+(
+"target" -> "libopenid4java-java"
+"deps" -> { "libcommons-logging-java"; "libguice-java"; "libhttpclient-java"; "libnekohtml-java"; "libxerces2-java" }
+"mode" -> "apt"
+"version" -> "1.0.0-1"
+"url" -> "https://github.com/jbufu/openid4java"
+)

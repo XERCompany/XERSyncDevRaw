@@ -1,0 +1,7 @@
+(
+"target" -> "libwxsvg-tools"
+"deps" -> { "libwxsvg3"; "libc6"; "libgcc-s1"; "libstdc++6"; "libwxbase3.0-0v5"; "libwxgtk3.0-gtk3-0v5" }
+"mode" -> "apt"
+"version" -> "2:1.5.23+dfsg-1"
+"url" -> "http://wxsvg.sourceforge.net/"
+)

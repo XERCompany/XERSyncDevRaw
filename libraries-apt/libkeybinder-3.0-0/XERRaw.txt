@@ -1,0 +1,7 @@
+(
+"target" -> "libkeybinder-3.0-0"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgtk-3-0"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "0.3.2-1.1"
+"url" -> "https://github.com/engla/keybinder"
+)

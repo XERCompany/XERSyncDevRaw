@@ -1,0 +1,7 @@
+(
+"target" -> "libxmltok1-dev"
+"deps" -> { "libxmltok1"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "1.2-4"
+"url" -> "http://www.jclark.com/xml/expat.html"
+)

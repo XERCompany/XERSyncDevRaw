@@ -1,0 +1,7 @@
+(
+"target" -> "libgdcm-tools"
+"deps" -> { "libc6"; "libgcc-s1"; "libgdcm3.0"; "libpoppler118"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "3.0.10-1build2"
+"url" -> "http://gdcm.sourceforge.net/"
+)

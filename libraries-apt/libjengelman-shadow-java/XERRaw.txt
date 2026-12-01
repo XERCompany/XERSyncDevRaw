@@ -1,0 +1,7 @@
+(
+"target" -> "libjengelman-shadow-java"
+"deps" -> { "libcommons-io-java"; "libjdependency-java"; "libjdom2-java"; "liblog4j2-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "4.0.3-2"
+"url" -> "https://github.com/johnrengelman/shadow"
+)

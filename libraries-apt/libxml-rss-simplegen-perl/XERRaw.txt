@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-rss-simplegen-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "11.11-6"
+"url" -> "https://metacpan.org/release/XML-RSS-SimpleGen"
+)

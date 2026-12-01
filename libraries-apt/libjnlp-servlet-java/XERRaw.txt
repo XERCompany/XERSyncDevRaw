@@ -1,0 +1,7 @@
+(
+"target" -> "libjnlp-servlet-java"
+"deps" -> { "libservlet3.1-java" }
+"mode" -> "apt"
+"version" -> "20120126-4"
+"url" -> "https://github.com/psndcsrv/jnlp-servlet"
+)

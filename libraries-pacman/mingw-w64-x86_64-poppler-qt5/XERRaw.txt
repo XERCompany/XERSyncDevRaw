@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-poppler-qt5"
+"deps" -> { "mingw-w64-x86_64-poppler"; "mingw-w64-x86_64-qt5-base" }
+"mode" -> "pacman"
+"version" -> "26.10.0-1"
+"url" -> "https://poppler.freedesktop.org/"
+)

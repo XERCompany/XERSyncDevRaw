@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-highfive"
+"deps" -> { "mingw-w64-clang-x86_64-hdf5" }
+"mode" -> "pacman"
+"version" -> "3.3.0-1"
+"url" -> "https://highfive-devs.github.io/highfive/"
+)

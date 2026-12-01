@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-u2f-server-perl"
+"deps" -> { "libc6"; "libu2f-server0"; "libjson-xs-perl" }
+"mode" -> "apt"
+"version" -> "0.45-1build3"
+"url" -> "https://metacpan.org/release/Crypt-U2F-Server"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtap-parser-sourcehandler-pgtap-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.35-4"
+"url" -> "https://metacpan.org/release/TAP-Parser-SourceHandler-pgTAP"
+)

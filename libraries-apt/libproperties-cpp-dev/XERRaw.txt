@@ -1,0 +1,7 @@
+(
+"target" -> "libproperties-cpp-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.0.2-6"
+"url" -> "https://gitlab.com/ubports/core/lib-cpp/properties-cpp/"
+)

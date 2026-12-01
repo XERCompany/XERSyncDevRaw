@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-ajax-perl"
+"deps" -> { "libclass-accessor-perl" }
+"mode" -> "apt"
+"version" -> "0.707-2"
+"url" -> "http://www.perljax.us/"
+)

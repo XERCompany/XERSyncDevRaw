@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-frame-layer-ipv6-perl"
+"deps" -> { "libbit-vector-perl"; "libnet-frame-perl" }
+"mode" -> "apt"
+"version" -> "1.08-1.1"
+"url" -> "https://metacpan.org/release/Net-Frame-Layer-IPv6"
+)

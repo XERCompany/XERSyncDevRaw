@@ -1,0 +1,7 @@
+(
+"target" -> "libhpdf-dev"
+"deps" -> { "libhpdf-2.3.0" }
+"mode" -> "apt"
+"version" -> "2.3.0+dfsg-1build1"
+"url" -> "http://www.libharu.org"
+)

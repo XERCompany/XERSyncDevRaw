@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-binary-instances-prof"
+"deps" -> { "libghc-binary-instances-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0.1-3build1"
+"url" -> "https://github.com/phadej/binary-instances#readme"
+)

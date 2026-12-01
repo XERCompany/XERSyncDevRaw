@@ -1,0 +1,7 @@
+(
+"target" -> "librospack-dev"
+"deps" -> { "librospack0d"; "libboost-filesystem-dev"; "libboost-program-options-dev"; "libboost-system-dev"; "libtinyxml2-dev" }
+"mode" -> "apt"
+"version" -> "2.6.2-7build2"
+"url" -> "https://wiki.ros.org/rospack"
+)

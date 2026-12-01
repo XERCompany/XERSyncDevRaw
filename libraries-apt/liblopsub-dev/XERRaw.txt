@@ -1,0 +1,7 @@
+(
+"target" -> "liblopsub-dev"
+"deps" -> { "libc6"; "liblopsub1" }
+"mode" -> "apt"
+"version" -> "1.0.3-2"
+"url" -> "http://people.tuebingen.mpg.de/maan/lopsub"
+)

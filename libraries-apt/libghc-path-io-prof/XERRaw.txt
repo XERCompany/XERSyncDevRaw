@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-path-io-prof"
+"deps" -> { "libghc-path-io-dev" }
+"mode" -> "apt"
+"version" -> "1.6.0-2build4"
+"url" -> "https://github.com/mrkkrp/path-io"
+)

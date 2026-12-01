@@ -1,0 +1,7 @@
+(
+"target" -> "libhdb9-heimdal"
+"deps" -> { "libasn1-8-heimdal"; "libc6"; "libcom-err2"; "libdb5.3"; "libkrb5-26-heimdal"; "libldap-2.5-0"; "libroken18-heimdal"; "libsqlite3-0" }
+"mode" -> "apt"
+"version" -> "7.7.0+dfsg-3ubuntu1"
+"url" -> "http://www.h5l.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.6.0+dfsg+~3.5.13-1"
+"url" -> "https://jquery.com/"
+)

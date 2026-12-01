@@ -1,0 +1,7 @@
+(
+"target" -> "libvoro++1"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.5+revert-to-0.4.6+dfsg1-1"
+"url" -> "http://math.lbl.gov/voro++/"
+)

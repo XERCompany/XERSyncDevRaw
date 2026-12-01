@@ -1,0 +1,7 @@
+(
+"target" -> "libfmt-dev"
+"deps" -> { "libfmt8" }
+"mode" -> "apt"
+"version" -> "8.1.1+ds1-2"
+"url" -> "https://fmt.dev/"
+)

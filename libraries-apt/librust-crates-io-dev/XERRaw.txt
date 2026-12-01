@@ -1,0 +1,6 @@
+(
+"target" -> "librust-crates-io-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.33.0-1"
+)

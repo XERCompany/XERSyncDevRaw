@@ -1,0 +1,7 @@
+(
+"target" -> "librnd3-hid-gtk2-gdk"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk2.0-0"; "librnd3"; "librnd3-lib-gtk" }
+"mode" -> "apt"
+"version" -> "3.1.0-3"
+"url" -> "http://repo.hu/projects/librnd"
+)

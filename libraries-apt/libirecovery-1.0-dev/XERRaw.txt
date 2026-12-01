@@ -1,0 +1,7 @@
+(
+"target" -> "libirecovery-1.0-dev"
+"deps" -> { "libirecovery-1.0-3"; "libusb-1.0-0-dev" }
+"mode" -> "apt"
+"version" -> "1.0.0-5"
+"url" -> "https://www.libimobiledevice.org/"
+)

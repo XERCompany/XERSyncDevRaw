@@ -1,0 +1,6 @@
+(
+"target" -> "librust-serde-json+indexmap-dev"
+"deps" -> { "librust-serde-json-dev" }
+"mode" -> "apt"
+"version" -> "1.0.45-1"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libcogl-path20"
+"deps" -> { "libc6"; "libcogl20"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "1.22.8-3build1"
+)

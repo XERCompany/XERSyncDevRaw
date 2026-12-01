@@ -1,0 +1,7 @@
+(
+"target" -> "libitext5-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.5.13.2-1"
+"url" -> "http://itextpdf.com"
+)

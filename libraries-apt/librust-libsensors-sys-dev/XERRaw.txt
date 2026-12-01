@@ -1,0 +1,6 @@
+(
+"target" -> "librust-libsensors-sys-dev"
+"deps" -> { "libsensors-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0-1"
+)

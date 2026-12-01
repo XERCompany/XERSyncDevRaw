@@ -1,0 +1,7 @@
+(
+"target" -> "libxs-parse-keyword-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.21-1build1"
+"url" -> "https://metacpan.org/release/XS-Parse-Keyword"
+)

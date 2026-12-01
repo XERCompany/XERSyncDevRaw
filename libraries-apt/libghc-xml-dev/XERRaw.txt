@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-xml-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.3.14-10build2"
+"url" -> "http://code.galois.com"
+)

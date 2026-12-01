@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hgettext-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.31.0-8build1"
+"url" -> "https://github.com/vasylp/hgettext"
+)

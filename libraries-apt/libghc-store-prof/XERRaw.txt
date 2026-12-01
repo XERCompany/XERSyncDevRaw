@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-store-prof"
+"deps" -> { "libghc-store-dev" }
+"mode" -> "apt"
+"version" -> "0.7.6-1build2"
+"url" -> "https://github.com/fpco/store"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libavfilter7"
+"deps" -> { "libass9"; "libavcodec58"; "libavformat58"; "libavutil56"; "libbs2b0"; "libc6"; "libflite1"; "libfontconfig1"; "libfreetype6"; "libfribidi0"; "liblilv-0-0"; "libmfx1"; "libmysofa1"; "libpocketsphinx3"; "libpostproc55"; "librubberband2"; "libsphinxbase3"; "libswresample3"; "libswscale5"; "libva2"; "libvidstab1.1"; "libzimg2"; "libzmq5" }
+"mode" -> "apt"
+"version" -> "7:4.4.1-3ubuntu5"
+"url" -> "https://ffmpeg.org/"
+)

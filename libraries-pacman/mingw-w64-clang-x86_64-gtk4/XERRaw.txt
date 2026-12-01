@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-gtk4"
+"deps" -> { "mingw-w64-clang-x86_64-adwaita-icon-theme"; "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-graphene"; "mingw-w64-clang-x86_64-gst-plugins-bad-libs"; "mingw-w64-clang-x86_64-gtk-update-icon-cache"; "mingw-w64-clang-x86_64-json-glib"; "mingw-w64-clang-x86_64-libepoxy"; "mingw-w64-clang-x86_64-pango"; "mingw-w64-clang-x86_64-shared-mime-info"; "mingw-w64-clang-x86_64-vulkan-loader" }
+"mode" -> "pacman"
+"version" -> "4.24.2-1"
+"url" -> "https://www.gtk.org"
+)

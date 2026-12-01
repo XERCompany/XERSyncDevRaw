@@ -1,0 +1,7 @@
+(
+"target" -> "libuninum-dev"
+"deps" -> { "libuninum5" }
+"mode" -> "apt"
+"version" -> "2.7-1.1ubuntu2"
+"url" -> "http://billposer.org/Software/libuninum.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "librbac-client-clojure"
+"deps" -> { "libclojure-java"; "libkitchensink-clojure"; "libpuppetlabs-http-client-clojure"; "libpuppetlabs-i18n-clojure"; "libring-core-clojure"; "libring-json-clojure"; "libslingshot-clojure"; "libtrapperkeeper-clojure"; "libpuppetlabs-ring-middleware-clojure" }
+"mode" -> "apt"
+"version" -> "0.9.4-2"
+"url" -> "https://github.com/puppetlabs/clj-rbac-client"
+)

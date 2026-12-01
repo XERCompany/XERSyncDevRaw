@@ -1,0 +1,7 @@
+(
+"target" -> "libifeffit-perl"
+"deps" -> { "libc6"; "libgcc-s1"; "libgfortran5" }
+"mode" -> "apt"
+"version" -> "2:1.2.11d-12"
+"url" -> "https://cars.uchicago.edu/ifeffit/Documentation"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libidna-punycode-perl"
+"deps" -> { "libnet-idn-encode-perl"; "libnet-idn-nameprep-perl" }
+"mode" -> "apt"
+"version" -> "1.100+dfsg-3"
+"url" -> "https://metacpan.org/release/IDNA-Punycode"
+)

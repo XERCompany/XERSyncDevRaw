@@ -1,0 +1,7 @@
+(
+"target" -> "libeclipse-core-filebuffers-java"
+"deps" -> { "libeclipse-text-java"; "libeclipse-core-contenttype-java"; "libeclipse-core-filesystem-java"; "libeclipse-core-jobs-java"; "libeclipse-core-resources-java"; "libeclipse-core-runtime-java"; "libequinox-common-java"; "libequinox-preferences-java"; "libequinox-registry-java"; "libicu4j-java" }
+"mode" -> "apt"
+"version" -> "3.7.0+eclipse4.21-1"
+"url" -> "http://www.eclipse.org/eclipse/platform-text/"
+)

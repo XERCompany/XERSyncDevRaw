@@ -1,0 +1,7 @@
+(
+"target" -> "libima-dbi-perl"
+"deps" -> { "libclass-data-inheritable-perl"; "libdbi-perl"; "libdbix-contextualfetch-perl" }
+"mode" -> "apt"
+"version" -> "0.35-2.1"
+"url" -> "https://metacpan.org/release/Ima-DBI"
+)

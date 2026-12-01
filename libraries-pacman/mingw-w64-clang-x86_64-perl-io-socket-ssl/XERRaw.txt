@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-io-socket-ssl"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-net-ssleay"; "mingw-w64-clang-x86_64-perl-uri" }
+"mode" -> "pacman"
+"version" -> "2.099-2"
+"url" -> "https://metacpan.org/dist/IO-Socket-SSL"
+)

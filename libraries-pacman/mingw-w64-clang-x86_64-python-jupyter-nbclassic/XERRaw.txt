@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-jupyter-nbclassic"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-argon2_cffi"; "mingw-w64-clang-x86_64-python-ipykernel"; "mingw-w64-clang-x86_64-python-jinja"; "mingw-w64-clang-x86_64-python-jupyter-nbconvert"; "mingw-w64-clang-x86_64-python-jupyter-nbformat"; "mingw-w64-clang-x86_64-python-jupyter_client"; "mingw-w64-clang-x86_64-python-jupyter_core"; "mingw-w64-clang-x86_64-python-jupyter_notebook_shim"; "mingw-w64-clang-x86_64-python-jupyter_server"; "mingw-w64-clang-x86_64-python-nest-asyncio"; "mingw-w64-clang-x86_64-python-prometheus-client"; "mingw-w64-clang-x86_64-python-pyzmq"; "mingw-w64-clang-x86_64-python-send2trash"; "mingw-w64-clang-x86_64-python-terminado"; "mingw-w64-clang-x86_64-python-tornado"; "mingw-w64-clang-x86_64-python-traitlets" }
+"mode" -> "pacman"
+"version" -> "1.3.3-4"
+"url" -> "https://nbclassic.readthedocs.io/"
+)

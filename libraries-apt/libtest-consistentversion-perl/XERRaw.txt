@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-consistentversion-perl"
+"deps" -> { "libtest-pod-content-perl"; "libtest-simple-perl" }
+"mode" -> "apt"
+"version" -> "0.3.1-1"
+"url" -> "https://metacpan.org/release/Test-ConsistentVersion"
+)

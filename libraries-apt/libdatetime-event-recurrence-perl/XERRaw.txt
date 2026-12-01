@@ -1,0 +1,7 @@
+(
+"target" -> "libdatetime-event-recurrence-perl"
+"deps" -> { "libdatetime-perl"; "libdatetime-set-perl" }
+"mode" -> "apt"
+"version" -> "0.19-1"
+"url" -> "https://metacpan.org/release/DateTime-Event-Recurrence"
+)

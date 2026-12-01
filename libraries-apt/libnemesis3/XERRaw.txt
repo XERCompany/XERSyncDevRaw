@@ -1,0 +1,7 @@
+(
+"target" -> "libnemesis3"
+"deps" -> { "libexodusii5" }
+"mode" -> "apt"
+"version" -> "6.02.dfsg.1-10build1"
+"url" -> "https://github.com/certik/exodus"
+)

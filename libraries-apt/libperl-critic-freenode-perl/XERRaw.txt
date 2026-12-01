@@ -1,0 +1,7 @@
+(
+"target" -> "libperl-critic-freenode-perl"
+"deps" -> { "libpath-tiny-perl"; "libperl-critic-perl"; "libperl-critic-policy-variables-prohibitlooponhash-perl"; "libperl-critic-pulp-perl"; "libppi-perl"; "libscalar-list-utils-perl" }
+"mode" -> "apt"
+"version" -> "0.033-1"
+"url" -> "https://metacpan.org/release/Perl-Critic-Freenode"
+)

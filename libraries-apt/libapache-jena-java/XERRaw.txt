@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-jena-java"
+"deps" -> { "libcommons-cli-java"; "libcommons-codec-java"; "libcommons-compress-java"; "libcommons-csv-java"; "libcommons-io-java"; "libcommons-lang3-java"; "libdexx-java"; "libguava-java"; "libhttpclient-java"; "libjackson2-core-java"; "libjackson2-databind-java"; "libjsonld-java"; "libslf4j-java"; "libthrift-java" }
+"mode" -> "apt"
+"version" -> "3.17.0-3"
+"url" -> "https://jena.apache.org/"
+)

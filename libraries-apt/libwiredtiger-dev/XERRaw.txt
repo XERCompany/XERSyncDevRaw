@@ -1,0 +1,7 @@
+(
+"target" -> "libwiredtiger-dev"
+"deps" -> { "libwiredtiger0" }
+"mode" -> "apt"
+"version" -> "3.2.1-1ubuntu1"
+"url" -> "http://www.wiredtiger.com/"
+)

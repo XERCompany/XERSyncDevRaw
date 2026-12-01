@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlrpc-epi0"
+"deps" -> { "libc6"; "libexpat1" }
+"mode" -> "apt"
+"version" -> "0.54.2-1.2"
+"url" -> "http://xmlrpc-epi.sourceforge.net/"
+)

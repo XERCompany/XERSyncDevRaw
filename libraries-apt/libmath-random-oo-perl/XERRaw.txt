@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-random-oo-perl"
+"deps" -> { "libclass-accessor-perl"; "libparams-validate-perl"; "libtest-mockrandom-perl"; "libtest-number-delta-perl" }
+"mode" -> "apt"
+"version" -> "0.22-2"
+"url" -> "https://metacpan.org/release/Math-Random-OO"
+)

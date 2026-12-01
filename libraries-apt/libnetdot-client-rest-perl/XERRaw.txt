@@ -1,0 +1,7 @@
+(
+"target" -> "libnetdot-client-rest-perl"
+"deps" -> { "libwww-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "1.03-2.1"
+"url" -> "https://metacpan.org/release/Netdot-Client-REST"
+)

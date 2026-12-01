@@ -1,0 +1,7 @@
+(
+"target" -> "libforms-dev"
+"deps" -> { "libc6-dev"; "libforms2"; "libxpm-dev" }
+"mode" -> "apt"
+"version" -> "1.2.3-1.6"
+"url" -> "http://savannah.nongnu.org/projects/xforms/"
+)

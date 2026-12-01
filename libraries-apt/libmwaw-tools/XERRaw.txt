@@ -1,0 +1,7 @@
+(
+"target" -> "libmwaw-tools"
+"deps" -> { "libc6"; "libgcc-s1"; "libmwaw-0.3-3"; "librevenge-0.0-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.3.21-1build1"
+"url" -> "http://sourceforge.net/projects/libmwaw"
+)

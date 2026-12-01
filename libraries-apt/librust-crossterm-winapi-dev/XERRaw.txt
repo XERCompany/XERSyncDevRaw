@@ -1,0 +1,6 @@
+(
+"target" -> "librust-crossterm-winapi-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.6.1-1"
+)

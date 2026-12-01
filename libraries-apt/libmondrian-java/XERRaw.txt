@@ -1,0 +1,7 @@
+(
+"target" -> "libmondrian-java"
+"deps" -> { "libcommons-dbcp-java"; "libcommons-math-java"; "libcommons-vfs-java"; "libeigenbase-farrago-java"; "libeigenbase-resgen-java"; "libolap4j-java" }
+"mode" -> "apt"
+"version" -> "1:3.11.0.1-4.1"
+"url" -> "http://mondrian.pentaho.org/"
+)

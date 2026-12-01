@@ -1,0 +1,7 @@
+(
+"target" -> "librust-lscolors-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.1-2"
+"url" -> "https://github.com/sharkdp/lscolors"
+)

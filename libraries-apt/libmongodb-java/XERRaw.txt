@@ -1,0 +1,7 @@
+(
+"target" -> "libmongodb-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.6.3-2"
+"url" -> "http://www.mongodb.org"
+)

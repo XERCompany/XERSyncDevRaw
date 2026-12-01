@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-ssh-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.09-4"
+"url" -> "https://metacpan.org/release/Net-SSH"
+)

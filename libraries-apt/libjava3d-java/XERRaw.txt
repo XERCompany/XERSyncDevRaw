@@ -1,0 +1,7 @@
+(
+"target" -> "libjava3d-java"
+"deps" -> { "libjava3d-jni"; "libvecmath-java" }
+"mode" -> "apt"
+"version" -> "1.5.2+dfsg-17"
+"url" -> "https://www.oracle.com/java/technologies/javase/java-3d.html"
+)

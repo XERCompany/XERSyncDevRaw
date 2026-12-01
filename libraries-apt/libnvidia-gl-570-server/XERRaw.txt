@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-gl-570-server"
+"deps" -> { "libnvidia-gl-580-server" }
+"mode" -> "apt"
+"version" -> "570.211.01-0ubuntu1.22.04.1"
+"url" -> "http://www.nvidia.com"
+)

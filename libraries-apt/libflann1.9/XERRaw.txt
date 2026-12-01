@@ -1,0 +1,7 @@
+(
+"target" -> "libflann1.9"
+"deps" -> { "libc6"; "libgcc-s1"; "libgomp1"; "liblz4-1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.9.1+dfsg-11"
+"url" -> "http://www.cs.ubc.ca/research/flann/"
+)

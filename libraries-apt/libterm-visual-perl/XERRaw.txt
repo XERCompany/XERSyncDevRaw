@@ -1,0 +1,7 @@
+(
+"target" -> "libterm-visual-perl"
+"deps" -> { "libcurses-perl"; "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "0.08-2.1"
+"url" -> "http://search.cpan.org/dist/Term-Visual/"
+)

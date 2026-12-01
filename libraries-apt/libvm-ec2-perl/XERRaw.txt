@@ -1,0 +1,7 @@
+(
+"target" -> "libvm-ec2-perl"
+"deps" -> { "libanyevent-cachedns-perl"; "libanyevent-http-perl"; "libanyevent-perl"; "libjson-perl"; "libstring-approx-perl"; "liburi-perl"; "libwww-perl"; "libxml-simple-perl" }
+"mode" -> "apt"
+"version" -> "1.28-2build1"
+"url" -> "https://metacpan.org/release/VM-EC2"
+)

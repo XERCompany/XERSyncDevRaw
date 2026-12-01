@@ -1,0 +1,7 @@
+(
+"target" -> "libextractor-plugin-jpeg"
+"deps" -> { "libextractor3"; "libc6"; "libjpeg8" }
+"mode" -> "apt"
+"version" -> "1:1.11-5"
+"url" -> "https://www.gnu.org/software/libextractor/"
+)

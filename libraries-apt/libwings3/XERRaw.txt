@@ -1,0 +1,7 @@
+(
+"target" -> "libwings3"
+"deps" -> { "libc6"; "libfontconfig1"; "libpango-1.0-0"; "libpangoft2-1.0-0"; "libpangoxft-1.0-0"; "libwraster6"; "libwutil5"; "libx11-6"; "libxext6"; "libxft2" }
+"mode" -> "apt"
+"version" -> "0.95.9-3"
+"url" -> "https://www.windowmaker.org/"
+)

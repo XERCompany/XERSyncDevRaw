@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5mediawiki5"
+"deps" -> { "libc6"; "libkf5coreaddons5"; "libqt5core5a"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.37.0-2"
+"url" -> "https://invent.kde.org/libraries/libmediawiki"
+)

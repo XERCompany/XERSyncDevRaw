@@ -1,0 +1,7 @@
+(
+"target" -> "liblinbox-1.7.0-0"
+"deps" -> { "libc6"; "libgcc-s1"; "libntl44"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.7.0-2"
+"url" -> "http://www.linalg.org/"
+)

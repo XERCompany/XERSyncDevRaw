@@ -1,0 +1,7 @@
+(
+"target" -> "libavformat58"
+"deps" -> { "libavcodec58"; "libavutil56"; "libbluray2"; "libbz2-1.0"; "libc6"; "libchromaprint1"; "libgme0"; "libgnutls30"; "libopenmpt0"; "librabbitmq4"; "libsrt1.4-gnutls"; "libssh-gcrypt-4"; "libxml2"; "libzmq5" }
+"mode" -> "apt"
+"version" -> "7:4.4.1-3ubuntu5"
+"url" -> "https://ffmpeg.org/"
+)

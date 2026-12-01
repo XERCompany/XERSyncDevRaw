@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bindings-nettle-prof"
+"deps" -> { "libghc-bindings-nettle-dev" }
+"mode" -> "apt"
+"version" -> "0.4-3build3"
+"url" -> "http://floss.scru.org/bindings-nettle"
+)

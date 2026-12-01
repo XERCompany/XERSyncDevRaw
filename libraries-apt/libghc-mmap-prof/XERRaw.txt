@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-mmap-prof"
+"deps" -> { "libghc-mmap-dev" }
+"mode" -> "apt"
+"version" -> "0.5.9-8build2"
+"url" -> "https://hackage.haskell.org/package/mmap"
+)

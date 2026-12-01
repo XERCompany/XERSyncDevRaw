@@ -1,0 +1,7 @@
+(
+"target" -> "librust-console-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.13.0-2"
+"url" -> "https://github.com/mitsuhiko/console"
+)

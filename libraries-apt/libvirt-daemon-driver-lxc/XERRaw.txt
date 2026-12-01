@@ -1,0 +1,7 @@
+(
+"target" -> "libvirt-daemon-driver-lxc"
+"deps" -> { "libvirt-daemon"; "libvirt0"; "libblkid1"; "libc6"; "libcap-ng0"; "libfuse2"; "libgcc-s1"; "libglib2.0-0"; "libtirpc3" }
+"mode" -> "apt"
+"version" -> "8.0.0-1ubuntu7"
+"url" -> "https://libvirt.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-wezterm"
+"deps" -> { "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-libgit2"; "mingw-w64-clang-x86_64-libssh2" }
+"mode" -> "pacman"
+"version" -> "20240203.110809.5046fc22+r8564+05343b387-3"
+"url" -> "https://wezfurlong.org/wezterm/"
+)

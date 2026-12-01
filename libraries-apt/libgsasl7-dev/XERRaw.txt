@@ -1,0 +1,7 @@
+(
+"target" -> "libgsasl7-dev"
+"deps" -> { "libgsasl-dev" }
+"mode" -> "apt"
+"version" -> "1.10.0-5"
+"url" -> "https://www.gnu.org/software/gsasl/"
+)

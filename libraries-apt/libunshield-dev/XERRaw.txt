@@ -1,0 +1,7 @@
+(
+"target" -> "libunshield-dev"
+"deps" -> { "libunshield0" }
+"mode" -> "apt"
+"version" -> "1.4.2-1"
+"url" -> "https://github.com/twogood/unshield/"
+)

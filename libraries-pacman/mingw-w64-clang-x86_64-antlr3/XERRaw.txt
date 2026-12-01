@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-antlr3"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.5.3-3"
+"url" -> "https://www.antlr3.org/"
+)

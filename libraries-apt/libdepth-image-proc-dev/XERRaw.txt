@@ -1,0 +1,7 @@
+(
+"target" -> "libdepth-image-proc-dev"
+"deps" -> { "libcv-bridge-dev"; "libdepth-image-proc0d"; "libimage-geometry-dev"; "libimage-transport-dev"; "libnodelet-dev"; "libtf-conversions-dev"; "libtf2-dev"; "libtf2-ros-dev" }
+"mode" -> "apt"
+"version" -> "1.16.0-2"
+"url" -> "https://wiki.ros.org/image_pipeline"
+)

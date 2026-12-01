@@ -1,0 +1,7 @@
+(
+"target" -> "libcpan-inject-perl"
+"deps" -> { "libcpan-checksums-perl"; "libfile-chmod-perl"; "libparams-util-perl" }
+"mode" -> "apt"
+"version" -> "1.14-1.1"
+"url" -> "http://search.cpan.org/dist/CPAN-Inject/"
+)

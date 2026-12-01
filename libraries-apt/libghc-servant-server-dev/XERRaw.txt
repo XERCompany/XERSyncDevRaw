@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-servant-server-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.16.2-2build5"
+"url" -> "https://docs.servant.dev/"
+)

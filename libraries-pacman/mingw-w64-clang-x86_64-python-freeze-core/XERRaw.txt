@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-freeze-core"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-cabarchive"; "mingw-w64-clang-x86_64-python-filelock"; "mingw-w64-clang-x86_64-python-striprtf" }
+"mode" -> "pacman"
+"version" -> "0.8.1-1"
+"url" -> "https://github.com/marcelotduarte/freeze-core/"
+)

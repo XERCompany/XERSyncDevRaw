@@ -1,0 +1,7 @@
+(
+"target" -> "libobjenesis-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.2-1"
+"url" -> "http://www.objenesis.org/"
+)

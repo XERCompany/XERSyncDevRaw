@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-fixed-prof"
+"deps" -> { "libghc-fixed-dev" }
+"mode" -> "apt"
+"version" -> "0.3-1build2"
+"url" -> "https://github.com/ekmett/fixed"
+)

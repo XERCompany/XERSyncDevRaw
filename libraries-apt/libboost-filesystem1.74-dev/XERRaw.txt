@@ -1,0 +1,7 @@
+(
+"target" -> "libboost-filesystem1.74-dev"
+"deps" -> { "libboost1.74-dev"; "libboost-filesystem1.74.0"; "libboost-system1.74-dev" }
+"mode" -> "apt"
+"version" -> "1.74.0-14ubuntu3"
+"url" -> "http://boost.org/libs/filesystem/"
+)

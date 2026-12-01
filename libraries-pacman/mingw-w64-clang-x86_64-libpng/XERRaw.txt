@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libpng"
+"deps" -> { "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.6.59-2"
+"url" -> "http://www.libpng.org/pub/png/libpng.html"
+)

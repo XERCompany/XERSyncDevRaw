@@ -1,0 +1,7 @@
+(
+"target" -> "libpowermock-java"
+"deps" -> { "libcglib-nodep-java"; "libhamcrest-java"; "libjavassist-java"; "libmockito-java"; "libobjenesis-java"; "libxstream-java" }
+"mode" -> "apt"
+"version" -> "1.6.6-1"
+"url" -> "http://www.powermock.org"
+)

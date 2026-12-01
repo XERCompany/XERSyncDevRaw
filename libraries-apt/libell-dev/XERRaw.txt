@@ -1,0 +1,7 @@
+(
+"target" -> "libell-dev"
+"deps" -> { "libell0" }
+"mode" -> "apt"
+"version" -> "0.49-1"
+"url" -> "https://01.org/ell"
+)

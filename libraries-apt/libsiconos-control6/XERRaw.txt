@@ -1,0 +1,7 @@
+(
+"target" -> "libsiconos-control6"
+"deps" -> { "libc6"; "libgcc-s1"; "libsiconos-kernel6"; "libstdc++6"; "libsiconos-numerics6" }
+"mode" -> "apt"
+"version" -> "4.3.1+dfsg-2build3"
+"url" -> "https://nonsmooth.gricad-pages.univ-grenoble-alpes.fr/siconos/index.html"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcdparanoia0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.10.2+debian-14build2"
+"url" -> "https://www.xiph.org/paranoia/"
+)

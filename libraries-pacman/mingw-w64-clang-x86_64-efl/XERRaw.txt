@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-efl"
+"deps" -> { "mingw-w64-clang-x86_64-dbus"; "mingw-w64-clang-x86_64-fontconfig"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-fribidi"; "mingw-w64-clang-x86_64-gst-plugins-base"; "mingw-w64-clang-x86_64-gstreamer"; "mingw-w64-clang-x86_64-libavif"; "mingw-w64-clang-x86_64-libheif"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libjxl"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libraw"; "mingw-w64-clang-x86_64-libsndfile"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-luajit"; "mingw-w64-clang-x86_64-lz4"; "mingw-w64-clang-x86_64-openjpeg2"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-pixman" }
+"mode" -> "pacman"
+"version" -> "1.29.0-2"
+"url" -> "https://www.enlightenment.org"
+)

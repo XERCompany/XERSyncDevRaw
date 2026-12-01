@@ -1,0 +1,6 @@
+(
+"target" -> "librust-git2-curl-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.14.1-1build1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libc6-dev-i386"
+"deps" -> { "libc6-i386"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "2.35-0ubuntu3.18"
+"url" -> "https://www.gnu.org/software/libc/libc.html"
+)

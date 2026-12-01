@@ -1,0 +1,7 @@
+(
+"target" -> "libb-compiling-perl"
+"deps" -> { "libc6"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.06-1build8"
+"url" -> "https://metacpan.org/release/B-Compiling"
+)

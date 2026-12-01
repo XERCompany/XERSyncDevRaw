@@ -1,0 +1,7 @@
+(
+"target" -> "libvirtualpg-dev"
+"deps" -> { "libvirtualpg0"; "libpq-dev"; "libsqlite3-dev" }
+"mode" -> "apt"
+"version" -> "2.0.1-1"
+"url" -> "https://www.gaia-gis.it/fossil/virtualpg"
+)

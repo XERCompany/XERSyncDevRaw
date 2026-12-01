@@ -1,0 +1,7 @@
+(
+"target" -> "libgnuradio-wavelet3.10.1"
+"deps" -> { "libboost-atomic1.74.0"; "libboost-program-options1.74.0"; "libboost-system1.74.0"; "libboost-thread1.74.0"; "libc6"; "libfmt8"; "libgcc-s1"; "libgmp10"; "libgmpxx4ldbl"; "libgnuradio-blocks3.10.1"; "libgnuradio-pmt3.10.1"; "libgnuradio-runtime3.10.1"; "libgsl27"; "libgslcblas0"; "libsndfile1"; "libstdc++6"; "libvolk2.5" }
+"mode" -> "apt"
+"version" -> "3.10.1.1-2"
+"url" -> "https://www.gnuradio.org/"
+)

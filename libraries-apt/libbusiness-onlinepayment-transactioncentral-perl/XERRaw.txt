@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-onlinepayment-transactioncentral-perl"
+"deps" -> { "libbusiness-onlinepayment-perl" }
+"mode" -> "apt"
+"version" -> "0.06-4"
+"url" -> "https://metacpan.org/release/Business-OnlinePayment-TransactionCentral"
+)

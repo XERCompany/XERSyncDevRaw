@@ -1,0 +1,7 @@
+(
+"target" -> "libintellij-platform-api-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "183.5153.4-2"
+"url" -> "https://github.com/JetBrains/intellij-community"
+)

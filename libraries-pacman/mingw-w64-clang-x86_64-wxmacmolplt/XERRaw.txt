@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-wxmacmolplt"
+"deps" -> { "mingw-w64-clang-x86_64-glew"; "mingw-w64-clang-x86_64-wxwidgets3.3-msw-libs" }
+"mode" -> "pacman"
+"version" -> "7.7.3-7"
+"url" -> "https://brettbode.github.io/wxmacmolplt/"
+)

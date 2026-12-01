@@ -1,0 +1,7 @@
+(
+"target" -> "libplexus-classworlds2-java"
+"deps" -> { "libplexus-classworlds-java" }
+"mode" -> "apt"
+"version" -> "2.6.0-1"
+"url" -> "https://codehaus-plexus.github.io/plexus-classworlds/"
+)

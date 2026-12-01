@@ -1,0 +1,7 @@
+(
+"target" -> "librust-net2-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.37-1"
+"url" -> "https://github.com/deprecrated/net2-rs"
+)

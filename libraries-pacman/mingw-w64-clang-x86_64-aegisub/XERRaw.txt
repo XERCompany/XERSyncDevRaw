@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-aegisub"
+"deps" -> { "mingw-w64-clang-x86_64-boost-libs"; "mingw-w64-clang-x86_64-curl"; "mingw-w64-clang-x86_64-ffms2"; "mingw-w64-clang-x86_64-fftw"; "mingw-w64-clang-x86_64-hunspell"; "mingw-w64-clang-x86_64-icu"; "mingw-w64-clang-x86_64-libass"; "mingw-w64-clang-x86_64-libiconv"; "mingw-w64-clang-x86_64-luajit"; "mingw-w64-clang-x86_64-openal"; "mingw-w64-clang-x86_64-portaudio"; "mingw-w64-clang-x86_64-uchardet"; "mingw-w64-clang-x86_64-wxwidgets3.2-common-libs"; "mingw-w64-clang-x86_64-wxwidgets3.2-msw-libs" }
+"mode" -> "pacman"
+"version" -> "3.5.1-1"
+"url" -> "https://aegisub.org/"
+)

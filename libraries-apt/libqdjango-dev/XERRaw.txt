@@ -1,0 +1,7 @@
+(
+"target" -> "libqdjango-dev"
+"deps" -> { "libqdjango-db0"; "libqdjango-http0" }
+"mode" -> "apt"
+"version" -> "0.6.2-3.3"
+"url" -> "https://github.com/jlaine/qdjango"
+)

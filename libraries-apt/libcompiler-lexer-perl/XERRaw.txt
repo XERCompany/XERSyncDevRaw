@@ -1,0 +1,7 @@
+(
+"target" -> "libcompiler-lexer-perl"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "0.23-2build2"
+"url" -> "https://metacpan.org/release/Compiler-Lexer"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvotca-xtp2021"
+"deps" -> { "libboost-filesystem1.74.0"; "libboost-program-options1.74.0"; "libc6"; "libgcc-s1"; "libgomp1"; "libhdf5-103-1"; "libhdf5-cpp-103-1"; "libint2-2"; "libstdc++6"; "libvotca-csg2021"; "libvotca-tools2021"; "libxc9" }
+"mode" -> "apt"
+"version" -> "2021.2-1ubuntu1"
+"url" -> "https://www.votca.org/"
+)

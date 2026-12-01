@@ -1,0 +1,7 @@
+(
+"target" -> "librtmidi6"
+"deps" -> { "libasound2"; "libc6"; "libgcc-s1"; "libjack-jackd2-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.0.0-2"
+"url" -> "https://www.music.mcgill.ca/~gary/rtmidi/"
+)

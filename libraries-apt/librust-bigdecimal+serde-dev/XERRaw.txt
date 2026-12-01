@@ -1,0 +1,7 @@
+(
+"target" -> "librust-bigdecimal+serde-dev"
+"deps" -> { "librust-bigdecimal-dev" }
+"mode" -> "apt"
+"version" -> "0.3.0-1"
+"url" -> "https://github.com/akubera/bigdecimal-rs"
+)

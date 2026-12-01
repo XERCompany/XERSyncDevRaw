@@ -1,0 +1,7 @@
+(
+"target" -> "libmkl-meta-computational"
+"deps" -> { "libmkl-avx"; "libmkl-avx2"; "libmkl-avx512"; "libmkl-avx512-mic"; "libmkl-core"; "libmkl-def"; "libmkl-mc"; "libmkl-mc3"; "libmkl-vml-avx"; "libmkl-vml-avx2"; "libmkl-vml-avx512"; "libmkl-vml-avx512-mic"; "libmkl-vml-cmpt"; "libmkl-vml-def"; "libmkl-vml-mc"; "libmkl-vml-mc2"; "libmkl-vml-mc3" }
+"mode" -> "apt"
+"version" -> "2020.4.304-2ubuntu3"
+"url" -> "https://software.intel.com/en-us/mkl"
+)

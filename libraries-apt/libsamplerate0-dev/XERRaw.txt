@@ -1,0 +1,7 @@
+(
+"target" -> "libsamplerate0-dev"
+"deps" -> { "libsamplerate0" }
+"mode" -> "apt"
+"version" -> "0.2.2-1build1"
+"url" -> "http://www.mega-nerd.com/SRC/"
+)

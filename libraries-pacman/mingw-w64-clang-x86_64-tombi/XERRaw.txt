@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tombi"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.11.3-1"
+"url" -> "https://tombi-toml.github.io/tombi"
+)

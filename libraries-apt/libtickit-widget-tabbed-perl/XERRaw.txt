@@ -1,0 +1,7 @@
+(
+"target" -> "libtickit-widget-tabbed-perl"
+"deps" -> { "libobject-pad-perl"; "libscalar-list-utils-perl"; "libstruct-dumb-perl"; "libtickit-perl"; "libtickit-widgets-perl" }
+"mode" -> "apt"
+"version" -> "0.026-1"
+"url" -> "https://metacpan.org/release/Tickit-Widget-Tabbed"
+)

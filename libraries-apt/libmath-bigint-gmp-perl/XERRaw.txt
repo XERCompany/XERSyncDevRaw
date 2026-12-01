@@ -1,0 +1,7 @@
+(
+"target" -> "libmath-bigint-gmp-perl"
+"deps" -> { "libc6"; "libgmp10"; "libmath-bigint-perl" }
+"mode" -> "apt"
+"version" -> "1.6010-1build1"
+"url" -> "https://metacpan.org/release/Math-BigInt-GMP"
+)

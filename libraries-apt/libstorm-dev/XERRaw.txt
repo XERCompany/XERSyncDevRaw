@@ -1,0 +1,7 @@
+(
+"target" -> "libstorm-dev"
+"deps" -> { "libstorm9" }
+"mode" -> "apt"
+"version" -> "9.22-1build1"
+"url" -> "http://www.zezula.net/en/mpq/stormlib.html"
+)

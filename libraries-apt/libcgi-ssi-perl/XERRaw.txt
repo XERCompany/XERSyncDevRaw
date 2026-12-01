@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-ssi-perl"
+"deps" -> { "libcgi-pm-perl"; "libhtml-simpleparse-perl"; "libtimedate-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.92-5.1"
+"url" -> "https://metacpan.org/release/CGI-SSI"
+)

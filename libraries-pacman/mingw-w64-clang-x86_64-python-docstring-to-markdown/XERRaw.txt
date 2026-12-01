@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-docstring-to-markdown"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-importlib-metadata"; "mingw-w64-clang-x86_64-python-typing_extensions" }
+"mode" -> "pacman"
+"version" -> "0.17-3"
+"url" -> "https://github.com/python-lsp/docstring-to-markdown"
+)

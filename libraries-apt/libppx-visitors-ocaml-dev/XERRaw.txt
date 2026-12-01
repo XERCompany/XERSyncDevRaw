@@ -1,0 +1,7 @@
+(
+"target" -> "libppx-visitors-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20210608-1build1"
+"url" -> "https://gitlab.inria.fr/fpottier/visitors"
+)

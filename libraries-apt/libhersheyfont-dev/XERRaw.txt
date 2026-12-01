@@ -1,0 +1,7 @@
+(
+"target" -> "libhersheyfont-dev"
+"deps" -> { "libhersheyfont0" }
+"mode" -> "apt"
+"version" -> "0.1-1.1"
+"url" -> "http://www.whence.com/hershey-fonts/"
+)

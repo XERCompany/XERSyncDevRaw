@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-knob-prof"
+"deps" -> { "libghc-knob-dev" }
+"mode" -> "apt"
+"version" -> "0.1.1-13build2"
+"url" -> "https://john-millikin.com/software/knob/"
+)

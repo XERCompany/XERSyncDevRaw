@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libical"
+"deps" -> { "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-icu"; "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-db" }
+"mode" -> "pacman"
+"version" -> "3.0.20-8"
+"url" -> "https://libical.github.io/libical/"
+)

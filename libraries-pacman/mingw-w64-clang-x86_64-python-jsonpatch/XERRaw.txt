@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-jsonpatch"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-jsonpointer" }
+"mode" -> "pacman"
+"version" -> "1.48-1"
+"url" -> "https://github.com/stefankoegl/python-json-patch"
+)

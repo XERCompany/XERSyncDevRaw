@@ -1,0 +1,7 @@
+(
+"target" -> "libdebuginfod-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.186-1ubuntu0.2"
+"url" -> "https://sourceware.org/elfutils/"
+)

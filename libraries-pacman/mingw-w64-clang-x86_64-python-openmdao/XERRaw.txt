@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-openmdao"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-networkx"; "mingw-w64-clang-x86_64-python-numpy"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-requests"; "mingw-w64-clang-x86_64-python-scipy" }
+"mode" -> "pacman"
+"version" -> "3.45.2-1"
+"url" -> "https://openmdao.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-controller-html-formfu-perl"
+"deps" -> { "libcatalyst-perl"; "libcatalyst-component-instancepercontext-perl"; "libconfig-any-perl"; "libhtml-formfu-perl"; "libmoose-perl"; "libmoosex-attribute-chained-perl"; "libnamespace-autoclean-perl"; "libregexp-assemble-perl"; "libtask-weaken-perl" }
+"mode" -> "apt"
+"version" -> "2.04-1.1"
+"url" -> "https://metacpan.org/release/Catalyst-Controller-HTML-FormFu"
+)

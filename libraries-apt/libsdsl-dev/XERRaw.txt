@@ -1,0 +1,7 @@
+(
+"target" -> "libsdsl-dev"
+"deps" -> { "libdivsufsort-dev"; "libsdsl3" }
+"mode" -> "apt"
+"version" -> "2.1.1+dfsg-2build1"
+"url" -> "https://github.com/simongog/sdsl-lite"
+)

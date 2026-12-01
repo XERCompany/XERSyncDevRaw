@@ -1,0 +1,7 @@
+(
+"target" -> "liblastfm5-dbg"
+"deps" -> { "liblastfm5-1" }
+"mode" -> "apt"
+"version" -> "1.0.9-1.2"
+"url" -> "http://www.last.fm/"
+)

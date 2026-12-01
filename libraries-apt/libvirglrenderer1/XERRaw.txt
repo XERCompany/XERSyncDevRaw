@@ -1,0 +1,7 @@
+(
+"target" -> "libvirglrenderer1"
+"deps" -> { "libc6"; "libdrm2"; "libepoxy0"; "libgbm1"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "0.9.1-1~exp1ubuntu2"
+"url" -> "https://virgil3d.github.io/"
+)

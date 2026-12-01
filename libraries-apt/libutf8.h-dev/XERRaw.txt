@@ -1,0 +1,7 @@
+(
+"target" -> "libutf8.h-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0~git20190120.2a7c5bf-1.1"
+"url" -> "https://github.com/sheredom/utf8.h"
+)

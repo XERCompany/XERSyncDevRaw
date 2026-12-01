@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-xournalpp"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-gdk-pixbuf2"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gtk3"; "mingw-w64-clang-x86_64-gtksourceview4"; "mingw-w64-clang-x86_64-libsndfile"; "mingw-w64-clang-x86_64-libwinpthread"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-libzip"; "mingw-w64-clang-x86_64-lua"; "mingw-w64-clang-x86_64-pango"; "mingw-w64-clang-x86_64-poppler"; "mingw-w64-clang-x86_64-portaudio"; "mingw-w64-clang-x86_64-qpdf"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "1.3.8-1"
+"url" -> "https://xournalpp.github.io/"
+)

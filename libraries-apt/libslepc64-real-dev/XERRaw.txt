@@ -1,0 +1,7 @@
+(
+"target" -> "libslepc64-real-dev"
+"deps" -> { "libslepc64-real3.15-dev" }
+"mode" -> "apt"
+"version" -> "3.15.2+dfsg1-2"
+"url" -> "http://slepc.upv.es/"
+)

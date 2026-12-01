@@ -1,0 +1,7 @@
+(
+"target" -> "libbabeltrace1"
+"deps" -> { "libc6"; "libdw1"; "libelf1"; "libglib2.0-0"; "libuuid1" }
+"mode" -> "apt"
+"version" -> "1.5.8-2build1"
+"url" -> "https://www.efficios.com/babeltrace"
+)

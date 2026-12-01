@@ -1,0 +1,7 @@
+(
+"target" -> "liblxi-dev"
+"deps" -> { "liblxi1" }
+"mode" -> "apt"
+"version" -> "1.16-1"
+"url" -> "https://lxi-tools.github.io/"
+)

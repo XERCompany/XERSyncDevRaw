@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-declare-parser-perl"
+"deps" -> { "libb-compiling-perl"; "libb-hooks-endofscope-perl"; "libdevel-declare-perl"; "libtest-exception-lessclever-perl" }
+"mode" -> "apt"
+"version" -> "0.020-1.1"
+"url" -> "https://metacpan.org/release/Devel-Declare-Parser"
+)

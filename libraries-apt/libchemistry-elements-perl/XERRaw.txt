@@ -1,0 +1,7 @@
+(
+"target" -> "libchemistry-elements-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.075-1"
+"url" -> "https://metacpan.org/release/Chemistry-Elements"
+)

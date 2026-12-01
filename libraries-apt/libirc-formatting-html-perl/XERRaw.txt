@@ -1,0 +1,7 @@
+(
+"target" -> "libirc-formatting-html-perl"
+"deps" -> { "libhtml-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.29-1.1"
+"url" -> "http://search.cpan.org/dist/IRC-Formatting-HTML/"
+)

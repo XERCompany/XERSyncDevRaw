@@ -1,0 +1,7 @@
+(
+"target" -> "libheif-examples"
+"deps" -> { "libheif1"; "libc6"; "libgcc-s1"; "libjpeg8"; "libpng16-16"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.12.0-2build1"
+"url" -> "http://www.libheif.org"
+)

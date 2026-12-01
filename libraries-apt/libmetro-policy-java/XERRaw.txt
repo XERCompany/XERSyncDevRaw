@@ -1,0 +1,7 @@
+(
+"target" -> "libmetro-policy-java"
+"deps" -> { "libistack-commons-java"; "libtxw2-java"; "libwoodstox-java" }
+"mode" -> "apt"
+"version" -> "2.7.2-3"
+"url" -> "https://javaee.github.io/metro-policy/"
+)

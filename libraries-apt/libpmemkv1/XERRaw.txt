@@ -1,0 +1,7 @@
+(
+"target" -> "libpmemkv1"
+"deps" -> { "libc6"; "libgcc-s1"; "libmemkind0"; "libpmemobj1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.5.0-4build1"
+"url" -> "https://github.com/pmem/pmemkv"
+)

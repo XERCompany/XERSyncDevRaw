@@ -1,0 +1,7 @@
+(
+"target" -> "libverto-libevent1"
+"deps" -> { "libc6"; "libevent-2.1-7"; "libverto1" }
+"mode" -> "apt"
+"version" -> "0.3.1-1ubuntu3"
+"url" -> "https://github.com/latchset/libverto/"
+)

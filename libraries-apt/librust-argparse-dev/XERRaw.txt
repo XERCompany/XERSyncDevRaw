@@ -1,0 +1,7 @@
+(
+"target" -> "librust-argparse-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.2-1"
+"url" -> "http://github.com/tailhook/rust-argparse"
+)

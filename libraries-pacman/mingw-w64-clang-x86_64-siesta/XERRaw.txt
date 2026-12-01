@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-siesta"
+"deps" -> { "mingw-w64-clang-x86_64-fc-libs"; "mingw-w64-clang-x86_64-fftw"; "mingw-w64-clang-x86_64-s-dftd3"; "mingw-w64-clang-x86_64-libfdf"; "mingw-w64-clang-x86_64-libgridxc"; "mingw-w64-clang-x86_64-libpsml"; "mingw-w64-clang-x86_64-mctc-lib"; "mingw-w64-clang-x86_64-netcdf-fortran"; "mingw-w64-clang-x86_64-openblas"; "mingw-w64-clang-x86_64-xmlf90" }
+"mode" -> "pacman"
+"version" -> "5.4.2-1"
+"url" -> "https://siesta-project.org/siesta"
+)

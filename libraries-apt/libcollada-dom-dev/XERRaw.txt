@@ -1,0 +1,7 @@
+(
+"target" -> "libcollada-dom-dev"
+"deps" -> { "libcollada-dom2.5-dp0" }
+"mode" -> "apt"
+"version" -> "2.5.0+ds1-3"
+"url" -> "https://github.com/rdiankov/collada-dom"
+)

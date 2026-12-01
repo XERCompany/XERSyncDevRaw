@@ -1,0 +1,7 @@
+(
+"target" -> "libtcl-perl"
+"deps" -> { "libc6"; "libtcl8.6" }
+"mode" -> "apt"
+"version" -> "1.27+ds-1build3"
+"url" -> "https://metacpan.org/release/Tcl"
+)

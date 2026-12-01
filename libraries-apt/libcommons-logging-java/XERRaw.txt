@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-logging-java"
+"deps" -> { "libcommons-parent-java" }
+"mode" -> "apt"
+"version" -> "1.2-2"
+"url" -> "http://commons.apache.org/logging"
+)

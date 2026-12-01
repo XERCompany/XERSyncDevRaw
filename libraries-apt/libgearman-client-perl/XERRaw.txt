@@ -1,0 +1,7 @@
+(
+"target" -> "libgearman-client-perl"
+"deps" -> { "libio-socket-ssl-perl"; "liblist-moreutils-perl"; "libstring-crc32-perl" }
+"mode" -> "apt"
+"version" -> "2.004.015-1"
+"url" -> "https://metacpan.org/release/Gearman"
+)

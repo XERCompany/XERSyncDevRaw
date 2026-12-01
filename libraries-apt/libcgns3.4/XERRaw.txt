@@ -1,0 +1,7 @@
+(
+"target" -> "libcgns3.4"
+"deps" -> { "libc6"; "libhdf5-103-1" }
+"mode" -> "apt"
+"version" -> "3.4.0-3"
+"url" -> "https://cgns.github.io"
+)

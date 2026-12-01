@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-openpgp-asciiarmor-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.1.2-2build2"
+"url" -> "http://floss.scru.org/openpgp-asciiarmor"
+)

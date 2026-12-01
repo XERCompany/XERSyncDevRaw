@@ -1,0 +1,7 @@
+(
+"target" -> "libaudit-dev"
+"deps" -> { "libaudit1"; "libcap-ng-dev" }
+"mode" -> "apt"
+"version" -> "1:3.0.7-1ubuntu0.1"
+"url" -> "https://people.redhat.com/sgrubb/audit/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-authz-callout-error0"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.2-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

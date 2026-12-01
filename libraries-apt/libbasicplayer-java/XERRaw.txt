@@ -1,0 +1,7 @@
+(
+"target" -> "libbasicplayer-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0-7"
+"url" -> "http://www.javazoom.net/jlgui/api.html"
+)

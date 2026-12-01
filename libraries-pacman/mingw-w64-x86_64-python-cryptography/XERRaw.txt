@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-python-cryptography"
+"deps" -> { "mingw-w64-x86_64-python"; "mingw-w64-x86_64-python-cffi"; "mingw-w64-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "50.0.2-3"
+"url" -> "https://cryptography.io/"
+)

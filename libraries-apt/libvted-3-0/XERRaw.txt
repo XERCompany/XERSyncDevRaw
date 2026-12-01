@@ -1,0 +1,7 @@
+(
+"target" -> "libvted-3-0"
+"deps" -> { "libvte-2.91-0"; "libc6"; "libgcc-s1"; "libphobos2-ldc-shared98" }
+"mode" -> "apt"
+"version" -> "3.10.0-1ubuntu1"
+"url" -> "https://gtkd.org/"
+)

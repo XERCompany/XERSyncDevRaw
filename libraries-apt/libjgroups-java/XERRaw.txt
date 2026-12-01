@@ -1,0 +1,7 @@
+(
+"target" -> "libjgroups-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.12.2.Final-5"
+"url" -> "http://www.jgroups.org/javagroupsnew/docs/index.html"
+)

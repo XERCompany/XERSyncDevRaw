@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-impress-nogui"
+"deps" -> { "libreoffice-common"; "libreoffice-core-nogui"; "libreoffice-draw-nogui"; "libc6"; "libetonyek-0.1-1"; "libgcc-s1"; "libmwaw-0.3-3"; "libodfgen-0.1-1"; "librevenge-0.0-0"; "libstdc++6"; "libuno-cppu3"; "libuno-cppuhelpergcc3-3"; "libuno-sal3"; "libuno-salhelpergcc3-3" }
+"mode" -> "apt"
+"version" -> "1:7.3.2-0ubuntu2"
+"url" -> "http://www.libreoffice.org"
+)

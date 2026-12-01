@@ -1,0 +1,7 @@
+(
+"target" -> "libpgf-dev"
+"deps" -> { "libpgf6" }
+"mode" -> "apt"
+"version" -> "6.14.12-3.2build1"
+"url" -> "http://www.libpgf.org/"
+)

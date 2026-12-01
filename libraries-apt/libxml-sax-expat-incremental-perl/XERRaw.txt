@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-sax-expat-incremental-perl"
+"deps" -> { "libxml-parser-perl"; "libxml-sax-expat-perl" }
+"mode" -> "apt"
+"version" -> "0.05-2.1"
+"url" -> "http://search.cpan.org/dist/XML-SAX-Expat-Incremental/"
+)

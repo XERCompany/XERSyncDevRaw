@@ -1,0 +1,7 @@
+(
+"target" -> "libmoosex-compiletime-traits-perl"
+"deps" -> { "libmoose-perl"; "libmoosex-declare-perl" }
+"mode" -> "apt"
+"version" -> "1.102570-2.1"
+"url" -> "https://metacpan.org/release/MooseX-CompileTime-Traits"
+)

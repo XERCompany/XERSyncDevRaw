@@ -1,0 +1,7 @@
+(
+"target" -> "libtexluajit-dev"
+"deps" -> { "libtexluajit2" }
+"mode" -> "apt"
+"version" -> "2021.20210626.59705-1ubuntu0.3"
+"url" -> "https://www.tug.org/texlive/"
+)

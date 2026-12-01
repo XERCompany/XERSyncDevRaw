@@ -1,0 +1,7 @@
+(
+"target" -> "liblog4cxx-dev"
+"deps" -> { "libapr1-dev"; "libaprutil1-dev"; "liblog4cxx12" }
+"mode" -> "apt"
+"version" -> "0.12.1-4"
+"url" -> "https://logging.apache.org/log4cxx/index.html"
+)

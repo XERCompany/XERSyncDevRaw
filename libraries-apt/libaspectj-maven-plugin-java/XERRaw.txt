@@ -1,0 +1,7 @@
+(
+"target" -> "libaspectj-maven-plugin-java"
+"deps" -> { "libaspectj-java"; "libdoxia-core-java"; "libdoxia-sitetools-java"; "libmaven-reporting-api-java"; "libmaven-reporting-impl-java"; "libmaven3-core-java"; "libplexus-utils2-java" }
+"mode" -> "apt"
+"version" -> "1.11-2"
+"url" -> "http://www.mojohaus.org/aspectj-maven-plugin/"
+)

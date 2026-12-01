@@ -1,0 +1,7 @@
+(
+"target" -> "libv4lconvert0"
+"deps" -> { "libc6"; "libjpeg8" }
+"mode" -> "apt"
+"version" -> "1.22.1-2build1"
+"url" -> "https://linuxtv.org/downloads/v4l-utils/"
+)

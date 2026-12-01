@@ -1,0 +1,7 @@
+(
+"target" -> "libqjdns-qt5-2"
+"deps" -> { "libc6"; "libgcc-s1"; "libjdns2"; "libqt5core5a"; "libqt5network5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.0.3-1.1build1"
+"url" -> "http://delta.affinix.com/jdns/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgudhi-dev"
+"deps" -> { "libboost-filesystem-dev"; "libboost-program-options-dev"; "libboost-system-dev"; "libboost-test-dev"; "libboost-thread-dev"; "libboost-timer-dev"; "libcgal-dev"; "libeigen3-dev"; "libgmp-dev"; "libtbb2-dev" }
+"mode" -> "apt"
+"version" -> "3.5.0+dfsg-1ubuntu2"
+"url" -> "https://gudhi.inria.fr/"
+)

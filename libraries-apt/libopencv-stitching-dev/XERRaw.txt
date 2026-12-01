@@ -1,0 +1,7 @@
+(
+"target" -> "libopencv-stitching-dev"
+"deps" -> { "libopencv-calib3d-dev"; "libopencv-objdetect-dev"; "libopencv-stitching4.5d" }
+"mode" -> "apt"
+"version" -> "4.5.4+dfsg-9ubuntu4"
+"url" -> "https://opencv.org"
+)

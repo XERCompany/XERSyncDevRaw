@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-ui"
+"deps" -> { "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.13.1+dfsg-1"
+"url" -> "https://jqueryui.com/"
+)

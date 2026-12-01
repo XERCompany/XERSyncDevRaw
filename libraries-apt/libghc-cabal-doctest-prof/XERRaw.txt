@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cabal-doctest-prof"
+"deps" -> { "libghc-cabal-doctest-dev" }
+"mode" -> "apt"
+"version" -> "1.0.8-1build2"
+"url" -> "https://github.com/phadej/cabal-doctest"
+)

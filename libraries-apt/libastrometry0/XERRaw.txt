@@ -1,0 +1,7 @@
+(
+"target" -> "libastrometry0"
+"deps" -> { "libc6"; "libgsl27"; "libwcs7" }
+"mode" -> "apt"
+"version" -> "0.89+dfsg-1"
+"url" -> "http://www.astrometry.net"
+)

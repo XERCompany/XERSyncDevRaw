@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libmongoose"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "7.23-2"
+"url" -> "https://github.com/cesanta/mongoose"
+)

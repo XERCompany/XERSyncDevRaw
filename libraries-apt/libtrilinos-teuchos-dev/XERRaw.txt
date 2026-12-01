@@ -1,0 +1,7 @@
+(
+"target" -> "libtrilinos-teuchos-dev"
+"deps" -> { "libiberty-dev"; "libblas-dev"; "liblapack-dev"; "libtrilinos-teuchos-13.2" }
+"mode" -> "apt"
+"version" -> "13.2.0-1ubuntu1"
+"url" -> "https://trilinos.github.io/"
+)

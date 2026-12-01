@@ -1,0 +1,7 @@
+(
+"target" -> "libgsf-bin"
+"deps" -> { "libc6"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgsf-1-114" }
+"mode" -> "apt"
+"version" -> "1.14.47-1build2"
+"url" -> "http://projects.gnome.org/libgsf/"
+)

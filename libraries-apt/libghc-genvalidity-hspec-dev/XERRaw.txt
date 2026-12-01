@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-genvalidity-hspec-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.7.0.4-1build7"
+"url" -> "https://github.com/NorfairKing/validity#readme"
+)

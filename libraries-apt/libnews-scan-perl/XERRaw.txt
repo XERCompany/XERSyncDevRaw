@@ -1,0 +1,7 @@
+(
+"target" -> "libnews-scan-perl"
+"deps" -> { "libmailtools-perl"; "libtimedate-perl" }
+"mode" -> "apt"
+"version" -> "0.53-4.1"
+"url" -> "https://metacpan.org/release/News-Scan"
+)

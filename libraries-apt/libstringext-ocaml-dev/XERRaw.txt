@@ -1,0 +1,7 @@
+(
+"target" -> "libstringext-ocaml-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6.0-1build1"
+"url" -> "https://github.com/rgrinberg/stringext"
+)

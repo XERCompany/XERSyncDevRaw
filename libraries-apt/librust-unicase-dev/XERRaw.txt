@@ -1,0 +1,6 @@
+(
+"target" -> "librust-unicase-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.6.0-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsopt-dev"
+"deps" -> { "libopenmpi-dev"; "libsopt3.0" }
+"mode" -> "apt"
+"version" -> "3.0.1-11"
+"url" -> "https://astro-informatics.github.io/sopt/"
+)

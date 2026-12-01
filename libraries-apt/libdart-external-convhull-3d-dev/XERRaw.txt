@@ -1,0 +1,7 @@
+(
+"target" -> "libdart-external-convhull-3d-dev"
+"deps" -> { "libdart-dev" }
+"mode" -> "apt"
+"version" -> "6.12.1+dfsg4-11build2"
+"url" -> "http://dartsim.github.io/"
+)

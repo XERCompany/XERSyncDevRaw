@@ -1,0 +1,7 @@
+(
+"target" -> "libsimavr-examples"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6+dfsg-3"
+"url" -> "https://github.com/buserror/simavr"
+)

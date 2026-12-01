@@ -1,0 +1,7 @@
+(
+"target" -> "libmp3splt"
+"deps" -> { "libc6"; "libflac8"; "libid3tag0"; "libltdl7"; "libmad0"; "libogg0"; "libpcre3"; "libvorbis0a"; "libvorbisfile3" }
+"mode" -> "apt"
+"version" -> "0.9.2-3.1"
+"url" -> "http://mp3splt.sourceforge.net/"
+)

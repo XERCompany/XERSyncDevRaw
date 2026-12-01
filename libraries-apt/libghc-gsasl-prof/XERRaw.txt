@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gsasl-prof"
+"deps" -> { "libghc-gsasl-dev" }
+"mode" -> "apt"
+"version" -> "0.3.7-1build2"
+"url" -> "https://git.sr.ht/~singpolyma/gsasl-haskell"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libglx-mesa0"
+"deps" -> { "libc6"; "libdrm2"; "libexpat1"; "libglapi-mesa"; "libx11-6"; "libx11-xcb1"; "libxcb-dri2-0"; "libxcb-dri3-0"; "libxcb-glx0"; "libxcb-present0"; "libxcb-randr0"; "libxcb-shm0"; "libxcb-sync1"; "libxcb-xfixes0"; "libxcb1"; "libxext6"; "libxfixes3"; "libxshmfence1"; "libxxf86vm1"; "libgl1-mesa-dri" }
+"mode" -> "apt"
+"version" -> "23.2.1-1ubuntu3.1~22.04.4"
+"url" -> "https://mesa3d.org/"
+)

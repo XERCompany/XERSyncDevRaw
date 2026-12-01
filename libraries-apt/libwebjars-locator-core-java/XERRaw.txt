@@ -1,0 +1,7 @@
+(
+"target" -> "libwebjars-locator-core-java"
+"deps" -> { "libcommons-compress-java"; "libcommons-lang3-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "0.30-1.1"
+"url" -> "http://webjars.org"
+)

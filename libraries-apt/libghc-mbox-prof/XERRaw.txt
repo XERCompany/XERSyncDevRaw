@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-mbox-prof"
+"deps" -> { "libghc-mbox-dev" }
+"mode" -> "apt"
+"version" -> "0.3.4-5build3"
+"url" -> "https://hackage.haskell.org/package/mbox"
+)

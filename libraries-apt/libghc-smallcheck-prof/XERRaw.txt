@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-smallcheck-prof"
+"deps" -> { "libghc-smallcheck-dev" }
+"mode" -> "apt"
+"version" -> "1.1.7-1build1"
+"url" -> "https://github.com/Bodigrim/smallcheck"
+)

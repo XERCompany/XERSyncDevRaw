@@ -1,0 +1,7 @@
+(
+"target" -> "libglibmm-2.4-1v5"
+"deps" -> { "libc6"; "libgcc-s1"; "libglib2.0-0"; "libsigc++-2.0-0v5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.66.2-2"
+"url" -> "http://www.gtkmm.org/"
+)

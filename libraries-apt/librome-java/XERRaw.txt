@@ -1,0 +1,7 @@
+(
+"target" -> "librome-java"
+"deps" -> { "libjdom2-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "1.12.2-1"
+"url" -> "http://rometools.github.io/rome/"
+)

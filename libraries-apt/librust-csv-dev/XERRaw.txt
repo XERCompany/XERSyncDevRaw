@@ -1,0 +1,7 @@
+(
+"target" -> "librust-csv-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.1.5-2"
+"url" -> "https://github.com/BurntSushi/rust-csv"
+)

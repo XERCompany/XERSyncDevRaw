@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libusb-compat"
+"deps" -> { "mingw-w64-clang-x86_64-libusb" }
+"mode" -> "pacman"
+"version" -> "r76.b5db9d0-2"
+"url" -> "https://libusb.info/"
+)

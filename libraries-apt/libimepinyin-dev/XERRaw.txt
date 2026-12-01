@@ -1,0 +1,7 @@
+(
+"target" -> "libimepinyin-dev"
+"deps" -> { "libimepinyin0" }
+"mode" -> "apt"
+"version" -> "1.0.11-1build1"
+"url" -> "https://github.com/fcitx/libime"
+)

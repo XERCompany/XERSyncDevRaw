@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-highlighting-kate-prof"
+"deps" -> { "libghc-highlighting-kate-dev" }
+"mode" -> "apt"
+"version" -> "0.6.4-6build3"
+"url" -> "https://github.com/jgm/highlighting-kate"
+)

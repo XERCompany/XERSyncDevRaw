@@ -1,0 +1,7 @@
+(
+"target" -> "libgo19"
+"deps" -> { "libc6"; "libgcc-s1" }
+"mode" -> "apt"
+"version" -> "11.4.0-1ubuntu1~22.04.3"
+"url" -> "http://gcc.gnu.org/"
+)

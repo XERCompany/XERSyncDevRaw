@@ -1,0 +1,7 @@
+(
+"target" -> "libambix-dev"
+"deps" -> { "libambix0" }
+"mode" -> "apt"
+"version" -> "0.1.1-3"
+"url" -> "https://ambisonics.iem.at/xchange/format"
+)

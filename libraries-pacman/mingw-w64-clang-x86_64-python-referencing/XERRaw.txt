@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-referencing"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-attrs"; "mingw-w64-clang-x86_64-python-typing_extensions"; "mingw-w64-clang-x86_64-python-rpds-py" }
+"mode" -> "pacman"
+"version" -> "0.37.0-3"
+"url" -> "https://referencing.readthedocs.io"
+)

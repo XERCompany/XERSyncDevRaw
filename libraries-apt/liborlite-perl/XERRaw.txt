@@ -1,0 +1,7 @@
+(
+"target" -> "liborlite-perl"
+"deps" -> { "libdbd-sqlite3-perl"; "libdbi-perl"; "libfile-remove-perl"; "libparams-util-perl" }
+"mode" -> "apt"
+"version" -> "1.98-3"
+"url" -> "https://metacpan.org/release/ORLite"
+)

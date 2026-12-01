@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-xsendfile"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.12-2"
+"url" -> "http://tn123.org/mod_xsendfile/"
+)

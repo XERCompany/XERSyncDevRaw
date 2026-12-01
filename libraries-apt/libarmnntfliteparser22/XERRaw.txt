@@ -1,0 +1,6 @@
+(
+"target" -> "libarmnntfliteparser22"
+"deps" -> { "libarmnn22"; "libc6"; "libflatbuffers1"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "20.08-10build1"
+)

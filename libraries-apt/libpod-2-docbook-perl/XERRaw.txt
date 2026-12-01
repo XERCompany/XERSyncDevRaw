@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-2-docbook-perl"
+"deps" -> { "liblist-moreutils-perl"; "libpod-parser-perl" }
+"mode" -> "apt"
+"version" -> "0.03-4"
+"url" -> "https://metacpan.org/release/Pod-2-DocBook"
+)

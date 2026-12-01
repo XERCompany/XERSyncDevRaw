@@ -1,0 +1,7 @@
+(
+"target" -> "libcomidi-clojure"
+"deps" -> { "libbidi-clojure"; "libclj-time-clojure"; "libclojure-java"; "libcompojure-clojure"; "libkitchensink-clojure"; "libprismatic-schema-clojure" }
+"mode" -> "apt"
+"version" -> "0.3.2-2"
+"url" -> "https://github.com/puppetlabs/comidi"
+)

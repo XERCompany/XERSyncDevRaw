@@ -1,0 +1,7 @@
+(
+"target" -> "libklu1"
+"deps" -> { "libamd2"; "libbtf1"; "libc6"; "libcolamd2"; "libsuitesparseconfig5" }
+"mode" -> "apt"
+"version" -> "1:5.10.1+dfsg-4build1"
+"url" -> "http://suitesparse.com"
+)

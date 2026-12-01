@@ -1,0 +1,7 @@
+(
+"target" -> "libxmlrpc-light-ocaml-dev"
+"deps" -> { "libocamlnet-ocaml"; "libxml-light-ocaml-dev"; "libnethttpd-ocaml-dev" }
+"mode" -> "apt"
+"version" -> "0.6.1-5build6"
+"url" -> "http://code.google.com/p/xmlrpc-light/"
+)

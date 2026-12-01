@@ -1,0 +1,7 @@
+(
+"target" -> "libretro-desmume"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libtinyxml2.6.2v5" }
+"mode" -> "apt"
+"version" -> "0.9.11+git20160819+dfsg1-2build1"
+"url" -> "http://desmume.org"
+)

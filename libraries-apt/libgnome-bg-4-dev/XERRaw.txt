@@ -1,0 +1,6 @@
+(
+"target" -> "libgnome-bg-4-dev"
+"deps" -> { "libgnome-bg-4-1"; "libgnome-desktop-4-dev"; "libgtk-4-dev" }
+"mode" -> "apt"
+"version" -> "42.9-0ubuntu1"
+)

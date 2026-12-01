@@ -1,0 +1,7 @@
+(
+"target" -> "libmiaviewit0"
+"deps" -> { "libc6"; "libgcc-s1"; "libgl1"; "libgle3"; "libglibmm-2.4-1v5"; "libglu1-mesa"; "libmia-2.4-4"; "libsigc++-2.0-0v5"; "libstdc++6"; "libvistaio14" }
+"mode" -> "apt"
+"version" -> "1.0.5-3"
+"url" -> "http://mia.sourceforge.net"
+)

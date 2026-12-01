@@ -1,0 +1,7 @@
+(
+"target" -> "libcmrt-dev"
+"deps" -> { "libcmrt1" }
+"mode" -> "apt"
+"version" -> "1.0.6+dfsg1-1build2"
+"url" -> "https://github.com/01org/cmrt"
+)

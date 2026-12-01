@@ -1,0 +1,7 @@
+(
+"target" -> "libyubikey-dev"
+"deps" -> { "libc6"; "libyubikey0" }
+"mode" -> "apt"
+"version" -> "1.13-6"
+"url" -> "https://developers.yubico.com/yubico-c/"
+)

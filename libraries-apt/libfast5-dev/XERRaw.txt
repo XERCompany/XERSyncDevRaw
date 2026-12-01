@@ -1,0 +1,7 @@
+(
+"target" -> "libfast5-dev"
+"deps" -> { "libhdf5-dev" }
+"mode" -> "apt"
+"version" -> "0.6.5-6build1"
+"url" -> "https://github.com/mateidavid/fast5"
+)

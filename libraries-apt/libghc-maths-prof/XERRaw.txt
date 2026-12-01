@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-maths-prof"
+"deps" -> { "libghc-maths-dev" }
+"mode" -> "apt"
+"version" -> "0.4.9-2build2"
+"url" -> "http://haskellformaths.blogspot.com/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-daap-dmap-perl"
+"deps" -> { "libmath-bigint-perl" }
+"mode" -> "apt"
+"version" -> "1.27-1.1"
+"url" -> "http://search.cpan.org/dist/Net-DAAP-DMAP/"
+)

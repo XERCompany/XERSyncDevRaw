@@ -1,0 +1,7 @@
+(
+"target" -> "libmircookie-dev"
+"deps" -> { "libmircookie2" }
+"mode" -> "apt"
+"version" -> "2.7.0-0ubuntu3"
+"url" -> "https://mir-server.io/"
+)

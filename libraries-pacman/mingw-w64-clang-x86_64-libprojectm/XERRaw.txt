@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libprojectm"
+"deps" -> { "mingw-w64-clang-x86_64-glew" }
+"mode" -> "pacman"
+"version" -> "4.1.8-1"
+"url" -> "https://github.com/projectM-visualizer/projectm"
+)

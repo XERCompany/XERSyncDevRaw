@@ -1,0 +1,7 @@
+(
+"target" -> "libploticus0-dev"
+"deps" -> { "libploticus0" }
+"mode" -> "apt"
+"version" -> "2.42-4.2"
+"url" -> "http://ploticus.sourceforge.net"
+)

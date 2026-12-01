@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-eol-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.02-1"
+"url" -> "https://metacpan.org/release/Test-EOL"
+)

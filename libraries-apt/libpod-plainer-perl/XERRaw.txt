@@ -1,0 +1,7 @@
+(
+"target" -> "libpod-plainer-perl"
+"deps" -> { "libpod-parser-perl" }
+"mode" -> "apt"
+"version" -> "1.04-2"
+"url" -> "https://metacpan.org/release/Pod-Plainer"
+)

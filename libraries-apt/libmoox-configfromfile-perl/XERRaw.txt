@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-configfromfile-perl"
+"deps" -> { "libconfig-any-perl"; "libfile-find-rule-perl"; "libmoo-perl"; "libmoox-file-configdir-perl" }
+"mode" -> "apt"
+"version" -> "0.009-2"
+"url" -> "https://metacpan.org/release/MooX-ConfigFromFile"
+)

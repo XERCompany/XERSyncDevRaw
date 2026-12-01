@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-schedule-perl"
+"deps" -> { "libdatetime-perl"; "libdatetime-set-perl"; "libdatetime-timezone-perl"; "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "0.95-3"
+"url" -> "http://search.cpan.org/dist/POE-Component-Schedule/"
+)

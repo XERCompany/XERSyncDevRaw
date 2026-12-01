@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5emoticons-bin"
+"deps" -> { "libc6"; "libkf5coreaddons5"; "libkf5emoticons5"; "libqt5core5a"; "libqt5gui5"; "libqt5xml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kemoticons"
+)

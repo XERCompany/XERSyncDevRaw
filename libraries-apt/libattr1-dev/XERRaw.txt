@@ -1,0 +1,7 @@
+(
+"target" -> "libattr1-dev"
+"deps" -> { "libc6-dev"; "libattr1" }
+"mode" -> "apt"
+"version" -> "1:2.5.1-1ubuntu0.1"
+"url" -> "https://savannah.nongnu.org/projects/attr/"
+)

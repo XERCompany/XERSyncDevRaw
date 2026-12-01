@@ -1,0 +1,6 @@
+(
+"target" -> "libmp4-info-perl"
+"deps" -> { "libio-string-perl" }
+"mode" -> "apt"
+"version" -> "1.13-1.2"
+)

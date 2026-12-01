@@ -1,0 +1,7 @@
+(
+"target" -> "libevolution"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo-gobject2"; "libcairo2"; "libcamel-1.2-63"; "libcanberra0"; "libchamplain-0.12-0"; "libchamplain-gtk-0.12-0"; "libclutter-1.0-0"; "libcmark0.30.2"; "libebook-1.2-20"; "libebook-contacts-1.2-3"; "libecal-2.0-1"; "libedataserver-1.2-26"; "libedataserverui-1.2-3"; "libenchant-2-2"; "libgail-3-0"; "libgcr-base-3-1"; "libgcr-ui-3-1"; "libgdk-pixbuf-2.0-0"; "libgeocode-glib0"; "libglib2.0-0"; "libgnome-autoar-0-0"; "libgnome-autoar-gtk-0-0"; "libgnome-desktop-3-19"; "libgspell-1-2"; "libgtk-3-0"; "libgweather-3-16"; "libical3"; "libjavascriptcoregtk-4.0-18"; "libldap-2.5-0"; "libnspr4"; "libnss3"; "libpango-1.0-0"; "libpangocairo-1.0-0"; "libsecret-1-0"; "libsoup2.4-1"; "libsqlite3-0"; "libwebkit2gtk-4.0-37"; "libxml2"; "libytnef0" }
+"mode" -> "apt"
+"version" -> "3.44.0-1"
+"url" -> "https://wiki.gnome.org/Apps/Evolution"
+)

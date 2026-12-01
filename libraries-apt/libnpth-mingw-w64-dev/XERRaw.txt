@@ -1,0 +1,7 @@
+(
+"target" -> "libnpth-mingw-w64-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.6-3build2"
+"url" -> "https://www.gnupg.org/"
+)

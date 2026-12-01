@@ -1,0 +1,7 @@
+(
+"target" -> "libsc-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.3.1-21"
+"url" -> "http://www.mpqc.org"
+)

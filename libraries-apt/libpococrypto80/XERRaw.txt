@@ -1,0 +1,7 @@
+(
+"target" -> "libpococrypto80"
+"deps" -> { "libc6"; "libgcc-s1"; "libpocofoundation80"; "libssl3"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.11.0-3"
+"url" -> "https://pocoproject.org/"
+)

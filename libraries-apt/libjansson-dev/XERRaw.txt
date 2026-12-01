@@ -1,0 +1,7 @@
+(
+"target" -> "libjansson-dev"
+"deps" -> { "libjansson4" }
+"mode" -> "apt"
+"version" -> "2.13.1-1.1build3"
+"url" -> "http://www.digip.org/jansson/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgpac-dev"
+"deps" -> { "libgpac11" }
+"mode" -> "apt"
+"version" -> "2.0.0+dfsg1-2"
+"url" -> "https://gpac.wp.mines-telecom.fr/"
+)

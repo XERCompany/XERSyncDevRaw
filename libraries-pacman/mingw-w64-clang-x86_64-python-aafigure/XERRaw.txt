@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-aafigure"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-pillow"; "mingw-w64-clang-x86_64-python-reportlab" }
+"mode" -> "pacman"
+"version" -> "0.6-4"
+"url" -> "https://github.com/aafigure/aafigure"
+)

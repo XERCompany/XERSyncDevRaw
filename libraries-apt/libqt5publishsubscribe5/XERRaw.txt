@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5publishsubscribe5"
+"deps" -> { "libc6"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.0~git20181230.e3332ee3-4ubuntu5"
+"url" -> "https://www.qt.io/developers"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libdvd-pkg"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.3-1-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsbsms-dev"
+"deps" -> { "libsbsms10" }
+"mode" -> "apt"
+"version" -> "2.0.2-2build1"
+"url" -> "http://sbsms.sourceforge.net/"
+)

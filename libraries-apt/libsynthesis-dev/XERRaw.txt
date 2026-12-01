@@ -1,0 +1,7 @@
+(
+"target" -> "libsynthesis-dev"
+"deps" -> { "libsynthesis0v5"; "libsmltk0" }
+"mode" -> "apt"
+"version" -> "3.4.0.47.5+syncevolution-1.5.3-1.1"
+"url" -> "http://www.synthesis.ch/indefero/index.php/p/libsynthesis/"
+)

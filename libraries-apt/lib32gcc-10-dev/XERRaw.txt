@@ -1,0 +1,7 @@
+(
+"target" -> "lib32gcc-10-dev"
+"deps" -> { "lib32gcc-s1"; "libx32gcc-s1"; "lib32gomp1"; "libx32gomp1"; "lib32itm1"; "libx32itm1"; "lib32atomic1"; "libx32atomic1"; "lib32asan6"; "libx32asan6"; "lib32ubsan1"; "libx32ubsan1"; "lib32quadmath0"; "libx32quadmath0" }
+"mode" -> "apt"
+"version" -> "10.3.0-15ubuntu1"
+"url" -> "http://gcc.gnu.org/"
+)

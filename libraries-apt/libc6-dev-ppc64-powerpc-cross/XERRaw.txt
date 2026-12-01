@@ -1,0 +1,6 @@
+(
+"target" -> "libc6-dev-ppc64-powerpc-cross"
+"deps" -> { "libc6-ppc64-powerpc-cross"; "libc6-dev-powerpc-cross" }
+"mode" -> "apt"
+"version" -> "2.35-0ubuntu1cross3"
+)

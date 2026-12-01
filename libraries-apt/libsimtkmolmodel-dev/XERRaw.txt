@@ -1,0 +1,7 @@
+(
+"target" -> "libsimtkmolmodel-dev"
+"deps" -> { "libsimtkmolmodel3.0" }
+"mode" -> "apt"
+"version" -> "3.0.113.gd05a5b6-1"
+"url" -> "https://simtk.org/projects/molmodel"
+)

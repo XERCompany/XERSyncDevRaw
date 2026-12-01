@@ -1,0 +1,7 @@
+(
+"target" -> "libcompress-lz4-perl"
+"deps" -> { "libc6"; "liblz4-1" }
+"mode" -> "apt"
+"version" -> "0.25+ds-1build4"
+"url" -> "https://metacpan.org/release/Compress-LZ4"
+)

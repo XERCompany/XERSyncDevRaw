@@ -1,0 +1,7 @@
+(
+"target" -> "libdbix-class-deploymenthandler-perl"
+"deps" -> { "libcarp-clan-perl"; "libcontext-preserve-perl"; "libdbix-class-perl"; "liblog-contextual-perl"; "libmodule-runtime-perl"; "libmoose-perl"; "libmoosex-role-parameterized-perl"; "libnamespace-autoclean-perl"; "libpath-class-perl"; "libsql-splitstatement-perl"; "libsql-translator-perl"; "libsub-exporter-progressive-perl"; "libtext-brew-perl"; "libtry-tiny-perl"; "libyaml-perl" }
+"mode" -> "apt"
+"version" -> "0.002233-1"
+"url" -> "https://metacpan.org/release/DBIx-Class-DeploymentHandler"
+)

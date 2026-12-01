@@ -1,0 +1,7 @@
+(
+"target" -> "libhmat-oss-dev"
+"deps" -> { "libhmat-oss1"; "liblapack-dev"; "libblas-dev" }
+"mode" -> "apt"
+"version" -> "1.2.0-2.2"
+"url" -> "https://github.com/jeromerobert/hmat-oss"
+)

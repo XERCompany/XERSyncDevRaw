@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-qemu-common"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "11.1.3-2"
+"url" -> "https://qemu.org/"
+)

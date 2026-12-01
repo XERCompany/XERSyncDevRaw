@@ -1,0 +1,7 @@
+(
+"target" -> "libgtksourceview-4-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "4.8.3-1"
+"url" -> "https://wiki.gnome.org/Projects/GtkSourceView"
+)

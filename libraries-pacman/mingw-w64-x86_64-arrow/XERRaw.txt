@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-arrow"
+"deps" -> { "mingw-w64-x86_64-abseil-cpp"; "mingw-w64-x86_64-aws-sdk-cpp"; "mingw-w64-x86_64-brotli"; "mingw-w64-x86_64-bzip2"; "mingw-w64-x86_64-c-ares"; "mingw-w64-x86_64-double-conversion"; "mingw-w64-x86_64-flatbuffers"; "mingw-w64-x86_64-gflags"; "mingw-w64-x86_64-glib2"; "mingw-w64-x86_64-grpc"; "mingw-w64-x86_64-libutf8proc"; "mingw-w64-x86_64-llvm-libs"; "mingw-w64-x86_64-lz4"; "mingw-w64-x86_64-openssl"; "mingw-w64-x86_64-protobuf"; "mingw-w64-x86_64-re2"; "mingw-w64-x86_64-simdjson"; "mingw-w64-x86_64-snappy"; "mingw-w64-x86_64-thrift"; "mingw-w64-x86_64-uriparser"; "mingw-w64-x86_64-zlib"; "mingw-w64-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "26.0.1-2"
+"url" -> "https://arrow.apache.org/"
+)

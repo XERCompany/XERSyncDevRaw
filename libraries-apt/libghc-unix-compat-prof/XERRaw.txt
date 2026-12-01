@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-unix-compat-prof"
+"deps" -> { "libghc-unix-compat-dev" }
+"mode" -> "apt"
+"version" -> "0.5.2-2build1"
+"url" -> "https://github.com/jacobstanley/unix-compat"
+)

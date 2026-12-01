@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-eonasdan-bootstrap-datetimepicker"
+"deps" -> { "libjs-bootstrap"; "libjs-jquery"; "libjs-moment" }
+"mode" -> "apt"
+"version" -> "4.17.47-5"
+"url" -> "https://github.com/Eonasdan/bootstrap-datetimepicker"
+)

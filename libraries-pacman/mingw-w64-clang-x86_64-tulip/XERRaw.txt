@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tulip"
+"deps" -> { "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-glew"; "mingw-w64-clang-x86_64-libzip"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-qhull"; "mingw-w64-clang-x86_64-qt6-base"; "mingw-w64-clang-x86_64-qt6-5compat"; "mingw-w64-clang-x86_64-yajl"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "6.0.1-10"
+"url" -> "https://tulip.labri.fr/"
+)

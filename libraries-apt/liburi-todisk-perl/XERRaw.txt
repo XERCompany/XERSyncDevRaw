@@ -1,0 +1,7 @@
+(
+"target" -> "liburi-todisk-perl"
+"deps" -> { "libclone-perl"; "liburi-perl"; "libparams-util-perl" }
+"mode" -> "apt"
+"version" -> "1.12-2.1"
+"url" -> "https://metacpan.org/release/URI-ToDisk"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libffmpeg-ocaml-dev"
+"deps" -> { "libavcodec-dev"; "libavdevice-dev"; "libavformat-dev"; "libavutil-dev"; "libffmpeg-ocaml"; "libswscale-dev"; "libavcodec58"; "libavdevice58"; "libavfilter7"; "libavformat58"; "libavutil56"; "libc6"; "libswresample3"; "libswscale5" }
+"mode" -> "apt"
+"version" -> "1.1.1-1build1"
+"url" -> "https://github.com/savonet/ocaml-ffmpeg"
+)

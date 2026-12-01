@@ -1,0 +1,7 @@
+(
+"target" -> "libequinox-executable-jni"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.8.1300+eclipse4.21-1"
+"url" -> "http://www.eclipse.org/equinox/framework/"
+)

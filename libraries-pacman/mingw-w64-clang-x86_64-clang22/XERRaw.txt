@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-clang22"
+"deps" -> { "mingw-w64-clang-x86_64-llvm22"; "mingw-w64-clang-x86_64-compiler-rt22"; "mingw-w64-clang-x86_64-lld"; "mingw-w64-clang-x86_64-crt"; "mingw-w64-clang-x86_64-headers"; "mingw-w64-clang-x86_64-winpthreads" }
+"mode" -> "pacman"
+"version" -> "22.1.8-3"
+"url" -> "https://clang.llvm.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmaven-compiler-plugin-java"
+"deps" -> { "libmaven-shared-incremental-java"; "libmaven-shared-utils-java"; "libmaven3-core-java"; "libplexus-compiler-java"; "libplexus-languages-java" }
+"mode" -> "apt"
+"version" -> "3.8.1-4"
+"url" -> "https://maven.apache.org/plugins/maven-compiler-plugin/"
+)

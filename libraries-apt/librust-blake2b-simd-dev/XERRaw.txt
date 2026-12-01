@@ -1,0 +1,6 @@
+(
+"target" -> "librust-blake2b-simd-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.0-1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjgrapht0.6-java"
+"deps" -> { "libjgraph-java" }
+"mode" -> "apt"
+"version" -> "0.6.0-12"
+"url" -> "http://jgrapht.sourceforge.net/"
+)

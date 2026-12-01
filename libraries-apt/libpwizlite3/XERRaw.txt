@@ -1,0 +1,7 @@
+(
+"target" -> "libpwizlite3"
+"deps" -> { "libboost-chrono1.74.0"; "libboost-filesystem1.74.0"; "libboost-iostreams1.74.0"; "libboost-thread1.74.0"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.0.3-1build1"
+"url" -> "https://salsa.debian.org/debichem-team/libpwizlite"
+)

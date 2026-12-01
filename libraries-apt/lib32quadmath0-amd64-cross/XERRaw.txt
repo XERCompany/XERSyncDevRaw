@@ -1,0 +1,7 @@
+(
+"target" -> "lib32quadmath0-amd64-cross"
+"deps" -> { "libc6-i386-amd64-cross" }
+"mode" -> "apt"
+"version" -> "12-20220222-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

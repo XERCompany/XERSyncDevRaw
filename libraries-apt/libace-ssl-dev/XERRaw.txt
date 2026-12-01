@@ -1,0 +1,7 @@
+(
+"target" -> "libace-ssl-dev"
+"deps" -> { "libace-ssl-7.0.6"; "libace-dev"; "libssl-dev" }
+"mode" -> "apt"
+"version" -> "7.0.6+dfsg-2"
+"url" -> "https://www.dre.vanderbilt.edu/~schmidt/ACE.html"
+)

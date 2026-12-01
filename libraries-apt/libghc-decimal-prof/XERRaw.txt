@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-decimal-prof"
+"deps" -> { "libghc-decimal-dev" }
+"mode" -> "apt"
+"version" -> "0.5.1-3build2"
+"url" -> "https://github.com/PaulJohnson/Haskell-Decimal"
+)

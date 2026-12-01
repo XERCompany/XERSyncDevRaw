@@ -1,0 +1,7 @@
+(
+"target" -> "libopennlp-maxent-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.0.0+ds-2"
+"url" -> "https://sourceforge.net/projects/maxent/"
+)

@@ -1,0 +1,6 @@
+(
+"target" -> "libapache2-mod-auth-kerb"
+"deps" -> { "libc6"; "libcom-err2"; "libgssapi-krb5-2"; "libkrb5-3" }
+"mode" -> "apt"
+"version" -> "5.4-2.5"
+)

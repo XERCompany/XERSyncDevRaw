@@ -1,0 +1,7 @@
+(
+"target" -> "libjam-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.git20180106.740247a+dfsg-1"
+"url" -> "https://github.com/rambaut/jam-lib"
+)

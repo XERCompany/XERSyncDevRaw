@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-utf8-string-prof"
+"deps" -> { "libghc-utf8-string-dev" }
+"mode" -> "apt"
+"version" -> "1.0.1.1-9build2"
+"url" -> "https://github.com/glguy/utf8-string/"
+)

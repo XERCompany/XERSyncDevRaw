@@ -1,0 +1,7 @@
+(
+"target" -> "libautobox-list-util-perl"
+"deps" -> { "libautobox-perl" }
+"mode" -> "apt"
+"version" -> "20090629-3.1"
+"url" -> "https://metacpan.org/release/autobox-List-Util"
+)

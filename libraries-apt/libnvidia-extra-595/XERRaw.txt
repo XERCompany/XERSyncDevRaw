@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-extra-595"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "595.99.02-0ubuntu0.22.04.1"
+"url" -> "http://www.nvidia.com"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-moment"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.29.1+ds-3"
+"url" -> "https://github.com/moment/moment"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl-pango1"
+"deps" -> { "libc6"; "libglib2.0-0"; "libpango-1.0-0"; "libpangoft2-1.0-0"; "libsdl1.2debian" }
+"mode" -> "apt"
+"version" -> "0.1.2-8"
+"url" -> "http://sdlpango.sourceforge.net/"
+)

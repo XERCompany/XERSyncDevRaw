@@ -1,0 +1,7 @@
+(
+"target" -> "libhtmlcleaner-java"
+"deps" -> { "libjdom2-java" }
+"mode" -> "apt"
+"version" -> "2.24-1"
+"url" -> "http://htmlcleaner.sourceforge.net/"
+)

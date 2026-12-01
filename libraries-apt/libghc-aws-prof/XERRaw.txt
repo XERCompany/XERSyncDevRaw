@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-aws-prof"
+"deps" -> { "libghc-aws-dev" }
+"mode" -> "apt"
+"version" -> "0.22-1build5"
+"url" -> "https://github.com/aristidb/aws"
+)

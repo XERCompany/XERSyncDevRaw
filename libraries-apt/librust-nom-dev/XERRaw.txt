@@ -1,0 +1,6 @@
+(
+"target" -> "librust-nom-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "5.0.1-4"
+)

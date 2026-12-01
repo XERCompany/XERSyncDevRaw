@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5purpose-bin"
+"deps" -> { "libaccounts-qt5-1"; "libc6"; "libkaccounts2"; "libkf5coreaddons5"; "libkf5i18n5"; "libkf5kiocore5"; "libkf5kiogui5"; "libkf5kiowidgets5"; "libkf5notifications5"; "libkf5purpose5"; "libkf5service-bin"; "libkf5service5"; "libqt5core5a"; "libqt5gui5"; "libqt5network5"; "libqt5widgets5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/purpose"
+)

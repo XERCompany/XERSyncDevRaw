@@ -1,0 +1,7 @@
+(
+"target" -> "libpaps0"
+"deps" -> { "libc6"; "libfreetype6"; "libglib2.0-0"; "libpango-1.0-0"; "libpangoft2-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.6.8-7.1"
+"url" -> "http://paps.sourceforge.net/"
+)

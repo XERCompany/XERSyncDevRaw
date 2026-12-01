@@ -1,0 +1,7 @@
+(
+"target" -> "libbdd-dev"
+"deps" -> { "libbdd0c2"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "2.4-11build1"
+"url" -> "http://buddy.sourceforge.net"
+)

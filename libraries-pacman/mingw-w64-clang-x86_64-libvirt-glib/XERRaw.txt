@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libvirt-glib"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-libvirt" }
+"mode" -> "pacman"
+"version" -> "5.0.0-6"
+"url" -> "https://libvirt.org/"
+)

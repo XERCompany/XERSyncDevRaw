@@ -1,0 +1,7 @@
+(
+"target" -> "libtext-aspell-perl"
+"deps" -> { "libaspell15"; "libc6" }
+"mode" -> "apt"
+"version" -> "0.09-2build3"
+"url" -> "https://metacpan.org/pod/Text::Aspell"
+)

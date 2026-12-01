@@ -1,0 +1,7 @@
+(
+"target" -> "libsnpeff-java"
+"deps" -> { "libapfloat-java"; "libbiojava5-java"; "libcharts4j-java"; "libcommons-cli-java"; "libcommons-codec-java"; "libcommons-io-java"; "libcommons-math3-java"; "libdistlib-java"; "libfreemarker-java"; "libhtsjdk-java"; "libjaxb-api-java"; "libtrove3-java" }
+"mode" -> "apt"
+"version" -> "5.1+dfsg-2"
+"url" -> "https://pcingola.github.io/SnpEff/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-monad-memo-prof"
+"deps" -> { "libghc-monad-memo-dev" }
+"mode" -> "apt"
+"version" -> "0.5.1-1build2"
+"url" -> "https://github.com/EduardSergeev/monad-memo"
+)

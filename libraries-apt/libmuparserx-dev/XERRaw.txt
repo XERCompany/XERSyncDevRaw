@@ -1,0 +1,7 @@
+(
+"target" -> "libmuparserx-dev"
+"deps" -> { "libmuparserx4.0.8" }
+"mode" -> "apt"
+"version" -> "4.0.8+dfsg-2"
+"url" -> "https://beltoforion.de/en/muparserx/"
+)

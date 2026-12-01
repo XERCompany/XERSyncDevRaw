@@ -1,0 +1,7 @@
+(
+"target" -> "libanalitza8"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libqt5xml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu2"
+"url" -> "https://api.kde.org/stable/kdeedu-apidocs/analitza/html/"
+)

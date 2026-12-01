@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-ldf-perl"
+"deps" -> { "libcache-lru-perl"; "libclone-perl"; "libdata-compare-perl"; "libhttp-message-perl"; "libjson-perl"; "liblog-any-perl"; "liblwp-useragent-chicaching-perl"; "libmoo-perl"; "librdf-ns-perl"; "librdf-query-perl"; "librdf-trine-perl"; "libthrowable-perl"; "liburi-perl"; "liburi-template-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.25.1-1"
+"url" -> "https://github.com/phochste/RDF-LDF"
+)

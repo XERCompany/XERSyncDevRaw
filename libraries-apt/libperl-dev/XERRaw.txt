@@ -1,0 +1,7 @@
+(
+"target" -> "libperl-dev"
+"deps" -> { "libperl5.34"; "libc6-dev" }
+"mode" -> "apt"
+"version" -> "5.34.0-3ubuntu1.10"
+"url" -> "http://dev.perl.org/perl5/"
+)

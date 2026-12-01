@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libmpcdec"
+"deps" -> { "mingw-w64-clang-x86_64-libreplaygain"; "mingw-w64-clang-x86_64-libcue" }
+"mode" -> "pacman"
+"version" -> "1~0.1+r475-2"
+"url" -> "https://musepack.net/"
+)

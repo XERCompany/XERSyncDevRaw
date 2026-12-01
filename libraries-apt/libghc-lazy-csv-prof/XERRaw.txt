@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-lazy-csv-prof"
+"deps" -> { "libghc-lazy-csv-dev" }
+"mode" -> "apt"
+"version" -> "0.5.1-4build3.1"
+"url" -> "http://code.haskell.org/lazy-csv"
+)

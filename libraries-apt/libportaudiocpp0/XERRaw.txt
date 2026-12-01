@@ -1,0 +1,7 @@
+(
+"target" -> "libportaudiocpp0"
+"deps" -> { "libc6"; "libgcc-s1"; "libportaudio2"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "19.6.0-1.1"
+"url" -> "http://www.portaudio.com/"
+)

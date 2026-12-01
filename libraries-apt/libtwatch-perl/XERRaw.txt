@@ -1,0 +1,7 @@
+(
+"target" -> "libtwatch-perl"
+"deps" -> { "libxml-simple-perl"; "libwww-mechanize-perl"; "libmime-lite-perl"; "libhtml-tree-perl"; "libhtml-treebuilder-xpath-perl"; "libmime-tools-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.0.7-1.1"
+"url" -> "http://twatch.rshadow.ru/"
+)

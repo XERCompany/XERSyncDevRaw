@@ -1,0 +1,7 @@
+(
+"target" -> "libfcgi-engine-perl"
+"deps" -> { "libcgi-simple-perl"; "libclass-load-perl"; "libconfig-any-perl"; "libdeclare-constraints-simple-perl"; "libfcgi-perl"; "libmoose-perl"; "libmoosex-daemonize-perl"; "libmoosex-getopt-perl"; "libmoosex-nonmoose-perl"; "libmoosex-types-path-class-perl" }
+"mode" -> "apt"
+"version" -> "0.22-1.1"
+"url" -> "https://metacpan.org/release/FCGI-Engine"
+)

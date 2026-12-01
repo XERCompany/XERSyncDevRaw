@@ -1,0 +1,6 @@
+(
+"target" -> "librust-c2-chacha+rustcrypto-api-dev"
+"deps" -> { "librust-c2-chacha-dev" }
+"mode" -> "apt"
+"version" -> "0.2.2-1"
+)

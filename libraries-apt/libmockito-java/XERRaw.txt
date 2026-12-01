@@ -1,0 +1,7 @@
+(
+"target" -> "libmockito-java"
+"deps" -> { "libhamcrest-java"; "libbyte-buddy-java"; "libobjenesis-java" }
+"mode" -> "apt"
+"version" -> "2.23.0-1"
+"url" -> "http://mockito.org/"
+)

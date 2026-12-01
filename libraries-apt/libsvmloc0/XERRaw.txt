@@ -1,0 +1,7 @@
+(
+"target" -> "libsvmloc0"
+"deps" -> { "libsvm3"; "libc6"; "libgcc-s1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.0+dfsg-5"
+"url" -> "https://www.psort.org/"
+)

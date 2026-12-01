@@ -1,0 +1,7 @@
+(
+"target" -> "libaudio-mixer-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.7-8build1"
+"url" -> "https://metacpan.org/release/Audio-Mixer"
+)

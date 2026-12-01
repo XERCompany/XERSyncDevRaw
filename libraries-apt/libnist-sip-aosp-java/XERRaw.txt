@@ -1,0 +1,7 @@
+(
+"target" -> "libnist-sip-aosp-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "9.0.0+r35-1.1"
+"url" -> "https://android.googlesource.com/platform/external/nist-sip"
+)

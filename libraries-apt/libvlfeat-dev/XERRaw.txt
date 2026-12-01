@@ -1,0 +1,7 @@
+(
+"target" -> "libvlfeat-dev"
+"deps" -> { "libvlfeat1" }
+"mode" -> "apt"
+"version" -> "0.9.21+dfsg0-7build1"
+"url" -> "http://www.vlfeat.org"
+)

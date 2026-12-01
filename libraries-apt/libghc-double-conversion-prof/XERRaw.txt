@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-double-conversion-prof"
+"deps" -> { "libghc-double-conversion-dev" }
+"mode" -> "apt"
+"version" -> "2.0.2.0+ds1-5build2"
+"url" -> "https://github.com/bos/double-conversion"
+)

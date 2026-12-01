@@ -1,0 +1,7 @@
+(
+"target" -> "libwfut-0.2-1"
+"deps" -> { "libc6"; "libcurl3-gnutls"; "libgcc-s1"; "libsigc++-2.0-0v5"; "libstdc++6"; "libtinyxml2.6.2v5" }
+"mode" -> "apt"
+"version" -> "0.2.3-8build1"
+"url" -> "https://www.worldforge.org/"
+)

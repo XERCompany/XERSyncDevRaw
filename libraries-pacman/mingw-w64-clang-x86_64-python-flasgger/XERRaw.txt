@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-flasgger"
+"deps" -> { "mingw-w64-clang-x86_64-python-flask"; "mingw-w64-clang-x86_64-python-jsonschema"; "mingw-w64-clang-x86_64-python-mistune"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-six"; "mingw-w64-clang-x86_64-python-werkzeug"; "mingw-w64-clang-x86_64-python-yaml" }
+"mode" -> "pacman"
+"version" -> "0.9.7.1-3"
+"url" -> "https://github.com/flasgger/flasgger"
+)

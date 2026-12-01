@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5kjs-dev"
+"deps" -> { "libkf5js5"; "libkf5jsapi5"; "libpcre3-dev"; "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kjs"
+)

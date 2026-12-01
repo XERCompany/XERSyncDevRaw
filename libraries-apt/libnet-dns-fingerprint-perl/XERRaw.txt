@@ -1,0 +1,7 @@
+(
+"target" -> "libnet-dns-fingerprint-perl"
+"deps" -> { "libnet-dns-perl" }
+"mode" -> "apt"
+"version" -> "20190131-1.1"
+"url" -> "https://github.com/kirei/fpdns"
+)

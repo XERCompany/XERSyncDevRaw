@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-monoid-subclasses-prof"
+"deps" -> { "libghc-monoid-subclasses-dev" }
+"mode" -> "apt"
+"version" -> "1.0.1-1build2"
+"url" -> "https://github.com/blamario/monoid-subclasses/"
+)

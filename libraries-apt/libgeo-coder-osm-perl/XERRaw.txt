@@ -1,0 +1,7 @@
+(
+"target" -> "libgeo-coder-osm-perl"
+"deps" -> { "libjson-perl"; "liburi-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "0.03-3"
+"url" -> "https://metacpan.org/release/Geo-Coder-OSM"
+)

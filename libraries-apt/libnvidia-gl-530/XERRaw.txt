@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-gl-530"
+"deps" -> { "libnvidia-gl-535" }
+"mode" -> "apt"
+"version" -> "535.309.01-0ubuntu0.22.04.2"
+"url" -> "http://www.nvidia.com"
+)

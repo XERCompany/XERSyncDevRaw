@@ -1,0 +1,7 @@
+(
+"target" -> "libmrpt-ros1bridge-dev"
+"deps" -> { "libmrpt-ros1bridge2.4"; "libmrpt-maps-dev"; "libgeometry-msgs-dev"; "libroscpp-dev"; "libsensor-msgs-dev"; "libstereo-msgs-dev"; "libtf2-msgs-dev"; "librosbag-storage-dev"; "libcv-bridge-dev"; "libtf2-dev" }
+"mode" -> "apt"
+"version" -> "1:2.4.2+ds-2"
+"url" -> "https://www.mrpt.org/"
+)

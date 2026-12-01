@@ -1,0 +1,7 @@
+(
+"target" -> "libzltext-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.12.10dfsg2-6"
+"url" -> "http://www.fbreader.org/"
+)

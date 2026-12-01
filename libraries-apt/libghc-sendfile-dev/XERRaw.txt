@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-sendfile-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.7.11.1-2build2"
+"url" -> "http://hub.darcs.net/stepcut/sendfile"
+)

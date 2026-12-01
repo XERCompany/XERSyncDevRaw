@@ -1,0 +1,7 @@
+(
+"target" -> "libballoontip-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2008.11.14-0ubuntu2"
+"url" -> "https://balloontip.dev.java.net/"
+)

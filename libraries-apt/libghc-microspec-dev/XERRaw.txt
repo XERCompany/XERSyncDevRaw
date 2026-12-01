@@ -1,0 +1,6 @@
+(
+"target" -> "libghc-microspec-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.2.1.3-3build4"
+)

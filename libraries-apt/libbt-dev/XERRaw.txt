@@ -1,0 +1,7 @@
+(
+"target" -> "libbt-dev"
+"deps" -> { "libbt0"; "libxft-dev"; "libxt-dev" }
+"mode" -> "apt"
+"version" -> "0.70.1-38"
+"url" -> "https://sourceforge.net/projects/blackboxwm/"
+)

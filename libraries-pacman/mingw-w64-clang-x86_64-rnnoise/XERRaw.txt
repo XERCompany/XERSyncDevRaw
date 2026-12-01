@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-rnnoise"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.2-2"
+"url" -> "https://gitlab.xiph.org/xiph/rnnoise"
+)

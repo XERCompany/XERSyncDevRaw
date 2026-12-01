@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-sink-test"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.2-4"
+"url" -> "https://github.com/ded/sink-test"
+)

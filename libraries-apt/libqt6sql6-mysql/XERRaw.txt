@@ -1,0 +1,7 @@
+(
+"target" -> "libqt6sql6-mysql"
+"deps" -> { "libc6"; "libmysqlclient21"; "libqt6core6"; "libqt6sql6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "6.2.4+dfsg-2ubuntu1"
+"url" -> "https://www.qt.io/developers/"
+)

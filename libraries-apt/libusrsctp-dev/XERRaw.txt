@@ -1,0 +1,7 @@
+(
+"target" -> "libusrsctp-dev"
+"deps" -> { "libusrsctp2" }
+"mode" -> "apt"
+"version" -> "0.9.5.0-2"
+"url" -> "https://github.com/sctplab/usrsctp"
+)

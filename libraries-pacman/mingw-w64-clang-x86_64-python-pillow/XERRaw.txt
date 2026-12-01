@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-pillow"
+"deps" -> { "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-lcms2"; "mingw-w64-clang-x86_64-libavif"; "mingw-w64-clang-x86_64-libimagequant"; "mingw-w64-clang-x86_64-libraqm"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-libwebp"; "mingw-w64-clang-x86_64-openjpeg2"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "13.0.0-1"
+"url" -> "https://github.com/python-pillow/Pillow/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-element-library-perl"
+"deps" -> { "libarray-group-perl"; "libdata-rmap-perl"; "libhtml-fillinform-perl"; "libhtml-tree-perl"; "liblist-moreutils-perl"; "liblist-rotation-cycle-perl"; "libparams-validate-perl"; "libscalar-listify-perl" }
+"mode" -> "apt"
+"version" -> "5.220000-1"
+"url" -> "https://metacpan.org/release/HTML-Element-Library"
+)

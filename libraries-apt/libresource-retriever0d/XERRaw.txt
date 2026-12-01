@@ -1,0 +1,7 @@
+(
+"target" -> "libresource-retriever0d"
+"deps" -> { "libc6"; "libcurl4"; "libgcc-s1"; "librosconsole3d"; "libroslib0d"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.12.7-2"
+"url" -> "https://wiki.ros.org/resource_retriever"
+)

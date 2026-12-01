@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-mmagic-xs-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.09008-4build1"
+"url" -> "https://metacpan.org/release/File-MMagic-XS"
+)

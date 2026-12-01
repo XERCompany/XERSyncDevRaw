@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-htpasswd-perl"
+"deps" -> { "libcrypt-passwdmd5-perl" }
+"mode" -> "apt"
+"version" -> "1.9-1"
+"url" -> "https://metacpan.org/release/Apache-Htpasswd"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libical3"
+"deps" -> { "libc6"; "libdb5.3"; "libgcc-s1"; "libglib2.0-0"; "libicu70"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.0.14-1build1"
+"url" -> "https://github.com/libical/libical"
+)

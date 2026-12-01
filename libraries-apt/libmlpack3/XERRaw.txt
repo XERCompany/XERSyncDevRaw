@@ -1,0 +1,7 @@
+(
+"target" -> "libmlpack3"
+"deps" -> { "libarmadillo10"; "libatomic1"; "libboost-serialization1.74.0"; "libboost-test1.74.0"; "libc6"; "libgcc-s1"; "libomp5-14"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.4.2-5ubuntu1"
+"url" -> "https://www.mlpack.org/"
+)

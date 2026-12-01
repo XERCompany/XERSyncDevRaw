@@ -1,0 +1,7 @@
+(
+"target" -> "libchipcard-tools"
+"deps" -> { "libc6"; "libchipcard6"; "libgcc-s1"; "libgwenhywfar79"; "libstdc++6"; "libchipcard-data" }
+"mode" -> "apt"
+"version" -> "5.1.6-1"
+"url" -> "https://www.aquamaniac.de/rdm/projects/libchipcard"
+)

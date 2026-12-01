@@ -1,0 +1,7 @@
+(
+"target" -> "libgdcm-dev"
+"deps" -> { "libgdcm3.0" }
+"mode" -> "apt"
+"version" -> "3.0.10-1build2"
+"url" -> "http://gdcm.sourceforge.net/"
+)

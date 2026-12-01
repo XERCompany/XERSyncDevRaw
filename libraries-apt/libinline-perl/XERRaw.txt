@@ -1,0 +1,7 @@
+(
+"target" -> "libinline-perl"
+"deps" -> { "libparse-recdescent-perl" }
+"mode" -> "apt"
+"version" -> "0.86-1"
+"url" -> "https://metacpan.org/release/Inline"
+)

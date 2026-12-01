@@ -1,0 +1,6 @@
+(
+"target" -> "libendless-0-0"
+"deps" -> { "libendless-0-common"; "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libjson-glib-1.0-0" }
+"mode" -> "apt"
+"version" -> "0~git20180727+ds-1.1"
+)

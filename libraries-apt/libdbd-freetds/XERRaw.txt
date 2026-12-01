@@ -1,0 +1,7 @@
+(
+"target" -> "libdbd-freetds"
+"deps" -> { "libc6"; "libct4"; "libdbi1" }
+"mode" -> "apt"
+"version" -> "0.9.0-10"
+"url" -> "http://libdbi.sourceforge.net/"
+)

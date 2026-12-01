@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-mapcache"
+"deps" -> { "libapr1"; "libaprutil1"; "libc6"; "libmapcache1" }
+"mode" -> "apt"
+"version" -> "1.12.0-1"
+"url" -> "http://www.mapserver.org/mapcache/"
+)

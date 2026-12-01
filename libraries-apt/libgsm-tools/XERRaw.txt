@@ -1,0 +1,7 @@
+(
+"target" -> "libgsm-tools"
+"deps" -> { "libc6"; "libgsm1" }
+"mode" -> "apt"
+"version" -> "1.0.19-1"
+"url" -> "http://www.quut.com/gsm/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-poe-client-tcp-perl"
+"deps" -> { "libpoe-perl" }
+"mode" -> "apt"
+"version" -> "1.26-1"
+"url" -> "https://metacpan.org/release/Test-POE-Client-TCP"
+)

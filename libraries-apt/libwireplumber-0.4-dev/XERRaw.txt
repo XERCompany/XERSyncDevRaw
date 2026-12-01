@@ -1,0 +1,7 @@
+(
+"target" -> "libwireplumber-0.4-dev"
+"deps" -> { "libwireplumber-0.4-0" }
+"mode" -> "apt"
+"version" -> "0.4.8-4"
+"url" -> "https://gitlab.freedesktop.org/pipewire/wireplumber"
+)

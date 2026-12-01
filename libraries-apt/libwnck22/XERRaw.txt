@@ -1,0 +1,7 @@
+(
+"target" -> "libwnck22"
+"deps" -> { "libatk1.0-0"; "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk2.0-0"; "libpango-1.0-0"; "libstartup-notification0"; "libx11-6"; "libxres1"; "libwnck-common" }
+"mode" -> "apt"
+"version" -> "1:2.30.7-5.1ubuntu2"
+"url" -> "https://developer.gnome.org/libwnck/2.30/"
+)

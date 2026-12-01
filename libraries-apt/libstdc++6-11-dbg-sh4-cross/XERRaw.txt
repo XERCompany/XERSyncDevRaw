@@ -1,0 +1,7 @@
+(
+"target" -> "libstdc++6-11-dbg-sh4-cross"
+"deps" -> { "libstdc++6-sh4-cross"; "libc6-sh4-cross"; "libgcc-s1-sh4-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-16ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

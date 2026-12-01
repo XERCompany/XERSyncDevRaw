@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-strict-prof"
+"deps" -> { "libghc-strict-dev" }
+"mode" -> "apt"
+"version" -> "0.3.2-16build2"
+"url" -> "http://www.cse.unsw.edu.au/~rl/code/strict.html"
+)

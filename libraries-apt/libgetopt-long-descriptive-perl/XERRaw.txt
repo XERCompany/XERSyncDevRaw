@@ -1,0 +1,7 @@
+(
+"target" -> "libgetopt-long-descriptive-perl"
+"deps" -> { "libio-stringy-perl"; "libparams-validate-perl"; "libsub-exporter-perl" }
+"mode" -> "apt"
+"version" -> "0.109-2"
+"url" -> "https://metacpan.org/release/Getopt-Long-Descriptive"
+)

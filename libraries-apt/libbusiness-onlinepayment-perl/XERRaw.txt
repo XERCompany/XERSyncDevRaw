@@ -1,0 +1,7 @@
+(
+"target" -> "libbusiness-onlinepayment-perl"
+"deps" -> { "libnet-https-any-perl"; "libtie-ixhash-perl" }
+"mode" -> "apt"
+"version" -> "3.05-1"
+"url" -> "http://perl.business/onlinepayment"
+)

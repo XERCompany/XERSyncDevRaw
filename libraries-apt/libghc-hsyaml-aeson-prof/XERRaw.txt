@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hsyaml-aeson-prof"
+"deps" -> { "libghc-hsyaml-aeson-dev" }
+"mode" -> "apt"
+"version" -> "0.2.0.0-2build4"
+"url" -> "https://hackage.haskell.org/package/HsYAML-aeson"
+)

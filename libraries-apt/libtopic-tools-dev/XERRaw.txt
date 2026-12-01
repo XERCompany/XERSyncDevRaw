@@ -1,0 +1,7 @@
+(
+"target" -> "libtopic-tools-dev"
+"deps" -> { "libtopic-tools2d"; "libroscpp-core-dev"; "librosconsole-dev"; "libroscpp-dev"; "libstd-msgs-dev" }
+"mode" -> "apt"
+"version" -> "1.15.14+ds-2build2"
+"url" -> "https://wiki.ros.org/ros_comm"
+)

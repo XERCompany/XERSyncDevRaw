@@ -1,0 +1,7 @@
+(
+"target" -> "libcrypt-openssl-dsa-perl"
+"deps" -> { "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "0.20-1build2"
+"url" -> "http://perl-openssl.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnb-platform-devel-java"
+"deps" -> { "libbindex-java"; "libjemmy2-java"; "libjnlp-servlet-java"; "libnb-platform18-java" }
+"mode" -> "apt"
+"version" -> "12.1-2"
+"url" -> "https://netbeans.org/"
+)

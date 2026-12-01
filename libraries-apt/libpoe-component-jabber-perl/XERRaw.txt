@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-jabber-perl"
+"deps" -> { "libauthen-sasl-perl"; "libpoe-perl"; "libpoe-filter-xml-perl"; "libpoe-component-sslify-perl"; "libpoe-component-pubsub-perl" }
+"mode" -> "apt"
+"version" -> "3.00-4.1"
+"url" -> "https://metacpan.org/release/POE-Component-Jabber"
+)

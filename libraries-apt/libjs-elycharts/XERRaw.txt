@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-elycharts"
+"deps" -> { "libjs-jquery"; "libjs-raphael" }
+"mode" -> "apt"
+"version" -> "2.1.5+ds-4"
+"url" -> "https://elycharts.com"
+)

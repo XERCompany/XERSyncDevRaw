@@ -1,0 +1,7 @@
+(
+"target" -> "libb-hooks-endofscope-perl"
+"deps" -> { "libmodule-implementation-perl"; "libsub-exporter-progressive-perl"; "libvariable-magic-perl" }
+"mode" -> "apt"
+"version" -> "0.25-1"
+"url" -> "https://metacpan.org/release/B-Hooks-EndOfScope"
+)

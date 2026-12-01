@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-oh-my-posh"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "33.4.0-1"
+"url" -> "https://ohmyposh.dev"
+)

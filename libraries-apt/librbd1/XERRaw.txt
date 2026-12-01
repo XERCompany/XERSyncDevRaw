@@ -1,0 +1,7 @@
+(
+"target" -> "librbd1"
+"deps" -> { "librados2"; "libaio1"; "libc6"; "libcryptsetup12"; "libgcc-s1"; "libnuma1"; "libpmem1"; "libpmemobj1"; "libssl3"; "libstdc++6"; "libuuid1" }
+"mode" -> "apt"
+"version" -> "17.2.9-0ubuntu0.22.04.4"
+"url" -> "http://ceph.com/"
+)

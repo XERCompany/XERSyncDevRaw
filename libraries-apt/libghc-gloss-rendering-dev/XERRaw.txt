@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-gloss-rendering-dev"
+"deps" -> { "libc6"; "libgl1"; "libglu1-mesa"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.13.1.1-2build3"
+"url" -> "https://hackage.haskell.org/package/gloss-rendering"
+)

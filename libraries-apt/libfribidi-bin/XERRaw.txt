@@ -1,0 +1,7 @@
+(
+"target" -> "libfribidi-bin"
+"deps" -> { "libc6"; "libfribidi0" }
+"mode" -> "apt"
+"version" -> "1.0.8-2ubuntu3"
+"url" -> "http://www.fribidi.org/"
+)

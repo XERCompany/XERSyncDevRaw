@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-bool-extras-prof"
+"deps" -> { "libghc-bool-extras-dev" }
+"mode" -> "apt"
+"version" -> "0.4.0-9build2"
+"url" -> "http://tom.lokhorst.eu/bool-extras"
+)

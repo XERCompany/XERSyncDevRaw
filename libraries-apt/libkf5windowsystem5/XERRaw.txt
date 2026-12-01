@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5windowsystem5"
+"deps" -> { "libkf5windowsystem-data"; "libc6"; "libqt5core5a"; "libqt5gui5"; "libqt5widgets5"; "libqt5x11extras5"; "libstdc++6"; "libx11-6"; "libxcb-keysyms1"; "libxcb-res0"; "libxcb1"; "libxfixes3" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kwindowsystem"
+)

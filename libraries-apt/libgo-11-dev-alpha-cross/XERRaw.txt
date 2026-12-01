@@ -1,0 +1,7 @@
+(
+"target" -> "libgo-11-dev-alpha-cross"
+"deps" -> { "libgcc-11-dev-alpha-cross"; "libgo19-alpha-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-16ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

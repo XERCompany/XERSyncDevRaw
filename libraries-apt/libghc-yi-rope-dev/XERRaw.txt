@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-yi-rope-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.11-3"
+"url" -> "http://hackage.haskell.org/package/yi-rope"
+)

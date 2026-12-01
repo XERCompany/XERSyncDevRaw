@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-action-serialize-data-serializer-perl"
+"deps" -> { "libcatalyst-action-rest-perl"; "libcatalyst-perl"; "libdata-serializer-perl"; "libmoose-perl"; "libnamespace-autoclean-perl" }
+"mode" -> "apt"
+"version" -> "1.08-2.1"
+"url" -> "https://metacpan.org/release/Catalyst-Action-Serialize-Data-Serializer/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmodule-install-copyright-perl"
+"deps" -> { "liblist-moreutils-perl"; "libmodule-install-rdf-perl"; "libmodule-install-contributors-perl"; "libmodule-manifest-perl"; "libmoox-struct-perl"; "libpath-class-perl"; "libsoftware-license-perl" }
+"mode" -> "apt"
+"version" -> "0.009-1.1"
+"url" -> "https://metacpan.org/release/Module-Install-Copyright"
+)

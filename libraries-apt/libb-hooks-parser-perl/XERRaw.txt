@@ -1,0 +1,7 @@
+(
+"target" -> "libb-hooks-parser-perl"
+"deps" -> { "libc6"; "libb-hooks-op-check-perl" }
+"mode" -> "apt"
+"version" -> "0.21-1build3"
+"url" -> "https://metacpan.org/release/B-Hooks-Parser"
+)

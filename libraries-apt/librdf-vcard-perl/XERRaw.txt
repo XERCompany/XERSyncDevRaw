@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-vcard-perl"
+"deps" -> { "librdf-trine-perl"; "librdf-trinex-functions-perl"; "libtext-vfile-asdata-perl"; "liburi-perl"; "libxml-libxml-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "0.012-1.1"
+"url" -> "https://metacpan.org/release/RDF-vCard"
+)

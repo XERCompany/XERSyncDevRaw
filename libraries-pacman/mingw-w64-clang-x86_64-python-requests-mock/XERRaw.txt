@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-requests-mock"
+"deps" -> { "mingw-w64-clang-x86_64-python-six"; "mingw-w64-clang-x86_64-python-requests" }
+"mode" -> "pacman"
+"version" -> "1.12.1-3"
+"url" -> "https://requests-mock.readthedocs.io/"
+)

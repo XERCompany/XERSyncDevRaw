@@ -1,0 +1,6 @@
+(
+"target" -> "libcogl-pango-dev"
+"deps" -> { "libcairo2-dev"; "libcogl-dev"; "libcogl-pango20"; "libdrm-dev"; "libgdk-pixbuf-2.0-dev"; "libglib2.0-dev"; "libpango1.0-dev"; "libx11-dev"; "libxcomposite-dev"; "libxdamage-dev"; "libxext-dev"; "libxfixes-dev" }
+"mode" -> "apt"
+"version" -> "1.22.8-3build1"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libeffcee0"
+"deps" -> { "libc6"; "libgcc-s1"; "libre2-9"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2019.1-1build1"
+"url" -> "https://github.com/google/effcee"
+)

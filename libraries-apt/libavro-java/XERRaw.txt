@@ -1,0 +1,7 @@
+(
+"target" -> "libavro-java"
+"deps" -> { "libjackson-json-java"; "libparanamer-java"; "libsnappy-java"; "libcommons-compress-java"; "libxz-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "1.8.2-1"
+"url" -> "http://avro.apache.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hspec-attoparsec-prof"
+"deps" -> { "libghc-hspec-attoparsec-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.2-7build2"
+"url" -> "http://github.com/alpmestan/hspec-attoparsec"
+)

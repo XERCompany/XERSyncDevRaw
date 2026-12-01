@@ -1,0 +1,7 @@
+(
+"target" -> "libcgal-ipelets"
+"deps" -> { "libcgal-dev"; "libc6"; "libgcc-s1"; "libgmp10"; "libipe7.2.24"; "libmpfr6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.4-1"
+"url" -> "http://www.cgal.org/"
+)

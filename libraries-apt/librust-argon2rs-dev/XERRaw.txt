@@ -1,0 +1,6 @@
+(
+"target" -> "librust-argon2rs-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.2.5-2"
+)

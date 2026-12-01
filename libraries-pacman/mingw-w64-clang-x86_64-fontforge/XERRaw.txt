@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-fontforge"
+"deps" -> { "mingw-w64-clang-x86_64-cairo"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-gettext-runtime"; "mingw-w64-clang-x86_64-giflib"; "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-gtkmm3"; "mingw-w64-clang-x86_64-libiconv"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libspiro"; "mingw-w64-clang-x86_64-libtiff"; "mingw-w64-clang-x86_64-libxml2"; "mingw-w64-clang-x86_64-pango"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-readline"; "mingw-w64-clang-x86_64-woff2"; "mingw-w64-clang-x86_64-zlib" }
+"mode" -> "pacman"
+"version" -> "20251009-3"
+"url" -> "https://fontforge.org/"
+)

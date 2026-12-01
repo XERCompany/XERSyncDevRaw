@@ -1,0 +1,7 @@
+(
+"target" -> "libwraster6"
+"deps" -> { "libc6"; "libgif7"; "libjpeg8"; "libmagickwand-6.q16-6"; "libpng16-16"; "libtiff5"; "libx11-6"; "libxext6"; "libxmu6"; "libxpm4" }
+"mode" -> "apt"
+"version" -> "0.95.9-3"
+"url" -> "https://www.windowmaker.org/"
+)

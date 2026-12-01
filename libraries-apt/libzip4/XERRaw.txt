@@ -1,0 +1,7 @@
+(
+"target" -> "libzip4"
+"deps" -> { "libbz2-1.0"; "libc6"; "libssl3" }
+"mode" -> "apt"
+"version" -> "1.7.3-1ubuntu2"
+"url" -> "https://libzip.org"
+)

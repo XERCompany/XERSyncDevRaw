@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5serialport5"
+"deps" -> { "libc6"; "libqt5core5a"; "libstdc++6"; "libudev1" }
+"mode" -> "apt"
+"version" -> "5.15.3-1"
+"url" -> "https://doc.qt.io/qt-5/qtserialport-index.html"
+)

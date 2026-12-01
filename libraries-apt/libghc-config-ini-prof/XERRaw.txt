@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-config-ini-prof"
+"deps" -> { "libghc-config-ini-dev" }
+"mode" -> "apt"
+"version" -> "0.2.4.0-5build2"
+"url" -> "https://github.com/aisamanra/config-ini"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libvoikko1"
+"deps" -> { "libc6"; "libgcc-s1"; "libhfstospell11"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4.3.1-1build1"
+"url" -> "http://voikko.puimula.org/"
+)

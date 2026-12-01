@@ -1,0 +1,6 @@
+(
+"target" -> "libxrandr2"
+"deps" -> { "libc6"; "libx11-6"; "libxext6"; "libxrender1" }
+"mode" -> "apt"
+"version" -> "2:1.5.2-1build1"
+)

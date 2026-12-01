@@ -1,0 +1,7 @@
+(
+"target" -> "libksba-dev"
+"deps" -> { "libksba8" }
+"mode" -> "apt"
+"version" -> "1.6.0-2ubuntu0.2"
+"url" -> "https://www.gnupg.org/related_software/libksba/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnitrokey3"
+"deps" -> { "libc6"; "libgcc-s1"; "libhidapi-libusb0"; "libstdc++6"; "libnitrokey-common" }
+"mode" -> "apt"
+"version" -> "3.6-1"
+"url" -> "https://github.com/Nitrokey/libnitrokey"
+)

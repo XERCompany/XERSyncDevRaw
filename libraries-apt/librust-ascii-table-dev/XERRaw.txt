@@ -1,0 +1,7 @@
+(
+"target" -> "librust-ascii-table-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0.0-2"
+"url" -> "https://gitlab.com/d5b4b2/ascii-table"
+)

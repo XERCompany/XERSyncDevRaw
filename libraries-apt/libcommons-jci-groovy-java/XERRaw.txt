@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-jci-groovy-java"
+"deps" -> { "libcommons-jci-java" }
+"mode" -> "apt"
+"version" -> "1.1-6"
+"url" -> "http://commons.apache.org/jci/"
+)

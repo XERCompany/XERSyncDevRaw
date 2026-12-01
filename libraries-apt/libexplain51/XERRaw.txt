@@ -1,0 +1,7 @@
+(
+"target" -> "libexplain51"
+"deps" -> { "libacl1"; "libc6"; "libcap2" }
+"mode" -> "apt"
+"version" -> "1.4.D001-12"
+"url" -> "http://libexplain.sourceforge.net/"
+)

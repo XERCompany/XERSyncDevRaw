@@ -1,0 +1,7 @@
+(
+"target" -> "libintelrdfpmath-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.0u2-4"
+"url" -> "https://software.intel.com/en-us/articles/intel-decimal-floating-point-math-library"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgm2-11-dev-sparc64-cross"
+"deps" -> { "libgm2-17-sparc64-cross" }
+"mode" -> "apt"
+"version" -> "11.2.0-16ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

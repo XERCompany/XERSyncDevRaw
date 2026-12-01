@@ -1,0 +1,6 @@
+(
+"target" -> "librust-libdbus-sys-dev"
+"deps" -> { "libdbus-1-dev" }
+"mode" -> "apt"
+"version" -> "0.2.1-1"
+)

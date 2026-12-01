@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-tagstream-conduit-dev"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "0.5.6-1build4"
+"url" -> "https://github.com/yihuang/tagstream-conduit"
+)

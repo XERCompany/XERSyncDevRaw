@@ -1,0 +1,7 @@
+(
+"target" -> "librust-alacritty-config-derive-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.0-2"
+"url" -> "https://github.com/alacritty/alacritty"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libtelnet2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.21-5"
+"url" -> "https://github.com/seanmiddleditch/libtelnet"
+)

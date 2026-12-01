@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5i18nlocaledata5"
+"deps" -> { "libc6"; "libkf5i18n5"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu2"
+"url" -> "https://invent.kde.org/frameworks/ki18n"
+)

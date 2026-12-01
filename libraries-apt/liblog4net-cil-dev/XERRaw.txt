@@ -1,0 +1,7 @@
+(
+"target" -> "liblog4net-cil-dev"
+"deps" -> { "liblog4net1.2-cil" }
+"mode" -> "apt"
+"version" -> "1.2.10+dfsg-8"
+"url" -> "http://logging.apache.org/log4net/"
+)

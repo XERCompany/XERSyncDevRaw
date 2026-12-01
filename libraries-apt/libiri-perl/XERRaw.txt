@@ -1,0 +1,7 @@
+(
+"target" -> "libiri-perl"
+"deps" -> { "libmoo-perl"; "libmoox-handlesvia-perl"; "libtry-tiny-perl"; "libtype-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.011-1"
+"url" -> "https://metacpan.org/release/IRI"
+)

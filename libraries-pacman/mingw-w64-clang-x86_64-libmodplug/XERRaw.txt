@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libmodplug"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "0.8.9.2-1"
+"url" -> "https://modplug-xmms.sourceforge.io/"
+)

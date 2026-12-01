@@ -1,0 +1,7 @@
+(
+"target" -> "libmail-java"
+"deps" -> { "libactivation-java" }
+"mode" -> "apt"
+"version" -> "1.6.5-1"
+"url" -> "http://javamail.java.net"
+)

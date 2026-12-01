@@ -1,0 +1,7 @@
+(
+"target" -> "libtest-spelling-perl"
+"deps" -> { "libipc-run3-perl"; "libpod-spell-perl" }
+"mode" -> "apt"
+"version" -> "0.25-2"
+"url" -> "https://metacpan.org/release/Test-Spelling"
+)

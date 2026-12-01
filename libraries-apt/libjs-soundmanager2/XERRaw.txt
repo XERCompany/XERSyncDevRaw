@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-soundmanager2"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.97a.20150601+dfsg2-2"
+"url" -> "http://www.schillmania.com/projects/soundmanager2/"
+)

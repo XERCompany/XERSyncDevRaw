@@ -1,0 +1,7 @@
+(
+"target" -> "libscala-tools-sbinary-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.4.2-on-scala-2.11.0~M5-1"
+"url" -> "http://www.scala-sbt.org"
+)

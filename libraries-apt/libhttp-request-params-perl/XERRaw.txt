@@ -1,0 +1,7 @@
+(
+"target" -> "libhttp-request-params-perl"
+"deps" -> { "libcgi-pm-perl"; "libclass-accessor-perl"; "libemail-mime-perl"; "libemail-mime-contenttype-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.02-1"
+"url" -> "https://metacpan.org/release/HTTP-Request-Params"
+)

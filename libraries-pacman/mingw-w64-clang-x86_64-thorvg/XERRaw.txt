@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-thorvg"
+"deps" -> { "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libwebp" }
+"mode" -> "pacman"
+"version" -> "1.1.4-1"
+"url" -> "https://www.thorvg.org/"
+)

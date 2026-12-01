@@ -1,0 +1,7 @@
+(
+"target" -> "libpopt-dev"
+"deps" -> { "libc6-dev"; "libpopt0" }
+"mode" -> "apt"
+"version" -> "1.18-3build1"
+"url" -> "https://github.com/rpm-software-management/popt"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libgcc-s2-m68k-cross"
+"deps" -> { "libc6-m68k-cross" }
+"mode" -> "apt"
+"version" -> "12-20220302-1ubuntu1cross1"
+"url" -> "http://gcc.gnu.org/"
+)

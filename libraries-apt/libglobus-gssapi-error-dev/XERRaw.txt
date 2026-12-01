@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-gssapi-error-dev"
+"deps" -> { "libglobus-gssapi-error2"; "libglobus-common-dev"; "libglobus-gss-assist-dev"; "libglobus-gssapi-gsi-dev" }
+"mode" -> "apt"
+"version" -> "6.2-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

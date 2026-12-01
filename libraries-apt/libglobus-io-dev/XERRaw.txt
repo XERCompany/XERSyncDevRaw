@@ -1,0 +1,7 @@
+(
+"target" -> "libglobus-io-dev"
+"deps" -> { "libglobus-io3"; "libglobus-common-dev"; "libglobus-xio-dev"; "libglobus-gss-assist-dev"; "libglobus-gssapi-gsi-dev"; "libglobus-xio-gsi-driver-dev"; "libglobus-gssapi-error-dev" }
+"mode" -> "apt"
+"version" -> "12.3-1"
+"url" -> "https://github.com/gridcf/gct/"
+)

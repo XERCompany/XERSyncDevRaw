@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-qt5-base"
+"deps" -> { "mingw-w64-clang-x86_64-dbus"; "mingw-w64-clang-x86_64-double-conversion"; "mingw-w64-clang-x86_64-fontconfig"; "mingw-w64-clang-x86_64-freetype"; "mingw-w64-clang-x86_64-harfbuzz"; "mingw-w64-clang-x86_64-icu"; "mingw-w64-clang-x86_64-libjpeg-turbo"; "mingw-w64-clang-x86_64-libpng"; "mingw-w64-clang-x86_64-md4c"; "mingw-w64-clang-x86_64-openssl"; "mingw-w64-clang-x86_64-pcre2"; "mingw-w64-clang-x86_64-sqlite"; "mingw-w64-clang-x86_64-zlib"; "mingw-w64-clang-x86_64-zstd" }
+"mode" -> "pacman"
+"version" -> "5.15.19+kde+r96-2"
+"url" -> "https://www.qt.io/"
+)

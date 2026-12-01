@@ -1,0 +1,7 @@
+(
+"target" -> "libcpdb-libs-backend-dev"
+"deps" -> { "libcpdb-libs-common1"; "libcpdb-libs-common-dev" }
+"mode" -> "apt"
+"version" -> "1.2.0-0ubuntu8"
+"url" -> "https://github.com/OpenPrinting/cpdb-libs"
+)

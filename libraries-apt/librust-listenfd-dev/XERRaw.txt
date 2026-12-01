@@ -1,0 +1,7 @@
+(
+"target" -> "librust-listenfd-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.3.3-2"
+"url" -> "https://github.com/mitsuhiko/rust-listenfd"
+)

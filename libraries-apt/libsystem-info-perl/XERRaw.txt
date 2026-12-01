@@ -1,0 +1,7 @@
+(
+"target" -> "libsystem-info-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.062-1"
+"url" -> "https://metacpan.org/release/System-Info"
+)

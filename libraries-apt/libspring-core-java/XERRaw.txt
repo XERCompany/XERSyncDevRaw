@@ -1,0 +1,7 @@
+(
+"target" -> "libspring-core-java"
+"deps" -> { "libactivation-java"; "libasm-java"; "libcommons-logging-java"; "libjaxb-api-java" }
+"mode" -> "apt"
+"version" -> "4.3.30-1"
+"url" -> "https://spring.io/projects/spring-framework"
+)

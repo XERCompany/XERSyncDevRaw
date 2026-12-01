@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-perl-encode-compat"
+"deps" -> { "mingw-w64-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "0.07-10"
+"url" -> "https://metacpan.org/dist/Encode-compat"
+)

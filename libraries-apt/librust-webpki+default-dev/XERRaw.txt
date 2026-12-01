@@ -1,0 +1,6 @@
+(
+"target" -> "librust-webpki+default-dev"
+"deps" -> { "librust-webpki-dev" }
+"mode" -> "apt"
+"version" -> "0.21.0-2"
+)

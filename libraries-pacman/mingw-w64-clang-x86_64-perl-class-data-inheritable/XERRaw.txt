@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-class-data-inheritable"
+"deps" -> { "mingw-w64-clang-x86_64-perl" }
+"mode" -> "pacman"
+"version" -> "0.10-2"
+"url" -> "https://metacpan.org/dist/Class-Data-Inheritable"
+)

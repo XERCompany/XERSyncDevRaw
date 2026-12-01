@@ -1,0 +1,7 @@
+(
+"target" -> "libpoe-component-irc-perl"
+"deps" -> { "libirc-utils-perl"; "libpoe-component-syndicator-perl"; "libpoe-filter-ircd-perl"; "libpoe-perl"; "libsocket-getaddrinfo-perl" }
+"mode" -> "apt"
+"version" -> "6.93+dfsg-1"
+"url" -> "https://metacpan.org/release/POE-Component-IRC"
+)

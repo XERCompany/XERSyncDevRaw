@@ -1,0 +1,7 @@
+(
+"target" -> "libslvs1-dev"
+"deps" -> { "libslvs1" }
+"mode" -> "apt"
+"version" -> "3.0.rc2+repack1-3"
+"url" -> "https://solvespace.com"
+)

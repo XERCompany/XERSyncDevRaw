@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5coreaddons-dev-bin"
+"deps" -> { "libc6"; "libgcc-s1"; "libqt5core5a"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "5.92.0-0ubuntu1"
+"url" -> "https://invent.kde.org/frameworks/kcoreaddons"
+)

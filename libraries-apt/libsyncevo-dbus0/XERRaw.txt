@@ -1,0 +1,7 @@
+(
+"target" -> "libsyncevo-dbus0"
+"deps" -> { "libc6"; "libdbus-glib-1-2"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "2.0.0-3"
+"url" -> "https://www.syncevolution.org/"
+)

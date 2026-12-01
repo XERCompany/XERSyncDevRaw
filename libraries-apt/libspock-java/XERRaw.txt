@@ -1,0 +1,7 @@
+(
+"target" -> "libspock-java"
+"deps" -> { "libaopalliance-java"; "libasm-java"; "libcglib-nodep-java"; "libguice-java"; "libhamcrest-java"; "libobjenesis-java" }
+"mode" -> "apt"
+"version" -> "0.7-groovy-2.0-4"
+"url" -> "http://spockframework.org"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmarc-spec-perl"
+"deps" -> { "libconst-fast-perl"; "libmoo-perl"; "libnamespace-clean-perl" }
+"mode" -> "apt"
+"version" -> "2.0.3-1"
+"url" -> "https://metacpan.org/release/MARC-Spec"
+)

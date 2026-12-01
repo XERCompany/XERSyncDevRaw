@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-unliftio-core-prof"
+"deps" -> { "libghc-unliftio-core-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2.0-3build2"
+"url" -> "https://github.com/fpco/unliftio/tree/master/unliftio-core#readme"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblibreofficekitgtk"
+"deps" -> { "libreofficekit-data"; "libc6"; "libcairo2"; "libgcc-s1"; "libglib2.0-0"; "libgtk-3-0"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1:7.3.7-0ubuntu0.22.04.13"
+"url" -> "http://www.libreoffice.org"
+)

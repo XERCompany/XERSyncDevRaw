@@ -1,0 +1,7 @@
+(
+"target" -> "libplplot17"
+"deps" -> { "libc6"; "libcsirocsa0"; "libcsironn0"; "libfreetype6"; "libhpdf-2.3.0"; "libltdl7"; "libqsastime0"; "libshp2"; "libplplot-data" }
+"mode" -> "apt"
+"version" -> "5.15.0+dfsg-24build2"
+"url" -> "http://www.plplot.org"
+)

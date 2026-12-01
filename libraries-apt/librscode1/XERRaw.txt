@@ -1,0 +1,7 @@
+(
+"target" -> "librscode1"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.3-6"
+"url" -> "http://rscode.sourceforge.net"
+)

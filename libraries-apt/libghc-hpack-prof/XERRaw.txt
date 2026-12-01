@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-hpack-prof"
+"deps" -> { "libghc-hpack-dev" }
+"mode" -> "apt"
+"version" -> "0.34.2-1build2"
+"url" -> "https://github.com/sol/hpack#readme"
+)

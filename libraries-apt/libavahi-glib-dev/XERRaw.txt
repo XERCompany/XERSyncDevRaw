@@ -1,0 +1,7 @@
+(
+"target" -> "libavahi-glib-dev"
+"deps" -> { "libavahi-glib1"; "libglib2.0-dev"; "libavahi-common-dev" }
+"mode" -> "apt"
+"version" -> "0.8-5ubuntu5.5"
+"url" -> "http://avahi.org/"
+)

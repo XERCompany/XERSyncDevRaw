@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-boolean-prof"
+"deps" -> { "libghc-boolean-dev" }
+"mode" -> "apt"
+"version" -> "0.2.4-4build2"
+"url" -> "http://hackage.haskell.org/package/Boolean"
+)

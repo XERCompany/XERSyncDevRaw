@@ -1,0 +1,7 @@
+(
+"target" -> "libmuscle-dev"
+"deps" -> { "libmuscle1" }
+"mode" -> "apt"
+"version" -> "3.7+4565-7ubuntu1"
+"url" -> "http://sourceforge.net/p/mauve/code/HEAD/tree/muscle/trunk/"
+)

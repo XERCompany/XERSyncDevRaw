@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-unixutils-prof"
+"deps" -> { "libghc-unixutils-dev" }
+"mode" -> "apt"
+"version" -> "1.54.1-8build3"
+"url" -> "https://github.com/seereason/haskell-unixutils.git"
+)

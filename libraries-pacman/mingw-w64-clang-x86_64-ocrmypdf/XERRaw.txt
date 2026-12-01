@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-ocrmypdf"
+"deps" -> { "mingw-w64-clang-x86_64-ghostscript"; "mingw-w64-clang-x86_64-img2pdf"; "mingw-w64-clang-x86_64-pngquant"; "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-deprecation"; "mingw-w64-clang-x86_64-python-fpdf2"; "mingw-w64-clang-x86_64-python-importlib_resources"; "mingw-w64-clang-x86_64-python-packaging"; "mingw-w64-clang-x86_64-python-pdfminer"; "mingw-w64-clang-x86_64-python-pikepdf"; "mingw-w64-clang-x86_64-python-pillow"; "mingw-w64-clang-x86_64-python-pluggy"; "mingw-w64-clang-x86_64-python-pydantic"; "mingw-w64-clang-x86_64-python-reportlab"; "mingw-w64-clang-x86_64-python-rich"; "mingw-w64-clang-x86_64-python-tqdm"; "mingw-w64-clang-x86_64-python-uharfbuzz"; "mingw-w64-clang-x86_64-tesseract-ocr"; "mingw-w64-clang-x86_64-unpaper" }
+"mode" -> "pacman"
+"version" -> "17.14.2-1"
+"url" -> "https://github.com/ocrmypdf/OCRmyPDF"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdisasm-dev"
+"deps" -> { "libdisasm0" }
+"mode" -> "apt"
+"version" -> "0.23-6build1"
+"url" -> "http://bastard.sourceforge.net/libdisasm.html"
+)

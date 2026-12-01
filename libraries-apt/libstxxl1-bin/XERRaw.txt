@@ -1,0 +1,7 @@
+(
+"target" -> "libstxxl1-bin"
+"deps" -> { "libstxxl1v5"; "libc6"; "libgcc-s1"; "libgomp1"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.4.1-3build1"
+"url" -> "http://stxxl.sourceforge.net"
+)

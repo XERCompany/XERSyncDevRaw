@@ -1,0 +1,7 @@
+(
+"target" -> "libreoffice-zemberek"
+"deps" -> { "libreoffice-core"; "libreoffice-java-common"; "libzemberek-java"; "libzemberek-tr-java" }
+"mode" -> "apt"
+"version" -> "1.0~rc2-10.4"
+"url" -> "http://code.google.com/p/zemberek/"
+)

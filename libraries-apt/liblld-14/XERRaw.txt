@@ -1,0 +1,7 @@
+(
+"target" -> "liblld-14"
+"deps" -> { "libllvm14" }
+"mode" -> "apt"
+"version" -> "1:14.0.0-1ubuntu1"
+"url" -> "https://www.llvm.org/"
+)

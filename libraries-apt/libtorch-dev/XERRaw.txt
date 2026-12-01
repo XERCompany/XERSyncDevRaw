@@ -1,0 +1,7 @@
+(
+"target" -> "libtorch-dev"
+"deps" -> { "libgflags-dev"; "libgoogle-glog-dev"; "libtorch1.8"; "libprotobuf-dev" }
+"mode" -> "apt"
+"version" -> "1.8.1-4"
+"url" -> "https://pytorch.org/"
+)

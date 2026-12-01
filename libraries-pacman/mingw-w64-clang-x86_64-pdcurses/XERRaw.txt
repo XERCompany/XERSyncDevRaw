@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-pdcurses"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "4.5.4-1"
+"url" -> "https://www.projectpluto.com/win32a.htm"
+)

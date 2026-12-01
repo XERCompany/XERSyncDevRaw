@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-perl-list-someutils"
+"deps" -> { "mingw-w64-clang-x86_64-perl"; "mingw-w64-clang-x86_64-perl-module-implementation" }
+"mode" -> "pacman"
+"version" -> "0.59-2"
+"url" -> "https://metacpan.org/dist/List-SomeUtils"
+)

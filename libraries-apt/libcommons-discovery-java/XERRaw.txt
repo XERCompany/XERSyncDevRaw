@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-discovery-java"
+"deps" -> { "libcommons-logging-java" }
+"mode" -> "apt"
+"version" -> "0.5-4"
+"url" -> "http://commons.apache.org/discovery/"
+)

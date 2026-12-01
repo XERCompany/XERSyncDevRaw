@@ -1,0 +1,7 @@
+(
+"target" -> "libiksemel-utils"
+"deps" -> { "libc6"; "libiksemel3" }
+"mode" -> "apt"
+"version" -> "1.4-4"
+"url" -> "https://github.com/meduketto/iksemel"
+)

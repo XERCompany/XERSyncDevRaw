@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-rsync-perl"
+"deps" -> { "libipc-run3-perl" }
+"mode" -> "apt"
+"version" -> "0.49-1"
+"url" -> "https://metacpan.org/release/File-Rsync"
+)

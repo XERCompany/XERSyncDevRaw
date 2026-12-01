@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-webview2-loader"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.0.3912.50-1"
+"url" -> "https://learn.microsoft.com/en-us/microsoft-edge/webview2"
+)

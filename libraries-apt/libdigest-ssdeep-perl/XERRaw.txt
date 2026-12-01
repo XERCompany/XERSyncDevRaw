@@ -1,0 +1,7 @@
+(
+"target" -> "libdigest-ssdeep-perl"
+"deps" -> { "libtext-wagnerfischer-perl" }
+"mode" -> "apt"
+"version" -> "0.9.3-2"
+"url" -> "https://metacpan.org/release/Digest-ssdeep"
+)

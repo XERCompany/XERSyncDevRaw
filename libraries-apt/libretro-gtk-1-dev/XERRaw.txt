@@ -1,0 +1,7 @@
+(
+"target" -> "libretro-gtk-1-dev"
+"deps" -> { "libretro-gtk-1-0"; "libgtk-3-dev" }
+"mode" -> "apt"
+"version" -> "1.0.2-2.1"
+"url" -> "https://wiki.gnome.org/Apps/Games"
+)

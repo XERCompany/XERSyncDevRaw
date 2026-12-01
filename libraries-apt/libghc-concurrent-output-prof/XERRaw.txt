@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-concurrent-output-prof"
+"deps" -> { "libghc-concurrent-output-dev" }
+"mode" -> "apt"
+"version" -> "1.10.12-1build1"
+"url" -> "https://hackage.haskell.org/package/concurrent-output"
+)

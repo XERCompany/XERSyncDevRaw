@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-rsslite-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.17+dfsg-1"
+"url" -> "https://metacpan.org/release/XML-RSSLite"
+)

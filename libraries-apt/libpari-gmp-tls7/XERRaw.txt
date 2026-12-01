@@ -1,0 +1,7 @@
+(
+"target" -> "libpari-gmp-tls7"
+"deps" -> { "libc6"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "2.13.3-1"
+"url" -> "http://pari.math.u-bordeaux.fr"
+)

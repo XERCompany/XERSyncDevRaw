@@ -1,0 +1,6 @@
+(
+"target" -> "librust-sha1+serde-dev"
+"deps" -> { "librust-sha1-dev" }
+"mode" -> "apt"
+"version" -> "0.6.0-1build1"
+)

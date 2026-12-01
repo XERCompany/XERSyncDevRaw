@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-tagset-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.20-4"
+"url" -> "https://metacpan.org/release/HTML-Tagset"
+)

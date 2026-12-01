@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-directxmath"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "3.20.b-1"
+"url" -> "https://go.microsoft.com/fwlink/?LinkID=615560"
+)

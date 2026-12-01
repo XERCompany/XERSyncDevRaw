@@ -1,0 +1,7 @@
+(
+"target" -> "libortp-dev"
+"deps" -> { "libbctoolbox-dev"; "libortp15" }
+"mode" -> "apt"
+"version" -> "1:4.4.13-2ubuntu1"
+"url" -> "http://www.linphone.org/technical-corner/ortp/overview"
+)

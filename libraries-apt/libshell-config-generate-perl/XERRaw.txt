@@ -1,0 +1,7 @@
+(
+"target" -> "libshell-config-generate-perl"
+"deps" -> { "libshell-guess-perl" }
+"mode" -> "apt"
+"version" -> "0.34-1"
+"url" -> "https://metacpan.org/release/Shell-Config-Generate"
+)

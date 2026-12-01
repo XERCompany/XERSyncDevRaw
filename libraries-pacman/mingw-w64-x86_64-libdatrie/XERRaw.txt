@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-x86_64-libdatrie"
+"deps" -> { "mingw-w64-x86_64-libiconv" }
+"mode" -> "pacman"
+"version" -> "0.2.14-1"
+"url" -> "https://linux.thai.net/projects/datrie"
+)

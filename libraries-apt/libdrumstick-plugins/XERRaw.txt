@@ -1,0 +1,7 @@
+(
+"target" -> "libdrumstick-plugins"
+"deps" -> { "libc6"; "libdrumstick-widgets2"; "libgcc-s1"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.5.1-1"
+"url" -> "http://drumstick.sourceforge.net/"
+)

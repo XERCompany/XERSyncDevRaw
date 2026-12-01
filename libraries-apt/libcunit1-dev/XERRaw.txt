@@ -1,0 +1,7 @@
+(
+"target" -> "libcunit1-dev"
+"deps" -> { "libcunit1" }
+"mode" -> "apt"
+"version" -> "2.1-3-dfsg-2.4"
+"url" -> "http://cunit.sourceforge.net/"
+)

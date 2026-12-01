@@ -1,0 +1,7 @@
+(
+"target" -> "libfauhdli-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "20180504-3.1build1"
+"url" -> "http://faumachine.potyra.de/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libstring-interpolate-perl"
+"deps" -> { "libpadwalker-perl"; "libsafe-hole-perl" }
+"mode" -> "apt"
+"version" -> "0.33-1"
+"url" -> "https://metacpan.org/release/String-Interpolate"
+)

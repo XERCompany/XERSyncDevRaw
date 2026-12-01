@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-xerces-c"
+"deps" -> { "mingw-w64-clang-x86_64-icu" }
+"mode" -> "pacman"
+"version" -> "3.3.0-4"
+"url" -> "https://xerces.apache.org/xerces-c"
+)

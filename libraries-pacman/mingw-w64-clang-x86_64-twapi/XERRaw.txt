@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-twapi"
+"deps" -> { "mingw-w64-clang-x86_64-tcl" }
+"mode" -> "pacman"
+"version" -> "5.2-1"
+"url" -> "https://twapi.magicsplat.com/"
+)

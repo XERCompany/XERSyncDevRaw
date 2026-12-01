@@ -1,0 +1,7 @@
+(
+"target" -> "libfilesys-diskspace-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.05-16+nmu2.1"
+"url" -> "http://search.cpan.org/~ftassin/Filesys-DiskSpace"
+)

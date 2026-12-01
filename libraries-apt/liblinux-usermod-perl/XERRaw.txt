@@ -1,0 +1,7 @@
+(
+"target" -> "liblinux-usermod-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.69-2.1"
+"url" -> "https://metacpan.org/release/Linux-usermod"
+)

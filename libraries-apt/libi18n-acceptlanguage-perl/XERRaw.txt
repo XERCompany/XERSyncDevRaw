@@ -1,0 +1,7 @@
+(
+"target" -> "libi18n-acceptlanguage-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.04-4"
+"url" -> "https://metacpan.org/release/I18N-AcceptLanguage"
+)

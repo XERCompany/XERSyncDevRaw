@@ -1,0 +1,6 @@
+(
+"target" -> "librust-signal-hook-registry-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.4.0-1"
+)

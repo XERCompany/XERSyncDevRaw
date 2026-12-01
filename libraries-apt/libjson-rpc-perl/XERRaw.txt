@@ -1,0 +1,7 @@
+(
+"target" -> "libjson-rpc-perl"
+"deps" -> { "libcgi-pm-perl"; "libclass-accessor-lite-perl"; "libhttp-daemon-perl"; "libhttp-message-perl"; "libjson-perl"; "libplack-perl"; "librouter-simple-perl"; "libwww-perl" }
+"mode" -> "apt"
+"version" -> "1.06-2.1"
+"url" -> "https://metacpan.org/release/JSON-RPC"
+)

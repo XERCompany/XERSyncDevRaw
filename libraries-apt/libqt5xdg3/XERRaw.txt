@@ -1,0 +1,7 @@
+(
+"target" -> "libqt5xdg3"
+"deps" -> { "libfile-mimeinfo-perl"; "libglib2.0-bin"; "libc6"; "libglib2.0-0"; "libqt5core5a"; "libqt5dbus5"; "libqt5gui5"; "libqt5widgets5"; "libqt5xdgiconloader3"; "libqt5xml5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "3.7.1-0ubuntu2"
+"url" -> "https://github.com/lxqt/libqtxdg"
+)

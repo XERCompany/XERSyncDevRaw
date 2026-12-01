@@ -1,0 +1,7 @@
+(
+"target" -> "libtemplate-plugin-gd-perl"
+"deps" -> { "libgd-text-perl"; "libgd-graph-perl"; "libgd-graph3d-perl"; "libtemplate-perl" }
+"mode" -> "apt"
+"version" -> "2.66-3"
+"url" -> "https://metacpan.org/release/Template-GD"
+)

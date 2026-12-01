@@ -1,0 +1,7 @@
+(
+"target" -> "libganglia1"
+"deps" -> { "libapr1"; "libc6"; "libconfuse2"; "libexpat1"; "libtirpc3" }
+"mode" -> "apt"
+"version" -> "3.7.2-6"
+"url" -> "http://ganglia.info/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libdevel-confess-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.009004-1"
+"url" -> "https://metacpan.org/release/Devel-Confess"
+)

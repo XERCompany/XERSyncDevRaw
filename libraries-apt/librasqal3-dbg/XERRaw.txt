@@ -1,0 +1,7 @@
+(
+"target" -> "librasqal3-dbg"
+"deps" -> { "librasqal3" }
+"mode" -> "apt"
+"version" -> "0.9.33-0.2ubuntu1"
+"url" -> "http://librdf.org/rasqal/"
+)

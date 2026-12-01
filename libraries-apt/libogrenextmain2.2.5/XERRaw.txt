@@ -1,0 +1,7 @@
+(
+"target" -> "libogrenextmain2.2.5"
+"deps" -> { "libc6"; "libegl1"; "libfreeimage3"; "libgcc-s1"; "libgl1"; "libstdc++6"; "libx11-6"; "libxaw7"; "libxrandr2"; "libxt6"; "libzzip-0-13" }
+"mode" -> "apt"
+"version" -> "2.2.5+dfsg3-0ubuntu2"
+"url" -> "https://github.com/OGRECave/ogre-next"
+)

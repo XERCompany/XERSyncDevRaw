@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-hunter"
+"deps" -> { "mingw-w64-clang-x86_64-python-colorama"; "mingw-w64-clang-x86_64-python-manhole" }
+"mode" -> "pacman"
+"version" -> "3.9.0-3"
+"url" -> "https://python-hunter.readthedocs.io/"
+)

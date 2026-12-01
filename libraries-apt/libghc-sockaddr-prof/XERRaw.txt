@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-sockaddr-prof"
+"deps" -> { "libghc-sockaddr-dev" }
+"mode" -> "apt"
+"version" -> "0.0.0-11build2"
+"url" -> "http://hackage.haskell.org/package/sockaddr"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-text-zipper-prof"
+"deps" -> { "libghc-text-zipper-dev" }
+"mode" -> "apt"
+"version" -> "0.10.1-5build2"
+"url" -> "https://github.com/jtdaugherty/text-zipper/"
+)

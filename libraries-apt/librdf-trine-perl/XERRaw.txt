@@ -1,0 +1,7 @@
+(
+"target" -> "librdf-trine-perl"
+"deps" -> { "libalgorithm-combinatorics-perl"; "libcache-lru-perl"; "libdbd-sqlite3-perl"; "libdbi-perl"; "libdbix-connector-perl"; "liberror-perl"; "libiri-perl"; "libjson-perl"; "liblog-log4perl-perl"; "libmoose-perl"; "libmoosex-arrayref-perl"; "libossp-uuid-perl"; "libset-scalar-perl"; "libtext-csv-xs-perl"; "libtext-table-perl"; "liburi-perl"; "libwww-perl"; "libxml-commonns-perl"; "libxml-namespace-perl"; "libxml-sax-perl" }
+"mode" -> "apt"
+"version" -> "1.019-2"
+"url" -> "https://metacpan.org/release/RDF-Trine"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-aalib"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.4rc5-3"
+"url" -> "https://aa-project.sourceforge.net/aalib/"
+)

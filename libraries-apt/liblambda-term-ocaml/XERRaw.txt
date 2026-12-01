@@ -1,0 +1,7 @@
+(
+"target" -> "liblambda-term-ocaml"
+"deps" -> { "libc6"; "libev4" }
+"mode" -> "apt"
+"version" -> "3.1.0-1build5"
+"url" -> "https://github.com/ocaml-community/lambda-term"
+)

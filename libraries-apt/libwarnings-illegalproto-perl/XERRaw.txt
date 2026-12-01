@@ -1,0 +1,7 @@
+(
+"target" -> "libwarnings-illegalproto-perl"
+"deps" -> { "libstrictures-perl" }
+"mode" -> "apt"
+"version" -> "0.001003-1.1"
+"url" -> "https://metacpan.org/release/warnings-illegalproto"
+)

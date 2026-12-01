@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-shakespeare-prof"
+"deps" -> { "libghc-shakespeare-dev" }
+"mode" -> "apt"
+"version" -> "2.0.24.1-1build1"
+"url" -> "http://www.yesodweb.com/book/shakespearean-templates"
+)

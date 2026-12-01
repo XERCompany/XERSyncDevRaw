@@ -1,0 +1,7 @@
+(
+"target" -> "libc-ares-dev"
+"deps" -> { "libc-ares2" }
+"mode" -> "apt"
+"version" -> "1.18.1-1ubuntu0.22.04.4"
+"url" -> "https://c-ares.org/"
+)

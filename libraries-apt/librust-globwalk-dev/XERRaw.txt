@@ -1,0 +1,6 @@
+(
+"target" -> "librust-globwalk-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.8.1-2"
+)

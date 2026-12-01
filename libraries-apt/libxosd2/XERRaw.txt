@@ -1,0 +1,7 @@
+(
+"target" -> "libxosd2"
+"deps" -> { "libc6"; "libx11-6"; "libxext6"; "libxinerama1" }
+"mode" -> "apt"
+"version" -> "2.2.14-2.1build1"
+"url" -> "http://libxosd.sourceforge.net/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "liblirc0"
+"deps" -> { "libc6"; "libgcc-s1"; "libstdc++6"; "libudev1"; "libusb-0.1-4" }
+"mode" -> "apt"
+"version" -> "0.10.1-6.3ubuntu1"
+"url" -> "https://sf.net/p/lirc"
+)

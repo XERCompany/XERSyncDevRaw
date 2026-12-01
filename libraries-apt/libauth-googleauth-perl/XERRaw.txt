@@ -1,0 +1,7 @@
+(
+"target" -> "libauth-googleauth-perl"
+"deps" -> { "libclass-accessor-perl"; "libconvert-base32-perl"; "libdigest-hmac-perl"; "libmath-random-mt-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "1.03-1"
+"url" -> "https://metacpan.org/release/Auth-GoogleAuth"
+)

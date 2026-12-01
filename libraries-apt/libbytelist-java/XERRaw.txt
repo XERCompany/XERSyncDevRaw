@@ -1,0 +1,7 @@
+(
+"target" -> "libbytelist-java"
+"deps" -> { "libjcodings-java" }
+"mode" -> "apt"
+"version" -> "1.0.15-1"
+"url" -> "https://github.com/jruby/bytelist"
+)

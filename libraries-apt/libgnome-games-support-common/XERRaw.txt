@@ -1,0 +1,7 @@
+(
+"target" -> "libgnome-games-support-common"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.8.2-1build1"
+"url" -> "https://wiki.gnome.org/Apps/Games"
+)

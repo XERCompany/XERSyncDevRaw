@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-ruid2"
+"deps" -> { "libc6"; "libcap2" }
+"mode" -> "apt"
+"version" -> "0.9.8-3"
+"url" -> "http://sourceforge.net/projects/mod-ruid/"
+)

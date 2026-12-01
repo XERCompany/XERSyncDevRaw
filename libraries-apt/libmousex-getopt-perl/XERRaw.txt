@@ -1,0 +1,7 @@
+(
+"target" -> "libmousex-getopt-perl"
+"deps" -> { "libgetopt-long-descriptive-perl"; "libmouse-perl" }
+"mode" -> "apt"
+"version" -> "0.38-2"
+"url" -> "https://metacpan.org/release/MouseX-Getopt"
+)

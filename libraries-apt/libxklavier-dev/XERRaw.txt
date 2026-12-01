@@ -1,0 +1,7 @@
+(
+"target" -> "libxklavier-dev"
+"deps" -> { "libxklavier16"; "libglib2.0-dev"; "libxml2-dev"; "libx11-dev" }
+"mode" -> "apt"
+"version" -> "5.4-4build2"
+"url" -> "https://www.freedesktop.org/wiki/Software/LibXklavier"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libignition-gazebo6-6"
+"deps" -> { "libc6"; "libgcc-s1"; "libignition-common4-4"; "libignition-common4-av4"; "libignition-common4-events4"; "libignition-common4-graphics4"; "libignition-fuel-tools7-7"; "libignition-gui6-6"; "libignition-math6-6"; "libignition-physics5-5"; "libignition-plugin1-1"; "libignition-rendering6-6"; "libignition-sensors6-6"; "libignition-sensors6-air-pressure6"; "libignition-sensors6-altimeter6"; "libignition-sensors6-camera6"; "libignition-sensors6-depth-camera6"; "libignition-sensors6-force-torque6"; "libignition-sensors6-gpu-lidar6"; "libignition-sensors6-imu6"; "libignition-sensors6-logical-camera6"; "libignition-sensors6-magnetometer6"; "libignition-sensors6-navsat6"; "libignition-sensors6-rendering6"; "libignition-sensors6-rgbd-camera6"; "libignition-sensors6-segmentation-camera6"; "libignition-sensors6-thermal-camera6"; "libignition-transport11-11"; "libprotobuf23"; "libqt5core5a"; "libqt5gui5"; "libqt5qml5"; "libqt5quick5"; "libqt5widgets5"; "libsdformat12-12"; "libstdc++6"; "libtinyxml2-9" }
+"mode" -> "apt"
+"version" -> "6.4.0+ds-0ubuntu1"
+"url" -> "http://ignitionrobotics.org/libs/gazebo"
+)

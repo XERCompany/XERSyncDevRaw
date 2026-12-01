@@ -1,0 +1,7 @@
+(
+"target" -> "libboost-type-erasure-dev"
+"deps" -> { "libboost-type-erasure1.74-dev" }
+"mode" -> "apt"
+"version" -> "1.74.0.3ubuntu7"
+"url" -> "http://www.boost.org/doc/libs/1_60_0/doc/html/boost_typeerasure.html"
+)

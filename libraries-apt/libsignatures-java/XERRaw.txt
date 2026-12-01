@@ -1,0 +1,7 @@
+(
+"target" -> "libsignatures-java"
+"deps" -> { "libmaven-compiler-plugin-java"; "libmaven-jar-plugin-java" }
+"mode" -> "apt"
+"version" -> "1.1.10.g614270e+ds-1"
+"url" -> "https://github.com/gilleain/signatures"
+)

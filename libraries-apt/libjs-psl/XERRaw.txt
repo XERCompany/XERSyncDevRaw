@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-psl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.8.0+ds-6"
+"url" -> "https://github.com/lupomontero/psl#readme"
+)

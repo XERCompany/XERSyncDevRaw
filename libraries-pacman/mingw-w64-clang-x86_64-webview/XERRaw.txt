@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-webview"
+"deps" -> { "mingw-w64-clang-x86_64-webview2-loader" }
+"mode" -> "pacman"
+"version" -> "0.12.0-3"
+"url" -> "https://github.com/webview/webview"
+)

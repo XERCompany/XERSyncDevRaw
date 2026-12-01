@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-oslo-concurrency"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-debtcollector"; "mingw-w64-clang-x86_64-python-fasteners"; "mingw-w64-clang-x86_64-python-oslo-config"; "mingw-w64-clang-x86_64-python-oslo-i18n"; "mingw-w64-clang-x86_64-python-oslo-utils"; "mingw-w64-clang-x86_64-python-pbr" }
+"mode" -> "pacman"
+"version" -> "7.7.0-1"
+"url" -> "https://docs.openstack.org/oslo.concurrency/latest/"
+)

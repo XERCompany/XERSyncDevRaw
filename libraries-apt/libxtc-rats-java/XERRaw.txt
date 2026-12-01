@@ -1,0 +1,7 @@
+(
+"target" -> "libxtc-rats-java"
+"deps" -> { "libantlr-java" }
+"mode" -> "apt"
+"version" -> "1.15.0-2"
+"url" -> "https://cs.nyu.edu/rgrimm/xtc/"
+)

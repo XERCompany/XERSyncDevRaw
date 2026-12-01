@@ -1,0 +1,7 @@
+(
+"target" -> "libiptcdata0-dbg"
+"deps" -> { "libiptcdata0" }
+"mode" -> "apt"
+"version" -> "1.0.5-2.3ubuntu1"
+"url" -> "https://github.com/ianw/libiptcdata"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libmygui-dev"
+"deps" -> { "libmyguiengine3debian1v5"; "libmygui.ogreplatform0debian1v5"; "libmygui.openglplatform0debian1v5" }
+"mode" -> "apt"
+"version" -> "3.4.1+dfsg-1"
+"url" -> "http://www.ogre3d.org/tikiwiki/MyGUI"
+)

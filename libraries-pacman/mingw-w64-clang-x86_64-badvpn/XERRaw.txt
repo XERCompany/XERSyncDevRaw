@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-badvpn"
+"deps" -> { "mingw-w64-clang-x86_64-glib2"; "mingw-w64-clang-x86_64-nspr"; "mingw-w64-clang-x86_64-nss"; "mingw-w64-clang-x86_64-openssl" }
+"mode" -> "pacman"
+"version" -> "1.999.130-7"
+"url" -> "https://github.com/ambrop72/badvpn"
+)

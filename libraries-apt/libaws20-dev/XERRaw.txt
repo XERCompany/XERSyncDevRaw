@@ -1,0 +1,7 @@
+(
+"target" -> "libaws20-dev"
+"deps" -> { "libxmlada-unicode10-dev"; "libxmlada-input10-dev"; "libxmlada-sax10-dev"; "libxmlada-dom10-dev"; "libxmlada-schema10-dev"; "libtemplates-parser14-dev"; "libgnutls28-dev"; "libldap-dev"; "libc6-dev"; "libaws6" }
+"mode" -> "apt"
+"version" -> "20.2-2build1"
+"url" -> "https://github.com/AdaCore/aws"
+)

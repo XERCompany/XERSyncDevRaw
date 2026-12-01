@@ -1,0 +1,7 @@
+(
+"target" -> "libdata-pageset-perl"
+"deps" -> { "libdata-page-perl" }
+"mode" -> "apt"
+"version" -> "1.06-2"
+"url" -> "https://metacpan.org/release/Data-Pageset"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libquazip5-dev"
+"deps" -> { "libquazip5-1" }
+"mode" -> "apt"
+"version" -> "0.9.1-2"
+"url" -> "https://github.com/stachenov/quazip"
+)

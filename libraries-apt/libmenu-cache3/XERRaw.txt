@@ -1,0 +1,7 @@
+(
+"target" -> "libmenu-cache3"
+"deps" -> { "libc6"; "libglib2.0-0"; "libmenu-cache-bin" }
+"mode" -> "apt"
+"version" -> "1.1.0-1.1"
+"url" -> "http://www.lxde.org/"
+)

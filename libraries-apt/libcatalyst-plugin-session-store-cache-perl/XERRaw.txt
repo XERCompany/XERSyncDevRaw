@@ -1,0 +1,7 @@
+(
+"target" -> "libcatalyst-plugin-session-store-cache-perl"
+"deps" -> { "libcatalyst-plugin-session-perl" }
+"mode" -> "apt"
+"version" -> "0.01-2.1"
+"url" -> "https://metacpan.org/release/Catalyst-Plugin-Session-Store-Cache"
+)

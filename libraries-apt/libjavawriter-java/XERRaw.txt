@@ -1,0 +1,7 @@
+(
+"target" -> "libjavawriter-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.5.1-2"
+"url" -> "https://github.com/square/javawriter/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-calendarmonthsimple-perl"
+"deps" -> { "libdate-calc-perl" }
+"mode" -> "apt"
+"version" -> "1.26-1"
+"url" -> "https://metacpan.org/release/HTML-CalendarMonthSimple"
+)

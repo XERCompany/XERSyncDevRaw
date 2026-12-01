@@ -1,0 +1,7 @@
+(
+"target" -> "libomp-13-dev"
+"deps" -> { "libomp5-13"; "libc6"; "libelf1"; "libffi8"; "libgcc-s1"; "libllvm13"; "libstdc++6"; "libtinfo6" }
+"mode" -> "apt"
+"version" -> "1:13.0.1-2ubuntu2"
+"url" -> "https://www.llvm.org/"
+)

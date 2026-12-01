@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-dbilogger-perl"
+"deps" -> { "libapache-dbi-perl"; "libapache2-mod-perl2"; "libdbi-perl"; "libtimedate-perl" }
+"mode" -> "apt"
+"version" -> "0.93-13.1"
+"url" -> "https://metacpan.org/release/Apache-DBILogger"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libleveldb-java"
+"deps" -> { "libleveldb-api-java"; "libguava-java" }
+"mode" -> "apt"
+"version" -> "0.7-2"
+"url" -> "http://github.com/dain/leveldb"
+)

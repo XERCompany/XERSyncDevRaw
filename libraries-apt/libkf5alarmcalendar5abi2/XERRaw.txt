@@ -1,0 +1,7 @@
+(
+"target" -> "libkf5alarmcalendar5abi2"
+"deps" -> { "libkf5alarmcalendar-data"; "libc6"; "libgcc-s1"; "libkf5akonadicore-bin"; "libkf5akonadicore5abi2"; "libkf5calendarcore5abi2"; "libkf5calendarutils-bin"; "libkf5calendarutils5abi1"; "libkf5holidays5"; "libkf5i18n5"; "libkf5identitymanagement5abi1"; "libqt5core5a"; "libqt5gui5"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "4:21.12.3-0ubuntu1"
+"url" -> "https://projects.kde.org/projects/kde/pim/kalarmcal"
+)

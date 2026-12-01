@@ -1,0 +1,7 @@
+(
+"target" -> "libjstun-java"
+"deps" -> { "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "0.7.3+dfsg-2"
+"url" -> "http://jstun.javawi.de/"
+)

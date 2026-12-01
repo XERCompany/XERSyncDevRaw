@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-jquery-fixedtableheader"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "1.0.3-3.1"
+"url" -> "http://www.mustafaozcan.net/en/jQuery-Fixed-Table-Header-Plugin/"
+)

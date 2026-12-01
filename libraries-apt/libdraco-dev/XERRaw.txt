@@ -1,0 +1,7 @@
+(
+"target" -> "libdraco-dev"
+"deps" -> { "libdraco4" }
+"mode" -> "apt"
+"version" -> "1.5.2+dfsg-2"
+"url" -> "https://github.com/google/draco"
+)

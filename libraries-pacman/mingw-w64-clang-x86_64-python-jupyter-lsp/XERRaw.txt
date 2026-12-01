@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-jupyter-lsp"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-jupyter_server" }
+"mode" -> "pacman"
+"version" -> "2.3.1-1"
+"url" -> "https://jupyterlab-lsp.readthedocs.io/"
+)

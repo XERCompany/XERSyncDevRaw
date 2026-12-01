@@ -1,0 +1,7 @@
+(
+"target" -> "libext2fs2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.46.5-2ubuntu1.2"
+"url" -> "http://e2fsprogs.sourceforge.net"
+)

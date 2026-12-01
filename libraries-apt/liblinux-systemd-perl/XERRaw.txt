@@ -1,0 +1,7 @@
+(
+"target" -> "liblinux-systemd-perl"
+"deps" -> { "libc6"; "libsystemd0"; "libmoo-perl"; "libstrictures-perl" }
+"mode" -> "apt"
+"version" -> "1.201600-3build1"
+"url" -> "https://metacpan.org/release/Linux-Systemd"
+)

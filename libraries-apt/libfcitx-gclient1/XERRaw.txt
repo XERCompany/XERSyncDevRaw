@@ -1,0 +1,7 @@
+(
+"target" -> "libfcitx-gclient1"
+"deps" -> { "libc6"; "libdbus-1-3"; "libfcitx-utils0"; "libglib2.0-0" }
+"mode" -> "apt"
+"version" -> "1:4.2.9.8-5"
+"url" -> "https://github.com/fcitx/fcitx"
+)

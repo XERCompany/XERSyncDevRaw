@@ -1,0 +1,7 @@
+(
+"target" -> "libquvi-scripts-0.9"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.20131130-2"
+"url" -> "http://quvi.sourceforge.net"
+)

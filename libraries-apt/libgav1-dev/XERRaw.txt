@@ -1,0 +1,7 @@
+(
+"target" -> "libgav1-dev"
+"deps" -> { "libgav1-0" }
+"mode" -> "apt"
+"version" -> "0.17.0-1build1"
+"url" -> "https://chromium.googlesource.com/codecs/libgav1/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpresage-data"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.9.1-2.2ubuntu1"
+"url" -> "http://presage.sourceforge.net/"
+)

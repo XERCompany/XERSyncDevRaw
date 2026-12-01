@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-broadcast-chan-prof"
+"deps" -> { "libghc-broadcast-chan-dev" }
+"mode" -> "apt"
+"version" -> "0.2.1.1-1build1"
+"url" -> "https://github.com/merijn/broadcast-chan"
+)

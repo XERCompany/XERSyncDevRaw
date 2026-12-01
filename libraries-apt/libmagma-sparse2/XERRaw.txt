@@ -1,0 +1,7 @@
+(
+"target" -> "libmagma-sparse2"
+"deps" -> { "libblas3"; "libc6"; "libcudart11.0"; "libcusparse11"; "libgcc-s1"; "libgomp1"; "liblapack3"; "libmagma2"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "2.5.4+ds-3"
+"url" -> "https://icl.cs.utk.edu/magma/"
+)

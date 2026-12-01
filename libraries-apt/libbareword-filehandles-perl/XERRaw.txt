@@ -1,0 +1,7 @@
+(
+"target" -> "libbareword-filehandles-perl"
+"deps" -> { "libc6"; "libb-hooks-op-check-perl" }
+"mode" -> "apt"
+"version" -> "0.007-1build3"
+"url" -> "https://metacpan.org/release/bareword-filehandles"
+)

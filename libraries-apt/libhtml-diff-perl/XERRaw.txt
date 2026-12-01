@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-diff-perl"
+"deps" -> { "libalgorithm-diff-perl" }
+"mode" -> "apt"
+"version" -> "0.600-1"
+"url" -> "https://metacpan.org/release/HTML-Diff"
+)

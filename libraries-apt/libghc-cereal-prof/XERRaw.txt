@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-cereal-prof"
+"deps" -> { "libghc-cereal-dev" }
+"mode" -> "apt"
+"version" -> "0.5.8.1-2build2"
+"url" -> "https://github.com/GaloisInc/cereal"
+)

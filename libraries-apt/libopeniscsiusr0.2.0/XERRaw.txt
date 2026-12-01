@@ -1,0 +1,7 @@
+(
+"target" -> "libopeniscsiusr0.2.0"
+"deps" -> { "libopeniscsiusr" }
+"mode" -> "apt"
+"version" -> "2.1.5-1ubuntu1"
+"url" -> "https://www.open-iscsi.com/"
+)

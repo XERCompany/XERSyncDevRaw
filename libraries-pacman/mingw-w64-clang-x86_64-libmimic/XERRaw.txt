@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libmimic"
+"deps" -> { "mingw-w64-clang-x86_64-glib2" }
+"mode" -> "pacman"
+"version" -> "1.0.4-4"
+"url" -> "https://farsight.sourceforge.io/"
+)

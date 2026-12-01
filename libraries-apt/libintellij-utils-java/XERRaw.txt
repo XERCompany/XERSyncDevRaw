@@ -1,0 +1,7 @@
+(
+"target" -> "libintellij-utils-java"
+"deps" -> { "libbatik-java"; "libcommons-compress-java"; "libimgscalr-java"; "libintellij-java-compatibility-java"; "libjdom2-intellij-java"; "libjetbrains-annotations-java"; "libjna-platform-java"; "liblog4j1.2-java"; "liblz4-java"; "liboro-java"; "libtrove-intellij-java"; "libxml-commons-external-java"; "libxmlgraphics-commons-java" }
+"mode" -> "apt"
+"version" -> "183.5153.4-2"
+"url" -> "https://github.com/JetBrains/intellij-community"
+)

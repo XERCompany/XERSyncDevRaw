@@ -1,0 +1,7 @@
+(
+"target" -> "libxml-atom-service-perl"
+"deps" -> { "libxml-atom-perl" }
+"mode" -> "apt"
+"version" -> "0.16.2-2.1"
+"url" -> "https://metacpan.org/release/XML-Atom-Service"
+)

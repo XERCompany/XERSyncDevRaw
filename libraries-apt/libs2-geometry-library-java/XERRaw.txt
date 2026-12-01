@@ -1,0 +1,6 @@
+(
+"target" -> "libs2-geometry-library-java"
+"deps" -> { "libguava-java" }
+"mode" -> "apt"
+"version" -> "1.0.1-3"
+)

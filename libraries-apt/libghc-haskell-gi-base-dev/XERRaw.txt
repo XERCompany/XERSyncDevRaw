@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-haskell-gi-base-dev"
+"deps" -> { "libc6"; "libglib2.0-0"; "libgmp10"; "libglib2.0-dev" }
+"mode" -> "apt"
+"version" -> "0.24.2-1build1"
+"url" -> "https://github.com/haskell-gi/haskell-gi"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libedataserver-1.2-26"
+"deps" -> { "libc6"; "libcamel-1.2-63"; "libgcc-s1"; "libgdata22"; "libglib2.0-0"; "libicu70"; "libjson-glib-1.0-0"; "libsecret-1-0"; "libsoup2.4-1"; "libstdc++6"; "libxml2" }
+"mode" -> "apt"
+"version" -> "3.44.4-0ubuntu1.2"
+"url" -> "https://wiki.gnome.org/Apps/Evolution"
+)

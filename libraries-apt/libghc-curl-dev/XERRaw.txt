@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-curl-dev"
+"deps" -> { "libcurl4-openssl-dev"; "libc6"; "libcurl3-gnutls"; "libgmp10" }
+"mode" -> "apt"
+"version" -> "1.3.8-12build2"
+"url" -> "https://hackage.haskell.org/package/curl"
+)

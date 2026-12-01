@@ -1,0 +1,7 @@
+(
+"target" -> "libofx-dev"
+"deps" -> { "libc6-dev"; "libofx7"; "libosp-dev" }
+"mode" -> "apt"
+"version" -> "1:0.10.3-1"
+"url" -> "https://github.com/libofx/libofx"
+)

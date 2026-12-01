@@ -1,0 +1,7 @@
+(
+"target" -> "libimvirt-perl"
+"deps" -> { "libmodule-find-perl"; "libfile-slurp-perl"; "libfile-which-perl" }
+"mode" -> "apt"
+"version" -> "0.9.6-9"
+"url" -> "http://micky.ibh.net/~liske/imvirt.html"
+)

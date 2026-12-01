@@ -1,0 +1,6 @@
+(
+"target" -> "libtaningia0"
+"deps" -> { "libc6"; "libiksemel3" }
+"mode" -> "apt"
+"version" -> "0.2.2-2"
+)

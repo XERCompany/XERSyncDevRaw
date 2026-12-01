@@ -1,0 +1,7 @@
+(
+"target" -> "libcommons-jci-java"
+"deps" -> { "libasm-java"; "libcommons-io-java"; "libcommons-lang3-java"; "libcommons-logging-java" }
+"mode" -> "apt"
+"version" -> "1.1-6"
+"url" -> "http://commons.apache.org/jci/"
+)

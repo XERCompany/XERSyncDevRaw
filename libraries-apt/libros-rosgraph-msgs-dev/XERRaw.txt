@@ -1,0 +1,7 @@
+(
+"target" -> "libros-rosgraph-msgs-dev"
+"deps" -> { "libstd-msgs-dev" }
+"mode" -> "apt"
+"version" -> "1.11.3-2"
+"url" -> "https://wiki.ros.org/common_msgs"
+)

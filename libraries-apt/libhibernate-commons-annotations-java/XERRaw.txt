@@ -1,0 +1,7 @@
+(
+"target" -> "libhibernate-commons-annotations-java"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "3.2.0.Final-4"
+"url" -> "http://www.hibernate.org"
+)

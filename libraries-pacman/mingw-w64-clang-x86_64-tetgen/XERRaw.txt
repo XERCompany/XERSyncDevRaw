@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-tetgen"
+"deps" -> {  }
+"mode" -> "pacman"
+"version" -> "1.6.1-1"
+"url" -> "https://wias-berlin.de/software/index.jsp?id=TetGen&lang=1"
+)

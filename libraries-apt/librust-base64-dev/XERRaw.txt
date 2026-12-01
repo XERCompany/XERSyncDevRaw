@@ -1,0 +1,6 @@
+(
+"target" -> "librust-base64-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.13.0-1"
+)

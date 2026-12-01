@@ -1,0 +1,7 @@
+(
+"target" -> "libpcl-people1.12"
+"deps" -> { "libc6"; "libstdc++6" }
+"mode" -> "apt"
+"version" -> "1.12.1+dfsg-3build1"
+"url" -> "http://www.pointclouds.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libjs-twitter-bootstrap-wizard"
+"deps" -> { "libjs-bootstrap"; "libjs-jquery" }
+"mode" -> "apt"
+"version" -> "1.0.0+dfsg1-2.1"
+"url" -> "https://github.com/VinceG/twitter-bootstrap-wizard"
+)

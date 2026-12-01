@@ -1,0 +1,7 @@
+(
+"target" -> "libdogleg-dev"
+"deps" -> { "libdogleg2"; "libsuitesparse-dev" }
+"mode" -> "apt"
+"version" -> "0.15.4-2"
+"url" -> "https://github.com/dkogan/libdogleg"
+)

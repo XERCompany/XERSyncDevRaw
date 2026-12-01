@@ -1,0 +1,7 @@
+(
+"target" -> "libanimal-sniffer-java"
+"deps" -> { "libasm-java"; "libmaven-common-artifact-filters-java"; "libmaven-enforcer-plugin-java"; "libmaven3-core-java"; "libplexus-container-default1.5-java" }
+"mode" -> "apt"
+"version" -> "1.16-1"
+"url" -> "http://www.mojohaus.org/animal-sniffer/animal-sniffer-maven-plugin/"
+)

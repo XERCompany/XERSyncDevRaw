@@ -1,0 +1,7 @@
+(
+"target" -> "libdist-zilla-plugin-githubmeta-perl"
+"deps" -> { "libdist-zilla-perl"; "libfile-pushd-perl"; "libmoose-perl"; "libmoosex-types-uri-perl"; "libtry-tiny-perl" }
+"mode" -> "apt"
+"version" -> "0.58-1"
+"url" -> "https://metacpan.org/release/Dist-Zilla-Plugin-GithubMeta"
+)

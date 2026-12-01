@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-compute-545"
+"deps" -> { "libc6"; "libgcc-s1"; "libssl3" }
+"mode" -> "apt"
+"version" -> "545.29.06-0ubuntu0.22.04.2"
+"url" -> "http://www.nvidia.com"
+)

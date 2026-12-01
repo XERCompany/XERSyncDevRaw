@@ -1,0 +1,7 @@
+(
+"target" -> "libicb-utils-java"
+"deps" -> { "libcommons-beanutils-java"; "libcommons-io-java"; "libcommons-lang-java"; "libdsiutils-java"; "libfastutil-java"; "libicu4j-java"; "libjsap-java"; "libcommons-math3-java"; "libcolt-free-java"; "liblog4j1.2-java" }
+"mode" -> "apt"
+"version" -> "2.0.1+git20161002.afee1d9-5"
+"url" -> "https://github.com/CampagneLaboratory/icb-utils"
+)

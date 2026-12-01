@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-python-jupyter-nbclient"
+"deps" -> { "mingw-w64-clang-x86_64-python"; "mingw-w64-clang-x86_64-python-jupyter-nbformat"; "mingw-w64-clang-x86_64-python-jupyter_core"; "mingw-w64-clang-x86_64-python-jupyter_client"; "mingw-w64-clang-x86_64-python-traitlets" }
+"mode" -> "pacman"
+"version" -> "0.11.0-1"
+"url" -> "https://github.com/jupyter/nbclient"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libnvidia-fbc1-525"
+"deps" -> { "libnvidia-fbc1-535" }
+"mode" -> "apt"
+"version" -> "525.147.05-0ubuntu2.22.04.1"
+"url" -> "http://www.nvidia.com"
+)

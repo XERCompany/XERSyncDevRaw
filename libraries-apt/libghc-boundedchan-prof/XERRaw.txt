@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-boundedchan-prof"
+"deps" -> { "libghc-boundedchan-dev" }
+"mode" -> "apt"
+"version" -> "1.0.3.0-10build2"
+"url" -> "http://hackage.haskell.org/package/BoundedChan"
+)

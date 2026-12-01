@@ -1,0 +1,7 @@
+(
+"target" -> "libcryptsetup-dev"
+"deps" -> { "libcryptsetup12" }
+"mode" -> "apt"
+"version" -> "2:2.4.3-1ubuntu1.3"
+"url" -> "https://gitlab.com/cryptsetup/cryptsetup"
+)

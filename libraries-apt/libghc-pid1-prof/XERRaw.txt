@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-pid1-prof"
+"deps" -> { "libghc-pid1-dev" }
+"mode" -> "apt"
+"version" -> "0.1.2.0-4build3.1"
+"url" -> "https://github.com/fpco/pid1#readme"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-brainfuck-prof"
+"deps" -> { "libghc-brainfuck-dev" }
+"mode" -> "apt"
+"version" -> "0.1.0.3-7build3.1"
+"url" -> "http://hackage.haskell.org/package/brainfuck"
+)

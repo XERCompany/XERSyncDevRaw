@@ -1,0 +1,7 @@
+(
+"target" -> "libgcin"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libx11-6" }
+"mode" -> "apt"
+"version" -> "2.9.0+dfsg1-2build1"
+"url" -> "http://hyperrate.com/dir.php?eid=67"
+)

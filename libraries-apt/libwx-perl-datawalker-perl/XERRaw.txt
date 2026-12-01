@@ -1,0 +1,7 @@
+(
+"target" -> "libwx-perl-datawalker-perl"
+"deps" -> { "libwx-perl"; "libdevel-size-perl"; "libyaml-libyaml-perl"; "libclass-xsaccessor-perl" }
+"mode" -> "apt"
+"version" -> "0.02-2"
+"url" -> "https://metacpan.org/release/Wx-Perl-DataWalker"
+)

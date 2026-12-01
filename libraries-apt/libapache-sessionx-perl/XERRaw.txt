@@ -1,0 +1,7 @@
+(
+"target" -> "libapache-sessionx-perl"
+"deps" -> { "libapache-session-perl" }
+"mode" -> "apt"
+"version" -> "2.01-5"
+"url" -> "https://metacpan.org/release/Apache-SessionX"
+)

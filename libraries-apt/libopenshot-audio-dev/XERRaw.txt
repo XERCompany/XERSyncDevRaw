@@ -1,0 +1,7 @@
+(
+"target" -> "libopenshot-audio-dev"
+"deps" -> { "libopenshot-audio7" }
+"mode" -> "apt"
+"version" -> "0.2.0+dfsg1-4"
+"url" -> "https://www.openshot.org/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libfile-keepass-perl"
+"deps" -> { "libcrypt-rijndael-perl"; "libxml-parser-perl" }
+"mode" -> "apt"
+"version" -> "2.03-1.1"
+"url" -> "http://search.cpan.org/dist/File-KeePass/"
+)

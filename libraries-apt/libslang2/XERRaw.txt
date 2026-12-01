@@ -1,0 +1,7 @@
+(
+"target" -> "libslang2"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "2.3.2-5ubuntu0.1"
+"url" -> "http://www.jedsoft.org/slang/"
+)

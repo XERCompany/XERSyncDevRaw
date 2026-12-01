@@ -1,0 +1,7 @@
+(
+"target" -> "libapache2-mod-php7.4"
+"deps" -> { "libapache2-mod-php" }
+"mode" -> "apt"
+"version" -> "8.1.2-1ubuntu2"
+"url" -> "http://www.php.net/"
+)

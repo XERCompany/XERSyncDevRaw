@@ -1,0 +1,7 @@
+(
+"target" -> "libfaad-dev"
+"deps" -> { "libfaad2" }
+"mode" -> "apt"
+"version" -> "2.10.0-2"
+"url" -> "https://github.com/knik0/faad2"
+)

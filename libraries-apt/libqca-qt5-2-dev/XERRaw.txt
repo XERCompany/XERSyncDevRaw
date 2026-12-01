@@ -1,0 +1,7 @@
+(
+"target" -> "libqca-qt5-2-dev"
+"deps" -> { "libqca-qt5-2" }
+"mode" -> "apt"
+"version" -> "2.3.4-1build1"
+"url" -> "https://userbase.kde.org/QCA"
+)

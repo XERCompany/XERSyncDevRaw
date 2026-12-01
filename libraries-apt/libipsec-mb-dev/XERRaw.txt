@@ -1,0 +1,7 @@
+(
+"target" -> "libipsec-mb-dev"
+"deps" -> { "libipsec-mb1" }
+"mode" -> "apt"
+"version" -> "1.2-1"
+"url" -> "https://github.com/intel/intel-ipsec-mb"
+)

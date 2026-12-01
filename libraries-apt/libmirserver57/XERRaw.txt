@@ -1,0 +1,7 @@
+(
+"target" -> "libmirserver57"
+"deps" -> { "libboost-filesystem1.74.0"; "libboost-iostreams1.74.0"; "libboost-program-options1.74.0"; "libc6"; "libdrm2"; "libegl1"; "libfreetype6"; "libgcc-s1"; "libgles2"; "libglib2.0-0"; "liblttng-ust1"; "libmircommon8"; "libmircookie2"; "libmircore1"; "libmirplatform23"; "libmirwayland3"; "libstdc++6"; "libuuid1"; "libwayland-server0"; "libxcb-composite0"; "libxcb-render0"; "libxcb-xfixes0"; "libxcb1"; "libxcursor1"; "libxkbcommon0" }
+"mode" -> "apt"
+"version" -> "2.7.0-0ubuntu3"
+"url" -> "https://mir-server.io/"
+)

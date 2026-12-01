@@ -1,0 +1,6 @@
+(
+"target" -> "libeot0"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "0.01-5build2"
+)

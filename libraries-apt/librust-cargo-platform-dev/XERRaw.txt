@@ -1,0 +1,7 @@
+(
+"target" -> "librust-cargo-platform-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.1.2-1"
+"url" -> "https://github.com/rust-lang/cargo"
+)

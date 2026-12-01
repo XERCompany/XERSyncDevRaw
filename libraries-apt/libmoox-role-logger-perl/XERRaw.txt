@@ -1,0 +1,7 @@
+(
+"target" -> "libmoox-role-logger-perl"
+"deps" -> { "liblog-any-perl"; "libmoo-perl" }
+"mode" -> "apt"
+"version" -> "0.005-1.1"
+"url" -> "https://github.com/dagolden/MooX-Role-Logger"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libghc-scientific-prof"
+"deps" -> { "libghc-scientific-dev" }
+"mode" -> "apt"
+"version" -> "0.3.6.2-4build2"
+"url" -> "https://github.com/basvandijk/scientific"
+)

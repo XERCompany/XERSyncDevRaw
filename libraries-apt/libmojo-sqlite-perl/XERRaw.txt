@@ -1,0 +1,7 @@
+(
+"target" -> "libmojo-sqlite-perl"
+"deps" -> { "libdbd-sqlite3-perl"; "libdbi-perl"; "libmojolicious-perl"; "libsql-abstract-pg-perl"; "liburi-db-perl"; "liburi-perl" }
+"mode" -> "apt"
+"version" -> "3.008-1"
+"url" -> "https://metacpan.org/release/Mojo-SQLite"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsys-cpuload-perl"
+"deps" -> { "libc6"; "libfile-which-perl"; "libipc-run3-perl" }
+"mode" -> "apt"
+"version" -> "0.31-1build2"
+"url" -> "https://metacpan.org/release/Sys-CpuLoad"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libint-dev"
+"deps" -> { "libint1" }
+"mode" -> "apt"
+"version" -> "1.2.1-6"
+"url" -> "http://sourceforge.net/p/libint/home/"
+)

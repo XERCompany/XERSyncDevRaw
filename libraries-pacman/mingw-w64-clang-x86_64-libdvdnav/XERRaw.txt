@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libdvdnav"
+"deps" -> { "mingw-w64-clang-x86_64-libdvdread" }
+"mode" -> "pacman"
+"version" -> "7.0.0-2"
+"url" -> "https://www.videolan.org/developers/libdvdnav.html"
+)

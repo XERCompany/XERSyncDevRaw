@@ -1,0 +1,7 @@
+(
+"target" -> "libconfig-identity-perl"
+"deps" -> { "libfile-homedir-perl"; "libfile-which-perl"; "libipc-run-perl" }
+"mode" -> "apt"
+"version" -> "0.0019-2"
+"url" -> "https://metacpan.org/release/Config-Identity"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-arm-none-eabi-newlib"
+"deps" -> { "mingw-w64-clang-x86_64-arm-none-eabi-binutils" }
+"mode" -> "pacman"
+"version" -> "4.6.0.20260123-1"
+"url" -> "https://sourceware.org/newlib/"
+)

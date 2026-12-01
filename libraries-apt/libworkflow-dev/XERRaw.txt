@@ -1,0 +1,7 @@
+(
+"target" -> "libworkflow-dev"
+"deps" -> { "libworkflow1" }
+"mode" -> "apt"
+"version" -> "0.9.10-1"
+"url" -> "https://github.com/sogou/workflow"
+)

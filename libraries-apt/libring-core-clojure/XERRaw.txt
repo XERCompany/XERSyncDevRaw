@@ -1,0 +1,7 @@
+(
+"target" -> "libring-core-clojure"
+"deps" -> { "libclj-time-clojure"; "libclojure-java"; "libcommons-fileupload-java"; "libcommons-io-java"; "libcrypto-equality-clojure"; "libcrypto-random-clojure"; "libring-codec-clojure" }
+"mode" -> "apt"
+"version" -> "1.6.2-4ubuntu2"
+"url" -> "https://github.com/ring-clojure/ring"
+)

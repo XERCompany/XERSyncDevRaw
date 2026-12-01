@@ -1,0 +1,6 @@
+(
+"target" -> "libmoe1.5"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "1.5.8-5"
+)

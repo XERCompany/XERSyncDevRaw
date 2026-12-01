@@ -1,0 +1,7 @@
+(
+"target" -> "libsys-statistics-linux-perl"
+"deps" -> { "libuniversal-require-perl" }
+"mode" -> "apt"
+"version" -> "0.66-4"
+"url" -> "https://metacpan.org/release/Sys-Statistics-Linux"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libsdl-console-dev"
+"deps" -> { "libsdl-console"; "libsdl1.2-dev"; "libsdl-image1.2-dev" }
+"mode" -> "apt"
+"version" -> "2.1-6"
+"url" -> "https://sourceforge.net/projects/sdlconsole/"
+)

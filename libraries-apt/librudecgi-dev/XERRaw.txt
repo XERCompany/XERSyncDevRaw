@@ -1,0 +1,7 @@
+(
+"target" -> "librudecgi-dev"
+"deps" -> { "librudecgi5v5" }
+"mode" -> "apt"
+"version" -> "5.0.0-1.1ubuntu2"
+"url" -> "http://www.rudeserver.com/cgiparser/index.html"
+)

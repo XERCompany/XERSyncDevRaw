@@ -1,0 +1,7 @@
+(
+"target" -> "libcgi-application-plugin-configauto-perl"
+"deps" -> { "libcgi-application-perl"; "libconfig-auto-perl" }
+"mode" -> "apt"
+"version" -> "1.33-2.1"
+"url" -> "https://metacpan.org/release/CGI-Application-Plugin-ConfigAuto"
+)

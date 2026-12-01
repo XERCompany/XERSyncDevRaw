@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-aubio"
+"deps" -> { "mingw-w64-clang-x86_64-ffmpeg"; "mingw-w64-clang-x86_64-fftw"; "mingw-w64-clang-x86_64-libsamplerate"; "mingw-w64-clang-x86_64-libsndfile"; "mingw-w64-clang-x86_64-libwinpthread" }
+"mode" -> "pacman"
+"version" -> "0.4.9.r376.gad5cf975-1"
+"url" -> "https://aubio.org/"
+)

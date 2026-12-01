@@ -1,0 +1,7 @@
+(
+"target" -> "libsoundio2"
+"deps" -> { "libasound2"; "libc6"; "libjack-jackd2-0"; "libpulse0" }
+"mode" -> "apt"
+"version" -> "2.0.0-2"
+"url" -> "http://libsound.io/"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libstring-approx-perl"
+"deps" -> { "libc6" }
+"mode" -> "apt"
+"version" -> "3.28-1build4"
+"url" -> "https://metacpan.org/release/String-Approx"
+)

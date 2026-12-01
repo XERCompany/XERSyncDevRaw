@@ -1,0 +1,7 @@
+(
+"target" -> "libwsutil-dev"
+"deps" -> { "libwsutil13" }
+"mode" -> "apt"
+"version" -> "3.6.2-2"
+"url" -> "https://www.wireshark.org/"
+)

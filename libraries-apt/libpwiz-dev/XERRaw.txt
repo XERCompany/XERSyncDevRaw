@@ -1,0 +1,7 @@
+(
+"target" -> "libpwiz-dev"
+"deps" -> { "libpwiz3" }
+"mode" -> "apt"
+"version" -> "3.0.18342-4build1"
+"url" -> "http://proteowizard.sourceforge.net/downloads.shtml"
+)

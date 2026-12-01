@@ -1,0 +1,7 @@
+(
+"target" -> "libpcap0.8-dev"
+"deps" -> { "libc6-dev"; "libdbus-1-dev"; "libpcap0.8" }
+"mode" -> "apt"
+"version" -> "1.10.1-4ubuntu1.22.04.3"
+"url" -> "https://www.tcpdump.org/"
+)

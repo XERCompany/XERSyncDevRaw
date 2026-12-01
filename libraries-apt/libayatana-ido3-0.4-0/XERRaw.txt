@@ -1,0 +1,7 @@
+(
+"target" -> "libayatana-ido3-0.4-0"
+"deps" -> { "libc6"; "libcairo2"; "libgdk-pixbuf-2.0-0"; "libglib2.0-0"; "libgtk-3-0"; "libpango-1.0-0"; "libpangocairo-1.0-0" }
+"mode" -> "apt"
+"version" -> "0.9.1-1"
+"url" -> "https://github.com/AyatanaIndicators/ayatana-ido"
+)

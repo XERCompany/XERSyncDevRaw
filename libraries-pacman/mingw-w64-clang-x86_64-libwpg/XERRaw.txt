@@ -1,0 +1,7 @@
+(
+"target" -> "mingw-w64-clang-x86_64-libwpg"
+"deps" -> { "mingw-w64-clang-x86_64-librevenge"; "mingw-w64-clang-x86_64-libwpd" }
+"mode" -> "pacman"
+"version" -> "0.3.4-2"
+"url" -> "https://libwpg.sourceforge.io/"
+)

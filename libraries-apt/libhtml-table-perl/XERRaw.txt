@@ -1,0 +1,7 @@
+(
+"target" -> "libhtml-table-perl"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "2.08a-4"
+"url" -> "https://metacpan.org/release/HTML-Table"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "libpano13-dev"
+"deps" -> { "libpano13-3" }
+"mode" -> "apt"
+"version" -> "2.9.20~rc3+dfsg-1"
+"url" -> "http://panotools.sourceforge.net/"
+)

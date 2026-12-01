@@ -1,0 +1,7 @@
+(
+"target" -> "libopenhft-compiler-java"
+"deps" -> { "libintellij-annotations-java"; "libslf4j-java" }
+"mode" -> "apt"
+"version" -> "2.2.4-2"
+"url" -> "https://github.com/OpenHFT/Java-Runtime-Compiler"
+)

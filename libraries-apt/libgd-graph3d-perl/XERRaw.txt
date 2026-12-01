@@ -1,0 +1,7 @@
+(
+"target" -> "libgd-graph3d-perl"
+"deps" -> { "libgd-graph-perl"; "libgd-perl" }
+"mode" -> "apt"
+"version" -> "0.63-9.1"
+"url" -> "http://search.cpan.org/dist/GD-Graph3d/"
+)

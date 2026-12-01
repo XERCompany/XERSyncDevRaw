@@ -1,0 +1,7 @@
+(
+"target" -> "libgpiv-mpi3"
+"deps" -> { "libgpiv3-common"; "libc6"; "libfftw3-double3"; "libglib2.0-0"; "libgomp1"; "libgsl27"; "libhdf5-103-1"; "libpng16-16" }
+"mode" -> "apt"
+"version" -> "0.6.1-7.1build1"
+"url" -> "http://libgpiv.sourceforge.net/"
+)

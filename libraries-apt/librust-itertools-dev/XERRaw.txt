@@ -1,0 +1,6 @@
+(
+"target" -> "librust-itertools-dev"
+"deps" -> {  }
+"mode" -> "apt"
+"version" -> "0.10.1-1"
+)
