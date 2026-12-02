@@ -38,8 +38,15 @@ except OSError:
 m = re.search(r'"defines"\s*->\s*\{([^}]*)\}', text)
 args = re.findall(r'"([^"]+)"', m.group(1)) if m else []
 os.makedirs("v8/out/xer-release", exist_ok=True)
+def gnq(a):
+    if "=" not in a:
+        return a
+    k, v = a.split("=", 1)
+    if v in ("true", "false") or v.replace("-", "").isdigit() or v.startswith(("[", "\"")):
+        return a
+    return k + "=\"" + v + "\""
 with open("v8/out/xer-release/args.gn", "w") as f:
-    f.write("\n".join(args) + "\n")
+    f.write("\n".join(gnq(a) for a in args) + "\n")
 print("args.gn: %d entries" % len(args))
 PYEOF
 
