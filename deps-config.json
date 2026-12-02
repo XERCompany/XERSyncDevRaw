@@ -71,7 +71,7 @@
     "ffmpeg": "--disable-doc --disable-debug --disable-network --disable-autodetect --enable-gpl --enable-nonfree",
     "x264": "--enable-static --disable-cli --disable-opencl",
     "openssl": "no-shared no-tests",
-    "libvpx": "--disable-examples --disable-tests --disable-docs --disable-tools --disable-unit-tests --enable-vp8 --enable-vp9",
+    "libvpx": "--disable-examples --disable-docs --disable-tools --disable-unit-tests --enable-vp8 --enable-vp9",
     "nettle": "--disable-openssl --disable-documentation --disable-nls",
     "gettext": "--disable-java --disable-csharp --disable-openmp --without-git --disable-nls",
     "libiconv": "--disable-nls",
