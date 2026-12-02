@@ -52,5 +52,8 @@
   },
   "include_subdirs": [
     "freetype2"
-  ]
+  ],
+  "compile_flags": {
+    "cryptopp": "-mssse3 -maes -mpclmul -msse4.2 -mavx2 -mbmi2 -msha"
+  }
 }
