@@ -44,5 +44,10 @@
     "icu": "autotools-only (icu4c source layout)",
     "skia": "GN project; generated static-lib source list cannot reproduce GN configuration",
     "v8": "GN project; generated static-lib source list cannot reproduce GN configuration"
+  },
+  "merge_static_libs": {
+    "libwebp": [
+      "libsharpyuv"
+    ]
   }
 }
