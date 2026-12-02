@@ -60,6 +60,6 @@
     "cryptopp": "-mssse3 -maes -mpclmul -msse4.2 -mavx2 -mbmi2 -msha"
   },
   "link_flags": {
-    "libjxl": "-lzstd -lbrotlienc -lbrotlidec -lbrotlicommon"
+    "libjxl": "-lzstd -lbrotlienc -lbrotlidec -lbrotlicommon -ldeflate -lz -lpng -ljpeg"
   }
 }
