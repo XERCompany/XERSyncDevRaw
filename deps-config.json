@@ -40,6 +40,9 @@
       "glslang",
       "spirv-tools",
       "spirv-headers"
+    ],
+    "openimageio": [
+      "opencolorio"
     ]
   },
   "custom_build_deps": {
