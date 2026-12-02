@@ -72,7 +72,13 @@
     "x264": "--enable-static --disable-cli --disable-opencl",
     "openssl": "no-shared no-tests",
     "libvpx": "--disable-examples --disable-tests --disable-docs --disable-tools --disable-unit-tests --enable-vp8 --enable-vp9",
-    "nettle": "--disable-openssl --disable-documentation",
-    "gettext": "--disable-java --disable-csharp --disable-openmp --without-git --disable-nls"
+    "nettle": "--disable-openssl --disable-documentation --disable-nls",
+    "gettext": "--disable-java --disable-csharp --disable-openmp --without-git --disable-nls",
+    "libiconv": "--disable-nls",
+    "libunistring": "--disable-nls",
+    "libidn2": "--disable-nls",
+    "libtasn1": "--disable-nls",
+    "mpg123": "--disable-nls --disable-modules --with-audio=dummy",
+    "openldap": "--disable-slapd --disable-nls --without-cyrus-sasl"
   }
 }
