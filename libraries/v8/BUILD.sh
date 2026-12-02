@@ -7,6 +7,7 @@ set -euo pipefail
 
 work="${1:?usage: BUILD.sh <workdir>}"
 mkdir -p "$work"
+work="$(cd "$work" && pwd)"   # absolute — PATH entries must not be relative
 cd "$work"
 
 if [ ! -d depot_tools ]; then
