@@ -49,5 +49,8 @@
     "libwebp": [
       "libsharpyuv"
     ]
-  }
+  },
+  "include_subdirs": [
+    "freetype2"
+  ]
 }
