@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-leveldatabase"
-"deps" -> { "base"; "components"; "crc32c"; "google_benchmark"; "googletest"; "re2"; "snappy" }
+"deps" -> { "chromium-base"; "chromium-components"; "crc32c"; "googletest"; "re2"; "snappy" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/leveldatabase"

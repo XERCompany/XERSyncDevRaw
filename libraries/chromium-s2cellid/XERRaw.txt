@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-s2cellid"
-"deps" -> { "base" }
+"deps" -> { "chromium-base" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/s2cellid"

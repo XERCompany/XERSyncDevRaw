@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-libxml"
-"deps" -> { "base"; "components"; "fontconfig"; "icu"; "libxslt"; "services"; "zlib" }
+"deps" -> { "chromium-base"; "chromium-components"; "fontconfig"; "icu"; "libxslt"; "chromium-services"; "zlib" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/libxml"

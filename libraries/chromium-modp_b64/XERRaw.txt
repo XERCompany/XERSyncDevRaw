@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-modp_b64"
-"deps" -> { "base"; "blink"; "openscreen" }
+"deps" -> { "chromium-base"; "chromium-blink"; "openscreen" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/modp_b64"

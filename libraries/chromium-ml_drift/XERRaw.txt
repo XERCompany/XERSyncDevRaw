@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-ml_drift"
-"deps" -> { "abseil-cpp"; "dawn"; "farmhash"; "flatbuffers"; "fp16"; "gemmlowp"; "litert"; "pthreadpool"; "tflite"; "xnnpack" }
+"deps" -> { "abseil-cpp"; "chromium-dawn"; "farmhash"; "flatbuffers"; "fp16"; "gemmlowp"; "litert"; "pthreadpool"; "tflite"; "xnnpack" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/ml_drift"

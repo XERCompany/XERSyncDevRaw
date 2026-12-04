@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-oak"
-"deps" -> { "abseil-cpp"; "boringssl"; "components"; "protobuf" }
+"deps" -> { "abseil-cpp"; "boringssl"; "chromium-components"; "protobuf" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/oak"

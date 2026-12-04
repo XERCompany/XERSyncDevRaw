@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-services"
-"deps" -> { "android_deps"; "androidx"; "base"; "components"; "google-truth"; "hamcrest"; "jni_zero"; "junit"; "mojo"; "net"; "skia"; "ui" }
+"deps" -> { "chromium-base"; "chromium-components"; "chromium-mojo"; "chromium-net"; "chromium-skia"; "chromium-ui" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "services"

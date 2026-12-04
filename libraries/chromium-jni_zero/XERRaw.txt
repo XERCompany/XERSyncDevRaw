@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-jni_zero"
-"deps" -> { "base"; "jdk" }
+"deps" -> { "chromium-base" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/jni_zero"

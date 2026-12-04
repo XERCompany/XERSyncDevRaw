@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-shell-encryption"
-"deps" -> { "abseil-cpp"; "base"; "boringssl"; "highway"; "protobuf" }
+"deps" -> { "abseil-cpp"; "chromium-base"; "boringssl"; "highway"; "protobuf" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/shell-encryption"

@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-grpc-java"
-"deps" -> { "android_deps"; "protobuf" }
+"deps" -> { "protobuf" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/grpc-java"

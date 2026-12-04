@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-private-join-and-compute"
-"deps" -> { "abseil-cpp"; "base"; "boringssl" }
+"deps" -> { "abseil-cpp"; "chromium-base"; "boringssl" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/private-join-and-compute"

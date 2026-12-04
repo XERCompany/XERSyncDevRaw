@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-net"
-"deps" -> { "abseil-cpp"; "anonymous_tokens"; "base"; "boringssl"; "brotli"; "components"; "fuchsia-sdk"; "fuzztest"; "google_benchmark"; "icu"; "jni_zero"; "libprotobuf-mutator"; "mojo"; "perfetto"; "protobuf"; "quic_trace"; "rust"; "simdutf"; "sqlite"; "ui"; "zlib"; "zstd" }
+"deps" -> { "abseil-cpp"; "anonymous_tokens"; "chromium-base"; "boringssl"; "brotli"; "chromium-components"; "icu"; "chromium-mojo"; "perfetto"; "protobuf"; "quic_trace"; "simdutf"; "sqlite"; "chromium-ui"; "zlib"; "zstd" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "net"

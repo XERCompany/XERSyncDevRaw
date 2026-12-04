@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-media"
-"deps" -> { "base"; "cc"; "ffmpeg"; "fuchsia-sdk"; "gpu"; "libwebm"; "libyuv"; "opus"; "ui"; "widevine" }
+"deps" -> { "chromium-base"; "chromium-cc"; "ffmpeg"; "chromium-gpu"; "libwebm"; "libyuv"; "opus"; "chromium-ui"; "widevine" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "media"

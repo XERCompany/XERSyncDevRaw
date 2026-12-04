@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-nearby"
-"deps" -> { "abseil-cpp"; "base"; "boringssl"; "googletest"; "protobuf"; "smhasher"; "ukey2"; "webrtc_overrides" }
+"deps" -> { "abseil-cpp"; "chromium-base"; "boringssl"; "googletest"; "protobuf"; "smhasher"; "ukey2"; "webrtc_overrides" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/nearby"

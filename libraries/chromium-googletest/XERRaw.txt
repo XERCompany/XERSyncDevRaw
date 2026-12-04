@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-googletest"
-"deps" -> { "abseil-cpp"; "base"; "fuchsia-sdk"; "re2"; "webrtc" }
+"deps" -> { "abseil-cpp"; "chromium-base"; "re2"; "chromium-webrtc" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/googletest"

@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-android_provider"
-"deps" -> { "androidx" }
+"deps" -> {  }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/android_provider"

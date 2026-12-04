@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-components"
-"deps" -> { "angle"; "base"; "chromeos"; "content"; "fuchsia-sdk"; "google_benchmark"; "icu"; "libaddressinput"; "media"; "net"; "node"; "services"; "skia"; "subresource-filter-ruleset"; "ui"; "widevine" }
+"deps" -> { "chromium-angle"; "chromium-base"; "chromeos"; "chromium-content"; "icu"; "libaddressinput"; "chromium-media"; "chromium-net"; "node"; "chromium-services"; "chromium-skia"; "subresource-filter-ruleset"; "chromium-ui"; "widevine" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "components"

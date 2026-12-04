@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-search_engines_data"
-"deps" -> { "base"; "components" }
+"deps" -> { "chromium-base"; "chromium-components" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/search_engines_data"

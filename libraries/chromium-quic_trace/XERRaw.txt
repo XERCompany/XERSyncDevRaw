@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-quic_trace"
-"deps" -> { "net"; "protobuf" }
+"deps" -> { "chromium-net"; "protobuf" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/quic_trace"
