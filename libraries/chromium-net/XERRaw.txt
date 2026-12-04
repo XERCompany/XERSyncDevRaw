@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-net"
 "deps" -> { "abseil-cpp"; "anonymous_tokens"; "chromium-base"; "boringssl"; "brotli"; "chromium-components"; "icu"; "chromium-mojo"; "perfetto"; "protobuf"; "quic_trace"; "simdutf"; "sqlite"; "chromium-ui"; "zlib"; "zstd" }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "net"
 )

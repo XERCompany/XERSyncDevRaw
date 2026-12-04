@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-dav2d"
 "deps" -> { "nasm" }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/dav2d"
 )

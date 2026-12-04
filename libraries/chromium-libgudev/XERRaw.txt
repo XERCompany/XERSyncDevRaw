@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-libgudev"
 "deps" -> { "glib"; "libinput" }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/libgudev"
 )

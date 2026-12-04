@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-litert"
 "deps" -> { "abseil-cpp"; "chromium-base"; "coremltools"; "cpuinfo"; "chromium-dawn"; "eigen3"; "farmhash"; "fft2d"; "flatbuffers"; "fp16"; "gemmlowp"; "ml_drift"; "ml_dtypes"; "neon_2_sse"; "protobuf"; "pthreadpool"; "ruy"; "safeint"; "chromium-services"; "tflite"; "xnnpack"; "zlib" }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/litert"
 )

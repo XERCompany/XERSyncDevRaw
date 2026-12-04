@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-microsoft_dxheaders"
 "deps" -> {  }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/microsoft_dxheaders"
 )

@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-material_web_components"
 "deps" -> { "closure_compiler"; "chromium-ui" }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/material_web_components"
 )

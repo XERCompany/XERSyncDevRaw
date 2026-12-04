@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-crabbyavif"
 "deps" -> { "dav1d"; "libyuv" }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/crabbyavif"
 )

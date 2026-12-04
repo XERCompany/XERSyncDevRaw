@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-cc"
 "deps" -> { "chromium-angle"; "chromium-base"; "chromium-blink"; "chromium-components"; "chromium-dawn"; "chromium-gpu"; "chromium-media"; "chromium-mojo"; "chromium-services"; "chromium-skia"; "chromium-ui" }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "cc"
 )

@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-private_membership"
 "deps" -> { "abseil-cpp"; "chromium-base"; "boringssl"; "private-join-and-compute"; "protobuf"; "shell-encryption" }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/private_membership"
 )

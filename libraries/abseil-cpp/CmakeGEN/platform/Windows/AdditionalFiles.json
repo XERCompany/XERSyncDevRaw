@@ -1,0 +1,13 @@
+{
+  "files" : 
+  [
+    "absl/time/internal/cctz/src/time_zone_name_win_test.cc",
+    "absl/time/internal/cctz/src/time_zone_name_win.cc",
+    "absl/synchronization/internal/waiter.h",
+    "absl/synchronization/internal/win32_waiter.h"
+  ],
+  "library" : "abseil-cpp",
+  "platform" : "Windows",
+  "total_files_analyzed" : 883,
+  "total_includes" : 8668
+}

@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-services"
 "deps" -> { "chromium-base"; "chromium-components"; "chromium-mojo"; "chromium-net"; "chromium-skia"; "chromium-ui" }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "services"
 )

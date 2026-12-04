@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-ash"
 "deps" -> { "chromium-base"; "chromium-blink"; "chromium-cc"; "chromeos"; "chromium-components"; "chromium-content"; "chromium-gpu"; "icu"; "material_color_utilities"; "chromium-media"; "chromium-mojo"; "chromium-net"; "perfetto"; "re2"; "chromium-services"; "chromium-skia"; "chromium-ui"; "zlib" }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "ash"
 )

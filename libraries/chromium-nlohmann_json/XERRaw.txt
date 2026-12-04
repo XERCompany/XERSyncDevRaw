@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-nlohmann_json"
 "deps" -> {  }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/nlohmann_json"
 )

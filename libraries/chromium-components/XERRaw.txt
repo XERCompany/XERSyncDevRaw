@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-components"
 "deps" -> { "chromium-angle"; "chromium-base"; "chromeos"; "chromium-content"; "icu"; "libaddressinput"; "chromium-media"; "chromium-net"; "node"; "chromium-services"; "chromium-skia"; "subresource-filter-ruleset"; "chromium-ui"; "widevine" }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "components"
 )

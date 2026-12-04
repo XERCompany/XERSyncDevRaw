@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-gpu"
 "deps" -> { "chromium-angle"; "chromium-base"; "chromium-cc"; "chromium-components"; "chromium-dawn"; "libyuv"; "chromium-media"; "microsoft_dxheaders"; "chromium-mojo"; "chromium-net"; "protobuf"; "re2"; "chromium-skia"; "chromium-ui" }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "gpu"
 )

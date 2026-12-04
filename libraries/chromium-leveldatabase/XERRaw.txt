@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-leveldatabase"
 "deps" -> { "chromium-base"; "chromium-components"; "crc32c"; "googletest"; "re2"; "snappy" }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/leveldatabase"
 )

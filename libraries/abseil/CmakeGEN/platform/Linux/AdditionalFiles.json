@@ -1,0 +1,11 @@
+{
+  "files" : 
+  [
+    "absl/base/internal/direct_mmap.h",
+    "absl/synchronization/internal/futex.h"
+  ],
+  "library" : "abseil",
+  "platform" : "Linux",
+  "total_files_analyzed" : 883,
+  "total_includes" : 8668
+}

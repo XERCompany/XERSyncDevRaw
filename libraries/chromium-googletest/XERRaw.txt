@@ -1,7 +1,7 @@
 (
 "target" -> "chromium-googletest"
 "deps" -> { "abseil-cpp"; "chromium-base"; "re2"; "chromium-webrtc" }
-"mode" -> "gn"
+"mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/googletest"
 )
