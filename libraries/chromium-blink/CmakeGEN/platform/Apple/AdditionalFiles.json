@@ -1,0 +1,16 @@
+{
+  "files" : 
+  [
+    "renderer/core/editing/commands/smart_replace_cf.cc",
+    "renderer/platform/text/apple/hyphenation_apple.cc",
+    "renderer/controller/memory_usage_monitor_mac.cc",
+    "renderer/platform/fonts/mac/font_matcher_mac.h",
+    "renderer/platform/fonts/mac/attributed_string_type_converter.h",
+    "renderer/build/mac/prefix.h",
+    "renderer/core/editing/substring_util.h"
+  ],
+  "library" : "chromium-blink",
+  "platform" : "Apple",
+  "total_files_analyzed" : 14095,
+  "total_includes" : 143933
+}

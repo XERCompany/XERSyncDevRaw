@@ -1,0 +1,21 @@
+{
+  "files" : 
+  [
+    "samples/SimpleTexturedOpenGL/SimpleTexturedOpenGL/src/model_loading.cpp",
+    "samples/SimpleTexturedDirectx11/SimpleTexturedDirectx11/main.cpp",
+    "tools/assimp_view/code/MessageProc.cpp",
+    "code/Common/Win32DebugLogStream.h",
+    "tools/assimp_view/code/stdafx.h",
+    "tools/assimp_view/code/AssetHelper.h",
+    "tools/assimp_view/code/Display.h",
+    "samples/SimpleTexturedDirectx11/SimpleTexturedDirectx11/Mesh.h",
+    "samples/SimpleTexturedDirectx11/SimpleTexturedDirectx11/TextureLoader.h",
+    "samples/SimpleTexturedDirectx11/SimpleTexturedDirectx11/ModelLoader.h",
+    "contrib/zlib/contrib/minizip/iowin32.h",
+    "include/assimp/SGSpatialSort.h"
+  ],
+  "library" : "assimp",
+  "platform" : "Windows",
+  "total_files_analyzed" : 1473,
+  "total_includes" : 6880
+}

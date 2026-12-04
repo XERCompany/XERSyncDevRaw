@@ -1,0 +1,10 @@
+{
+  "files" : 
+  [
+    "include/curl/curl.h"
+  ],
+  "library" : "curl",
+  "platform" : "Apple",
+  "total_files_analyzed" : 260,
+  "total_includes" : 405
+}

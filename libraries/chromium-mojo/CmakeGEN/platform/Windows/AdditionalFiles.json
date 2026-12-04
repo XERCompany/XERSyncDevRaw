@@ -1,0 +1,15 @@
+{
+  "files" : 
+  [
+    "public/cpp/platform/platform_handle_security_util_win.cc",
+    "public/cpp/platform/named_platform_channel_win.cc",
+    "public/cpp/platform/platform_channel_server_win.cc",
+    "core/test/test_utils_win.cc",
+    "core/channel_win.cc",
+    "public/cpp/base/logfont_win_mojom_traits.h"
+  ],
+  "library" : "chromium-mojo",
+  "platform" : "Windows",
+  "total_files_analyzed" : 671,
+  "total_includes" : 5386
+}

@@ -1,0 +1,20 @@
+{
+  "files" : 
+  [
+    "base/network_interfaces_getifaddrs_android.cc",
+    "base/address_map_cache_linux.cc",
+    "base/address_map_linux.cc",
+    "base/address_tracker_linux_unittest.cc",
+    "base/address_tracker_linux.cc",
+    "base/network_change_notifier_linux_unittest.cc",
+    "base/network_interfaces_linux.cc",
+    "base/address_tracker_linux_test_util.cc",
+    "base/network_change_notifier_linux_portal.h",
+    "base/address_tracker_linux.h",
+    "base/address_tracker_linux_test_util.h"
+  ],
+  "library" : "chromium-net",
+  "platform" : "Linux",
+  "total_files_analyzed" : 655,
+  "total_includes" : 6303
+}

@@ -1,0 +1,17 @@
+{
+  "files" : 
+  [
+    "renderer/platform/image-encoders/image_encoder.cc",
+    "renderer/platform/fonts/font_platform_data.cc",
+    "renderer/platform/fonts/linux/font_cache_linux.cc",
+    "renderer/platform/fonts/linux/font_unique_name_lookup_linux.cc",
+    "renderer/platform/fonts/skia/font_cache_skia.cc",
+    "renderer/platform/image-decoders/jpeg/jpeg_image_decoder.cc",
+    "renderer/platform/precompile_platform.h",
+    "renderer/core/precompile_core.h"
+  ],
+  "library" : "chromium-blink",
+  "platform" : "Linux",
+  "total_files_analyzed" : 14095,
+  "total_includes" : 143933
+}

@@ -1,0 +1,38 @@
+{
+  "files" : 
+  [
+    "test/echo/echo_preload_library_win.cc",
+    "resource_coordinator/public/cpp/memory_instrumentation/os_metrics_win.cc",
+    "device/hid/hid_connection_win.cc",
+    "device/hid/hid_service_win_unittest.cc",
+    "device/time_zone_monitor/time_zone_monitor_win.cc",
+    "device/usb/usb_device_win.cc",
+    "device/usb/usb_device_handle_win_unittest.cc",
+    "device/usb/scoped_winusb_handle.cc",
+    "device/usb/usb_service_win.cc",
+    "device/usb/usb_device_handle_win.cc",
+    "device/geolocation/wifi_data_provider_win.cc",
+    "device/wake_lock/power_save_blocker/power_save_blocker_win.cc",
+    "device/serial/serial_device_enumerator_win.cc",
+    "device/serial/serial_io_handler_win.cc",
+    "preferences/tracked/registry_hash_store_contents_win.cc",
+    "preferences/tracked/device_id_win.cc",
+    "proxy_resolver_win/windows_system_proxy_resolver_impl_unittest.cc",
+    "webnn/ort/tensor_impl_ort.cc",
+    "webnn/ort/platform_functions_ort.h",
+    "webnn/public/cpp/platform_functions_win.h",
+    "proxy_resolver_win/winhttp_api_wrapper_impl.h",
+    "proxy_resolver_win/winhttp_api_wrapper.h",
+    "proxy_resolver_win/windows_system_proxy_resolver_impl.h",
+    "device/utils/setupdi_utils_win.h",
+    "device/battery/battery_status_manager_win.h",
+    "device/geolocation/wifi_data_provider_common_win.h",
+    "device/hid/hid_preparsed_data.h",
+    "device/hid/hid_service_win.h",
+    "device/hid/hid_connection_win.h"
+  ],
+  "library" : "chromium-services",
+  "platform" : "Windows",
+  "total_files_analyzed" : 2765,
+  "total_includes" : 28181
+}

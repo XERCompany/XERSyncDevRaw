@@ -1,0 +1,16 @@
+{
+  "files" : 
+  [
+    "app/content_main_runner_impl.cc",
+    "browser/accessibility/browser_accessibility_state_impl_auralinux.cc",
+    "browser/accessibility/accessibility_auralinux_browsertest.cc",
+    "browser/child_process_launcher_helper_linux.cc",
+    "browser/network/address_map_linux_browsertest.cc",
+    "browser/sandbox_ipc_linux.cc",
+    "browser/service_host/utility_process_sandbox_browsertest.cc"
+  ],
+  "library" : "chromium-content",
+  "platform" : "Linux",
+  "total_files_analyzed" : 3022,
+  "total_includes" : 48316
+}

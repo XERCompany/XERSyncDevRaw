@@ -1,0 +1,23 @@
+{
+  "files" : 
+  [
+    "base/winsock_init.cc",
+    "base/net_errors_win.cc",
+    "base/network_change_notifier_win.cc",
+    "base/winsock_util.cc",
+    "base/file_stream_context_win.cc",
+    "base/platform_mime_util_win.cc",
+    "cert/internal/path_builder_trust_store_win_unittest.cc",
+    "cert/internal/trust_store_win_unittest.cc",
+    "cert/x509_util_win.h",
+    "cert/internal/trust_store_win.h",
+    "base/winsock_util.h",
+    "base/winsock_init.h",
+    "base/network_interfaces_win.h",
+    "base/network_change_notifier_win.h"
+  ],
+  "library" : "chromium-net",
+  "platform" : "Windows",
+  "total_files_analyzed" : 655,
+  "total_includes" : 6303
+}

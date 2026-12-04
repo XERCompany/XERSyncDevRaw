@@ -1,0 +1,20 @@
+{
+  "files" : 
+  [
+    "browser/accessibility/browser_accessibility_state_impl_win.cc",
+    "browser/child_process_sandbox_support_win_unittest.cc",
+    "browser/network/network_service_process_tracker_win_browsertest.cc",
+    "browser/renderer_host/legacy_render_widget_host_win.cc",
+    "browser/renderer_host/dwrite_font_proxy_impl_win.cc",
+    "browser/sandbox_support_win_impl.cc",
+    "browser/file_system_access/file_path_watcher/file_path_watcher_win.cc",
+    "browser/file_system_access/file_path_watcher/file_path_watcher_change_tracker.cc",
+    "browser/renderer_host/direct_manipulation_test_helper_win.h",
+    "browser/renderer_host/direct_manipulation_helper_win.h",
+    "browser/renderer_host/direct_manipulation_event_handler_win.h"
+  ],
+  "library" : "chromium-content",
+  "platform" : "Windows",
+  "total_files_analyzed" : 3022,
+  "total_includes" : 48316
+}

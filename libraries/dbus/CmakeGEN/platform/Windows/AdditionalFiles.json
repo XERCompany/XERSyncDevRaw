@@ -1,0 +1,11 @@
+{
+  "files" : 
+  [
+    "dbus/dbus-sysdeps-wince-glue.h",
+    "dbus/dbus-sysdeps-win.h"
+  ],
+  "library" : "dbus",
+  "platform" : "Windows",
+  "total_files_analyzed" : 110,
+  "total_includes" : 305
+}

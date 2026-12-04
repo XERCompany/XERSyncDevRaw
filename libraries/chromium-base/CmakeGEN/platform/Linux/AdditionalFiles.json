@@ -1,0 +1,20 @@
+{
+  "files" : 
+  [
+    "process/process_linux.cc",
+    "android/thread_instruction_count.cc",
+    "android/linker/ashmem.cc",
+    "message_loop/message_pump_glib_unittest.cc",
+    "message_loop/message_pump_glib.cc",
+    "profiler/stack_copier_signal.cc",
+    "profiler/stack_sampling_profiler_unittest.cc",
+    "allocator/partition_allocator/src/partition_alloc/build_config.h",
+    "allocator/partition_allocator/src/partition_alloc/shim/allocator_shim_override_glibc_weak_symbols.h",
+    "message_loop/message_pump_epoll.h",
+    "message_loop/message_pump_glib.h"
+  ],
+  "library" : "chromium-base",
+  "platform" : "Linux",
+  "total_files_analyzed" : 3125,
+  "total_includes" : 25099
+}

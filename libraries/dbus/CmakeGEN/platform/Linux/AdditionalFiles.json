@@ -1,0 +1,10 @@
+{
+  "files" : 
+  [
+    "test/test-utils-glib.h"
+  ],
+  "library" : "dbus",
+  "platform" : "Linux",
+  "total_files_analyzed" : 110,
+  "total_includes" : 305
+}

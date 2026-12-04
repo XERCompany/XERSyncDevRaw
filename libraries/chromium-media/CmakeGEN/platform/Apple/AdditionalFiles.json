@@ -1,0 +1,14 @@
+{
+  "files" : 
+  [
+    "gpu/mac/vt_hdr_metadata_unittest.cc",
+    "midi/midi_manager_mac.cc",
+    "audio/mac/screen_capture_kit_swizzler.h",
+    "base/mac/color_space_util_mac.h",
+    "gpu/mac/vt_config_util.h"
+  ],
+  "library" : "chromium-media",
+  "platform" : "Apple",
+  "total_files_analyzed" : 3108,
+  "total_includes" : 30209
+}

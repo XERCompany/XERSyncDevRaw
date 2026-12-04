@@ -1,0 +1,14 @@
+{
+  "files" : 
+  [
+    "public/cpp/platform/named_platform_channel_mac.cc",
+    "core/channel_mac.cc",
+    "core/ipcz_driver/mach_voucher_release_pool_mac.cc",
+    "core/ipcz_driver/mach_voucher_release_pool_mac_unittest.cc",
+    "core/ipcz_driver/mach_voucher_release_pool_mac.h"
+  ],
+  "library" : "chromium-mojo",
+  "platform" : "Apple",
+  "total_files_analyzed" : 671,
+  "total_includes" : 5386
+}
