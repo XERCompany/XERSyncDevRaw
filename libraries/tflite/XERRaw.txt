@@ -1,0 +1,7 @@
+(
+"target" -> "tflite"
+"deps" -> { "abseil-cpp"; "base"; "coremltools"; "cpuinfo"; "eigen3"; "farmhash"; "fft2d"; "flatbuffers"; "fp16"; "gemmlowp"; "litert"; "mediapipe"; "ml_dtypes"; "neon_2_sse"; "protobuf"; "pthreadpool"; "ruy"; "xnnpack" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/tflite"
+)

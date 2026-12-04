@@ -1,0 +1,7 @@
+(
+"target" -> "android_swipe_refresh"
+"deps" -> { "androidx" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/android_swipe_refresh"
+)

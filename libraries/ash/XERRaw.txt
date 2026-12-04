@@ -1,0 +1,7 @@
+(
+"target" -> "ash"
+"deps" -> { "base"; "blink"; "cc"; "chromeos"; "components"; "content"; "gpu"; "icu"; "material_color_utilities"; "media"; "mojo"; "net"; "perfetto"; "re2"; "rust"; "services"; "skia"; "ui"; "zlib" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "ash"
+)

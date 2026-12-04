@@ -1,0 +1,7 @@
+(
+"target" -> "gpu"
+"deps" -> { "angle"; "base"; "cc"; "components"; "dawn"; "fuchsia-sdk"; "libprotobuf-mutator"; "libyuv"; "media"; "microsoft_dxheaders"; "mojo"; "net"; "protobuf"; "re2"; "skia"; "ui" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "gpu"
+)

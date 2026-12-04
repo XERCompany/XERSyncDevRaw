@@ -1,0 +1,7 @@
+(
+"target" -> "tensorflow-text"
+"deps" -> { "abseil-cpp"; "flatbuffers"; "icu"; "ml_dtypes"; "re2"; "tflite" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/tensorflow-text"
+)

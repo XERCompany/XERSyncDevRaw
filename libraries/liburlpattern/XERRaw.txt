@@ -1,0 +1,7 @@
+(
+"target" -> "liburlpattern"
+"deps" -> { "abseil-cpp"; "base"; "icu" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/liburlpattern"
+)

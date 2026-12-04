@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-bidi"
+"deps" -> { "node" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/chromium-bidi"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "jdk11"
+"deps" -> {  }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/jdk11"
+)

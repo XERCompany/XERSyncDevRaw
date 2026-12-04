@@ -1,0 +1,7 @@
+(
+"target" -> "anonymous_tokens"
+"deps" -> { "abseil-cpp"; "base"; "boringssl"; "protobuf"; "rust" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/anonymous_tokens"
+)

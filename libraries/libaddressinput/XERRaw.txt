@@ -1,0 +1,7 @@
+(
+"target" -> "libaddressinput"
+"deps" -> { "base"; "components"; "icu"; "mojo"; "net"; "re2"; "services" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/libaddressinput"
+)

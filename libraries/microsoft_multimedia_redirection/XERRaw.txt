@@ -1,0 +1,7 @@
+(
+"target" -> "microsoft_multimedia_redirection"
+"deps" -> {  }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/microsoft_multimedia_redirection"
+)

@@ -1,0 +1,7 @@
+(
+"target" -> "lens_server_proto"
+"deps" -> { "components"; "omnibox_proto"; "protobuf" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/lens_server_proto"
+)

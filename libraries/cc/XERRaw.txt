@@ -1,0 +1,7 @@
+(
+"target" -> "cc"
+"deps" -> { "android_deps"; "androidx"; "angle"; "base"; "blink"; "components"; "dawn"; "fuchsia-sdk"; "gpu"; "jni_zero"; "media"; "mojo"; "services"; "skia"; "ui" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "cc"
+)

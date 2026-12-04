@@ -1,0 +1,7 @@
+(
+"target" -> "cardboard"
+"deps" -> { "android_deps"; "androidx"; "base"; "jni_zero"; "protobuf"; "ui" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/cardboard"
+)

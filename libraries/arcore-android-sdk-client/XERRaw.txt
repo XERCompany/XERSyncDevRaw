@@ -1,0 +1,7 @@
+(
+"target" -> "arcore-android-sdk-client"
+"deps" -> {  }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/arcore-android-sdk-client"
+)

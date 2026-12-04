@@ -1,0 +1,7 @@
+(
+"target" -> "android_deps"
+"deps" -> { "androidx"; "byte_buddy"; "hamcrest"; "icu4j"; "junit" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/android_deps"
+)

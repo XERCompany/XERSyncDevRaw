@@ -1,0 +1,7 @@
+(
+"target" -> "fuzztest"
+"deps" -> { "abseil-cpp"; "protobuf"; "re2" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/fuzztest"
+)
