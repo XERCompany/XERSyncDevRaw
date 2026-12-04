@@ -1,0 +1,8 @@
+(
+"target" -> "mupdf"
+"deps" -> { }
+"mode" -> "makefile"
+"github_url" -> "https://github.com/ArtifexSoftware/mupdf"
+"build_driver" -> "make"
+"defines" -> { }
+)
