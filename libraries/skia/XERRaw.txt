@@ -1,6 +1,8 @@
 (
 "target" -> "skia"
-"deps" -> { "abseil"; "dlfcn-win32"; "expat"; "ffmpeg"; "fontconfig"; "freetype"; "harfbuzz"; "icu"; "libjpeg-turbo"; "libpng"; "libwebp"; "llvm-mingw"; "opengl"; "opengl-registry"; "vulkan-headers"; "zlib" }
-"mode" -> "github"
-"github_url" -> "https://github.com/google/skia"
+"deps" -> { }
+"mode" -> "gn"
+"github_url" -> "https://skia.googlesource.com/skia"
+"build_driver" -> "skia_gn"
+"defines" -> { "is_debug=false"; "is_component_build=false"; "is_official_build=true"; "skia_enable_gpu=false"; "skia_use_icu=false"; "skia_use_fontconfig=false"; "skia_enable_pdf=false"; "skia_enable_tools=false"; "skia_use_piex=false"; "skia_enable_skottie=false"; "skia_enable_svg=false"; "skia_use_expat=false"; "skia_use_libjpeg_turbo=true"; "skia_use_libpng=true"; "skia_use_libwebp=true"; "skia_use_zlib=true" }
 )
