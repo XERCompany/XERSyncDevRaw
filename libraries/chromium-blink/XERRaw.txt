@@ -1,12 +1,6 @@
 (
 "target" -> "chromium-blink"
-"deps" -> {
-"chromium-base" -> ""
-"chromium-cc" -> ""
-"chromium-services" -> ""
-"chromium-ui" -> ""
-"v8" -> ""
-}
+"deps" -> { "chromium-base"; "chromium-cc"; "chromium-services"; "chromium-ui"; "v8" }
 "mode" -> "gn"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "third_party/blink"
