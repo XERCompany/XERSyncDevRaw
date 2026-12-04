@@ -1,7 +1,0 @@
-(
-"target" -> "content_analysis_sdk"
-"deps" -> { "protobuf" }
-"mode" -> "gn"
-"github_url" -> "https://chromium.googlesource.com/chromium/src"
-"chromium_path" -> "third_party/content_analysis_sdk"
-)

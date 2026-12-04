@@ -1,7 +1,0 @@
-(
-"target" -> "webrtc_overrides"
-"deps" -> { "abseil-cpp"; "base"; "webrtc" }
-"mode" -> "gn"
-"github_url" -> "https://chromium.googlesource.com/chromium/src"
-"chromium_path" -> "third_party/webrtc_overrides"
-)

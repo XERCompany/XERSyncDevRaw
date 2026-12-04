@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-mediapipe"
+"deps" -> { "abseil-cpp"; "cpu_features"; "eigen3"; "flatbuffers"; "gemmlowp"; "pffft"; "protobuf"; "re2"; "sentencepiece"; "tensorflow-text"; "tflite"; "zlib" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/mediapipe"
+)

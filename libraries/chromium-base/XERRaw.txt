@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-base"
+"deps" -> { "abseil-cpp"; "android_deps"; "android_sdk"; "androidx"; "boringssl"; "ced"; "components"; "cpu_features"; "fuchsia-gn-sdk"; "fuchsia-sdk"; "fuzztest"; "google-truth"; "google_benchmark"; "hamcrest"; "icu"; "jdk"; "jni_zero"; "junit"; "libprotobuf-mutator"; "libunwindstack"; "mockito"; "modp_b64"; "perfetto"; "protobuf"; "rust"; "zlib" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "base"
+)

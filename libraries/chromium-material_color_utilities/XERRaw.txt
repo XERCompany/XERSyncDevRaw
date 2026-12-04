@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-material_color_utilities"
+"deps" -> { "abseil-cpp" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/material_color_utilities"
+)

@@ -1,7 +1,0 @@
-(
-"target" -> "ots"
-"deps" -> { "brotli"; "harfbuzz"; "woff2"; "zlib" }
-"mode" -> "gn"
-"github_url" -> "https://chromium.googlesource.com/chromium/src"
-"chromium_path" -> "third_party/ots"
-)

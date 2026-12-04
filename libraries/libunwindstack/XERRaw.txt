@@ -1,7 +1,0 @@
-(
-"target" -> "libunwindstack"
-"deps" -> { "lzma_sdk"; "rust"; "zlib"; "zstd" }
-"mode" -> "gn"
-"github_url" -> "https://chromium.googlesource.com/chromium/src"
-"chromium_path" -> "third_party/libunwindstack"
-)

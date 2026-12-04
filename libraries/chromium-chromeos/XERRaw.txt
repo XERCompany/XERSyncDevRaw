@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-chromeos"
+"deps" -> { "base"; "mojo" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "chromeos"
+)

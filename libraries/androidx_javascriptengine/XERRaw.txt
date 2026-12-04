@@ -1,7 +1,0 @@
-(
-"target" -> "androidx_javascriptengine"
-"deps" -> { "android_deps"; "androidx"; "junit" }
-"mode" -> "gn"
-"github_url" -> "https://chromium.googlesource.com/chromium/src"
-"chromium_path" -> "third_party/androidx_javascriptengine"
-)

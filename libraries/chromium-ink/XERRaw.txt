@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-ink"
+"deps" -> { "abseil-cpp"; "libtess2"; "skia" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/ink"
+)

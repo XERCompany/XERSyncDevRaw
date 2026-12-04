@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-federated_compute"
+"deps" -> { "abseil-cpp"; "base"; "boringssl"; "components"; "oak"; "protobuf"; "re2" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/federated_compute"
+)

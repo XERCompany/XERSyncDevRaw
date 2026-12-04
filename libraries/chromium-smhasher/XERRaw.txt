@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-smhasher"
+"deps" -> { "components"; "nearby" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/smhasher"
+)

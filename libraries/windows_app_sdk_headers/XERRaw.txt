@@ -1,7 +1,0 @@
-(
-"target" -> "windows_app_sdk_headers"
-"deps" -> {  }
-"mode" -> "gn"
-"github_url" -> "https://chromium.googlesource.com/chromium/src"
-"chromium_path" -> "third_party/windows_app_sdk_headers"
-)

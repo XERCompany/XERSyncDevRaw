@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-libdmg-hfsplus"
+"deps" -> { "lzma_sdk"; "zlib" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/libdmg-hfsplus"
+)

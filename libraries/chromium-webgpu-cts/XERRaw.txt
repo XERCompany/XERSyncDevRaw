@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-webgpu-cts"
+"deps" -> { "node" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/webgpu-cts"
+)

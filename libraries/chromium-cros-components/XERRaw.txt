@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-cros-components"
+"deps" -> { "ash"; "material_web_components"; "ui" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/cros-components"
+)

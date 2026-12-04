@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-llvm-libc"
+"deps" -> { "v8" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/llvm-libc"
+)

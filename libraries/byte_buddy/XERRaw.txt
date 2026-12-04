@@ -1,7 +1,0 @@
-(
-"target" -> "byte_buddy"
-"deps" -> { "android_deps"; "androidx"; "aosp_dalvik" }
-"mode" -> "gn"
-"github_url" -> "https://chromium.googlesource.com/chromium/src"
-"chromium_path" -> "third_party/byte_buddy"
-)

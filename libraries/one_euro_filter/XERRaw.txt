@@ -1,7 +1,0 @@
-(
-"target" -> "one_euro_filter"
-"deps" -> {  }
-"mode" -> "gn"
-"github_url" -> "https://chromium.googlesource.com/chromium/src"
-"chromium_path" -> "third_party/one_euro_filter"
-)

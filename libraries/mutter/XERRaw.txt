@@ -1,7 +1,0 @@
-(
-"target" -> "mutter"
-"deps" -> { "glib"; "gsettings-desktop-schemas"; "gvdb"; "libdisplay-info"; "libei"; "libgudev"; "libinput"; "wayland"; "wayland-protocols" }
-"mode" -> "gn"
-"github_url" -> "https://chromium.googlesource.com/chromium/src"
-"chromium_path" -> "third_party/mutter"
-)

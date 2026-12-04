@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-components"
+"deps" -> { "angle"; "base"; "chromeos"; "content"; "fuchsia-sdk"; "google_benchmark"; "icu"; "libaddressinput"; "media"; "net"; "node"; "services"; "skia"; "subresource-filter-ruleset"; "ui"; "widevine" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "components"
+)

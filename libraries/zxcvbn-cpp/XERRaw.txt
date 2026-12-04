@@ -1,7 +1,0 @@
-(
-"target" -> "zxcvbn-cpp"
-"deps" -> { "base"; "icu" }
-"mode" -> "gn"
-"github_url" -> "https://chromium.googlesource.com/chromium/src"
-"chromium_path" -> "third_party/zxcvbn-cpp"
-)

@@ -1,7 +1,0 @@
-(
-"target" -> "content"
-"deps" -> { "base"; "mojo"; "ui" }
-"mode" -> "gn"
-"github_url" -> "https://chromium.googlesource.com/chromium/src"
-"chromium_path" -> "content"
-)

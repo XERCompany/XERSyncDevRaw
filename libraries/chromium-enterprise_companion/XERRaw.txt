@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-enterprise_companion"
+"deps" -> {  }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/enterprise_companion"
+)

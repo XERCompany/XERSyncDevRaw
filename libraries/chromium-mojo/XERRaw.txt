@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-mojo"
+"deps" -> { "base"; "ipcz"; "services" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "mojo"
+)

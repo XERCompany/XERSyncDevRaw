@@ -1,7 +1,0 @@
-(
-"target" -> "cpu_features"
-"deps" -> {  }
-"mode" -> "gn"
-"github_url" -> "https://chromium.googlesource.com/chromium/src"
-"chromium_path" -> "third_party/cpu_features"
-)

@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-tflite_support"
+"deps" -> { "abseil-cpp"; "base"; "flatbuffers"; "libyuv"; "libzip"; "litert"; "protobuf"; "re2"; "tensorflow-text"; "tflite"; "zlib" }
+"mode" -> "gn"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/tflite_support"
+)

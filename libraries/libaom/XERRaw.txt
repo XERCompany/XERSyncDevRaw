@@ -1,7 +1,0 @@
-(
-"target" -> "libaom"
-"deps" -> { "cpu_features"; "fuzztest"; "libyuv"; "nasm" }
-"mode" -> "gn"
-"github_url" -> "https://chromium.googlesource.com/chromium/src"
-"chromium_path" -> "third_party/libaom"
-)
