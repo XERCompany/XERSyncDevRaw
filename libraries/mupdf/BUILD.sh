@@ -35,7 +35,7 @@ make build=release libs -j"$(nproc)" XCFLAGS="-fPIC"
 prefix="$XER_INSTALL_PREFIX"
 if [ -n "$prefix" ]; then
     echo "mupdf: installing into $prefix"
-    make build=release install prefix="$prefix"
+    make build=release install-libs prefix="$prefix"
     # pkg-config for xer's unofficial-libmupdf shim: libmupdf + thirdparty
     mkdir -p "$prefix/lib/pkgconfig"
     cat > "$prefix/lib/pkgconfig/mupdf.pc" <<PC
