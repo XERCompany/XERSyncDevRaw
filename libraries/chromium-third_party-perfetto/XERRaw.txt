@@ -1,0 +1,7 @@
+(
+"target" -> "chromium-third_party-perfetto"
+"deps" -> { }
+"mode" -> "cmake"
+"github_url" -> "https://chromium.googlesource.com/chromium/src"
+"chromium_path" -> "third_party/perfetto"
+)

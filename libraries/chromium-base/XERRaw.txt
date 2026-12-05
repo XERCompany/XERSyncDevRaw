@@ -1,6 +1,6 @@
 (
 "target" -> "chromium-base"
-"deps" -> { "abseil-cpp"; "boringssl"; "ced"; "chromium-components"; "cpu_features"; "icu"; "libunwindstack"; "modp_b64"; "perfetto"; "protobuf"; "zlib" }
+"deps" -> { "abseil-cpp"; "chromium-build"; "chromium-third_party-perfetto"; "boringssl"; "ced"; "chromium-components"; "cpu_features"; "icu"; "libunwindstack"; "modp_b64"; "perfetto"; "protobuf"; "zlib" }
 "mode" -> "cmake"
 "github_url" -> "https://chromium.googlesource.com/chromium/src"
 "chromium_path" -> "base"
