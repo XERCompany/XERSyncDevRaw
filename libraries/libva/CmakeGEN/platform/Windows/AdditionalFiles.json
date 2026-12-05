@@ -1,0 +1,11 @@
+{
+  "files" : 
+  [
+    "va/compat_win32.h",
+    "va/win32/va_win32.h"
+  ],
+  "library" : "libva",
+  "platform" : "Windows",
+  "total_files_analyzed" : 56,
+  "total_includes" : 95
+}

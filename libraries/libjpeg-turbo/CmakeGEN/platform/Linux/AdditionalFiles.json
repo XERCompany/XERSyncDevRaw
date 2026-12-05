@@ -1,0 +1,21 @@
+{
+  "files" : 
+  [
+    "fuzz/decompress_libjpeg.cc",
+    "src/jdcoefct.h",
+    "src/cmyk.h",
+    "src/cdjpeg.h",
+    "src/jdmerge.h",
+    "src/jsamplecomp.h",
+    "src/jdsample.h",
+    "src/jdmainct.h",
+    "src/jdct.h",
+    "src/jchuff.h",
+    "src/jpeglib.h",
+    "simd/nasm/jsimdcfg.inc.h"
+  ],
+  "library" : "libjpeg-turbo",
+  "platform" : "Linux",
+  "total_files_analyzed" : 63,
+  "total_includes" : 131
+}

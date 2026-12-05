@@ -1,0 +1,11 @@
+{
+  "files" : 
+  [
+    "thirdparty/libpng/pngpriv.h",
+    "thirdparty/libpng/png.h"
+  ],
+  "library" : "openjpeg",
+  "platform" : "Linux",
+  "total_files_analyzed" : 128,
+  "total_includes" : 292
+}

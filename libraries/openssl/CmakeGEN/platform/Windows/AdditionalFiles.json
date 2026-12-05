@@ -1,0 +1,29 @@
+{
+  "files" : 
+  [
+    "krb5/src/ccapi/server/win/ccs_os_server.cpp",
+    "krb5/src/windows/installer/wix/custom/custom.cpp",
+    "krb5/src/windows/leashdll/lshutil.cpp",
+    "gost-engine/getopt.h",
+    "krb5/src/windows/lib/cacheapi.h",
+    "krb5/src/windows/leash/StdAfx.h",
+    "krb5/src/windows/leash/LeashMessageBox.h",
+    "krb5/src/windows/kfwlogon/kfwlogon.h",
+    "krb5/src/windows/leashdll/leashdll.h",
+    "krb5/src/windows/installer/wix/custom/custom.h",
+    "krb5/src/windows/include/leasherr.h",
+    "krb5/src/windows/include/loadfuncs.h",
+    "krb5/src/ccapi/server/win/WorkQueue.h",
+    "krb5/src/ccapi/server/win/workitem.h",
+    "krb5/src/ccapi/server/win/ccs_win_pipe.h",
+    "krb5/src/ccapi/lib/win/dllmain.h",
+    "krb5/src/ccapi/common/win/tls.h",
+    "include/internal/time.h",
+    "include/internal/bio_addr.h",
+    "include/internal/e_winsock.h"
+  ],
+  "library" : "openssl",
+  "platform" : "Windows",
+  "total_files_analyzed" : 881,
+  "total_includes" : 2229
+}

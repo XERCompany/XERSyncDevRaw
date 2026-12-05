@@ -1,0 +1,28 @@
+{
+  "files" : 
+  [
+    "libavfilter/vsrc_gfxcapture_winrt.cpp",
+    "libavutil/hwcontext_d3d11va.h",
+    "libavutil/hwcontext_dxva2.h",
+    "libavutil/hwcontext_d3d12va_internal.h",
+    "libavutil/hwcontext_d3d12va.h",
+    "libavutil/vulkan_functions.h",
+    "libavdevice/dshow_capture.h",
+    "compat/w32pthreads.h",
+    "compat/atomics/win32/stdatomic_impl.h",
+    "libavcodec/d3d11va.h",
+    "libavcodec/dxva2_internal.h",
+    "libavcodec/mf_utils.h",
+    "libavcodec/d3d12va_decode.h",
+    "libavcodec/d3d12va_encode.h",
+    "libavcodec/dxva2.h",
+    "libavcodec/hwconfig.h",
+    "libavfilter/d3d12_vpp.h",
+    "libavfilter/dnn/dnn_onnx_d3d12.h",
+    "libavfilter/d3d12_filter.h"
+  ],
+  "library" : "ffmpeg",
+  "platform" : "Windows",
+  "total_files_analyzed" : 1298,
+  "total_includes" : 3507
+}

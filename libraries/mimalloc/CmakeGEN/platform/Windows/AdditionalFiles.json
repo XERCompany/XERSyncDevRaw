@@ -1,0 +1,10 @@
+{
+  "files" : 
+  [
+    "test/main-override-dep.cpp"
+  ],
+  "library" : "mimalloc",
+  "platform" : "Windows",
+  "total_files_analyzed" : 56,
+  "total_includes" : 171
+}

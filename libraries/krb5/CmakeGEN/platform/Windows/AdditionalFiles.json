@@ -1,0 +1,25 @@
+{
+  "files" : 
+  [
+    "src/ccapi/server/win/ccs_os_server.cpp",
+    "src/windows/installer/wix/custom/custom.cpp",
+    "src/windows/leashdll/lshutil.cpp",
+    "src/windows/lib/cacheapi.h",
+    "src/windows/leash/StdAfx.h",
+    "src/windows/leash/LeashMessageBox.h",
+    "src/windows/kfwlogon/kfwlogon.h",
+    "src/windows/leashdll/leashdll.h",
+    "src/windows/installer/wix/custom/custom.h",
+    "src/windows/include/leasherr.h",
+    "src/windows/include/loadfuncs.h",
+    "src/ccapi/server/win/WorkQueue.h",
+    "src/ccapi/server/win/workitem.h",
+    "src/ccapi/server/win/ccs_win_pipe.h",
+    "src/ccapi/lib/win/dllmain.h",
+    "src/ccapi/common/win/tls.h"
+  ],
+  "library" : "krb5",
+  "platform" : "Windows",
+  "total_files_analyzed" : 341,
+  "total_includes" : 684
+}

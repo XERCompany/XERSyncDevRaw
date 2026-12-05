@@ -1,0 +1,12 @@
+{
+  "files" : 
+  [
+    "src/unix/darwin-stub.h",
+    "src/unix/darwin-syscalls.h",
+    "include/uv/darwin.h"
+  ],
+  "library" : "libuv",
+  "platform" : "Apple",
+  "total_files_analyzed" : 40,
+  "total_includes" : 120
+}

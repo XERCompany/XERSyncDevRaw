@@ -1,0 +1,10 @@
+{
+  "files" : 
+  [
+    "include/fmt/core.h"
+  ],
+  "library" : "fmt",
+  "platform" : "Linux",
+  "total_files_analyzed" : 74,
+  "total_includes" : 649
+}

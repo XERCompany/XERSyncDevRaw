@@ -1,0 +1,14 @@
+{
+  "files" : 
+  [
+    "va/x11/va_dricommon.h",
+    "va/x11/va_dri2.h",
+    "va/drm/va_drm_auth_x11.h",
+    "va/glx/va_glx_private.h",
+    "va/va_x11.h"
+  ],
+  "library" : "libva",
+  "platform" : "Linux",
+  "total_files_analyzed" : 56,
+  "total_includes" : 95
+}
